@@ -1,0 +1,18 @@
+{
+  "status": "DRAFT_ASSET_DEPENDENCY_MAP_NOT_A_FILM_MANIFEST",
+  "bible_count": 161,
+  "roles": {
+    "marine_scientist": {"asset":"NG002","appearance":"Nhân vật hư cấu, không mô phỏng gương mặt người thật."},
+    "sailor": {"asset":"NG003","appearance":"Thủy thủ vô danh; dáng kéo dây/manh mối qua động tác."},
+    "captain": {"asset":"NG004","appearance":"Thuyền trưởng vô danh, chỉ silhouette khi truyện không xác định danh tính."},
+    "trieste_piccard_context": {"asset":"NG006","appearance":"Chỉ hình lưng/mờ, không mô phỏng gương mặt hoặc giọng Jacques Piccard."},
+    "trieste_walsh_context": {"asset":"NG006","appearance":"Chỉ bóng ở ghế khác, không mô phỏng gương mặt hoặc giọng Don Walsh."}
+  },
+  "pilots": [
+    {"id":"BD-L001","assets":["SV001","SV020","SV019","SV067","BC004","BC005","DH005","DH002"],"supplements":["XP004","XP005"],"roles":["marine_scientist"],"limits":"Ống mẫu và ROV chỉ dùng trong cảnh phụ giải thích phương pháp hiện đại, không gán cho đúng lần quan sát lịch sử."},
+    {"id":"BD-L021","assets":["SV036","SV069","BC030","DH003"],"supplements":["XP001"],"roles":[],"limits":"Răng là mô hình giảng giải; cá voi có dấu răng là khả năng săn hoặc ăn xác, không tái hiện như cảnh quay thật."},
+    {"id":"BD-L036","assets":["SV051","SV024","PT018","NG003","BC031","DH006"],"supplements":[],"roles":["sailor","captain"],"limits":"Giữ nhãn Truyền thuyết cho Kraken; không trình bày mực khổng lồ như nguyên nhân đã chứng minh."},
+    {"id":"BD-L051","assets":["SV021","SV068","BC003"],"supplements":["XP002"],"roles":[],"limits":"Đạo cụ rạn đá không thay BC001; không mô tả chi tiết thương tích."},
+    {"id":"BD-L086","assets":["PT011","SV070","SV071","BC018","DH001"],"supplements":["XP003"],"roles":["trieste_piccard_context","trieste_walsh_context"],"limits":"Không ghép thiết bị lấy mẫu hiện đại cận cảnh lên Trieste. Dùng thước tĩnh với số liệu và nguồn rõ."}
+  ]
+}

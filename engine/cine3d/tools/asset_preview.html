@@ -18,9 +18,9 @@ import { makeCharacter, pose } from '../engine/rig.js';
 import { buildPreviewAsset, graphicMarkup } from '../engine/asset-builders.js';
 const id=new URL(location.href).searchParams.get('id');
 try{
- if(!/^(SV|PT|BC|NG|DH|AT)\d{3}$/.test(id))throw Error('invalid ID');
+ if(!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(id))throw Error('invalid ID');
  const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(r.status+' '+p);return r.json();};
- const all=await get('/engine/assets/catalog.json'), c=all.find(x=>x.id===id), a=await get('/engine/assets/'+id+'.json');
+ const all=[...await get('/engine/assets/catalog.json'),...(id.startsWith('XP')?await get('/engine/assets/supplements.json'):[])], c=all.find(x=>x.id===id), a=await get('/engine/assets/'+id+'.json');
  if(!c||a.id!==id)throw Error('catalog/definition mismatch');
  document.querySelector('#title').textContent=id+' · '+c.name;
  document.querySelector('#meta').textContent=c.category+' · '+(a.label??'CGI minh họa')+' · FAST/CPU · Chưa chấm';
@@ -48,7 +48,7 @@ try{
   const rim=new THREE.DirectionalLight('#62c4fa',1.65);rim.position.set(3,4,-4);scene.add(rim);
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(160,160),new THREE.MeshStandardMaterial({color:'#385a5b',roughness:.78}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;ground.receiveShadow=true;
   let model, tick, size, draftCameras;
-  if(envType&&(a.builder==='set-draft'||a.builder==='effect-sampler')){
+  if(envType&&(a.builder==='set-draft'||a.builder==='effect-sampler'||a.builder==='temperate-rock-reef')){
     const d=buildPreviewAsset(a);model=d.group;tick=d.update;draftCameras=d.cameras;
     if(d.background)scene.background=new THREE.Color(d.background);
     if(d.fog)scene.fog=d.fog;

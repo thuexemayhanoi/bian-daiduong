@@ -14,8 +14,10 @@ assert.deepEqual(cat.map(x=>x.id).sort(),expected);
 const snap=g=>{g.updateMatrixWorld(true);const o=[];g.traverse(n=>o.push(...n.matrixWorld.elements));return o;};
 const tris=g=>{let n=0;g.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3;});return n;};
 const ids=process.argv.slice(2);
+const extras=ids.some(id=>id.startsWith('XP'))?read('supplements.json'):[];
+assert(extras.every(x=>/^XP\d{3}$/.test(x.id)&&x.scope==='OPTIONAL_NOT_PART_OF_161'));
 for(const id of ids){
- const d=read(id+'.json');assert.equal(d.id,id);assert(cat.some(e=>e.id===id));
+ const d=read(id+'.json');assert.equal(d.id,id);assert([...cat,...extras].some(e=>e.id===id));
  if(d.type==='graphic'||d.type==='audio'){
    const wide=graphicMarkup(d,'wide'),vert=graphicMarkup(d,'vertical');
    assert(wide.includes('viewBox="0 0 768 432"'));assert(vert.includes('viewBox="0 0 450 800"'));

@@ -12,9 +12,10 @@ const at=args.indexOf('--out');
 let output=path.join(repo,'previews');
 if(at>=0){if(!args[at+1])throw Error('--out requires a directory');output=path.resolve(args[at+1]);args.splice(at,2);}
 const ids=args.flatMap(x=>x.split(',')).filter(Boolean);
-if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR]');
+if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR]');
 const catalog=JSON.parse(await fs.readFile(path.join(repo,'engine/assets/catalog.json'),'utf8'));
-const byId=new Map(catalog.map(x=>[x.id,x]));
+const extra=ids.some(x=>x.startsWith('XP'))?JSON.parse(await fs.readFile(path.join(repo,'engine/assets/supplements.json'),'utf8')):[];
+const byId=new Map([...catalog,...extra].map(x=>[x.id,x]));
 for(const id of ids){if(!byId.has(id))throw Error('Unknown ID '+id);await fs.access(path.join(repo,'engine/assets',id+'.json'));}
 await fs.mkdir(output,{recursive:true});
 const {chromium}=await import(pathToFileURL(path.join(lemo,'node_modules/playwright-core/index.mjs')).href);

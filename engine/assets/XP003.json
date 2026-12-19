@@ -1,0 +1,32 @@
+{
+  "id": "XP003",
+  "type": "graphic",
+  "builder": "depth-scale",
+  "title": "Thước sâu Mariana",
+  "label": "CGI nháp bổ sung · chưa QA",
+  "status": "DRAFT",
+  "pilot_usage": [
+    "BD-L086"
+  ],
+  "related_bible_ids": [
+    "DH002",
+    "BC018"
+  ],
+  "references": [
+    "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth/",
+    "https://www.fisheries.noaa.gov/pacific-islands/habitat-conservation/mariana-trench-marine-national-monument"
+  ],
+  "limits": "Thước tuyến tính đến 11.000 m; mốc tham chiếu 10.935 m theo NOAA Ocean Exploration, không khẳng định mọi phép đo giống nhau.",
+  "depth_m": [
+    0,
+    6000,
+    10935
+  ],
+  "labels": [
+    "Mặt biển · 0 m",
+    "Tầng hadal · 6.000 m",
+    "Challenger Deep · khoảng 10.935 m"
+  ],
+  "depth_max_m": 11000,
+  "footer": "THANG ĐO 0–11.000 M · NOAA OCEAN EXPLORATION"
+}

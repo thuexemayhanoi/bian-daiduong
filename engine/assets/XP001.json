@@ -1,0 +1,21 @@
+{
+  "id": "XP001",
+  "type": "ship",
+  "builder": "fossil-tooth",
+  "title": "Răng hóa thạch Megalodon",
+  "label": "CGI nháp bổ sung · chưa QA",
+  "status": "DRAFT",
+  "pilot_usage": [
+    "BD-L021"
+  ],
+  "related_bible_ids": [
+    "SV036"
+  ],
+  "references": [
+    "https://www.floridamuseum.ufl.edu/fossilproject/blog/research-megalodon-evolution-calvert-cliffs/",
+    "https://www.floridamuseum.ufl.edu/science/school-lesson-leads-to-bigger-megalodon-size/"
+  ],
+  "limits": "Dựng mặt tam giác răng cưa với chân hai thùy, 13 cm là kích thước minh họa, không phải răng mẫu hay căn cứ suy ra duy nhất chiều dài cá.",
+  "length_m": 0.13,
+  "measure_axis": "y"
+}

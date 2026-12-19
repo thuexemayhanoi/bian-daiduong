@@ -36,7 +36,7 @@ export function graphicMarkup(a,mode){
   const esca=a.builder==='esca-diagram', depths=a.depth_m;
   const range=portrait?390:204;
   const ticks=(a.labels??[]).map((l,i)=>{
-    const d=depths?range*depths[i]/depths.at(-1):(portrait?52:56)*i, yy=y+72+d;
+    const d=depths?range*depths[i]/(a.depth_max_m??depths.at(-1)):(portrait?52:56)*i, yy=y+72+d;
     const highlight=depths?.[i]===580, stroke=highlight?'#a3f9e5':'#e0b66f';
     const leaders=portrait?[[255,504],[310,455],[329,554]]:[[488,186],[554,128],[571,245]];
     return `<g><line x1="${tx}" y1="${yy}" x2="${tx+30}" y2="${yy}" stroke="${stroke}" stroke-width="2"/>${esca?`<path d="M${portrait?246:280} ${yy} H${(portrait?255:290)+i*22} L${leaders[i].join(' ')}" stroke="#a4c5be" fill="none" stroke-width="1.5"/>`:''}<text x="${tx+45}" y="${yy+6}" fill="${highlight?'#a3f9e5':'#f5ecd4'}" font-size="${portrait?19:20}">${E(l)}</text></g>`;}).join('');

@@ -1,0 +1,23 @@
+{
+  "id": "XP005",
+  "type": "ship",
+  "builder": "water-samples",
+  "title": "Bộ ống mẫu nước và giá treo nghiên cứu",
+  "label": "CGI nháp bổ sung · chưa QA",
+  "status": "DRAFT",
+  "pilot_usage": [
+    "BD-L001",
+    "BD-L086"
+  ],
+  "related_bible_ids": [
+    "PT014",
+    "NG002"
+  ],
+  "references": [
+    "https://oceanexplorer.noaa.gov/technology/ctd/ctd.html",
+    "https://www.whoi.edu/what-we-do/explore/instruments/instruments-sensors-samplers/conductivity-temperature-depth-ctd/"
+  ],
+  "limits": "Đạo cụ giáo dục cho tàu nghiên cứu hiện đại, không gắn hồi tố lên Trieste hoặc biến thành thiết bị lặn dùng thật.",
+  "length_m": 0.8,
+  "measure_axis": "y"
+}

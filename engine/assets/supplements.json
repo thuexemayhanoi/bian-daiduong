@@ -1,0 +1,32 @@
+[
+  {
+    "id": "XP001",
+    "name": "Răng hóa thạch Megalodon",
+    "category": "Phụ trợ pilot",
+    "scope": "OPTIONAL_NOT_PART_OF_161"
+  },
+  {
+    "id": "XP002",
+    "name": "Rạn đá ven bờ ôn đới",
+    "category": "Phụ trợ pilot",
+    "scope": "OPTIONAL_NOT_PART_OF_161"
+  },
+  {
+    "id": "XP003",
+    "name": "Thước 0–11.000 m cho Challenger Deep",
+    "category": "Phụ trợ pilot",
+    "scope": "OPTIONAL_NOT_PART_OF_161"
+  },
+  {
+    "id": "XP004",
+    "name": "Cụm camera và đèn quan sát ROV",
+    "category": "Phụ trợ pilot",
+    "scope": "OPTIONAL_NOT_PART_OF_161"
+  },
+  {
+    "id": "XP005",
+    "name": "Bộ ống mẫu nước và giá treo nghiên cứu",
+    "category": "Phụ trợ pilot",
+    "scope": "OPTIONAL_NOT_PART_OF_161"
+  }
+]

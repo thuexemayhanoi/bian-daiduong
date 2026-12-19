@@ -67,3 +67,9 @@
 ### Lô QA đầu sau mốc dựng nhanh: SV069, BC030, DH003, SV051, PT018
 - Đã sửa, render lại ảnh FAST và mở đủ năm tệp; test-assets và test-ocean exit 0. DH003 đạt đồ họa tĩnh; bốn mã còn dưới ngưỡng, lý do và điểm ghi từng mã. Không coi kỹ thuật PASS là nghiệm thu hình.
 - Tiến độ gốc (Đạt / Chưa đạt / Đang làm / Chưa làm): SV 0/7/73/0, PT 0/1/25/0, BC 0/3/28/0, NG 0/0/10/0, DH 3/1/4/0, AT 0/0/6/0. Tổng **3/12/146/0**.
+
+### Kiểm kê nhân vật, công cụ và đạo cụ 5 pilot
+- Đã đối chiếu 5 pilot: đủ 10 kiểu người gốc; thêm cấu hình vai nhà khoa học, thủy thủ, thuyền trưởng và hai bóng người Trieste dùng lại rig gốc, không dựng mặt thật.
+- Tìm thấy ba thiếu sót có tên trong yêu cầu pilot nhưng chưa có asset riêng: răng Megalodon, rạn đá ven bờ ôn đới, thước Mariana tới 11.000 m. Thêm hai đạo cụ cận cảnh camera-đèn ROV và bộ ống mẫu nước hiện đại. Lập năm mã phụ XP001–XP005, **không tính vào 161 mã gốc**.
+- Cả năm mã phụ có code, tài liệu nguồn và ảnh FAST 1280×870. Các ảnh đã mở để đối chiếu hình khớp đề mục, chưa chấm QA. `test-assets.mjs XP001 XP002 XP003 XP004 XP005`, `test-ocean.mjs` và `check-pilot-assets.mjs` exit 0. Manifest kiểm 34 mã được tham chiếu, không thiếu file định nghĩa; trạng thái chỉ là bản nháp.
+- Chi tiết `docs/PILOT_ASSET_GAPS.md`. Chưa sản xuất phim/đăng YouTube. Tiếp tục năm mã pilot ở nhóm cá mập trắng/Mariana và QC công cụ ở các lô sau.
