@@ -22,6 +22,10 @@ for(const id of ids){
    const wide=graphicMarkup(d,'wide'),vert=graphicMarkup(d,'vertical');
    assert(wide.includes('viewBox="0 0 768 432"'));assert(vert.includes('viewBox="0 0 450 800"'));
    assert(d.labels.every(x=>wide.includes(x)&&vert.includes(x)));
+   if(d.builder==='esca-diagram')for(const svg of [wide,vert]){
+     for(const name of ['marker','legend'])assert.deepEqual([...svg.matchAll(new RegExp('data-'+name+'="([123])"','g'))].map(m=>m[1]),['1','2','3']);
+     assert(svg.includes('Melanocetus johnsonii')&&svg.includes('KHÔNG THEO TỈ LỆ'));
+   }
    assert(!/NaN|Infinity/.test(wide+vert));console.log(id,'PASS SVG canvas and labels; not visual');continue;
  }
  let g,tick;

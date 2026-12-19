@@ -95,3 +95,9 @@
 - Kiểm thử Node 161 mã gốc và 5 mã phụ PASS. Hồi quy Ocean, test âm tổng hợp và phép kiểm đủ định nghĩa cho 5 pilot PASS. Cổng sản xuất 13 tiêu chí vẫn chưa mở: hình tĩnh không đủ bằng chứng cho diễn xuất, khẩu hình, mạch cảnh, chuyển động liên tục hay chất lượng bản mix.
 - AT001–AT005: đo 12 WAV độc lập, 48 kHz, không clip theo true peak; duyệt nghe và mix cảnh còn chờ. Không đặt điểm nghe khi chưa nghe được mẫu.
 - Đã lập [hàng đợi sửa tiếp](qa/BACKLOG_AFTER_FIRST_REVIEW.md) theo 5 pilot. JPG mới giữ trong các gói QA có biên bản; Git giữ code, đối chiếu nguồn và dữ liệu chấm. Không dựng phim hay đăng YouTube.
+
+### 20/12 — QA theo giờ, lô DH005 (BD-L001)
+- Ocean CI của mốc rà toàn kho [50519921061](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50519921061): 10/10 job xanh.
+- Sửa DH005: mặt bên cá cái, đầu/miệng lớn, răng nhọn, cuống ngắn và đầu mồi hình bầu; dùng nhãn số trùng màu thay dây giao nhau. Đã mở ảnh trước/sau cả 16:9 và 9:16; FAST/CPU 1.022 s. Đạt **sơ đồ tĩnh**, không dùng đo mẫu và không đánh giá chuyển động.
+- `node engine/cine3d/tools/asset_preview.mjs DH005 --out <thư mục ảnh>`; `node engine/cine3d/tools/test-assets.mjs DH005 DH002 DH006`; `node engine/cine3d/ocean/test-ocean.mjs`: qua. Sửa một lỗi đồng bộ nhãn với metadata rồi chạy lại.
+- Kho gốc: **8 đạt tĩnh / 148 chưa đạt / 5 chờ duyệt nghe**. Không mở cổng phim. Lô tiếp theo ưu tiên SV001 hoặc BC004 theo hàng đợi BD-L001.

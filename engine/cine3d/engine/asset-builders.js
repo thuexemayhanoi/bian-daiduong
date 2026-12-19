@@ -34,7 +34,42 @@ function marianaDepth(a,mode){
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" rx="19" fill="#102b38"/><g font-family="system-ui,sans-serif"><text x="${x}" y="${p?81:53}" font-size="${p?26:30}" font-weight="700" fill="#f5ecd4">${E(a.title)}</text><text x="${x}" y="${p?112:75}" font-size="${p?14:15}" fill="#a9c6d1">Tỷ lệ tuyến tính theo chiều sâu · mét</text>${bg}${ticks}<path d="M${axis} ${y(11000)} h25" stroke="#92aeb8" stroke-width="1"/><text x="${axis+32}" y="${y(11000)+19}" fill="#9ab6c3" font-size="${p?13:14}">11.000 m · giới hạn thước</text><text x="${x}" y="${h-(p?80:19)}" font-size="${p?11:13}" fill="#c1d9d9">${E(a.footer)}</text></g></svg>`;
 }
+// Schematic of the adult female M. johnsonii, not a plate for measuring specimens.
+function escaDiagram(a, mode){
+  const p=mode==='vertical', w=p?450:768, h=p?800:432;
+  const palette=['#ffd593','#a4ffe3','#ffb7bd'];
+  const anchors=[[221,125],[269,95],[254,189]];
+  const dot=(i,x,y,r=10,marker=false)=>`<g${marker?` data-marker="${i+1}"`:''}><circle cx="${x}" cy="${y}" r="${r}" fill="${palette[i]}" stroke="#102735" stroke-width="1.5"/><text x="${x}" y="${y}" dy=".35em" fill="#081923" text-anchor="middle" font-size="${r+2}" font-weight="800">${i+1}</text></g>`;
+  const x=p?31:40, lx=p?40:464, ly=p?470:149;
+  const legend=a.labels.map((label,i)=>{
+    const y=ly+i*(p?67:66);
+    return `<g data-legend="${i+1}">${dot(i,lx+10,y)}<text x="${lx+29}" y="${y+6}" font-size="19" font-weight="700">${E(label)}</text></g>`;
+  }).join('');
+  const ftx=p?30:24, fty=p?166:63, fs=p?1.06:1.26;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">
+    <defs><linearGradient id="esca-skin" x2="15%" y2="100%"><stop stop-color="#566978"/><stop offset="1" stop-color="#253542"/></linearGradient></defs>
+    <rect width="${w}" height="${h}" rx="20" fill="#102735"/>
+    <g font-family="system-ui,sans-serif" fill="#f7f1df">
+    <text x="${x}" y="${p?78:56}" font-size="${p?30:32}" font-weight="800">${E(a.title)}</text>
+    <text x="${x}" y="${p?109:83}" font-size="${p?15:16}" fill="#c9d9df">Cá quỷ đen cái · Melanocetus johnsonii</text>
+    <g transform="translate(${ftx} ${fty}) scale(${fs})" stroke-linejoin="round">
+      <path d="M58 171 Q39 159 17 149 Q27 181 16 208 l42-17Z M141 126 Q114 101 93 111 l29 31 M106 206 q-20 17-26 28 q33-5 53-21" fill="#324756" stroke="#788e9b" stroke-width="2"/>
+      <path d="M56 170 Q88 158 113 141 Q164 104 209 126 Q246 126 266 153 Q277 158 292 159 Q286 167 275 175 L227 191 Q250 200 294 194 Q291 209 272 218 Q239 239 194 243 Q134 238 102 207 Q80 193 56 191Z" fill="url(#esca-skin)" stroke="#a4b4ba" stroke-width="2"/>
+      <path d="M137 177 Q115 180 99 204 Q129 209 163 187Z" fill="#344b5a" stroke="#8d9fab" stroke-width="1.7"/>
+      <path d="M289 163 Q268 176 226 189 Q234 201 291 196 Q276 208 256 206 Q229 205 219 193 Q220 184 236 177Z" fill="#09151d"/>
+      <path d="M241 177 l7 9 -3-11 M253 173 l9 9 -4-11 M268 168 l9 9 -4-11 M246 201 l5-10 1 11 M258 201 l6-12 -1 12 M272 199 l6-12 -1 11" fill="#f2dfae"/>
+      <circle cx="245" cy="150" r="5.3" fill="#f2da9d"/><circle cx="247" cy="150" r="2.6" fill="#111e27"/>
+      <path d="M210 132 Q216 99 239 103 Q250 104 260 116" fill="none" stroke="#ffd593" stroke-width="4.5" stroke-linecap="round"/>
+      <ellipse cx="264" cy="117" rx="9.5" ry="7" fill="#a4ffe3" stroke="#dbfff7" stroke-width="1.3"/>
+      <path d="M221 125 L220 116 M269 95 L265 109 M254 189 L254 195" stroke="#d1dfe4" stroke-width="1.3"/>
+      ${anchors.map(([u,v],i)=>dot(i,u,v,8.4,true)).join('')}
+    </g>
+    ${legend}
+    <text x="${x}" y="${p?706:391}" font-size="${p?12:14}" fill="#c1d9d9">${E(a.footer)}</text>
+    </g></svg>`;
+}
 export function graphicMarkup(a,mode){
+  if(a.builder==='esca-diagram')return escaDiagram(a,mode);
   if(a.builder==='mariana-depth-scale')return marianaDepth(a,mode);
   if(isDraftGraphic(a.builder))return draftGraphic(a,mode);
   const portrait=mode==='vertical',w=portrait?450:768,h=portrait?800:432;
@@ -47,14 +82,13 @@ export function graphicMarkup(a,mode){
      return `<g transform="translate(${bx} ${by})"><rect width="${portrait?380:338}" height="99" rx="12" fill="#1c3946" stroke="${colors[i]}" stroke-width="2"/><rect x="14" y="15" width="49" height="69" rx="8" fill="${colors[i]}"/><text x="39" y="58" fill="#0e2733" text-anchor="middle" font-size="22" font-weight="800">${icons[i]}</text><text x="81" y="41" font-size="25" font-weight="700">${E(v)}</text><text x="81" y="72" font-size="18">${E(descr[i])}</text></g>`;}).join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="#102b38" rx="22"/><g font-family="system-ui,sans-serif" fill="#fff2db"><text x="${x}" y="${y}" font-size="32" font-weight="700">${head}</text>${grid}<text x="${x}" y="${h-34}" font-size="${portrait?12:16}">${E(a.footer)}</text></g></svg>`;
   }
-  const esca=a.builder==='esca-diagram', depths=a.depth_m;
+  const depths=a.depth_m;
   const range=portrait?390:204;
   const ticks=(a.labels??[]).map((l,i)=>{
     const d=depths?range*depths[i]/(a.depth_max_m??depths.at(-1)):(portrait?52:56)*i, yy=y+72+d;
     const highlight=depths?.[i]===580, stroke=highlight?'#a3f9e5':'#e0b66f';
-    const leaders=portrait?[[255,504],[310,455],[329,554]]:[[488,186],[554,128],[571,245]];
-    return `<g><line x1="${tx}" y1="${yy}" x2="${tx+30}" y2="${yy}" stroke="${stroke}" stroke-width="2"/>${esca?`<path d="M${portrait?246:280} ${yy} H${(portrait?255:290)+i*22} L${leaders[i].join(' ')}" stroke="#a4c5be" fill="none" stroke-width="1.5"/>`:''}<text x="${tx+45}" y="${yy+6}" fill="${highlight?'#a3f9e5':'#f5ecd4'}" font-size="${portrait?19:20}">${E(l)}</text></g>`;}).join('');
-  const diagram=esca?`<g transform="translate(${portrait?268:504} ${portrait?549:240}) scale(${portrait?.71:.85})"><path d="M-160 25 Q-130-80-20-66 Q48-55 94-11 Q115 28 30 60 Q-66 98-160 25Z" fill="#455e60" stroke="#b8d4cb" stroke-width="2"/><circle cx="32" cy="-24" r="7" fill="#e9d2a1"/><path d="M-18-63 Q-42-133 56-132" fill="none" stroke="#dbbc7b" stroke-width="4"/><circle cx="59" cy="-132" r="12" fill="#c1fff3"/><path d="M54 6 L89-5 M53 12 L85 22" stroke="#efc58c" stroke-width="2"/></g>`:`<rect x="${tx-4}" y="${y+71}" width="2" height="${depths?range:Math.max(70,(a.labels.length-1)*(portrait?52:56))}" fill="#e0b66f"/>`;
+    return `<g><line x1="${tx}" y1="${yy}" x2="${tx+30}" y2="${yy}" stroke="${stroke}" stroke-width="2"/><text x="${tx+45}" y="${yy+6}" fill="${highlight?'#a3f9e5':'#f5ecd4'}" font-size="${portrait?19:20}">${E(l)}</text></g>`;}).join('');
+  const diagram=`<rect x="${tx-4}" y="${y+71}" width="2" height="${depths?range:Math.max(70,(a.labels.length-1)*(portrait?52:56))}" fill="#e0b66f"/>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" rx="22" fill="#102b38"/><path d="M0 ${h*.6} Q${w*.48} ${h*.36} ${w} ${h*.57} V${h} H0 Z" fill="#17455a"/><g font-family="system-ui,sans-serif" fill="#f5ecd4"><text x="${x}" y="${y}" font-size="${portrait?26:31}" font-weight="700">${head}</text>${diagram}${ticks}<text x="${x}" y="${h-42}" font-size="${portrait?13:17}" fill="#c1d9d9">${E(a.footer??'SƠ ĐỒ • KHÔNG PHẢI ẢNH TƯ LIỆU')}</text></g></svg>`;
 }
 function buildAnglerfish(def){

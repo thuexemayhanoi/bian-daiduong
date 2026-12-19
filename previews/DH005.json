@@ -3,18 +3,18 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.267,
+  "elapsed_sec": 1.022,
   "category": "Đồ họa",
   "views": 2,
   "renderer": "SVG",
   "triangles": [],
-  "visual_review": "Chưa đạt",
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ": 6,
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
     "Màu/chất liệu": 8,
-    "Độ tương phản": 8,
-    "Dễ đọc": 7
+    "Độ tương phản": 9,
+    "Dễ đọc": 9
   },
-  "notes": "Ba vòng. Đã bỏ lỗi cắt thân trên bản ngang; dây chú thích cuống/esca còn giao nhau ở 16:9. Không phải hình đo mẫu vật."
+  "notes": "Sơ đồ tĩnh không theo tỉ lệ đo mẫu; chấm tương quan cấu trúc. Hai khung rõ ba nhãn số, không giao nhau. Không chấm chuyển động."
 }
