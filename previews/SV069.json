@@ -1,0 +1,27 @@
+{
+  "id": "SV069",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.361,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    4916,
+    4916,
+    4916,
+    4916,
+    4916,
+    4916
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 6,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "Bổ sung viền tấm sừng minh họa và hạ vây lưng; đầu/thân còn quá tròn, thiếu đối chiếu hình thái từ hầm xương và chưa đủ chuyển động."
+}

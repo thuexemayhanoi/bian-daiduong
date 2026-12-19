@@ -63,3 +63,7 @@
 - AT001: đã tạo WAV mẫu Thiện Minh đúng mô hình VieNeu-TTS v3 Turbo offline, 2,96 s/48 kHz, chưa nghe duyệt. AT002–AT005: 11 mẫu WAV tự tổng hợp đã tạo và kiểm tra tín hiệu; AT005 không phải bản ghi NOAA. AT006 đã tạo cảnh thử 6 hiệu ứng. WAV thử và model để ngoài Git.
 - Đếm theo nhóm (Đạt / Chưa đạt / Đang làm / Chưa làm): SV 0/5/75/0; PT 0/0/26/0; BC 0/2/29/0; NG 0/0/10/0; DH 2/1/5/0; AT 0/0/6/0. Tổng **2/8/151/0**. Không sử dụng API trả phí, không dựng phim, không đăng YouTube.
 - Tiếp tục QA theo lô 5, ưu tiên Megalodon/Kraken: SV069, BC030, DH003, SV051 và PT018. Đối chiếu nguồn hình thái và tỉ lệ, mở ảnh, sửa rồi render lại; không tự nâng điểm. Lô này là checkpoint bản nháp đồng loạt theo chỉ thị mới; các lô tinh chỉnh lại commit/push theo từng nhóm 5 mã như yêu cầu gốc.
+
+### Lô QA đầu sau mốc dựng nhanh: SV069, BC030, DH003, SV051, PT018
+- Đã sửa, render lại ảnh FAST và mở đủ năm tệp; test-assets và test-ocean exit 0. DH003 đạt đồ họa tĩnh; bốn mã còn dưới ngưỡng, lý do và điểm ghi từng mã. Không coi kỹ thuật PASS là nghiệm thu hình.
+- Tiến độ gốc (Đạt / Chưa đạt / Đang làm / Chưa làm): SV 0/7/73/0, PT 0/1/25/0, BC 0/3/28/0, NG 0/0/10/0, DH 3/1/4/0, AT 0/0/6/0. Tổng **3/12/146/0**.

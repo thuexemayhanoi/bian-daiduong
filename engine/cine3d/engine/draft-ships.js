@@ -62,6 +62,17 @@ function vessel(g,d){
   if(o.gallery)for(let i=0;i<o.gallery;i++)for(const x of [-.34,-.18,0,.18,.34])
     box(g,c.gold,x,.23+i*.115,z-.15-.03*i,.075,.069,.035);
   if(o.beak)tube(g,c.wood,[0,.20,1.53],[0,.56,2.25],.04,.018);
+  if(d.id==='PT018'){
+    for(const [zm,ht] of o.masts)for(const k of [-1,1]){
+      tube(g,c.dark,[0,ht*.87,zm],[k*.35,.095,zm-.38],.006);
+      tube(g,c.dark,[0,ht*.87,zm],[k*.35,.095,zm+.24],.006);
+      for(let i=1;i<6;i++){const q=i/7,x=k*.35*(1-q);
+        tube(g,c.dark,[x,q*ht*.87,zm-.38*(1-q)],[x,q*ht*.87,zm+.24*(1-q)],.004);
+      }
+    }
+    tube(g,c.dark,[0,1.55,.6],[0,.54,2.22],.008);
+    tube(g,c.wood,[0,.22,-1.66],[0,.60,-1.85],.021,.012);
+  }
   if(o.oars)for(let j=0;j<o.oars;j++)for(const s of [-1,1]){
    const z=-1.27+j*2.40/Math.max(o.oars-1,1);
    tube(g,c.wood,[s*.16,.07,z],[s*.78,-.19,z-.28],.014);

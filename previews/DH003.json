@@ -1,0 +1,19 @@
+{
+  "id": "DH003",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.407,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ/bố cục": 9,
+    "Màu/chất liệu": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "Đã mở cả hai tỷ lệ; thanh tỷ lệ tuyến tính, trục 0–20 m, ghi đúng đây là độ dài minh họa/giả thuyết. Chỉ đạt với đồ họa tĩnh."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "BC030",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.664,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    17120,
+    17120,
+    17120
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 6,
+    "Kiến trúc": 6,
+    "Thiên nhiên": 6
+  },
+  "notes": "Bổ sung địa hình gợn và cụm vỉa; mặt đáy còn trống, mảng tảo và sương chưa thể hiện đủ thềm Pisco."
+}

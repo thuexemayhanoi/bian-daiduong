@@ -1,0 +1,27 @@
+{
+  "id": "SV051",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.214,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    34420,
+    34420,
+    34420,
+    34420,
+    34420,
+    34420
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 6
+  },
+  "notes": "Tăng gờ lưng dạng đảo, vẫn còn giống một khối trơn lắp xúc tu, chưa có nước dạt/bọt và không chốt tỉ lệ từ truyền thuyết."
+}

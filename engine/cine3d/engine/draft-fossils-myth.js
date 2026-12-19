@@ -214,7 +214,11 @@ function myth(d,r,anim,m){
  if(['ningen','umibozu'].includes(d.form)){figure(r,m,d,anim);return;}
  const clean=d.form==='akkorokamui',kr=d.form==='kraken';
  if(kr){
-  const stone=mesh(r,new THREE.IcosahedronGeometry(1,2),m.fin,[0,.21,-.20],[1.34,.65,1.09]);stone.rotation.y=.25;
+  const stone=mesh(r,new THREE.IcosahedronGeometry(1,2),m.fin,[0,.31,-.21],[1.51,.42,1.13]);stone.rotation.y=.25;
+  const ridges=[[-.93,.43,.13,.39,.20,.45],[-.54,.55,-.52,.38,.21,.29],[.18,.65,-.49,.54,.20,.38],[.76,.49,-.32,.43,.14,.46]];
+  for(const [x,y,z,sx,sy,sz] of ridges){
+    const ridge=mesh(r,new THREE.IcosahedronGeometry(1,1),m.fin,[x,y,z],[sx,sy,sz]);ridge.rotation.set(x*.27,.53*x,-.32*z);
+  }
   for(let i=0;i<12;i++){
    const a=i*2.39996323,d0=.20+.069*i,rad=.135+.02*(i%3);
    const slab=mesh(r,new THREE.IcosahedronGeometry(1,0),m.fin,[d0*Math.cos(a),.48+.10*Math.sin(i),d0*Math.sin(a)-.30],[rad*1.38,rad,rad*.75]);
@@ -228,7 +232,7 @@ function myth(d,r,anim,m){
   ell(r,m.ink,[0,-.22,.89],[.36,.15,.40]);eyes(r,m.eye,.42,.21,.75,.056);
   anim.push((t,q)=>{tail.rotation.y=.24*Math.sin(t*2.5)*(q?1.2:1);});
  } else {
-  ell(r,m.skin,[0,kr?.01:.43,-.33],[kr?1.19:.68,kr?.44:.76,kr?1.03:.78]);ell(r,m.skin,[0,-.10,.38],[.64,.44,.55]);eyes(r,m.eye,.50,.10,.66,clean?.108:.085);
+  ell(r,m.skin,[0,kr?.01:.43,-.33],[kr?1.22:.68,kr?.39:.76,kr?1.03:.78]);ell(r,m.skin,[0,-.10,.38],[.64,.44,.55]);eyes(r,m.eye,.50,.10,.66,clean?.108:.085);
  }
  curlingArms(r,m,d,anim,8);
 }

@@ -89,7 +89,15 @@ function whale(p,style){
   egg(p,skin,[0,.057,1.03],[.18,.13,.29]);
   egg(p,pale,[0,-.061,1.10],[.13,.058,.239]);
  }else{
-  egg(p,pale,[0,-.14,.63],[w*.73,.136,.43]);
+  if(foss){
+   egg(p,pale,[0,-.113,.64],[w*.65,.085,.47]);
+   // Illustrative visible baleen fringe, not a reproduced fossil plate count.
+   const baleen=mat('#706d55');
+   for(const side of [-1,1])for(let i=0;i<16;i++){
+    const z=.48+.031*i, x=side*w*(.78-.22*(i/16)**2);
+    line(p,baleen,[[x,-.103,z],[x*.965,-.147,z+.012]],.004,5);
+   }
+  }else egg(p,pale,[0,-.14,.63],[w*.73,.136,.43]);
   const lim=hum?5:3;
   for(let i=-lim;i<=lim;i++){const x=i*.042;line(p,dark,[[x,-.169,.31],[x*.98,-.225,.55],[x*.73,-.225,.79]],.005,7);}
  }
@@ -98,7 +106,7 @@ function whale(p,style){
   line(p,dark,[[s*w*.86,-.038,.61],[s*w*.66,-.038,.86],[s*w*.30,-.065,1.065]],.011,7);
  }
  const dorsal=obj(p,0,.29,-.54);
- const f=blade(dorsal,skin,[[.38,0],[.11,style==='dolphin'?.48:.20],[-.19,.19],[-.30,0]]);
+ const f=blade(dorsal,skin,[[.38,0],[.11,style==='dolphin'?.48:foss?.13:.20],[-.19,.19],[-.30,0]]);
  f.rotation.y=Math.PI/2;
  const pecs=[];
  for(const s of [-1,1]){

@@ -333,11 +333,15 @@ export function buildSetDraft(def) {
       for(let i=0;i<17;i++)rock(tone(1),jitter(31),.04,jitter(15)+8,1.1+R(),.58+R(),.63+R());dust(230,16,.42,.088);
     }
     if(p==='mesozoic'||p==='neogene'){
-      plane(tone(0),-.40,root,(x,z)=>p==='neogene'?.74*Math.sin(x*.084)+.28*Math.cos(z*.21):.22*Math.sin(x*.18)+.39*Math.cos(z*.24));
+      plane(tone(0),-.40,root,(x,z)=>p==='neogene'?.72*Math.sin(x*.094)+.39*Math.cos(z*.31)+.08*Math.sin(1.9*z+.045*x*x):.22*Math.sin(x*.18)+.39*Math.cos(z*.24));
       scatter(34,42,.86);
       if(p==='neogene'){
         for(let i=0;i<15;i++)rock(tone(1+i%2),i*2.1-16,.48+R()*.42,-11+jitter(6),1.9+R(),.37+R()*.44,1.5+R());
-        for(let i=0;i<13;i++){const x=jitter(28),z=jitter(23);kelp(x,z,1+R()*2.23,tone(2),.66);}
+        for(let i=0;i<9;i++){
+          const x=jitter(28),z=jitter(27);
+          for(let j=0;j<3;j++)rock(tone(1+j%2),x+.38*j,.16+j*.12,z+.26*j,.62+j*.13,.13+(j%2)*.17,.83+j*.14);
+        }
+        for(let i=0;i<7;i++){const x=jitter(28),z=jitter(24)-2.5;kelp(x,z,.70+R()*1.30,tone(2),.51);}
       }else{
         for(let i=0;i<20;i++){
           const x=jitter(30),z=jitter(29),g=group(x,.20,z);g.rotation.x=1.18;g.rotation.z=R()*6.28;

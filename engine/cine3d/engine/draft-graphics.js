@@ -18,8 +18,8 @@ export function draftGraphic(d, mode){
    tx(x,top+mapH+28,d.labels[2]+' · '+d.labels[1],16)+tx(x,top+mapH+50,d.labels[3],14));
  }
  if(d.builder==='size-comparison'){
-   const top=tall?190:114, step=tall?105:62, scale=ww/22;
-   return svg(d.dimensions_m.map((meters,i)=>{
+   const top=tall?185:105, step=tall?102:58, scale=ww/22, axis=top+3*step+42;
+   return svg(line(x,axis,x+ww,axis,light,1)+[0,5,10,15,20].map(t=>line(x+t*scale,axis-5,x+t*scale,axis+6,light,1)+tx(x+t*scale,axis+25,t+' m',14)).join('')+d.dimensions_m.map((meters,i)=>{
      const y=top+i*step;
      return tx(x,y,d.labels[i],tall?21:19)+rect(x,y+9,meters*scale,12,['#93dbca','#f0ba86','#c0cbea','#70a9d7'][i]);
    }).join(''));
