@@ -8,3 +8,6 @@ __pycache__/
 engine/**/build/
 engine/**/node_modules/
 .venv/
+
+# Link môi trường local (kể cả khi là symlink)
+engine/cine3d/node_modules

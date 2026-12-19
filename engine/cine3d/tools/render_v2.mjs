@@ -9,7 +9,7 @@
 // (render(t) depends on t only), so parts and chunks rendered on different machines cut together cleanly.
 // One video encode per frame, ever: JPEG frame → x264 (BT.601 full range → BT.709 limited, tagged), stitchable headers, fixed
 // level/GOP, so assemble_v2.mjs joins every part of every chunk with the concat demuxer and -c copy.
-// Env: LEMO_ROOT (three r170 + playwright-core), PLAYWRIGHT_BROWSERS_PATH, CINE3D_GPU=1 for a real GPU.
+// Env: LEMO_ROOT (three r170 + playwright-core), PLAYWRIGHT_BROWSERS_PATH, CINE3D_CHROMIUM (optional compatible local browser), CINE3D_GPU=1 for a real GPU.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import crypto from 'node:crypto';
 import { spawn } from 'node:child_process'; import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -39,9 +39,11 @@ const server = http.createServer((req, res) => {
 await new Promise(r => server.listen(0, '127.0.0.1', r)); const port = server.address().port;
 const { chromium } = await import(pathToFileURL(path.join(LEMO, 'node_modules/playwright-core/index.mjs')).href);
 const gpuArgs = process.env.CINE3D_GPU ? ['--ignore-gpu-blocklist', '--enable-gpu-rasterization'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
+const executablePath = process.env.CINE3D_CHROMIUM;
+if (executablePath && !path.isAbsolute(executablePath)) throw new Error('CINE3D_CHROMIUM must be an absolute executable path');
 let browser = null;
 async function openPage() {
-  if (!browser || !browser.isConnected()) browser = await chromium.launch({ args: [...gpuArgs, '--disable-dev-shm-usage', '--force-device-scale-factor=1'] });
+  if (!browser || !browser.isConnected()) browser = await chromium.launch({ ...(executablePath ? { executablePath } : {}), args: [...gpuArgs, '--disable-dev-shm-usage', '--force-device-scale-factor=1'] });
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   page.on('console', m => { if (m.type() === 'error') console.error('[console]', m.text()); });
   const q = new URLSearchParams({ film: filmRel, w: W, h: H, static: 1, profile: PROFILE, hold: HOLD ? 1 : 0 }); if (FPSO) q.set('fps', FPSO);

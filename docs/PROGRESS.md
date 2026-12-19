@@ -34,3 +34,10 @@
 - [Ocean V1 validation 50509945052](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052), commit `78249c0`: **10/10 job thành công** (unit và 9/9 render). Bench reef, wreck và abyss đều đạt FAST + BALANCED; ba ocean demo đều đạt FAST. Không giảm QA hoặc ma trận.
 - API GitHub xác nhận đủ 9 artifact đang còn hạn, mỗi cấu hình có một gói; [xem log và artifacts của run](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052).
 - Gỡ chặn kho 161 tài sản; tiếp tục từ lô pilot và kiểm tra ảnh riêng. CI xanh không thay cho QC hình thủ công; không dựng phim, không đăng YouTube.
+
+## Kho tài sản — Bước 0–1: kiểm kê và đường xem trước
+- Đã đọc AGENTS, hai sheet bắt buộc, SOURCE, OCEAN_UPGRADE, các rig/set/camera/cue và test gốc. Trích đủ 161 mã: SV 80, PT 26, BC 31, NG 10, DH 8, AT 6; bộ kiểm tra phát hiện thiếu/trùng mã.
+- Đã khắc phục Chromium ở môi trường CPU: bản cài local `@sparticuz/chromium@153.0.0` chạy Chromium 153.0.8010.0. Wrapper hệ thống không có binary; CDN tải mặc định 403. Không cài toàn cục, không cần workflow fallback.
+- Đã tạo `engine/cine3d/tools/asset_preview.mjs` và chạy thật cho SV001 BC004 BC005 DH002 DH005: xuất JPG 1280×870 + JSON đo thời gian. Thiết kế có 6 khung động vật, 3 góc set/đồ vật, 2 dáng người và khung 16:9/9:16 cho đồ họa. Dạng đồ vật/người/âm thanh chưa chạy trên mã thực tế.
+- Chạy lại benchmark nền: bench-reef FAST, 240 khung ở 720p/24 fps, renderer 242,5 s; wrapper 244,6 s, RSS đỉnh tiến trình con 376.900 KiB, không phải RAM cộng dồn. Đã mở hai still của reef và hai still của demo. Bản ghép reef sau khi sửa đường dẫn đã xác minh −13,9 LUFS, −1,9 dBTP, QA tự động và kiểm tra heuristic ảnh đều chạy; không đồng nghĩa đạt QA sản xuất. ocean-demo-001 FAST đã ghép 720/720 khung, đo −14,0 LUFS/−1,9 dBTP; ba cổng QA tự động exit 0 (xem mục CI phía trên).
+- Điểm dừng của bước chuẩn bị: chưa chấm mã nào. Chi phí API 0 USD. Không dựng phim/đăng YouTube, không sửa Matrix.

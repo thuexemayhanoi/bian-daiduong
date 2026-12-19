@@ -1,0 +1,807 @@
+[
+  {
+    "id": "SV001",
+    "name": "Cá cần câu",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV002",
+    "name": "Cá răng nanh",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV003",
+    "name": "Cá mắt thùng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV004",
+    "name": "Cá rồng biển sâu",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV005",
+    "name": "Cá lươn bồ nông",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV006",
+    "name": "Mực ma cà rồng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV007",
+    "name": "Mực kính",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV008",
+    "name": "Bạch tuộc Dumbo",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV009",
+    "name": "Cá giọt nước",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV010",
+    "name": "Cá ốc biển sâu",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV011",
+    "name": "Cá mập yêu tinh",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV012",
+    "name": "Cá mập mang xếp",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV013",
+    "name": "Giun ống khổng lồ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV014",
+    "name": "Bọ chân đều khổng lồ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV015",
+    "name": "Sứa vương miện",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV016",
+    "name": "Sứa Atolla",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV017",
+    "name": "Cua Yeti",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV018",
+    "name": "Ốc chân vảy",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV019",
+    "name": "Cá đèn lồng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV020",
+    "name": "Cá quỷ đen (Melanocetus)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV021",
+    "name": "Cá mập trắng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV022",
+    "name": "Cá voi sát thủ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV023",
+    "name": "Cá nhà táng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV024",
+    "name": "Mực khổng lồ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV025",
+    "name": "Mực ống khổng lồ Nam Cực",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV026",
+    "name": "Cá mập hổ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV027",
+    "name": "Cá mập đầu búa",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV028",
+    "name": "Cá kiếm",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV029",
+    "name": "Cá cờ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV030",
+    "name": "Cá barracuda",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV031",
+    "name": "Bạch tuộc vòng xanh",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV032",
+    "name": "Tôm bọ ngựa",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV033",
+    "name": "Sứa hộp",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV034",
+    "name": "Cá mặt quỷ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV035",
+    "name": "Lươn moray",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV036",
+    "name": "Megalodon",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV037",
+    "name": "Mosasaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV038",
+    "name": "Livyatan",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV039",
+    "name": "Dunkleosteus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV040",
+    "name": "Liopleurodon",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV041",
+    "name": "Kronosaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV042",
+    "name": "Elasmosaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV043",
+    "name": "Shonisaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV044",
+    "name": "Temnodontosaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV045",
+    "name": "Basilosaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV046",
+    "name": "Pliosaurus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV047",
+    "name": "Helicoprion",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV048",
+    "name": "Xiphactinus",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV049",
+    "name": "Archelon",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV050",
+    "name": "Thalassotitan",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV051",
+    "name": "Kraken",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV052",
+    "name": "Leviathan",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV053",
+    "name": "Scylla",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV054",
+    "name": "Charybdis",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV055",
+    "name": "Jormungandr",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV056",
+    "name": "Ningen",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV057",
+    "name": "Umibozu",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV058",
+    "name": "Akkorokamui",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV059",
+    "name": "Bakunawa",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV060",
+    "name": "Lusca",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV061",
+    "name": "Aspidochelone",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV062",
+    "name": "Hafgufa",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV063",
+    "name": "Makara",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV064",
+    "name": "Thuồng luồng",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV065",
+    "name": "Người cá",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV066",
+    "name": "Đàn cá nhỏ (cá mồi)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV067",
+    "name": "Sinh vật phù du và tuyết biển",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV068",
+    "name": "Hải cẩu (con mồi cá mập trắng)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV069",
+    "name": "Cá voi con mồi (Megalodon, Livyatan)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV070",
+    "name": "Cá ốc biển sâu Mariana",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV071",
+    "name": "Giáp xác chân đều Mariana (amphipod)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV072",
+    "name": "Tôm và cua quanh miệng phun",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV073",
+    "name": "Rùa biển",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV074",
+    "name": "Cá heo",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV075",
+    "name": "Sứa nhỏ trôi nổi",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV076",
+    "name": "Đàn mực nhỏ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV077",
+    "name": "Cá voi lưng gù (nền)",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV078",
+    "name": "Sao biển, hải sâm đáy biển",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV079",
+    "name": "San hô và hải quỳ",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "SV080",
+    "name": "Chim biển trên mặt nước",
+    "category": "Sinh vật"
+  },
+  {
+    "id": "PT001",
+    "name": "Titanic",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT002",
+    "name": "Endurance",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT003",
+    "name": "USS Johnston",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT004",
+    "name": "Vasa",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT005",
+    "name": "Mary Celeste",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT006",
+    "name": "Antikythera",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT007",
+    "name": "SS Central America",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT008",
+    "name": "MS Estonia",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT009",
+    "name": "HMS Erebus và Terror",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT010",
+    "name": "MV Derbyshire",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT011",
+    "name": "Tàu lặn sâu Trieste (rãnh Mariana 1960)",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT012",
+    "name": "Robot lặn ROV",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT013",
+    "name": "Tàu lặn có người lái hiện đại",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT014",
+    "name": "Tàu nghiên cứu hải dương",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT015",
+    "name": "Thợ lặn bình khí",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT016",
+    "name": "Bộ đồ lặn sâu cứng (ADS)",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT017",
+    "name": "Máy sonar, phao thủy âm",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT018",
+    "name": "Thuyền buồm thế kỷ 17–19",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT019",
+    "name": "Tàu galleon (Port Royal)",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT020",
+    "name": "Thuyền cổ Hy Lạp / La Mã",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT021",
+    "name": "Thuyền đánh cá Nhật xưa (Umibozu)",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT022",
+    "name": "Cơ cấu Antikythera",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT023",
+    "name": "Vò gốm amphora",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT024",
+    "name": "Tượng, cột đá thành phố chìm",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT025",
+    "name": "Mỏ neo, la bàn, chuông tàu",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "PT026",
+    "name": "Tàu chiến hiện đại (nền, USS Johnston)",
+    "category": "Tàu / đồ vật"
+  },
+  {
+    "id": "BC001",
+    "name": "reef_shallows – rạn san hô cạn",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC002",
+    "name": "kelp_forest – rừng tảo bẹ",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC003",
+    "name": "open_ocean – biển khơi",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC004",
+    "name": "twilight_zone – tầng chạng vạng",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC005",
+    "name": "abyss_plain – đồng bằng vực thẳm",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC006",
+    "name": "hydrothermal_vents – miệng phun thủy nhiệt",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC007",
+    "name": "shipwreck_site – xác tàu đắm",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC008",
+    "name": "Thành phố chìm Thonis-Heracleion",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC009",
+    "name": "Thành phố chìm Pavlopetri",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC010",
+    "name": "Thành phố chìm Baiae",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC011",
+    "name": "Thành phố chìm Port Royal",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC012",
+    "name": "Thành phố chìm Dwarka",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC013",
+    "name": "Thành phố chìm Atlit Yam",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC014",
+    "name": "Thành phố chìm Kekova",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC015",
+    "name": "Thành phố chìm Yonaguni",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC016",
+    "name": "Thành phố chìm Doggerland",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC017",
+    "name": "Thành phố chìm Atlantis",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC018",
+    "name": "Rãnh Mariana – đáy Challenger Deep",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC019",
+    "name": "Biển băng Nam Cực / Bắc Cực (Endurance, Erebus)",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC020",
+    "name": "Mặt biển bão, sóng độc",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC021",
+    "name": "Tam giác Bermuda – biển bão",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC022",
+    "name": "Biển tảo Sargasso",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC023",
+    "name": "Hố xanh",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC024",
+    "name": "Hồ nước mặn đáy biển",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC025",
+    "name": "Núi ngầm",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC026",
+    "name": "Biển phát sáng ban đêm",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC027",
+    "name": "Tuyết biển tầng sâu",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC028",
+    "name": "Thác nước dưới biển (eo Đan Mạch)",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC029",
+    "name": "Biển kỷ Phấn Trắng / kỷ Jura (loài tiền sử)",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC030",
+    "name": "Biển Neogen (Megalodon, Livyatan)",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "BC031",
+    "name": "Mặt biển thuyền buồm xưa (truyền thuyết)",
+    "category": "Bối cảnh"
+  },
+  {
+    "id": "NG001",
+    "name": "Thợ lặn",
+    "category": "Người"
+  },
+  {
+    "id": "NG002",
+    "name": "Nhà khoa học hải dương",
+    "category": "Người"
+  },
+  {
+    "id": "NG003",
+    "name": "Thủy thủ thời thuyền buồm",
+    "category": "Người"
+  },
+  {
+    "id": "NG004",
+    "name": "Thuyền trưởng xưa",
+    "category": "Người"
+  },
+  {
+    "id": "NG005",
+    "name": "Ngư dân Nhật thời xưa",
+    "category": "Người"
+  },
+  {
+    "id": "NG006",
+    "name": "Phi hành đoàn tàu lặn",
+    "category": "Người"
+  },
+  {
+    "id": "NG007",
+    "name": "Nhà khảo cổ dưới nước",
+    "category": "Người"
+  },
+  {
+    "id": "NG008",
+    "name": "Thủy thủ tàu chiến thế kỷ 20",
+    "category": "Người"
+  },
+  {
+    "id": "NG009",
+    "name": "Người dân thành cổ (thành phố chìm)",
+    "category": "Người"
+  },
+  {
+    "id": "NG010",
+    "name": "Người cá (truyền thuyết)",
+    "category": "Người"
+  },
+  {
+    "id": "DH001",
+    "name": "Bản đồ vị trí (địa danh, vùng biển)",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH002",
+    "name": "Thước đo độ sâu bên cạnh khung hình",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH003",
+    "name": "So sánh kích thước với người / xe buýt / tàu",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH004",
+    "name": "Dòng thời gian địa chất",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH005",
+    "name": "Sơ đồ giải phẫu (vd cơ quan phát sáng cá cần câu)",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH006",
+    "name": "Nhãn trên màn: CGI tái dựng / Truyền thuyết / Giả thuyết / Dữ kiện (cổng Q03)",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH007",
+    "name": "Thẻ nguồn ở cuối phim",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "DH008",
+    "name": "Tiêu đề chương và chữ Shorts trong vùng an toàn 9:16",
+    "category": "Đồ họa"
+  },
+  {
+    "id": "AT001",
+    "name": "Giọng dẫn Thiện Minh (VieNeu-TTS v3 Turbo)",
+    "category": "Âm thanh / hiệu ứng"
+  },
+  {
+    "id": "AT002",
+    "name": "Nhạc nền phim tài liệu: hồi hộp, khám phá, hùng tráng",
+    "category": "Âm thanh / hiệu ứng"
+  },
+  {
+    "id": "AT003",
+    "name": "Tiếng động dưới nước: ầm trầm, bọt khí, sonar, kim loại kêu, miệng phun",
+    "category": "Âm thanh / hiệu ứng"
+  },
+  {
+    "id": "AT004",
+    "name": "Tiếng cá voi (tổng hợp, ghi rõ không phải bản ghi thật)",
+    "category": "Âm thanh / hiệu ứng"
+  },
+  {
+    "id": "AT005",
+    "name": "Bản ghi thật Bloop, cá voi 52 Hz: chỉ dùng nếu xác minh được giấy phép (vd tài liệu công khai của NOAA)",
+    "category": "Âm thanh / hiệu ứng"
+  },
+  {
+    "id": "AT006",
+    "name": "Hiệu ứng hình: sinh vật phát sáng, tuyết biển, tia nắng và vân sáng dưới nước, sóng bão, băng, khói miệng phun",
+    "category": "Âm thanh / hiệu ứng"
+  }
+]

@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as THREE from 'three';
+import { LOOKS } from '../engine/looks.js';
+import { OCEAN_SETS } from '../engine/ocean-sets.js';
+import { makeCharacter, pose } from '../engine/rig.js';
+import { buildPreviewAsset, graphicMarkup } from '../engine/asset-builders.js';
+const dir=new URL('../../assets/',import.meta.url);
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,dir),'utf8'));
+const cat=read('catalog.json');
+const sizes={SV:80,PT:26,BC:31,NG:10,DH:8,AT:6};
+const expected=Object.entries(sizes).flatMap(([p,c])=>Array.from({length:c},(_,i)=>p+String(i+1).padStart(3,'0'))).sort();
+assert.deepEqual(cat.map(x=>x.id).sort(),expected);
+const snap=g=>{g.updateMatrixWorld(true);const o=[];g.traverse(n=>o.push(...n.matrixWorld.elements));return o;};
+const tris=g=>{let n=0;g.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3;});return n;};
+const ids=process.argv.slice(2);
+for(const id of ids){
+ const d=read(id+'.json');assert.equal(d.id,id);assert(cat.some(e=>e.id===id));
+ if(d.type==='graphic'||d.type==='audio'){
+   const wide=graphicMarkup(d,'wide'),vert=graphicMarkup(d,'vertical');
+   assert(wide.includes('viewBox="0 0 768 432"'));assert(vert.includes('viewBox="0 0 450 800"'));
+   assert(d.labels.every(x=>wide.includes(x)&&vert.includes(x)));
+   assert(!/NaN|Infinity/.test(wide+vert));console.log(id,'PASS SVG canvas and labels; not visual');continue;
+ }
+ let g,tick;
+ if(d.type==='set'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
+ else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
+ else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ for(const action of ['cruise','attack_surge','idle_swim']){
+   tick(.5,action);
+   const before=snap(g); assert(before.every(Number.isFinite));
+   tick(2.73,action);const moved=snap(g);assert(moved.every(Number.isFinite));
+   if(d.type!=='set')assert.notDeepEqual(moved,before);
+   tick(.5,action);assert.deepEqual(snap(g),before);
+ }
+ const box=new THREE.Box3().setFromObject(g);assert(!box.isEmpty());assert([...box.min.toArray(),...box.max.toArray()].every(Number.isFinite));
+ const count=tris(g);assert(count>0&&count<175000,`${id}: ${count} over FAST budget`);
+ console.log(id,'PASS deterministic finite transforms; triangles='+count+'; not visual');
+}
+console.log('Registry verified: 161 unique expected IDs; tested assets:',ids.length);

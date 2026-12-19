@@ -9,7 +9,12 @@ dir="ocean/$id/build"
 mkdir -p "$dir/qa-$profile"
 chunk="$dir/chunk-$profile"
 node tools/render_v2.mjs "$film" --profile "$profile" --fps 24 --w 1280 --h 720 --stills 1,5 --dir "$dir/stills-$profile"
-/usr/bin/time -v -o "$dir/qa-$profile/time.txt" node tools/render_v2.mjs "$film" --profile "$profile" --fps 24 --w 1280 --h 720 --dir "$chunk"
+render=(node tools/render_v2.mjs "$film" --profile "$profile" --fps 24 --w 1280 --h 720 --dir "$chunk")
+if [ -x /usr/bin/time ]; then
+  /usr/bin/time -v -o "$dir/qa-$profile/time.txt" "${render[@]}"
+else
+  python3 ocean/time_run.py --out "$dir/qa-$profile/time.txt" -- "${render[@]}"
+fi
 node tools/assemble_v2.mjs "$film" "$chunk"
 python3 tools/audio.py mix "$film"
 cp "$chunk/chunk.json" "$dir/qa-$profile/chunk.json"
