@@ -106,3 +106,8 @@
 - Sửa cột nước chạng vạng: chế độ nguồn tùy chọn bỏ đáy/đá, ánh sáng tán xạ phụ thuộc hướng nhìn, hai lớp tuyết biển hạt mềm. Cảnh cũ dùng preset mặc định không đổi. Đã mở ảnh FAST trước/sau và cả ba góc cuối; 0.543 s, 1280×870.
 - `node engine/cine3d/tools/test-assets.mjs BC004 BC003 BC005`; `node engine/cine3d/ocean/test-ocean.mjs`; `node engine/cine3d/tools/asset_preview.mjs --out <thư mục> BC004`: exit 0 (24 cấu hình môi trường, gồm 3 chế độ cột nước).
 - BC004 cải thiện nhưng **chưa đạt** (ánh sáng 8/9, thiên nhiên 7/8, chưa chấm chuyển động). Tổng **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lượt tiếp theo ưu tiên SV001; không dựng phim, không đăng YouTube.
+
+### 20/12 — QA theo giờ, lô SV001 (BD-L001)
+- Dựng lại thân cá cái thành lưới liền, nối vây, sửa răng cong lệch kích cỡ, thu ngắn cuống. Nền ảnh xem trước bỏ chân trời giả; đã mở ảnh trước/sau đủ sáu góc/tư thế. FAST/CPU 1.193 s, 20.860 tam giác.
+- `node engine/cine3d/tools/test-assets.mjs SV001 SV020 SV019`; `node engine/cine3d/ocean/test-ocean.mjs`; `node engine/cine3d/tools/asset_preview.mjs SV001 --out <thư mục>`: exit 0. Kiểm tra dáng động xác định, không chấm từ ảnh.
+- SV001 **chưa đạt**: hình thể 7, tỉ lệ 7, ánh sáng 8; chuyển động chờ. Tổng 8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe. Kế tiếp ưu tiên SV020/SV019 của BD-L001.

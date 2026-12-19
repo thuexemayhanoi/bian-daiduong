@@ -108,39 +108,78 @@ function buildAnglerfish(def){
     const mesh=add(root,new THREE.SphereGeometry(1,32,22),m,p);mesh.scale.set(...s);return mesh;
   }
   const ellTail=new THREE.Group();ellTail.position.set(0,-.02,-.58);body.add(ellTail);
-  ell(body,[0,.035,-.13],[.41,.45,.61],skin);
-  ell(body,[0,.14,.25],[.43,.49,.45],skin);
-  ell(body,[0,.19,.53],[.39,.34,.33],skin);
+  // Contiguous skin loft; narrower caudal peduncle, elevated crown and low flattened snout.
+  const profiles=[
+    [-.76,.065,.077,.02],[-.62,.11,.15,.04],[-.43,.20,.24,.065],
+    [-.18,.31,.35,.11],[.07,.39,.43,.14],[.31,.43,.46,.157],
+    [.51,.42,.415,.158],[.66,.38,.32,.153],[.76,.31,.22,.136],[.846,.11,.09,.12],[.86,.003,.003,.12],
+  ];
+  const curveZ=new THREE.CatmullRomCurve3(profiles.map(([z,rx,ry])=>new THREE.Vector3(z,rx,ry)));
+  const curveY=new THREE.CatmullRomCurve3(profiles.map(([z,,,y])=>new THREE.Vector3(z,y,0)));
+  const pos=[],ix=[],tones=[],ring=36,steps=58;
+  const baseColor=new THREE.Color('#1a2027'), flankColor=new THREE.Color('#2c2b31');
+  for(let j=0;j<=steps;j++){
+    const u=j/steps,{x:z,y:rx,z:ry}=curveZ.getPoint(u),cy=curveY.getPoint(u).y;
+    for(let k=0;k<ring;k++){
+      const t=k/ring*2*Math.PI,st=Math.sin(t),ct=Math.cos(t);
+      const fine=1+.016*Math.sin(7*t+z*32)*Math.sin(19*z-5*t)+.009*Math.sin(12*t+57*z);
+      pos.push(Math.max(.002,rx)*ct*fine,cy+Math.max(.002,ry)*st*fine,z);
+      const c=baseColor.clone().lerp(flankColor,Math.min(.87,.17+.36*(1-Math.abs(st))+.12*Math.sin(9*z+3*t)*Math.cos(t*5-18*z)));
+      tones.push(c.r,c.g,c.b);
+      if(j<steps){const n=j*ring+k,m=j*ring+(k+1)%ring;ix.push(n,m,n+ring,m,m+ring,n+ring);}
+    }
+  }
+  const surface=new THREE.BufferGeometry();surface.setIndex(ix);
+  surface.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  surface.setAttribute('color',new THREE.Float32BufferAttribute(tones,3));surface.computeVertexNormals();
+  add(body,surface,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.64,metalness:0}),[0,0,0]);
   ell(body,[0,-.08,.67],[.402,.33,.133],mouth);
   const jaw=new THREE.Group();jaw.position.set(0,-.22,.43);body.add(jaw);
-  ell(jaw,[0,-.085,.195],[.43,.22,.335],edge);
-  ell(jaw,[0,-.133,.105],[.43,.17,.32],skin);
+  ell(jaw,[0,-.052,.17],[.367,.141,.335],edge);
+  ell(jaw,[0,-.106,.108],[.36,.124,.29],skin);
   const el=(points,thick,root,mat)=>{
     const s=new THREE.Shape();s.moveTo(...points[0]);for(const p of points.slice(1))s.lineTo(...p);s.closePath();return add(root,new THREE.ExtrudeGeometry(s,{bevelEnabled:false,depth:thick}),mat,[0,0,0]);
   };
-  let jfin=el([[0,.10],[-.21,.035],[-.41,.232],[-.48,.02],[-.46,-.26],[-.25,-.11],[0,-.09]],.019,ellTail,edge);jfin.rotation.y=Math.PI/2;
+  let jfin=el([[0,.10],[-.21,.035],[-.41,.232],[-.48,.02],[-.46,-.26],[-.25,-.11],[0,-.09]],.019,ellTail,edge);jfin.rotation.y=-Math.PI/2;
+  const dorsal=el([[0,0],[-.055,.145],[-.149,.187],[-.273,.072],[-.31,0]],.014,body,edge);
+  dorsal.rotation.y=-Math.PI/2;dorsal.position.set(-.007,.269,-.32);
+  const anal=el([[0,0],[-.11,-.11],[-.26,-.037],[-.31,.013]],.012,body,edge);
+  anal.rotation.y=-Math.PI/2;anal.position.set(-.006,-.17,-.27);
   ell(ellTail,[0,.025,-.14],[.117,.119,.235],skin);
   for(const side of [-1,1]){
     ell(body,[side*.338,.23,.62],[.093,.085,.10],edge);
     ell(body,[side*.392,.24,.633],[.046,.047,.053],eye);
     ell(body,[side*.417,.245,.654],[.031,.033,.029],socket);
-    const peg=new THREE.Group();peg.position.set(side*.37,-.01,-.24);body.add(peg);
+    const peg=new THREE.Group();peg.position.set(side*.238,-.004,-.24);body.add(peg);
     const fin=el([[0,0],[side*.24,.02],[side*.229,-.30],[side*.06,-.124]],.014,peg,edge);
     fin.rotation.y=side*.4;fin.rotation.x=.29;
   }
-  function fang(root,p,dir,length){
-    const con=add(root,new THREE.ConeGeometry(.015,length,9),tooth,p);
-    con.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),new THREE.Vector3(...dir).normalize());
+  function fang(root,p,dir,length,radius,roll){
+    // A taper curved into the mouth, not a uniform row of straight cones.
+    const profile=[[0,1],[.27,.85],[.59,.57],[.84,.31],[1,.018]],v=[],idx=[],n=8;
+    for(let j=0;j<profile.length;j++){
+      const [u,r]=profile[j];
+      for(let i=0;i<n;i++){
+        const q=2*Math.PI*i/n;
+        v.push(Math.cos(q)*r*radius+Math.pow(u,1.7)*length*.25,u*length,Math.sin(q)*r*radius);
+        if(j<profile.length-1){const k=j*n+i,l=j*n+(i+1)%n;idx.push(k,k+n,l,l,k+n,l+n);}
+      }
+    }
+    const geo=new THREE.BufferGeometry();geo.setIndex(idx);geo.setAttribute('position',new THREE.Float32BufferAttribute(v,3));geo.computeVertexNormals();
+    const f=add(root,geo,tooth,p);
+    f.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),new THREE.Vector3(...dir).normalize());f.rotateY(roll);
   }
+  const upper=[.136,.079,.166,.103,.059,.151,.096,.173,.067,.137,.09];
+  const lower=[.092,.138,.067,.12,.15,.064,.118,.091,.157,.078,.116];
   for(let j=0;j<11;j++){
-    const q=(j-5)/5, x=q*.337, h=.09+.07*(1-Math.abs(q))*(j%3===0?1.24:.65), k=.823-.105*q*q;
-    fang(body,[x,.004,k],[-q*.20,-1,.16],h*1.18);
-    fang(jaw,[x*.90,.066,.331-.071*q*q],[-q*.22,1,-.20],h*.89);
+    const q=(j-5)/5,x=q*.329+.006*Math.sin(j*1.83),k=.844-.111*q*q;
+    fang(body,[x,-.011+.021*q*q,k],[-q*.21,-1,.12],upper[j],.011+(j%3)*.003,1.2+q*.84);
+    fang(jaw,[x*.91,.066,.337-.075*q*q],[-q*.27,1,-.22],lower[j],.010+(j%3)*.002,-1.9+q*.61);
   }
   const lure=new THREE.Group();lure.position.set(0,.459,.284);body.add(lure);
-  const pts=[new THREE.Vector3(0,0,0),new THREE.Vector3(.004,.225,.034),new THREE.Vector3(.011,.32,.25),new THREE.Vector3(.045,.24,.465),new THREE.Vector3(.048,.134,.529)];
+  const pts=[new THREE.Vector3(0,0,.17),new THREE.Vector3(.001,.19,.22),new THREE.Vector3(.014,.25,.30),new THREE.Vector3(.034,.218,.414),new THREE.Vector3(.048,.141,.461)];
   add(lure,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),26,.026,8,false),edge,[0,0,0]);
-  ell(lure,[.048,.121,.529],[.058,.067,.056],light);
+  ell(lure,[.048,.136,.463],[.053,.040,.064],light);
   g.userData={id:def.id,parts:['body','jaw','tail','lure','fins','eyes','teeth']};
   return {group:g,update:(t,action='idle_swim')=>{
     z=Number(t)||0;const p=z*4,bite=action==='attack_surge';

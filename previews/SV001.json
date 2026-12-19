@@ -3,26 +3,26 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.551,
+  "elapsed_sec": 1.193,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    19676,
-    19676,
-    19676,
-    19676,
-    19676,
-    19676
+    20860,
+    20860,
+    20860,
+    20860,
+    20860,
+    20860
   ],
   "visual_review": "Chưa đạt",
   "scores": {
-    "Hình thể": 6,
+    "Hình thể": 7,
     "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
+    "Màu/chất liệu": 8,
     "Chuyển động": null,
-    "Ánh sáng": 7
+    "Ánh sáng": 8
   },
-  "notes": "Hai vòng. Răng và mồi sáng nhận ra; đầu/thân còn khối cầu, răng đều, góc hông mờ, chuyển động chỉ kiểm chứng bằng pose và test.",
+  "notes": "Đầu và thân liền khối, đuôi/vây nối rõ, răng cong dài ngắn khác nhau, cuống ngắn. Miệng và hàm còn đơn giản, chưa đủ đối chiếu tỉ lệ; ảnh không xác nhận chuyển động.",
   "continuous_motion": "PENDING"
 }

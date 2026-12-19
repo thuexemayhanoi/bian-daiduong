@@ -46,6 +46,7 @@ try{
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
   const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);if(a.builder==='seadevil-male')key.intensity=3.15;key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
   const rim=new THREE.DirectionalLight('#62c4fa',1.65);rim.position.set(3,4,-4);scene.add(rim);
+  if(a.id==='SV001'){key.color.set('#c4e4e6');key.intensity=2.8;rim.color.set('#91c7e8');rim.intensity=2.4;const soft=new THREE.DirectionalLight('#9bbdc9',1.1);soft.position.set(-5,.8,1);scene.add(soft);}
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(160,160),new THREE.MeshStandardMaterial({color:'#385a5b',roughness:.78}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;ground.receiveShadow=true;
   let model, tick, size, draftCameras, previewGroups;
   if(envType&&(a.builder==='set-draft'||a.builder==='effect-sampler'||a.builder==='temperate-rock-reef')){
@@ -65,7 +66,7 @@ try{
     scene.background=new THREE.Color(env.fog?.color??a.background??'#143650');
     if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
   } else {
-    scene.add(ground);
+    if(a.id==='SV001')scene.background=new THREE.Color('#204457');else scene.add(ground);
     if(a.builder==='engine-kind'){model=makeCharacter(LOOKS.photoreal,{...a.spec});tick=(t,act)=>pose(model,{T:t,u:.63,action:act});}
     else{const o=buildPreviewAsset(a);model=o.group;tick=o.update;}
     const box=new THREE.Box3().setFromObject(model);
@@ -79,7 +80,7 @@ try{
   scene.add(model);
   const camera=new THREE.PerspectiveCamera(35,4/3,.001,430);
   for(const [name,ang,t0,d0,tSet] of presets){
-   const canvas=add(name+(a.length_m?' · chiều đo '+a.length_m+' m':''),400,a.type==='human'?390:presets.length<=3?486:313);
+   const canvas=add(name+(a.length_m?' · chiều đo '+a.length_m+' m':''),400,a.type==='human'?390:presets.length<=3?486:a.id==='SV001'?286:313);
    const ctx=canvas.getContext('2d');renderer.setSize(canvas.width,canvas.height,false);camera.aspect=canvas.width/canvas.height;
    if(envType&&draftCameras?.[stat.views-1]){const c=draftCameras[stat.views-1];if(previewGroups)previewGroups.forEach((g,i)=>{g.visible=i===stat.views-1});tick(tSet);camera.position.set(...c.position);camera.lookAt(...c.target);}
    else if(envType){tick(tSet);camera.position.set(Math.sin(ang)*d0,t0,Math.cos(ang)*d0);camera.lookAt(0,a.preset==='twilight_zone'?(name==='Nhìn lên'?21:11):2,0);}
@@ -104,7 +105,7 @@ try{
    }
    camera.updateProjectionMatrix();renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
    if(a.length_m){
-     const m=Math.max(1.8,a.length_m), px=83/m,x=canvas.width-100, floor=canvas.height-20;
+     const m=Math.max(1.8,a.length_m), px=83/m,x=a.id==='SV001'&&(name==='Chéo trái'||name.includes('tấn công')||name==='Chính diện')?9:canvas.width-100, floor=canvas.height-20;
      ctx.fillStyle='#132a32dd';ctx.fillRect(x-7,floor-95,103,100);
      ctx.strokeStyle='#f7deb1';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,floor);ctx.lineTo(x,floor-px);ctx.stroke();
      ctx.fillStyle='#fff0c9';ctx.font='11px sans-serif';ctx.fillText('1 m',x+4,floor-3);
