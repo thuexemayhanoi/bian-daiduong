@@ -18,11 +18,11 @@ function line(parent,m,points,r=.026,n=12){
  return make(parent,new T.TubeGeometry(new T.CatmullRomCurve3(pts),n,r,6,false),m);
 }
 function tooth(p,x,y,z,len,down=true){const a=make(p,cone,ivory,[x,y,z],[len*.20,len,len*.20]);if(down)a.rotation.x=Math.PI;return a;}
-function spindle(parent,m,pts,sides=24){
+function spindle(parent,m,pts,sides=24,sharpCountershade=false){
  const v=[],idx=[],normal=[];
  for(const [z,w,h,y=0] of pts)for(let j=0;j<sides;j++){
   const t=2*Math.PI*j/sides; v.push(w*Math.sin(t),y+h*Math.cos(t),z);
-  const c=new T.Color().lerpColors(new T.Color('#faf2d6'),new T.Color('#33465b'),.5+.5*Math.cos(t));normal.push(c.r,c.g,c.b);
+  const c=new T.Color().lerpColors(new T.Color('#faf2d6'),new T.Color('#33465b'),sharpCountershade?T.MathUtils.smoothstep(Math.cos(t),-.32,.11):.5+.5*Math.cos(t));normal.push(c.r,c.g,c.b);
  }
  for(let k=0;k<pts.length-1;k++)for(let i=0;i<sides;i++){
   const a=k*sides+i,b=k*sides+(i+1)%sides;idx.push(a,b,a+sides,b,b+sides,a+sides);
@@ -45,7 +45,7 @@ function bodyFish(d,g,sk,fin,updates){
  }else if(f==='stone'){
   spindle(root,skin,[[-l,0,0],[-l*.72,w*.37,h*.41],[-l*.32,w*.81,h*.85],[0,w,h],[l*.4,w*.94,h*.82],[l*.72,w*.69,h*.61],[l*.92,w*.53,h*.40],[l,0,0]]);
  }else{
-  spindle(root,skin,[[-l,0,0],[-l*.72,w*.31,h*.29],[-l*.36,w*.82,h*.81],[0,w,h],[l*.35,w*(P.head??.83),h*(P.head??.83)],[l*.78,w*.54,h*.53],[l*nose,w*.28,h*.24],[l,0,0]]);
+  spindle(root,skin,[[-l,0,0],[-l*.72,w*.31,h*.29],[-l*.36,w*.82,h*.81],[0,w,h],[l*.35,w*(P.head??.83),h*(P.head??.83)],[l*.78,w*.54,h*.53],[l*nose,w*.28,h*.24],[l,0,0]],f==='white'?36:24,f==='white');
  }
  let tg=tail(root,fin,-l*.91,h*(P.tail??1.65),l*.43);
  if(['orca','sperm'].includes(f))tg.children[0].rotation.z=Math.PI/2;
@@ -82,6 +82,11 @@ function bodyFish(d,g,sk,fin,updates){
  if(f==='goblin'||f==='sword'||f==='sail'){
   const ext=f==='goblin'?l*.45:f==='sword'?l*.76:l*.49;
   spindle(root,skin,[[l*.60,w*.28,h*.22,h*.03],[l*.93,w*.18,h*.15,h*.05],[l+ext,w*.001,h*.001,h*.12]]);
+ }
+ if(f==='white'){
+  const small=panel(root,fin,[[-l*.58,h*.26],[-l*.68,h*.56],[-l*.82,h*.32],[-l*.86,h*.18]]);
+  small.rotation.y=Math.PI/2;
+  for(const side of [-1,1])line(root,ink,[[side*w*.59,-h*.19,l*.69],[side*w*.38,-h*.19,l*.83],[side*w*.18,-h*.16,l*.94]],.005,9);
  }
  if(P.dorsal){
    const dorsal=panel(root,fin,[[l*.45,h*.61],[l*(f==='sail'?.21:-.02),h*P.dorsal],[-l*.24,h*(f==='sail'?P.dorsal*.90:1.17)],[-l*.59,h*.54]]);

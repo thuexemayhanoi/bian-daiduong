@@ -73,3 +73,8 @@
 - Tìm thấy ba thiếu sót có tên trong yêu cầu pilot nhưng chưa có asset riêng: răng Megalodon, rạn đá ven bờ ôn đới, thước Mariana tới 11.000 m. Thêm hai đạo cụ cận cảnh camera-đèn ROV và bộ ống mẫu nước hiện đại. Lập năm mã phụ XP001–XP005, **không tính vào 161 mã gốc**.
 - Cả năm mã phụ có code, tài liệu nguồn và ảnh FAST 1280×870. Các ảnh đã mở để đối chiếu hình khớp đề mục, chưa chấm QA. `test-assets.mjs XP001 XP002 XP003 XP004 XP005`, `test-ocean.mjs` và `check-pilot-assets.mjs` exit 0. Manifest kiểm 34 mã được tham chiếu, không thiếu file định nghĩa; trạng thái chỉ là bản nháp.
 - Chi tiết `docs/PILOT_ASSET_GAPS.md`. Chưa sản xuất phim/đăng YouTube. Tiếp tục năm mã pilot ở nhóm cá mập trắng/Mariana và QC công cụ ở các lô sau.
+
+### Lô QA tiếp theo: SV021, SV068, BC003, PT011, SV070
+- Đã mở ảnh trước và sau cải thiện thân/vây cá mập, thân hải cẩu, phân góc nhìn biển khơi, gờ thân Trieste và cá ốc Mariana. Test 5 mã và test-ocean đều exit 0; đã mở đủ năm JPG cuối. Chấm **5 mã chưa đạt**, không bù điểm thiếu bằng trung bình. Lỗi chính là hình thể/chi tiết còn thô, ánh sáng hoặc chuyển động chưa theo mục tiêu.
+- Đã nhận bảng 13 tiêu chí gốc từ chủ dự án. Chỉ tiêu cần nghe/xem chuỗi cảnh được giữ PENDING; không đổi quy tắc che mặt người thật hoặc bật quyền sản xuất.
+- Tổng kho 161 mã gốc: **3 Đạt / 17 Chưa đạt / 141 Đang làm / 0 chưa dựng**. Năm mã phụ không nằm trong phép đếm. Lô tiếp theo ưu tiên BC018, SV071, XP001, XP002, XP003 (2 mã gốc và 3 bản phụ), tách phép đếm.

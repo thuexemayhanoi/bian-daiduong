@@ -122,15 +122,16 @@ function whale(p,style){
  const j=obj(p,0,-.06,-1.40);htail(j,skin,hum?.75:.58,.43);
  return(t,q)=>{swim(j,p,t,q,'horizontal');for(const [o,s] of pecs)o.rotation.z=s*.17*bent(t*3.2+(s>0?.25:0));if(haf)p.rotation.x=.075*bent(t*1.7);};
 }
+const sideBend=s=>s*.29;
 function seal(p){
  const fur=mat('#8d8475'),dark=mat('#353b38'),spots=mat('#595c53');
- egg(p,fur,[0,0,-.21],[.41,.35,.91]);egg(p,fur,[0,.09,.62],[.28,.28,.34]);
+ loft(p,fur,[[-1.10,.015,.025],[-.91,.18,.137],[-.69,.32,.23],[-.35,.43,.34],[.02,.413,.334],[.38,.312,.253],[.63,.251,.206],[.80,.20,.164],[.94,.05,.045]]);
  egg(p,spots,[0,.01,.885],[.165,.133,.18]);egg(p,dark,[0,.057,1.015],[.064,.044,.052]);
  for(const s of [-1,1]){
   eye(p,s*.212,.17,.774,.055);
   for(let i=0;i<4;i++)line(p,mat('#a8997d'),[[s*.075,-.004,.982],[s*.18,-.012-i*.013,1.095],[s*.304,-.026-i*.024,1.174]],.004,7);
   for(let i=0;i<12;i++)egg(p,spots,[s*(.38-.012*(i%4)),.03+.081*Math.sin(i*2.1),-.79+i*.081],[.037,.028,.04]);
-  const f=obj(p,s*.33,-.11,.34);foil(f,fur,s,.41,.48);
+  const f=obj(p,s*.32,-.105,.32);foil(f,fur,s,.32,.44);f.rotation.y=sideBend(s);
  }
  const j=obj(p,0,-.04,-1.02);htail(j,fur,.37,.45);
  return(t,q)=>swim(j,p,t,q,'horizontal');
@@ -151,13 +152,13 @@ function bait(p){
 }
 function snail(p){
  const skin=mat('#eed0c6',{roughness:.4}),fin=mat('#d09896',{transparent:true,opacity:.69,depthWrite:false});
- loft(p,skin,[[-.89,.01,.018],[-.67,.08,.105],[-.31,.16,.14],[.04,.24,.19],[.39,.32,.24],[.69,.285,.17],[.81,.075,.045]]);
+ loft(p,skin,[[-.91,.005,.012],[-.65,.055,.079],[-.34,.11,.114],[-.06,.19,.171],[.20,.264,.202],[.40,.306,.218],[.62,.269,.176],[.78,.17,.112],[.83,.006,.018]],32);
  for(const s of [-1,1])eye(p,s*.247,.079,.61,.034);
  line(p,mat('#875d68'),[[-.212,-.066,.667],[0,-.111,.789],[.212,-.066,.667]],.016);
  const j=obj(p,0,0,-.37);let f=blade(j,fin,[[.28,.04],[.09,.21],[-.42,.195],[-.54,.035],[-.36,-.14],[.21,-.043]],.013);f.rotation.y=-Math.PI/2;
  const fins=[];
  for(const s of [-1,1]){
-  const k=obj(p,s*.205,-.018,.31);foil(k,fin,s,.39,.55);
+  const k=obj(p,s*.205,-.018,.31);foil(k,fin,s,.27,.45);k.rotation.y=s*-.18;
   for(let i=0;i<6;i++)line(k,fin,[[0,0,0],[s*.17,.009,-i*.036],[s*(.31-i*.031),0,-.073-i*.025]],.006,6);
   fins.push([k,s]);
  }

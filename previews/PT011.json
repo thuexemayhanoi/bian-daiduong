@@ -1,0 +1,24 @@
+{
+  "id": "PT011",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.428,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    2368,
+    2368,
+    2368
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "Thêm gờ và liên kết giữa thân nổi và buồng áp lực. Chưa đối chiếu đầy đủ hình dáng cấu hình năm 1960; thân vẫn là khối trơn."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "SV070",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.886,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    2980,
+    2980,
+    2980,
+    2980,
+    2980,
+    2980
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "Thân chuyển liên tục và vây ngực bớt rộng; đuôi, vây và độ trong mờ chưa thuyết phục, chưa có duyệt bơi liên tục."
+}

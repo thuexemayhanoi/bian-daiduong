@@ -1,0 +1,27 @@
+{
+  "id": "SV021",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.252,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    4912,
+    4912,
+    4912,
+    4912,
+    4912,
+    4912
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "Đã rõ lưng tối/bụng sáng, mang và vây lưng nhỏ; cần làm mượt chuyển thân-vây, sắc độ và duyệt bơi liên tục."
+}

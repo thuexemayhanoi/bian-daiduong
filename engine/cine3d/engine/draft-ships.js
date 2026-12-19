@@ -175,7 +175,12 @@ function systems(g,d){
  const c=baseM,kind=d.profile;
  if(kind==='trieste'){
   ell(g,c.white,0,.1,0,.43,.44,1.73);
-  box(g,c.wood,0,.24,0,.55,.11,2.36);
+  box(g,c.dark,0,.47,-.22,.26,.16,1.19);
+  for(const side of [-1,1]){
+   tube(g,c.dark,[side*.35,-.08,-1.18],[side*.35,-.08,1.15],.025);
+   tube(g,c.iron,[side*.14,-.14,.29],[side*.20,-.35,.29],.048);
+   curve(g,c.iron,[[side*.15,.49,.54],[side*.15,.61,.35],[side*.15,.61,-.54],[side*.15,.49,-.81]],.011);
+  }
   ell(g,c.dark,0,-.52,.29,.33,.33,.33);
   tor(g,c.gold,0,-.515,.582,.11,.025);ell(g,c.glass,0,-.515,.609,.088,.088,.038);
   tube(g,c.iron,[0,.38,-.85],[0,.95,-.85],.052,.032);

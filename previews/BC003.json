@@ -1,0 +1,23 @@
+{
+  "id": "BC003",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.644,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    3260,
+    3260,
+    3260
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Thiên nhiên": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng": 6,
+    "Góc máy": 7
+  },
+  "notes": "Đã bỏ nhãn sát đáy ở biển khơi và tách ba góc; tia sáng còn dạng cột quá rõ, thiếu gradient theo chiều sâu và hiệu ứng mặt nước."
+}
