@@ -24,3 +24,8 @@
 - Sửa `assemble_v2.mjs` dùng đường dẫn tuyệt đối cho từng MP4 phần. Thêm `bash engine/cine3d/ocean/test_assemble.sh` vào job unit, thử với hai MP4 nhỏ và đường dẫn chứa khoảng trắng. Mở điều kiện CI khi sửa file trong `engine/cine3d/tools/`.
 - Kiểm chứng cục bộ: mã cũ tái hiện exit 1; mã mới ghép stream-copy đúng 48/48 khung. Hồi quy pipeline FAST cục bộ: reef ghép 240 khung, −13,9 LUFS/−1,9 dBTP; demo-001 ghép 720/720 khung, −14,0 LUFS/−1,9 dBTP, ba bước QA exit 0 (QA hình thủ công khác với kết quả CI). Render demo-001 679,844 s; RSS đỉnh tiến trình con 382.328 KiB. Không commit MP4 hoặc artifact.
 - Đợi lượt CI mới cho bản sửa, giữ nguyên 9 cấu hình render và cổng QA. Tạm dừng kho tài sản đến khi cả 9 job render và unit đều xanh.
+
+### Hồi quy CI: cài FFmpeg cho job unit
+- [Run 50509666640](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509666640) dừng ở job unit: log `test_assemble.sh: line 11: ffmpeg: command not found`, exit 127; nhóm render bị bỏ qua, chưa phải lỗi render mới.
+- Commit `78249c0` kiểm tra cả `ffmpeg` lẫn `ffprobe` trước test unit. Nếu thiếu một trong hai, chạy `sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg`; in phiên bản hai chương trình vào log. Giữ nguyên 9 cấu hình render và các cổng QA.
+- [Run 50509945052](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052) đã được GitHub tạo; đang chờ xác minh kết quả unit và 9 job render.
