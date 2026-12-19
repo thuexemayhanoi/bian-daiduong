@@ -1,0 +1,19 @@
+{
+  "version": "2026-12-20",
+  "hypothesis": "Thresholds supplied by owner; not achieved scores",
+  "targets": [
+    {"id":"sets_architecture","vi":"Kiến trúc phim trường","min":8,"evidence":["set_still","source_comparison"]},
+    {"id":"nature","vi":"Cây cối, thiên nhiên","min":8,"evidence":["set_still","source_comparison"]},
+    {"id":"props","vi":"Nội thất, đạo cụ","min":8,"evidence":["prop_still","scale_comparison"]},
+    {"id":"face","vi":"Khuôn mặt nhân vật","min":8,"evidence":["authorized_fictional_face_still"],"waive":"role is anonymized filmed real person, purposely faceless or no on-camera face"},
+    {"id":"body_costume","vi":"Hình thể, trang phục","min":8,"evidence":["turnaround","scale_comparison"]},
+    {"id":"acting","vi":"Biểu cảm, diễn xuất","min":8,"evidence":["shot_motion_review"],"waive":"no acting performance"},
+    {"id":"motion","vi":"Chuyển động cơ thể","min":7,"evidence":["shot_motion_review"]},
+    {"id":"vietnamese_lipsync","vi":"Khẩu hình tiếng Việt","min":7,"evidence":["audible_dialogue_video_review"],"waive":"voice-over only or speaker not visible"},
+    {"id":"light_shadows","vi":"Ánh sáng, bóng đổ","min":9,"evidence":["shot_still","light_consistency_review"]},
+    {"id":"horror_fx","vi":"Hiệu ứng kinh dị","min":9,"evidence":["shot_motion_review"],"waive":"no horror effect intentionally present"},
+    {"id":"cinematography","vi":"Góc máy điện ảnh","min":8,"evidence":["sequence_cut_review"]},
+    {"id":"audio_voice","vi":"Âm thanh, lồng tiếng","min":9,"evidence":["listening_review","loudness_report"]},
+    {"id":"continuity","vi":"Tính liên tục giữa các cảnh","min":9,"evidence":["sequence_cut_review"]}
+  ]
+}
