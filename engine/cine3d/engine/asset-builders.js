@@ -1,6 +1,8 @@
 import * as THREE from 'three';
+import { makeExtraMarine } from './asset-marine-library.js';
 const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 export function buildPreviewAsset(def){
+  if(['lanternfish','seadevil-male','megalodon','marine-floc'].includes(def.builder))return makeExtraMarine(def);
   if(def.builder==='anglerfish-sv001')return buildAnglerfish(def);
   if(!Array.isArray(def.parts)||!def.parts.length)throw Error('No procedural builder set for '+def.id);
   const group=new THREE.Group(), poses=[];
@@ -18,6 +20,13 @@ export function graphicMarkup(a,mode){
   const portrait=mode==='vertical',w=portrait?450:768,h=portrait?800:432;
   const x=portrait?32:48, y=portrait?110:70, tx=x+(portrait?20:32);
   const head=E(a.title??a.id);
+  if(a.builder==='truth-labels'){
+    const icons=['01','02','03','04'], colors=['#7ee3ed','#f6c888','#eac1ed','#d7f0a4'];
+    const descr=['Hình dựng minh họa','Theo truyện kể gốc','Còn cần kiểm chứng','Có căn cứ từ nguồn'];
+    const grid=a.labels.map((v,i)=>{const bx=portrait?35:38+(i%2)*351,by=portrait?167+i*132:117+Math.floor(i/2)*120;
+     return `<g transform="translate(${bx} ${by})"><rect width="${portrait?380:338}" height="99" rx="12" fill="#1c3946" stroke="${colors[i]}" stroke-width="2"/><rect x="14" y="15" width="49" height="69" rx="8" fill="${colors[i]}"/><text x="39" y="58" fill="#0e2733" text-anchor="middle" font-size="22" font-weight="800">${icons[i]}</text><text x="81" y="41" font-size="25" font-weight="700">${E(v)}</text><text x="81" y="72" font-size="18">${E(descr[i])}</text></g>`;}).join('');
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="#102b38" rx="22"/><g font-family="system-ui,sans-serif" fill="#fff2db"><text x="${x}" y="${y}" font-size="32" font-weight="700">${head}</text>${grid}<text x="${x}" y="${h-34}" font-size="${portrait?12:16}">${E(a.footer)}</text></g></svg>`;
+  }
   const esca=a.builder==='esca-diagram', depths=a.depth_m;
   const range=portrait?390:204;
   const ticks=(a.labels??[]).map((l,i)=>{

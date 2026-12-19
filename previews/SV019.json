@@ -1,0 +1,27 @@
+{
+  "id": "SV019",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.192,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8208,
+    8208,
+    8208,
+    8208,
+    8208,
+    8208
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 6,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng."
+}

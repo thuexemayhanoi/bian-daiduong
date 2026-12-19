@@ -1,0 +1,27 @@
+{
+  "id": "SV036",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.707,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    6084,
+    6084,
+    6084,
+    6084,
+    6084,
+    6084
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 6,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 7
+  },
+  "notes": "3 lượt. Dáng và đuôi thon đọc được, nhưng khe mang, chuyển cổ-thân và vây còn thô; không dùng làm tái dựng khoa học."
+}

@@ -4,11 +4,11 @@
 *{box-sizing:border-box}body{margin:0;width:1280px;height:870px;background:#102731;color:#faecd0;font:18px system-ui,sans-serif}
 header{height:94px;padding:20px 30px;border-bottom:1px solid #41646c;background:#0f202a}h1{font-size:29px;margin:0 0 5px}p{font-size:15px;margin:0;color:#c5d5cd}
 #panels{display:grid;gap:14px;margin:14px 23px;grid-template-columns:repeat(3,1fr)}
-article{border:1px solid #54737a;background:#15343f;overflow:hidden}article canvas{display:block;width:100%}
+article{min-width:0;border:1px solid #54737a;background:#15343f;overflow:hidden}article canvas{display:block;width:100%}
 article h2{margin:0;padding:6px 11px;font-size:15px;color:#ffe1a2;background:#183844;border-top:1px solid #54737a}
 footer{color:#c9d6cf;margin:8px 25px;font-size:14px}
 svg{display:block;width:100%}.card{padding:24px;background:#13383f;background-image:radial-gradient(at top,#245d67,#10242f)}
-.graphic{display:grid;place-items:center;min-height:605px}.landscape{width:740px}.portrait{width:388px}.panel-label{margin:.6em 0 0;color:#f1cc83}
+.graphic{display:grid;place-items:center;min-height:605px}.landscape{width:100%;min-width:0}.portrait{width:388px}.panel-label{margin:.6em 0 0;color:#f1cc83}
 </style><body><header><h1 id="title"></h1><p id="meta">BẢN XEM THỬ CPU · Chưa chấm hình thái, ánh sáng hoặc chuyển động</p></header><main id="panels"></main><footer>Hình tổng hợp kỹ thuật; các khung tư thế không thay cho xem chuyển động liên tục.</footer>
 <script type="module">
 import * as THREE from 'three';
@@ -31,7 +31,7 @@ try{
    const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;art.append(canvas,title);panel.append(art);stat.views++;return canvas;
  }
  if(a.type==='graphic'||a.type==='audio'){
-   panel.style.gridTemplateColumns='repeat(2,1fr)';stat.renderer='SVG';
+   panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';stat.renderer='SVG';
    for(const [mode,caption] of a.type==='audio'?[['wide','Dạng sóng / bản xem trước'],['vertical','Chứng từ âm thanh / metadata']]:[['wide','Khung 16:9'],['vertical','Khung 9:16']]){
     const wrap=document.createElement('article');wrap.className='card graphic';const v=document.createElement('div');v.className=mode==='wide'?'landscape':'portrait';
     v.style.maxWidth='100%';v.innerHTML=graphicMarkup(a,mode);let h=document.createElement('h2');h.textContent=caption;wrap.append(v,h);panel.append(wrap);stat.views++;
@@ -39,11 +39,11 @@ try{
  }else{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
-  const presets=a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:a.type==='set'?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],['Thế bơi',1.05,1.15,'cruise'],['Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
-  if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,1fr)';
+  const presets=a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:a.type==='set'?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
+  if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
   const scene=new THREE.Scene();scene.background=new THREE.Color(a.type==='set'?'#153a58':'#263e46');
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
-  const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
+  const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);if(a.builder==='seadevil-male')key.intensity=3.15;key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
   const rim=new THREE.DirectionalLight('#62c4fa',1.65);rim.position.set(3,4,-4);scene.add(rim);
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(160,160),new THREE.MeshStandardMaterial({color:'#385a5b',roughness:.78}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;ground.receiveShadow=true;
   let model, tick, size;
@@ -73,14 +73,14 @@ try{
     model.position.x-=b.getCenter(new THREE.Vector3()).x; model.position.z-=b.getCenter(new THREE.Vector3()).z;
   }
   scene.add(model);
-  const camera=new THREE.PerspectiveCamera(35,4/3,.006,430);
+  const camera=new THREE.PerspectiveCamera(35,4/3,.001,430);
   for(const [name,ang,t0,d0,tSet] of presets){
    const canvas=add(name+(a.length_m?' · chiều đo '+a.length_m+' m':''),400,presets.length<=3?486:313);
    const ctx=canvas.getContext('2d');renderer.setSize(canvas.width,canvas.height,false);camera.aspect=canvas.width/canvas.height;
    if(a.type==='set'){tick(tSet);camera.position.set(Math.sin(ang)*d0,t0,Math.cos(ang)*d0);camera.lookAt(0,a.preset==='twilight_zone'?(name==='Nhìn lên'?21:11):2,0);}
    else{
     tick(t0??0,d0??'idle_swim');
-    const b=new THREE.Box3().setFromObject(model),center=b.getCenter(new THREE.Vector3());const span=Math.max(.05,b.getSize(new THREE.Vector3()).length());
+    const b=new THREE.Box3().setFromObject(model),center=b.getCenter(new THREE.Vector3());const span=Math.max(.011,b.getSize(new THREE.Vector3()).length());
     const dist=span*1.22;
     camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);camera.lookAt(center);
    }

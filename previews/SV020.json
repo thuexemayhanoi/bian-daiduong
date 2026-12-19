@@ -1,0 +1,27 @@
+{
+  "id": "SV020",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.736,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    3256,
+    3256,
+    3256,
+    3256,
+    3256,
+    3256
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 5,
+    "Tỉ lệ": 6,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 6
+  },
+  "notes": "3 lượt. Đã tăng cỡ hiển thị và sửa vây; đầu/hàm vẫn là khối lược, thiếu đối chiếu chi tiết với mẫu cá đực."
+}

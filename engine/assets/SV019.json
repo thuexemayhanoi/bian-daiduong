@@ -1,0 +1,10 @@
+{
+  "id": "SV019",
+  "type": "animal",
+  "builder": "lanternfish",
+  "label": "CGI minh họa họ cá đèn lồng · mẫu 8 cm",
+  "compiled_preview_only": true,
+  "species": "Myctophidae",
+  "length_m": 0.08,
+  "measure_axis": "z"
+}

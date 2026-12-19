@@ -1,0 +1,19 @@
+{
+  "id": "DH006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.417,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ/bố cục": 8,
+    "Màu/chất liệu": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "2 lượt. Đã sửa mất mép bản ngang, xem đủ bốn nhãn ở 16:9 và 9:16. Không áp tiêu chí chuyển động/đổ bóng cho SVG tĩnh."
+}

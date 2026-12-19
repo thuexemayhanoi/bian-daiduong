@@ -24,8 +24,8 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV016 | Sứa Atolla | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV017 | Cua Yeti | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV018 | Ốc chân vảy | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV019 | Cá đèn lồng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV020 | Cá quỷ đen (Melanocetus) | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV019 | Cá đèn lồng | Sinh vật | [JSON](../engine/assets/SV019.json) | [PASS kỹ thuật](../previews/SV019.json) | [JPG](../previews/SV019.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng. 1.192 s. [Nguồn](assets/SV019.md). |
+| SV020 | Cá quỷ đen (Melanocetus) | Sinh vật | [JSON](../engine/assets/SV020.json) | [PASS kỹ thuật](../previews/SV020.json) | [JPG](../previews/SV020.jpg) | Hình thể 5; Tỉ lệ 6; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 6 | Chưa đạt | 3 lượt. Đã tăng cỡ hiển thị và sửa vây; đầu/hàm vẫn là khối lược, thiếu đối chiếu chi tiết với mẫu cá đực. 0.736 s. [Nguồn](assets/SV020.md). |
 | SV021 | Cá mập trắng | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV022 | Cá voi sát thủ | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV023 | Cá nhà táng | Sinh vật | — | — | — | — | Chưa làm | — |
@@ -41,7 +41,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV033 | Sứa hộp | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV034 | Cá mặt quỷ | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV035 | Lươn moray | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV036 | Megalodon | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV036 | Megalodon | Sinh vật | [JSON](../engine/assets/SV036.json) | [PASS kỹ thuật](../previews/SV036.json) | [JPG](../previews/SV036.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Dáng và đuôi thon đọc được, nhưng khe mang, chuyển cổ-thân và vây còn thô; không dùng làm tái dựng khoa học. 0.707 s. [Nguồn](assets/SV036.md). |
 | SV037 | Mosasaurus | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV038 | Livyatan | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV039 | Dunkleosteus | Sinh vật | — | — | — | — | Chưa làm | — |
@@ -72,7 +72,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV064 | Thuồng luồng | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV065 | Người cá | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV066 | Đàn cá nhỏ (cá mồi) | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV067 | Sinh vật phù du và tuyết biển | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV067 | Sinh vật phù du và tuyết biển | Sinh vật | [JSON](../engine/assets/SV067.json) | [PASS kỹ thuật](../previews/SV067.json) | [JPG](../previews/SV067.jpg) | Hình thể 5; Tỉ lệ 6; Màu/chất liệu 5; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Đã bớt dạng tỏa đều, vẫn giống các hạt nối cứng; thiếu thành phần phù du sống và phân bố kích thước tự nhiên. 0.626 s. [Nguồn](assets/SV067.md). |
 | SV068 | Hải cẩu (con mồi cá mập trắng) | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV069 | Cá voi con mồi (Megalodon, Livyatan) | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV070 | Cá ốc biển sâu Mariana | Sinh vật | — | — | — | — | Chưa làm | — |
@@ -158,7 +158,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | DH003 | So sánh kích thước với người / xe buýt / tàu | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH004 | Dòng thời gian địa chất | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH005 | Sơ đồ giải phẫu (vd cơ quan phát sáng cá cần câu) | Đồ họa | [JSON](../engine/assets/DH005.json) | [PASS kỹ thuật](../previews/DH005.json) | [JPG](../previews/DH005.jpg) | Hình thể 6; Tỉ lệ 6; Màu/chất liệu 8; Độ tương phản 8; Dễ đọc 7 | Chưa đạt | Ba vòng. Đã bỏ lỗi cắt thân trên bản ngang; dây chú thích cuống/esca còn giao nhau ở 16:9. Không phải hình đo mẫu vật. 1.267 s. [Nguồn](assets/DH005.md). |
-| DH006 | Nhãn trên màn: CGI tái dựng / Truyền thuyết / Giả thuyết / Dữ kiện (cổng Q03) | Đồ họa | — | — | — | — | Chưa làm | — |
+| DH006 | Nhãn trên màn: CGI tái dựng / Truyền thuyết / Giả thuyết / Dữ kiện (cổng Q03) | Đồ họa | [JSON](../engine/assets/DH006.json) | [PASS kỹ thuật](../previews/DH006.json) | [JPG](../previews/DH006.jpg) | Tỉ lệ/bố cục 8; Màu/chất liệu 8; Tương phản 9; Dễ đọc 8 | Đạt | 2 lượt. Đã sửa mất mép bản ngang, xem đủ bốn nhãn ở 16:9 và 9:16. Không áp tiêu chí chuyển động/đổ bóng cho SVG tĩnh. 0.417 s. [Nguồn](assets/DH006.md). |
 | DH007 | Thẻ nguồn ở cuối phim | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH008 | Tiêu đề chương và chữ Shorts trong vùng an toàn 9:16 | Đồ họa | — | — | — | — | Chưa làm | — |
 | AT001 | Giọng dẫn Thiện Minh (VieNeu-TTS v3 Turbo) | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |

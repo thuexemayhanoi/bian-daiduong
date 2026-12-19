@@ -1,0 +1,10 @@
+{
+  "id": "SV020",
+  "type": "animal",
+  "builder": "seadevil-male",
+  "label": "CGI minh họa cá quỷ đen đực · không có cần câu",
+  "compiled_preview_only": true,
+  "species": "Melanocetus johnsonii",
+  "length_m": 0.025,
+  "measure_axis": "z"
+}

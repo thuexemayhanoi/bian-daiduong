@@ -1,0 +1,15 @@
+{
+  "id": "DH006",
+  "type": "graphic",
+  "builder": "truth-labels",
+  "label": "Đồ họa gốc · nhãn phân loại nguồn",
+  "compiled_preview_only": true,
+  "title": "Nhãn nguồn hình ảnh",
+  "labels": [
+    "CGI tái dựng",
+    "Truyền thuyết",
+    "Giả thuyết",
+    "Dữ kiện"
+  ],
+  "footer": "HIỂN THỊ NHẤT QUÁN • KHÔNG DỰA RIÊNG VÀO MÀU"
+}

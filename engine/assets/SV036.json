@@ -1,0 +1,11 @@
+{
+  "id": "SV036",
+  "type": "animal",
+  "builder": "megalodon",
+  "label": "CGI tái dựng giả thuyết · không phải bản đo hóa thạch",
+  "compiled_preview_only": true,
+  "species": "Otodus megalodon",
+  "length_m": 15,
+  "measure_axis": "z",
+  "evidence": "reconstruction"
+}

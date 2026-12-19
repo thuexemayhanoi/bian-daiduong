@@ -49,3 +49,10 @@
 - Đã làm tối đa ba vòng ở BC004/DH005. Thời gian ảnh cuối theo mã: SV001 1,551 s; BC004 0,921 s; BC005 0,614 s; DH002 0,594 s; DH005 1,267 s. Bản demo FAST đầy đủ và Ocean CI đã PASS tự động; kết quả đó không thay thế duyệt từng asset bên trên.
 - Tổng (Đạt / Chưa đạt / Chưa làm): SV 0/1/79; PT 0/0/26; BC 0/2/29; NG 0/0/10; DH 1/1/6; AT 0/0/6. Toàn kho 1/4/156.
 - Tiếp theo: lô pilot 02 gồm SV020, SV019, SV067, SV036 và DH006 (xác minh tên/giới hạn theo catalog trước khi dựng); vẫn chưa sản xuất hoặc xuất bản phim.
+
+## Kho tài sản — Lô 02: SV019, SV020, SV036, SV067, DH006
+- Sau khi Ocean CI xanh 10/10, tạo bốn mẫu procedural mới: cá đèn lồng, cá quỷ đen đực, Megalodon có nhãn tái dựng giả thuyết, và cụm tuyết biển phóng đại. Thêm bộ bốn nhãn nguồn Q03. Không dùng ảnh/mô hình bên ngoài hay API trả phí.
+- `node engine/cine3d/tools/test-assets.mjs SV019 SV020 SV036 SV067 DH006` và `node engine/cine3d/ocean/test-ocean.mjs`: exit 0. Preview Chromium FAST/CPU 1280×870, đã mở đủ 5 ảnh sau chỉnh. Thời gian và điểm từng mã ở JSON/ASSETS.
+- 1 đạt: DH006 (SVG tĩnh, hai tỷ lệ khung). 4 chưa đạt: hình thể/ánh sáng ở cá, thiếu chi tiết ở Megalodon, cụm tuyết biển còn cứng và chưa dựng phù du sống. Ba vòng tối đa ở bốn mẫu sinh vật; chưa coi là asset sản xuất. Không dựng phim hoặc đăng YouTube.
+- Tổng (Đạt / Chưa đạt / Chưa làm): SV 0/5/75; PT 0/0/26; BC 0/2/29; NG 0/0/10; DH 2/1/5; AT 0/0/6. Toàn kho **2 / 8 / 151**.
+- Lô kế tiếp: nhóm pilot Megalodon/Kraken theo bảng AGENTS (cá voi con mồi, biển Neogen, mẫu răng, thước so sánh và Kraken); kiểm tra mã tương ứng trước khi dựng.

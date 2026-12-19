@@ -1,0 +1,10 @@
+{
+  "id": "SV067",
+  "type": "animal",
+  "builder": "marine-floc",
+  "label": "CGI cụm tuyết biển phóng đại · không phải tên một loài",
+  "compiled_preview_only": true,
+  "species": "marine snow",
+  "length_m": 0.012,
+  "measure_axis": "z"
+}
