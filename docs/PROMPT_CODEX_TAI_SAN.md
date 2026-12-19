@@ -1,4 +1,4 @@
-# Lệnh cho Codex: dựng toàn bộ tài sản từ A đến Z (155 món)
+# Lệnh cho Codex: dựng toàn bộ tài sản từ A đến Z (161 món)
 
 Dán nguyên khối dưới vào Codex mở repo `thuexemayhanoi/bian-daiduong`. Hết phiên thì dán lại: tiến độ nằm trong `docs/ASSETS.md`.
 
