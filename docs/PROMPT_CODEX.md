@@ -4,7 +4,7 @@ Mở Codex với repo `thuexemayhanoi/bian-daiduong`, dán nguyên khối dướ
 
 ```
 Bạn làm việc trong repo thuexemayhanoi/bian-daiduong (kênh YouTube tiếng Việt "Bí Ẩn Đại Dương").
-Đọc README.md, CLAUDE.md và file matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx (đọc kỹ sheet "Lệnh Autopilot"
+Đọc AGENTS.md, README.md và file matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx (đọc kỹ sheet "Lệnh Autopilot"
 và "QA và checkpoint"). Luật trong CLAUDE.md là bắt buộc. Ghi tiến độ sau mỗi bước vào docs/PROGRESS.md
 (đã làm gì, lệnh đã chạy, kết quả, lỗi còn lại) và commit + push sau mỗi bước.
 
