@@ -18,3 +18,9 @@ Không tăng, đổi tên hoặc điền trùng 161 mã gốc. Nhóm XP chỉ l�
 Thang đo ở `engine/pilots/qa-targets.json`: kiến trúc, thiên nhiên, đạo cụ, khuôn mặt hư cấu, hình thể/trang phục, diễn xuất, góc máy ≥8; chuyển động và khẩu hình Việt ≥7; ánh sáng/bóng, hiệu ứng kinh dị nếu có, âm thanh/lồng tiếng và liên tục ≥9.
 
 Điểm về khẩu hình, diễn xuất, liên tục, góc máy và nghe phải dựa trên mẫu động/chuỗi cảnh có âm thanh; **không được chấm dựa vào JPG hoặc PASS CI**. Gương mặt người thật vẫn là bóng/mờ; khẩu hình không áp dụng cho voice-over; hiệu ứng kinh dị không áp dụng nếu pilot không có cảnh như vậy. Dùng `check-pilot-qa.mjs <biên-bản.json>` để liệt kê tiêu chí chờ/bị thiếu bằng chứng. Chạy không đối số phải return 3 và tất cả PENDING, không mở quyền sản xuất tự động.
+
+## Đã duyệt lần đầu ở lô Mariana (20/12/2026)
+- [XP001](../previews/XP001.jpg) Chưa đạt: rìa men–chân răng và răng cưa đã rõ, màu/chất liệu và độ dày chưa khớp mẫu đo.
+- [XP002](../previews/XP002.jpg) Chưa đạt: đã rõ gờ đá, cát và cụm tảo; mảng đá còn lặp, ánh sáng còn phẳng.
+- [XP003](../previews/XP003.jpg) Đạt cho **đồ họa tĩnh** 16:9 và 9:16; thang 0–11.000 m, đánh dấu 10.935 m là trị số tham chiếu của NOAA.
+- XP004 và XP005 vẫn bản nháp. Không trộn năm mã XP vào tổng Asset Bible.

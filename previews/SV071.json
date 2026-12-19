@@ -1,0 +1,27 @@
+{
+  "id": "SV071",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.24,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    16724,
+    16724,
+    16724,
+    16724,
+    16724,
+    16724
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Giáp liền và hẹp ngang, đã có chân/râu phân đốt. Cần đối chiếu gốc chân và đuôi từ mẫu, tăng chi tiết bóng; chưa duyệt chuyển động trên chuỗi cảnh. Chữ preview dùng đúng amphipod, không gọi bộ chân đều."
+}

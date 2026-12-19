@@ -1,0 +1,36 @@
+{
+  "id": "BC018",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.399,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    23272,
+    23272,
+    23272
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "visual_scores": {
+    "terrain_shape": 7,
+    "source_scale": 6,
+    "materials_color": 6,
+    "motion": 5,
+    "lighting_shadows": 7,
+    "architecture": null,
+    "nature": 7
+  },
+  "visual_evidence": "Three FAST/CPU camera stills viewed; motion score constrained to still snapshots; non-survey scale; sand microtexture not yet convincing at this framing.",
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Chuyển động": 5,
+    "Ánh sáng và bóng đổ": 7,
+    "Thiên nhiên": 7
+  },
+  "notes": "Ba vòng có mở ảnh: đã rõ nền trầm tích, dốc và vùng đèn thiết bị; thiếu mặt cắt khảo sát và bóng sát đáy. Kiến trúc không áp dụng."
+}

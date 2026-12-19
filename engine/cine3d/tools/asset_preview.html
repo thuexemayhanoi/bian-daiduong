@@ -22,7 +22,7 @@ try{
  const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(r.status+' '+p);return r.json();};
  const all=[...await get('/engine/assets/catalog.json'),...(id.startsWith('XP')?await get('/engine/assets/supplements.json'):[])], c=all.find(x=>x.id===id), a=await get('/engine/assets/'+id+'.json');
  if(!c||a.id!==id)throw Error('catalog/definition mismatch');
- document.querySelector('#title').textContent=id+' · '+c.name;
+ document.querySelector('#title').textContent=id+' · '+(a.display_name??c.name);
  document.querySelector('#meta').textContent=c.category+' · '+(a.label??'CGI minh họa')+' · FAST/CPU · Chưa chấm';
  const panel=document.querySelector('#panels'); const stat={category:c.category,views:0,renderer:'WebGL',triangles:[]};
  const measure=(o)=>{let n=0;o.traverse(q=>{if(q.isMesh&&q.geometry)n+=(q.geometry.index?.count??q.geometry.attributes.position?.count??0)/3;});return Math.round(n);};
@@ -40,7 +40,7 @@ try{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const envType=a.type==='set'||a.type==='effect';
-  const presets=a.id==='BC003'?[['Nhìn ngang giữa tầng',.45,12,20,0],['Nhìn lên mặt biển',-1.05,3.5,13,1.3],['Nhìn xuống tầng sâu',2.65,18,18,3]]:a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
+  const presets=a.id==='BC003'?[['Nhìn ngang giữa tầng',.45,12,20,0],['Nhìn lên mặt biển',-1.05,3.5,13,1.3],['Nhìn xuống tầng sâu',2.65,18,18,3]]:a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.builder==='fossil-tooth'?[['Mặt ngoài',.18],['Mặt cạnh',1.55],['Mặt trong',3.03]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':a.id==='SV071'?'Co thân minh họa':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
   if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
   const scene=new THREE.Scene();scene.background=new THREE.Color(a.type==='set'?'#153a58':'#263e46');
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
@@ -111,6 +111,14 @@ try{
      ctx.fillStyle='#d7b476';ctx.fillRect(x+21,floor-3,Math.max(2,a.length_m*px),3);
      ctx.fillStyle='#daeae6';const ht=1.8*px;ctx.beginPath();ctx.arc(x+48,floor-ht+3,Math.max(2,ht*.055),0,Math.PI*2);ctx.fill();ctx.fillRect(x+44,floor-ht+ht*.12,8,ht*.48);ctx.fillRect(x+42,floor-ht*.39,4,ht*.39);ctx.fillRect(x+50,floor-ht*.39,4,ht*.39);
      ctx.fillStyle='#fff0c9';ctx.fillText('1,8 m',x+56,floor-16);
+     if(a.builder==='fossil-tooth'){
+       // Separate macro ruler: fixed image normalization labeled independently of the 1 m inset.
+       ctx.fillStyle='#132a32dd';ctx.fillRect(9,floor-34,121,43);
+       ctx.fillStyle='#fff0c9';ctx.fillText('So tỉ lệ: 5/13 chiều cao',16,floor-19);
+       const len=106/a.length_m*.05;
+       ctx.strokeStyle='#f7deb1';ctx.beginPath();ctx.moveTo(17,floor-7);ctx.lineTo(17+len,floor-7);ctx.moveTo(17,floor-12);ctx.lineTo(17,floor-2);ctx.moveTo(17+len,floor-12);ctx.lineTo(17+len,floor-2);ctx.stroke();
+       ctx.fillText('5 cm',23+len,floor-3);
+     }
    }
    stat.triangles.push(measure(model));
   }

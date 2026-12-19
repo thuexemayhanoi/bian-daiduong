@@ -279,9 +279,55 @@ export function buildSetDraft(def) {
       dust(220,14,.52,.09);
     }
     if(p==='hadal'){
-      plane(tone(0),-.28,root,(x,z)=>.28+Math.max(0,Math.abs(x+1)-6)**1.12*.18-.04*Math.cos(z*.41));
-      for(let i=0;i<30;i++){const x=(i%2?1:-1)*(8+R()*18);rock(tone(1+i%2),x,.8+Math.abs(x)*.04,jitter(44),2+R()*2,1.35+R()*1.6,2+R()*3);}
-      dust(160,15,.33,.062);
+      // BC018: sediment-dominated hadal floor, with banks receding out of the lamp cone.
+      // Heights and camera distances are exhibition units, explicitly not trench bathymetry.
+      const g=new T.PlaneGeometry(68,68,86,86);g.rotateX(-Math.PI/2);
+      const a=g.attributes.position, rgb=new Float32Array(a.count*3);
+      const normalNoise=(x,z)=>.56*Math.sin(.58*x+.25*z)+.27*Math.sin(1.42*z-.42*x)+.17*Math.sin(2.16*x+1.55*z);
+      const level=(x,z)=>{
+        const shift=1.4*Math.sin(z*.082)+.044*z;
+        const edge=Math.max(0,Math.abs(x-shift)-5.4-1.2*Math.sin(z*.12));
+        return -.29+.028*z+.10*normalNoise(x,z)+.048*Math.sin(z*.91+x*.33)+(.160+.036*Math.cos(z*.28))*edge**1.27;
+      };
+      const dim=new T.Color(tone(0)), lit=new T.Color(tone(1)), gray=new T.Color(tone(2)), col=new T.Color();
+      for(let i=0;i<a.count;i++){
+        const x=a.getX(i),z=a.getZ(i),y=level(x,z);a.setY(i,y);
+        const breakup=.14*(normalNoise(x+12,z-7)+1)+.06*Math.cos(3.0*z+Math.sin(x))+.04*Math.sin(5.1*x-.3*z);
+        const beam=Math.exp(-((x-1.1)**2/39+(z-1.6)**2/160));
+        const ridge=Math.min(.19,Math.max(0,y*.028));
+        col.copy(dim).lerp(lit,Math.max(0,Math.min(.95,beam*.76+breakup*.42+ridge))).lerp(gray,.06+Math.max(0,breakup*.32));
+        col.toArray(rgb,i*3);
+      }
+      g.setAttribute('color',new T.BufferAttribute(rgb,3));g.computeVertexNormals();
+      const texN=128,grayPixels=new Uint8Array(texN*texN*4),tau=Math.PI*2;
+      let state=d.seed>>>0;
+      for(let z=0;z<texN;z++)for(let x=0;x<texN;x++){
+        state=(Math.imul(1664525,state)+1013904223)>>>0;
+        const i=4*(z*texN+x), f=x/texN*tau, q=z/texN*tau;
+        const v=Math.round(124+19*Math.sin(2*f+3*q)+17*Math.cos(f-5*q)+4*Math.sin(9*q+Math.sin(3*f))+((state>>>24)-128)*.31);
+        grayPixels[i]=grayPixels[i+1]=grayPixels[i+2]=v;grayPixels[i+3]=255;
+      }
+      const micro=new T.DataTexture(grayPixels,texN,texN,T.RGBAFormat);micro.wrapS=micro.wrapT=T.RepeatWrapping;
+      micro.repeat.set(12,12);micro.magFilter=T.LinearFilter;micro.minFilter=T.LinearMipmapLinearFilter;micro.generateMipmaps=true;micro.needsUpdate=true;
+      const bed=new T.Mesh(g,new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.97,bumpMap:micro,bumpScale:.043}));bed.receiveShadow=true;root.add(bed);
+      // Sediment protrusions only: a sparse, low-relief population softened by deposition.
+      // Limit hard exposed rock to the margins instead of scattering boulders across the basin.
+      const noduleCols=['#596262','#65706e','#686f6b','#77786d','#555f60'];
+      for(let i=0;i<83;i++){
+        const x=jitter(18),z=jitter(29),s=.018+.18*(R()**2.3),h=s*(.28+R()*.26);
+        const v=rock(noduleCols[i%5],x,level(x,z)+h*.42+.012,z,s,h,s*(.44+R()*.67));
+        v.rotation.z=jitter(.36);v.rotation.x=jitter(.16);
+      }
+      for(let i=0;i<23;i++){
+        const x=(i%2?1:-1)*(9.4+R()*7.3),z=-6+jitter(33),s=.29+R()*1.22,h=s*(.16+R()*.32);
+        const v=rock(tone(i%7===0?0:3),x,level(x,z)+h*.14,z,s*(.78+R()),h,s*(.49+R()));
+        v.rotation.z=jitter(.31);
+      }
+      // A constrained lamp pool hints at documentary vehicle lighting, never sunlight.
+      const lamp=new T.SpotLight('#d6e6fa',46,17,Math.PI*.228,.65,1.55);
+      lamp.position.set(-2.1,2.8,6.2);lamp.target.position.set(1.4,-.4,-3.3);
+      root.add(lamp,lamp.target);
+      dust(84,8,.26,.052,'#a9bbc2',38);
     }
     if(p==='sargasso'){
       waves(.38,tone(0),tone(2));

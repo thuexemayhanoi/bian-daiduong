@@ -1,0 +1,25 @@
+{
+  "id": "XP002",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.995,
+  "category": "Phụ trợ pilot",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    21364,
+    21364,
+    21364
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Chất liệu/màu": 7,
+    "Thiên nhiên": 7,
+    "Ánh sáng/bóng đổ": 7,
+    "Góc máy": 8
+  },
+  "notes": "Đã tách gờ đá và cát, dựng thân/phiến tảo. Cận cảnh còn họa tiết lặp, chưa đủ chi tiết vùng bóng và chuyển động tảo."
+}

@@ -165,21 +165,123 @@ function snail(p){
  return(t,q)=>{swim(j,p,t,q);for(const [k,s] of fins)k.rotation.z=s*.25*bent(t*4.4);};
 }
 function amphipod(p){
- const m=mat('#dabbb0'),lip=mat('#b8927c');
- const piv=[];
- for(let i=0;i<9;i++){
-  const ang=(i-4)*.18, z=.59*Math.sin(ang)*1.46, y=.40*Math.cos(ang)-.29,sz=.55+Math.sin(Math.PI*(i+1)/10)*.60;
-  const q=obj(p,0,y,z);q.rotation.x=ang;
-  egg(q,i%2?m:lip,[0,0,0],[sz*.22,sz*.192,.127]);
-  if(i>0&&i<8)for(const sign of [-1,1]){
-    const o=obj(q,sign*.16,-.083,0);line(o,m,[[0,0,0],[sign*.101,-.105,-.052],[sign*.14,-.18,.061],[sign*.198,-.20,.06]],.014,8);piv.push([o,sign,i*.62]);
-  }
+ // SV071: original proxy based on lateral silhouette in Jamieson & Weston,
+ // J. Crust. Biol. 2023 fig. 1E and Kobayashi et al. fig. 1. Not a specimen mesh.
+ const cuticle=mat('#ffffff',{vertexColors:true,roughness:.47});
+ const hingeMat=mat('#a26f57',{roughness:.48}),coxaMat=mat('#c68e72',{roughness:.52});
+ const limbMat=mat('#c29a7a',{roughness:.50}), distal=mat('#e3b894',{roughness:.46});
+ const eyeMat=mat('#a97542',{roughness:.40}), heel=mat('#bc8966',{roughness:.42});
+ const thorax= obj(p), pleon=obj(p,0,.002,-.37);
+ const detailed=(root,stations,opt={})=>{
+   const N=26, pos=[],color=[],idx=[];
+   const dark=new THREE.Color(opt.shadow??'#b47e56'),lit=new THREE.Color(opt.dorsal??'#e3bd93');
+   const edge=new THREE.Color(opt.edge??'#9b6f54'),v=new THREE.Color();
+   for(let k=0;k<stations.length;k++){
+     const [z,w,h,cy,blend=0]=stations[k];
+     for(let j=0;j<N;j++){
+       const q=TAU*j/N, sin=Math.sin(q),cos=Math.cos(q);
+       const left=cos<0?-1:1;
+       const x=left*Math.pow(Math.abs(cos),.91);
+       pos.push(w*x,cy+h*sin,z);
+       const mottling=.059*Math.sin(q*6.5+z*53)+.041*Math.sin(q*13.2-z*89);
+       v.lerpColors(dark,lit,Math.min(1,Math.max(0,.56+.32*sin+mottling)));
+       v.lerp(edge,blend);
+       color.push(v.r,v.g,v.b);
+     }
+   }
+   for(let k=0;k<stations.length-1;k++)for(let j=0;j<N;j++){
+     const a=k*N+j,b=k*N+(j+1)%N;idx.push(a,b,a+N,b,b+N,a+N);
+   }
+   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(color,3));geo.setIndex(idx);geo.computeVertexNormals();
+   return mesh(root,geo,cuticle);
+ };
+ // Sediment-facing edge is broad through the thorax. Long, thin body is
+ // elliptical laterally (about .28 max rendered width vs .48 depth).
+ const tFit=[[-.39,.075,.13,-.01],[-.31,.111,.183,.034],[-.21,.125,.219,.062],[-.10,.138,.238,.066],[.025,.145,.24,.064],[.15,.143,.232,.054],[.275,.128,.205,.043],[.39,.101,.174,.019],[.50,.088,.144,.009],[.59,.034,.077,.003]];
+ const ridge=[];
+ for(let i=0;i<tFit.length-1;i++){
+   const [za,w,h,y]=tFit[i],[zb,w2,h2,y2]=tFit[i+1], sp=zb-za;
+   // Grooves overlap shallowly before each shell plate; never split into beads.
+   ridge.push([za,w*.957,h*.961,y,.20],
+    [za+sp*.16,w*1.015,h*1.015,y+(y2-y)*.16,.025],
+    [za+sp*.67,(w+w2)*.511,(h+h2)*.509,y+(y2-y)*.67,.045],
+    [zb-sp*.10,w2*1.002,h2*1.002,y2,.085]);
  }
- for(const sign of [-1,1]){
-   line(p,m,[[sign*.08,.07,.46],[sign*.16,.17,.57],[sign*.245,.285,.63]],.011);
-   line(p,m,[[sign*.05,.076,.43],[sign*.11,.11,.56],[sign*.14,.135,.69]],.010);
+ ridge.push([.598,.019,.04,-.008,.11],[.62,0,0,-.016,.1]);detailed(thorax,ridge);
+ const aFit=[[-.61,0,0,-.23],[-.55,.036,.043,-.215],[-.46,.054,.071,-.171],[-.35,.072,.101,-.106],[-.22,.091,.126,-.031],[-.09,.092,.132,-.010],[.03,.082,.142,.009]];
+ const aRidge=[];
+ for(let i=0;i<aFit.length-1;i++){
+  const [z,w,h,y]=aFit[i],[z2,w2,h2,y2]=aFit[i+1];
+  aRidge.push([z,w*.95,h*.97,y,.16],[(z+z2)*.5,(w+w2)*.517,(h+h2)*.516,(y+y2)*.5,.05]);
  }
- return(t,q)=>{for(const [o,s,a] of piv)o.rotation.x=bent(t*6+a,.42);p.rotation.x=.12*bent(t*3);p.rotation.y=.11*bent(t*2.1);};
+ aRidge.push(aFit.at(-1));detailed(pleon,aRidge,{dorsal:'#d6aa87',shadow:'#af7d5d'});
+ // No black beads: sessile low-contrast structures against the head surface.
+ for(const d of [-1,1]){
+  const e=egg(thorax,eyeMat,[d*.091,.046,.466],[.007,.021,.022]);e.rotation.x=-.47;
+  egg(thorax,coxaMat,[d*.054,-.085,.525],[.028,.057,.059]);
+ }
+ const antenna=[],legs=[],swimlets=[];
+ const seg=(root,c,a,b,r1,r2)=>{
+   const m0=new THREE.Vector3(...a),m1=new THREE.Vector3(...b),v=m1.clone().sub(m0);
+   const m=m0.clone().lerp(m1,.5),o=mesh(root,new THREE.CylinderGeometry(r2,r1,v.length(),7),c,m.x,m.y,m.z);
+   o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.normalize());
+   return o;
+ };
+ for(const d of [-1,1]){
+   for(const k of [0,1]){
+     const ap=obj(thorax,d*(.045+k*.022),.010-k*.049,.529-k*.004);
+     const tips=k===0?[[0,0,0],[d*.044,.056,.062],[d*.123,.084,.20],[d*.158,.065,.28],[d*.182,.048,.37]]:
+        [[0,0,0],[d*.055,-.008,.086],[d*.113,-.038,.186],[d*.138,-.108,.214],[d*.147,-.124,.295]];
+     for(let i=0;i<tips.length-1;i++){
+       const r=[.014,.010,.006,.0032,.0017];
+       seg(ap,i<2?limbMat:distal,tips[i],tips[i+1],r[i],r[i+1]);
+       if(i>0)egg(ap,distal,tips[i],[r[i],r[i],r[i]]);
+     }
+     antenna.push([ap,d,k]);
+   }
+   for(let i=0;i<7;i++){
+    const z=.36-i*.105, x=d*(i<2?.080:.104), y=-.102-(i<4?.019:0);
+    const f=obj(thorax,x,y,z), width=i<2?.054:i<4?.056:.044, cy=i<2?.047:.061;
+    const plate=obj(thorax,x+d*.022,y+.042,z);
+    const shield=blade(plate,coxaMat,[[0,cy*.82],[width*.91,cy*.51],[width*.69,-cy*.52],[width*.19,-cy*.99],[-width*.73,-cy*.81],[-width*.92,cy*.26]],.021);
+    shield.rotation.y=Math.PI/2;shield.rotation.z=.10-d*.16;
+    const dir=i<3?1:-1, fLen=i<2?.070:.105+(i%3)*.020;
+    const a=[0,0,0],b=[d*.059,-fLen,dir*.029],v=[d*.082,-fLen-.036,dir*.055];
+    seg(f,limbMat,a,b,.026,.018);
+    seg(f,limbMat,b,v,.018,.013);
+    egg(f,heel,v,[.014,.014,.014]);
+    const upper=obj(f,...v), w=[d*.052,-.056,dir*.053], end=[d*.073,-.083,dir*.107];
+    seg(upper,distal,[0,0,0],w,.013,.010);seg(upper,distal,w,end,.010,.005);
+    const claw=[d*.062,-.095,dir*.131];seg(upper,heel,end,claw,.005,.0026);
+    if(i<2)seg(upper,heel,w,[d*.043,-.036,dir*.097],.009,.0039);
+    legs.push([f,upper,d,i]);
+   }
+   for(let i=0;i<3;i++){
+     const o=obj(pleon,d*(.062-i*.010),-.14+i*.012,-.13-i*.121);
+     line(o,limbMat,[[0,0,0],[d*.039,-.055,-.021],[d*.081,-.066,-.076]],.009,6);
+     const fl=blade(o,distal,[[0,0],[d*.035,-.037],[d*.088,-.060],[d*.076,-.094],[d*.030,-.058]],.008);fl.rotation.y=d*.42;
+     swimlets.push([o,d,i]);
+   }
+   for(const a of [0,1]){
+     line(pleon,distal,[[d*.025,-.141,-.505],[d*(.063+.021*a),-.156,-.599],[d*(.14+.021*a),-.17,-.66+a*.055]],a?.013:.018,6);
+   }
+ }
+ return(t,q)=>{
+   const active=q==='attack_surge', idle=q==='idle_swim',
+     omega=idle?3.9:active?9.1:6.2,gain=idle?.42:active?1.12:.78;
+   for(const [base,end,d,i] of legs){
+     const wave=t*omega-.73*i+(d>0?.62:0);
+     base.rotation.x=.27*gain*bent(wave);
+     base.rotation.z=d*(.055+.12*gain*bent(wave+.98));
+     end.rotation.x=.34*gain*bent(wave+.88);
+     end.rotation.z=-d*.11*gain*bent(wave+.65);
+   }
+   for(const [base,d,i] of swimlets){base.rotation.x=.31*gain*bent(t*omega*1.22-i*.74);base.rotation.z=d*.09*gain*bent(t*omega*1.22-i*.74);}
+   for(const [base,d,k] of antenna){base.rotation.y=d*.07*gain*bent(t*omega*.43+k);base.rotation.x=.08*gain*bent(t*omega*.65+k*.79);}
+   pleon.rotation.x=.115*gain*bent(t*omega*.76-.40)-(active?.11:0);
+   p.rotation.x=.074*gain*bent(t*omega*.55);
+   p.rotation.z=.085*gain*bent(t*omega*.51+.45);
+ };
 }
 function vent(p){
  const shrimp=obj(p,-.46,.02,.13),crab=obj(p,.43,-.05,-.02);

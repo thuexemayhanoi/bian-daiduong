@@ -2,58 +2,58 @@
   "id": "BC018",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "CGI MINH HỌA · đáy hadal · ánh sáng từ thiết bị",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "qa-3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "hadal",
     "seed": 70918,
-    "background": "#101f30",
+    "background": "#101c26",
     "colors": [
-      "#2a3d4c",
-      "#3f4c57",
-      "#5c646b",
-      "#263645"
+      "#35434a",
+      "#878479",
+      "#adab9b",
+      "#454f53"
     ],
-    "fogNear": 3,
-    "fogFar": 30,
+    "fogNear": 4,
+    "fogFar": 39,
     "cameras": [
       [
         [
-          12,
-          5.8,
-          17
+          8.6,
+          6.7,
+          15.4
         ],
         [
-          0,
+          1.4,
           0.2,
-          0
+          -3.5
         ]
       ],
       [
         [
-          -10,
-          2.8,
-          14
+          -3.4,
+          1.62,
+          7.4
         ],
         [
-          0,
-          0.5,
-          -4
+          0.75,
+          -0.18,
+          -4.9
         ]
       ],
       [
         [
-          2,
-          17.5,
-          10
+          -2.4,
+          13.7,
+          7.8
         ],
         [
-          0,
-          0,
-          0
+          0.8,
+          -0.11,
+          -1
         ]
       ]
     ]

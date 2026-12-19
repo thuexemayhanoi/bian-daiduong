@@ -7,24 +7,91 @@ const pipe=(g,m,p,r,h)=>mesh(g,new T.CylinderGeometry(r,r,h,24),m,p);
 export function buildPilotSupplement(d){
  const g=new T.Group();
  if(d.builder==='fossil-tooth'){
-    const s=new T.Shape();
-    s.moveTo(-.53,.02);s.quadraticCurveTo(-.49,-.39,-.24,-.26);s.quadraticCurveTo(0,-.11,.23,-.27);s.quadraticCurveTo(.40,-.35,.51,.04);
-    s.quadraticCurveTo(.12,.24,.015,.74);s.quadraticCurveTo(-.10,.34,-.53,.02);
-    mesh(g,new T.ExtrudeGeometry(s,{depth:.16,bevelEnabled:true,bevelThickness:.04,bevelSize:.022,bevelSegments:2}),mat('#735745'));
-    const enamel=new T.Shape();enamel.moveTo(-.49,.025);
-    for(let j=0;j<=18;j++){const u=j/18;enamel.lineTo(-.49+u*.51+(j%2===1?-.018:0),.025+.71*u);}
-    for(let j=1;j<=18;j++){const u=j/18;enamel.lineTo(.02+u*.46+(j%2===1?.018:0),.735-.7*u);}
-    enamel.quadraticCurveTo(-.015,-.017,-.49,.025);
-    mesh(g,new T.ExtrudeGeometry(enamel,{depth:.17,bevelEnabled:true,bevelThickness:.029,bevelSize:.012,bevelSegments:2}),mat('#b7a28a'));
+    // Serrated crown is a curved tapered shell. Join the two root lobes below
+    // the crown rather than extruding two overlapping face silhouettes.
+    const crown=new T.BufferGeometry(),pos=[],ix=[],col=[];
+    const rows=42,cols=18;
+    const rootLine=u=>-.025-.117*(1-u*u)+.014*u;
+    for(let side=0;side<2;side++){
+      for(let row=0;row<=rows;row++){
+        const v=row/rows, serr=row%2===0?0:.014*Math.sin(Math.PI*v)**.35;
+        const width=.535*(1-v)**1.12-serr;
+        for(let j=0;j<=cols;j++){
+          const u=-1+2*j/cols, z=(side?-.060:.104)*(1-u*u)*Math.pow(1-v,.5)+.043*v;
+          pos.push(u*Math.max(.002,width)+.062*v*v,rootLine(u)*(1-v)+.783*v,z);
+          const color=new T.Color(v<.115?'#6b4e36':'#a69778');
+          const grain=(rng(row*101+j)*2-1)*.085;
+          color.multiplyScalar(1+grain+v*.07+side*.035);
+          col.push(color.r,color.g,color.b);
+        }
+      }
+      const base=side*(rows+1)*(cols+1);
+      for(let v=0;v<rows;v++)for(let j=0;j<cols;j++){
+        const i=base+v*(cols+1)+j,k=i+cols+1;
+        ix.push(...(side?[i,k,i+1,k,k+1,i+1]:[i,i+1,k,k,i+1,k+1]));
+      }
+    }
+    crown.setAttribute('position',new T.Float32BufferAttribute(pos,3));crown.setAttribute('color',new T.Float32BufferAttribute(col,3));crown.setIndex(ix);crown.computeVertexNormals();
+    mesh(g,crown,mat('#ffffff',{vertexColors:true,side:T.DoubleSide,roughness:.52}));
+    const root=new T.Shape();
+    root.moveTo(-.531,-.03);root.quadraticCurveTo(-.558,-.218,-.444,-.355);
+    root.bezierCurveTo(-.304,-.394,-.219,-.25,-.053,-.228);
+    root.bezierCurveTo(.101,-.235,.257,-.381,.409,-.342);root.quadraticCurveTo(.521,-.268,.535,-.012);
+    for(let j=18;j>=0;j--){const u=-1+2*j/18;root.lineTo(.535*u,rootLine(u)+.014);}
+    root.closePath();
+    const rootGeo=new T.ExtrudeGeometry(root,{depth:.134,steps:2,curveSegments:16,bevelEnabled:true,bevelThickness:.018,bevelSize:.013,bevelSegments:3});
+    const rc=[],ra=rootGeo.attributes.position;
+    for(let i=0;i<ra.count;i++){const c=new T.Color('#6b503b').multiplyScalar(.91+rng(i)*.18);rc.push(c.r,c.g,c.b);}
+    rootGeo.setAttribute('color',new T.Float32BufferAttribute(rc,3));mesh(g,rootGeo,mat('#ffffff',{vertexColors:true,roughness:.9}),[0,0,-.058]);
     return {group:g,update:t=>{g.rotation.y=.09*Math.sin(t*.73);}};
  }
  if(d.builder==='temp-rock-reef'||d.builder==='temperate-rock-reef'){
-    const rockM=[mat('#72665b'),mat('#6f7470'),mat('#53585c')], eel=mat('#5e7547',{side:T.DoubleSide,transparent:true,opacity:.9}), p=new T.PlaneGeometry(36,31,30,26);
-    const pos=p.attributes.position;for(let j=0;j<pos.count;j++){const x=pos.getX(j),y=pos.getY(j);pos.setZ(j,.22*Math.sin(y*.65+.18*x)+.15*Math.cos(x*.57));}p.computeVertexNormals();
-    mesh(g,p,mat('#877c69'),[0,-.5,0]).rotation.x=-Math.PI/2;
-    for(let j=0;j<41;j++){const x=18*(rng(j)-.5), z=19*(rng(j+911)-.5);const o=mesh(g,new T.IcosahedronGeometry(.8+rng(j+127)*1.54,1),rockM[j%3],[x,-.22,z],[1.45,.49+rng(j+43)*.42,.78]);o.rotation.y=6.28*rng(j+88);}
-    const fronds=[];for(let j=0;j<18;j++){const x=14*(rng(j+301)-.5),z=12*(rng(j+199)-.5),o=mesh(g,new T.PlaneGeometry(.40+rng(j)*.33,1.1+rng(j+37)*.73,1,4),eel,[x,.37,z]);o.rotation.y=6.28*rng(j);fronds.push(o);}
-    return {group:g,background:new T.Color('#245268'),fog:new T.Fog('#245268',8,33),cameras:[{position:[8,7,14],target:[0,.2,0]},{position:[-9,3.9,13],target:[0,.45,0]},{position:[-5,13,7],target:[0,.1,0]}],update:t=>fronds.forEach((o,i)=>o.rotation.x=.21*Math.sin(i+t*.95))};
+    const rockColors=['#6a6860','#696f70','#555b63','#817361'];
+    const floor=new T.PlaneGeometry(36,31,62,46), pos=floor.attributes.position, fc=[];
+    const topo=(x,z)=>.18*Math.sin(z*.47+.18*x)+.15*Math.cos(x*.55)+.11*Math.sin(x*.66+z*.54);
+    for(let j=0;j<pos.count;j++){
+      const x=pos.getX(j),z=-pos.getY(j);pos.setZ(j,topo(x,z));
+      const c=new T.Color('#968875').multiplyScalar(.88+rng(j)*.17);fc.push(c.r,c.g,c.b);
+    }
+    floor.setAttribute('color',new T.Float32BufferAttribute(fc,3));floor.computeVertexNormals();
+    mesh(g,floor,mat('#ffffff',{vertexColors:true}),[0,-.5,0]).rotation.x=-Math.PI/2;
+    function outcrop(x,z,sx,sy,sz,j,y=0){
+      const b=new T.IcosahedronGeometry(1,2), p=b.attributes.position, cr=[];
+      for(let k=0;k<p.count;k++){
+        const X=p.getX(k),Y=p.getY(k),Z=p.getZ(k);
+        const rough=.075*Math.sin(X*8.2+Y*3.52+Z*5.78+j)+.075*Math.cos(Z*7.5+Y*7.37+j*2);
+        p.setXYZ(k,X*(1+rough),Math.round((Y+rough)*12)/12,Z*(1+rough));
+        const c=new T.Color(rockColors[j%4]).multiplyScalar(.86+.075*Math.sin(Y*30.8+j)+.14*rng(Math.round((X+Y+Z)*19)+j));cr.push(c.r,c.g,c.b);
+      }
+      b.setAttribute('color',new T.Float32BufferAttribute(cr,3));b.computeVertexNormals();
+      const m=mesh(g,b,mat('#ffffff',{vertexColors:true,roughness:.94}),[x,topo(x,z)-.37+y,z],[sx,sy,sz]);
+      m.rotation.set(.1*Math.sin(j),rng(j+11)*.62-.24,.14*Math.cos(j));return m;
+    }
+    // Rhythmic ledges with a visible sand/rock transition, rather than random boulders filling the camera.
+    for(let j=0;j<17;j++){
+      const x=-9.5+(j%9)*1.82, z=-7.35+Math.floor(j/9)*2.63+1.1*Math.sin(j*.7);
+      outcrop(x,z,1.55+rng(j+5)*1.06,.35+rng(j+3)*.71,.86+rng(j+137)*.74,j);
+      if(j%3!==0)outcrop(x+.22,z-.24,1.22+rng(j+25)*.53,.27+rng(j+1)*.38,.68+rng(j+47)*.64,j+31,.45);
+    }
+    for(let j=0;j<26;j++){
+      const x=16*(rng(j+101)-.5),z=13*(rng(j+911)-.5)+1.2;
+      outcrop(x,z,.19+rng(j+127)*.64,.12+rng(j+43)*.25,.18+rng(j+227)*.49,j+63);
+    }
+    const fronds=[];
+    for(let j=0;j<27;j++){
+      const x=14*(rng(j+301)-.5),z=-8.6+7*rng(j+199);
+      const kelp=new T.Group();kelp.position.set(x,-.40+topo(x,z),z);kelp.rotation.y=6.28*rng(j);
+      g.add(kelp);
+      const h=.46+rng(j+37)*1.6, stalk=new T.CatmullRomCurve3([new T.Vector3(0,0,0),new T.Vector3(-.08,h*.38,0),new T.Vector3(.12,h*.69,.10),new T.Vector3(.27,h,.08)]);
+      mesh(kelp,new T.TubeGeometry(stalk,9,.014,6,false),mat('#6c6234'));
+      for(let k=0;k<8;k++){
+        const v=(k+2)/10,l=.25+rng(j*11+k)*.37,y=v*h,xk=.27*v*v,side=(k%2?1:-1);
+        const shape=new T.Shape();shape.moveTo(0,0);shape.quadraticCurveTo(side*l*.48,.17,side*l,.19);shape.quadraticCurveTo(side*l*.62,-.09,0,0);
+        const o=mesh(kelp,new T.ShapeGeometry(shape,8),mat(k%2?'#727a43':'#8c7c46',{side:T.DoubleSide}),[xk,y,.05]);o.rotation.y=side*.44;
+      }
+      fronds.push(kelp);
+    }
+    return {group:g,background:new T.Color('#245268'),fog:new T.Fog('#245268',7,32),cameras:[{position:[7.8,5.4,12],target:[-1,-.05,-3.6]},{position:[-6.8,2.5,8.8],target:[-2,.45,-4.2]},{position:[-2.6,11.4,8.2],target:[0,.1,-3.2]}],update:t=>fronds.forEach((o,i)=>{o.rotation.x=.12*Math.sin(i+t*.95);o.rotation.z=.08*Math.cos(i+t*.81);})};
  }
  const dark=mat('#2c3c45',{metalness:.21}),blue=mat('#345669'), pale=mat('#adbaae'), yellow=mat('#d6bb61'), glass=mat('#75a9ba',{roughness:.17,metalness:.27}), clip=[];
  if(d.builder==='rov-optics'){

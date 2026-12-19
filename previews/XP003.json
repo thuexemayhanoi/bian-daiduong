@@ -1,0 +1,19 @@
+{
+  "id": "XP003",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.524,
+  "category": "Phụ trợ pilot",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ và dữ kiện": 9,
+    "Tương phản": 9,
+    "Dễ đọc": 8,
+    "Bố cục 16:9 và 9:16": 8
+  },
+  "notes": "Đạt cho đồ họa tĩnh. Sáu mốc theo trục tuyến tính, mốc 10.935 m tách khỏi giới hạn thước 11.000 m; đã xem hai bố cục."
+}

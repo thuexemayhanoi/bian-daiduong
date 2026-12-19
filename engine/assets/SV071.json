@@ -5,13 +5,16 @@
   "label": "CGI tham chiếu · bản nháp chưa duyệt",
   "evidence": "reference",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.godac.jamstec.go.jp/bismal/e/view/9000207",
-    "https://doi.org/10.1371/journal.pone.0042727"
+    "https://doi.org/10.1371/journal.pone.0042727",
+    "https://doi.org/10.1093/jcbiol/ruad020",
+    "https://doi.org/10.1371/journal.pone.0206710"
   ],
   "species_reference": "Hirondellea gigas",
   "length_m": 0.035,
   "measure_axis": "z",
-  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+  "dimension_note": "Chiều Z của toàn mô hình ở tư thế chuẩn, gồm phần râu/vây chiếu theo trục. Giá trị dựng 35 mm; không phải chiều thân/chiều carapace đo mẫu thật.",
+  "display_name": "Giáp xác amphipod Mariana (Hirondellea gigas)"
 }

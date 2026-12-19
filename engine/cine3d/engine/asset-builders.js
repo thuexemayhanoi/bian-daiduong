@@ -21,7 +21,21 @@ export function buildPreviewAsset(def){
   }
   return {group,update:(t,act)=>{for(const [m,r,a] of poses){m.rotation.set(...r);if(a)m.rotation[a.axis]+=(a.amplitude??.1)*Math.sin((a.speed??2)*t+(a.phase??0))*(act==='idle'?0.12:1);}}};
 }
+function marianaDepth(a,mode){
+  const p=mode==='vertical',w=p?450:768,h=p?800:432,x=p?32:44, axis=p?46:67, top=p?162:88, height=p?478:265;
+  const y=v=>top+height*v/a.depth_max_m;
+  const stops=[0,200,1000,4000,6000,11000];
+  const palette=['#537f91','#325f74','#214759','#173749','#102c3e'];
+  const bg=stops.slice(0,-1).map((z,i)=>`<rect x="${axis}" y="${y(z)}" width="${p?14:18}" height="${y(stops[i+1])-y(z)}" fill="${palette[i]}"/>`).join('');
+  const ticks=a.depth_m.map((v,i)=>{
+    const labelY=y(v)+([6,p?17:19,p?12:18,5,5,-5][i]);
+    const xx=axis+(p?42:50), color=i===5?'#f9ce8b':i===4?'#9ae7d7':'#d5e8ec';
+    return `<path d="M${axis} ${y(v)} H${axis+20} L${xx-7} ${labelY-5}" fill="none" stroke="${color}" stroke-width="${i===5?2:1}"/><text x="${xx}" y="${labelY}" fill="${color}" font-size="${p?15:18}" font-weight="${i===5?700:400}">${E(a.labels[i])}</text>`;
+  }).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" rx="19" fill="#102b38"/><g font-family="system-ui,sans-serif"><text x="${x}" y="${p?81:53}" font-size="${p?26:30}" font-weight="700" fill="#f5ecd4">${E(a.title)}</text><text x="${x}" y="${p?112:75}" font-size="${p?14:15}" fill="#a9c6d1">Tỷ lệ tuyến tính theo chiều sâu · mét</text>${bg}${ticks}<path d="M${axis} ${y(11000)} h25" stroke="#92aeb8" stroke-width="1"/><text x="${axis+32}" y="${y(11000)+19}" fill="#9ab6c3" font-size="${p?13:14}">11.000 m · giới hạn thước</text><text x="${x}" y="${h-(p?80:19)}" font-size="${p?11:13}" fill="#c1d9d9">${E(a.footer)}</text></g></svg>`;
+}
 export function graphicMarkup(a,mode){
+  if(a.builder==='mariana-depth-scale')return marianaDepth(a,mode);
   if(isDraftGraphic(a.builder))return draftGraphic(a,mode);
   const portrait=mode==='vertical',w=portrait?450:768,h=portrait?800:432;
   const x=portrait?32:48, y=portrait?110:70, tx=x+(portrait?20:32);

@@ -78,3 +78,9 @@
 - Đã mở ảnh trước và sau cải thiện thân/vây cá mập, thân hải cẩu, phân góc nhìn biển khơi, gờ thân Trieste và cá ốc Mariana. Test 5 mã và test-ocean đều exit 0; đã mở đủ năm JPG cuối. Chấm **5 mã chưa đạt**, không bù điểm thiếu bằng trung bình. Lỗi chính là hình thể/chi tiết còn thô, ánh sáng hoặc chuyển động chưa theo mục tiêu.
 - Đã nhận bảng 13 tiêu chí gốc từ chủ dự án. Chỉ tiêu cần nghe/xem chuỗi cảnh được giữ PENDING; không đổi quy tắc che mặt người thật hoặc bật quyền sản xuất.
 - Tổng kho 161 mã gốc: **3 Đạt / 17 Chưa đạt / 141 Đang làm / 0 chưa dựng**. Năm mã phụ không nằm trong phép đếm. Lô tiếp theo ưu tiên BC018, SV071, XP001, XP002, XP003 (2 mã gốc và 3 bản phụ), tách phép đếm.
+
+### Lô QA Mariana và đạo cụ (20/12/2026)
+- Đã sửa và mở ảnh trước/sau của **BC018, SV071, XP001, XP002, XP003**. Cả năm có JPG FAST/CPU 1280×870, chỉ số và điểm từng mã. Test-assets 5/5, test-ocean và phép kiểm đủ định nghĩa cho 5 pilot đều exit 0.
+- **BC018, SV071 chưa đạt**: nền trầm tích/chiếu sáng còn mịn, cấu trúc amphipod đã rõ chân/râu nhưng chưa đủ chi tiết theo mẫu. **XP001, XP002 chưa đạt**; **XP003 đạt** cho đồ họa tĩnh, không tuyên bố đạt chuỗi cảnh.
+- Kho gốc: **3 Đạt / 19 Chưa đạt / 139 Đang làm / 0 chưa dựng** (22 đã chấm). Mã phụ: **1 Đạt / 2 Chưa đạt / 2 Đang làm**. Không dựng phim hay đăng YouTube.
+- Theo yêu cầu mới, hợp nhất lô vào `main` và dừng QA nội bộ tại checkpoint này để chuyển việc khác. Không gán nhãn Đạt cho hạng mục dưới ngưỡng.

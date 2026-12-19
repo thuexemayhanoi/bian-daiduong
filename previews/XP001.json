@@ -1,0 +1,24 @@
+{
+  "id": "XP001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.106,
+  "category": "Phụ trợ pilot",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    4532,
+    4532,
+    4532
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ so với nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Ánh sáng/bóng đổ": 7,
+    "Góc cận": 8
+  },
+  "notes": "Rìa răng cưa, chân hai thùy, dải bourlette đọc rõ; độ dày/màu chân răng chưa đối chiếu mẫu đo, bề mặt còn đồng đều."
+}

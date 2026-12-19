@@ -1,7 +1,7 @@
 {
   "id": "XP003",
   "type": "graphic",
-  "builder": "depth-scale",
+  "builder": "mariana-depth-scale",
   "title": "Thước sâu Mariana",
   "label": "CGI nháp bổ sung · chưa QA",
   "status": "DRAFT",
@@ -19,14 +19,20 @@
   "limits": "Thước tuyến tính đến 11.000 m; mốc tham chiếu 10.935 m theo NOAA Ocean Exploration, không khẳng định mọi phép đo giống nhau.",
   "depth_m": [
     0,
+    200,
+    1000,
+    4000,
     6000,
     10935
   ],
   "labels": [
     "Mặt biển · 0 m",
+    "200 m",
+    "1.000 m",
+    "4.000 m",
     "Tầng hadal · 6.000 m",
     "Challenger Deep · khoảng 10.935 m"
   ],
   "depth_max_m": 11000,
-  "footer": "THANG ĐO 0–11.000 M · NOAA OCEAN EXPLORATION"
+  "footer": "NOAA OCEAN EXPLORATION · THANG 0–11.000 M"
 }
