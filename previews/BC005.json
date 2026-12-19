@@ -3,24 +3,26 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.614,
+  "elapsed_sec": 1.084,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    3792,
-    3792,
-    3792
+    18912,
+    18912,
+    18912
   ],
   "visual_review": "Chưa đạt",
   "scores": {
     "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 6,
+    "Màu/chất liệu": 7,
+    "Máy quay tĩnh": 8,
+    "Ánh sáng": 8,
     "Kiến trúc": 7,
-    "Thiên nhiên": 6
+    "Thiên nhiên": 7,
+    "Chuyển động": null
   },
-  "notes": "Đã mở lại; mặt đáy quá phẳng, đá tròn lặp, ít chi tiết trầm tích và vùng sáng thiếu chiều sâu.",
-  "continuous_motion": "PENDING"
+  "continuous_motion": "PENDING",
+  "basic_qa": "PENDING",
+  "notes": "Ba góc đã xem. Có hạt bề mặt và ánh đèn thiết bị, không tia mặt trời. Chi tiết phân bố trầm tích và hạt lơ lửng còn đơn giản, chưa xem chuỗi động."
 }

@@ -73,16 +73,54 @@ export function oceanSet(name, look, options={}) {
   const mode=options.waterFX??'basic';
   if(!['off','basic','full'].includes(mode))throw new Error('invalid waterFX');
   if(name==='twilight_zone'&&options.midwaterColumn===true)return twilightColumn(r,mode);
+  const sediment=name==='abyss_plain'&&options.abyssSediment===true;
   const movers=[], beams=[], drifting=[];
   const rock=new THREE.IcosahedronGeometry(1,1);
-  const floor=new THREE.PlaneGeometry(90,90,24,24);
+  const floor=new THREE.PlaneGeometry(sediment?120:90,sediment?120:90,sediment?96:24,sediment?96:24);
   floor.rotateX(-Math.PI/2);
   const v=floor.attributes.position;
   for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29));
+  if(sediment){
+    const colors=new Float32Array(v.count*3),tone=new THREE.Color(),low=new THREE.Color('#4e5658'),high=new THREE.Color('#938b7b');
+    for(let i=0;i<v.count;i++){
+      const x=v.getX(i),z=v.getZ(i);
+      v.setY(i,-.19+.088*Math.sin(x*.31+z*.13)+.041*Math.sin(z*1.17-x*.23)+.024*(r()-.5));
+      tone.lerpColors(low,high,THREE.MathUtils.clamp(.52+.16*Math.cos(z*.69+x*.12)+.13*Math.sin(x*1.09)+.42*(r()-.5),0,1));
+      colors.set(tone.toArray(),3*i);
+    }
+    floor.setAttribute('color',new THREE.BufferAttribute(colors,3));
+  }
   floor.computeVertexNormals();
-  mesh(G,floor,mat(ground),[0,-.4,0]);
+  let substrate=mat(ground);
+  if(sediment){
+    const n=128,bytes=new Uint8Array(n*n*4),grain=rng(9185);
+    for(let j=0;j<n;j++)for(let i=0;i<n;i++){
+      const c=Math.round(192+57*(grain()-.5)),k=4*(j*n+i);
+      bytes.set([c,c,c,255],k);
+    }
+    const texture=new THREE.DataTexture(bytes,n,n);
+    texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.repeat.set(44,44);
+    texture.generateMipmaps=true;texture.minFilter=THREE.LinearMipmapLinearFilter;texture.magFilter=THREE.LinearFilter;
+    texture.colorSpace=THREE.SRGBColorSpace;texture.needsUpdate=true;
+    substrate=new THREE.MeshStandardMaterial({vertexColors:true,map:texture,bumpMap:texture,bumpScale:.022,roughness:.94});
+  }
+  const bed=mesh(G,floor,substrate,[0,-.4,0]);
+  if(sediment){
+    bed.name='abyss-sediment-bed';
+    // The directional engine light below is off. This local light stands for an instrument.
+    const lamp=new THREE.SpotLight('#d7e7ec',420,36,.63,.80,1.9);
+    lamp.name='abyss-instrument-light';
+    lamp.position.set(-4,5,7);lamp.target.position.set(0,-.7,-4);G.add(lamp.target,lamp);
+    const pebble=new THREE.IcosahedronGeometry(1,0),m=mat('#5b5855',.93);
+    for(let i=0;i<24;i++){
+      const x=(r()-.5)*22,z=(r()-.5)*26, a=.075+.32*r()**2;
+      const y=-.60+.088*Math.sin(x*.31+z*.13)+.041*Math.sin(z*1.17-x*.23);
+      const o=mesh(G,pebble,m,[x,y,z],[a,a*(.19+r()*.30),a*(.53+r()*.58)]);
+      o.rotation.y=r()*Math.PI*2;
+    }
+  }
   const stone=mat(name==='hydrothermal_vents'?'#41484b':'#46585e');
-  if(name!=='open_ocean')for(let i=0;i<34;i++){
+  if(name!=='open_ocean'&&!sediment)for(let i=0;i<34;i++){
     const x=(r()-.5)*45,z=(r()-.5)*45;
     if(Math.hypot(x,z)<4)continue;
     const a=.3+r()*1.25;
@@ -165,10 +203,10 @@ export function oceanSet(name, look, options={}) {
   // Translate a seeded particle cloud (no frame-to-frame randomness, fingerprints see world transforms).
   let dust;
   if(mode!=='off'){
-    const count=mode==='full'?520:180, p=new Float32Array(count*3);
+    const count=sediment?(mode==='full'?190:85):(mode==='full'?520:180), p=new Float32Array(count*3);
     for(let i=0;i<count;i++){p[3*i]=(r()-.5)*48;p[3*i+1]=r()*15;p[3*i+2]=(r()-.5)*48;}
     const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(p,3));
-    dust=new THREE.Points(geo,new THREE.PointsMaterial({color:'#9ac7cf',size:.045,transparent:true,opacity:.42,depthWrite:false}));
+    dust=new THREE.Points(geo,new THREE.PointsMaterial({color:'#9ac7cf',size:sediment?.032:.045,transparent:true,opacity:sediment?.22:.42,depthWrite:false}));
     G.add(dust);
   }
   const update=T=>{
@@ -180,6 +218,7 @@ export function oceanSet(name, look, options={}) {
     for(const {o,x,phase} of beams)o.position.x=x+.45*Math.sin(T*.25+phase);
     for(const {o,y,phase} of drifting){o.position.y=y+.15*Math.sin(T*.6+phase);o.position.x=.14*Math.sin(T*.8+phase);}
   };
+  if(sediment)return {group:G,props,anchors:{},update,bg,fog:{color:bg,near:4,far:36},light:{sky:'#4c6277',ground:'#282421',fill:.20,sunI:0,rimI:0,shadowExtent:14}};
   return {group:G,props,anchors:{},update,bg,fog:{color:bg,near,far},light:{sky:'#a6dbe7',ground:'#344d5b',fill:.7,sun:'#b7edfa',sunI,sunDir:[5,9,8],rim:'#61bce1',rimI:.7,shadowExtent:15}};
 }
 export const OCEAN_SETS=Object.fromEntries(Object.keys(CONFIG).map(name=>[name,(look,o)=>oceanSet(name,look,o)]));

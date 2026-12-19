@@ -42,7 +42,7 @@ try{
   const envType=a.type==='set'||a.type==='effect';
   const macro=a.id==='SV020'||a.id==='SV019';
   const macroScale=macro?a.length_m/.025:1;
-  const presets=a.id==='AT006'?[['Phát sáng',0,0,0,.8],['Tuyết biển',0,0,0,1.5],['Tia nắng',0,0,0,2],['Sóng',0,0,0,1.4],['Băng',0,0,0,1.8],['Miệng phun',0,0,0,2.5]]:a.id==='BC003'?[['Nhìn ngang giữa tầng',.45,12,20,0],['Nhìn lên mặt biển',-1.05,3.5,13,1.3],['Nhìn xuống tầng sâu',2.65,18,18,3]]:a.preset==='twilight_zone'?[['Nhìn lên · ánh tán xạ',.4,0,18,0],['Nhìn ngang · cột nước',-1.1,0,18,1.3],['Nhìn xuống · tầng tối',2.65,0,18,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.builder==='fossil-tooth'?[['Mặt ngoài',.18],['Mặt cạnh',1.55],['Mặt trong',3.03]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':a.id==='SV071'?'Co thân minh họa':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
+  const presets=a.options?.abyssSediment?[['Toàn cảnh · vùng đèn',0,0,0,0],['Sát đáy · trầm tích',0,0,0,1.3],['Góc cao · rìa vùng đèn',0,0,0,3]]:a.id==='AT006'?[['Phát sáng',0,0,0,.8],['Tuyết biển',0,0,0,1.5],['Tia nắng',0,0,0,2],['Sóng',0,0,0,1.4],['Băng',0,0,0,1.8],['Miệng phun',0,0,0,2.5]]:a.id==='BC003'?[['Nhìn ngang giữa tầng',.45,12,20,0],['Nhìn lên mặt biển',-1.05,3.5,13,1.3],['Nhìn xuống tầng sâu',2.65,18,18,3]]:a.preset==='twilight_zone'?[['Nhìn lên · ánh tán xạ',.4,0,18,0],['Nhìn ngang · cột nước',-1.1,0,18,1.3],['Nhìn xuống · tầng tối',2.65,0,18,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.builder==='fossil-tooth'?[['Mặt ngoài',.18],['Mặt cạnh',1.55],['Mặt trong',3.03]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':a.id==='SV071'?'Co thân minh họa':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
   if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
   const scene=new THREE.Scene();scene.background=new THREE.Color(a.type==='set'?'#153a58':'#263e46');
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
@@ -68,6 +68,12 @@ try{
   }else if(a.type==='set'){
     const build=OCEAN_SETS[a.preset];if(!build)throw Error('Ocean preset unavailable: '+a.preset);
     const env=build(LOOKS.photoreal,{...a.options,waterFX:'basic'});model=env.group;tick=t=>env.update(t);
+    if(a.options?.abyssSediment){
+      key.intensity=0;rim.intensity=0;amb.color.set(env.light.sky);amb.groundColor.set(env.light.ground);amb.intensity=env.light.fill;
+      draftCameras=[{position:[5,4.4,10],target:[-.5,-.5,-4]},
+        {position:[-2.8,.91,4.6],target:[.6,-.56,-2.8]},
+        {position:[-4,9,4],target:[.6,-.6,-3]}];
+    }
     if(a.options?.midwaterColumn){
       draftCameras=[
         {position:[0,0,0],target:[1,13,-15]},
@@ -77,6 +83,7 @@ try{
     }
     scene.background=new THREE.Color(env.fog?.color??a.background??'#143650');
     if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
+    else if(a.options?.abyssSediment)scene.fog=new THREE.Fog(env.fog.color,env.fog.near,env.fog.far);
   } else {
     if(a.id==='SV001')scene.background=new THREE.Color('#204457');else if(macro)scene.background=new THREE.Color('#25495d');else scene.add(ground);
     if(a.builder==='engine-kind'){model=makeCharacter(LOOKS.photoreal,{...a.spec});tick=(t,act)=>pose(model,{T:t,u:.63,action:act});}

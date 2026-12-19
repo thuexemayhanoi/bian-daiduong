@@ -122,3 +122,8 @@
 - CI lô trước SV020 [50540721019](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50540721019) có kết luận success. SV019: hạ mắt sát thân, thêm vây mỡ/vây bụng, làm cong biên vây lưng và đuôi; giữ ký hiệu minh họa cấp họ. Máy quay macro/bóng tỉ lệ theo mẫu 80 mm; tách thước khỏi cá và kiểm tra ảnh không cắt nhãn.
 - `node engine/cine3d/tools/test-assets.mjs SV019 SV020 SV036`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs SV019 SV020 --out <thư mục>`: exit 0. Đã mở 6 góc trước/sau và ảnh hồi quy SV020. Ảnh cuối SV019 sửa bố cục, FAST/CPU 0.913 s, 9.360 tam giác.
 - Máy quay tĩnh 8, ánh sáng 8; hình thể/tỉ lệ/vật liệu 7/7/7. Chưa chấm chuyển động, chưa đạt sản xuất. Tổng **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lượt kế ưu tiên SV067 hoặc BC005, không dựng/đăng phim.
+
+### 20/12 — Lượt QA 06:15, BC005 (BD-L001)
+- CI của SV019 [50547344180](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50547344180) kết luận success. Thêm tùy chọn nền trầm tích, sỏi nhỏ thưa, đèn thiết bị có suy giảm, sương che rìa và ba góc phân biệt. Preset cũ không đổi nếu không bật tùy chọn.
+- `node engine/cine3d/tools/test-assets.mjs BC005 BC004 BC018`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs BC005 BC004 --out <thư mục>`: exit 0. Ocean có 27 cấu hình. Đã mở ba góc trước/sau và ảnh hồi quy BC004. Sau khi bỏ vân lặp, ảnh cuối BC005 1.084 s FAST/CPU, 18.912 tam giác.
+- Máy quay tĩnh 8, ánh sáng 8, trầm tích còn thiếu chi tiết; chưa có chuỗi động để chấm, **chưa đạt sản xuất**. Kho **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lô kế ưu tiên SV067. Không dựng/đăng phim.
