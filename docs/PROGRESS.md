@@ -16,3 +16,11 @@
 - `bash engine/cine3d/ocean/run-benchmark.sh ocean-demo-001 FAST` — exit 1 tại cùng chỗ; chưa render frame nào.
 - Số still: 0; **không thể đánh giá hình**. Thời gian render / RAM đỉnh: **chưa đo**, cả hai lệnh dừng trước đoạn đo GNU time. Chi phí API: 0 USD.
 - Trạng thái: **HOLD — thiếu Chromium**. Theo chỉ thị dừng sau bước 2. Bước tiếp theo trên môi trường có Chromium chạy được: chạy lại hai benchmark FAST, xem still, ghi số đo thật; chỉ làm BD-L001 sau khi vượt cổng. Workbook không đổi. 0 phim pilot đạt QA; chưa đăng YouTube.
+
+## Ưu tiên: sửa Ocean V1 validation — 19/12/2026
+- [Run 50507839906](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50507839906), commit `ad43c4e`: job unit đạt; đã đọc log tám job render thất bại. Cả tám đã render xong các phân đoạn rồi dừng ở FFmpeg `assemble: concat copy failed` trước mix và QA. Cảnh demo-003 vẫn chạy tại thời điểm truy xuất đầu tiên.
+- Tải tám artifact qua GitHub API, kiểm tra ZIP và SHA-256 theo digest GitHub. Mỗi ZIP đều có hai JPG, `events.json` và `time.txt`; không có MP4 hoàn chỉnh, không có báo cáo QA cuối. Các lỗi 404 console trước đó không phải điểm pipeline dừng.
+- Nguyên nhân tái hiện: danh sách concat ở thư mục build trỏ đến file phần bằng đường dẫn tương đối từ thư mục Cine3D. FFmpeg đọc các đường dẫn tương đối từ chính thư mục chứa danh sách, lặp tiền tố thư mục, nên không tìm thấy MP4 phân đoạn.
+- Sửa `assemble_v2.mjs` dùng đường dẫn tuyệt đối cho từng MP4 phần. Thêm `bash engine/cine3d/ocean/test_assemble.sh` vào job unit, thử với hai MP4 nhỏ và đường dẫn chứa khoảng trắng. Mở điều kiện CI khi sửa file trong `engine/cine3d/tools/`.
+- Kiểm chứng cục bộ: mã cũ tái hiện exit 1; mã mới ghép stream-copy đúng 48/48 khung. Hồi quy pipeline FAST cục bộ: reef ghép 240 khung, −13,9 LUFS/−1,9 dBTP; demo-001 ghép 720/720 khung, −14,0 LUFS/−1,9 dBTP, ba bước QA exit 0 (QA hình thủ công khác với kết quả CI). Render demo-001 679,844 s; RSS đỉnh tiến trình con 382.328 KiB. Không commit MP4 hoặc artifact.
+- Đợi lượt CI mới cho bản sửa, giữ nguyên 9 cấu hình render và cổng QA. Tạm dừng kho tài sản đến khi cả 9 job render và unit đều xanh.
