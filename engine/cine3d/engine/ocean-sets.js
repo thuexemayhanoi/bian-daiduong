@@ -16,11 +16,63 @@ function mesh(g, geo, m, p, s) {
   const x=new THREE.Mesh(geo,m); x.position.set(...p); if(s)x.scale.set(...s);
   x.receiveShadow=true; g.add(x); return x;
 }
+// Open-water twilight, optional to preserve the framing of legacy scenes.
+function twilightColumn(r, mode){
+  const group=new THREE.Group();
+  const horizon=new THREE.Mesh(new THREE.SphereGeometry(145,32,18),new THREE.ShaderMaterial({
+    side:THREE.BackSide,depthWrite:false,fog:false,toneMapped:false,
+    uniforms:{down:{value:new THREE.Color('#030d19')},mid:{value:new THREE.Color('#10334c')},up:{value:new THREE.Color('#30627a')}},
+    vertexShader:`varying vec3 vDirection;
+      void main(){vDirection=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+    fragmentShader:`varying vec3 vDirection;uniform vec3 down,mid,up;
+      void main(){float y=normalize(vDirection).y;
+        vec3 c=mix(mid,up,smoothstep(-.12,.85,y));
+        c=mix(c,down,smoothstep(.0,.9,-y));
+        gl_FragColor=vec4(c,1.);
+        #include <colorspace_fragment>
+      }`
+  }));
+  horizon.name='twilight-diffuse-ambient';horizon.renderOrder=-10;group.add(horizon);
+  const dust=[];
+  if(mode!=='off'){
+    // A soft, irregular alpha kernel avoids square point sprites in the close layer.
+    const edge=24,pixels=new Uint8Array(edge*edge*4);
+    for(let j=0;j<edge;j++)for(let i=0;i<edge;i++){
+      const x=(i+.5)/edge*2-1,y=(j+.5)/edge*2-1;
+      const k=(j*edge+i)*4;
+      pixels[k]=pixels[k+1]=pixels[k+2]=255;
+      pixels[k+3]=Math.round(255*Math.pow(Math.max(0,1-Math.hypot(x*1.08,y*.93)),1.75));
+    }
+    const sprite=new THREE.DataTexture(pixels,edge,edge,THREE.RGBAFormat);
+    sprite.minFilter=sprite.magFilter=THREE.LinearFilter;sprite.needsUpdate=true;
+    for(const [count,width,range,radius,opacity,speed] of [
+      [mode==='full'?600:240,60,52,.105,.41,.22],
+      [mode==='full'?180:72,26,21,.135,.40,.39],
+    ]){
+      const points=new Float32Array(count*3);
+      for(let i=0;i<count;i++){
+        points[i*3]=(r()-.5)*width;points[i*3+1]=(r()-.5)*range;points[i*3+2]=(r()-.5)*width;
+      }
+      const geo=new THREE.BufferGeometry();
+      geo.setAttribute('position',new THREE.BufferAttribute(points,3));
+      const o=new THREE.Points(geo,new THREE.PointsMaterial({
+        color:'#96b7c5',map:sprite,size:radius,transparent:true,opacity,depthWrite:false,
+      }));
+      o.name='twilight-marine-snow';dust.push({o,speed});group.add(o);
+    }
+  }
+  return {group,props:{},anchors:{},bg:'#10334c',
+    update(t){for(const {o,speed} of dust)o.position.set(.55*Math.sin(speed*t),-.34*Math.sin(speed*t*.6),.45*Math.cos(speed*t*.8));},
+    fog:{color:'#10334c',near:5,far:54},
+    light:{sky:'#7098b0',ground:'#071522',fill:.38,sun:'#8db8d0',sunI:.12,sunDir:[0,7,2],rim:'#69abc1',rimI:.14,shadowExtent:12},
+  };
+}
 export function oceanSet(name, look, options={}) {
   const [bg,ground,near,far,sunI,shallow]=CONFIG[name];
   const G=new THREE.Group(), r=rng(Number(options.seed??741)>>>0), props={};
   const mode=options.waterFX??'basic';
   if(!['off','basic','full'].includes(mode))throw new Error('invalid waterFX');
+  if(name==='twilight_zone'&&options.midwaterColumn===true)return twilightColumn(r,mode);
   const movers=[], beams=[], drifting=[];
   const rock=new THREE.IcosahedronGeometry(1,1);
   const floor=new THREE.PlaneGeometry(90,90,24,24);

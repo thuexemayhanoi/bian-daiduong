@@ -101,3 +101,8 @@
 - Sửa DH005: mặt bên cá cái, đầu/miệng lớn, răng nhọn, cuống ngắn và đầu mồi hình bầu; dùng nhãn số trùng màu thay dây giao nhau. Đã mở ảnh trước/sau cả 16:9 và 9:16; FAST/CPU 1.022 s. Đạt **sơ đồ tĩnh**, không dùng đo mẫu và không đánh giá chuyển động.
 - `node engine/cine3d/tools/asset_preview.mjs DH005 --out <thư mục ảnh>`; `node engine/cine3d/tools/test-assets.mjs DH005 DH002 DH006`; `node engine/cine3d/ocean/test-ocean.mjs`: qua. Sửa một lỗi đồng bộ nhãn với metadata rồi chạy lại.
 - Kho gốc: **8 đạt tĩnh / 148 chưa đạt / 5 chờ duyệt nghe**. Không mở cổng phim. Lô tiếp theo ưu tiên SV001 hoặc BC004 theo hàng đợi BD-L001.
+
+### 20/12 — QA theo giờ, lô BC004 (BD-L001)
+- Sửa cột nước chạng vạng: chế độ nguồn tùy chọn bỏ đáy/đá, ánh sáng tán xạ phụ thuộc hướng nhìn, hai lớp tuyết biển hạt mềm. Cảnh cũ dùng preset mặc định không đổi. Đã mở ảnh FAST trước/sau và cả ba góc cuối; 0.543 s, 1280×870.
+- `node engine/cine3d/tools/test-assets.mjs BC004 BC003 BC005`; `node engine/cine3d/ocean/test-ocean.mjs`; `node engine/cine3d/tools/asset_preview.mjs --out <thư mục> BC004`: exit 0 (24 cấu hình môi trường, gồm 3 chế độ cột nước).
+- BC004 cải thiện nhưng **chưa đạt** (ánh sáng 8/9, thiên nhiên 7/8, chưa chấm chuyển động). Tổng **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lượt tiếp theo ưu tiên SV001; không dựng phim, không đăng YouTube.

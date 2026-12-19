@@ -3,24 +3,24 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.921,
+  "elapsed_sec": 0.543,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    0,
-    0,
-    0
+    1088,
+    1088,
+    1088
   ],
   "visual_review": "Chưa đạt",
   "scores": {
     "Tỉ lệ": 8,
-    "Màu/chất liệu": 7,
+    "Màu/chất liệu": 8,
     "Chuyển động": null,
-    "Ánh sáng": 6,
-    "Kiến trúc": 7,
-    "Thiên nhiên": 6
+    "Ánh sáng": 8,
+    "Kiến trúc": 8,
+    "Thiên nhiên": 7
   },
-  "notes": "Ba vòng. Đã bỏ đáy biển sai trong khung midwater; ánh sáng và khoảng cách giữa ba góc chưa đủ phân biệt. Fix vẫn giới hạn trong cảnh preview.",
-  "continuous_motion": "PENDING"
+  "continuous_motion": "PENDING",
+  "notes": "Ba hướng nhìn có nền sáng tán xạ khác nhau, không đáy biển và không tia nắng trực tiếp. Hạt mềm hai lớp nhưng cột nước vẫn quá phẳng khi nhìn ngang; chưa đạt ánh sáng 9 và thiên nhiên 8. Không suy từ ảnh ra chuyển động."
 }

@@ -16,6 +16,14 @@ for(const k of Object.keys(OCEAN_SETS))for(const mode of ['off','basic','full'])
   a.update(4);const first=snap(a.group);a.update(9);a.update(4);
   assert(valid(first));assert.deepEqual(snap(a.group),first);
 }
+for(const [mode,snow] of [['off',0],['basic',2],['full',2]]){
+  const scene=OCEAN_SETS.twilight_zone(look,{seed:9104,waterFX:mode,midwaterColumn:true});
+  assert.deepEqual(scene.group.children.filter(o=>o.isMesh).map(o=>o.name),['twilight-diffuse-ambient']);
+  assert.equal(scene.group.children.filter(o=>o.isPoints).length,snow);
+  scene.update(3);const frame=snap(scene.group);assert(valid(frame));
+  scene.update(9);if(snow)assert.notDeepEqual(snap(scene.group),frame);
+  scene.update(3);assert.deepEqual(snap(scene.group),frame);
+}
 const acts=['idle_swim','cruise','turn_left','turn_right','dive','rise','attack_surge','pulse','tentacle_drift','grab','glide','coil','sway'];
 for(const k of MARINE_KINDS){
   const a=makeCharacter(look,{kind:k,seed:7,scale:1.2});
@@ -40,4 +48,4 @@ for(const id of ['ocean-demo-001','ocean-demo-002','ocean-demo-003','bench-reef'
     assert.equal(b.path[0][0],0);assert.equal(b.path.at(-1)[0],f.dur);
   }
 }
-console.log('PASS: 21 environment configurations, six marine rigs, deterministic pose, school, camera and six manifests; not visual QA.');
+console.log('PASS: 24 environment configurations, six marine rigs, deterministic pose, school, camera and six manifests; not visual QA.');
