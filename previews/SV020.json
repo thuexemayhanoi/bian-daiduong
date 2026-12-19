@@ -3,26 +3,28 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.736,
+  "elapsed_sec": 1.083,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    3256,
-    3256,
-    3256,
-    3256,
-    3256,
-    3256
+    2464,
+    2464,
+    2464,
+    2464,
+    2464,
+    2464
   ],
   "visual_review": "Chưa đạt",
   "scores": {
-    "Hình thể": 5,
+    "Hình thể": 6,
     "Tỉ lệ": 6,
     "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 6
+    "Máy quay tĩnh": 8,
+    "Ánh sáng": 7,
+    "Chuyển động": null
   },
-  "notes": "3 lượt. Đã tăng cỡ hiển thị và sửa vây; đầu/hàm vẫn là khối lược, thiếu đối chiếu chi tiết với mẫu cá đực.",
-  "continuous_motion": "PENDING"
+  "continuous_motion": "PENDING",
+  "basic_qa": "PENDING",
+  "notes": "Sáu góc đã mở. Cận cảnh không cắt đuôi, bỏ vạch chân trời giả; đường hàm liền, đầu/mắt/vây vẫn giản lược, vùng bụng còn tối. Chưa có chuỗi động, chưa đạt cơ bản toàn phần."
 }

@@ -40,13 +40,24 @@ try{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const envType=a.type==='set'||a.type==='effect';
+  const macro=a.id==='SV020';
   const presets=a.id==='AT006'?[['Phát sáng',0,0,0,.8],['Tuyết biển',0,0,0,1.5],['Tia nắng',0,0,0,2],['Sóng',0,0,0,1.4],['Băng',0,0,0,1.8],['Miệng phun',0,0,0,2.5]]:a.id==='BC003'?[['Nhìn ngang giữa tầng',.45,12,20,0],['Nhìn lên mặt biển',-1.05,3.5,13,1.3],['Nhìn xuống tầng sâu',2.65,18,18,3]]:a.preset==='twilight_zone'?[['Nhìn lên · ánh tán xạ',.4,0,18,0],['Nhìn ngang · cột nước',-1.1,0,18,1.3],['Nhìn xuống · tầng tối',2.65,0,18,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.builder==='fossil-tooth'?[['Mặt ngoài',.18],['Mặt cạnh',1.55],['Mặt trong',3.03]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':a.id==='SV071'?'Co thân minh họa':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
   if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
   const scene=new THREE.Scene();scene.background=new THREE.Color(a.type==='set'?'#153a58':'#263e46');
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
-  const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);if(a.builder==='seadevil-male')key.intensity=3.15;key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
+  const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
   const rim=new THREE.DirectionalLight('#62c4fa',1.65);rim.position.set(3,4,-4);scene.add(rim);
   if(a.id==='SV001'){key.color.set('#c4e4e6');key.intensity=2.8;rim.color.set('#91c7e8');rim.intensity=2.4;const soft=new THREE.DirectionalLight('#9bbdc9',1.1);soft.position.set(-5,.8,1);scene.add(soft);}
+  if(macro){
+    amb.color.set('#d2e6ec');amb.groundColor.set('#47616b');amb.intensity=2.05;
+    key.color.set('#e4eef3');key.position.set(-3,3,4);key.intensity=2.85;
+    // Meter-scale shadow frustum and bias do not resolve a 25 mm subject.
+    Object.assign(key.shadow.camera,{left:-.019,right:.019,top:.019,bottom:-.019,near:.025,far:.14});
+    key.position.multiplyScalar(.015);key.target.position.set(0,.066,0);key.position.add(key.target.position);scene.add(key.target);
+    key.shadow.camera.updateProjectionMatrix();key.shadow.normalBias=.000015;key.shadow.bias=-.00004;
+    rim.color.set('#9bd2eb');rim.intensity=2.05;
+    const fill=new THREE.DirectionalLight('#b8d4e1',1.45);fill.position.set(4,-.5,2);scene.add(fill);
+  }
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(160,160),new THREE.MeshStandardMaterial({color:'#385a5b',roughness:.78}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;ground.receiveShadow=true;
   let model, tick, size, draftCameras, previewGroups;
   if(envType&&(a.builder==='set-draft'||a.builder==='effect-sampler'||a.builder==='temperate-rock-reef')){
@@ -66,7 +77,7 @@ try{
     scene.background=new THREE.Color(env.fog?.color??a.background??'#143650');
     if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
   } else {
-    if(a.id==='SV001')scene.background=new THREE.Color('#204457');else scene.add(ground);
+    if(a.id==='SV001')scene.background=new THREE.Color('#204457');else if(macro)scene.background=new THREE.Color('#25495d');else scene.add(ground);
     if(a.builder==='engine-kind'){model=makeCharacter(LOOKS.photoreal,{...a.spec});tick=(t,act)=>pose(model,{T:t,u:.63,action:act});}
     else{const o=buildPreviewAsset(a);model=o.group;tick=o.update;}
     const box=new THREE.Box3().setFromObject(model);
@@ -88,8 +99,9 @@ try{
     tick(t0??0,d0??'idle_swim');
     const b=new THREE.Box3().setFromObject(model),center=b.getCenter(new THREE.Vector3());const span=Math.max(.011,b.getSize(new THREE.Vector3()).length());
     let dist=span*(a.type==='human'?2.02:1.22);
-    if(a.type==='ship'){
-      const out=new THREE.Vector3(Math.sin(ang),.20,Math.cos(ang)).normalize();
+    if(a.type==='ship'||macro){
+      const pitch=macro?[.06,.05,.12,.23,.11,.15][stat.views-1]:.20;
+      const out=new THREE.Vector3(Math.sin(ang),pitch,Math.cos(ang)).normalize();
       const right=new THREE.Vector3().crossVectors(new THREE.Vector3(0,1,0),out).normalize();
       const up=new THREE.Vector3().crossVectors(out,right).normalize();
       const v=Math.tan(camera.fov*Math.PI/360),h=v*camera.aspect;
@@ -98,9 +110,10 @@ try{
         const q=new THREE.Vector3(x,y,z).sub(center);
         dist=Math.max(dist,q.dot(out)+Math.max(Math.abs(q.dot(right))/h,Math.abs(q.dot(up))/v));
       }
-      camera.position.copy(center).addScaledVector(out,Math.max(.015,dist)*1.17);
+      camera.position.copy(center).addScaledVector(out,Math.max(macro?.004:.015,dist)*(macro?1.20:1.17));
     }else camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);
-    camera.far=Math.max(430,camera.position.distanceTo(center)+span*2);
+    camera.near=macro?.0004:.001;
+    camera.far=macro?.25:Math.max(430,camera.position.distanceTo(center)+span*2);
     camera.lookAt(center);
    }
    camera.updateProjectionMatrix();renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
@@ -112,6 +125,7 @@ try{
      ctx.fillStyle='#d7b476';ctx.fillRect(x+21,floor-3,Math.max(2,a.length_m*px),3);
      ctx.fillStyle='#daeae6';const ht=1.8*px;ctx.beginPath();ctx.arc(x+48,floor-ht+3,Math.max(2,ht*.055),0,Math.PI*2);ctx.fill();ctx.fillRect(x+44,floor-ht+ht*.12,8,ht*.48);ctx.fillRect(x+42,floor-ht*.39,4,ht*.39);ctx.fillRect(x+50,floor-ht*.39,4,ht*.39);
      ctx.fillStyle='#fff0c9';ctx.fillText('1,8 m',x+56,floor-16);
+     if(macro){ctx.fillStyle='#132a32dd';ctx.fillRect(9,floor-20,99,27);ctx.fillStyle='#fff0c9';ctx.fillText('Cận cảnh · 25 mm',14,floor-3);}
      if(a.builder==='fossil-tooth'){
        // Separate macro ruler: fixed image normalization labeled independently of the 1 m inset.
        ctx.fillStyle='#132a32dd';ctx.fillRect(9,floor-34,121,43);

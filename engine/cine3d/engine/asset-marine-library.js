@@ -39,12 +39,12 @@ export function makeExtraMarine(def){
    return {group:g,update(t){body.rotation.y=.51*t;body.rotation.z=.18*Math.sin(t*.75);body.position.y=.028*Math.sin(t*.92);}};
  }
  const big=def.builder==='megalodon',male=def.builder==='seadevil-male';
- const skin=M(big?'#9cabae':male?'#806755':'#a9aaa4',{vertexColors:true});
+ const skin=M(big?'#9cabae':male?'#967d69':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
  const finMat=M(big?'#465560':male?'#45362e':'#6f7c82',{side:THREE.DoubleSide});
  const eyes=M('#0e151a',{roughness:.23}), iris=M(big?'#394751':male?'#4c4941':'#a4a399');
  const l=big?1.65:1.0, w=big?.30:male?.16:.16,h=big?.28:male?.24:.23;
- spindle([[-l,.002,.002],[-.68*l,w*.31,h*.30],[-.32*l,w*.84,h*.86],[0,w,h],[.36*l,w*.94,h*.82],[.60*l,w*.71,h*.53],[.87*l,w*.35,h*.35],[l,0,0]],skin,body);
- const tail=joint(body,-l*.84);const tf=fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,big?.75:male?.21:.38],[-.5*l,.08],[-.59*l,big?-.51:male?-.19:-.34],[-.22,-.083],[0,-.05]]);tf.rotation.y=-Math.PI/2;
+ spindle(male?[[-l,0,0],[-.91,.027,.042],[-.73,.063,.069],[-.53,.115,.117],[-.30,.146,.172],[-.06,.166,.207],[.19,.173,.197],[.40,.153,.167],[.58,.126,.128],[.74,.094,.092],[.88,.061,.059],[.97,.03,.032],[l,0,0]]:[[-l,.002,.002],[-.68*l,w*.31,h*.30],[-.32*l,w*.84,h*.86],[0,w,h],[.36*l,w*.94,h*.82],[.60*l,w*.71,h*.53],[.87*l,w*.35,h*.35],[l,0,0]],skin,body);
+ const tail=joint(body,-l*.84);const tf=fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,big?.75:male?.16:.38],[-.5*l,.08],[-.59*l,big?-.51:male?-.15:-.34],[-.22,-.083],[0,-.05]]);tf.rotation.y=-Math.PI/2;
  if(!male){
    if(!big){const adipose=fin(body,finMat,[[.55,h*.42],[.49,h*.75],[.39,h*.54],[.32,h*.39]]);adipose.rotation.y=-Math.PI/2;}
    const f=fin(body,finMat,[[.45*l,h*.51],[.09*l,h*(big?2.8:1.75)],[-.22*l,h*1.20],[-.53*l,h*.61]]);
@@ -63,7 +63,10 @@ export function makeExtraMarine(def){
      const phot=M('#a5dfd6',{emissive:'#63a9aa',emissiveIntensity:.45});
      for(let j=0;j<9;j++){const y=-h*(.38+.11*Math.sin(j));egg(body,phot,[sign*w*(.94-.044*j),y,.40-l*j*.126],[.014,.016,.018]);}
    }
-   if(male){ const lip=egg(body,finMat,[sign*w*.75,-h*.26,.78*l],[w*.13,.025,.11]);lip.rotation.y=sign*.25;const jaw=egg(body,eyes,[sign*w*.58,-h*.25,.75*l],[w*.42,h*.19,.13]);jaw.rotation.y=sign*.30;}
+   if(male){
+     const line=new THREE.CatmullRomCurve3([[sign*.14,-.061,.48],[sign*.109,-.064,.655],[sign*.074,-.053,.80],[sign*.039,-.036,.93],[0,-.024,.986]].map(v=>new THREE.Vector3(...v)));
+     mesh(body,new THREE.TubeGeometry(line,14,.004,6,false),M('#332925',{roughness:.86}));
+   }
  }
  return {group:g,update(t,action){const q=action==='attack_surge';tail.rotation.y=(q?.34:.21)*Math.sin(t*(big?4:7));body.rotation.y=.08*Math.sin(3.3*t);body.rotation.x=(q?-.11:0)+.04*Math.sin(4*t);}};
 }
