@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 ~$*.xlsx
 .DS_Store
+
+# Kết quả và môi trường local của Cine3D
+engine/**/build/
+engine/**/node_modules/
+.venv/
