@@ -29,3 +29,8 @@
 - [Run 50509666640](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509666640) dừng ở job unit: log `test_assemble.sh: line 11: ffmpeg: command not found`, exit 127; nhóm render bị bỏ qua, chưa phải lỗi render mới.
 - Commit `78249c0` kiểm tra cả `ffmpeg` lẫn `ffprobe` trước test unit. Nếu thiếu một trong hai, chạy `sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg`; in phiên bản hai chương trình vào log. Giữ nguyên 9 cấu hình render và các cổng QA.
 - [Run 50509945052](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052) đã được GitHub tạo; đang chờ xác minh kết quả unit và 9 job render.
+
+### Xác minh Ocean CI hoàn tất (19/12/2026, 23:40 ICT)
+- [Ocean V1 validation 50509945052](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052), commit `78249c0`: **10/10 job thành công** (unit và 9/9 render). Bench reef, wreck và abyss đều đạt FAST + BALANCED; ba ocean demo đều đạt FAST. Không giảm QA hoặc ma trận.
+- API GitHub xác nhận đủ 9 artifact đang còn hạn, mỗi cấu hình có một gói; [xem log và artifacts của run](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50509945052).
+- Gỡ chặn kho 161 tài sản; tiếp tục từ lô pilot và kiểm tra ảnh riêng. CI xanh không thay cho QC hình thủ công; không dựng phim, không đăng YouTube.
