@@ -29,6 +29,11 @@ jobs:
         with: {node-version: '22'}
       - name: Isolated dependencies and tests
         run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | sed -n '1p'
+          ffprobe -version | sed -n '1p'
           npm install --prefix "$RUNNER_TEMP/ocean-unit" --no-save --ignore-scripts --no-audit --no-fund three@0.170.0
           ln -s "$RUNNER_TEMP/ocean-unit/node_modules" engine/cine3d/node_modules
           python3 -m venv "$RUNNER_TEMP/ocean-python"
