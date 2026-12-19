@@ -1,0 +1,15 @@
+{
+  "id": "NG010",
+  "type": "human",
+  "builder": "human-draft",
+  "label": "TRUYỀN THUYẾT · Người cá (truyền thuyết)",
+  "length_m": 1.95,
+  "measure_axis": "y",
+  "compiled_preview_only": true,
+  "evidence": "legend",
+  "draft_state": "unreviewed",
+  "actions": [
+    "idle",
+    "swim"
+  ]
+}

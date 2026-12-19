@@ -1,0 +1,29 @@
+{
+  "id": "SV042",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "plesio",
+  "shape": [
+    0.49,
+    0.37,
+    1.02,
+    2.73,
+    [
+      0.54,
+      0.5,
+      0.28
+    ],
+    1.04
+  ],
+  "tail": 0.61,
+  "length_m": 10,
+  "measure_axis": "z",
+  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "evidence": "Tái dựng",
+  "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
+  "color": "#477871",
+  "belly": "#a3bb9f",
+  "fin": "#386e69",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

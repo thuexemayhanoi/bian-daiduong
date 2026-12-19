@@ -1,0 +1,61 @@
+{
+  "id": "BC011",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "TÁI DỰNG CGI · bản nháp chưa duyệt hình",
+  "classification": "TÁI DỰNG CGI",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "port-royal",
+    "seed": 70239,
+    "background": "#3b665f",
+    "colors": [
+      "#766c53",
+      "#9a7161",
+      "#745441",
+      "#473f3a"
+    ],
+    "fogNear": 3,
+    "fogFar": 47,
+    "cameras": [
+      [
+        [
+          14,
+          7.8,
+          18
+        ],
+        [
+          0,
+          0.45,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          3.6,
+          14
+        ],
+        [
+          0,
+          0.95,
+          -2
+        ]
+      ],
+      [
+        [
+          0.8,
+          18.5,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

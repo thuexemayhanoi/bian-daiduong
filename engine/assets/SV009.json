@@ -1,0 +1,25 @@
+{
+  "id": "SV009",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "blob",
+  "species": "Psychrolutes",
+  "length_m": 0.29,
+  "measure_axis": "z",
+  "color": "#bc8b87",
+  "accent": "#894b50",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.29,
+    "h": 0.29,
+    "l": 0.69,
+    "nose": 0.86,
+    "eyeR": 0.045,
+    "dorsal": 1.36,
+    "head": 1.14
+  }
+}

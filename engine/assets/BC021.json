@@ -1,0 +1,61 @@
+{
+  "id": "BC021",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "bermuda-storm",
+    "seed": 71209,
+    "background": "#3a445b",
+    "colors": [
+      "#233749",
+      "#485a63",
+      "#bdd1da",
+      "#5d5f74"
+    ],
+    "fogNear": 5,
+    "fogFar": 56,
+    "cameras": [
+      [
+        [
+          16,
+          8,
+          20
+        ],
+        [
+          0,
+          0.5,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          4.5,
+          13
+        ],
+        [
+          0,
+          1.75,
+          -3
+        ]
+      ],
+      [
+        [
+          2,
+          20,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

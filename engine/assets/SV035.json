@@ -1,0 +1,16 @@
+{
+  "id": "SV035",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "eel",
+  "variant": "moray",
+  "species": "Muraenidae",
+  "length_m": 0.95,
+  "measure_axis": "z",
+  "color": "#6f794d",
+  "accent": "#495c40",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

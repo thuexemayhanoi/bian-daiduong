@@ -1,0 +1,16 @@
+{
+  "id": "SV005",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "eel",
+  "variant": "gulper",
+  "species": "Eurypharynx pelecanoides",
+  "length_m": 0.66,
+  "measure_axis": "z",
+  "color": "#45536d",
+  "accent": "#536780",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

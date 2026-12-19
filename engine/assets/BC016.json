@@ -1,0 +1,61 @@
+{
+  "id": "BC016",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "TÁI DỰNG CGI · bản nháp chưa duyệt hình",
+  "classification": "TÁI DỰNG CGI",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "doggerland",
+    "seed": 70724,
+    "background": "#3b5b5a",
+    "colors": [
+      "#5c5f4f",
+      "#6a6e52",
+      "#81795d",
+      "#49554e"
+    ],
+    "fogNear": 3,
+    "fogFar": 47,
+    "cameras": [
+      [
+        [
+          14,
+          7.8,
+          18
+        ],
+        [
+          0,
+          0.45,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          3.6,
+          14
+        ],
+        [
+          0,
+          0.95,
+          -2
+        ]
+      ],
+      [
+        [
+          0.8,
+          18.5,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SV024",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "cephalopod",
+  "variant": "giantsquid",
+  "species": "Architeuthis dux",
+  "length_m": 8.8,
+  "measure_axis": "z",
+  "color": "#9d6c68",
+  "accent": "#bd8c89",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "DH004",
+  "type": "graphic",
+  "builder": "geo-timeline",
+  "title": "Dòng thời gian Neogen",
+  "labels": [
+    "Miocen",
+    "Pliocen",
+    "Khoảng 23,04 triệu năm",
+    "5,333 triệu năm",
+    "2,58 triệu năm"
+  ],
+  "label": "Bản nháp procedural · chưa duyệt",
+  "million_years": [
+    23.04,
+    5.333,
+    2.58
+  ]
+}

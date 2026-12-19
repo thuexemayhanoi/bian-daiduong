@@ -1,0 +1,12 @@
+{
+  "id": "DH007",
+  "type": "graphic",
+  "builder": "source-card",
+  "title": "Nguồn kiểm chứng",
+  "labels": [
+    "NOAA Ocean Exploration",
+    "GEBCO",
+    "International Commission on Stratigraphy"
+  ],
+  "label": "Bản nháp procedural · chưa duyệt"
+}

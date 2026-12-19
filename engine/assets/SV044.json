@@ -1,0 +1,29 @@
+{
+  "id": "SV044",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "ichthyosaur",
+  "shape": [
+    0.54,
+    0.48,
+    1.43,
+    0.07,
+    [
+      0.73,
+      0.9,
+      0.73
+    ],
+    0.74
+  ],
+  "tail": 0.96,
+  "length_m": 8,
+  "measure_axis": "z",
+  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "evidence": "Tái dựng",
+  "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
+  "color": "#475e6f",
+  "belly": "#bdd1cd",
+  "fin": "#43546c",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

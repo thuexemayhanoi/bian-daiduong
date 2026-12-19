@@ -1,0 +1,61 @@
+{
+  "id": "BC017",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "TRUYỀN THUYẾT · bản nháp chưa duyệt hình",
+  "classification": "TRUYỀN THUYẾT",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "atlantis",
+    "seed": 70821,
+    "background": "#294b64",
+    "colors": [
+      "#526d70",
+      "#859cac",
+      "#bdad87",
+      "#5c7887"
+    ],
+    "fogNear": 3,
+    "fogFar": 47,
+    "cameras": [
+      [
+        [
+          16,
+          9,
+          19
+        ],
+        [
+          0,
+          0.4,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          4,
+          16
+        ],
+        [
+          0,
+          0.5,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          24,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

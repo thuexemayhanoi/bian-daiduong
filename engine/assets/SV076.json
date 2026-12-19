@@ -1,0 +1,14 @@
+{
+  "id": "SV076",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
+  "evidence": "composite",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.fisheries.noaa.gov/species/longfin-squid",
+    "https://www.mbl.edu/research/research-organisms/longfin-squid"
+  ],
+  "species_reference": "Doryteuthis pealeii"
+}

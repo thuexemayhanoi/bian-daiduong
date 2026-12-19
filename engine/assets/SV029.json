@@ -1,0 +1,26 @@
+{
+  "id": "SV029",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "sail",
+  "species": "Istiophorus platypterus",
+  "length_m": 2.1,
+  "measure_axis": "z",
+  "color": "#718aae",
+  "accent": "#335d92",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.205,
+    "h": 0.23,
+    "l": 1.04,
+    "nose": 0.9,
+    "eyeR": 0.042,
+    "dorsal": 3.63,
+    "tail": 1.65,
+    "speed": 6.5
+  }
+}

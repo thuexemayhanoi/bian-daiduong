@@ -1,0 +1,16 @@
+{
+  "id": "SV032",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "benthic",
+  "variant": "mantis",
+  "species": "Stomatopoda",
+  "length_m": 0.18,
+  "measure_axis": "z",
+  "color": "#587c6a",
+  "accent": "#bd6664",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "SV002",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "fang",
+  "species": "Anoplogaster cornuta",
+  "length_m": 0.15,
+  "measure_axis": "z",
+  "color": "#4d4845",
+  "accent": "#403847",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.28,
+    "h": 0.34,
+    "l": 0.73,
+    "nose": 0.91,
+    "eyeR": 0.043,
+    "dorsal": 1.55,
+    "head": 1.19
+  }
+}

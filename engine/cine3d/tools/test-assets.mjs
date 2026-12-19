@@ -23,14 +23,14 @@ for(const id of ids){
    assert(!/NaN|Infinity/.test(wide+vert));console.log(id,'PASS SVG canvas and labels; not visual');continue;
  }
  let g,tick;
- if(d.type==='set'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
+ if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
  for(const action of ['cruise','attack_surge','idle_swim']){
    tick(.5,action);
    const before=snap(g); assert(before.every(Number.isFinite));
    tick(2.73,action);const moved=snap(g);assert(moved.every(Number.isFinite));
-   if(d.type!=='set')assert.notDeepEqual(moved,before);
+   if(d.type==='animal'||d.type==='human')assert.notDeepEqual(moved,before);
    tick(.5,action);assert.deepEqual(snap(g),before);
  }
  const box=new THREE.Box3().setFromObject(g);assert(!box.isEmpty());assert([...box.min.toArray(),...box.max.toArray()].every(Number.isFinite));

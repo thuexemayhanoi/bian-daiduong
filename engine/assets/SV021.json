@@ -1,0 +1,25 @@
+{
+  "id": "SV021",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "white",
+  "species": "Carcharodon carcharias",
+  "length_m": 4.25,
+  "measure_axis": "z",
+  "color": "#8296a4",
+  "accent": "#526979",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.25,
+    "h": 0.29,
+    "l": 1.11,
+    "nose": 0.93,
+    "eyeR": 0.039,
+    "dorsal": 2.12,
+    "flipper": 2.6
+  }
+}

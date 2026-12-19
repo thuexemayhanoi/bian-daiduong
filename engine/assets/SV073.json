@@ -1,0 +1,17 @@
+{
+  "id": "SV073",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tham chiếu · bản nháp chưa duyệt",
+  "evidence": "reference",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.fisheries.noaa.gov/species/green-turtle",
+    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/green-turtle"
+  ],
+  "species_reference": "Chelonia mydas",
+  "length_m": 1.18,
+  "measure_axis": "z",
+  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+}

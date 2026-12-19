@@ -1,0 +1,26 @@
+{
+  "id": "SV010",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "snailfish",
+  "species": "Liparidae",
+  "length_m": 0.24,
+  "measure_axis": "z",
+  "color": "#bc9daa",
+  "accent": "#cf98a0",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.23,
+    "h": 0.27,
+    "l": 0.82,
+    "nose": 0.86,
+    "eyeR": 0.036,
+    "dorsal": 1.26,
+    "head": 1.13,
+    "tail": 0.72
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SV069",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tái dựng giả thuyết · bản nháp",
+  "evidence": "reconstruction",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.sciencedirect.com/science/article/pii/S0031018216305417",
+    "https://doi.org/10.1111/joa.12622",
+    "https://science.mnhn.fr/taxon/species/piscobalaena/nana"
+  ],
+  "species_reference": "Piscobalaena nana",
+  "length_m": 2.5,
+  "measure_axis": "z",
+  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "SV063",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "Truyền thuyết · CGI bản nháp",
+  "evidence": "legend",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.metmuseum.org/art/collection/search/75355",
+    "https://collections.tepapa.govt.nz/category/303346"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "SV037",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "mosasaur",
+  "shape": [
+    0.46,
+    0.42,
+    1.36,
+    0.12,
+    [
+      0.84,
+      0.77,
+      0.68
+    ],
+    0.71
+  ],
+  "tail": 1.28,
+  "length_m": 10,
+  "measure_axis": "z",
+  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "evidence": "Tái dựng",
+  "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
+  "color": "#536764",
+  "belly": "#a4b4a4",
+  "fin": "#435555",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

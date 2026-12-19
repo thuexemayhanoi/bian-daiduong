@@ -1,0 +1,15 @@
+{
+  "id": "AT006",
+  "type": "effect",
+  "builder": "effect-sampler",
+  "title": "Hiệu ứng đại dương",
+  "labels": [
+    "Sinh vật phát sáng",
+    "Tuyết biển",
+    "Tia nắng/vân sáng",
+    "Sóng bão",
+    "Băng",
+    "Khói miệng phun"
+  ],
+  "label": "Bản nháp procedural · chưa duyệt"
+}

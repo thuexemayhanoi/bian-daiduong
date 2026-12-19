@@ -1,0 +1,26 @@
+{
+  "id": "SV026",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "tiger",
+  "species": "Galeocerdo cuvier",
+  "length_m": 3.2,
+  "measure_axis": "z",
+  "color": "#777e76",
+  "accent": "#58656e",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.29,
+    "h": 0.28,
+    "l": 1.08,
+    "nose": 0.87,
+    "eyeR": 0.036,
+    "dorsal": 1.95,
+    "head": 1.06,
+    "flipper": 2.4
+  }
+}

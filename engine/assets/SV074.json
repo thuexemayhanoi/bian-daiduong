@@ -1,0 +1,17 @@
+{
+  "id": "SV074",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tham chiếu · bản nháp chưa duyệt",
+  "evidence": "reference",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+    "https://aqua.org/explore/animals/atlantic-bottlenose-dolphin"
+  ],
+  "species_reference": "Tursiops truncatus",
+  "length_m": 2.8,
+  "measure_axis": "z",
+  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+}

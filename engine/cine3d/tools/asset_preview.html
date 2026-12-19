@@ -39,15 +39,20 @@ try{
  }else{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
-  const presets=a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:a.type==='set'?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
+  const envType=a.type==='set'||a.type==='effect';
+  const presets=a.preset==='twilight_zone'?[['Toàn cảnh giữa tầng',.4,14,17,0],['Nhìn lên',-1.1,13,11,1.3],['Nhìn ngang',2.65,14,13,3]]:envType?[['Toàn cảnh',.45,12,20,0],['Sát đáy',-1.05,3.5,13,1.3],['Góc cao',2.65,18,18,3]]:a.type==='ship'?[['Mũi',.35],['Mạn',1.55],['Đuôi',3.03]]:a.type==='human'?[['Đứng',.45,0,'idle'],['Bơi / làm việc',1.25,1.3,'swim']]:[['Chính diện',.04],['Hông phải',1.48],['Từ sau',2.88],['Chéo trái',-.78],[a.builder==='marine-floc'?'Trôi trong nước':'Thế bơi',1.05,1.15,'cruise'],[a.builder==='marine-floc'?'Xoay theo dòng nước':'Thế phản ứng / tấn công',-.85,1.75,'attack_surge']];
   if(presets.length===2)panel.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
   const scene=new THREE.Scene();scene.background=new THREE.Color(a.type==='set'?'#153a58':'#263e46');
   const amb=new THREE.HemisphereLight('#ecf8ff','#213342',1.55);scene.add(amb);
   const key=new THREE.DirectionalLight('#ffe9be',2.35);key.position.set(-4,7,4);if(a.builder==='seadevil-male')key.intensity=3.15;key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0005;scene.add(key);
   const rim=new THREE.DirectionalLight('#62c4fa',1.65);rim.position.set(3,4,-4);scene.add(rim);
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(160,160),new THREE.MeshStandardMaterial({color:'#385a5b',roughness:.78}));ground.rotation.x=-Math.PI/2;ground.position.y=-.02;ground.receiveShadow=true;
-  let model, tick, size;
-  if(a.type==='set'){
+  let model, tick, size, draftCameras;
+  if(envType&&(a.builder==='set-draft'||a.builder==='effect-sampler')){
+    const d=buildPreviewAsset(a);model=d.group;tick=d.update;draftCameras=d.cameras;
+    if(d.background)scene.background=new THREE.Color(d.background);
+    if(d.fog)scene.fog=d.fog;
+  }else if(a.type==='set'){
     const build=OCEAN_SETS[a.preset];if(!build)throw Error('Ocean preset unavailable: '+a.preset);
     const env=build(LOOKS.photoreal,{...a.options,waterFX:'basic'});model=env.group;tick=t=>env.update(t);
     if(a.preset==='twilight_zone'){
@@ -75,14 +80,27 @@ try{
   scene.add(model);
   const camera=new THREE.PerspectiveCamera(35,4/3,.001,430);
   for(const [name,ang,t0,d0,tSet] of presets){
-   const canvas=add(name+(a.length_m?' · chiều đo '+a.length_m+' m':''),400,presets.length<=3?486:313);
+   const canvas=add(name+(a.length_m?' · chiều đo '+a.length_m+' m':''),400,a.type==='human'?390:presets.length<=3?486:313);
    const ctx=canvas.getContext('2d');renderer.setSize(canvas.width,canvas.height,false);camera.aspect=canvas.width/canvas.height;
-   if(a.type==='set'){tick(tSet);camera.position.set(Math.sin(ang)*d0,t0,Math.cos(ang)*d0);camera.lookAt(0,a.preset==='twilight_zone'?(name==='Nhìn lên'?21:11):2,0);}
+   if(envType&&draftCameras?.[stat.views-1]){const c=draftCameras[stat.views-1];tick(tSet);camera.position.set(...c.position);camera.lookAt(...c.target);}
+   else if(envType){tick(tSet);camera.position.set(Math.sin(ang)*d0,t0,Math.cos(ang)*d0);camera.lookAt(0,a.preset==='twilight_zone'?(name==='Nhìn lên'?21:11):2,0);}
    else{
     tick(t0??0,d0??'idle_swim');
     const b=new THREE.Box3().setFromObject(model),center=b.getCenter(new THREE.Vector3());const span=Math.max(.011,b.getSize(new THREE.Vector3()).length());
-    const dist=span*1.22;
-    camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);camera.lookAt(center);
+    let dist=span*(a.type==='human'?2.02:1.22);
+    if(a.type==='ship'){
+      const out=new THREE.Vector3(Math.sin(ang),.20,Math.cos(ang)).normalize();
+      const right=new THREE.Vector3().crossVectors(new THREE.Vector3(0,1,0),out).normalize();
+      const up=new THREE.Vector3().crossVectors(out,right).normalize();
+      const v=Math.tan(camera.fov*Math.PI/360),h=v*camera.aspect;
+      dist=0;
+      for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y])for(const z of [b.min.z,b.max.z]){
+        const q=new THREE.Vector3(x,y,z).sub(center);
+        dist=Math.max(dist,q.dot(out)+Math.max(Math.abs(q.dot(right))/h,Math.abs(q.dot(up))/v));
+      }
+      camera.position.copy(center).addScaledVector(out,Math.max(.015,dist)*1.17);
+    }else camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);
+    camera.lookAt(center);
    }
    camera.updateProjectionMatrix();renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
    if(a.length_m){

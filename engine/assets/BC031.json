@@ -1,0 +1,61 @@
+{
+  "id": "BC031",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "TRUYỀN THUYẾT · bản nháp chưa duyệt hình",
+  "classification": "TRUYỀN THUYẾT",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "sailing-era",
+    "seed": 72179,
+    "background": "#657c91",
+    "colors": [
+      "#2f4d64",
+      "#6a8090",
+      "#bed3da",
+      "#5d6d75"
+    ],
+    "fogNear": 5,
+    "fogFar": 56,
+    "cameras": [
+      [
+        [
+          16,
+          8,
+          20
+        ],
+        [
+          0,
+          0.5,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          4.5,
+          13
+        ],
+        [
+          0,
+          1.75,
+          -3
+        ]
+      ],
+      [
+        [
+          2,
+          20,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

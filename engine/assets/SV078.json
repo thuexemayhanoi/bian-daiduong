@@ -1,0 +1,13 @@
+{
+  "id": "SV078",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
+  "evidence": "composite",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/bat-star",
+    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/warty-sea-cucumber"
+  ]
+}

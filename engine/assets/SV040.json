@@ -1,0 +1,29 @@
+{
+  "id": "SV040",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "pliosaur",
+  "shape": [
+    0.49,
+    0.42,
+    1.12,
+    0.13,
+    [
+      0.89,
+      0.81,
+      0.68
+    ],
+    0.87
+  ],
+  "tail": 0.54,
+  "length_m": 6,
+  "measure_axis": "z",
+  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "evidence": "Tái dựng",
+  "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
+  "color": "#4c7071",
+  "belly": "#b1b7a3",
+  "fin": "#45616a",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

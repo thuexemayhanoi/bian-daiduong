@@ -1,0 +1,16 @@
+{
+  "id": "SV012",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "eel",
+  "variant": "frilled",
+  "species": "Chlamydoselachus anguineus",
+  "length_m": 1.45,
+  "measure_axis": "z",
+  "color": "#685b5f",
+  "accent": "#625668",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

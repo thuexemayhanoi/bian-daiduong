@@ -1,0 +1,61 @@
+{
+  "id": "BC018",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "hadal",
+    "seed": 70918,
+    "background": "#101f30",
+    "colors": [
+      "#2a3d4c",
+      "#3f4c57",
+      "#5c646b",
+      "#263645"
+    ],
+    "fogNear": 3,
+    "fogFar": 30,
+    "cameras": [
+      [
+        [
+          12,
+          5.8,
+          17
+        ],
+        [
+          0,
+          0.2,
+          0
+        ]
+      ],
+      [
+        [
+          -10,
+          2.8,
+          14
+        ],
+        [
+          0,
+          0.5,
+          -4
+        ]
+      ],
+      [
+        [
+          2,
+          17.5,
+          10
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

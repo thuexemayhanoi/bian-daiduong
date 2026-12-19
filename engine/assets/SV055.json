@@ -1,0 +1,14 @@
+{
+  "id": "SV055",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "jormungandr",
+  "label": "Truyền thuyết • CGI minh họa • không phải ảnh tư liệu",
+  "evidence": "Truyền thuyết",
+  "color": "#4c7169",
+  "belly": "#a9b9ab",
+  "fin": "#375546",
+  "bone": "#d8d1a1",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

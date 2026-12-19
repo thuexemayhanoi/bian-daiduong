@@ -1,0 +1,29 @@
+{
+  "id": "SV045",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "basilosaurus",
+  "shape": [
+    0.41,
+    0.37,
+    1.44,
+    0.12,
+    [
+      0.63,
+      0.7,
+      0.55
+    ],
+    0.51
+  ],
+  "tail": 2.0,
+  "length_m": 17,
+  "measure_axis": "z",
+  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "evidence": "Tái dựng",
+  "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
+  "color": "#566d78",
+  "belly": "#bac5bc",
+  "fin": "#485e65",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

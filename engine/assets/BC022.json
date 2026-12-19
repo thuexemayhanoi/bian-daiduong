@@ -1,0 +1,61 @@
+{
+  "id": "BC022",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "sargasso",
+    "seed": 71306,
+    "background": "#588398",
+    "colors": [
+      "#2e5262",
+      "#7c6845",
+      "#a18448",
+      "#bd9d55"
+    ],
+    "fogNear": 5,
+    "fogFar": 56,
+    "cameras": [
+      [
+        [
+          16,
+          8,
+          20
+        ],
+        [
+          0,
+          0.5,
+          0
+        ]
+      ],
+      [
+        [
+          -13,
+          4.5,
+          13
+        ],
+        [
+          0,
+          1.75,
+          -3
+        ]
+      ],
+      [
+        [
+          2,
+          20,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

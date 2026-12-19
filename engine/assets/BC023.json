@@ -1,0 +1,61 @@
+{
+  "id": "BC023",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-1",
+  "visualReview": "PENDING",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "bluehole",
+    "seed": 71403,
+    "background": "#2b667d",
+    "colors": [
+      "#46667a",
+      "#6d827c",
+      "#93a48a",
+      "#0d283c"
+    ],
+    "fogNear": 3,
+    "fogFar": 47,
+    "cameras": [
+      [
+        [
+          12,
+          8,
+          17
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          -12,
+          3,
+          14
+        ],
+        [
+          0,
+          -4,
+          0
+        ]
+      ],
+      [
+        [
+          0.4,
+          22,
+          5
+        ],
+        [
+          0,
+          -2,
+          0
+        ]
+      ]
+    ]
+  }
+}

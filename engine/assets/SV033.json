@@ -1,0 +1,16 @@
+{
+  "id": "SV033",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "jelly",
+  "variant": "boxjelly",
+  "species": "Chironex fleckeri",
+  "length_m": 0.28,
+  "measure_axis": "y",
+  "color": "#b4d7d8",
+  "accent": "#9ebfcc",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

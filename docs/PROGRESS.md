@@ -56,3 +56,10 @@
 - 1 đạt: DH006 (SVG tĩnh, hai tỷ lệ khung). 4 chưa đạt: hình thể/ánh sáng ở cá, thiếu chi tiết ở Megalodon, cụm tuyết biển còn cứng và chưa dựng phù du sống. Ba vòng tối đa ở bốn mẫu sinh vật; chưa coi là asset sản xuất. Không dựng phim hoặc đăng YouTube.
 - Tổng (Đạt / Chưa đạt / Chưa làm): SV 0/5/75; PT 0/0/26; BC 0/2/29; NG 0/0/10; DH 2/1/5; AT 0/0/6. Toàn kho **2 / 8 / 151**.
 - Lô kế tiếp: nhóm pilot Megalodon/Kraken theo bảng AGENTS (cá voi con mồi, biển Neogen, mẫu răng, thước so sánh và Kraken); kiểm tra mã tương ứng trước khi dựng.
+
+## 20/12/2026 ICT — Dựng nhanh đồng loạt trước, sửa dần theo yêu cầu mới
+- Theo chỉ thị mới, hoàn thành lớp bản nháp của 151 mã còn lại trước khi chấm/chỉnh theo lô 5. Định nghĩa và tài liệu riêng: 75 SV, 26 PT, 29 BC, 10 NG, 5 DH và 6 AT. Cả 161 mã có định nghĩa hiện diện; giữ nguyên điểm của 10 mã pilot đã chấm.
+- Đã chạy `test-assets.mjs` trên toàn bộ 161 mã; PASS kỹ thuật. `test-ocean.mjs` và `test_audio.py` hồi quy PASS. Tất cả 151 lượt xem trước mới đã tạo JPG 1280×870 FAST trên CPU; log từng mã ở `previews/draft-index.json`, tái render bằng `engine/cine3d/tools/run-draft-library.sh`. Đây là mốc dựng bản nháp, chưa phải nghiệm thu hình ảnh. Một số ảnh đã mở để phát hiện cắt khung và hình bị thô; chưa chấm 151 mã.
+- AT001: đã tạo WAV mẫu Thiện Minh đúng mô hình VieNeu-TTS v3 Turbo offline, 2,96 s/48 kHz, chưa nghe duyệt. AT002–AT005: 11 mẫu WAV tự tổng hợp đã tạo và kiểm tra tín hiệu; AT005 không phải bản ghi NOAA. AT006 đã tạo cảnh thử 6 hiệu ứng. WAV thử và model để ngoài Git.
+- Đếm theo nhóm (Đạt / Chưa đạt / Đang làm / Chưa làm): SV 0/5/75/0; PT 0/0/26/0; BC 0/2/29/0; NG 0/0/10/0; DH 2/1/5/0; AT 0/0/6/0. Tổng **2/8/151/0**. Không sử dụng API trả phí, không dựng phim, không đăng YouTube.
+- Tiếp tục QA theo lô 5, ưu tiên Megalodon/Kraken: SV069, BC030, DH003, SV051 và PT018. Đối chiếu nguồn hình thái và tỉ lệ, mở ảnh, sửa rồi render lại; không tự nâng điểm. Lô này là checkpoint bản nháp đồng loạt theo chỉ thị mới; các lô tinh chỉnh lại commit/push theo từng nhóm 5 mã như yêu cầu gốc.

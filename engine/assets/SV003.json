@@ -1,0 +1,24 @@
+{
+  "id": "SV003",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "barreleye",
+  "species": "Macropinna microstoma",
+  "length_m": 0.13,
+  "measure_axis": "z",
+  "color": "#5f6f59",
+  "accent": "#718a78",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.24,
+    "h": 0.23,
+    "l": 0.74,
+    "nose": 0.89,
+    "eyeR": 0.047,
+    "dorsal": 1.45
+  }
+}

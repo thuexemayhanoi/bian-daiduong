@@ -1,0 +1,28 @@
+{
+  "id": "SV023",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "sperm",
+  "species": "Physeter macrocephalus",
+  "length_m": 13.0,
+  "measure_axis": "z",
+  "color": "#677783",
+  "accent": "#5c6771",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.29,
+    "h": 0.34,
+    "l": 1.13,
+    "nose": 0.91,
+    "eyeR": 0.028,
+    "dorsal": 1.3,
+    "head": 1.18,
+    "tail": 1.4,
+    "flipper": 1.5,
+    "speed": 2.25
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "DH001",
+  "type": "graphic",
+  "builder": "ocean-map",
+  "title": "Thái Bình Dương phía tây",
+  "labels": [
+    "Guam",
+    "Rãnh Mariana",
+    "Challenger Deep",
+    "Bản đồ định hướng, không dùng hàng hải"
+  ],
+  "label": "Bản nháp procedural · chưa duyệt",
+  "points": [
+    [
+      "Guam",
+      144.79,
+      13.44
+    ],
+    [
+      "Challenger Deep",
+      142.2,
+      11.35
+    ]
+  ],
+  "bounds": [
+    138,
+    151,
+    7,
+    19
+  ]
+}

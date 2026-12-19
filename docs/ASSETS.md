@@ -1,5 +1,7 @@
 # Sổ tài sản Bí Ẩn Đại Dương — 161 mã
 
+> Đợt dựng nhanh: “Đang làm” = có bản nháp chạy và đã xuất ảnh; không đồng nghĩa đạt QA. Sửa dần từng lô 5, với ảnh/điểm/đối chiếu nguồn. Các mã đã chấm trước đó giữ nguyên trạng thái.
+
 Nguồn mã và tên: `AGENTS.md`. Đặt định nghĩa ở `engine/assets/<MÃ>.json`, hồ sơ ở `docs/assets/<MÃ>.md`, ảnh ở `previews/<MÃ>.jpg`. Mã nào chưa có test hoặc chưa mở ảnh không được chấm Đạt. Dấu — là chưa có bằng chứng, không phải điểm 0.
 
 Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất liệu 8, chuyển động 7, ánh sáng/bóng đổ 9; bối cảnh thêm kiến trúc và thiên nhiên đều 8. Đối với tài sản tĩnh/âm thanh, ghi rõ mục không áp dụng và kiểm riêng tiêu chí chức năng. Mỗi mã tối đa ba vòng, ghi thật điểm và lỗi.
@@ -7,163 +9,163 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | Mã | Tên | Loại | File | Test | Ảnh | Điểm | Trạng thái | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
 | SV001 | Cá cần câu | Sinh vật | [JSON](../engine/assets/SV001.json) | [PASS kỹ thuật](../previews/SV001.json) | [JPG](../previews/SV001.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 7 | Chưa đạt | Hai vòng. Răng và mồi sáng nhận ra; đầu/thân còn khối cầu, răng đều, góc hông mờ, chuyển động chỉ kiểm chứng bằng pose và test. 1.551 s. [Nguồn](assets/SV001.md). |
-| SV002 | Cá răng nanh | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV003 | Cá mắt thùng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV004 | Cá rồng biển sâu | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV005 | Cá lươn bồ nông | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV006 | Mực ma cà rồng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV007 | Mực kính | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV008 | Bạch tuộc Dumbo | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV009 | Cá giọt nước | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV010 | Cá ốc biển sâu | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV011 | Cá mập yêu tinh | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV012 | Cá mập mang xếp | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV013 | Giun ống khổng lồ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV014 | Bọ chân đều khổng lồ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV015 | Sứa vương miện | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV016 | Sứa Atolla | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV017 | Cua Yeti | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV018 | Ốc chân vảy | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV002 | Cá răng nanh | Sinh vật | [JSON](../engine/assets/SV002.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV002.md). |
+| SV003 | Cá mắt thùng | Sinh vật | [JSON](../engine/assets/SV003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV003.md). |
+| SV004 | Cá rồng biển sâu | Sinh vật | [JSON](../engine/assets/SV004.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV004.md). |
+| SV005 | Cá lươn bồ nông | Sinh vật | [JSON](../engine/assets/SV005.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV005.md). |
+| SV006 | Mực ma cà rồng | Sinh vật | [JSON](../engine/assets/SV006.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV006.md). |
+| SV007 | Mực kính | Sinh vật | [JSON](../engine/assets/SV007.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV007.md). |
+| SV008 | Bạch tuộc Dumbo | Sinh vật | [JSON](../engine/assets/SV008.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV008.md). |
+| SV009 | Cá giọt nước | Sinh vật | [JSON](../engine/assets/SV009.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV009.md). |
+| SV010 | Cá ốc biển sâu | Sinh vật | [JSON](../engine/assets/SV010.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV010.md). |
+| SV011 | Cá mập yêu tinh | Sinh vật | [JSON](../engine/assets/SV011.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV011.md). |
+| SV012 | Cá mập mang xếp | Sinh vật | [JSON](../engine/assets/SV012.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV012.md). |
+| SV013 | Giun ống khổng lồ | Sinh vật | [JSON](../engine/assets/SV013.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV013.md). |
+| SV014 | Bọ chân đều khổng lồ | Sinh vật | [JSON](../engine/assets/SV014.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV014.md). |
+| SV015 | Sứa vương miện | Sinh vật | [JSON](../engine/assets/SV015.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV015.md). |
+| SV016 | Sứa Atolla | Sinh vật | [JSON](../engine/assets/SV016.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV016.md). |
+| SV017 | Cua Yeti | Sinh vật | [JSON](../engine/assets/SV017.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV017.md). |
+| SV018 | Ốc chân vảy | Sinh vật | [JSON](../engine/assets/SV018.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV018.md). |
 | SV019 | Cá đèn lồng | Sinh vật | [JSON](../engine/assets/SV019.json) | [PASS kỹ thuật](../previews/SV019.json) | [JPG](../previews/SV019.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng. 1.192 s. [Nguồn](assets/SV019.md). |
 | SV020 | Cá quỷ đen (Melanocetus) | Sinh vật | [JSON](../engine/assets/SV020.json) | [PASS kỹ thuật](../previews/SV020.json) | [JPG](../previews/SV020.jpg) | Hình thể 5; Tỉ lệ 6; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 6 | Chưa đạt | 3 lượt. Đã tăng cỡ hiển thị và sửa vây; đầu/hàm vẫn là khối lược, thiếu đối chiếu chi tiết với mẫu cá đực. 0.736 s. [Nguồn](assets/SV020.md). |
-| SV021 | Cá mập trắng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV022 | Cá voi sát thủ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV023 | Cá nhà táng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV024 | Mực khổng lồ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV025 | Mực ống khổng lồ Nam Cực | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV026 | Cá mập hổ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV027 | Cá mập đầu búa | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV028 | Cá kiếm | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV029 | Cá cờ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV030 | Cá barracuda | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV031 | Bạch tuộc vòng xanh | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV032 | Tôm bọ ngựa | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV033 | Sứa hộp | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV034 | Cá mặt quỷ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV035 | Lươn moray | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV021 | Cá mập trắng | Sinh vật | [JSON](../engine/assets/SV021.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV021.md). |
+| SV022 | Cá voi sát thủ | Sinh vật | [JSON](../engine/assets/SV022.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV022.md). |
+| SV023 | Cá nhà táng | Sinh vật | [JSON](../engine/assets/SV023.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV023.md). |
+| SV024 | Mực khổng lồ | Sinh vật | [JSON](../engine/assets/SV024.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV024.md). |
+| SV025 | Mực ống khổng lồ Nam Cực | Sinh vật | [JSON](../engine/assets/SV025.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV025.md). |
+| SV026 | Cá mập hổ | Sinh vật | [JSON](../engine/assets/SV026.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV026.md). |
+| SV027 | Cá mập đầu búa | Sinh vật | [JSON](../engine/assets/SV027.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV027.md). |
+| SV028 | Cá kiếm | Sinh vật | [JSON](../engine/assets/SV028.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV028.md). |
+| SV029 | Cá cờ | Sinh vật | [JSON](../engine/assets/SV029.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV029.md). |
+| SV030 | Cá barracuda | Sinh vật | [JSON](../engine/assets/SV030.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV030.md). |
+| SV031 | Bạch tuộc vòng xanh | Sinh vật | [JSON](../engine/assets/SV031.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV031.md). |
+| SV032 | Tôm bọ ngựa | Sinh vật | [JSON](../engine/assets/SV032.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV032.md). |
+| SV033 | Sứa hộp | Sinh vật | [JSON](../engine/assets/SV033.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV033.md). |
+| SV034 | Cá mặt quỷ | Sinh vật | [JSON](../engine/assets/SV034.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV034.md). |
+| SV035 | Lươn moray | Sinh vật | [JSON](../engine/assets/SV035.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV035.md). |
 | SV036 | Megalodon | Sinh vật | [JSON](../engine/assets/SV036.json) | [PASS kỹ thuật](../previews/SV036.json) | [JPG](../previews/SV036.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Dáng và đuôi thon đọc được, nhưng khe mang, chuyển cổ-thân và vây còn thô; không dùng làm tái dựng khoa học. 0.707 s. [Nguồn](assets/SV036.md). |
-| SV037 | Mosasaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV038 | Livyatan | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV039 | Dunkleosteus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV040 | Liopleurodon | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV041 | Kronosaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV042 | Elasmosaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV043 | Shonisaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV044 | Temnodontosaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV045 | Basilosaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV046 | Pliosaurus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV047 | Helicoprion | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV048 | Xiphactinus | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV049 | Archelon | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV050 | Thalassotitan | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV051 | Kraken | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV052 | Leviathan | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV053 | Scylla | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV054 | Charybdis | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV055 | Jormungandr | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV056 | Ningen | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV057 | Umibozu | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV058 | Akkorokamui | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV059 | Bakunawa | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV060 | Lusca | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV061 | Aspidochelone | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV062 | Hafgufa | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV063 | Makara | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV064 | Thuồng luồng | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV065 | Người cá | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV066 | Đàn cá nhỏ (cá mồi) | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV037 | Mosasaurus | Sinh vật | [JSON](../engine/assets/SV037.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV037.md). |
+| SV038 | Livyatan | Sinh vật | [JSON](../engine/assets/SV038.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV038.md). |
+| SV039 | Dunkleosteus | Sinh vật | [JSON](../engine/assets/SV039.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV039.md). |
+| SV040 | Liopleurodon | Sinh vật | [JSON](../engine/assets/SV040.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV040.md). |
+| SV041 | Kronosaurus | Sinh vật | [JSON](../engine/assets/SV041.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV041.md). |
+| SV042 | Elasmosaurus | Sinh vật | [JSON](../engine/assets/SV042.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV042.md). |
+| SV043 | Shonisaurus | Sinh vật | [JSON](../engine/assets/SV043.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV043.md). |
+| SV044 | Temnodontosaurus | Sinh vật | [JSON](../engine/assets/SV044.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV044.md). |
+| SV045 | Basilosaurus | Sinh vật | [JSON](../engine/assets/SV045.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV045.md). |
+| SV046 | Pliosaurus | Sinh vật | [JSON](../engine/assets/SV046.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV046.md). |
+| SV047 | Helicoprion | Sinh vật | [JSON](../engine/assets/SV047.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV047.md). |
+| SV048 | Xiphactinus | Sinh vật | [JSON](../engine/assets/SV048.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV048.md). |
+| SV049 | Archelon | Sinh vật | [JSON](../engine/assets/SV049.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV049.md). |
+| SV050 | Thalassotitan | Sinh vật | [JSON](../engine/assets/SV050.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV050.md). |
+| SV051 | Kraken | Sinh vật | [JSON](../engine/assets/SV051.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV051.md). |
+| SV052 | Leviathan | Sinh vật | [JSON](../engine/assets/SV052.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV052.md). |
+| SV053 | Scylla | Sinh vật | [JSON](../engine/assets/SV053.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV053.md). |
+| SV054 | Charybdis | Sinh vật | [JSON](../engine/assets/SV054.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV054.md). |
+| SV055 | Jormungandr | Sinh vật | [JSON](../engine/assets/SV055.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV055.md). |
+| SV056 | Ningen | Sinh vật | [JSON](../engine/assets/SV056.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV056.md). |
+| SV057 | Umibozu | Sinh vật | [JSON](../engine/assets/SV057.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV057.md). |
+| SV058 | Akkorokamui | Sinh vật | [JSON](../engine/assets/SV058.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV058.md). |
+| SV059 | Bakunawa | Sinh vật | [JSON](../engine/assets/SV059.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV059.md). |
+| SV060 | Lusca | Sinh vật | [JSON](../engine/assets/SV060.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV060.md). |
+| SV061 | Aspidochelone | Sinh vật | [JSON](../engine/assets/SV061.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV061.md). |
+| SV062 | Hafgufa | Sinh vật | [JSON](../engine/assets/SV062.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV062.md). |
+| SV063 | Makara | Sinh vật | [JSON](../engine/assets/SV063.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV063.md). |
+| SV064 | Thuồng luồng | Sinh vật | [JSON](../engine/assets/SV064.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV064.md). |
+| SV065 | Người cá | Sinh vật | [JSON](../engine/assets/SV065.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV065.md). |
+| SV066 | Đàn cá nhỏ (cá mồi) | Sinh vật | [JSON](../engine/assets/SV066.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV066.md). |
 | SV067 | Sinh vật phù du và tuyết biển | Sinh vật | [JSON](../engine/assets/SV067.json) | [PASS kỹ thuật](../previews/SV067.json) | [JPG](../previews/SV067.jpg) | Hình thể 5; Tỉ lệ 6; Màu/chất liệu 5; Chuyển động 6; Ánh sáng 7 | Chưa đạt | 3 lượt. Đã bớt dạng tỏa đều, vẫn giống các hạt nối cứng; thiếu thành phần phù du sống và phân bố kích thước tự nhiên. 0.626 s. [Nguồn](assets/SV067.md). |
-| SV068 | Hải cẩu (con mồi cá mập trắng) | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV069 | Cá voi con mồi (Megalodon, Livyatan) | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV070 | Cá ốc biển sâu Mariana | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV071 | Giáp xác chân đều Mariana (amphipod) | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV072 | Tôm và cua quanh miệng phun | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV073 | Rùa biển | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV074 | Cá heo | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV075 | Sứa nhỏ trôi nổi | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV076 | Đàn mực nhỏ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV077 | Cá voi lưng gù (nền) | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV078 | Sao biển, hải sâm đáy biển | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV079 | San hô và hải quỳ | Sinh vật | — | — | — | — | Chưa làm | — |
-| SV080 | Chim biển trên mặt nước | Sinh vật | — | — | — | — | Chưa làm | — |
-| PT001 | Titanic | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT002 | Endurance | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT003 | USS Johnston | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT004 | Vasa | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT005 | Mary Celeste | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT006 | Antikythera | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT007 | SS Central America | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT008 | MS Estonia | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT009 | HMS Erebus và Terror | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT010 | MV Derbyshire | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT011 | Tàu lặn sâu Trieste (rãnh Mariana 1960) | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT012 | Robot lặn ROV | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT013 | Tàu lặn có người lái hiện đại | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT014 | Tàu nghiên cứu hải dương | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT015 | Thợ lặn bình khí | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT016 | Bộ đồ lặn sâu cứng (ADS) | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT017 | Máy sonar, phao thủy âm | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT018 | Thuyền buồm thế kỷ 17–19 | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT019 | Tàu galleon (Port Royal) | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT020 | Thuyền cổ Hy Lạp / La Mã | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT021 | Thuyền đánh cá Nhật xưa (Umibozu) | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT022 | Cơ cấu Antikythera | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT023 | Vò gốm amphora | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT024 | Tượng, cột đá thành phố chìm | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT025 | Mỏ neo, la bàn, chuông tàu | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| PT026 | Tàu chiến hiện đại (nền, USS Johnston) | Tàu / đồ vật | — | — | — | — | Chưa làm | — |
-| BC001 | reef_shallows – rạn san hô cạn | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC002 | kelp_forest – rừng tảo bẹ | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC003 | open_ocean – biển khơi | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
+| SV068 | Hải cẩu (con mồi cá mập trắng) | Sinh vật | [JSON](../engine/assets/SV068.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV068.md). |
+| SV069 | Cá voi con mồi (Megalodon, Livyatan) | Sinh vật | [JSON](../engine/assets/SV069.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV069.md). |
+| SV070 | Cá ốc biển sâu Mariana | Sinh vật | [JSON](../engine/assets/SV070.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV070.md). |
+| SV071 | Giáp xác chân đều Mariana (amphipod) | Sinh vật | [JSON](../engine/assets/SV071.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV071.md). |
+| SV072 | Tôm và cua quanh miệng phun | Sinh vật | [JSON](../engine/assets/SV072.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV072.md). |
+| SV073 | Rùa biển | Sinh vật | [JSON](../engine/assets/SV073.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV073.md). |
+| SV074 | Cá heo | Sinh vật | [JSON](../engine/assets/SV074.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV074.md). |
+| SV075 | Sứa nhỏ trôi nổi | Sinh vật | [JSON](../engine/assets/SV075.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV075.md). |
+| SV076 | Đàn mực nhỏ | Sinh vật | [JSON](../engine/assets/SV076.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV076.md). |
+| SV077 | Cá voi lưng gù (nền) | Sinh vật | [JSON](../engine/assets/SV077.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV077.md). |
+| SV078 | Sao biển, hải sâm đáy biển | Sinh vật | [JSON](../engine/assets/SV078.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV078.md). |
+| SV079 | San hô và hải quỳ | Sinh vật | [JSON](../engine/assets/SV079.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV079.md). |
+| SV080 | Chim biển trên mặt nước | Sinh vật | [JSON](../engine/assets/SV080.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/SV080.md). |
+| PT001 | Titanic | Tàu / đồ vật | [JSON](../engine/assets/PT001.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT001.md). |
+| PT002 | Endurance | Tàu / đồ vật | [JSON](../engine/assets/PT002.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT002.md). |
+| PT003 | USS Johnston | Tàu / đồ vật | [JSON](../engine/assets/PT003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT003.md). |
+| PT004 | Vasa | Tàu / đồ vật | [JSON](../engine/assets/PT004.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT004.md). |
+| PT005 | Mary Celeste | Tàu / đồ vật | [JSON](../engine/assets/PT005.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT005.md). |
+| PT006 | Antikythera | Tàu / đồ vật | [JSON](../engine/assets/PT006.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT006.md). |
+| PT007 | SS Central America | Tàu / đồ vật | [JSON](../engine/assets/PT007.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT007.md). |
+| PT008 | MS Estonia | Tàu / đồ vật | [JSON](../engine/assets/PT008.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT008.md). |
+| PT009 | HMS Erebus và Terror | Tàu / đồ vật | [JSON](../engine/assets/PT009.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT009.md). |
+| PT010 | MV Derbyshire | Tàu / đồ vật | [JSON](../engine/assets/PT010.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT010.md). |
+| PT011 | Tàu lặn sâu Trieste (rãnh Mariana 1960) | Tàu / đồ vật | [JSON](../engine/assets/PT011.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT011.md). |
+| PT012 | Robot lặn ROV | Tàu / đồ vật | [JSON](../engine/assets/PT012.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT012.md). |
+| PT013 | Tàu lặn có người lái hiện đại | Tàu / đồ vật | [JSON](../engine/assets/PT013.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT013.md). |
+| PT014 | Tàu nghiên cứu hải dương | Tàu / đồ vật | [JSON](../engine/assets/PT014.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT014.md). |
+| PT015 | Thợ lặn bình khí | Tàu / đồ vật | [JSON](../engine/assets/PT015.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT015.md). |
+| PT016 | Bộ đồ lặn sâu cứng (ADS) | Tàu / đồ vật | [JSON](../engine/assets/PT016.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT016.md). |
+| PT017 | Máy sonar, phao thủy âm | Tàu / đồ vật | [JSON](../engine/assets/PT017.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT017.md). |
+| PT018 | Thuyền buồm thế kỷ 17–19 | Tàu / đồ vật | [JSON](../engine/assets/PT018.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT018.md). |
+| PT019 | Tàu galleon (Port Royal) | Tàu / đồ vật | [JSON](../engine/assets/PT019.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT019.md). |
+| PT020 | Thuyền cổ Hy Lạp / La Mã | Tàu / đồ vật | [JSON](../engine/assets/PT020.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT020.md). |
+| PT021 | Thuyền đánh cá Nhật xưa (Umibozu) | Tàu / đồ vật | [JSON](../engine/assets/PT021.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT021.md). |
+| PT022 | Cơ cấu Antikythera | Tàu / đồ vật | [JSON](../engine/assets/PT022.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT022.md). |
+| PT023 | Vò gốm amphora | Tàu / đồ vật | [JSON](../engine/assets/PT023.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT023.md). |
+| PT024 | Tượng, cột đá thành phố chìm | Tàu / đồ vật | [JSON](../engine/assets/PT024.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT024.md). |
+| PT025 | Mỏ neo, la bàn, chuông tàu | Tàu / đồ vật | [JSON](../engine/assets/PT025.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT025.md). |
+| PT026 | Tàu chiến hiện đại (nền, USS Johnston) | Tàu / đồ vật | [JSON](../engine/assets/PT026.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/PT026.md). |
+| BC001 | reef_shallows – rạn san hô cạn | Bối cảnh | [JSON](../engine/assets/BC001.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC001.md). |
+| BC002 | kelp_forest – rừng tảo bẹ | Bối cảnh | [JSON](../engine/assets/BC002.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC002.md). |
+| BC003 | open_ocean – biển khơi | Bối cảnh | [JSON](../engine/assets/BC003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC003.md). |
 | BC004 | twilight_zone – tầng chạng vạng | Bối cảnh | [JSON](../engine/assets/BC004.json) | [PASS kỹ thuật](../previews/BC004.json) | [JPG](../previews/BC004.jpg) | Tỉ lệ 8; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 6; Kiến trúc 7; Thiên nhiên 6 | Chưa đạt | Ba vòng. Đã bỏ đáy biển sai trong khung midwater; ánh sáng và khoảng cách giữa ba góc chưa đủ phân biệt. Fix vẫn giới hạn trong cảnh preview. 0.921 s. [Nguồn](assets/BC004.md). |
 | BC005 | abyss_plain – đồng bằng vực thẳm | Bối cảnh | [JSON](../engine/assets/BC005.json) | [PASS kỹ thuật](../previews/BC005.json) | [JPG](../previews/BC005.jpg) | Tỉ lệ 7; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 6; Kiến trúc 7; Thiên nhiên 6 | Chưa đạt | Đã mở lại; mặt đáy quá phẳng, đá tròn lặp, ít chi tiết trầm tích và vùng sáng thiếu chiều sâu. 0.614 s. [Nguồn](assets/BC005.md). |
-| BC006 | hydrothermal_vents – miệng phun thủy nhiệt | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC007 | shipwreck_site – xác tàu đắm | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC008 | Thành phố chìm Thonis-Heracleion | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC009 | Thành phố chìm Pavlopetri | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC010 | Thành phố chìm Baiae | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC011 | Thành phố chìm Port Royal | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC012 | Thành phố chìm Dwarka | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC013 | Thành phố chìm Atlit Yam | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC014 | Thành phố chìm Kekova | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC015 | Thành phố chìm Yonaguni | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC016 | Thành phố chìm Doggerland | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC017 | Thành phố chìm Atlantis | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC018 | Rãnh Mariana – đáy Challenger Deep | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC019 | Biển băng Nam Cực / Bắc Cực (Endurance, Erebus) | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC020 | Mặt biển bão, sóng độc | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC021 | Tam giác Bermuda – biển bão | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC022 | Biển tảo Sargasso | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC023 | Hố xanh | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC024 | Hồ nước mặn đáy biển | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC025 | Núi ngầm | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC026 | Biển phát sáng ban đêm | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC027 | Tuyết biển tầng sâu | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC028 | Thác nước dưới biển (eo Đan Mạch) | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC029 | Biển kỷ Phấn Trắng / kỷ Jura (loài tiền sử) | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC030 | Biển Neogen (Megalodon, Livyatan) | Bối cảnh | — | — | — | — | Chưa làm | — |
-| BC031 | Mặt biển thuyền buồm xưa (truyền thuyết) | Bối cảnh | — | — | — | — | Chưa làm | — |
-| NG001 | Thợ lặn | Người | — | — | — | — | Chưa làm | — |
-| NG002 | Nhà khoa học hải dương | Người | — | — | — | — | Chưa làm | — |
-| NG003 | Thủy thủ thời thuyền buồm | Người | — | — | — | — | Chưa làm | — |
-| NG004 | Thuyền trưởng xưa | Người | — | — | — | — | Chưa làm | — |
-| NG005 | Ngư dân Nhật thời xưa | Người | — | — | — | — | Chưa làm | — |
-| NG006 | Phi hành đoàn tàu lặn | Người | — | — | — | — | Chưa làm | — |
-| NG007 | Nhà khảo cổ dưới nước | Người | — | — | — | — | Chưa làm | — |
-| NG008 | Thủy thủ tàu chiến thế kỷ 20 | Người | — | — | — | — | Chưa làm | — |
-| NG009 | Người dân thành cổ (thành phố chìm) | Người | — | — | — | — | Chưa làm | — |
-| NG010 | Người cá (truyền thuyết) | Người | — | — | — | — | Chưa làm | — |
-| DH001 | Bản đồ vị trí (địa danh, vùng biển) | Đồ họa | — | — | — | — | Chưa làm | — |
+| BC006 | hydrothermal_vents – miệng phun thủy nhiệt | Bối cảnh | [JSON](../engine/assets/BC006.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC006.md). |
+| BC007 | shipwreck_site – xác tàu đắm | Bối cảnh | [JSON](../engine/assets/BC007.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC007.md). |
+| BC008 | Thành phố chìm Thonis-Heracleion | Bối cảnh | [JSON](../engine/assets/BC008.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC008.md). |
+| BC009 | Thành phố chìm Pavlopetri | Bối cảnh | [JSON](../engine/assets/BC009.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC009.md). |
+| BC010 | Thành phố chìm Baiae | Bối cảnh | [JSON](../engine/assets/BC010.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC010.md). |
+| BC011 | Thành phố chìm Port Royal | Bối cảnh | [JSON](../engine/assets/BC011.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC011.md). |
+| BC012 | Thành phố chìm Dwarka | Bối cảnh | [JSON](../engine/assets/BC012.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC012.md). |
+| BC013 | Thành phố chìm Atlit Yam | Bối cảnh | [JSON](../engine/assets/BC013.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC013.md). |
+| BC014 | Thành phố chìm Kekova | Bối cảnh | [JSON](../engine/assets/BC014.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC014.md). |
+| BC015 | Thành phố chìm Yonaguni | Bối cảnh | [JSON](../engine/assets/BC015.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC015.md). |
+| BC016 | Thành phố chìm Doggerland | Bối cảnh | [JSON](../engine/assets/BC016.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC016.md). |
+| BC017 | Thành phố chìm Atlantis | Bối cảnh | [JSON](../engine/assets/BC017.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC017.md). |
+| BC018 | Rãnh Mariana – đáy Challenger Deep | Bối cảnh | [JSON](../engine/assets/BC018.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC018.md). |
+| BC019 | Biển băng Nam Cực / Bắc Cực (Endurance, Erebus) | Bối cảnh | [JSON](../engine/assets/BC019.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC019.md). |
+| BC020 | Mặt biển bão, sóng độc | Bối cảnh | [JSON](../engine/assets/BC020.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC020.md). |
+| BC021 | Tam giác Bermuda – biển bão | Bối cảnh | [JSON](../engine/assets/BC021.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC021.md). |
+| BC022 | Biển tảo Sargasso | Bối cảnh | [JSON](../engine/assets/BC022.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC022.md). |
+| BC023 | Hố xanh | Bối cảnh | [JSON](../engine/assets/BC023.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC023.md). |
+| BC024 | Hồ nước mặn đáy biển | Bối cảnh | [JSON](../engine/assets/BC024.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC024.md). |
+| BC025 | Núi ngầm | Bối cảnh | [JSON](../engine/assets/BC025.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC025.md). |
+| BC026 | Biển phát sáng ban đêm | Bối cảnh | [JSON](../engine/assets/BC026.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC026.md). |
+| BC027 | Tuyết biển tầng sâu | Bối cảnh | [JSON](../engine/assets/BC027.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC027.md). |
+| BC028 | Thác nước dưới biển (eo Đan Mạch) | Bối cảnh | [JSON](../engine/assets/BC028.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC028.md). |
+| BC029 | Biển kỷ Phấn Trắng / kỷ Jura (loài tiền sử) | Bối cảnh | [JSON](../engine/assets/BC029.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC029.md). |
+| BC030 | Biển Neogen (Megalodon, Livyatan) | Bối cảnh | [JSON](../engine/assets/BC030.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC030.md). |
+| BC031 | Mặt biển thuyền buồm xưa (truyền thuyết) | Bối cảnh | [JSON](../engine/assets/BC031.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/BC031.md). |
+| NG001 | Thợ lặn | Người | [JSON](../engine/assets/NG001.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG001.md). |
+| NG002 | Nhà khoa học hải dương | Người | [JSON](../engine/assets/NG002.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG002.md). |
+| NG003 | Thủy thủ thời thuyền buồm | Người | [JSON](../engine/assets/NG003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG003.md). |
+| NG004 | Thuyền trưởng xưa | Người | [JSON](../engine/assets/NG004.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG004.md). |
+| NG005 | Ngư dân Nhật thời xưa | Người | [JSON](../engine/assets/NG005.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG005.md). |
+| NG006 | Phi hành đoàn tàu lặn | Người | [JSON](../engine/assets/NG006.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG006.md). |
+| NG007 | Nhà khảo cổ dưới nước | Người | [JSON](../engine/assets/NG007.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG007.md). |
+| NG008 | Thủy thủ tàu chiến thế kỷ 20 | Người | [JSON](../engine/assets/NG008.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG008.md). |
+| NG009 | Người dân thành cổ (thành phố chìm) | Người | [JSON](../engine/assets/NG009.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG009.md). |
+| NG010 | Người cá (truyền thuyết) | Người | [JSON](../engine/assets/NG010.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/NG010.md). |
+| DH001 | Bản đồ vị trí (địa danh, vùng biển) | Đồ họa | [JSON](../engine/assets/DH001.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/DH001.md). |
 | DH002 | Thước đo độ sâu bên cạnh khung hình | Đồ họa | [JSON](../engine/assets/DH002.json) | [PASS kỹ thuật](../previews/DH002.json) | [JPG](../previews/DH002.jpg) | Tỉ lệ 9; Màu/chất liệu 8; Độ tương phản 9; Dễ đọc 8 | Đạt | Hai vòng. Thước tuyến tính 0–1.000 m, nhấn mốc quan sát khoảng 580 m; đã mở cả 16:9, 9:16. Đạt cho SVG tĩnh; chuyển động/đổ bóng không áp dụng. 0.594 s. [Nguồn](assets/DH002.md). |
-| DH003 | So sánh kích thước với người / xe buýt / tàu | Đồ họa | — | — | — | — | Chưa làm | — |
-| DH004 | Dòng thời gian địa chất | Đồ họa | — | — | — | — | Chưa làm | — |
+| DH003 | So sánh kích thước với người / xe buýt / tàu | Đồ họa | [JSON](../engine/assets/DH003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/DH003.md). |
+| DH004 | Dòng thời gian địa chất | Đồ họa | [JSON](../engine/assets/DH004.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/DH004.md). |
 | DH005 | Sơ đồ giải phẫu (vd cơ quan phát sáng cá cần câu) | Đồ họa | [JSON](../engine/assets/DH005.json) | [PASS kỹ thuật](../previews/DH005.json) | [JPG](../previews/DH005.jpg) | Hình thể 6; Tỉ lệ 6; Màu/chất liệu 8; Độ tương phản 8; Dễ đọc 7 | Chưa đạt | Ba vòng. Đã bỏ lỗi cắt thân trên bản ngang; dây chú thích cuống/esca còn giao nhau ở 16:9. Không phải hình đo mẫu vật. 1.267 s. [Nguồn](assets/DH005.md). |
 | DH006 | Nhãn trên màn: CGI tái dựng / Truyền thuyết / Giả thuyết / Dữ kiện (cổng Q03) | Đồ họa | [JSON](../engine/assets/DH006.json) | [PASS kỹ thuật](../previews/DH006.json) | [JPG](../previews/DH006.jpg) | Tỉ lệ/bố cục 8; Màu/chất liệu 8; Tương phản 9; Dễ đọc 8 | Đạt | 2 lượt. Đã sửa mất mép bản ngang, xem đủ bốn nhãn ở 16:9 và 9:16. Không áp tiêu chí chuyển động/đổ bóng cho SVG tĩnh. 0.417 s. [Nguồn](assets/DH006.md). |
-| DH007 | Thẻ nguồn ở cuối phim | Đồ họa | — | — | — | — | Chưa làm | — |
-| DH008 | Tiêu đề chương và chữ Shorts trong vùng an toàn 9:16 | Đồ họa | — | — | — | — | Chưa làm | — |
-| AT001 | Giọng dẫn Thiện Minh (VieNeu-TTS v3 Turbo) | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
-| AT002 | Nhạc nền phim tài liệu: hồi hộp, khám phá, hùng tráng | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
-| AT003 | Tiếng động dưới nước: ầm trầm, bọt khí, sonar, kim loại kêu, miệng phun | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
-| AT004 | Tiếng cá voi (tổng hợp, ghi rõ không phải bản ghi thật) | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
-| AT005 | Bản ghi thật Bloop, cá voi 52 Hz: chỉ dùng nếu xác minh được giấy phép (vd tài liệu công khai của NOAA) | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
-| AT006 | Hiệu ứng hình: sinh vật phát sáng, tuyết biển, tia nắng và vân sáng dưới nước, sóng bão, băng, khói miệng phun | Âm thanh / hiệu ứng | — | — | — | — | Chưa làm | — |
+| DH007 | Thẻ nguồn ở cuối phim | Đồ họa | [JSON](../engine/assets/DH007.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/DH007.md). |
+| DH008 | Tiêu đề chương và chữ Shorts trong vùng an toàn 9:16 | Đồ họa | [JSON](../engine/assets/DH008.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/DH008.md). |
+| AT001 | Giọng dẫn Thiện Minh (VieNeu-TTS v3 Turbo) | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT001.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT001.md). |
+| AT002 | Nhạc nền phim tài liệu: hồi hộp, khám phá, hùng tráng | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT002.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT002.md). |
+| AT003 | Tiếng động dưới nước: ầm trầm, bọt khí, sonar, kim loại kêu, miệng phun | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT003.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT003.md). |
+| AT004 | Tiếng cá voi (tổng hợp, ghi rõ không phải bản ghi thật) | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT004.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT004.md). |
+| AT005 | Bản ghi thật Bloop, cá voi 52 Hz: chỉ dùng nếu xác minh được giấy phép (vd tài liệu công khai của NOAA) | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT005.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT005.md). |
+| AT006 | Hiệu ứng hình: sinh vật phát sáng, tuyết biển, tia nắng và vân sáng dưới nước, sóng bão, băng, khói miệng phun | Âm thanh / hiệu ứng | [JSON](../engine/assets/AT006.json) | Kỹ thuật PASS | [Ảnh nháp: chỉ mục](../previews/draft-index.json) | — | Đang làm | Đã render FAST; chưa chấm QA. [Tài liệu](assets/AT006.md). |

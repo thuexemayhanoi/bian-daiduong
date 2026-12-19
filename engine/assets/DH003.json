@@ -1,0 +1,19 @@
+{
+  "id": "DH003",
+  "type": "graphic",
+  "builder": "size-comparison",
+  "title": "So sánh chiều dài",
+  "labels": [
+    "Người mốc 1,8 m",
+    "Xe buýt mẫu 12 m",
+    "Tàu mẫu 22 m",
+    "Megalodon: giả thuyết 15 m"
+  ],
+  "label": "Bản nháp procedural · chưa duyệt",
+  "dimensions_m": [
+    1.8,
+    12,
+    22,
+    15
+  ]
+}

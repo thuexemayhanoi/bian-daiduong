@@ -1,0 +1,13 @@
+{
+  "id": "SV061",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "Truyền thuyết · CGI bản nháp",
+  "evidence": "legend",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002698",
+    "https://fantasy.bnf.fr/en/grand/fan_136.php"
+  ]
+}

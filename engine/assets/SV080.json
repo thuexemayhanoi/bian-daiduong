@@ -1,0 +1,14 @@
+{
+  "id": "SV080",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tham chiếu · bản nháp chưa duyệt",
+  "evidence": "reference",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.allaboutbirds.org/guide/Herring_Gull/id",
+    "https://mdc.mo.gov/discover-nature/field-guide/american-herring-gull"
+  ],
+  "species_reference": "Larus smithsonianus"
+}

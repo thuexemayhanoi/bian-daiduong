@@ -1,0 +1,17 @@
+{
+  "id": "SV070",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tham chiếu · bản nháp chưa duyệt",
+  "evidence": "reference",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://doi.org/10.11646/zootaxa.4358.1.7",
+    "https://www.washington.edu/news/2017/11/28/theres-a-deeper-fish-in-the-sea/"
+  ],
+  "species_reference": "Pseudoliparis swirei",
+  "length_m": 0.21,
+  "measure_axis": "z",
+  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SV007",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "cephalopod",
+  "variant": "glass",
+  "species": "Cranchiidae",
+  "length_m": 0.25,
+  "measure_axis": "z",
+  "color": "#ab8792",
+  "accent": "#9aaed2",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+}

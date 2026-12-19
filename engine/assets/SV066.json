@@ -1,0 +1,14 @@
+{
+  "id": "SV066",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
+  "evidence": "composite",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.fisheries.noaa.gov/species/northern-anchovy/seafood",
+    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/northern-anchovy"
+  ],
+  "species_reference": "Engraulis mordax"
+}

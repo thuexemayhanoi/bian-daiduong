@@ -1,0 +1,26 @@
+{
+  "id": "SV034",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "stone",
+  "species": "Synanceia",
+  "length_m": 0.32,
+  "measure_axis": "z",
+  "color": "#786b51",
+  "accent": "#584b42",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.42,
+    "h": 0.34,
+    "l": 0.64,
+    "nose": 0.94,
+    "eyeR": 0.052,
+    "head": 1.17,
+    "tail": 0.76,
+    "flipper": 1.5
+  }
+}

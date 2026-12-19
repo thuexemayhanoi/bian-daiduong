@@ -1,7 +1,12 @@
 import * as THREE from 'three';
 import { makeExtraMarine } from './asset-marine-library.js';
+import { draftGraphic,isDraftGraphic } from './draft-graphics.js';
+import { buildDraftOceanFX } from './draft-ocean-fx.js';
+import { draftRig } from './draft-registry.js';
 const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 export function buildPreviewAsset(def){
+  if(def.builder==='effect-sampler')return buildDraftOceanFX(def);
+  const draft=draftRig(def);if(draft)return draft;
   if(['lanternfish','seadevil-male','megalodon','marine-floc'].includes(def.builder))return makeExtraMarine(def);
   if(def.builder==='anglerfish-sv001')return buildAnglerfish(def);
   if(!Array.isArray(def.parts)||!def.parts.length)throw Error('No procedural builder set for '+def.id);
@@ -17,6 +22,7 @@ export function buildPreviewAsset(def){
   return {group,update:(t,act)=>{for(const [m,r,a] of poses){m.rotation.set(...r);if(a)m.rotation[a.axis]+=(a.amplitude??.1)*Math.sin((a.speed??2)*t+(a.phase??0))*(act==='idle'?0.12:1);}}};
 }
 export function graphicMarkup(a,mode){
+  if(isDraftGraphic(a.builder))return draftGraphic(a,mode);
   const portrait=mode==='vertical',w=portrait?450:768,h=portrait?800:432;
   const x=portrait?32:48, y=portrait?110:70, tx=x+(portrait?20:32);
   const head=E(a.title??a.id);

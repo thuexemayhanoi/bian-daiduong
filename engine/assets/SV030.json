@@ -1,0 +1,26 @@
+{
+  "id": "SV030",
+  "type": "animal",
+  "builder": "living-draft",
+  "family": "fish",
+  "variant": "barracuda",
+  "species": "Sphyraena barracuda",
+  "length_m": 1.25,
+  "measure_axis": "z",
+  "color": "#889a83",
+  "accent": "#687e78",
+  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "compiled_preview_only": true,
+  "quality": "draft_unreviewed",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "profile": {
+    "w": 0.156,
+    "h": 0.178,
+    "l": 1.13,
+    "nose": 0.88,
+    "eyeR": 0.054,
+    "dorsal": 1.38,
+    "tail": 1.52,
+    "speed": 6.0
+  }
+}

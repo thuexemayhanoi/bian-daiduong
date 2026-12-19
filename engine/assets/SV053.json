@@ -1,0 +1,14 @@
+{
+  "id": "SV053",
+  "type": "animal",
+  "builder": "draft-fossils-myth",
+  "form": "scylla",
+  "label": "Truyền thuyết • CGI minh họa • không phải ảnh tư liệu",
+  "evidence": "Truyền thuyết",
+  "color": "#786a62",
+  "belly": "#a9b9ab",
+  "fin": "#535d60",
+  "bone": "#cbb995",
+  "status": "draft_pending_visual_review",
+  "compiled_preview_only": true
+}

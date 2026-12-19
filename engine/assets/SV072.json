@@ -1,0 +1,13 @@
+{
+  "id": "SV072",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
+  "evidence": "composite",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210928/",
+    "https://ocean.si.edu/sites/default/files/2020-12/hydrothermal-vent-system.pdf"
+  ]
+}

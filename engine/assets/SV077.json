@@ -1,0 +1,17 @@
+{
+  "id": "SV077",
+  "type": "animal",
+  "builder": "misc-sv-draft",
+  "label": "CGI tham chiếu · bản nháp chưa duyệt",
+  "evidence": "reference",
+  "compiled_preview_only": true,
+  "quality_state": "UNREVIEWED",
+  "sources": [
+    "https://www.fisheries.noaa.gov/species/humpback-whale",
+    "https://www.marinemammalcenter.org/animal-care/learn-about-marine-mammals/cetaceans/humpback-whale"
+  ],
+  "species_reference": "Megaptera novaeangliae",
+  "length_m": 12.5,
+  "measure_axis": "z",
+  "dimension_note": "Chiều dài mẫu CGI minh họa, không phải phép đo cá thể."
+}
