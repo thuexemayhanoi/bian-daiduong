@@ -1,0 +1,30 @@
+{
+  "id": "PT021",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.587,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    5408,
+    5408,
+    5408
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đã có gân thân uốn, ghế ngang, giỏ, vải và mái chèo rõ hơn; thân gỗ thấp phỏng dựng. Chưa xác nhận một mẫu tàu lịch sử hay bản truyện phù hợp; màu áo buồm và dây quá đều. Nhãn bối cảnh truyền thuyết giữ nguyên.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

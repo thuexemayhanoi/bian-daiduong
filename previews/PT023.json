@@ -1,0 +1,30 @@
+{
+  "id": "PT023",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.907,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    13896,
+    13896,
+    13896
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đã rõ hai quai, miệng có gờ và đáy nhọn ở ba góc. Bề mặt có chuyển sắc và vòng trang trí nhưng độ nhám còn phẳng, hai quai đối xứng quá đều; vai và cổ chưa khớp một hiện vật cụ thể.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

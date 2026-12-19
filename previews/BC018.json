@@ -28,9 +28,10 @@
     "Hình thể địa hình": 7,
     "Tỉ lệ đúng nguồn": 6,
     "Chất liệu và màu": 6,
-    "Chuyển động": 5,
+    "Chuyển động": null,
     "Ánh sáng và bóng đổ": 7,
     "Thiên nhiên": 7
   },
-  "notes": "Ba vòng có mở ảnh: đã rõ nền trầm tích, dốc và vùng đèn thiết bị; thiếu mặt cắt khảo sát và bóng sát đáy. Kiến trúc không áp dụng."
+  "notes": "Ba vòng có mở ảnh: đã rõ nền trầm tích, dốc và vùng đèn thiết bị; thiếu mặt cắt khảo sát và bóng sát đáy. Kiến trúc không áp dụng.",
+  "continuous_motion": "PENDING"
 }

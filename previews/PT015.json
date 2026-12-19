@@ -1,0 +1,30 @@
+{
+  "id": "PT015",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.409,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    6878,
+    6878,
+    6878
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Hai kính, ống và đai bình, đường ghép bộ đồ và chân vịt đọc rõ hơn; mặt không cần có nét người. Hình thể vẫn khớp tròn, chân vịt ngắn, chưa có tư thế bơi hay duyệt cận chuyển động. Model trưng bày, không hướng dẫn lặn.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

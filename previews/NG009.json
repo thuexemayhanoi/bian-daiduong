@@ -1,0 +1,33 @@
+{
+  "id": "NG009",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.353,
+  "category": "Người",
+  "views": 2,
+  "renderer": "WebGL",
+  "triangles": [
+    7528,
+    7528
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể/trang phục": 6,
+    "Ánh sáng/bóng đổ": 7,
+    "Đạo cụ": 6
+  },
+  "notes": "Áo choàng liền thay mảnh xếp cứng; dải đeo còn thấy đốt, mép áo và bình cầm vẫn thô.",
+  "review_scope": "Ảnh FAST/CPU ở hai tư thế; đã mở ảnh trước/sau. Không phải QA phim.",
+  "review_evidence": {
+    "before_images_reviewed": true,
+    "final_images_reviewed": true,
+    "poses_sampled": 2,
+    "node_pose_and_vertices": "PASS",
+    "face": "NOT_APPLICABLE: nhân vật được tạo cố ý ẩn danh, không lấy nét mặt người thật.",
+    "motion": "PENDING: thiếu shot motion review",
+    "acting": "PENDING: thiếu shot motion review",
+    "vietnamese_lipsync": "PENDING: chưa dựng cảnh thoại có nghe được",
+    "lighting_consistency": "PENDING: mới xem bóng kiểm tra; chưa có các cảnh liên tục"
+  }
+}

@@ -2,15 +2,15 @@
   "id": "BC026",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "PHÁT QUANG MINH HỌA · không phải đèn nền biển",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "biolum-surf",
     "seed": 71694,
-    "background": "#101f36",
+    "background": "#102335",
     "colors": [
       "#11263b",
       "#0c496e",
@@ -22,37 +22,37 @@
     "cameras": [
       [
         [
-          16,
-          8,
-          20
+          10,
+          5.3,
+          14
         ],
         [
           0,
-          0.5,
-          0
-        ]
-      ],
-      [
-        [
-          -13,
-          4.5,
-          13
-        ],
-        [
           0,
-          1.75,
-          -3
+          1
         ]
       ],
       [
         [
           2,
-          20,
-          9
+          1.9,
+          10
         ],
         [
           0,
-          0,
+          0.06,
+          0.1
+        ]
+      ],
+      [
+        [
+          3,
+          11,
+          5
+        ],
+        [
+          0.7,
+          0.0,
           0
         ]
       ]

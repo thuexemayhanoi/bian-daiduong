@@ -17,8 +17,9 @@
     "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 6,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Thêm gờ và liên kết giữa thân nổi và buồng áp lực. Chưa đối chiếu đầy đủ hình dáng cấu hình năm 1960; thân vẫn là khối trơn."
+  "notes": "Thêm gờ và liên kết giữa thân nổi và buồng áp lực. Chưa đối chiếu đầy đủ hình dáng cấu hình năm 1960; thân vẫn là khối trơn.",
+  "continuous_motion": "PENDING"
 }

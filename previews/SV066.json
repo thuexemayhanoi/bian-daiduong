@@ -1,0 +1,36 @@
+{
+  "id": "SV066",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.864,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    69520,
+    69520,
+    69520,
+    69520,
+    69520,
+    69520
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "review_limits": "Từ 11 lên 22 mẫu có các loại vây và màu lưng/bụng; nhóm thu lại và đổi hướng đồng bộ, không mô phỏng hành vi của cả quần thể. Các hàng cá và bóng nền còn đều; chưa xác thực tỉ lệ theo mẫu vật. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Từ 11 lên 22 mẫu có các loại vây và màu lưng/bụng; nhóm thu lại và đổi hướng đồng bộ, không mô phỏng hành vi của cả quần thể. Các hàng cá và bóng nền còn đều; chưa xác thực tỉ lệ theo mẫu vật. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "continuous_motion": "PENDING"
+}

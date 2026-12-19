@@ -5,10 +5,11 @@
   "label": "CGI tham chiếu · bản nháp chưa duyệt",
   "evidence": "reference",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.allaboutbirds.org/guide/Herring_Gull/id",
-    "https://mdc.mo.gov/discover-nature/field-guide/american-herring-gull"
+    "https://mdc.mo.gov/discover-nature/field-guide/american-herring-gull",
+    "https://www.audubon.org/field-guide/bird/american-herring-gull"
   ],
   "species_reference": "Larus smithsonianus"
 }

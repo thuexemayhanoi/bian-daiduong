@@ -1,0 +1,29 @@
+{
+  "id": "SV010",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.367,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    5434,
+    5434,
+    5434,
+    5434,
+    5434,
+    5434
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Thân vuốt dài dần, vây lưng/hậu môn rìa dài, cặp vây ngực tia rõ; thân còn tối nhám và nếp vây mỏng gần như phẳng. Không áp kiểu đĩa bám cho mọi loài biển sâu.",
+  "continuous_motion": "PENDING"
+}

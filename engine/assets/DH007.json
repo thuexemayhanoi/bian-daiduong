@@ -8,5 +8,22 @@
     "GEBCO",
     "International Commission on Stratigraphy"
   ],
-  "label": "Bản nháp procedural · chưa duyệt"
+  "label": "Bản nháp procedural · chưa duyệt",
+  "sources": [
+    [
+      "NOAA Ocean Exploration",
+      "oceanexplorer.noaa.gov",
+      "Độ sâu đại dương và rãnh Mariana"
+    ],
+    [
+      "GEBCO",
+      "gebco.net/data-products",
+      "Dữ liệu địa hình đáy biển"
+    ],
+    [
+      "International Commission on Stratigraphy",
+      "stratigraphy.org/chart/",
+      "Bảng mốc địa tầng quốc tế"
+    ]
+  ]
 }

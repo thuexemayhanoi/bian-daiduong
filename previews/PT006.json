@@ -1,0 +1,30 @@
+{
+  "id": "PT006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.203,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    29040,
+    29040,
+    29040
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đã bỏ bốn đĩa đều, dựng mảnh đồng gồ ghề, lớp ôxy hóa và cung răng đứt quãng thấy từ phía trước. Mặt sau còn thiếu vết gãy; các cạnh có góc nhọn cách điệu. Không đối chiếu từng mảnh với ảnh khảo cổ có thước hoặc mô phỏng vận hành.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

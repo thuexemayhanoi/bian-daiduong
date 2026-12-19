@@ -1,0 +1,29 @@
+{
+  "id": "SV015",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.054,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    14784,
+    14784,
+    14784,
+    14784,
+    14784,
+    14784
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Mũ cao một khối, cổ rãnh và 12 xúc tu đọc rõ. Chưa thấy tự nhiên vùng trung tâm/lobes và cần phân bố độ trong theo hình mẫu Periphylla.",
+  "continuous_motion": "PENDING"
+}

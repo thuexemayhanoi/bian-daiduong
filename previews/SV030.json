@@ -1,0 +1,29 @@
+{
+  "id": "SV030",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.1,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    7292,
+    7292,
+    7292,
+    7292,
+    7292,
+    7292
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Hai vây lưng tách, hàm nhô và răng ra rõ ở pose mở. Răng ngoài nướu và vệt bên còn thô; ảnh chưa đủ căn cứ tỷ lệ mẫu Sphyraena.",
+  "continuous_motion": "PENDING"
+}

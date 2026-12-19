@@ -1,0 +1,30 @@
+{
+  "id": "PT026",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.834,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    5932,
+    5932,
+    5932
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân dài, tầng cầu và sàn đuôi nhận ra được ở góc ngang; mặt sườn còn trơn, rìa trên thân mờ và hình thù cabin bị nén ở ảnh nhỏ. Mô hình chỉ là phông ngoại thất, không có vũ khí.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

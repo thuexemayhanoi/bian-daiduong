@@ -1,0 +1,30 @@
+{
+  "id": "PT005",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.631,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    7556,
+    7556,
+    7556
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Hai cột phân biệt buồm vuông mũi và buồm dọc phía sau; bổ sung nắp hầm, bánh lái trình diễn, dây néo và vải cong. Buồm sau là proxy, bố cục phòng boong còn chung. Bóng bất đối xứng vì buồm một mặt tối hơn; thiếu tư liệu sườn thân.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

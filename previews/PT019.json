@@ -1,0 +1,30 @@
+{
+  "id": "PT019",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.819,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    12878,
+    12878,
+    12878
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân chuyển liên tục, đọc rõ đuôi cao, dây néo và cụm buồm vuông/xiên; dải trang trí mạn và boong rõ hơn. Vải và sơn gỗ còn độ chuyển thô, không căn cứ cho một danh tính tàu ở Port Royal. Không dựng thiết bị vũ khí.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "SV039",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.685,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9856,
+    9856,
+    9856,
+    9856,
+    9856,
+    9856
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 6,
+    "Tỉ lệ quy ước": 6,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Bỏ hai tấm chắn rời; thay bằng giáp ôm thân và hai phiến cắt ở hàm. Ranh giới mảng giáp và vùng mắt chưa đủ rõ, đuôi/phần sau là ngoại suy; bóng cứng. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 3.5,
+    "measured_reference_m": 3.5,
+    "reference_x_m": 1.819,
+    "reference_y_m": 0.953,
+    "sampled_length_projection_m": [
+      3.489,
+      3.508
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

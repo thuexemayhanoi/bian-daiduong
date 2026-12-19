@@ -16,10 +16,11 @@
   "scores": {
     "Tỉ lệ": 7,
     "Màu/chất liệu": 6,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 6,
     "Kiến trúc": 6,
     "Thiên nhiên": 6
   },
-  "notes": "Bổ sung địa hình gợn và cụm vỉa; mặt đáy còn trống, mảng tảo và sương chưa thể hiện đủ thềm Pisco."
+  "notes": "Bổ sung địa hình gợn và cụm vỉa; mặt đáy còn trống, mảng tảo và sương chưa thể hiện đủ thềm Pisco.",
+  "continuous_motion": "PENDING"
 }

@@ -20,8 +20,9 @@
     "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 6,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Thân chuyển liên tục và vây ngực bớt rộng; đuôi, vây và độ trong mờ chưa thuyết phục, chưa có duyệt bơi liên tục."
+  "notes": "Thân chuyển liên tục và vây ngực bớt rộng; đuôi, vây và độ trong mờ chưa thuyết phục, chưa có duyệt bơi liên tục.",
+  "continuous_motion": "PENDING"
 }

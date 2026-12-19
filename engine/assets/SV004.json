@@ -9,8 +9,9 @@
   "measure_axis": "z",
   "color": "#415063",
   "accent": "#4d5f72",
-  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "label": "CGI minh họa · FAST/CPU · đã sửa hình, không phải tư liệu",
   "compiled_preview_only": true,
-  "quality": "draft_unreviewed",
-  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh."
+  "quality": "draft_qa_revised",
+  "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
+  "qaRevision": "dec20-body-v2"
 }

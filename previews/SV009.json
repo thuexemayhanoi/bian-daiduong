@@ -1,0 +1,29 @@
+{
+  "id": "SV009",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.71,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    6506,
+    6506,
+    6506,
+    6506,
+    6506,
+    6506
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Bỏ “mũi” tròn phóng đại, thân đầu phình và vây bè sát đáy. Hai mảng má vẫn rõ đường ghép, bề mặt trơn và chưa chốt mẫu Psychrolutes cụ thể.",
+  "continuous_motion": "PENDING"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "SV062",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.659,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    4244,
+    4244,
+    4244,
+    4244,
+    4244,
+    4244
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "review_limits": "Tách hàm hoạt động và hốc miệng, thêm vân màu ở phần lưng và thân liền. Tư thế há miệng chỉ minh họa mô-típ nhử cá trong văn bản; nếp miệng và vây đuôi còn cứng. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Tách hàm hoạt động và hốc miệng, thêm vân màu ở phần lưng và thân liền. Tư thế há miệng chỉ minh họa mô-típ nhử cá trong văn bản; nếp miệng và vây đuôi còn cứng. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "continuous_motion": "PENDING"
+}

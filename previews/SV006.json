@@ -1,0 +1,29 @@
+{
+  "id": "SV006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.614,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    33968,
+    33968,
+    33968,
+    33968,
+    33968,
+    33968
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Màng giữa tám tay, đuôi áo và đôi vây mới đọc rõ hơn; màng còn phẳng/răng cưa và sợi thu gom chưa mô tả hết khi cuộn. Pose tấn công ở trang preview chỉ là nhãn công cụ, không phải tuyên bố hành vi.",
+  "continuous_motion": "PENDING"
+}

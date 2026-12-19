@@ -1,0 +1,29 @@
+{
+  "id": "SV007",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.162,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    12442,
+    12442,
+    12442,
+    12442,
+    12442,
+    12442
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Áo bán trong thấy khối cơ quan nội, hai xúc tu kéo dài và một cặp vây. Chưa theo loài/mẫu cụ thể; vây phía khuất tương phản gắt, nội tạng đặt minh họa.",
+  "continuous_motion": "PENDING"
+}

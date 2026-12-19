@@ -1,0 +1,37 @@
+{
+  "id": "SV077",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.089,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    16776,
+    16776,
+    16776,
+    16776,
+    16776,
+    16776
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Thay vây ngực ngắn bằng phiến dài, có gờ/u mô phỏng, kéo dài vây gáy và mô hình hóa 13 rãnh họng gợi hình; cuống đuôi liền có biến dạng. Số rãnh là giản lược hình ảnh, không phải thông số sinh học; chưa xác thực tỉ lệ vây dài theo từng mẫu, không định tuổi/giới.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Thay vây ngực ngắn bằng phiến dài, có gờ/u mô phỏng, kéo dài vây gáy và mô hình hóa 13 rãnh họng gợi hình; cuống đuôi liền có biến dạng. Số rãnh là giản lược hình ảnh, không phải thông số sinh học; chưa xác thực tỉ lệ vây dài theo từng mẫu, không định tuổi/giới.",
+  "continuous_motion": "PENDING"
+}

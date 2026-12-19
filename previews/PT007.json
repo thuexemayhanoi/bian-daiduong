@@ -1,0 +1,30 @@
+{
+  "id": "PT007",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.945,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    10196,
+    10196,
+    10196
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Nhận ra tàu hơi ba cột, guồng bên có ốp vỏ và dây néo. Boong vẫn quá phẳng, ốp guồng còn cứng và màu sơn chưa có đối chiếu rõ. Đây là ngoại thất, không có chuyển động guồng.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "BC021",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.894,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    30350,
+    30350,
+    30350
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Thiên nhiên": 7
+  },
+  "notes": "Phân lớp gợn biển và dải mưa xa rõ hơn bản nháp, không vẽ một vệt sét cố định. Mây vẫn như khối đĩa tối, màn mưa/bọt quá nhạt ở góc rộng; chưa giống cảnh bão quay thật. Không gán tính siêu nhiên hoặc sự kiện thực cho Bermuda.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Cảnh tự nhiên, không có kiến trúc."
+    },
+    "nature": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

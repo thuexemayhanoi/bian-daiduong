@@ -1,0 +1,30 @@
+{
+  "id": "PT017",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.655,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    5396,
+    5396,
+    5396
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đã thu về hai dáng nổi khác nhau, vòng nhận diện, đèn mô phỏng và đạo cụ tượng trưng bên dưới. Thiếu tỉ lệ hiện trường và lắp ráp theo hiện vật khoa học; dáng cáp treo còn cứng. Đây là props nghiên cứu thụ động ngoài hình, không có cơ chế sonar, thông số hay mục đích dò mục tiêu.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

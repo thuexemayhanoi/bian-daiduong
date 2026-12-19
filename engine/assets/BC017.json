@@ -2,10 +2,10 @@
   "id": "BC017",
   "type": "set",
   "builder": "set-draft",
-  "label": "TRUYỀN THUYẾT · bản nháp chưa duyệt hình",
+  "label": "TRUYỀN THUYẾT · dựng tưởng tượng, không phải di tích",
   "classification": "TRUYỀN THUYẾT",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b3-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "atlantis",
@@ -23,37 +23,37 @@
       [
         [
           16,
-          9,
-          19
+          11.3,
+          21
         ],
         [
           0,
-          0.4,
+          0.3,
           0
         ]
       ],
       [
         [
-          -13,
-          4,
-          16
+          5.3,
+          4.2,
+          11
         ],
         [
-          0,
-          0.5,
+          0.14,
+          0.55,
           0
         ]
       ],
       [
         [
-          0,
-          24,
-          9
+          1.2,
+          23.0,
+          9.5
         ],
         [
           0,
-          0,
-          0
+          0.1,
+          0.3
         ]
       ]
     ]

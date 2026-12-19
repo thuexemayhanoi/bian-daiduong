@@ -1,0 +1,29 @@
+{
+  "id": "SV034",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.934,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    28064,
+    28064,
+    28064,
+    28064,
+    28064,
+    28064
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Thân bầu sần, mắt cao, dãy gai và vây ngực tia bè. Khối sần đọc như sỏi gắn lên, chưa có bề mặt rêu giả/dải sắc tự nhiên và chưa khoá mẫu Synanceia.",
+  "continuous_motion": "PENDING"
+}

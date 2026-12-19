@@ -5,10 +5,12 @@
   "label": "CGI tham chiếu · bản nháp chưa duyệt",
   "evidence": "reference",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.fisheries.noaa.gov/species/green-turtle",
-    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/green-turtle"
+    "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/green-turtle",
+    "https://www.fws.gov/species/green-sea-turtle-chelonia-mydas",
+    "https://www.fisheries.noaa.gov/s3/2026-05/sea-turtle-idplacard_05_2026.pdf"
   ],
   "species_reference": "Chelonia mydas",
   "length_m": 1.18,

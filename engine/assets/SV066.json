@@ -5,7 +5,7 @@
   "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
   "evidence": "composite",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.fisheries.noaa.gov/species/northern-anchovy/seafood",
     "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/northern-anchovy"

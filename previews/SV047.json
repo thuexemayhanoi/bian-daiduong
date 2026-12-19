@@ -1,0 +1,46 @@
+{
+  "id": "SV047",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.054,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9642,
+    9642,
+    9642,
+    9642,
+    9642,
+    9642
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 6,
+    "Tỉ lệ quy ước": 6,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Đưa cuộn răng vào khớp hàm dưới thay cuộn lộ dưới mõm; nhìn hông vẫn chưa đọc đủ đường xoắn, dáng thân và vây là ngoại suy. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 5,
+    "measured_reference_m": 5,
+    "bounds_xyz": [
+      2.455,
+      1.415,
+      5
+    ],
+    "bound_units": "m",
+    "sampled_length_projection": [
+      4.989,
+      5.008
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

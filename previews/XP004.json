@@ -1,0 +1,23 @@
+{
+  "id": "XP004",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.692,
+  "category": "Phụ trợ pilot",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    2900,
+    2900,
+    2900
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ": 7,
+    "Chất liệu": 7,
+    "Ánh sáng": 7
+  },
+  "notes": "Đã thêm vòng ống kính, ghép vỏ và bệ; khối hộp còn đơn giản và chưa đối chiếu thông số của một loại camera. Không dùng ảnh này để hướng dẫn vận hành."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "SV024",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.598,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    43288,
+    43288,
+    43288,
+    43288,
+    43288,
+    43288
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Áo thon, hai xúc tu kéo có chùy/giác và tám tay thuôn; mắt lớn hơn. Vây còn thẳng cạnh và phần xúc tu ở vài góc sát thước chèn, độ mềm không chấm từ ảnh.",
+  "continuous_motion": "PENDING"
+}

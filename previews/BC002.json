@@ -1,0 +1,54 @@
+{
+  "id": "BC002",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.96,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    81192,
+    81192,
+    81192
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Thiên nhiên": 7
+  },
+  "notes": "Đã thay phiến lá dạng viên bằng dải cuộn có gốc bám và phao khí; cây có nhịp dao động xác định khi test. Một vài phiến còn tối và lặp, tán còn thưa, vùng sáng và bóng lá chưa đủ tầng. Chưa có đối chiếu loài / chiều cao tại địa điểm cụ thể.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Không có kiến trúc; BC007 có kết cấu xác tàu, đánh giá dưới đạo cụ/bố cục set."
+    },
+    "nature": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

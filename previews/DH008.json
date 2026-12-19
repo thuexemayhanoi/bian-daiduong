@@ -1,0 +1,19 @@
+{
+  "id": "DH008",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.422,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Bố cục": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8,
+    "Nhất quán": 8
+  },
+  "notes": "Chữ chương nằm trong lề biên tập có chú thích; đạt cho bản đồ họa tĩnh, không tuyên bố lề an toàn chính thức hoặc đã qua kiểm trên mọi app."
+}

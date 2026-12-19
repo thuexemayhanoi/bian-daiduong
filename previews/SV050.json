@@ -1,0 +1,46 @@
+{
+  "id": "SV050",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.85,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9288,
+    9288,
+    9288,
+    9288,
+    9288,
+    9288
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Mõm sâu, hàm rộng hơn SV037, vây có khối và đuôi cong hai thùy. Chưa có đối chiếu tỉ lệ toàn thân và vùng shadow vẫn cứng. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 9,
+    "measured_reference_m": 9,
+    "bounds_xyz": [
+      4.383,
+      2.677,
+      9
+    ],
+    "bound_units": "m",
+    "sampled_length_projection": [
+      8.987,
+      9.029
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

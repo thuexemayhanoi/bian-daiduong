@@ -1,0 +1,19 @@
+{
+  "id": "DH001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.699,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ/dữ kiện": 8,
+    "Bố cục": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "Hai bố cục đã mở. Lưới/điểm, vị trí tương đối Guam–rãnh và hướng Bắc rõ; chỉ đạt cho sơ đồ định hướng lược hóa, không dùng hàng hải."
+}

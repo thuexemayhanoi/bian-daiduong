@@ -5,9 +5,10 @@
   "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
   "evidence": "composite",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://ocean.si.edu/ocean-life/invertebrates/corals-and-coral-reefs",
-    "https://nationalzoo.si.edu/animals/corals-and-sea-anemones-anthozoa"
+    "https://nationalzoo.si.edu/animals/corals-and-sea-anemones-anthozoa",
+    "https://nmita.rsmas.miami.edu/database/corals/systemat/acropora.htm"
   ]
 }

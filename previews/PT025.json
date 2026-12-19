@@ -1,0 +1,30 @@
+{
+  "id": "PT025",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.543,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    5638,
+    5638,
+    5638
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Neo hai ngạnh, mặt la bàn và miệng chuông nhận ra được, không cắt cạnh ở ba góc. Mặt la bàn phía dưới và chiều dày vỏ còn đơn giản; kim loại/chuông thiếu lớp patina tương ứng và có bóng rời trong ảnh mẫu.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

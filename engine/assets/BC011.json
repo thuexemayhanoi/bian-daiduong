@@ -2,10 +2,10 @@
   "id": "BC011",
   "type": "set",
   "builder": "set-draft",
-  "label": "TÁI DỰNG CGI · bản nháp chưa duyệt hình",
+  "label": "TÁI DỰNG CGI · không phải sơ đồ khai quật",
   "classification": "TÁI DỰNG CGI",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "qa-3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "port-royal",
@@ -22,38 +22,38 @@
     "cameras": [
       [
         [
-          14,
-          7.8,
-          18
+          12.93,
+          7.63,
+          18.72
         ],
         [
-          0,
-          0.45,
-          0
+          -1.38,
+          0.21,
+          -1.1
         ]
       ],
       [
         [
-          -13,
-          3.6,
-          14
+          -5.25,
+          2.4,
+          9.22
         ],
         [
-          0,
-          0.95,
-          -2
+          -2.17,
+          0.41,
+          -3.65
         ]
       ],
       [
         [
-          0.8,
-          18.5,
-          9
+          0.6,
+          19.6,
+          8.6
         ],
         [
-          0,
-          0,
-          0
+          -0.44,
+          0.02,
+          -1.97
         ]
       ]
     ]

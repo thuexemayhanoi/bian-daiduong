@@ -20,8 +20,9 @@
     "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Đã rõ lưng tối/bụng sáng, mang và vây lưng nhỏ; cần làm mượt chuyển thân-vây, sắc độ và duyệt bơi liên tục."
+  "notes": "Đã rõ lưng tối/bụng sáng, mang và vây lưng nhỏ; cần làm mượt chuyển thân-vây, sắc độ và duyệt bơi liên tục.",
+  "continuous_motion": "PENDING"
 }

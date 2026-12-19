@@ -1,0 +1,37 @@
+{
+  "id": "SV072",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.899,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    11244,
+    11244,
+    11244,
+    11244,
+    11244,
+    11244
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 6,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Tách hai thân rõ, thêm hai càng có ngàm, chân cua có khúc và bụng/đuôi tôm khớp, râu dài; bỏ mắt đen lớn kiểu hoạt hình ở tôm. Chưa đối chiếu phần phụ chính xác cấp loài hoặc tỉ lệ giữa hai con; góc chéo vẫn hơi gần nhau.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 6,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Tách hai thân rõ, thêm hai càng có ngàm, chân cua có khúc và bụng/đuôi tôm khớp, râu dài; bỏ mắt đen lớn kiểu hoạt hình ở tôm. Chưa đối chiếu phần phụ chính xác cấp loài hoặc tỉ lệ giữa hai con; góc chéo vẫn hơi gần nhau.",
+  "continuous_motion": "PENDING"
+}

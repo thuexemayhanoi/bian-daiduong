@@ -118,16 +118,20 @@ export function buildSetDraft(def) {
     updates.push(t=>{g.position.z=Math.sin(t*.5+x*.12)*.42;g.position.y=.13*Math.sin(t*.8+z*.31);});
   }
   function waves(waveAmp=1,col=tone(0),crest=tone(2),rogue=false) {
-    const geo=new T.PlaneGeometry(88,88,55,55);geo.rotateX(-Math.PI/2);
+    const detail=['rogue-sea','bermuda-storm','biolum-surf','sailing-era','sargasso'].includes(p);
+    const seg=detail?105:55,geo=new T.PlaneGeometry(88,88,seg,seg);geo.rotateX(-Math.PI/2);
     const a=geo.attributes.position;
     const c=new T.Color(),s=new T.Color(col),h=new T.Color(crest),vertices=new Float32Array(a.count*3);
-    const ocean=mesh(geo,col,0,-.2,0);ocean.material=new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.49,metalness:.08,side:T.DoubleSide});
+    const ocean=mesh(geo,col,0,-.2,0);ocean.material=new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:detail?.38:.49,metalness:.08,side:T.DoubleSide});
     const paint=t=>{
       for(let i=0;i<a.count;i++){
         let x=a.getX(i),z=a.getZ(i),y=waveAmp*(.48*Math.sin(z*.49+t*.68+x*.08)+.20*Math.cos(x*.48-z*.28-t*.43)+.11*Math.sin(x*.88+z*.92+t*.37));
         if(rogue) y+=waveAmp*1.65*Math.exp(-((z+4-t*.42)**2)*.26)*Math.exp(-x*x*.0036);
-        a.setY(i,y);
-        c.copy(s).lerp(h,Math.min(.91,Math.max(0,(y/waveAmp-.21)*.67)));c.toArray(vertices,3*i);
+        const ripple=detail?.047*Math.sin(x*2.1+z*2.9-t*1.88)+.039*Math.cos(x*.72-z*3.15+t*1.39):0;
+        a.setY(i,y+ripple);
+        const curve=detail?(p==='biolum-surf'?.11:p==='rogue-sea'?.48:.40):.67;
+        const q=Math.min(.83,Math.max(0,(y/waveAmp-(detail?.32:.21))*curve));
+        c.copy(s).lerp(h,detail?Math.max(0,q+.033*Math.sin(x*1.5-z*1.01)):Math.min(.91,Math.max(0,(y/waveAmp-.21)*.67)));c.toArray(vertices,3*i);
       }
       a.needsUpdate=true;
       if(!geo.attributes.color)geo.setAttribute('color',new T.BufferAttribute(vertices,3));
@@ -145,138 +149,565 @@ export function buildSetDraft(def) {
   }
 
   if(archaeology.has(p)){
-    plane(tone(0),-.4);scatter(25,33,.53,-.14);
-    if(p==='thonis'){
-      box(tone(2),0,.09,0,12,.2,8);
-      for(const x of [-4,-1.3,1.3,4])column(x,-3.2,.5,2.5+(Math.abs(x)%3)*.41,tone(1));
-      for(const [x,z,a] of [[-5.2,0,.09],[5.2,-.6,-.17]]){
-        const g=group(x,0,z);g.rotation.z=a;
-        for(const s of [-1,1])box(tone(1),s*.24,.7,0,.43,1.45,.55,g);
-        box(tone(1),0,1.91,0,1.08,1.02,.57,g);ell(tone(2),0,2.67,0,.34,.44,.30,g);
-        box(tone(2),0,3.00,.05,.79,.21,.59,g);
+    const geoVariation=['thonis','pavlopetri','baiae','port-royal','dwarka'].includes(p);
+    const sediment=plane(tone(0),-.37,root,geoVariation?(x,z)=>.075*Math.sin(.42*z+.27*x)+.022*Math.sin(1.1*z)*Math.cos(.77*x):undefined);
+    if(geoVariation){
+      const a=sediment.geometry.attributes.position,rgb=new Float32Array(a.count*3);
+      const low=new T.Color(tone(0)).multiplyScalar(.70),hi=new T.Color(tone(0)).lerp(new T.Color('#bfba9a'),.23), ink=new T.Color();
+      for(let i=0;i<a.count;i++){
+        const x=a.getX(i),z=a.getZ(i);
+        const f=.42+.12*Math.sin(.58*x+z*.14)+.16*Math.sin(.49*z-.1*x)*Math.cos(.48*x)+.094*Math.sin(2.4*x+z*1.7);
+        ink.copy(low).lerp(hi,Math.max(.04,Math.min(.94,f))).toArray(rgb,i*3);
       }
-      for(let i=0;i<11;i++)pottery(jitter(11),jitter(7)+1,.27+R()*.21,jitter(1.2));
+      sediment.geometry.setAttribute('color',new T.BufferAttribute(rgb,3));
+      sediment.material=new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true, roughness:.98});
+      for(let j=0;j<36;j++){
+        const x=jitter(20),z=jitter(18),s=.10+R()*.26,c=j%3===0?'#777a72':'#807a66';
+        if(Math.abs(x)<3&&Math.abs(z)<3)continue;
+        rock(c,x,-.28+R()*.12,z,.83*s,.35*s,1.17*s);
+      }
+    }else scatter(25,33,.53,-.14);
+    if(p==='thonis'){
+      // BC008: reveal fragments instead of presenting a complete, asserted sanctuary plan.
+      const masonry=['#7f734f','#776f61','#a28761','#877654','#9d906c'];
+      for(let z=0;z<9;z++)for(let x=0;x<13;x++){
+        const px=(x-6)*.89,pz=(z-5)*.77;
+        if((x<2&&z>5)||(x>9&&z===0)||R()<.15)continue;
+        const B=box(masonry[Math.floor(R()*masonry.length)],px,.055+jitter(.05),pz,.84,.144,.72);B.rotation.y=jitter(.067);
+      }
+      for(const [x,z,h] of [[-4.3,-3,2.7],[-1.85,-2.7,1.14],[.76,-3.7,.64],[3.05,-3.7,2.32]]){
+        const r=.41+R()*.055, c=masonry[2];box(masonry[0],x,.16,z,r*3,.28,r*3);
+        const kCount=Math.floor(h/.36);
+        for(let k=0;k<kCount;k++)cyl(k%2?masonry[2]:masonry[3],x+jitter(.045),.30+(k+.5)*.36,z+jitter(.04),.35,r*(1-k*.013),r*(1-k*.013),13);
+        if(h>2)for(let k=0;k<2;k++)cyl(masonry[2+k],x,.34+kCount*.36+k*.18,z,.191,.50+k*.11,.48+k*.086,11);
+      }
+      function statue(x,z,pose,ss){
+        const g=group(x,.25,z);g.rotation.set(pose*-.4,.22+R()*.6,pose*.62);g.scale.setScalar(ss);
+        const c='#857966',shadow='#696054',accent='#a29073';
+        box(shadow,0,.09,0,1.15,.21,.86,g);
+        // CGI generic carved stone, not a real person's likeness or copy of a catalog statue.
+        for(const q of [-1,1]){
+          ell(c,q*.16,.66,-.014,.13,.47,.135,g);
+          box(shadow,q*.15,.232,.074,.26,.15,.34,g);
+        }
+        ell(c,0,1.17,-.021,.31,.44,.22,g);ell(accent,0,1.54,0,.35,.42,.23,g);
+        ell(c,0,1.94,.004,.133,.21,.135,g);ell(c,0,2.144,.035,.18,.238,.16,g);
+        ell(shadow,0,2.304,-.026,.214,.168,.203,g);
+        for(const q of [-1,1]){
+          const band=box(shadow,q*.174,2.157,-.021,.13,.385,.29,g);band.rotation.z=q*-.04;
+          ell(accent,q*.11,2.045,.171,.111,.088,.034,g);
+        }
+        for(const q of [-1,1]){
+          line(c,[[q*.38,1.64,.02],[q*.39,1.25,.05],[q*.28,.96,.116]],.106,g);
+          for(let i=0;i<3;i++)line(shadow,[[q*(.075+i*.07),1.20,.239],[q*(.067+i*.064),.79,.186],[q*(.062+i*.062),.48,.153]],.013,g);
+        }
+      }
+      statue(-4.2,.25,.25,1.32);statue(3.8,-.20,-.63,.84);
+      for(let i=0;i<9;i++)pottery(jitter(10),jitter(7)+.72,.20+R()*.20,jitter(1.5));
+      for(let i=0;i<29;i++){const x=jitter(13),z=jitter(12),r=.12+R()*.38;rock(masonry[i%5],x,.11,z,r,.11+R()*.14,r*.65);}
     }
     if(p==='pavlopetri'){
-      for(const [x,z,w,l,ang] of [[-5,-4,6,4,.10],[3,-5,6,5,.06],[-6,3,4.4,5,.10],[4,3,6,4,.07],[0,8,3,3,.12]])foundation(x,z,w,l,ang,.29+R()*.27);
-      for(let i=0;i<34;i++)box(tone(2),jitter(1.7),.012,-13+i*.73,.55,.045,.62).rotation.y=jitter(.59);
+      const shades=['#9e9675','#86866c','#a4a089','#999277'];
+      const footprints=[[-5,-4,5.8,4.2,.082],[3,-5,5.6,4.6,.05],[-5.8,3,4.4,5,.14],[4.1,3,5.5,4.0,.09],[1.6,8.1,3.4,3.3,.17]];
+      function wall(x,z,len,a,g,omit){
+        const n=Math.ceil(len/.74), d0=len/n;
+        for(let i=0;i<n;i++){
+          if((omit&&Math.abs((i+.5)/n-.5)<.157)||R()<.07)continue;
+          const d=((i+.5)/n-.5)*len, h=.19+R()*.16;
+          for(let k=0;k<2;k++){
+            const ofs=(k-.5)*.21;
+            const xx=x+d*Math.cos(a)-ofs*Math.sin(a)+jitter(.12),yy=h*.34+jitter(.06),zz=z+d*Math.sin(a)+ofs*Math.cos(a)+jitter(.102), w=d0*(.49+R()*.111), depth=.182+R()*.083;
+            const deb=(i+k*3)%5===0?box(shades[(i+k)%shades.length],xx,yy,zz,w*1.48,h*1.24,depth*1.54,g):rock(shades[(i+k)%shades.length],xx,yy,zz,w,h*.77,depth,g);
+            deb.rotation.set(jitter(.092),a+jitter(.22),jitter(.135));
+          }
+        }
+      }
+      for(const [x,z,w,l,a] of footprints){
+        const g=group(x,.016,z);g.rotation.y=a;
+        wall(0,-l*.5,w,0,g,false);wall(0,l*.5,w,0,g,true);wall(-w*.5,0,l,Math.PI*.5,g,false);wall(w*.5,0,l,Math.PI*.5,g,false);
+        if(x>0)wall(0,.15,w*.97,0,g,true);
+      }
+      for(let i=0;i<48;i++){const d=-13+i*.5;rock(shades[i%4],Math.sin(d*.23)*.46+jitter(1.05),-.014,d,.11+R()*.27,.043+R()*.055,.19+R()*.22);}
     }
     if(p==='baiae'){
-      box(tone(1),0,.02,0,11,.12,11);
-      for(let ix=-6;ix<7;ix++)for(let iz=-6;iz<7;iz++){
-        const r=Math.max(Math.abs(ix),Math.abs(iz)),checker=(ix+iz)%2===0;
-        box(r===6?tone(3):tone(checker?1:2),ix*.7,.10,iz*.7,.67,.046,.67);
+      // BC010: generic geometric tessellation, chipped border; not the surviving Baiae mosaic pattern.
+      const xdim=9.7,zdim=9.0, B=['#cdbb9b','#aea794','#736c66','#574d48','#ae896b'];
+      const tiles=[], co=new T.Color(), tmp=new T.Object3D();
+      for(let iz=0;iz<51;iz++)for(let ix=0;ix<53;ix++){
+        const x=(ix-26)*.182,z=(iz-25)*.176;
+        if((ix>44&&iz>42)||((ix-8)**2+(iz-6)**2<29)||R()<.035)continue;
+        const edge=Math.min(26-Math.abs(ix-26),25-Math.abs(iz-25)),r=Math.hypot(x,z);
+        const angle=Math.atan2(z,x), d=Math.abs(Math.sin(6*angle)), odd=(Math.floor((x+5)/.77)+Math.floor((z+5)/.77))%2;
+        const j=edge<2?3:edge===3?4:edge<5?2:r<.89?3:r<2.5&&(d<.28||r>2.25)?2:r<2.52?1:r<3.06?3:odd?1:0;
+        tiles.push([x,z,j,.84+.24*R(),.05+jitter(.013),jitter(.045)]);
       }
-      for(const x of [-5,5])for(const z of [-5,1,6])column(x,z,.35,2.8+R()*.8,tone(1),'fluted');
-      arch(0,-4,2.25,.68,1.5,tone(2));
+      // A thin irregular ground lip hides the clean platform thickness.
+      box('#817966',0,-.107,0,xdim,.186,zdim);
+      for(let k=0;k<21;k++){
+        const sa=k%2?1:-1,z=-4.7+k*.467;
+        rock('#978b77',sa*(4.72+R()*.3),-.127,z,.17+R()*.21,.105+R()*.072,.14+R()*.22);
+      }
+      const tile=new T.InstancedMesh(boxGeo, new T.MeshStandardMaterial({color:'#ffffff',roughness:.83}),tiles.length);
+      for(let i=0;i<tiles.length;i++){
+        const [x,z,j,r,y,r0]=tiles[i];tmp.position.set(x,y,z);tmp.scale.set(.166,.029,.161);tmp.rotation.set(0,r0,0);tmp.updateMatrix();tile.setMatrixAt(i,tmp.matrix);tile.setColorAt(i,co.set(B[j]).multiplyScalar(r));
+      }
+      tile.receiveShadow=true;root.add(tile);
+      for(const [x,z,h] of [[-5,-4.8,2.9],[5,-4,2.6],[-4.9,3.5,.94],[4.96,4.7,3.2]])column(x,z,.28,h,'#a99e91','fluted');
+      arch(0,-4.6,2.02,.73,1.3,'#a39a86');
+      for(let i=0;i<22;i++){const x=jitter(13),z=jitter(13);if(Math.abs(x)<4.7&&Math.abs(z)<4.4)continue;rock(B[i%B.length],x,.07,z,.11+R()*.30,.07+R()*.17,.16+R()*.31);}
     }
     if(p==='port-royal'){
-      foundation(-3,-4,8,6,0,1.18);foundation(5,-6,4,5,0,.82);
-      for(let j=0;j<6;j++)box(tone(2),j*.67-5,.19,4,.59,.21,7.4);
-      for(let i=0;i<11;i++) {
-        const x=jitter(13),z=jitter(11)+1;pottery(x,z,.46+R()*.28,jitter(.95));
-        if(i%2===0)box(tone(3),x+.8,.22,z,.75,.55,.62).rotation.y=jitter(2);
+      const brick=['#805648','#875b51','#79564d','#68544b'];
+      function masonry(x,z,w,len,levels,rot){
+        const g=group(x,0,z);g.rotation.y=rot;
+        for(const [x0,z0,l,a] of [[0,-len*.5,w,0],[-w*.5,0,len,Math.PI*.5],[w*.5,0,len,Math.PI*.5],[0,len*.5,w,0]]){
+          const gg=group(x0,0,z0,g);gg.rotation.y=a;
+          let count=Math.ceil(l/.38), b=l/count;
+          for(let k=0;k<levels;k++)for(let j=0;j<count;j++){
+            if(k>0&&(R()<.10+k*.013||Math.sin(j*.51+x)>.8&&k>2))continue;
+            box(brick[(j+k)%4],((j+.5)/count-.5)*l+(k%2?b*.24:0),.09+k*.155+jitter(.021),jitter(.042),b*.94,.144,.46,gg).rotation.y=jitter(.08);
+          }
+        }
       }
-      for(let i=0;i<7;i++)box(tone(3),4.5+i*.72,.24,6.8,.33,.6,2.2).rotation.y=jitter(.25);
+      masonry(-3.1,-3.6,7.95,5.3,5,.05);masonry(5.0,-6.3,4.83,4.5,4,-.11);
+      for(let i=0;i<8;i++){
+        const x=-7+i*.43;
+        for(let j=0;j<8;j++){if(j===5&&i%3===0||i%3===1&&j>5)continue;box(i%3?'#665545':'#6f5d50',x,.082+jitter(.045),.8+j*.68,.37,.105,.65).rotation.y=jitter(.038);}
+      }
+      for(let i=0;i<14;i++){
+        const x=jitter(13),z=jitter(12)+.23; if(i%3!==0)pottery(x,z,.29+R()*.43,jitter(1.33));
+        else{ const B=box('#605348',x,.171,z,.48,.45,.43);B.rotation.set(jitter(.38),jitter(2),jitter(.36));}
+      }
+      for(let i=0;i<25;i++){
+        const x=jitter(13),z=jitter(12),s=.117+R()*.31;
+        const v=(i%3===0)?box(brick[i%4],x,.051,z,s,.082,.15+R()*.19):rock(brick[i%4],x,.011,z,s,.07+R()*.1,.15+R()*.19);
+        v.rotation.set(jitter(.24),jitter(2.15),jitter(.1));
+      }
+      for(let i=0;i<7;i++){
+        const v=box('#675646',-4.2+i*.65,.21+jitter(.095),-2.72+jitter(.85),.15,.24,2.2);v.rotation.set(jitter(.17),jitter(.77),jitter(.18));
+      }
     }
     if(p==='dwarka'){
-      for(const x of [-4,4]) {
-        segment(x,-.06,-3,12,Math.PI/2,1.2,1.1,tone(1));
-        for(let k=0;k<9;k++)box(tone(2),x,.62+jitter(.18),-7+k*1.45,1.05,.46,1.25).rotation.y=jitter(.16);
+      // BC012: broken quay alignments plus isolated stone-anchor types, not an epic city's walls.
+      const stone=['#827f6c','#aca58a','#8c876d','#a09979'];
+      for(const x of [-4.8,4.6])for(let k=0;k<17;k++){
+        if(k===5||k===8&&x<0||k===12&&x>0)continue;
+        let z=-10.4+k*.81,h=.33+R()*.29;const u=box(stone[k%4],x+jitter(.41),.11+h*.28,z,.89,.37,.77);u.rotation.set(jitter(.16),jitter(.32),jitter(.12));
+        if(k%3!==0)rock(stone[(k+2)%4],x+jitter(.19),h*.73,z,.49,.15+R()*.15,.39+R()*.12);
       }
-      for(let i=0;i<5;i++){
-        const g=group(-4+i*2,0,4+jitter(2));g.rotation.y=jitter(2);
-        for(const x of [-.31,.31])rock(tone(1),x,.16,0,.38,.21,.72,g);
-        rock(tone(1),0,.16,-.48,.5,.24,.42,g);
+      function anchor(x,z,a,s){
+        const pts=[[0,1.14],[.29,.77],[.85,-.40],[.65,-.64],[-.67,-.67],[-.78,-.43],[-.32,.81]];
+        const sh=new T.Shape();pts.forEach((j,i)=>i?sh.lineTo(...j):sh.moveTo(...j));sh.closePath();
+        for(const [u,v,r] of [[0,.54,.16],[-.29,-.32,.126],[.31,-.29,.125]]){
+          const slot=new T.Path();slot.absellipse(u,v,r,r*.83,0,Math.PI*2,true);sh.holes.push(slot);
+        }
+        const geo=new T.ExtrudeGeometry(sh,{depth:.18,steps:1,bevelEnabled:true,bevelSize:.035,bevelThickness:.025,bevelSegments:1,curveSegments:9});
+        geo.rotateX(-Math.PI/2);const g=group(x,.026,z);g.rotation.y=a;g.scale.setScalar(s);
+        const a0=geo.attributes.position;
+        for(let i=0;i<a0.count;i++){
+          const x=a0.getX(i),z=a0.getZ(i);a0.setY(i,a0.getY(i)+.022*Math.sin(4.3*x+z)*Math.sin(3*z));
+        }
+        geo.computeVertexNormals();mesh(geo,stone[0],0,.01,0,1,1,1,g);
       }
+      for(const [x,z,a,s] of [[-.8,1.5,.34,1.15],[1.65,3.7,-.52,.84],[-2.05,5.1,1.41,.77]])anchor(x,z,a,s);
+      for(let i=0;i<21;i++)rock(stone[i%4],jitter(13),.075,jitter(15)+1,.12+R()*.51,.07+R()*.18,.10+R()*.31);
     }
-    if(p==='atlit'){
-      for(let j=0;j<7;j++){const a=j*6.28/7;const g=rock(tone(1),Math.cos(a)*2.28,1.05,Math.sin(a)*2.28,.30,1.36,.55);g.rotation.z=jitter(.24);}
-      foundation(-5.1,-3,3.5,5.4,.34,.40);foundation(5,-3,4.7,4.4,-.31,.41);
-      seabedRing(1.08,.29,tone(2),0,.34,.21,18).position.set(5,0,4);
-    }
-    if(p==='kekova'){
-      for(let i=0;i<12;i++){
-        box(tone(1+i%2),-4+i*.44,.15+i*.24,-2,1.15,.36+i*.13,5.1);
-        if(i>4)for(let j=0;j<4;j++)rock(tone(2),-.3+i*.61,.30+i*.34,-7+j*3.4,1.7,.48,1.48);
+    // BC013–017: distinct site motifs; these forms are not surveyed plans.
+    if(['atlit','kekova','yonaguni','atlantis'].includes(p)){
+      const freshStone=(x,z,y,h,L,W,material,skew=.23)=>{
+        const shape=new T.Shape();
+        const cross=[[-.50,-.25],[-.23,-.53],[.32,-.46],[.55,-.16],[.45,.34],[.15,.52],[-.42,.42]];
+        cross.forEach(([u,v],j)=>{
+          const u0=(u+jitter(skew))*L,v0=(v+jitter(skew))*W;
+          if(j===0)shape.moveTo(u0,v0);else shape.lineTo(u0,v0);
+        });shape.closePath();
+        const geo=new T.ExtrudeGeometry(shape,{depth:h,steps:1,bevelEnabled:true,bevelThickness:Math.min(.058,h*.19),bevelSize:.053,bevelSegments:1});
+        geo.rotateX(-Math.PI/2);
+        const p0=geo.attributes.position;
+        for(let i=0;i<p0.count;i++){
+          const X=p0.getX(i),Y=p0.getY(i),Z=p0.getZ(i);
+          p0.setY(i,Y+.052*Math.sin(2*X+Z)+.034*Math.cos(.8*X-2*Z));
+          p0.setX(i,X+.10*Y*Math.sin(.5+Z));
+        }geo.computeVertexNormals();
+        const tint=new T.Color(material),c=tint.clone(),rgb=new Float32Array(p0.count*3);
+        for(let i=0;i<p0.count;i++){
+          const X=p0.getX(i)+x,Y=p0.getY(i),Z=p0.getZ(i)+z;
+          const mottling=1+.10*Math.sin(X*2.7+Z*.53)-.11*Math.cos(Z*3.35-Y*.4);
+          c.copy(tint).multiplyScalar(mottling).lerp(new T.Color('#838778'),.23/(1+2.7*Y*Y));c.toArray(rgb,3*i);
+        }
+        geo.setAttribute('color',new T.BufferAttribute(rgb,3));
+        const m=mesh(geo,material,x,y,z);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.91});return m;
+      };
+      if(p==='atlit'){
+        for(let j=0;j<7;j++){
+          const a=(-.67+j*.83),x=Math.cos(a)*(2.45+jitter(.26)),z=Math.sin(a)*(2.2+jitter(.28)),h=.84+R()*.85;
+          const b=freshStone(x,z,-.26,h,.52+R()*.64,.37+R()*.37,tone(1+j%2),.18);
+          b.rotation.set(jitter(.40),-a+jitter(.22),jitter(.31));
+        }
+        const inner=freshStone(-.15,.12,-.18,.14,1.34,.83,tone(2));inner.rotation.y=.6;
+        for(const [x,z,dx,dz,n] of [[-6,-2.7,1,0,6],[-6,1.6,1,0,5],[3.8,-4.5,.15,.72,6],[7.1,-4.4,-.7,.05,5]]){
+          for(let i=0;i<n;i++)if(i!==2)freshStone(x+dx*i,z+dz*i,-.18,.16+R()*.17,.74,.60,tone(1+i%2));
+        }
+        const well=group(4.7,0,4.1);
+        const ring=cyl(tone(0),0,-.14,0,.095,1.0,.95,18,well);
+        ring.material=new T.MeshStandardMaterial({color:'#46443b',roughness:.95});
+        for(let i=0;i<21;i++){
+          const a=i*6.283/21,r=1.2+jitter(.10);
+          const b=freshStone(4.7+r*Math.cos(a),4.1+r*Math.sin(a),-.19,.29+R()*.17,.41,.39,tone(1+i%2));b.rotation.y=a;
+        }
       }
-      for(const z of [-4,1,6])foundation(6.5,z,3.3,3.8,-.11,.31);
-    }
-    if(p==='yonaguni'){
-      for(let j=0;j<8;j++){
-        const s=j*.56;box(tone(1+j%2),-.7+s*.48,.24+j*.42,-4.6+j*.13,18-j*1.34,.46,13-j*.89).rotation.y=.13;
+      if(p==='kekova'){
+        // One hillside with discontinuous cuts; not a free-standing stairway.
+        plane(tone(2),0,root,(x,z)=>{
+          const axis=x-.08*z,amp=Math.max(0,1-Math.abs(z+3.5)/14);
+          return -.4+amp*3.6/(1+Math.exp(-1.4*(axis+2.0)))+.29*amp*Math.sin(.84*z+1.2*x);
+        },48);
+        for(let j=0;j<4;j++){
+          const e=1.18+j*.56;
+          for(let k=0;k<5;k++){
+            const b=freshStone(e-6,(-2+k)*2.42-3.7,-.37+j*.59,1.05+j*.16,2.55+j*.14,3.65,tone(1+(j+k)%2),.15);
+            b.rotation.y=.08+jitter(.14);
+          }
+        }
+        for(let j=0;j<9;j++){
+          const b=freshStone(-4.7+j*.46,3.15+.13*Math.sin(j*.67),-.22+j*.19,.35, .68,1.54+R()*.21,tone(1+j%2),.12);
+          b.rotation.y=.04+jitter(.07);
+        }
+        for(const [x,z,dx,dz,n] of [[-.22,.2,.72,.05,8],[3.9,.3,.04,.78,7],[4.9,-3.1,.72,.12,4]]){
+          for(let k=0;k<n;k++)if(k!==2&&k!==6)freshStone(x+dx*k,z+dz*k,-.18,.22+R()*.13,.74,.70,tone(1+k%2));
+        }
       }
-      for(let i=0;i<14;i++)rock(tone(2),jitter(22),-.07,jitter(14)+5,1.15,.47,1.7);
+      if(p==='yonaguni'){
+        // Offset bedrock shelves with a few straight fractures, not masonry/stairs.
+        for(let j=0;j<7;j++){
+          const y=-.39+j*.58,z=-4.4+j*.19;
+          const b=freshStone(-1.55+j*.18,z,y,.73-j*.012,16.1-j*1.37,13.2-j*1.00,tone(1+j%2),.09);
+          b.rotation.y=.14+j*.039;
+          if(j<5)freshStone(4.7-j*.53,3.7-j*.88,y-.1,.62,3.65,3.2,tone(1+j%2),.18).rotation.y=-.31+j*.04;
+        }
+        for(let i=0;i<18;i++){
+          const x=jitter(23),z=jitter(7)+5.3;
+          freshStone(x,z,-.27,.10+R()*.32,.3+R()*1.50,.20+R()*1.24,tone(1+i%2),.29).rotation.y=jitter(1.7);
+        }
+      }
+      if(p==='atlantis'){
+        // Legend, not underwater archaeology. Leave channels between land rings.
+        const ring=(r,w,h,base,n,phase,color)=>{
+          for(let i=0;i<n;i++){
+            const a=(i+phase)*2*Math.PI/n,ra=r+jitter(.21);
+            const b=freshStone(Math.cos(a)*ra,Math.sin(a)*ra,base,h+.05*R(),w,.92*r*2*Math.PI/n,color,.075);
+            b.rotation.y=-a;
+          }
+        };
+        ring(3.55,1.13,.33,-.24,42,.25,tone(1));
+        ring(6.18,1.25,.22,-.22,56,.12,tone(2));
+        ring(9.2,1.45,.23,-.24,68,.52,tone(1));
+        const par=group(0,-.07,0);
+        cyl(tone(1),0,.20,0,.43,2.68,2.7,28,par);
+        cyl(tone(2),0,.57,0,.34,2.29,2.52,28,par);
+        for(let i=0;i<9;i++){
+          if(i===3||i===8)continue;
+          const a=i*6.283/9;
+          const b=column(1.81*Math.cos(a),1.81*Math.sin(a),.24,1.7+R()*.65,tone(1),'fluted');
+          if(i===6)b.rotation.z=.20;
+        }
+        arch(.08,-.6,.79,.34,.77,tone(2),.20);
+        for(const z of [2.9,4.7,7.3])freshStone(0,z,-.07,.26,1.13,1.64,tone(2));
+      }
     }
     if(p==='doggerland'){
-      plane(tone(0),-.19,root,(x,z)=>.36+.86*Math.sin(x*.06)+.46*Math.cos(z*.2)-1.0*Math.exp(-((z-x*.25)**2)/15));
-      for(let i=0;i<25;i++){
-        const x=jitter(35),z=jitter(25);
-        for(let j=0;j<5;j++)line(tone(1),[[x,0,z],[x+jitter(.65),.35+R()*.52,z+jitter(.35)],[x+jitter(1),.5+R()*.66,z+jitter(.7)]],.031);
+      // A visibly incised palaeochannel, not a surveyed bathymetry or intact trees.
+      const trace=x=>1.9*Math.sin(x*.14)-x*.14;
+      const relief=(x,z)=>.55+.25*Math.sin(x*.12)+.13*Math.cos(z*.31)-2.10*Math.exp(-((z-trace(x))**2)/5.1)+.58*Math.exp(-((z-trace(x)-4.7)**2)/43)+.14*Math.sin(1.2*x+z)*Math.cos(.86*z);
+      const terrain=plane(tone(0),-.24,root,relief,63);
+      const a=terrain.geometry.attributes.position,c0=new T.Color('#645b49'),c1=new T.Color('#8d805d'),c2=new T.Color('#566355'),car=new Float32Array(a.count*3);
+      for(let i=0;i<a.count;i++){
+        const x=a.getX(i),z=a.getZ(i),u=.5+.15*Math.sin(.53*x+.39*z)+.2*Math.cos(.74*x-.32*z);
+        c1.clone().lerp(c0,u+.055*Math.sin(2.2*x+z)).lerp(c2,.41*Math.exp(-((z-trace(x))**2)/5.4)).toArray(car,3*i);
       }
-      for(let i=0;i<13;i++)rock(tone(2),jitter(23),-.10,jitter(23),.73+R(),.2,.55+R());
-    }
-    if(p==='atlantis'){
-      for(const [r,w,c] of [[4.5,.45,tone(1)],[7,.49,tone(2)],[10,.45,tone(1)]])seabedRing(r,w,c,0,.24,.18,44);
-      for(let i=0;i<8;i++){const a=i*Math.PI*2/8;column(Math.sin(a)*3,Math.cos(a)*3,.30,2.2+R(),tone(1),'fluted');}
-      cyl(tone(2),0,.31,0,.62,1.3,1.65,19);arch(0,-1.3,1.15,.42,.9,tone(1));
+      terrain.geometry.setAttribute('color',new T.BufferAttribute(car,3));
+      terrain.material=new T.MeshStandardMaterial({vertexColors:true,roughness:1,side:T.DoubleSide});
+      for(let i=0;i<32;i++){
+        const x=jitter(31),z=trace(x)+(R()>.5?-1:1)*(2.55+R()*4.5),y=relief(x,z)-.27,h=.18+R()*.52;
+        const b=group(x,y,z);b.rotation.y=R()*6.28;
+        line('#514b38',[[0,0,0],[.05,h*.6,.04],[.05,h,.11]],.027,b);
+        for(let j=0;j<3;j++)line('#555542',[[0,0,0],[jitter(.33),h*.4,jitter(.23)],[jitter(.78),h*.56,jitter(.56)]],.014,b);
+      }
+      for(let i=0;i<31;i++){
+        const x=jitter(32),z=trace(x)+jitter(9);
+        rock(tone(i%3),x,relief(x,z)-.28,z,.22+R()*.77,.07+R()*.17,.19+R()*.62);
+      }
     }
     dust(140,12,.34,.055);
   } else if(waveTags.has(p)) {
     const amp={ 'pack-ice':.47,'rogue-sea':2.58,'bermuda-storm':1.77,'biolum-surf':.62,'sailing-era':.90 }[p];
     waves(amp,tone(0),tone(2),p==='rogue-sea');
     if(p==='pack-ice'){
-      for(let i=0;i<36;i++){
-        const x=jitter(47),z=jitter(45),g=group(x,0,z);g.rotation.y=R()*6.28;
-        const v=.65+R()*2.9;
-        const o=rock(tone(1+i%2),0,.26,0,v,.40+v*.18,v*(.47+R()*.54),g);o.rotation.z=jitter(.22);
-        if(i%3===0)rock(tone(3),-.18*v,.12,.2*v,.87*v,.26,.8*v,g);
-        updates.push(t=>{g.position.y=.18*Math.sin(t*.63+z*.48);g.rotation.z=.08*Math.sin(t*.31+x);});
+      // BC019: layered polygonal floes rather than isolated sphere-like ice.
+      const floes=[[-7,-5,4.7],[-6,1,3.5],[-10,4,2.7],[1,0,2.8],[4,-5,3.9],[5,2.8,3.3],[-1,-11,3.6],[6,-13,5],[-10,-12,4.8],[8,8,2.4],[-5,8,2.1],[-2,5.2,1.6]];
+      for(let i=0;i<35;i++)floes.push([jitter(58),-12-R()*28,.35+R()*2.4]);
+      const buildIce=(g,v)=>{
+        const n=7+Math.floor(R()*7), pts=[];
+        for(let j=0;j<n;j++){
+          const a=j*6.283/n+.19*R(),r=.50+.43*R()+.09*Math.sin(j*2.79);
+          pts.push([v*r*Math.cos(a),(.66+.07*Math.sin(2*a))*v*r*Math.sin(a)]);
+        }
+        const shape=new T.Shape();pts.forEach((q,j)=>j?shape.lineTo(...q):shape.moveTo(...q));shape.closePath();
+        const slab=new T.ExtrudeGeometry(shape,{depth:.22+v*.076,steps:1,bevelEnabled:true,bevelThickness:.054,bevelSize:.076,bevelSegments:1,material:0,extrudeMaterial:1});
+        slab.rotateX(-Math.PI/2);
+        const ice=new T.Mesh(slab,[mat(tone(1)),mat(tone(2))]);ice.castShadow=ice.receiveShadow=true;g.add(ice);
+        for(let j=0;j<Math.ceil(v*4);j++){
+          const a=R()*6.283,r=R()*v*.44,x=Math.cos(a)*r,z=Math.sin(a)*r*.61;
+          rock(j%3===0?tone(2):tone(1),x,.24+v*.073,z,.13+R()*.42,.06+R()*.10,.08+R()*.26,g);
+        }
+        if(v>1.9){
+          const h=.24+v*.076;
+          line('#9aadb3',[[v*.03,h,-v*.22],[-v*.13,h,-v*.10],[-v*.035,h,v*.055],[-v*.16,h,v*.16]],.017,g);
+          line('#a1b2b7',[[-v*.033,h,v*.056],[v*.108,h,v*.061],[v*.173,h,v*.165]],.014,g);
+          for(let j=0;j<5;j++)ell('#91adb6',jitter(v*.73),h-.023,jitter(v*.70),.097+R()*.20,.017,.044+R()*.14,g);
+        }
+      };
+      for(const [x,z,v] of floes){
+        const g=group(x,0,z);g.rotation.y=R()*6.28;buildIce(g,v);
+        updates.push(t=>{g.position.y=.13*Math.sin(t*.63+z*.43);g.rotation.z=.037*Math.sin(t*.31+x);});
       }
+      for(let k=0;k<13;k++)foam(jitter(32),jitter(29),.14+R()*.16,.3+R()*2,tone(2),.43);
     }
-    if(p==='rogue-sea'||p==='bermuda-storm'){
-      for(let i=0;i<29;i++)foam(jitter(54),jitter(39),.42+R()*.59,2.3+R()*6,tone(2),.47);
-      if(p==='rogue-sea')for(let i=0;i<9;i++)foam(-12+i*3,-4+jitter(.55),2.85+jitter(.35),3.5,tone(2),.65);
-      if(p==='bermuda-storm'){
-        for(let i=0;i<9;i++)ell(tone(3),jitter(46),9+jitter(2),-15+jitter(20),4+R()*3,.52+R(),2+R()*2);
-        const cloud=group();line(tone(2),[[-1,10,-22],[0,7,-22],[-.5,6.7,-22],[.3,4.8,-22],[.26,3.9,-22]],.038,cloud,true,.47);
-        updates.push(t=>cloud.visible=Math.cos(t*1.27)>.92);
+    if(p==='rogue-sea'||p==='bermuda-storm'||p==='biolum-surf'||p==='sailing-era'){
+      // BC020, 021, 026, 031: fine crest particles follow the same analytic height as the sea.
+      // These are illustrative wave shapes, never an estimate of a historical wave or storm.
+      const mode=p==='rogue-sea'?0:p==='bermuda-storm'?1:p==='biolum-surf'?2:3;
+      const n=[2150,1700,3000,1250][mode], poss=new Float32Array(3*n), origins=[],rgb=new Float32Array(3*n);
+      const dark=new T.Color(mode===2?'#167a9b':'#86969f'),light=new T.Color(mode===2?'#86e0ee':'#d8e7e9'),ink=new T.Color();
+      for(let i=0;i<n;i++){
+        origins.push(jitter(mode===2?41:58),jitter(45),R(),R()*.8+.2);
+        ink.copy(dark).lerp(light,R()*R()*.97).toArray(rgb,i*3);
       }
-    }
-    if(p==='biolum-surf'){
-      for(let i=0;i<29;i++)foam(jitter(58),jitter(39),.27+jitter(.14),2.9+R()*5,tone(2),.70);
-      dust(340,1.23,.73,.14,tone(2),57);
-    }
-    if(p==='sailing-era'){
-      for(let i=0;i<13;i++)foam(jitter(49),jitter(47),.32+jitter(.16),1.2+R()*3,tone(2),.35);
-      for(let i=0;i<9;i++)rock(tone(3),i*5-18,1.4+R(),-20-R()*6,4,.80+R(),4);
-    }
-  } else {
-    if(p==='reef'){plane(tone(0),-.33);scatter(32,33,.82);for(let i=0;i<26;i++)coral(jitter(28),jitter(25),.61+R()*1.8);dust(115,11,.40,.06);}
-    if(p==='kelp'){plane(tone(0),-.38);scatter(24,31,1);for(let j=0;j<24;j++)kelp(jitter(29),jitter(29),3+R()*7);dust(165,13,.34,.065);}
-    if(p==='open'){plane(tone(0),-12,root,()=>.0);for(let i=0;i<5;i++)mesh(new T.ConeGeometry(1.62,21,12,1,true),tone(1),i*5-10,8,-8-i*.3,1,1,1,root,true,.051).rotation.z=.19;dust(230,19,.42,.09);}
-    if(p==='vent'){
-      plane(tone(0),-.38);scatter(46,28,.95);
-      for(let j=0;j<9;j++){
-        const x=jitter(13),z=jitter(12),h=1.2+R()*4.1;
-        cyl(tone(1),x,h/2,z,h,.25+R()*.31,.49+R()*.27,7+Math.floor(R()*5));cyl(tone(2),x,h,z,.25,.31,.5,7);
-        const g=group(x,h,z);
-        for(let k=0;k<18;k++){
-          const q=mesh(rockGeo,tone(3),jitter(.35),k*.25,jitter(.35),.25+k*.035,.30+k*.025,.25+k*.025,g,true,.12);
-          updates.push(t=>{q.position.y=(k*.25+(t*.33)%4.5)%4.5;q.position.x=.29*Math.sin(k+t*.7);});
+      const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(poss,3));g.setAttribute('color',new T.BufferAttribute(rgb,3));
+      const cloud=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:[.075,.11,.067,.10][mode],transparent:true,opacity:mode===2?.9:.66,depthWrite:false,blending:mode===2?T.AdditiveBlending:T.NormalBlending}));
+      cloud.frustumCulled=false;root.add(cloud);
+      const Y=(x,z,t)=>-.2+amp*(.48*Math.sin(z*.49+t*.68+x*.08)+.20*Math.cos(x*.48-z*.28-t*.43)+.11*Math.sin(x*.88+z*.92+t*.37))+
+                            (mode===0?amp*1.65*Math.exp(-((z+4-t*.42)**2)*.26)*Math.exp(-x*x*.0036):0);
+      updates.push(t=>{
+        for(let i=0;i<n;i++){
+          let x=origins[4*i],z=origins[4*i+1],r=origins[4*i+2],v=origins[4*i+3];
+          if(mode===0&&i<n*.53)z=-4+t*.42+(r-.5)*2.77+.28*Math.sin(.38*x);
+          else{
+            const band=Math.round((z*.49+x*.08-1.47)/6.283)*6.283+1.47;
+            z=(band-t*.68-x*.08)/.49+(r-.5)*(mode===2?3.5:2.05)+.28*Math.sin(x*.39+t*.34);
+            if(mode===2)z+=(.33*Math.sin(x*.62)+.51*Math.cos(x*.15))*v;
+          }
+          poss[3*i]=x+.11*Math.sin(t*.26+i*.4);poss[3*i+1]=Y(x,z,t)+.025+r*(mode===0?.24:.083);poss[3*i+2]=z;
+        }
+        g.attributes.position.needsUpdate=true;
+      });
+      if(mode===1){
+        for(let i=0;i<8;i++)ell(['#5c6671','#464f60','#515969'][i%3],-22+i*6.7,8.1+jitter(1.3),-25+jitter(9),5.2+R()*4, .64+R()*.48,3.1+R()*4.2);
+        const shaft=group();
+        for(let i=0;i<125;i++){
+          const x=jitter(40),z=-20+jitter(13),y=2.5+R()*5;
+          line('#7893aa',[[x,y,z],[x-.25,y-.63,z+.08]],.012,shaft,true,.20);
+        }
+        updates.push(t=>{shaft.position.x=.41*Math.sin(t*.45);shaft.position.y=.65*Math.sin(t*.67);});
+      }
+      if(mode===3){
+        // A low, distant coast silhouette; no modern structure or stand-in historic vessel.
+        const q=group(0,0,-22.5);
+        plane(tone(3),0,q,(x,z)=>{
+          const width=Math.max(0,1-Math.abs(x+7)/24);
+          return -1.2+width*(3.25+.35*Math.sin(x*.85)+.91*Math.cos(x*.23))*Math.exp(-((z+.035*x*x)**2)/17);
+        },61);
+        for(let i=0;i<6;i++){
+          const x=-20+i*4.8,h=.62+1.09*Math.exp(-((x+10)**2)/72)+R()*.47;
+          rock(tone(3),x,.07,-23-R()*4.4,2.3,h,3.9);
         }
       }
-      dust(230,15,.46,.085);
+    }
+  } else {
+    if(p==='reef'){
+      // BC001: a clustered shallow reef shelf and a narrow open sand lane.
+      const lift=(x,z)=>-.31+.055*Math.sin(x*.65+z*.4)+.48*Math.exp(-((x+5)**2/37+(z+4)**2/56));
+      const reefSand=plane(tone(0),0,root,lift);
+      const sandV=reefSand.geometry.attributes.position;
+      const sandRgb=new Float32Array(3*sandV.count), c0=new T.Color('#7c917c'), c1=new T.Color('#e2cda9'), sc=new T.Color();
+      for(let i=0;i<sandV.count;i++){
+        const x=sandV.getX(i),z=sandV.getZ(i), reefShelf=.15*Math.sin(x*.17)*Math.cos(z*.35), rip=.075*Math.sin(z*.44+x*.12), mottling=.11*Math.sin(x*1.81+z*.75)*Math.cos(z*.88-x*.41);
+        sc.copy(c0).lerp(c1,Math.max(.1,Math.min(.83,.51+reefShelf+rip+mottling))).toArray(sandRgb,i*3);
+      }
+      reefSand.geometry.setAttribute('color',new T.BufferAttribute(sandRgb,3));
+      reefSand.material=new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.96});
+      const st=['#5e7174','#7a7a62','#7e9090','#81927e'];
+      const co=['#d87968','#b97d62','#b29868','#a7889b','#bdad83','#aead85'];
+      for(let i=0;i<43;i++){
+        const x=jitter(28),z=jitter(23)-2.8;if((x>1.6&&x<4.5&&z>-5)||Math.hypot(x-2,z-5)<2.0)continue;
+        const r=.55+R()*.82,y=lift(x,z),gx=group(x,y,z);gx.rotation.y=R()*6.3;
+        rock(st[i%4],0,.01,0,r*1.24,r*.43,r,gx);
+        if(i%3===0){
+          const c=co[i%6],count=8;for(let j=0;j<count;j++){
+            const a=j*6.28/count,h0=.48+R()*r,w0=.30+R()*.50;
+            const base=[Math.cos(a)*w0,.20+R()*.2,Math.sin(a)*w0], tip=[Math.cos(a)*w0*.76,h0+.23,Math.sin(a)*w0*.74];
+            line(c,[base,[base[0]*.81,(base[1]+tip[1])*.54,base[2]*.82],tip],r*.059,gx);
+            for(let k=0;k<3;k++){
+              const off=.20+k*.05;
+              line(c,[[tip[0],tip[1]-.20-k*.095,tip[2]],[tip[0]+Math.cos(a+.55*k)*off,tip[1]+k*.032,tip[2]+Math.sin(a+.55*k)*off]],r*.032,gx);
+            }
+            ell(c,tip[0],tip[1]-.018,tip[2],r*.068,r*.081,r*.061,gx);
+          }
+        }else if(i%3===1){
+          for(let j=0;j<11;j++){
+            const a=j*2.40,q=.18+.56*(j/11), rr=r*(.22+.11*R());
+            const e=rock(co[i%6],Math.cos(a)*q*r,y*.06+r*.22+(1-q)*r*.64,Math.sin(a)*q*r,rr*1.1,rr*.75,rr,gx);e.rotation.z=jitter(.3);
+          }
+        }else{
+          for(let j=0;j<5;j++){
+            const a=j*2.4,q=.24+j*.083;
+            const rr=.31+r*.37;const r0=ell(co[i%6],Math.cos(a)*q*r,.35+j*.12*r,Math.sin(a)*q*r,rr,.062,rr*.78,gx);r0.rotation.z=jitter(.21);
+          }
+        }
+      }
+      for(let i=0;i<33;i++){
+        const x=jitter(25),z=jitter(22), geo=new T.RingGeometry(.13+.08*R(),.24+.09*R(),17);
+        geo.rotateX(-Math.PI/2);
+        const q=mesh(geo,'#a9e6df',x,lift(x,z)+.026,z,.8+R(),1,.45+R(),root,true,.15);
+        const phase=R()*6.28;updates.push(t=>{q.scale.x=1+.22*Math.sin(t*.63+phase);q.rotation.y=.11*Math.sin(t*.49+phase);});
+      }
+      dust(92,10,.36,.055);
+    }
+    if(p==='kelp'){
+      // BC002: holdfast to fronds, tapered wavy blades, repeated in broken clusters.
+      const ground=(x,z)=>-.43+.11*Math.sin(.4*x+.19*z)+.08*Math.sin(.44*z);
+      plane(tone(0),0,root,ground);
+      for(let j=0;j<35;j++){
+        const x=jitter(32),z=jitter(34),s=.21+R()*.8;
+        rock(j%2?'#60645a':'#727469',x,ground(x,z)+s*.10,z,s*1.2,s*.49,s*.66);
+      }
+      const blade=(L,W,color,x,y,sgn,g,phase)=>{
+        const v=[], idx=[],N=17;
+        for(let j=0;j<=N;j++){
+          const u=j/N, ww=W*Math.max(.012,Math.sin(u*Math.PI)**.81);
+          for(let k=-1;k<=1;k++){
+            v.push(x+sgn*u*L,
+              y+u*(.24+L*.16)+Math.sin(u*5+phase)*u*.15+k*ww*Math.sin(u*5)*.11,
+              k*ww+.19*Math.sin(u*5+phase)*u);
+          }
+        }
+        for(let j=0;j<N;j++)for(let k=0;k<2;k++){
+          const i=j*3+k;idx.push(i,i+1,i+3,i+1,i+4,i+3);
+        }
+        const b=new T.BufferGeometry();b.setAttribute('position',new T.Float32BufferAttribute(v,3));b.setIndex(idx);b.computeVertexNormals();
+        const bladeMesh=mesh(b,color,0,0,0,1,1,1,g);
+        bladeMesh.material=new T.MeshStandardMaterial({color,roughness:.83,emissive:color,emissiveIntensity:.26,side:T.DoubleSide});
+      };
+      const clusters=[[-7,-3],[4,-7],[-5,5],[6,3],[-.3,-12]];
+      for(let j=0;j<39;j++){
+        const [a,b]=clusters[j%clusters.length],x=a+jitter(6),z=b+jitter(7),h=2.05+R()*6.8;
+        const g=group(x,ground(x,z),z),phase=R()*6.3;
+        g.rotation.y=R()*6.3;
+        const f=.34+R()*.52;
+        line(tone(1),[[0,0,0],[-f*.5,h*.31,0],[f*.37,h*.66,0],[f,h,.11]],.034+R()*.018,g);
+        for(let k=0;k<7;k++){
+          const a=k*6.28/7;line('#7a7247',[[0,.20,0],[Math.cos(a)*.22,.093,Math.sin(a)*.22],[Math.cos(a)*.44,0,Math.sin(a)*.41]],.027,g);
+        }
+        for(let k=1;k<12;k++){
+          const u=k/12,y=u*h,sgn=k%2===0?1:-1,x0=f*(u*.85-.31*Math.sin(u*5)),col=['#788645','#9d884f','#626c3e','#555c38'][k%4];
+          const len=.43+(.48+R()*.67)*Math.sin(u*Math.PI*.74);
+          blade(len,.16+R()*.105,col,x0,y,sgn,g,phase);
+          if(k%2===0)ell('#a49255',x0+sgn*.08,y,0,.079,.067,.063,g);
+        }
+        updates.push(t=>{g.rotation.z=.081*Math.sin(t*.75+phase);g.rotation.x=.044*Math.cos(t*.54+phase);});
+      }
+      dust(133,13,.36,.052);
+    }
+    if(p==='open'){plane(tone(0),-12,root,()=>.0);for(let i=0;i<5;i++)mesh(new T.ConeGeometry(1.62,21,12,1,true),tone(1),i*5-10,8,-8-i*.3,1,1,1,root,true,.051).rotation.z=.19;dust(230,19,.42,.09);}
+    if(p==='vent'){
+      // BC006: irregular mineral chimneys, open apertures and a seeded effluent point field.
+      const floor=(x,z)=>-.37+.10*Math.sin(x*.58)*Math.cos(z*.39)+.17*Math.sin(x*.29+z*.2);
+      plane(tone(0),0,root,floor);
+      for(let j=0;j<49;j++){
+        const x=jitter(29),z=jitter(30),s=.12+R()*1.2;
+        rock(j%4?'#404746':'#697274',x,floor(x,z),z,s*1.2,s*.43,s);
+      }
+      const spots=[[-4,-3,3.4],[.7,-3.7,4.5],[2.8,-3.3,2.9],[-2.2,.6,2.0],[4,-.7,2.2],[-5,3,1.45],[.5,2.3,2.35]];
+      const sulf=['#53524a','#756c58','#454440','#806f5b','#6b6255'];
+      for(let j=0;j<spots.length;j++){
+        const [x,z,h]=spots[j],g=group(x,floor(x,z),z),rad=.28+R()*.22, bend=jitter(.58);
+        const wall=new T.BufferGeometry(),v=[],tri=[],hue=[],ns=16,ny=17;
+        const c=new T.Color(), warm=new T.Color('#827361'), coal=new T.Color('#3f4140');
+        for(let n=0;n<=ny;n++){
+          const u=n/ny,r0=rad*(1.22-.45*u)+.052*Math.sin(u*16+j);
+          for(let k=0;k<ns;k++){
+            const a=k*2*Math.PI/ns,r=r0*(.84+.31*R()+.17*Math.sin(3*a+j));
+            v.push(bend*u+Math.cos(a)*r,h*u+.054*Math.sin(k*2.2+n*.8),Math.sin(a)*r*1.1+.043*Math.sin(u*12));
+            c.copy(coal).lerp(warm,.19+.40*R()+.05*Math.sin(n*.8)).toArray(hue,hue.length);
+            if(n<ny){const i=n*ns+k,b=n*ns+(k+1)%ns;tri.push(i,i+ns,b,b,i+ns,b+ns);}
+          }
+        }
+        wall.setAttribute('position',new T.Float32BufferAttribute(v,3));wall.setAttribute('color',new T.Float32BufferAttribute(hue,3));
+        wall.setIndex(tri);wall.computeVertexNormals();
+        const column=new T.Mesh(wall,new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.94,side:T.DoubleSide}));
+        column.castShadow=column.receiveShadow=true;g.add(column);
+        for(let k=0;k<9;k++){
+          const a=R()*6.28,u=.07+R()*.84,r0=rad*(1.22-.45*u);
+          rock(sulf[k%sulf.length],bend*u+Math.cos(a)*r0*.79,u*h,Math.sin(a)*r0*.82,.10+R()*.14,.07+R()*.27,.12+R()*.07,g);
+        }
+        // An earthen aperture and mineral rim, not a yellow painted cap.
+        const rim=mesh(new T.TorusGeometry(rad*.65,.042+rad*.065,6,10),sulf[(j+1)%5],bend,h+.11,0,1,1,1,g);rim.rotation.x=-Math.PI/2;rim.rotation.z=jitter(.12);
+        cyl('#262f2e',bend,h+.09,0,.054,rad*.52,rad*.54,10,g);
+        const pn=j<4?480:210, rgb=[], bases=[], po=new Float32Array(pn*3);
+        for(let k=0;k<pn;k++){bases.push(R(),R()*6.28,R(),R()*.8+.2);const c=new T.Color(k%4===0?'#56605d':'#343c3c');rgb.push(c.r,c.g,c.b);}
+        const bg=new T.BufferGeometry();bg.setAttribute('position',new T.BufferAttribute(po,3));bg.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
+        const plume=new T.Points(bg,new T.PointsMaterial({vertexColors:true,size:.128+.026*(j%2),transparent:true,opacity:.67,depthWrite:false}));
+        plume.frustumCulled=false;g.add(plume);
+        updates.push(t=>{
+          for(let k=0;k<pn;k++){
+            const [u,a,s,w]=bases.slice(4*k,4*k+4),y=((u+t*.10*w)%1+1)%1 * 4.65,r=(.045+y*.145)*s;
+            po[3*k]=bend+y*.16+.19*Math.sin(y*.93+t*.21)+Math.cos(a+t*.12)*r;
+            po[3*k+1]=h+.085+y;po[3*k+2]=.15*y-.19*Math.sin(y*.37)+Math.sin(a+t*.12)*r;
+          }
+          bg.attributes.position.needsUpdate=true;
+        });
+      }
+      dust(137,13,.31,.068);
     }
     if(p==='wreck'){
-      plane(tone(0),-.4);scatter(45,40,.82);
-      const g=group(0,.81,-2);g.rotation.z=.23;g.rotation.y=-.37;
-      box(tone(1),0,.30,0,3.2,.38,15.5,g);
-      for(let z=-7;z<8;z+=.85)for(const x of [-1.66,1.66])if(R()>.21)box(tone(2),x,.72,z,.14,.44+R()*1.4,.82,g).rotation.z=x>0?.11:-.10;
-      for(let i=0;i<13;i++)box(tone(1),jitter(3.3),.46,-6.5+i,.19,.34,.85,g).rotation.y=jitter();
-      box(tone(1),.08,1.0,-1.9,2.56,1.14,3.0,g);
-      for(let i=0;i<3;i++)cyl(tone(1),jitter(1.3),1.61,1.6+i*1.25,2.2,.085,.122,7,g).rotation.z=jitter(.30);
-      dust(220,14,.52,.09);
+      // BC007: cracked wooden wreck section: bilateral taper of the keel and irregular surviving ribs.
+      const y0=(x,z)=>-.39+.095*Math.sin(.3*x+.32*z)+.17*Math.cos(z*.27);
+      plane(tone(0),0,root,y0);
+      for(let i=0;i<26;i++){const x=jitter(29),z=jitter(29),r=.19+R()*.79;rock(i%3?'#52625c':'#67716a',x,y0(x,z),z,r,r*.47,r);}
+      const g=group(0,-.27,-1.62);g.rotation.set(.011,-.36,-.13);
+      const timber=['#5f5446','#776554','#685546','#4e5147','#746252','#534b40'];
+      const uWidth=z=>(.51+1.57*Math.pow(Math.max(0,1-(z/8.4)**2),.79));
+      line('#5e5447',[[0,.08,-8],[0,.075,-3],[0,.08,3],[0,.38,7.9]],.21,g);
+      for(let j=0;j<20;j++){
+        const z=-7.8+j*.78, w=uWidth(z);
+        for(const sign of [-1,1]){
+          if((z>-.2&&z<3.8&&sign===1&&j%3!==0)||(j%5===0&&R()<.70))continue;
+          const max=.93+R()*.79, x0=sign*w, y=.84+R()*.25;
+          line(timber[(j+1)%6],[[sign*.18,.16,z],[x0*.50,.39,z-.007],[x0*.83,y*.73,z-.10],[x0*.98,max,z-.20]],.062+R()*.052,g);
+          if(j%3!==0)for(let k=0;k<3;k++){
+            if(z>2&&sign===-1&&k===2)continue;
+            const B=box(timber[(j+k)%6],x0*(.53+k*.195),.45+.32*k,z+.12,.11,.22,.64+.12*R(),g);
+            B.rotation.x=jitter(.13);B.rotation.z=sign*(-.26+k*.075);
+          }
+        }
+      }
+      for(let j=0;j<7;j++){
+        const x=j*.44-1.33;
+        for(let n=0;n<16;n++){
+          const z=-6.65+n*.81;
+          if(Math.abs(x)>uWidth(z)*.75||z>-.6&&z<3.8&&(j+n)%3!==0||R()< .15)continue;
+          const q=box(timber[(j+n)%6],x,.69+R()*.058,z,.36,.102,.73+R()*.045,g);q.rotation.y=jitter(.047);
+          if((n+j)%5===0)q.rotation.x=jitter(.15);
+          if((j+n)%3===0)line(timber[(j+n+3)%6],[[x-.043,q.position.y+.054,z-.267],[x-.063,q.position.y+.056,z+.025],[x-.031,q.position.y+.054,z+.264]],.011,g);
+        }
+      }
+      const beam=box(timber[0],-.36,.99,-2.70,.16,.18,4.63,g);beam.rotation.set(.12,-.83,-.11);
+      for(let j=0;j<23;j++){
+        const s=.22+R()*.89,x=jitter(10.7),z=jitter(19);
+        if(Math.abs(x)<uWidth(z)+.4&&Math.abs(z)<8)continue;
+        const b=box(timber[j%6],x,y0(x,z)+.1,z,.17+s*.09,.10,s*2.1);b.rotation.y=R()*6.3;
+      }
+      dust(188,14,.40,.074);
     }
     if(p==='hadal'){
       // BC018: sediment-dominated hadal floor, with banks receding out of the lamp cone.
@@ -331,52 +762,149 @@ export function buildSetDraft(def) {
     }
     if(p==='sargasso'){
       waves(.38,tone(0),tone(2));
-      for(let i=0;i<22;i++){
-        let x=jitter(45),z=jitter(37),g=group(x,.16,z),ss=.6+R()*1.5;
-        for(let j=0;j<15;j++){const a=j*2.14, q=R()*ss;ell(tone(1+j%2),Math.cos(a)*q,.02+R()*.11,Math.sin(a)*q,.19+R()*.32,.055,.14+R()*.18,g);}
-        updates.push(t=>g.position.y=.15+.18*Math.sin(z*.31+t*.53));
+      const fields=[[-9,3],[-4,2],[-1,4],[2,1],[5,-1],[9,-3],[12,-5],[6,5]];
+      const frondGeo=new T.SphereGeometry(1,7,4);
+      for(let i=0;i<fields.length;i++){
+        const [x,z]=fields[i],g=group(x,.13,z);
+        const col=['#716644','#897445','#aa8e51','#8d8253'];
+        for(let j=0;j<17;j++){
+          const f=j*2.399,c=.25+.59*Math.sqrt(j),a=Math.sin(f)*c,b=Math.cos(f)*c*.54,v=.5+R()*.66;
+          const plant=group(a,R()*.075,b,g);plant.rotation.y=f;
+          line(col[(i+j)%4],[[0,0,-.32*v],[.12,.03,0],[-.14,.08,.40*v]],.022,plant);
+          for(let k=0;k<5;k++){
+            const side=k%2?-1:1,zz=-.23+k*.14;
+            mesh(frondGeo,col[k%4],side*.11,.064,zz,.16*v,.024,.079*v,plant).rotation.y=side*.43;
+            if(k%2===0)mesh(frondGeo,col[2],side*.065,.064,zz+.06,.042,.042,.044,plant);
+          }
+        }
+        updates.push(t=>{g.position.y=-.13+.14*Math.sin(z*.49+t*.68+x*.08)+.066*Math.cos(x*.48-z*.28-t*.43);g.rotation.x=.082*Math.sin(t*.58+z);});
       }
     }
     if(p==='bluehole'){
-      plane(tone(0),-10.5);
-      for(let k=0;k<5;k++) seabedRing(7.4+k*.46,1.35,tone(1+k%2),-k*1.55,.91,.03,37);
-      cyl(tone(3),0,-8.5,0,.02,10.5,10.5,32);
-      for(let i=0;i<15;i++){const a=R()*6.28;coral(Math.sin(a)*9.4,Math.cos(a)*9.4,.46+R()*.79);}
-      dust(155,14,.42,.07);
+      // A continuous karst wall/floor, not rings of submerged pebbles.
+      const radius=(a)=>7.5+.55*Math.sin(a*3+.2)+.40*Math.cos(a*7);
+      const h=(x,z)=>{
+        const a=Math.atan2(z,x),r=Math.hypot(x,z),R0=radius(a);
+        return -10.2+10.0/(1+Math.exp(-(r-R0)*2.21))+.48*Math.sin(x*.79+z*.31)*Math.sin(z*.91)+1.2*Math.cos(4*a+r*.42)*Math.exp(-((r-R0)**2)/8);
+      };
+      const g=new T.PlaneGeometry(43,43,83,83);g.rotateX(-Math.PI/2);const a=g.attributes.position,colors=new Float32Array(a.count*3), low=new T.Color(tone(3)),u=new T.Color(tone(1)),b=new T.Color(tone(2)),c=new T.Color();
+      for(let i=0;i<a.count;i++){
+        const x=a.getX(i),z=a.getZ(i),y=h(x,z);
+        a.setY(i,y);c.copy(low).lerp(u,Math.max(0,Math.min(1,(y+8.6)/8.7))).lerp(b,.10+.11*Math.sin(z*1.92-x*.31));c.toArray(colors,3*i);
+      }
+      g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
+      const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.97,side:T.DoubleSide});
+      for(let k=0;k<34;k++){
+        const turn=R()*6.283,r=radius(turn)+1.1+R()*3.2,x=Math.cos(turn)*r,z=Math.sin(turn)*r,s=.19+R()*.82;
+        rock(tone(1+k%2),x,h(x,z)+.06,z,s,s*.23,s*.63);
+      }
+      dust(145,12,.35,.066);
     }
     if(p==='brine'){
-      plane(tone(0),-.3,root,(x,z)=>Math.min(.12,Math.max(-.11,(Math.hypot(x*.77,z*1.2)-6)*.054)));
-      const br=cyl(tone(3),0,.02,0,.048,6.2,6.2,49);br.scale.set(1.19,1,.81);
-      const rim=seabedRing(6.38,.40,tone(1),0,.21,.12,48);rim.scale.set(1.19,1,.81);
-      for(let k=0;k<32;k++){const a=R()*6.28,r=6.4+R()*.62;rock(tone(2),1.19*r*Math.sin(a),.11,.81*r*Math.cos(a),.26,.11,.32);}
-      dust(169,12,.34,.054);
+      // Mottled low beach around a highly local sharp halocline, no dry retaining wall.
+      const edge=a=>1+.034*Math.sin(a*4)+.076*Math.cos(a*3+.6)+.016*Math.sin(11*a);
+      const rr=(x,z)=>Math.hypot(x*.87,z*1.27),a0=(x,z)=>Math.atan2(z*1.27,x*.87);
+      plane(tone(0),0,root,(x,z)=>-.36+.13*Math.exp(-((rr(x,z)-6.1*edge(a0(x,z)))**2)/.68)+.09*Math.sin(.81*x)*Math.cos(.69*z));
+      const shape=new T.Shape();
+      for(let k=0;k<84;k++){
+        const a=k*6.283/84,r=edge(a)*6.12,u=Math.cos(a)*r/ .87,v=Math.sin(a)*r/1.27;
+        if(k)shape.lineTo(u,v);else shape.moveTo(u,v);
+      }shape.closePath();
+      const surface=new T.ShapeGeometry(shape);surface.rotateX(-Math.PI/2);
+      const m=mesh(surface,tone(3),0,-.152,0);
+      m.material=new T.MeshStandardMaterial({color:'#3b5055',roughness:.29,metalness:.13});
+      const prof=[];
+      for(let k=0;k<=126;k++){
+        const a=k*6.283185307/126,r=6.12*edge(a);
+        prof.push([Math.cos(a)*r/.87,-.136+.006*Math.sin(11*a),Math.sin(a)*r/1.27]);
+      }
+      line('#7b938b',prof,.020,root,true,.48);
+      for(let i=0;i<69;i++){
+        const a=R()*6.283,r=6.13*edge(a)+R()*.33,x=Math.cos(a)*r/.87,z=Math.sin(a)*r/1.27,s=.057+R()*.166;
+        const v=ell(i%3===0?'#7f8b77':'#939288',x,-.145+R()*.05,z,s,.026+R()*.046,s*.49);v.rotation.y=-a;
+      }
+      for(let i=0;i<24;i++){
+        const x=jitter(27),z=jitter(24);
+        if(rr(x,z)<7.2)continue;
+        const s=.17+R()*.51;rock(tone(i%3),x,-.28,z,s,.07+R()*.12,s*.72);
+      }
+      dust(155,13,.35,.063);
     }
     if(p==='seamount'){
-      plane(tone(0),-.37);
-      for(let i=0;i<6;i++){
-        const h=8.5-i*.6,w=8.2-i*.8;
-        rock(tone(i%3),i*.29,h*.28-1,-7+i*1.17,w,h*.57,w*.8);
+      const H=(x,z)=>{
+        const a=Math.atan2(z+6,x),r=Math.hypot(x*.91,(z+6)*1.1);
+        const base=8.3*Math.exp(-(((r+.64*Math.sin(5*a)+.38*Math.cos(9*a))/9)**2));
+        return -.56+base+.54*Math.sin(.57*x+z*.3)*Math.sin(z*.73)+.47*Math.sin(7*a)*Math.min(.7,base*.19)+.18*Math.sin(1.7*x+.3*z)*Math.cos(1.5*z);
+      };
+      const g=new T.PlaneGeometry(57,57,69,69);g.rotateX(-Math.PI/2);const a=g.attributes.position, colors=new Float32Array(a.count*3), c=new T.Color(),c0=new T.Color(tone(0)),c1=new T.Color(tone(2));
+      for(let i=0;i<a.count;i++){
+        const x=a.getX(i),z=a.getZ(i),y=H(x,z);a.setY(i,y);
+        const band=.29+.25*Math.sin(y*1.35+.21*x+z*.18)+.11*Math.sin(x+z*1.6);
+        c.copy(c0).lerp(c1,band).toArray(colors,3*i);
+      }g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
+      const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
+      for(let i=0;i<52;i++){
+        const x=jitter(23),z=jitter(22)-5,sz=.18+R()*.69;rock(tone(i%3),x,H(x,z)-.04,z,sz,sz*.38,sz*.77);
       }
-      for(let i=0;i<26;i++)rock(tone(1+i%2),jitter(20),.64,jitter(11)-6,1.19+R(),.6+R()*.53,1.72+R());
-      for(let k=0;k<6;k++)coral(jitter(9),jitter(8)+1,.46+R()*1.1);dust(195,13,.43,.08);
+      for(let k=0;k<8;k++){
+        const x=jitter(18),z=jitter(18)-4;
+        const q=group(x,H(x,z),z);
+        const h=.37+R()*.83;
+        for(let j=0;j<5;j++)line(tone(2),[[0,0,0],[jitter(.32),h*.51,jitter(.27)],[jitter(.74),h*(.85+R()*.25),jitter(.59)]],.034,q);
+      }dust(185,13,.36,.075);
     }
     if(p==='snow'){
-      plane(tone(0),-10.0,root,()=>0);
-      dust(480,24,.66,.105,tone(1),44);dust(240,19,.29,.058,tone(2),60);
-      for(let i=0;i<38;i++){
-        const g=group(jitter(27),R()*14,jitter(25)), r=.025+R()*.036,y0=g.position.y;
-        for(let j=0;j<5;j++)rock(tone(1+j%2),jitter(.15),jitter(.12),jitter(.14),r,.78*r,1.1*r,g);
-        updates.push(t=>{g.rotation.y=t*.31+i;g.position.y=y0-.094*t+.09*Math.sin(t*.51+i);});
+      // Depth layers plus soft aggregate flecks, not flakes of actual ice.
+      const n=1550,bases=[],pA=new Float32Array(3*n),cA=new Float32Array(3*n),color=new T.Color();
+      for(let i=0;i<n;i++){
+        bases.push(jitter(36),R()*13,jitter(30),R()*.45+.08);
+        color.set('#c5d4d6').lerp(new T.Color('#527f97'),i%4*.22).toArray(cA,3*i);
+      }
+      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,3));
+      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,size:.118,sizeAttenuation:true,transparent:true,opacity:.56,depthWrite:false}));
+      pts.frustumCulled=false;root.add(pts);
+      updates.push(t=>{for(let i=0;i<n;i++){
+        const [x,y,z,v]=bases.slice(i*4,i*4+4);
+        pA[3*i]=x+.137*Math.sin(t*.33+i*.16);pA[3*i+1]=((y-t*v)%13+13)%13;pA[3*i+2]=z+.25*Math.cos(t*.13+i);
+      }geo.attributes.position.needsUpdate=true;});
+      for(const [x,y,z,s0] of [[-1.25,4,3.4,.19],[.6,4.9,1.5,.12],[1.6,3.4,-3.5,.15],[-.7,5.6,-4.1,.11]]){
+        const g=group(x,y,z);
+        for(let j=0;j<11;j++){
+          const theta=j*2.399,rad=R()*s0*.49,r=.032+R()*.052;
+          ell(j%3?'#a8bdbf':'#677f87',Math.cos(theta)*rad,jitter(s0*.9),Math.sin(theta)*rad,r,.45*r,r,g);
+        }
+        updates.push(t=>{g.rotation.y=t*.37+z;g.position.y=y-t*.11;});
       }
     }
     if(p==='overflow'){
-      plane(tone(0),-.23,root,(x,z)=>4.6/(1+Math.exp((z+.5)*.9))+.10*Math.sin(x*.66)*Math.cos(z*.42));
-      for(let i=0;i<16;i++){
-        const x=i*.71-5.1,g=group();const t=R()*3.9;
-        line(tone(2),[[x,4.8,-8],[x,4.43,-3.4],[x+.2,3.63,-1.2],[x+.46,1.47,2.7],[x+.63,.78,8.4]],.085+jitter(.04),g,true,.15);
-        updates.push(s=>{g.position.x=.33*Math.sin(s*.17+t);g.position.z=.35*Math.sin(s*.4+t);});
+      // Schematic density current along a slope, not a visible waterfall in real footage.
+      const H=(x,z)=>4.25/(1+Math.exp((z+.5)*.51))+.27*Math.sin(x*.52)*Math.cos(z*.32)-.94*Math.exp(-x*x/23);
+      const ground=plane(tone(0),-.28,root,H,49);
+      const attr=ground.geometry.attributes.position,rgb=new Float32Array(3*attr.count),c0=new T.Color(tone(1)),c1=new T.Color(tone(3)),color=new T.Color();
+      for(let i=0;i<attr.count;i++){
+        const x=attr.getX(i),z=attr.getZ(i),shade=.62*Math.exp(-x*x/18)+.14*Math.sin(z*1.14+.5*x);
+        color.copy(c0).lerp(c1,.21+shade).toArray(rgb,3*i);
       }
-      for(let i=0;i<17;i++)rock(tone(1),jitter(31),.04,jitter(15)+8,1.1+R(),.58+R(),.63+R());dust(230,16,.42,.088);
+      ground.geometry.setAttribute('color',new T.BufferAttribute(rgb,3));
+      ground.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
+      const n=2100,bases=[],pA=new Float32Array(3*n),cA=new Float32Array(3*n),c=new T.Color();
+      for(let i=0;i<n;i++){
+        const v=R(),x=(R()+R()+R()-1.5)*5.3;
+        bases.push(x,v,.14+R()*.72,R()*.32+.05);
+        c.set('#687f87').lerp(new T.Color(tone(2)),R()*.66).toArray(cA,i*3);
+      }
+      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,3));
+      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,size:.104,transparent:true,opacity:.68,depthWrite:false}));pts.frustumCulled=false;root.add(pts);
+      updates.push(t=>{for(let i=0;i<n;i++){
+        const [x,a,y,s0]=bases.slice(i*4,i*4+4);
+        const z=-12+26*(((a+t*s0*.19)%1+1)%1);
+        const X=x*(1+.34*Math.tanh(z*.22))+.49*Math.sin(z*.43+i*.08);
+        pA[3*i]=X;pA[3*i+1]=H(X,z)+y-.18;pA[3*i+2]=z;
+      }geo.attributes.position.needsUpdate=true;});
+      for(let i=0;i<36;i++){
+        const x=(i%2?1:-1)*(4+R()*8),z=jitter(25),r=.32+R();
+        rock(tone(i%3),x,H(x,z)-.27,z,r,r*.36,r*.89);
+      }
     }
     if(p==='mesozoic'||p==='neogene'){
       plane(tone(0),-.40,root,(x,z)=>p==='neogene'?.72*Math.sin(x*.094)+.39*Math.cos(z*.31)+.08*Math.sin(1.9*z+.045*x*x):.22*Math.sin(x*.18)+.39*Math.cos(z*.24));
@@ -389,10 +917,22 @@ export function buildSetDraft(def) {
         }
         for(let i=0;i<7;i++){const x=jitter(28),z=jitter(24)-2.5;kelp(x,z,.70+R()*1.30,tone(2),.51);}
       }else{
+        // BC029: generalized shelf, with extinct cephalopod silhouettes as corroborating context.
+        // No index fossil/species attribution or conflation of two ages.
+        for(let i=0;i<14;i++){
+          const x=i<4?-2.7+i*1.6:jitter(19),z=i<4?3.9+(i%2)*1.2:jitter(18),ground=-.40+.22*Math.sin(x*.18)+.39*Math.cos(z*.24),g=group(x,ground+.081+R()*.066,z);
+          g.rotation.set(1.49,jitter(.28),R()*6.28);
+          const K=.60+R()*.66,n=39,pts=[];
+          for(let j=0;j<n;j++){
+            const u=j/(n-1),a=u*Math.PI*3.8,r=K*(.08+.61*u*u);
+            pts.push([Math.sin(a)*r,Math.cos(a)*r,0]);
+            if(j>16&&j%3===0)ell(tone(1),Math.sin(a)*r,Math.cos(a)*r,.02,.107*K,.1*K,.094*K,g);
+          }
+          line(i%2?tone(2):'#ae9874',pts,.095*K,g);
+        }
         for(let i=0;i<20;i++){
-          const x=jitter(30),z=jitter(29),g=group(x,.20,z);g.rotation.x=1.18;g.rotation.z=R()*6.28;
-          const n=15,pts=[];for(let j=0;j<n;j++){const a=j*.48,r=j*.035;pts.push([Math.sin(a)*r,Math.cos(a)*r,0]);}
-          line(tone(2),pts,.062,g);box(tone(1),0,-.10,-.17,.78,.22,.41,g);
+          const x=jitter(24),z=-3-R()*9,s=.58+R()*.91;
+          rock(tone(i%3),x,-.12+.08*R(),z,s,s*.27,s*.81);
         }
       }
       dust(190,18,.36,.076);

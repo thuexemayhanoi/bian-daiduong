@@ -1,0 +1,55 @@
+{
+  "id": "BC022",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.245,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    78626,
+    78626,
+    78626
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 7,
+    "Ánh sáng và bóng đổ": 7,
+    "Thiên nhiên": 7
+  },
+  "notes": "Lá vàng nâu, trục nhánh và túi khí nhỏ thay các cụm chấm; các bè bám mặt sóng ở góc thấp. Cụm lá vẫn có nhịp lặp; thiếu khác biệt theo loài và chuyển tiếp phản quang tự nhiên. Không phải mật độ/range hải lưu thực đo. Giảm hình học từ 125.730 ở v2 xuống 78.626 tam giác.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Cảnh tự nhiên, không có kiến trúc."
+    },
+    "nature": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "light_shadows": {
+      "score": 7,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

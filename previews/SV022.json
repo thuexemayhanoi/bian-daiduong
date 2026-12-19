@@ -1,0 +1,29 @@
+{
+  "id": "SV022",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.03,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    3172,
+    3172,
+    3172,
+    3172,
+    3172,
+    3172
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đuôi ngang, vây ngực bè, mảng trắng/đốm yên hòa vào thân thay vì gắn khối ngoài. Điểm rìa mảng còn bậc theo lưới và vây đực sừng nhọn; thiếu đoạn bơi.",
+  "continuous_motion": "PENDING"
+}

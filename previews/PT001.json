@@ -1,0 +1,30 @@
+{
+  "id": "PT001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.279,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    32312,
+    32312,
+    32312
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 8,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân thon hơn, có bốn ống khói, hốc cửa theo hai dải, lan can, xuồng và dây néo. Sau chỉnh camera đã thấy đủ mũi/mạn/đuôi. Bóng nền bị giới hạn bởi mặt sàn preview, đai màu thân quá tương phản và cửa sổ còn đều kiểu đồ chơi. Chưa có đối chiếu từng sườn thân và boong theo tài liệu.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

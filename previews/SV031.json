@@ -1,0 +1,29 @@
+{
+  "id": "SV031",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.529,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    43712,
+    43712,
+    43712,
+    43712,
+    43712,
+    43712
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Tám tay thuôn mềm, vòng xanh hiện trên áo và tay. Vòng còn gờ 3D hơi tách khỏi da và giác bố trí minh họa; không coi là mô hình định danh loài.",
+  "continuous_motion": "PENDING"
+}

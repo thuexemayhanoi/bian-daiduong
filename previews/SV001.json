@@ -20,8 +20,9 @@
     "Hình thể": 6,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Hai vòng. Răng và mồi sáng nhận ra; đầu/thân còn khối cầu, răng đều, góc hông mờ, chuyển động chỉ kiểm chứng bằng pose và test."
+  "notes": "Hai vòng. Răng và mồi sáng nhận ra; đầu/thân còn khối cầu, răng đều, góc hông mờ, chuyển động chỉ kiểm chứng bằng pose và test.",
+  "continuous_motion": "PENDING"
 }

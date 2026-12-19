@@ -1,0 +1,37 @@
+{
+  "id": "SV080",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.731,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    15836,
+    15836,
+    15836,
+    15836,
+    15836,
+    15836
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Làm mỏ có đốm dưới, chân hồng có màng, lớp lông vũ riêng và lông đen ở đầu cánh; tách khớp cánh trên–ngoài, có lượn và hạ cánh gợi ý. Tỉ lệ sải cánh không đo trong file; cánh còn cứng từng đoạn, chưa xác minh chuyển động quan sát tại bờ biển.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Làm mỏ có đốm dưới, chân hồng có màng, lớp lông vũ riêng và lông đen ở đầu cánh; tách khớp cánh trên–ngoài, có lượn và hạ cánh gợi ý. Tỉ lệ sải cánh không đo trong file; cánh còn cứng từng đoạn, chưa xác minh chuyển động quan sát tại bờ biển.",
+  "continuous_motion": "PENDING"
+}

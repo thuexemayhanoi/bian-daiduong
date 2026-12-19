@@ -1,0 +1,29 @@
+{
+  "id": "SV012",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.944,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8520,
+    8520,
+    8520,
+    8520,
+    8520,
+    8520
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân lượn liền, sáu nếp mang, răng ba nhánh sơ bộ và đuôi lệch. Vây cuối thân còn thẳng cạnh; cần kiểm vị trí nếp mang, đầu, bộ vây và chuyển động theo mẫu thật.",
+  "continuous_motion": "PENDING"
+}

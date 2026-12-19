@@ -1,0 +1,46 @@
+{
+  "id": "SV058",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.924,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    71704,
+    71704,
+    71704,
+    71704,
+    71704,
+    71704
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Thay hai khối cầu rời bằng áo liền, màu đỏ nhiều sắc độ, chân có hai hàng giác hút; một số vết nổi và khớp gốc xúc tu còn kiểu đồ chơi. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": null,
+    "measured_reference_m": null,
+    "bounds_xyz": [
+      4.751,
+      1.295,
+      4.748
+    ],
+    "bound_units": "unitless",
+    "sampled_length_projection": [
+      2.427,
+      2.616
+    ],
+    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

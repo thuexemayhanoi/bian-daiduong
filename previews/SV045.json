@@ -1,0 +1,42 @@
+{
+  "id": "SV045",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.715,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9288,
+    9288,
+    9288,
+    9288,
+    9288,
+    9288
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Kéo dài phần thân sau, vây đuôi ngang và chi sau nhỏ hơn chi trước. Dải đốm và vùng hông còn đều, chuyển động uốn mới kiểm tra pose, không xem là phục dựng sinh cơ học. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 17,
+    "measured_reference_m": 17,
+    "reference_x_m": 5.195,
+    "reference_y_m": 2.184,
+    "sampled_length_projection_m": [
+      16.926,
+      17.02
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

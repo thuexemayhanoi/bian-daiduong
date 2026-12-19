@@ -1,0 +1,46 @@
+{
+  "id": "SV060",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.207,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    59784,
+    59784,
+    59784,
+    59784,
+    59784,
+    59784
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Dáng đầu cá mập, khe mang, hàm và đuôi không còn vây tấm; tám tay có giác hút, nhưng gốc nối hàm–tay còn rời và chưa thẩm định một bản truyện gốc chuẩn. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": null,
+    "measured_reference_m": null,
+    "bounds_xyz": [
+      4.008,
+      2.169,
+      4.332
+    ],
+    "bound_units": "unitless",
+    "sampled_length_projection": [
+      3.746,
+      3.767
+    ],
+    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

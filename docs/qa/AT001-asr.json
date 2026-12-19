@@ -1,0 +1,91 @@
+{
+  "expected": "giữa đại dương sâu thẳm có những điều chúng ta vẫn chưa biết",
+  "recognized": "dự định dương sâu thẳm có những điều chúng ta vẫn chưa biết",
+  "segments": [
+    {
+      "result": [
+        {
+          "conf": 0.620396,
+          "end": 0.27,
+          "start": 0.03,
+          "word": "dự"
+        },
+        {
+          "conf": 0.892699,
+          "end": 0.479589,
+          "start": 0.27,
+          "word": "định"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.479589,
+          "word": "dương"
+        },
+        {
+          "conf": 0.917186,
+          "end": 0.87,
+          "start": 0.72,
+          "word": "sâu"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.874969,
+          "word": "thẳm"
+        },
+        {
+          "conf": 0.631178,
+          "end": 1.47,
+          "start": 1.32,
+          "word": "có"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.47003,
+          "word": "những"
+        },
+        {
+          "conf": 0.955038,
+          "end": 1.829408,
+          "start": 1.65,
+          "word": "điều"
+        },
+        {
+          "conf": 0.990863,
+          "end": 2.01,
+          "start": 1.829408,
+          "word": "chúng"
+        },
+        {
+          "conf": 0.985553,
+          "end": 2.25,
+          "start": 2.01,
+          "word": "ta"
+        },
+        {
+          "conf": 0.995955,
+          "end": 2.459445,
+          "start": 2.250383,
+          "word": "vẫn"
+        },
+        {
+          "conf": 0.997425,
+          "end": 2.668793,
+          "start": 2.459445,
+          "word": "chưa"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.66987,
+          "word": "biết"
+        }
+      ],
+      "text": "dự định dương sâu thẳm có những điều chúng ta vẫn chưa biết"
+    }
+  ],
+  "tool": "Vosk v0.4 small VN CPU; archived unprompted recognition",
+  "listening": "PENDING"
+}

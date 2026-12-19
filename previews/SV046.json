@@ -1,0 +1,42 @@
+{
+  "id": "SV046",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.631,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9536,
+    9536,
+    9536,
+    9536,
+    9536,
+    9536
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Đầu/hàm liền với cổ và thân, bốn vây có độ dày. Khoang hàm còn đơn giản, nền và bóng chưa tự nhiên; hình dạng phần mềm ngoại suy. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 10,
+    "measured_reference_m": 10,
+    "reference_x_m": 6.539,
+    "reference_y_m": 1.587,
+    "sampled_length_projection_m": [
+      9.994,
+      10
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

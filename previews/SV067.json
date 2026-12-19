@@ -20,8 +20,9 @@
     "Hình thể": 5,
     "Tỉ lệ": 6,
     "Màu/chất liệu": 5,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "3 lượt. Đã bớt dạng tỏa đều, vẫn giống các hạt nối cứng; thiếu thành phần phù du sống và phân bố kích thước tự nhiên."
+  "notes": "3 lượt. Đã bớt dạng tỏa đều, vẫn giống các hạt nối cứng; thiếu thành phần phù du sống và phân bố kích thước tự nhiên.",
+  "continuous_motion": "PENDING"
 }

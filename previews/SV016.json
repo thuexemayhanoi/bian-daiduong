@@ -1,0 +1,29 @@
+{
+  "id": "SV016",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.007,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    25488,
+    25488,
+    25488,
+    25488,
+    25488,
+    25488
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Chuông dạng đĩa, nếp xuyên tâm và một xúc tu kéo dài. Chưa đối chiếu loài cụ thể, mẫu xúc tu trông đồng đều; không dựng hoặc tuyên bố kiểu phát quang ngoài bằng chứng.",
+  "continuous_motion": "PENDING"
+}

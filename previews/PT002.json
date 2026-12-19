@@ -1,0 +1,30 @@
+{
+  "id": "PT002",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.816,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    11238,
+    11238,
+    11238
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 8,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Ba cột, dây néo, boong gỗ, ống khói và bánh lái trang trí đọc rõ. Dáng boong còn vuông và xuồng không giống ảnh đối chiếu từng chiếc; thiếu chi tiết gỗ, mũi tăng cường và vệt mòn thật.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

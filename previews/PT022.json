@@ -1,0 +1,30 @@
+{
+  "id": "PT022",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.705,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    20324,
+    20324,
+    20324
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 8,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Hộp gỗ đã thu về tỉ lệ nguồn giả thuyết; mặt trước có vòng đồng hồ và kim trang trí, mặt sau có hai vòng xoắn. Mặt cạnh quá trơn, không chép ký hiệu Hy Lạp hay cơ cấu có thể vận hành; vẫn là hình khái niệm, không thể coi là bản tái dựng khảo cổ chính xác.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

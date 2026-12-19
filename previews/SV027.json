@@ -1,0 +1,29 @@
+{
+  "id": "SV027",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.772,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8248,
+    8248,
+    8248,
+    8248,
+    8248,
+    8248
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đầu hai đầu mắt rõ, vây lưng cao và đuôi bất đối xứng. Mảng đầu sắc cạnh và sáng hơn thân, tỉ lệ đầu búa chưa đạt theo mẫu Sphyrna mokarran.",
+  "continuous_motion": "PENDING"
+}

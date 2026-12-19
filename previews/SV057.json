@@ -1,0 +1,46 @@
+{
+  "id": "SV057",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.684,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    6444,
+    6444,
+    6444,
+    6444,
+    6444,
+    6444
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": null,
+    "Ánh sáng": 6
+  },
+  "notes": "Đầu vai tối đọc được và có gợn chân hình, nhưng gợn còn đều như vòng trang trí; bóng quá đen làm mất khối ở hông và chưa có mặt biển thực. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": null,
+    "measured_reference_m": null,
+    "bounds_xyz": [
+      2.347,
+      2.42,
+      2.15
+    ],
+    "bound_units": "unitless",
+    "sampled_length_projection": [
+      2.103,
+      2.305
+    ],
+    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

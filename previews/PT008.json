@@ -1,0 +1,30 @@
+{
+  "id": "PT008",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.76,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    21000,
+    21000,
+    21000
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân hẹp hơn; nhìn rõ dãy cửa, dải màu, lan can, góc mũi nhiều tầng. Cabin còn khối hộp, cửa sổ lặp và không có đối chiếu vị trí chi tiết. Chỉ mô phỏng trạng thái nguyên vẹn; không suy diễn tai nạn từ cảnh CGI.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

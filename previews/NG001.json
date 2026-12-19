@@ -1,0 +1,33 @@
+{
+  "id": "NG001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.776,
+  "category": "Người",
+  "views": 2,
+  "renderer": "WebGL",
+  "triangles": [
+    9500,
+    9500
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể/trang phục": 7,
+    "Ánh sáng/bóng đổ": 6,
+    "Đạo cụ": 7
+  },
+  "notes": "Đường thân và chân vịt khi bơi đã hợp lý hơn; vai, bình khí và đai vẫn là proxy, ánh sáng studio không phải ánh sáng dưới biển.",
+  "review_scope": "Ảnh FAST/CPU ở hai tư thế; đã mở ảnh trước/sau. Không phải QA phim.",
+  "review_evidence": {
+    "before_images_reviewed": true,
+    "final_images_reviewed": true,
+    "poses_sampled": 2,
+    "node_pose_and_vertices": "PASS",
+    "face": "NOT_APPLICABLE: nhân vật được tạo cố ý ẩn danh, không lấy nét mặt người thật.",
+    "motion": "PENDING: thiếu shot motion review",
+    "acting": "PENDING: thiếu shot motion review",
+    "vietnamese_lipsync": "PENDING: chưa dựng cảnh thoại có nghe được",
+    "lighting_consistency": "PENDING: mới xem bóng kiểm tra; chưa có các cảnh liên tục"
+  }
+}

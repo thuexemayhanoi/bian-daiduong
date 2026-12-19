@@ -1,0 +1,54 @@
+{
+  "id": "BC006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.318,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    17088,
+    17088,
+    17088
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Thiên nhiên": 7
+  },
+  "notes": "Ống đùn dạng trụ có nắp ở bản nháp đã đổi thành vách khoáng bất quy tắc và miệng rỗng, dòng hạt rõ hướng. Dòng hạt còn rời từng đốm, miệng có viền gần đều và ánh đáy quá rộng cho cảnh sâu. Không tuyên bố tái tạo hóa học hay tốc độ plume.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Không có kiến trúc; BC007 có kết cấu xác tàu, đánh giá dưới đạo cụ/bố cục set."
+    },
+    "nature": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

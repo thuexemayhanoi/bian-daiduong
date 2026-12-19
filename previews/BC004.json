@@ -16,10 +16,11 @@
   "scores": {
     "Tỉ lệ": 8,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 6,
     "Kiến trúc": 7,
     "Thiên nhiên": 6
   },
-  "notes": "Ba vòng. Đã bỏ đáy biển sai trong khung midwater; ánh sáng và khoảng cách giữa ba góc chưa đủ phân biệt. Fix vẫn giới hạn trong cảnh preview."
+  "notes": "Ba vòng. Đã bỏ đáy biển sai trong khung midwater; ánh sáng và khoảng cách giữa ba góc chưa đủ phân biệt. Fix vẫn giới hạn trong cảnh preview.",
+  "continuous_motion": "PENDING"
 }

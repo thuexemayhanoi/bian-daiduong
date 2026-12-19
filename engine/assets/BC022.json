@@ -2,10 +2,10 @@
   "id": "BC022",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "TẢO SARGASSUM NỔI · bố cục minh họa",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "sargasso",
@@ -22,38 +22,38 @@
     "cameras": [
       [
         [
-          16,
           8,
-          20
+          4.7,
+          14
         ],
         [
-          0,
-          0.5,
-          0
+          1,
+          0.1,
+          1
         ]
       ],
       [
         [
-          -13,
-          4.5,
-          13
+          -3,
+          1.65,
+          7
         ],
         [
-          0,
-          1.75,
-          -3
+          0.4,
+          0.1,
+          2
         ]
       ],
       [
         [
-          2,
-          20,
-          9
+          1,
+          9.8,
+          5
         ],
         [
+          3,
           0,
-          0,
-          0
+          1.15
         ]
       ]
     ]

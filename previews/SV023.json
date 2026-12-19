@@ -1,0 +1,29 @@
+{
+  "id": "SV023",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.863,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    5704,
+    5704,
+    5704,
+    5704,
+    5704,
+    5704
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đầu hình hộp, miệng mảnh và lỗ thở lệch trái; đuôi ngang và vây nhỏ. Bề mặt còn ít nếp, mắt/hàm thiếu chi tiết và mép fluke mỏng.",
+  "continuous_motion": "PENDING"
+}

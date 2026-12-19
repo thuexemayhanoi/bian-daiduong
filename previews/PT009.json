@@ -1,0 +1,30 @@
+{
+  "id": "PT009",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.088,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    21722,
+    21722,
+    21722
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đã tách hai bóng tàu rõ hơn, cong nhẹ vải, nắp hầm, mũi với dải ốp và bánh lái đôi trang trí. Hai thân vẫn quá giống, chồng bóng ở góc mạn và chưa khớp loại cột buồm/đuôi theo bản vẽ khảo cổ. Không có thiết bị vũ khí.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

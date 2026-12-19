@@ -95,16 +95,28 @@ export function buildPilotSupplement(d){
  }
  const dark=mat('#2c3c45',{metalness:.21}),blue=mat('#345669'), pale=mat('#adbaae'), yellow=mat('#d6bb61'), glass=mat('#75a9ba',{roughness:.17,metalness:.27}), clip=[];
  if(d.builder==='rov-optics'){
-   box(g,blue,[0,0,0],[.73,.37,.29]);const cam=pipe(g,dark,[0,.02,.24],.16,.35);cam.rotation.x=Math.PI/2;
-   const lens=pipe(g,glass,[0,.02,.416],.12,.027);lens.rotation.x=Math.PI/2;
-   for(const h of [-1,1]){
-     box(g,dark,[h*.40,0,.08],[.104,.13,.42]);const lamp=pipe(g,mat('#cee3d8',{emissive:'#8dcdd3',emissiveIntensity:.47}),[h*.40,0,.31],.073,.023);lamp.rotation.x=Math.PI/2;clip.push(lamp);
+   box(g,blue,[0,0,0],[.73,.37,.29]);
+   const seam=mat('#718694',{roughness:.48,metalness:.3});
+   for(const y of [-.12,.12])for(const x of [-.31,.31]){
+    const screw=pipe(g,seam,[x,y,.157],.024,.022);screw.rotation.x=Math.PI/2;
    }
-   box(g,yellow,[0,-.203,0],[.76,.04,.35]);
+   box(g,dark,[0,-.156,.132],[.44,.11,.11]);
+   const cam=pipe(g,dark,[0,.02,.24],.16,.35);cam.rotation.x=Math.PI/2;
+   const lens=pipe(g,glass,[0,.02,.416],.12,.027);lens.rotation.x=Math.PI/2;
+   mesh(g,new T.TorusGeometry(.136,.012,10,32),seam,[0,.02,.406]);
+   mesh(g,new T.TorusGeometry(.153,.014,10,32),dark,[0,.02,.33]);
+   for(const h of [-1,1]){
+     box(g,dark,[h*.40,0,.08],[.104,.13,.42]);const lamp=pipe(g,mat('#cee3d8',{emissive:'#8dcdd3',emissiveIntensity:.47}),[h*.40,0,.31],.073,.023);lamp.rotation.x=Math.PI/2;mesh(g,new T.TorusGeometry(.077,.012,8,24),seam,[h*.4,0,.30]);clip.push(lamp);
+   }
+   box(g,yellow,[0,-.203,0],[.76,.04,.35]);for(const h of [-1,1])box(g,dark,[h*.34,-.261,0],[.09,.078,.33]);
  }else{
-   box(g,dark,[0,-.31,0],[.82,.06,.57]);box(g,dark,[0,.31,0],[.82,.06,.57]);
-   for(const x of [-.32,0,.32])for(const z of [-.16,.16]){
-    pipe(g,pale,[x,-.01,z],.082,.60);pipe(g,dark,[x,.305,z],.094,.058);pipe(g,blue,[x,-.305,z],.091,.044);
+   box(g,dark,[0,-.31,0],[.84,.06,.57]);box(g,dark,[0,.31,0],[.84,.06,.57]);
+   for(const x of [-.395,.395])for(const z of [-.25,.25])pipe(g,dark,[x,0,z],.017,.64);
+   for(const z of [-.25,.25])for(const y of [-.20,.19])box(g,dark,[0,y,z],[.81,.03,.028]);
+   for(const x of [-.29,0,.29])for(const z of [-.14,.14]){
+    pipe(g,pale,[x,-.01,z],.082,.58);pipe(g,dark,[x,.30,z],.094,.058);pipe(g,blue,[x,-.29,z],.091,.044);
+    for(const y of [-.184,.184]){const ring=mesh(g,new T.TorusGeometry(.083,.008,6,20),dark,[x,y,z]);ring.rotation.x=Math.PI/2;}
+    const tag=box(g,yellow,[x,.07,z+.081],[.066,.08,.006]);tag.rotation.z=x*.19;
    }
  }
  return {group:g,update:t=>{g.rotation.z=.032*Math.sin(t*.84);clip.forEach(k=>k.material.emissiveIntensity=.46+.09*Math.sin(t*1.1));}};

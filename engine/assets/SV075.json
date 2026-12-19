@@ -5,10 +5,11 @@
   "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
   "evidence": "composite",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/moon-jelly",
-    "https://nationalzoo.si.edu/animals/corals-and-sea-anemones-anthozoa"
+    "https://nationalzoo.si.edu/animals/corals-and-sea-anemones-anthozoa",
+    "https://assets.speakcdn.com/assets/2332/aza_jellyfish_care_manual.pdf"
   ],
   "species_reference": "Aurelia sp."
 }

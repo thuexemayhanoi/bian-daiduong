@@ -1,4 +1,4 @@
-// First-pass original maritime silhouettes. Human features intentionally anonymous.
+// Original maritime silhouettes with closed loft garments and continuous articulated sleeves. Faces stay intentionally anonymous.
 // +Y up; +Z front. Poses are direct functions of time, not pose deltas.
 import * as T from 'three';
 const v=(x,y,z)=>new T.Vector3(x,y,z);
@@ -29,6 +29,100 @@ const box=(p,m,at,scale,rx,ry,rz)=>mesh(p,'box',m,at,scale,rx,ry,rz);
 const tube=(p,m,at,scale,rx,ry,rz)=>mesh(p,'cyl',m,at,scale,rx,ry,rz);
 function capsule(p,m,r,l,x=1,z=1,offset=0){
  return mesh(p,new T.CapsuleGeometry(r,Math.max(.001,l-2*r),4,8),m,[0,-l*.5+offset,0],[x,1,z]);
+}
+// Elliptical cloth rings, with shallow integrated crease relief instead of stacked spheres.
+function garment(p,m,rings,phase=0,{split=0,folds=.018}={}){
+ const sides=32,xyz=[],ndx=[];
+ for(let k=0;k<rings.length;k++){
+  const [y,w,d,z=0]=rings[k];
+  for(let j=0;j<sides;j++){
+   const t=j*Math.PI*2/sides,bend=(k===0||k===rings.length-1)?1:1+folds*Math.cos(t*13+phase+k*.8)+.011*Math.sin(t*7-k*.65);
+   xyz.push(w*Math.cos(t)*bend,y,d*Math.sin(t)*bend+z);
+   if(k>0){const a=(k-1)*sides+j,b=(k-1)*sides+(j+1)%sides,c=k*sides+j,d0=k*sides+(j+1)%sides;ndx.push(a,c,b,b,c,d0);}
+  }
+ }
+ const g=new T.BufferGeometry();
+ g.setAttribute('position',new T.Float32BufferAttribute(xyz,3));g.setIndex(ndx);g.computeVertexNormals();
+ if(Array.isArray(m)){const count=6*sides*split;g.addGroup(0,count,0);g.addGroup(count,ndx.length-count,1);}
+ return mesh(p,g,m,[0,0,0],[1,1,1]);
+}
+// Continuously deform one closed cloth sleeve across three joint centres. Bake no animation into stills.
+function clothTube(parent,m,breath, a,b,c,d,depth, isLeg, striped=false){
+ const rows=21,sides=16,buf=new Float32Array(rows*sides*3),clr=[],idx=[];
+ for(let k=0;k<rows;k++)for(let j=0;j<sides;j++){
+  if(k){const i=(k-1)*sides+j,n=(k-1)*sides+(j+1)%sides,iv=i+sides,nv=n+sides;idx.push(i,n,iv,n,nv,iv);}
+  if(striped){const c=new T.Color((j%4===0)?0xd1d3c7:0xffffff);clr.push(c.r,c.g,c.b);}
+ }
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));g.setIndex(idx);
+ const material=striped?m.clone():m;
+ if(striped){material.vertexColors=true;g.setAttribute('color',new T.Float32BufferAttribute(clr,3));}
+ const o=mesh(parent,g,material,[0,0,0],[1,1,1]);o.frustumCulled=false;
+ const p0=v(0,0,0),p1=v(0,0,0),p2=v(0,0,0),guide=v(1,0,0),q0=v(0,0,0),q1=v(0,0,0),q2=v(0,0,0),axis=v(0,0,0),bin=v(0,0,0),norm=v(0,0,0);
+ const knots=isLeg?[.83,1.08,.98,.81,.77,.75,.77,.75,.65,.55,.53]:[.83,1.04,1.0,.92,.79,.74,.76,.69,.57,.51,.49];
+ return (t)=>{
+  parent.worldToLocal(a.getWorldPosition(p0));parent.worldToLocal(b.getWorldPosition(p1));parent.worldToLocal(c.getWorldPosition(p2));
+  // Pull the centre out past the hip/shoulder into the torso so the root stays hidden in all tested poses.
+  q0.copy(p0).addScaledVector(p1.clone().sub(p0),-.085);
+  q2.copy(p2).addScaledVector(p2.clone().sub(p1),.029);
+  const curve=new T.CatmullRomCurve3([q0,p1,q2],false,'centripetal');
+  for(let k=0;k<rows;k++){
+   const u=k/(rows-1);curve.getPoint(u,q1);curve.getTangent(u,axis);
+   norm.copy(guide).addScaledVector(axis,-guide.dot(axis)).normalize();
+   if(norm.lengthSq()<.001)norm.set(0,0,1).addScaledVector(axis,-axis.z).normalize();
+   bin.crossVectors(axis,norm).normalize();
+   const f=u*(knots.length-1),i=Math.min(knots.length-2,Math.trunc(f));
+   const taper=T.MathUtils.lerp(knots[i],knots[i+1],f-i) * ((k===0||k===rows-1)?.86:1);
+   const wr=d*taper;
+   for(let j=0;j<sides;j++){
+    const th=j*Math.PI*2/sides,d0=1+breath*Math.sin(9*th+u*7)+.013*Math.cos(u*43-th*2)+.007*Math.sin(t*2+u*9);
+    const a0=wr*Math.cos(th)*d0,b0=wr*Math.sin(th)*d0*depth;
+    const at=3*(k*sides+j);
+    buf[at]=q1.x+a0*norm.x+b0*bin.x;buf[at+1]=q1.y+a0*norm.y+b0*bin.y;buf[at+2]=q1.z+a0*norm.z+b0*bin.z;
+   }
+  }
+  g.attributes.position.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox();g.computeBoundingSphere();
+ };
+}
+function mythTail(body,base,joints){
+ const rings=31,around=24,coords=new Float32Array(rings*around*3),color=[],idx=[];
+ const belly=new T.Color(0x9bccbc),back=new T.Color(0x3c6971);
+ for(let k=0;k<rings;k++)for(let j=0;j<around;j++){
+  const th=2*Math.PI*j/around,q=belly.clone().lerp(back,.48+.45*Math.sin(th));
+  if(j%2===1&&k%5===0)q.multiplyScalar(.965);
+  color.push(q.r,q.g,q.b);
+  if(k){const i=(k-1)*around+j,n=(k-1)*around+(j+1)%around;idx.push(i,n,i+around,n,n+around,i+around);}
+ }
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(coords,3));g.setAttribute('color',new T.Float32BufferAttribute(color,3));g.setIndex(idx);
+ const m=base.clone();m.vertexColors=true;
+ const o=mesh(body,g,m,[0,0,0],[1,1,1]);o.frustumCulled=false;
+ return ()=>{
+   const pts=[v(0,.065,-.004),...joints.map(j=>body.worldToLocal(j.getWorldPosition(v(0,0,0))))];
+   const c=new T.CatmullRomCurve3(pts);
+   const at=v(0,0,0),tan=v(0,0,0),norm=v(0,0,0),bin=v(0,0,0);
+   for(let k=0;k<rings;k++){
+    const u=k/(rings-1),rr=.123*Math.pow(1-u,.63)+.018;
+    c.getPoint(u,at);c.getTangent(u,tan);
+    norm.set(1,0,0).addScaledVector(tan,-tan.x).normalize();bin.crossVectors(tan,norm).normalize();
+    for(let j=0;j<around;j++){
+     const th=2*Math.PI*j/around,w=rr*(1+.012*Math.sin(u*85+j*.9)),r=3*(k*around+j);
+     const a=w*Math.cos(th),b=w*Math.sin(th)*.83;
+     coords[r]=at.x+norm.x*a+bin.x*b;coords[r+1]=at.y+norm.y*a+bin.y*b;coords[r+2]=at.z+norm.z*a+bin.z*b;
+    }
+   }
+   g.attributes.position.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox();g.computeBoundingSphere();
+ };
+}
+function footwear(parent,p,cfg){
+ const hide=cfg.style==='citizen'?p.skin:p.dark;
+ const boot=cfg.water||['crew','deck','captain'].includes(cfg.style);
+ ball(parent,hide,[0,-.028,.044],[.057,.066,.080]);
+ ball(parent,hide,[0,-.047,.100],[.056,.038,.078]);
+ const sole=cfg.water?p.low:cfg.style==='citizen'?p.low:p.metal;
+ ball(parent,sole,[0,-.072,.070],[.058,.014,.105]);
+ if(boot)ball(parent,hide,[0,.016,.013],[.059,.045,.059]);
+ if(cfg.style==='citizen'){
+   for(const z of [.077,.12])box(parent,p.trim,[0,-.016,z],[.105,.011,.017],-.11);
+ }
 }
 function lathe(p,m,points,at){
  return mesh(p,new T.LatheGeometry(points.map(([x,y])=>new T.Vector2(x,y)),20),m,at,[1,1,1]);
@@ -120,7 +214,10 @@ function apparel(r,h,pal,cfg){
      ball(q,dark,[0,.003,.088],[.138,.043,.035]);
      box(q,trim,[0,.014,.117],[.189,.008,.01]);
    }
-   lathe(r,top,[[0,-.263],[.174,-.263],[.167,-.195],[.134,.095],[0,.095]],[0,0,0]);
+   garment(r,top,[[-.269,.008,.008],[-.267,.197,.153],[-.24,.199,.158],[-.178,.192,.15],[-.091,.182,.142],[.043,.161,.138],[.111,.134,.117],[.117,.111,.102]],1.2);
+   for(const x of [-.092,.092])wedge(r,low,[[0,0],[x*.87,-.096],[x*1.34,-.084],[x*.43,.015]],[x*.25,.401,.136]);
+   line(r,trim,[[-.17,-.20,-.082],[-.19,-.124,0],[-.167,-.08,.074]],.006);
+   line(r,trim,[[.17,-.20,-.082],[.19,-.124,0],[.167,-.08,.074]],.006);
    for(const x of [-.144,.144])box(r,trim,[x,.425,0],[.082,.022,.121]);
    for(let j=0;j<5;j++)for(const x of [-.041,.041])ball(r,trim,[x,.33-j*.054,.146],[.014,.014,.008]);
  }else if(s==='fisher'){
@@ -138,10 +235,13 @@ function apparel(r,h,pal,cfg){
    box(r,trim,[0,.352,-.137],[.243,.161,.021]);
    for(const x of [-.072,.072])box(r,trim,[x,.358,.131],[.043,.145,.021],0,0,-x*5.2);
  }else if(s==='citizen'){
-   lathe(r,top,[[0,-.468],[.173,-.468],[.171,-.32],[.148,.155],[0,.155]],[0,0,0]);
-   for(const x of [-.097,-.051,0,.051,.097])box(r,low,[x,-.306,.135],[.017,.305,.021],0,0,-x*.7);
-   box(r,trim,[0,.09,.123],[.293,.047,.017]);
-   box(r,trim,[.054,.275,.138],[.082,.395,.022],0,0,.56);
+   box(r,trim,[0,.09,.133],[.298,.042,.014]);
+   const sash=[[-.094,.432,.078],[-.062,.365,.125],[-.013,.296,.151],[.029,.229,.141],[.07,.163,.134],[.103,.093,.112]];
+   for(let i=0;i<sash.length-1;i++){
+    const [x,y,z]=sash[i],[nx,ny,nz]=sash[i+1];
+    const o=box(r,trim,[(x+nx)*.5,(y+ny)*.5,(z+nz)*.5],[.068,Math.hypot(nx-x,ny-y,nz-z)+.006,.015],0,0,Math.atan2(nx-x,-(ny-y)));
+    o.rotateX(Math.atan2(nz-z,Math.hypot(nx-x,ny-y)));
+   }
  }else if(s==='legend'){
    ball(h,low,[0,-.038,-.058],[.111,.154,.072]);
    for(const x of [-.065,.065])ball(h,low,[x,-.112,-.021],[.044,.165,.053]);
@@ -155,22 +255,34 @@ export function buildHumanDraft(def){
   top:finish(cfg.top),low:finish(cfg.lower),trim:finish(cfg.trim,.69),skin:finish(cfg.skin),
   dark:finish(0x223039),metal:finish(0x88a0a3,.38,.1),glass:finish(0x64bdc0,.31,.12),paper:finish(0xd2ddd7)
  };
- const root=group(new T.Group());root.name=def.id+' anonymous procedural silhouette';
+ const root=new T.Group();root.name=def.id+' anonymous procedural silhouette';
  const body=group(root,0,.918,0),h=group(body,0,.542,0);
- ball(body,p.top,[0,.259,0],[.176,.234,.136]);
- ball(body,p.low,[0,.026,-.007],[.139,.104,.119]);
+ const broad=cfg.style==='captain'?1.06:cfg.style==='science'?.99:cfg.style==='legend'?.91:1;
+ const topRings=[[.155,.129,.112],[.222,.143,.129],[.29,.157,.137],[.351,.174,.129],[.4,.174,.111],[.439,.145,.10],[.465,.066,.061],[.479,.058,.047]].map(([y,w,d])=>[y,w*broad,d]);
+ if(cfg.style==='citizen'){
+   garment(body,p.top,[[-.468,.01,.011],[-.465,.181,.137],[-.425,.185,.147],[-.357,.184,.151],[-.251,.18,.149],[-.123,.166,.137],[-.011,.151,.126],[.09,.147,.125],...topRings],2.6,{folds:.032});
+ }else{
+   const bottom=[[-.075,.012,.016],[-.064,.093,.079],[-.032,.132,.109],[.008,.143,.12],[.055,.139,.117],[.101,.133,.113]];
+   const mono=cfg.style==='crew'||cfg.style==='legend'||cfg.water;
+   garment(body,mono?p.top:[p.low,p.top],[...bottom,...topRings],.89,{split:4,folds:cfg.water?.007:.018});
+ }
  tube(body,p.skin,[0,.473,.003],[.055,.112,.059]);
  ball(h,p.skin,[0,.012,.002],[.099,.126,.089]); // featureless: no eyes, mouth or nose
- const arms=[], legs=[], hands=[];
+ const arms=[], legs=[], hands=[], cloth=[];
  for(const s of [-1,1]){
    const shoulder=group(body,s*.170,.378,0), elbow=group(shoulder,0,-.275,0),hand=group(elbow,0,-.228,0);
-   capsule(shoulder,p.top,.054,.296,1,.95,.009);capsule(elbow,p.top,.039,.237,1,.99,.009);
-   ball(hand,cfg.water?p.low:p.skin,[0,-.01,0],[.043,.061,.027]);
+   cloth.push(clothTube(body,p.top,cfg.water?.007:.028,shoulder,elbow,hand,.063,.88,false));
+   const glove=cfg.water?p.low:p.skin;
+   ball(hand,glove,[0,-.028,0],[.032,.054,.027]);
+   ball(hand,glove,[-s*.023,-.022,.016],[.012,.032,.016]);
+   tube(hand,cfg.water?p.dark:p.top,[0,-.003,0],[.032,.048,.029]);
+   if(['science','sail','captain','crew','deck','fisher'].includes(cfg.style))
+     tube(hand,cfg.style==='captain'||cfg.style==='deck'?p.trim:p.low,[0,-.013,0],[.034,.026,.029]);
    arms.push([shoulder,elbow]);hands.push(hand);
    if(cfg.style!=='legend'){
      const hip=group(body,s*.087,0,-.005),k=group(hip,0,-.403,0),foot=group(k,0,-.384,.005);
-     capsule(hip,p.low,.069,.414,1,.99,.01);capsule(k,p.low,.052,.41,.93,.91,.013);
-     ball(foot,cfg.style==='citizen'?p.skin:p.dark,[0,-.038,.057],[.06,.051,.108]);
+     cloth.push(clothTube(body,p.low,cfg.water?.007:.032,hip,k,foot,.073,.91,true,cfg.style==='sail'));
+     footwear(foot,p,cfg);
      if(cfg.water)wedge(foot,p.trim,[[-.041,0],[.041,0],[.076,.26],[-.072,.25]],[0,-.055,.1],Math.PI*.5);
      legs.push([hip,k,foot]);
    }
@@ -178,16 +290,22 @@ export function buildHumanDraft(def){
  let tail=[];
  if(cfg.style==='legend'){
    let parent=body,y=-.022;
-   for(const [r,l] of [[.142,.37],[.108,.32],[.066,.27]]){
-     parent=group(parent,0,y,0);capsule(parent,p.low,r,l,1,.89);
-     lathe(parent,p.trim,[[0,-.05],[r*1.01,-.05],[r*1.008,-.027],[0,-.026]],[0,-.062,0]);
-     y=-l+.046;tail.push(parent);
+   for(const stride of [.37,.32,.27]){
+     parent=group(parent,0,y,0);
+     y=-stride+.046;tail.push(parent);
    }
    const f=group(parent,0,y,0);tail.push(f);
-   for(const s of [-1,1])wedge(f,p.trim,[[0,.048],[s*.14,-.035],[s*.22,-.195],[s*.13,-.16],[s*.048,-.118],[0,-.092]],[0,0,-.013]);
+   cloth.push(mythTail(body,p.low,tail));
+   for(const s of [-1,1]){
+     wedge(f,p.trim,[[0,.036],[s*.079,-.011],[s*.16,-.063],[s*.23,-.194],[s*.18,-.179],[s*.108,-.167],[s*.045,-.122],[0,-.073]],[0,0,-.013]);
+     for(let j=0;j<4;j++){
+       const a=(j+1)/4;
+       line(f,p.low,[[s*.015,-.025,-.015],[s*.061*a,-.058,-.016],[s*.108*a,-.095-.019*j,-.015],[s*.181*a,-.131-.014*j,-.015]],.003);
+     }
+   }
  }
  apparel(body,h,p,cfg);held(hands[1],hands[0],p,1,cfg);
- const update=(t,act='idle')=>{
+ const pose=(t,act='idle')=>{
    const work=act!=='idle'&&act!=='stand';
    const w=Math.sin(t*3.1),f=Math.sin(t*1.8), breathe=Math.sin(t*2.1);
    body.rotation.set(0,.025*f,.017*w);body.position.y=.918+.008*breathe;h.rotation.set(.018*breathe,.07*f,0);
@@ -209,7 +327,7 @@ export function buildHumanDraft(def){
      }else{
        for(let i=0;i<2;i++){
          const s=i===0?-1:1,[hip,k,foot]=legs[i];
-         hip.rotation.x=s*.28*w;k.rotation.x=.32+s*.17*f;foot.rotation.x=-.24;
+         hip.rotation.x=s*.23*w;k.rotation.x=.29+s*.14*f;foot.rotation.x=.94+s*.10*f;
          arms[i][0].rotation.x=cfg.pose==='survey'?-1.70:-2.08+s*.24*w;
          arms[i][1].rotation.x=cfg.pose==='survey'?-.43:-.35;
        }
@@ -231,6 +349,7 @@ export function buildHumanDraft(def){
      body.rotation.y=.27*f;h.rotation.y=.25*f;arms[1][0].rotation.set(-.93,0,.33);arms[1][1].rotation.x=-1.23;
    }
  };
+ const update=(t,act)=>{pose(t,act);body.updateWorldMatrix(true,true);cloth.forEach(deform=>deform(t));};
  update(0,'idle');
  return {group:root,update};
 }

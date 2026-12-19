@@ -1,0 +1,55 @@
+{
+  "id": "BC020",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.312,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    22050,
+    22050,
+    22050
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Thiên nhiên": 7
+  },
+  "notes": "Có đỉnh sóng cá biệt nổi bật, phổ gợn mặt nhỏ và bụi bọt bám gần lưng thay cho vạch trắng. Đỉnh vẫn trơn và không cuộn/vỡ tự nhiên, bóng và bọt chưa giải thích được quy mô. Hàm sóng chỉ minh họa, không dùng dự báo.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Cảnh tự nhiên, không có kiến trúc."
+    },
+    "nature": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

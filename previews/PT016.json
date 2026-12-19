@@ -1,0 +1,30 @@
+{
+  "id": "PT016",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.397,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    6806,
+    6806,
+    6806
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Nhìn rõ nắp cầu và vòng gờ kính, thân cứng, vòng mặt ngoài ở tay/chân và bốt nặng. Dáng còn như robot đồ chơi, vật liệu giáp trơn, khớp và mặt sau chưa khớp hiện vật cụ thể. Không có thông số áp lực hay cấu tạo vận hành.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

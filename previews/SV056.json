@@ -1,0 +1,46 @@
+{
+  "id": "SV056",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.699,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    6984,
+    6984,
+    6984,
+    6984,
+    6984,
+    6984
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Thân và đầu mềm liền hơn, giữ màu trắng và nét mặt mơ hồ, tay còn hình vây gắn đơn giản, khung đầu sát mép trên ở một số góc. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": null,
+    "measured_reference_m": null,
+    "bounds_xyz": [
+      2.009,
+      3.152,
+      0.648
+    ],
+    "bound_units": "unitless",
+    "sampled_length_projection": [
+      0.648,
+      1.271
+    ],
+    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

@@ -2,10 +2,10 @@
   "id": "BC013",
   "type": "set",
   "builder": "set-draft",
-  "label": "TÁI DỰNG CGI · bản nháp chưa duyệt hình",
+  "label": "TÁI DỰNG CGI · không phải mặt bằng khai quật",
   "classification": "TÁI DỰNG CGI",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b3-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "atlit",
@@ -22,38 +22,38 @@
     "cameras": [
       [
         [
-          14,
-          7.8,
-          18
-        ],
-        [
-          0,
-          0.45,
-          0
-        ]
-      ],
-      [
-        [
-          -13,
-          3.6,
+          -12,
+          7.9,
           14
         ],
         [
-          0,
-          0.95,
-          -2
+          0.5,
+          0.2,
+          0.5
         ]
       ],
       [
         [
-          0.8,
-          18.5,
-          9
+          8,
+          2.9,
+          10
         ],
         [
-          0,
-          0,
-          0
+          0.9,
+          0.35,
+          0.2
+        ]
+      ],
+      [
+        [
+          3.1,
+          18.8,
+          11
+        ],
+        [
+          0.7,
+          0.0,
+          1.5
         ]
       ]
     ]

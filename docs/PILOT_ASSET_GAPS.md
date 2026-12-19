@@ -24,3 +24,5 @@ Thang đo ở `engine/pilots/qa-targets.json`: kiến trúc, thiên nhiên, đ�
 - [XP002](../previews/XP002.jpg) Chưa đạt: đã rõ gờ đá, cát và cụm tảo; mảng đá còn lặp, ánh sáng còn phẳng.
 - [XP003](../previews/XP003.jpg) Đạt cho **đồ họa tĩnh** 16:9 và 9:16; thang 0–11.000 m, đánh dấu 10.935 m là trị số tham chiếu của NOAA.
 - XP004 và XP005 vẫn bản nháp. Không trộn năm mã XP vào tổng Asset Bible.
+
+XP004 và XP005 đã duyệt lại ảnh sau chỉnh, vẫn Chưa đạt; bề mặt còn đồng đều và chưa đối chiếu với một thiết bị thật đủ tư liệu. Tổng phụ trợ: 1 đạt tĩnh, 4 chưa đạt; không làm đổi số đếm 161 mã gốc.

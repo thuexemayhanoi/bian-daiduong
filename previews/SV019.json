@@ -20,8 +20,9 @@
     "Hình thể": 6,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng."
+  "notes": "3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng.",
+  "continuous_motion": "PENDING"
 }

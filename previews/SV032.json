@@ -1,0 +1,29 @@
+{
+  "id": "SV032",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.663,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    11360,
+    11360,
+    11360,
+    11360,
+    11360,
+    11360
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Mắt có cuống/bậc màu, giáp phân đốt, khớp chi trước gập và đuôi quạt rõ. Tay trước còn quá tròn và chưa chốt một loài Stomatopoda để đối chiếu tỉ lệ.",
+  "continuous_motion": "PENDING"
+}

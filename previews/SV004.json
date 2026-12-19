@@ -1,0 +1,29 @@
+{
+  "id": "SV004",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.225,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    24656,
+    24656,
+    24656,
+    24656,
+    24656,
+    24656
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Thân liền không còn rời khúc, thêm hai hàng đốm, râu và răng; thân và vây còn dựng cấp họ, chưa đối chiếu mẫu đúng loài hoặc UV chi tiết.",
+  "continuous_motion": "PENDING"
+}

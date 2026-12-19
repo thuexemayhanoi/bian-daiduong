@@ -1,0 +1,29 @@
+{
+  "id": "SV017",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.21,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    20200,
+    20200,
+    20200,
+    20200,
+    20200,
+    20200
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Càng có ngón gập, lông tơ phủ rõ, chân khớp riêng. Thân còn trơn và chiều dài càng/tơ chưa đo theo mẫu Kiwa; cần điều chỉnh ánh sáng ngà.",
+  "continuous_motion": "PENDING"
+}

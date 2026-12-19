@@ -1,0 +1,30 @@
+{
+  "id": "PT012",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.584,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    4998,
+    4998,
+    4998
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Khung rỗng có thanh chéo, ống bảo vệ, cặp đèn và camera tách ra rõ; không còn giống hộp có bốn chân. Chưa có đối chiếu mẫu cụ thể; bề mặt thiếu vết sơn, chốt và tỉ lệ module chưa đủ công nghiệp.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

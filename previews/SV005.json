@@ -1,0 +1,29 @@
+{
+  "id": "SV005",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.076,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    5302,
+    5302,
+    5302,
+    5302,
+    5302,
+    5302
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Đuôi thuôn liền có đốm sáng, hàm có bản lề và túi; môi vẫn thành dải rời và túi nhìn như bóng tách khỏi hàm, góc chéo sát mép.",
+  "continuous_motion": "PENDING"
+}

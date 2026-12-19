@@ -1,0 +1,29 @@
+{
+  "id": "SV014",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.838,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    18500,
+    18500,
+    18500,
+    18500,
+    18500,
+    18500
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thay chuỗi khối bầu bằng bảy giáp lưng và bảy cặp chân khớp; râu và đuôi quạt đọc được. Cần gộp đường tiếp xúc giữa giáp, tinh đầu/mắt và đo tỉ lệ theo hình mẫu Bathynomus.",
+  "continuous_motion": "PENDING"
+}

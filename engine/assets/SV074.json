@@ -5,10 +5,11 @@
   "label": "CGI tham chiếu · bản nháp chưa duyệt",
   "evidence": "reference",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
-    "https://aqua.org/explore/animals/atlantic-bottlenose-dolphin"
+    "https://aqua.org/explore/animals/atlantic-bottlenose-dolphin",
+    "https://marine-mammals.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=58614"
   ],
   "species_reference": "Tursiops truncatus",
   "length_m": 2.8,

@@ -1,0 +1,55 @@
+{
+  "id": "BC015",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.896,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    6760,
+    6760,
+    6760
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 5,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Thiên nhiên": 6
+  },
+  "notes": "Thay bậc chữ nhật đều bằng các lớp đá lệch, mặt cắt và đá vỡ có nhiều hướng hơn. Các mép vẫn dày và cách đều đến mức giống vật đúc; chưa có chi tiết địa tầng thực đo. Architecture WAIVED: không xem là kiến trúc do chưa xác định nguồn gốc.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "status": "WAIVED",
+      "reason": "Cảnh địa chất/địa hình, không khẳng định kiến trúc."
+    },
+    "nature": {
+      "score": 6,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

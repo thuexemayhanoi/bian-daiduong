@@ -9,9 +9,9 @@
   "measure_axis": "z",
   "color": "#708ca7",
   "accent": "#466687",
-  "label": "CGI minh họa · bản nháp chưa duyệt",
+  "label": "CGI minh họa · đã sửa hình; không phải tư liệu",
   "compiled_preview_only": true,
-  "quality": "draft_unreviewed",
+  "quality": "draft_qa_revised",
   "dimension_note": "Kích cỡ mẫu minh họa do người dựng chọn; không phải mẫu vật chuẩn, chiều dài tối đa hoặc số đo đã xác minh.",
   "profile": {
     "w": 0.22,
@@ -22,5 +22,6 @@
     "dorsal": 2.02,
     "tail": 1.75,
     "speed": 6.2
-  }
+  },
+  "qaRevision": "dec20-body-v2"
 }

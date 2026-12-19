@@ -1,0 +1,37 @@
+{
+  "id": "SV074",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.694,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    5624,
+    5624,
+    5624,
+    5624,
+    5624,
+    5624
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Nối melon và mõm bằng cùng bề mặt, tạo sống lưng cong hình liềm, mõm liền thân, biến dạng phần cuống đuôi, và mảng xanh xám–bụng sáng. Tỉ lệ mõm, cánh vây và tương quan vị trí lỗ thở chưa qua phép đo; vẫn còn đường nối phụ ở đuôi.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Nối melon và mõm bằng cùng bề mặt, tạo sống lưng cong hình liềm, mõm liền thân, biến dạng phần cuống đuôi, và mảng xanh xám–bụng sáng. Tỉ lệ mõm, cánh vây và tương quan vị trí lỗ thở chưa qua phép đo; vẫn còn đường nối phụ ở đuôi.",
+  "continuous_motion": "PENDING"
+}

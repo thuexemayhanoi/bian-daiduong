@@ -1,0 +1,58 @@
+{
+  "id": "BC017",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.036,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    16960,
+    16960,
+    16960
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_round": 3,
+  "scores": {
+    "Hình thể địa hình": 7,
+    "Tỉ lệ đúng nguồn": 6,
+    "Chất liệu và màu": 6,
+    "Ánh sáng và bóng đổ": 6,
+    "Kiến trúc": 7,
+    "Thiên nhiên": 6
+  },
+  "notes": "Các vòng đất/nước và cầu nối đọc được, vòng cột có phân biệt độ cao. Hàng đá lặp đều và kiến trúc trông như mô hình trưng bày, thiếu vật liệu/ánh sáng nhập nước. Tỉ lệ chỉ chấm theo logic tạo hình vì đây là truyền thuyết, không có địa điểm kiểm chứng.",
+  "qa_requirements": {
+    "sets_architecture": {
+      "score": 7,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "nature": {
+      "score": 6,
+      "target": 8,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "light_shadows": {
+      "score": 6,
+      "target": 9,
+      "status": "BELOW",
+      "scope": "still only"
+    },
+    "motion": {
+      "status": "PENDING",
+      "reason": "Không chấm chuyển động từ ảnh tĩnh."
+    },
+    "cinematography": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    },
+    "continuity": {
+      "status": "PENDING",
+      "reason": "Không có chuỗi dựng."
+    }
+  }
+}

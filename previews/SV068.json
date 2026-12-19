@@ -20,8 +20,9 @@
     "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 6,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Đã làm thân liền thay cho hai khối; mặt còn giống thú đồ chơi, đốm lông lặp và vây sau thiếu biểu đạt."
+  "notes": "Đã làm thân liền thay cho hai khối; mặt còn giống thú đồ chơi, đốm lông lặp và vây sau thiếu biểu đạt.",
+  "continuous_motion": "PENDING"
 }

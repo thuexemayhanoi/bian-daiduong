@@ -1,0 +1,29 @@
+{
+  "id": "SV002",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.541,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    7074,
+    7074,
+    7074,
+    7074,
+    7074,
+    7074
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 6,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 6
+  },
+  "notes": "Đầu cao, miệng rõ hai hàng và cặp nanh dưới; chân răng còn quá dày, góc hông tối, tỉ lệ răng chưa đo theo mẫu vật.",
+  "continuous_motion": "PENDING"
+}

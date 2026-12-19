@@ -20,8 +20,9 @@
     "Hình thể": 7,
     "Tỉ lệ theo nguồn": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 7,
+    "Chuyển động": null,
     "Ánh sáng/bóng đổ": 7
   },
-  "notes": "Giáp liền và hẹp ngang, đã có chân/râu phân đốt. Cần đối chiếu gốc chân và đuôi từ mẫu, tăng chi tiết bóng; chưa duyệt chuyển động trên chuỗi cảnh. Chữ preview dùng đúng amphipod, không gọi bộ chân đều."
+  "notes": "Giáp liền và hẹp ngang, đã có chân/râu phân đốt. Cần đối chiếu gốc chân và đuôi từ mẫu, tăng chi tiết bóng; chưa duyệt chuyển động trên chuỗi cảnh. Chữ preview dùng đúng amphipod, không gọi bộ chân đều.",
+  "continuous_motion": "PENDING"
 }

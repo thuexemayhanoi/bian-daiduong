@@ -1,0 +1,23 @@
+{
+  "id": "XP005",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.484,
+  "category": "Phụ trợ pilot",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    5136,
+    5136,
+    5136
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ": 7,
+    "Chất liệu": 7,
+    "Ánh sáng": 7
+  },
+  "notes": "Các ống, vòng đai, điểm bám và khung đã tách rõ, nhưng chất liệu quá đồng đều và lồng mẫu chỉ là mô hình khái niệm."
+}

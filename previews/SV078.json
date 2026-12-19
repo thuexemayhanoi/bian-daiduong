@@ -1,0 +1,37 @@
+{
+  "id": "SV078",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 2.256,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    46320,
+    46320,
+    46320,
+    46320,
+    46320,
+    46320
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Đổi sao biển từ các que sang thân liền năm tia nối rộng như bat star, có mặt dưới và hạt nổi; hải sâm có mấu và tua quanh miệng. Hai loài dùng gợi ý khác nhau, không hiệu chuẩn tỉ lệ tương hỗ, không mô phỏng chân ống hoặc tốc độ bò thực.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Đổi sao biển từ các que sang thân liền năm tia nối rộng như bat star, có mặt dưới và hạt nổi; hải sâm có mấu và tua quanh miệng. Hai loài dùng gợi ý khác nhau, không hiệu chuẩn tỉ lệ tương hỗ, không mô phỏng chân ống hoặc tốc độ bò thực.",
+  "continuous_motion": "PENDING"
+}

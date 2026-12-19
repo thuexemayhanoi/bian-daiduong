@@ -1,0 +1,29 @@
+{
+  "id": "SV029",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 2.189,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    16308,
+    16308,
+    16308,
+    16308,
+    16308,
+    16308
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Vây cờ đưa về đúng phía lưng và có tia, thêm đôi vây bụng kéo dài. Vây cờ còn thấp/ngắn và chưa duyệt chuỗi cụp/mở; màu xanh được cách điệu.",
+  "continuous_motion": "PENDING"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "PT013",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.572,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    3668,
+    3668,
+    3668
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 7,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Thân và vòm trước tách rõ, có vòng ghép, đèn ngoài và ray đáy. Vòm kính còn đục, thừa cảm giác thân trơn như đồ chơi; gờ ghép, tỉ lệ kính và thân chưa đối chiếu một thiết kế nguyên mẫu.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem chuyển động trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

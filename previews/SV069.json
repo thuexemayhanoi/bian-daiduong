@@ -20,8 +20,9 @@
     "Hình thể": 6,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Bổ sung viền tấm sừng minh họa và hạ vây lưng; đầu/thân còn quá tròn, thiếu đối chiếu hình thái từ hầm xương và chưa đủ chuyển động."
+  "notes": "Bổ sung viền tấm sừng minh họa và hạ vây lưng; đầu/thân còn quá tròn, thiếu đối chiếu hình thái từ hầm xương và chưa đủ chuyển động.",
+  "continuous_motion": "PENDING"
 }

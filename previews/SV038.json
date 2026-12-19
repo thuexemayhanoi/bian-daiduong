@@ -1,0 +1,42 @@
+{
+  "id": "SV038",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.81,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8990,
+    8990,
+    8990,
+    8990,
+    8990,
+    8990
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Bỏ đầu dạng hộp bịt mõm; khối trán liền với thân và vây đuôi ngang rõ hơn. Răng/hàm không đọc tốt từ cạnh ở tư thế trung lập; gốc vây và màu phần dưới còn đơn giản. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 14,
+    "measured_reference_m": 14,
+    "reference_x_m": 6.604,
+    "reference_y_m": 2.691,
+    "sampled_length_projection_m": [
+      13.931,
+      14
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

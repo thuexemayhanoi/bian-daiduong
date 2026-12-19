@@ -1,0 +1,19 @@
+{
+  "id": "DH004",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.34,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ/dữ kiện": 9,
+    "Bố cục": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "Sửa mốc 23,03 Ma theo ICS 2026/06, phân đoạn Miocen/Pliocen bằng thước tuyến tính, hai khung đọc đủ mốc."
+}

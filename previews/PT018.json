@@ -17,8 +17,9 @@
     "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": 6,
+    "Chuyển động": null,
     "Ánh sáng": 7
   },
-  "notes": "Thêm dây giằng, ratline và tay lái trang trí, đã bỏ cắt khung; buồm còn cứng và mẫu 30 m chưa đối chiếu một tàu cụ thể."
+  "notes": "Thêm dây giằng, ratline và tay lái trang trí, đã bỏ cắt khung; buồm còn cứng và mẫu 30 m chưa đối chiếu một tàu cụ thể.",
+  "continuous_motion": "PENDING"
 }

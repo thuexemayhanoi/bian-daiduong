@@ -1,0 +1,37 @@
+{
+  "id": "SV076",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.423,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    84456,
+    84456,
+    84456,
+    84456,
+    84456,
+    84456
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Mai áo thon và thêm cặp vây hình phiến ở phần sau thân. Mỗi cá thể có tám tay và hai xúc tu dài; nhóm chuyển động lệch pha, chỉ một mẫu gần nhất có gợi hai hàng giác bám chi tiết hơn. Vây chưa uốn theo sóng thật; còn đòi kiểm tra khi nhiều cá thể chồng bóng.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Mai áo thon và thêm cặp vây hình phiến ở phần sau thân. Mỗi cá thể có tám tay và hai xúc tu dài; nhóm chuyển động lệch pha, chỉ một mẫu gần nhất có gợi hai hàng giác bám chi tiết hơn. Vây chưa uốn theo sóng thật; còn đòi kiểm tra khi nhiều cá thể chồng bóng.",
+  "continuous_motion": "PENDING"
+}

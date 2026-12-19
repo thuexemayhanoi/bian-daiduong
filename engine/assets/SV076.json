@@ -5,10 +5,12 @@
   "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
   "evidence": "composite",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://www.fisheries.noaa.gov/species/longfin-squid",
-    "https://www.mbl.edu/research/research-organisms/longfin-squid"
+    "https://www.mbl.edu/research/research-organisms/longfin-squid",
+    "https://www.vims.edu/research/units/programs/multispecies_fisheries_research/speciesofinterest/longfin-inshore-squid.php",
+    "https://www.fao.org/4/i1920e/i1920e.pdf"
   ],
   "species_reference": "Doryteuthis pealeii"
 }

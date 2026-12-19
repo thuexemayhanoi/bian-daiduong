@@ -1,0 +1,30 @@
+{
+  "id": "PT003",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.567,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    6596,
+    6596,
+    6596
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể đạo cụ": 7,
+    "Tỉ lệ đúng nguồn": 8,
+    "Màu/chất liệu": 7,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Dáng thon hẹp, cabin trước và hai ống khói tách rõ, bổ sung lan can và ô kính đầu. Mô hình tĩnh, chỉ vỏ tàu không có vũ khí. Mảng thân thiếu chi tiết, bóng chạm sàn chưa tự nhiên; không phải bản quét khảo cổ.",
+  "motion_evidence": "Nghiêng hiển thị xác định; chưa xem trên chuỗi cảnh.",
+  "not_applicable": [
+    "Khẩu hình",
+    "Diễn xuất",
+    "Âm thanh",
+    "Kinh dị"
+  ]
+}

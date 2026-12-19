@@ -1,0 +1,37 @@
+{
+  "id": "SV075",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.835,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    22758,
+    22758,
+    22758,
+    22758,
+    22758,
+    22758
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Chuông hạ thấp; bốn dải màu nhạt gợi bộ phận hình móng ngựa, dải xúc tu viền ngắn và các tay miệng riêng; không đổ bóng đục như vật cứng. Không mô phỏng chính xác mạng ống/radial và nhiều xúc tu viền; bối cảnh khô tiêu chuẩn không đại diện quang học dưới nước.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 8,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Chuông hạ thấp; bốn dải màu nhạt gợi bộ phận hình móng ngựa, dải xúc tu viền ngắn và các tay miệng riêng; không đổ bóng đục như vật cứng. Không mô phỏng chính xác mạng ống/radial và nhiều xúc tu viền; bối cảnh khô tiêu chuẩn không đại diện quang học dưới nước.",
+  "continuous_motion": "PENDING"
+}

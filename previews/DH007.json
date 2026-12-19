@@ -1,0 +1,19 @@
+{
+  "id": "DH007",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.434,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Nhận diện nguồn": 9,
+    "Bố cục": 8,
+    "Tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "Mẫu tĩnh gồm tổ chức, dữ liệu và URL, đã mở cả 16:9 và 9:16. Không thay bảng nguồn của tập phim cụ thể."
+}

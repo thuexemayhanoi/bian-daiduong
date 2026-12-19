@@ -2,10 +2,10 @@
   "id": "BC024",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "HỒ BRINE · giao diện tỉ trọng minh họa",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "brine",
@@ -22,33 +22,33 @@
     "cameras": [
       [
         [
-          12,
-          5.8,
-          17
+          10,
+          5.7,
+          13
         ],
         [
           0,
-          0.2,
-          0
+          0.0,
+          0.1
         ]
       ],
       [
         [
-          -10,
-          2.8,
-          14
+          4,
+          1.85,
+          9
         ],
         [
-          0,
-          0.5,
-          -4
+          1,
+          -0.1,
+          1.4
         ]
       ],
       [
         [
-          2,
-          17.5,
-          10
+          1.2,
+          15.5,
+          6.3
         ],
         [
           0,

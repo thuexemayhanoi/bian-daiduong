@@ -1,0 +1,42 @@
+{
+  "id": "SV043",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.776,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9128,
+    9128,
+    9128,
+    9128,
+    9128,
+    9128
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Thân đầy, mõm dài và đuôi vát thay mắt lồi/vây tấm; vây lưng nhỏ là giả định. Cạnh hàm và tỷ lệ đuôi chưa xác lập từ mô mềm đặc hiệu. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 15,
+    "measured_reference_m": 15,
+    "reference_x_m": 8.027,
+    "reference_y_m": 3.064,
+    "sampled_length_projection_m": [
+      14.967,
+      15.026
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

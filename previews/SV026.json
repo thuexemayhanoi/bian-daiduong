@@ -1,0 +1,29 @@
+{
+  "id": "SV026",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.884,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8320,
+    8320,
+    8320,
+    8320,
+    8320,
+    8320
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Đầu tù hơn, sọc tối tích hợp thân và đuôi lệch. Sọc còn nhòe theo sắc độ; cần đối chiếu tuổi/độ nhạt và tiết diện hơn.",
+  "continuous_motion": "PENDING"
+}

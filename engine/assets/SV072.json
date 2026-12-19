@@ -5,9 +5,10 @@
   "label": "CGI nhóm sinh thái · bản nháp chưa duyệt",
   "evidence": "composite",
   "compiled_preview_only": true,
-  "quality_state": "UNREVIEWED",
+  "quality_state": "REVIEWED_NEEDS_WORK",
   "sources": [
     "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210928/",
-    "https://ocean.si.edu/sites/default/files/2020-12/hydrothermal-vent-system.pdf"
+    "https://ocean.si.edu/sites/default/files/2020-12/hydrothermal-vent-system.pdf",
+    "https://ocean.si.edu/ocean-life/invertebrates/hydrothermal-vent-creatures"
   ]
 }

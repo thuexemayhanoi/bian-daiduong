@@ -1,0 +1,42 @@
+{
+  "id": "SV044",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.764,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    9128,
+    9128,
+    9128,
+    9128,
+    9128,
+    9128
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Mắt thu vào mặt, mõm dài và vây lưng đọc được, thân bớt tách thành hai khối. Chi tiết miệng và bóng đáy còn cứng; tỷ lệ mắt chưa đối chiếu từng mẫu. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": 8,
+    "measured_reference_m": 8,
+    "reference_x_m": 3.645,
+    "reference_y_m": 2.046,
+    "sampled_length_projection_m": [
+      7.985,
+      8.01
+    ],
+    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

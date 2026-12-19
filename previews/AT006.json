@@ -1,0 +1,27 @@
+{
+  "id": "AT006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.237,
+  "category": "Âm thanh / hiệu ứng",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    3500,
+    3500,
+    3500,
+    3500,
+    3500,
+    3500
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hiệu ứng nhìn tĩnh": 7,
+    "Chất liệu": 7,
+    "Ánh sáng": 7,
+    "Chuyển động": null
+  },
+  "notes": "Tách 6 khung; tia sáng đã mềm hơn, plume thay bóng tròn bằng hạt. Sóng còn thành tấm, băng thô và plume mờ; chưa duyệt chuỗi động, không chấm hiệu ứng phim.",
+  "continuous_motion": "PENDING"
+}

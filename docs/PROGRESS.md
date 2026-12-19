@@ -84,3 +84,14 @@
 - **BC018, SV071 chưa đạt**: nền trầm tích/chiếu sáng còn mịn, cấu trúc amphipod đã rõ chân/râu nhưng chưa đủ chi tiết theo mẫu. **XP001, XP002 chưa đạt**; **XP003 đạt** cho đồ họa tĩnh, không tuyên bố đạt chuỗi cảnh.
 - Kho gốc: **3 Đạt / 19 Chưa đạt / 139 Đang làm / 0 chưa dựng** (22 đã chấm). Mã phụ: **1 Đạt / 2 Chưa đạt / 2 Đang làm**. Không dựng phim hay đăng YouTube.
 - Theo yêu cầu mới, hợp nhất lô vào `main` và dừng QA nội bộ tại checkpoint này để chuyển việc khác. Không gán nhãn Đạt cho hạng mục dưới ngưỡng.
+
+### 20/12 — Mở lại QA theo nhóm
+- Thực hiện từng mã từ checkpoint, không đổi 13 ngưỡng gốc. Nhiều lô ảnh tĩnh được sửa và mở lại; điểm hoạt ảnh, khẩu hình, diễn xuất, âm thanh phim và liên tục không suy từ still.
+- DH001, DH004, DH007, DH008 đạt **đồ họa tĩnh** sau chỉnh. AT006 đã tách sáu góc/chức năng, sửa quầng/vân sáng và hạt phun nhưng còn dưới ngưỡng.
+- 12 WAV độc lập, 5 mã âm thanh AT001–AT005, đã đo 48 kHz, LUFS, true peak trong `docs/qa/standalone-audio-levels.json`. Biên độ hữu hạn, không clip; **chưa duyệt nghe** và không có bản mix cảnh để chấm 9/10. Giữ các mã này chờ QA âm thanh.
+
+### Lượt rà toàn kho — hoàn thành QA hình, QC kỹ thuật âm
+- Đã mở ảnh **156/161 mã gốc**, gồm 134 mã mới trong đợt này; sửa rồi render lại theo nhóm, ghi rõ điểm và lỗi. Tổng kho gốc **7 đạt cho đồ họa tĩnh / 149 chưa đạt / 5 chờ duyệt nghe**. 5 mã phụ: 1 đạt đồ họa tĩnh, 4 chưa đạt; không tính vào 161.
+- Kiểm thử Node 161 mã gốc và 5 mã phụ PASS. Hồi quy Ocean, test âm tổng hợp và phép kiểm đủ định nghĩa cho 5 pilot PASS. Cổng sản xuất 13 tiêu chí vẫn chưa mở: hình tĩnh không đủ bằng chứng cho diễn xuất, khẩu hình, mạch cảnh, chuyển động liên tục hay chất lượng bản mix.
+- AT001–AT005: đo 12 WAV độc lập, 48 kHz, không clip theo true peak; duyệt nghe và mix cảnh còn chờ. Không đặt điểm nghe khi chưa nghe được mẫu.
+- Đã lập [hàng đợi sửa tiếp](qa/BACKLOG_AFTER_FIRST_REVIEW.md) theo 5 pilot. JPG mới giữ trong các gói QA có biên bản; Git giữ code, đối chiếu nguồn và dữ liệu chấm. Không dựng phim hay đăng YouTube.

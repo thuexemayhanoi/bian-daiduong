@@ -1,0 +1,37 @@
+{
+  "id": "SV061",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.692,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    8012,
+    8012,
+    8012,
+    8012,
+    8012,
+    8012
+  ],
+  "visual_review": "Chưa đạt",
+  "visual_scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "limits": "Chuyển từ mẫu rùa sang cách diễn giải cá voi–đảo theo bestiary; hòa đường bờ đất đá vào sống lưng, thêm vết trại/lửa lạnh để đọc mô-típ, không tạo quy mô giả, không gán kích thước hay vận động sinh học cho sinh vật hư cấu. Cần làm đất/rêu ít đồng đều và điều chỉnh sống lưng để đảo không giống một nắp.",
+  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng": 7
+  },
+  "notes": "Chuyển từ mẫu rùa sang cách diễn giải cá voi–đảo theo bestiary; hòa đường bờ đất đá vào sống lưng, thêm vết trại/lửa lạnh để đọc mô-típ, không tạo quy mô giả, không gán kích thước hay vận động sinh học cho sinh vật hư cấu. Cần làm đất/rêu ít đồng đều và điều chỉnh sống lưng để đảo không giống một nắp.",
+  "continuous_motion": "PENDING"
+}

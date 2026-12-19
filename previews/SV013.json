@@ -1,0 +1,29 @@
+{
+  "id": "SV013",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.909,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    36096,
+    36096,
+    36096,
+    36096,
+    36096,
+    36096
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 6,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Ống mọc khác chiều cao với miệng ống và búi mang đỏ tách sợi, tạo pose rút bớt. Thiếu nền miệng phun/nhóm tuổi, kích thước mẫu cụm chưa đối chiếu mẫu hiện trường.",
+  "continuous_motion": "PENDING"
+}

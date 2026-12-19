@@ -2,15 +2,15 @@
   "id": "BC021",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "BÃO GIẢ LẬP · không gán nguyên nhân cho Bermuda",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "bermuda-storm",
     "seed": 71209,
-    "background": "#3a445b",
+    "background": "#303c4b",
     "colors": [
       "#233749",
       "#485a63",
@@ -22,38 +22,38 @@
     "cameras": [
       [
         [
-          16,
-          8,
-          20
+          11,
+          4,
+          16
         ],
         [
           0,
-          0.5,
-          0
+          3,
+          -6
         ]
       ],
       [
         [
-          -13,
-          4.5,
+          -4,
+          2.2,
           13
         ],
         [
           0,
-          1.75,
-          -3
+          2,
+          -9
         ]
       ],
       [
         [
-          2,
-          20,
-          9
+          1,
+          13.0,
+          8
         ],
         [
-          0,
-          0,
-          0
+          1,
+          2,
+          -4
         ]
       ]
     ]

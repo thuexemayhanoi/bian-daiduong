@@ -1,0 +1,91 @@
+{
+  "measurements": [
+    {
+      "clip": "AT001-thien-minh.wav",
+      "seconds": 2.96,
+      "sampleRate": 48000,
+      "LUFS": -19.17,
+      "truePeak_dBTP": -2.78
+    },
+    {
+      "clip": "AT002-explore.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -18.62,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT002-heroic.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -19.18,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT002-suspense.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -18.05,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT003-bubble_drift.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -22.2,
+      "truePeak_dBTP": -4.13
+    },
+    {
+      "clip": "AT003-metal_creak.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -20.32,
+      "truePeak_dBTP": -4.14
+    },
+    {
+      "clip": "AT003-sonar_ping.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -13.62,
+      "truePeak_dBTP": -4.14
+    },
+    {
+      "clip": "AT003-underwater_rumble.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -18.82,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT003-vent_ambience.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -17.4,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT004-distant_whale_call.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -11.79,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT005-bloop_synthetic.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -17.15,
+      "truePeak_dBTP": -4.15
+    },
+    {
+      "clip": "AT005-tone52_synthetic.wav",
+      "seconds": 4.2,
+      "sampleRate": 48000,
+      "LUFS": -15.63,
+      "truePeak_dBTP": -4.15
+    }
+  ],
+  "listening": "PENDING",
+  "scene_mix": "PENDING",
+  "scope": "Raw independent samples; no movie or mix to grade."
+}

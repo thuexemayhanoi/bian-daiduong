@@ -2,58 +2,58 @@
   "id": "BC019",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "CGI MINH HỌA · đã có ba góc FAST để duyệt",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "qa-3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "pack-ice",
     "seed": 71015,
-    "background": "#728b9d",
+    "background": "#7893a6",
     "colors": [
-      "#244654",
-      "#c5d3d9",
-      "#9ebbc8",
-      "#446e84"
+      "#284853",
+      "#d7dfdf",
+      "#83a3ae",
+      "#415d6e"
     ],
-    "fogNear": 5,
-    "fogFar": 56,
+    "fogNear": 4.2,
+    "fogFar": 58,
     "cameras": [
       [
         [
-          16,
-          8,
-          20
+          12.7,
+          8.2,
+          19.5
         ],
         [
-          0,
-          0.5,
-          0
+          0.0,
+          0.16,
+          -3.9
         ]
       ],
       [
         [
-          -13,
-          4.5,
-          13
+          -5.2,
+          1.95,
+          13.8
         ],
         [
-          0,
-          1.75,
-          -3
+          0.3,
+          0.35,
+          -8.3
         ]
       ],
       [
         [
-          2,
-          20,
-          9
+          0.71,
+          17.8,
+          6.4
         ],
         [
+          0.34,
           0,
-          0,
-          0
+          -1.81
         ]
       ]
     ]

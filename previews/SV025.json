@@ -1,0 +1,29 @@
+{
+  "id": "SV025",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.672,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    45088,
+    45088,
+    45088,
+    45088,
+    45088,
+    45088
+  ],
+  "visual_review": "Chưa đạt",
+  "qa_status": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ theo nguồn": 7,
+    "Chất liệu/màu": 7,
+    "Chuyển động": null,
+    "Ánh sáng/bóng đổ": 7
+  },
+  "notes": "Áo dày và vây rộng, mắt lớn, hai chùy xúc tu có móc vòng đơn giản. Chưa dựng cơ chế móc xoay và số móc/tỉ lệ theo một mẫu Te Papa.",
+  "continuous_motion": "PENDING"
+}

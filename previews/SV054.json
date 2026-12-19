@@ -1,0 +1,46 @@
+{
+  "id": "SV054",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.995,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    33520,
+    33520,
+    33520,
+    33520,
+    33520,
+    33520
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Hình thể": 7,
+    "Tỉ lệ quy ước": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": null,
+    "Ánh sáng": 7
+  },
+  "notes": "Thay lò xo lơ lửng bằng bề mặt phễu có dòng bọt, nhưng vẫn là lớp nước đĩa mỏng, mép cắt và vân bọt giản lược; cần môi trường mặt biển. Là hiện tượng truyền thuyết, không chấm giải phẫu sinh vật. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
+  "scale_qa": {
+    "axis": "z",
+    "nominal_m": null,
+    "measured_reference_m": null,
+    "bounds_xyz": [
+      3.7,
+      0.748,
+      3.7
+    ],
+    "bound_units": "unitless",
+    "sampled_length_projection": [
+      3.696,
+      3.7
+    ],
+    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
+  },
+  "baseline_viewed": true,
+  "final_viewed": true,
+  "continuous_motion": "PENDING"
+}

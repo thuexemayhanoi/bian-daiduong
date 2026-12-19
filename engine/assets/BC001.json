@@ -2,59 +2,58 @@
   "id": "BC001",
   "type": "set",
   "builder": "set-draft",
-  "label": "CGI MINH HỌA · bản nháp chưa duyệt hình",
+  "label": "CGI MINH HỌA · đã có ba góc FAST để duyệt",
   "classification": "CGI MINH HỌA",
-  "version": "draft-1",
-  "visualReview": "PENDING",
+  "version": "qa-3",
+  "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "reef",
     "seed": 69269,
-    "background": "#57a4ae",
+    "background": "#438594",
     "colors": [
-      "#bd9e73",
-      "#ce5e50",
-      "#e9b55c",
-      "#ba6fa4",
-      "#d3d6a1"
+      "#9c9b7b",
+      "#a36b5b",
+      "#baa461",
+      "#975f89"
     ],
-    "fogNear": 3,
-    "fogFar": 47,
+    "fogNear": 3.2,
+    "fogFar": 45,
     "cameras": [
       [
         [
-          14,
-          7.8,
-          18
+          -0.5,
+          16.1,
+          1.2
         ],
         [
-          0,
-          0.45,
-          0
+          -1,
+          0.05,
+          -2.7
         ]
       ],
       [
         [
-          -13,
-          3.6,
-          14
+          -4.4,
+          2.0,
+          7.1
         ],
         [
-          0,
-          0.95,
-          -2
+          -2.2,
+          0.7,
+          -3
         ]
       ],
       [
         [
-          0.8,
-          18.5,
-          9
+          2.3,
+          16.4,
+          5.5
         ],
         [
-          0,
-          0,
-          0
+          -1,
+          0.15,
+          -1.8
         ]
       ]
     ]
