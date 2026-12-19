@@ -56,7 +56,10 @@ try{
       for(let j=0;j<520;j++){const r=Math.sin(j*26.7631)*43758.5453,f=r-Math.floor(r);
        points.push(40*Math.sin(j*2.369)*f,3+24*f,40*Math.cos(j*2.897)*f);}
       const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(points,3));
-      model.add(new THREE.Points(geo,new THREE.PointsMaterial({color:'#a5d3de',size:.047,transparent:true,opacity:.53,depthWrite:false})));
+      const backdrop=document.createElement('canvas');backdrop.width=16;backdrop.height=256;const bc=backdrop.getContext('2d');const gradient=bc.createLinearGradient(0,0,0,256);
+      gradient.addColorStop(0,'#285477');gradient.addColorStop(.53,'#173751');gradient.addColorStop(1,'#081d36');bc.fillStyle=gradient;bc.fillRect(0,0,16,256);
+      const gradientTex=new THREE.CanvasTexture(backdrop);gradientTex.colorSpace=THREE.SRGBColorSpace;scene.background=gradientTex;
+      model.add(new THREE.Points(geo,new THREE.PointsMaterial({color:'#a5d3de',size:.12,transparent:true,opacity:.67,depthWrite:false})));
     }scene.background=new THREE.Color(env.fog?.color??a.background??'#143650');if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
   } else {
     scene.add(ground);

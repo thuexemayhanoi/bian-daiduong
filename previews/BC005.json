@@ -1,0 +1,25 @@
+{
+  "id": "BC005",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.614,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    3792,
+    3792,
+    3792
+  ],
+  "visual_review": "Chưa đạt",
+  "scores": {
+    "Tỉ lệ": 7,
+    "Màu/chất liệu": 6,
+    "Chuyển động": 6,
+    "Ánh sáng": 6,
+    "Kiến trúc": 7,
+    "Thiên nhiên": 6
+  },
+  "notes": "Đã mở lại; mặt đáy quá phẳng, đá tròn lặp, ít chi tiết trầm tích và vùng sáng thiếu chiều sâu."
+}

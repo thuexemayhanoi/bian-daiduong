@@ -1,0 +1,19 @@
+{
+  "id": "DH002",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.594,
+  "category": "Đồ họa",
+  "views": 2,
+  "renderer": "SVG",
+  "triangles": [],
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ": 9,
+    "Màu/chất liệu": 8,
+    "Độ tương phản": 9,
+    "Dễ đọc": 8
+  },
+  "notes": "Hai vòng. Thước tuyến tính 0–1.000 m, nhấn mốc quan sát khoảng 580 m; đã mở cả 16:9, 9:16. Đạt cho SVG tĩnh; chuyển động/đổ bóng không áp dụng."
+}

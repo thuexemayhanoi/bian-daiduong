@@ -6,7 +6,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 
 | Mã | Tên | Loại | File | Test | Ảnh | Điểm | Trạng thái | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
-| SV001 | Cá cần câu | Sinh vật | — | — | — | — | Chưa làm | — |
+| SV001 | Cá cần câu | Sinh vật | [JSON](../engine/assets/SV001.json) | [PASS kỹ thuật](../previews/SV001.json) | [JPG](../previews/SV001.jpg) | Hình thể 6; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 7 | Chưa đạt | Hai vòng. Răng và mồi sáng nhận ra; đầu/thân còn khối cầu, răng đều, góc hông mờ, chuyển động chỉ kiểm chứng bằng pose và test. 1.551 s. [Nguồn](assets/SV001.md). |
 | SV002 | Cá răng nanh | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV003 | Cá mắt thùng | Sinh vật | — | — | — | — | Chưa làm | — |
 | SV004 | Cá rồng biển sâu | Sinh vật | — | — | — | — | Chưa làm | — |
@@ -115,8 +115,8 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | BC001 | reef_shallows – rạn san hô cạn | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
 | BC002 | kelp_forest – rừng tảo bẹ | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
 | BC003 | open_ocean – biển khơi | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC004 | twilight_zone – tầng chạng vạng | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
-| BC005 | abyss_plain – đồng bằng vực thẳm | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
+| BC004 | twilight_zone – tầng chạng vạng | Bối cảnh | [JSON](../engine/assets/BC004.json) | [PASS kỹ thuật](../previews/BC004.json) | [JPG](../previews/BC004.jpg) | Tỉ lệ 8; Màu/chất liệu 7; Chuyển động 6; Ánh sáng 6; Kiến trúc 7; Thiên nhiên 6 | Chưa đạt | Ba vòng. Đã bỏ đáy biển sai trong khung midwater; ánh sáng và khoảng cách giữa ba góc chưa đủ phân biệt. Fix vẫn giới hạn trong cảnh preview. 0.921 s. [Nguồn](assets/BC004.md). |
+| BC005 | abyss_plain – đồng bằng vực thẳm | Bối cảnh | [JSON](../engine/assets/BC005.json) | [PASS kỹ thuật](../previews/BC005.json) | [JPG](../previews/BC005.jpg) | Tỉ lệ 7; Màu/chất liệu 6; Chuyển động 6; Ánh sáng 6; Kiến trúc 7; Thiên nhiên 6 | Chưa đạt | Đã mở lại; mặt đáy quá phẳng, đá tròn lặp, ít chi tiết trầm tích và vùng sáng thiếu chiều sâu. 0.614 s. [Nguồn](assets/BC005.md). |
 | BC006 | hydrothermal_vents – miệng phun thủy nhiệt | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
 | BC007 | shipwreck_site – xác tàu đắm | Bối cảnh | — | — | — | — | Chưa làm | Có set nguyên mẫu; chưa QA tài sản riêng. |
 | BC008 | Thành phố chìm Thonis-Heracleion | Bối cảnh | — | — | — | — | Chưa làm | — |
@@ -154,10 +154,10 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | NG009 | Người dân thành cổ (thành phố chìm) | Người | — | — | — | — | Chưa làm | — |
 | NG010 | Người cá (truyền thuyết) | Người | — | — | — | — | Chưa làm | — |
 | DH001 | Bản đồ vị trí (địa danh, vùng biển) | Đồ họa | — | — | — | — | Chưa làm | — |
-| DH002 | Thước đo độ sâu bên cạnh khung hình | Đồ họa | — | — | — | — | Chưa làm | — |
+| DH002 | Thước đo độ sâu bên cạnh khung hình | Đồ họa | [JSON](../engine/assets/DH002.json) | [PASS kỹ thuật](../previews/DH002.json) | [JPG](../previews/DH002.jpg) | Tỉ lệ 9; Màu/chất liệu 8; Độ tương phản 9; Dễ đọc 8 | Đạt | Hai vòng. Thước tuyến tính 0–1.000 m, nhấn mốc quan sát khoảng 580 m; đã mở cả 16:9, 9:16. Đạt cho SVG tĩnh; chuyển động/đổ bóng không áp dụng. 0.594 s. [Nguồn](assets/DH002.md). |
 | DH003 | So sánh kích thước với người / xe buýt / tàu | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH004 | Dòng thời gian địa chất | Đồ họa | — | — | — | — | Chưa làm | — |
-| DH005 | Sơ đồ giải phẫu (vd cơ quan phát sáng cá cần câu) | Đồ họa | — | — | — | — | Chưa làm | — |
+| DH005 | Sơ đồ giải phẫu (vd cơ quan phát sáng cá cần câu) | Đồ họa | [JSON](../engine/assets/DH005.json) | [PASS kỹ thuật](../previews/DH005.json) | [JPG](../previews/DH005.jpg) | Hình thể 6; Tỉ lệ 6; Màu/chất liệu 8; Độ tương phản 8; Dễ đọc 7 | Chưa đạt | Ba vòng. Đã bỏ lỗi cắt thân trên bản ngang; dây chú thích cuống/esca còn giao nhau ở 16:9. Không phải hình đo mẫu vật. 1.267 s. [Nguồn](assets/DH005.md). |
 | DH006 | Nhãn trên màn: CGI tái dựng / Truyền thuyết / Giả thuyết / Dữ kiện (cổng Q03) | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH007 | Thẻ nguồn ở cuối phim | Đồ họa | — | — | — | — | Chưa làm | — |
 | DH008 | Tiêu đề chương và chữ Shorts trong vùng an toàn 9:16 | Đồ họa | — | — | — | — | Chưa làm | — |

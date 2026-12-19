@@ -41,3 +41,11 @@
 - Đã tạo `engine/cine3d/tools/asset_preview.mjs` và chạy thật cho SV001 BC004 BC005 DH002 DH005: xuất JPG 1280×870 + JSON đo thời gian. Thiết kế có 6 khung động vật, 3 góc set/đồ vật, 2 dáng người và khung 16:9/9:16 cho đồ họa. Dạng đồ vật/người/âm thanh chưa chạy trên mã thực tế.
 - Chạy lại benchmark nền: bench-reef FAST, 240 khung ở 720p/24 fps, renderer 242,5 s; wrapper 244,6 s, RSS đỉnh tiến trình con 376.900 KiB, không phải RAM cộng dồn. Đã mở hai still của reef và hai still của demo. Bản ghép reef sau khi sửa đường dẫn đã xác minh −13,9 LUFS, −1,9 dBTP, QA tự động và kiểm tra heuristic ảnh đều chạy; không đồng nghĩa đạt QA sản xuất. ocean-demo-001 FAST đã ghép 720/720 khung, đo −14,0 LUFS/−1,9 dBTP; ba cổng QA tự động exit 0 (xem mục CI phía trên).
 - Điểm dừng của bước chuẩn bị: chưa chấm mã nào. Chi phí API 0 USD. Không dựng phim/đăng YouTube, không sửa Matrix.
+
+## Kho tài sản — Lô 01: SV001, BC004, BC005, DH002, DH005
+- Đã lưu tài liệu nguồn và số đo/giới hạn, mã mô tả, JPG 1280×870, JSON thời gian/điểm. Đã mở từng ảnh. Không dùng mô hình/ảnh/âm thanh ngoài.
+- `node engine/cine3d/tools/test-assets.mjs SV001 BC004 BC005 DH002 DH005`: PASS dữ liệu/pose/canvas; `node engine/cine3d/ocean/test-ocean.mjs`: PASS test hồi quy. Kiểm thử kỹ thuật không thay cho điểm ảnh. Model/set là bản xem trước; tích hợp vào scene phim chưa thực hiện.
+- DH002 đạt cho đồ họa tĩnh: thang tuyến tính, mốc ~580 m, đã xem cả hai bố cục. SV001 chưa đạt (đầu/thân, răng và ánh sáng), BC004 chưa đạt (chiều sâu giữa ba góc), BC005 chưa đạt (nền đáy lặp, ánh sáng), DH005 chưa đạt (đường chú thích giao nhau ở bố cục ngang).
+- Đã làm tối đa ba vòng ở BC004/DH005. Thời gian ảnh cuối theo mã: SV001 1,551 s; BC004 0,921 s; BC005 0,614 s; DH002 0,594 s; DH005 1,267 s. Bản demo FAST đầy đủ và Ocean CI đã PASS tự động; kết quả đó không thay thế duyệt từng asset bên trên.
+- Tổng (Đạt / Chưa đạt / Chưa làm): SV 0/1/79; PT 0/0/26; BC 0/2/29; NG 0/0/10; DH 1/1/6; AT 0/0/6. Toàn kho 1/4/156.
+- Tiếp theo: lô pilot 02 gồm SV020, SV019, SV067, SV036 và DH006 (xác minh tên/giới hạn theo catalog trước khi dựng); vẫn chưa sản xuất hoặc xuất bản phim.
