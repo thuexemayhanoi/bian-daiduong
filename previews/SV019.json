@@ -3,26 +3,28 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.192,
+  "elapsed_sec": 0.913,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8208,
-    8208,
-    8208,
-    8208,
-    8208,
-    8208
+    9360,
+    9360,
+    9360,
+    9360,
+    9360,
+    9360
   ],
   "visual_review": "Chưa đạt",
   "scores": {
-    "Hình thể": 6,
+    "Hình thể": 7,
     "Tỉ lệ": 7,
     "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Máy quay tĩnh": 8,
+    "Ánh sáng": 8,
+    "Chuyển động": null
   },
-  "notes": "3 lượt. Mắt và hàng đốm sáng dễ nhận, nhưng vây còn góc cạnh, đốm là mẫu chung, chưa dựng đầy đủ vây mỡ và vây bụng.",
-  "continuous_motion": "PENDING"
+  "continuous_motion": "PENDING",
+  "basic_qa": "PENDING",
+  "notes": "Sáu góc đã xem; vây mỡ và vây bụng hiện diện, mắt gọn, thước không đè lên thân. Thiếu chi tiết tia vây và hoa văn đốm theo loài; chưa chấm chuyển động."
 }

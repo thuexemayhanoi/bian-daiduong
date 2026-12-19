@@ -117,3 +117,8 @@
 - Sửa thân và thay hai khối hàm lồi bằng đường hàm nhỏ. Dựng khung máy quay macro theo hộp 3D, sửa frustum/bias bóng theo kích cỡ milimét, thêm ánh sáng bù và bỏ đường chân trời giả. Đã mở đủ 6 khung trước/sau và ảnh hồi quy SV019.
 - `node engine/cine3d/tools/test-assets.mjs SV020 SV019 SV036`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs SV020 SV019 --out <thư mục>`: exit 0. SV020 1.083 s FAST/CPU, 2.464 tam giác; SV019 chỉ kiểm hồi quy, chưa thay đổi.
 - SV020: máy quay tĩnh 8, ánh sáng 7 (bụng còn tối), hình thể/tỉ lệ/vật liệu 6/6/6. Chưa chấm chuyển động từ ảnh; chưa đủ bằng chứng xếp Đạt cơ bản toàn phần, chưa đạt sản xuất. Kho: **8 đạt tĩnh / 148 chưa đạt / 5 chờ duyệt nghe**. Kế tiếp SV019, ưu tiên bố cục/lấp sáng và sửa mắt/vây. Không dựng phim, không đăng.
+
+### 20/12 — Lượt QA 05:15, SV019 (BD-L001)
+- CI lô trước SV020 [50540721019](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50540721019) có kết luận success. SV019: hạ mắt sát thân, thêm vây mỡ/vây bụng, làm cong biên vây lưng và đuôi; giữ ký hiệu minh họa cấp họ. Máy quay macro/bóng tỉ lệ theo mẫu 80 mm; tách thước khỏi cá và kiểm tra ảnh không cắt nhãn.
+- `node engine/cine3d/tools/test-assets.mjs SV019 SV020 SV036`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs SV019 SV020 --out <thư mục>`: exit 0. Đã mở 6 góc trước/sau và ảnh hồi quy SV020. Ảnh cuối SV019 sửa bố cục, FAST/CPU 0.913 s, 9.360 tam giác.
+- Máy quay tĩnh 8, ánh sáng 8; hình thể/tỉ lệ/vật liệu 7/7/7. Chưa chấm chuyển động, chưa đạt sản xuất. Tổng **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lượt kế ưu tiên SV067 hoặc BC005, không dựng/đăng phim.
