@@ -48,6 +48,22 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='NG003'){
+   const feet=g.getObjectsByProperty('name','shoe'),rope=g.getObjectByName('rope');
+   const coil=g.getObjectByName('hanging-coil'),vec=()=>new THREE.Vector3();
+   assert.equal(feet.length,2);
+   tick(0,'work');
+   const marks=feet.map(f=>f.getWorldPosition(vec()));
+   assert(Math.abs(marks[0].y-marks[1].y)<.005);
+   for(let i=0;i<=96;i++){
+     tick(i/24,'work');
+     g.updateMatrixWorld(true);
+     feet.forEach((foot,j)=>assert(foot.getWorldPosition(vec()).distanceTo(marks[j])<1e-6,'Foot slide'));
+     const end=rope.localToWorld(vec().set(0,.5,0));
+     assert(end.distanceTo(coil.getWorldPosition(vec()))<1e-6,'Grip slip');
+     assert(coil.localToWorld(vec().set(0,-.3,0)).y<end.y-.291,'Coil hangs down');
+   }
+ }
  if(id==='PT018'){
    assert.equal(g.getObjectsByProperty('name','mast').length,2);
    const sails=g.getObjectsByProperty('name','square-sail');

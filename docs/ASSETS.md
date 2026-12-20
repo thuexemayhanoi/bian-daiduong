@@ -149,7 +149,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | BC031 | Mặt biển thuyền buồm xưa (truyền thuyết) | Bối cảnh | [JSON](../engine/assets/BC031.json) | [PASS kỹ thuật](../previews/BC031.json) | [Trước](qa/before/BC031.jpg) · [Sau](../previews/BC031.jpg) | Hình thể địa hình 8, Tỉ lệ cảnh 8, Chất liệu/màu 8, Thiên nhiên 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mây và ba lớp bờ tách nhau, có khoảng mở ở giữa. Nước tối dưới sống sóng còn sắc xanh, vệt nắng trên đỉnh không lấn bọt. Máy xuống thấp vẫn thấy chân trời. Phản chiếu bờ xấp xỉ theo hướng, chưa gồm phản xạ tàu hoặc bóng nhân vật. Kiến trúc, giải phẫu và tỉ lệ địa lý N/A vì đây là cảnh truyền thuyết hư cấu, không có công trình hay sinh vật. 5.363 s. [Nguồn](assets/BC031.md). |
 | NG001 | Thợ lặn | Người | [JSON](../engine/assets/NG001.json) | [PASS kỹ thuật](../previews/NG001.json) | [Biên bản ảnh](../previews/NG001.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 6; Đạo cụ 7 | Chưa đạt | Đường thân và chân vịt khi bơi đã hợp lý hơn; vai, bình khí và đai vẫn là proxy, ánh sáng studio không phải ánh sáng dưới biển. [Nguồn](assets/NG001.md). |
 | NG002 | Nhà khoa học hải dương | Người | [JSON](../engine/assets/NG002.json) | [PASS kỹ thuật](../previews/NG002.json) | [Biên bản ảnh](../previews/NG002.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 7; Đạo cụ 6 | Chưa đạt | Ống tay liền và bảng ghi rõ hơn; hai tay chưa giữ sát dụng cụ trong tư thế làm việc; chất áo và thớ vải còn đơn giản. [Nguồn](assets/NG002.md). |
-| NG003 | Thủy thủ thời thuyền buồm | Người | [JSON](../engine/assets/NG003.json) | [PASS kỹ thuật](../previews/NG003.json) | [Biên bản ảnh](../previews/NG003.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 7; Đạo cụ 6 | Chưa đạt | Quần sọc, ống tay và dây thừng đọc được ở hai tư thế; sợi dây, mũ và nếp vải lịch sử vẫn lược đồ. [Nguồn](assets/NG003.md). |
+| NG003 | Thủy thủ thời thuyền buồm | Người | [JSON](../engine/assets/NG003.json) | [PASS kỹ thuật](../previews/NG003.json) | [Trước](qa/before/NG003.jpg) · [Sau](../previews/NG003.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9, Trang phục 8, Đạo cụ 8 | Đạt | Sọc quần, khăn cổ, cổ tay áo và các vòng dây tách rõ. Viền mũ, tay áo và quần có vùng tối chuyển mềm, đọc được bàn tay trên dây khi xoay máy. Chỉ dùng trung/toàn cảnh minh họa, chưa mô phỏng co ngón hoặc lực căng dây. Khuôn mặt N/A vì nhân vật ẩn danh. Diễn thoại và khẩu hình N/A vì chỉ kéo dây. 3.977 s. [Nguồn](assets/NG003.md). |
 | NG004 | Thuyền trưởng xưa | Người | [JSON](../engine/assets/NG004.json) | [PASS kỹ thuật](../previews/NG004.json) | [Biên bản ảnh](../previews/NG004.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 7; Đạo cụ 7 | Chưa đạt | Áo đuôi dài, ve áo và hàng nút rõ hơn; ống nhòm chưa khóa ở đúng vị trí mắt và mũ còn thô. [Nguồn](assets/NG004.md). |
 | NG005 | Ngư dân Nhật thời xưa | Người | [JSON](../engine/assets/NG005.json) | [PASS kỹ thuật](../previews/NG005.json) | [Biên bản ảnh](../previews/NG005.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 7; Đạo cụ 6 | Chưa đạt | Dáng mũ và giỏ đọc được; mặt giỏ và áo thiếu chi tiết chất liệu, phục trang chưa đối chiếu sát theo địa phương. [Nguồn](assets/NG005.md). |
 | NG006 | Phi hành đoàn tàu lặn | Người | [JSON](../engine/assets/NG006.json) | [PASS kỹ thuật](../previews/NG006.json) | [Biên bản ảnh](../previews/NG006.json) | Hình thể/trang phục 7; Ánh sáng/bóng đổ 7; Đạo cụ 6 | Chưa đạt | Đã liền mạch áo liền thân ở eo; thiết bị cầm tay vẫn sơ giản, chưa kiểm tư thế trong khoang thật. [Nguồn](assets/NG006.md). |
@@ -294,5 +294,15 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --clip BC031 --out out/coast2
 node engine/cine3d/tools/test-assets.mjs BC031 BC020 BC021 BC026 BC030 PT018 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA NG003
+
+Vòng 1 (3,704 s) cố định chân, để vòng dây rủ và sửa phục trang. Vòng 2 (3,977 s) chỉnh ngón, cổ tay, quần và giày. Kiểm 97 tư thế ở chân và điểm nắm. 24184 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 320 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/NG003.json) cho độ chói trung bình trên chủ thể 104.63–116.20, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.866 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip NG003 --out out/crew2
+node engine/cine3d/tools/test-assets.mjs NG001 NG002 NG003 NG004 NG005 NG006 NG007 NG008 NG009 NG010 PT018 SV024
 node engine/cine3d/ocean/test-ocean.mjs
 ```

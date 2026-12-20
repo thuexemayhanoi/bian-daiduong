@@ -3,31 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.845,
+  "elapsed_sec": 3.977,
   "category": "Người",
-  "views": 2,
+  "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    8276,
-    8276
+    24184,
+    24184,
+    24184
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể/trang phục": 7,
-    "Ánh sáng/bóng đổ": 7,
-    "Đạo cụ": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.7095892576156259,
+      0.7972855140374007
+    ],
+    "area": [
+      3771,
+      4183
+    ],
+    "meanEncodedLuma": [
+      104.63090188859618,
+      116.20160816850694
+    ],
+    "maxFrameLumaStep": 0.730018607943876,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Quần sọc, ống tay và dây thừng đọc được ở hai tư thế; sợi dây, mũ và nếp vải lịch sử vẫn lược đồ.",
-  "review_scope": "Ảnh FAST/CPU ở hai tư thế; đã mở ảnh trước/sau. Không phải QA phim.",
-  "review_evidence": {
-    "before_images_reviewed": true,
-    "final_images_reviewed": true,
-    "poses_sampled": 2,
-    "node_pose_and_vertices": "PASS",
-    "face": "NOT_APPLICABLE: nhân vật được tạo cố ý ẩn danh, không lấy nét mặt người thật.",
-    "motion": "PENDING: thiếu shot motion review",
-    "acting": "PENDING: thiếu shot motion review",
-    "vietnamese_lipsync": "PENDING: chưa dựng cảnh thoại có nghe được",
-    "lighting_consistency": "PENDING: mới xem bóng kiểm tra; chưa có các cảnh liên tục"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8661163908192949
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9,
+    "Trang phục": 8,
+    "Đạo cụ": 8
+  },
+  "notes": "Sọc quần, khăn cổ, cổ tay áo và các vòng dây tách rõ. Viền mũ, tay áo và quần có vùng tối chuyển mềm, đọc được bàn tay trên dây khi xoay máy. Chỉ dùng trung/toàn cảnh minh họa, chưa mô phỏng co ngón hoặc lực căng dây.",
+  "not_applicable": "Khuôn mặt N/A vì nhân vật ẩn danh. Diễn thoại và khẩu hình N/A vì chỉ kéo dây.",
+  "before": "../docs/qa/before/NG003.jpg",
+  "rounds": [
+    "3,704 s. Chỉnh tư thế kéo, dây và quần sọc. Giày và cổ tay còn thô.",
+    "3,977 s. Sửa ống tay, giày da, khóa, quần và ngón tay."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "1846b61f133a254f586dbaa975c67499cc3b5ca0f4cd50dc47cd6c4ac89aad2d",
+    "mean_luma_0_12_23": [
+      60.741,
+      61.113,
+      61.017
+    ],
+    "max_mean_luma_step": 0.0831,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
   }
 }
