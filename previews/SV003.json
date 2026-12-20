@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.052,
+  "elapsed_sec": 3.607,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    5644,
-    5644,
-    5644,
-    5644,
-    5644,
-    5644
+    12268,
+    12268,
+    12268,
+    12268,
+    12268,
+    12268
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5154105881181172,
+      0.5928411331830258
+    ],
+    "area": [
+      3991,
+      7969
+    ],
+    "meanEncodedLuma": [
+      71.53360164842663,
+      94.36534132665926
+    ],
+    "maxFrameLumaStep": 0.9616203364722509,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Vòm trong đặt lộ mắt ống có khớp xoay, cặp lỗ mũi tách riêng. Ranh giới vòm còn gắt và vây dàn rộng còn phẳng.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7542411301159089
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Vòm sáng mềm, thấu kính xanh tách khỏi nền sọ, thấy ống xoay về trước rồi trở lại. Góc ngang hai mắt trùng hình chiếu. Chưa mô phỏng khúc xạ vật lý.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV003.jpg",
+  "rounds": [
+    "2,340 s vây quạt và xoay ống mắt",
+    "2,478 s chỉnh mép vòm và đế mắt",
+    "3,607 s thu lỗ mũi, mở biên độ xoay, sửa dáng vây"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "142578d1ecd8ae61e146e7cc90e00b4328ff6671b71d66aea96b63e6bef03af7",
+    "mean_luma_0_12_23": [
+      68.565,
+      68.174,
+      67.585
+    ],
+    "max_mean_luma_step": 0.0982,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

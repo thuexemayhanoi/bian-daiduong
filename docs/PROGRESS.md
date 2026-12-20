@@ -253,3 +253,23 @@
 
 - Vòng 1 (3,650 s) đối chiếu dáng lưng cong và phần sau thuôn khoảng một phần ba thân ở Hình 1 của Kobayashi và cộng sự (PLOS ONE, 2019). Dựng hai đôi chân xúc vệ, bảy đôi tấm coxa, ba đôi chân đuôi. Vòng 2 (4,504 s) sửa gốc râu, màu và đốt bụng. Kiểm quỹ đạo đầu chi trong 48 tư thế. FAST CPU 4.504 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv071). Đốt giáp và phần bụng tách nhờ bóng ở rãnh, râu và các chân rõ ở góc chéo, đôi lúc chồng theo hướng nhìn ngang. Chưa đủ chi tiết hiển vi để dùng làm khóa phân loại.
 - Đã qua test-assets PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018 và test-ocean. Qua test-assets 161. Kết lô 4 có 28 đạt, 128 cần sửa/kiểm, 5 chờ nghe. Tiếp BC018 SV002 SV003 SV004 SV005. Chi phí API 0.
+
+### Lô 5 · SV002
+
+- 3,649 s dựng hàm chéo, vây tia · 3,980 s thu nhỏ chân răng và bổ sung gờ sọ. Theo ảnh nghiêng Monterey Bay Aquarium, phần đầu cao xấp xỉ hai phần năm chiều dài cá, mũi đến mang chiếm gần một phần ba. Mẫu dựng có chiều cao đầu khoảng 0,70 trên chiều dài 1,8. Lấy 11 tiết diện mỗi răng ở 96 tư thế cho khoảng hở nhỏ nhất giữa hai hàng khoảng 0,018 đơn vị. FAST CPU 3.98 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv002). Thấy cặp nanh dưới cong và đường hàm xéo qua góc chéo đến ngang. Viền lưng và bóng khoang miệng đọc được cùng lúc. Mặt da còn nhẵn hơn mẫu vật.
+- Đã qua test-assets SV002 SV003 SV004 SV005 SV001 SV019 SV020 SV021 SV024 SV067 SV070 SV071 và test-ocean. Cỡ mẫu 15 cm do người dựng chọn.
+
+### Lô 5 · SV003
+
+- 2,340 s vây quạt và xoay ống mắt · 2,478 s chỉnh mép vòm và đế mắt · 3,607 s thu lỗ mũi, mở biên độ xoay, sửa dáng vây. Đối chiếu ảnh MBARI, vùng vòm ở khoảng một phần ba trước thân, hai lỗ mũi nhỏ ở phía trước và vây ngực rộng. Cả hai thấu kính nằm trong vòm qua 96 tư thế, bán kính chuẩn hóa lớn nhất 0,829. FAST CPU 3.607 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv003). Vòm sáng mềm, thấu kính xanh tách khỏi nền sọ, thấy ống xoay về trước rồi trở lại. Góc ngang hai mắt trùng hình chiếu. Chưa mô phỏng khúc xạ vật lý.
+- Đã qua test-assets SV002 SV003 SV004 SV005 SV001 SV019 SV020 SV021 SV024 SV067 SV070 SV071 và test-ocean.
+
+### Lô 5 · SV004
+
+- 6,106 s dựng thân dài, hai hàng đốm · 5,371 s sửa râu lệch theo khung trước và tách nanh · 5,287 s làm liền gáy và thân. Giữ nhãn Stomiidae. Dùng dáng Aristostomias scintillans ở MBARI làm mẫu hình, đầu chiếm khoảng một phần sáu chiều dài, vây lưng và hậu môn cùng lùi sát đuôi. Kiểm 96 tư thế, khoảng hở lấy mẫu giữa hai hàng răng tối thiểu 0,008 đơn vị. Đoạn râu tự do ở dưới thân. FAST CPU 5.287 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv004). Viền trên tách thân tối khỏi nền, bóng dưới hàm còn chi tiết. Hai hàng quang quan và chấm đỏ dưới mắt đọc rõ ở ảnh gốc. Râu nhỏ dễ mất khi thu hình.
+- Đã qua test-assets SV002 SV003 SV004 SV005 SV001 SV019 SV020 SV021 SV024 SV067 SV070 SV071 và test-ocean.
+
+### Lô 5 · SV005
+
+- 2,579 s dựng màng có nếp · 2,353 s sửa điểm tiếp giáp họng và giảm độ phồng · 2,486 s khớp tiết diện đầu và thân. Hình Eurypharynx cho thấy hàm khoảng một phần tư chiều dài tính cả đuôi uốn, mô hình khoảng 0,72 trên 2,94. Vây dài dọc thân, mắt nhỏ gần mõm. Qua 96 tư thế, gốc túi nằm trong họng và điểm sáng nằm tại đầu mút đuôi. FAST CPU 2.486 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv005). Màng túi có nếp theo hàm, bóng dưới họng và ánh viền lưng tách rõ. Đuôi roi có thể mờ khi thu nhỏ. Chưa kiểm tư thế phồng cực đại.
+- Đã qua test-assets SV002 SV003 SV004 SV005 SV001 SV019 SV020 SV021 SV024 SV067 SV070 SV071 và test-ocean. Qua cả test-assets 161. Trên nhánh này có 32 đạt, 124 cần sửa/kiểm và 5 chờ nghe. BC018 đã qua QA riêng ở [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17), chờ gộp. Tính cả BC018 là 33 đạt và 123 cần sửa/kiểm. Tiếp SV006–010. Chi phí API 0.

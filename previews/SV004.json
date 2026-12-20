@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.225,
+  "elapsed_sec": 5.287,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    24656,
-    24656,
-    24656,
-    24656,
-    24656,
-    24656
+    62628,
+    62628,
+    62628,
+    62628,
+    62628,
+    62628
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4072144162031198,
+      0.5710112335996487
+    ],
+    "area": [
+      1600,
+      3558
+    ],
+    "meanEncodedLuma": [
+      49.16511866743276,
+      54.81802996772701
+    ],
+    "maxFrameLumaStep": 0.815906326975643,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Thân liền không còn rời khúc, thêm hai hàng đốm, râu và răng; thân và vây còn dựng cấp họ, chưa đối chiếu mẫu đúng loài hoặc UV chi tiết.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7320584064897876
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Viền trên tách thân tối khỏi nền, bóng dưới hàm còn chi tiết. Hai hàng quang quan và chấm đỏ dưới mắt đọc rõ ở ảnh gốc. Râu nhỏ dễ mất khi thu hình.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV004.jpg",
+  "rounds": [
+    "6,106 s dựng thân dài, hai hàng đốm",
+    "5,371 s sửa râu lệch theo khung trước và tách nanh",
+    "5,287 s làm liền gáy và thân"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "1dc7891f1048907199c19719406d0f2e858e1b5372592d20c67dee70881a542c",
+    "mean_luma_0_12_23": [
+      66.137,
+      65.671,
+      65.755
+    ],
+    "max_mean_luma_step": 0.0657,
+    "pixels_luma_lt_3": 328,
+    "pixels_any_channel_ge_250": 0
+  }
 }
