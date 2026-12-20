@@ -223,3 +223,8 @@
 
 - Vòng 1 (3,704 s) cố định chân, để vòng dây rủ và sửa phục trang. Vòng 2 (3,977 s) chỉnh ngón, cổ tay, quần và giày. Kiểm 97 tư thế ở chân và điểm nắm. FAST CPU 3.977 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-ng003). Sọc quần, khăn cổ, cổ tay áo và các vòng dây tách rõ. Viền mũ, tay áo và quần có vùng tối chuyển mềm, đọc được bàn tay trên dây khi xoay máy. Chỉ dùng trung/toàn cảnh minh họa, chưa mô phỏng co ngón hoặc lực căng dây.
 - Đã qua test-assets NG001 NG002 NG003 NG004 NG005 NG006 NG007 NG008 NG009 NG010 PT018 SV024 và test-ocean. BC031 vào main qua [#12](https://github.com/thuexemayhanoi/bian-daiduong/pull/12) ở bee9092. Qua test-assets 161. 22 đạt, 134 cần sửa/kiểm, 5 chờ nghe. Tiếp SV021. Chi phí API 0.
+
+### BD-L051 · cuối lô 3 · SV021
+
+- Vòng 1 (3,628 s) dựng lại thân, vây và gờ cuống đuôi. Vòng 2 (3,708 s) làm dày vùng đầu, chỉnh đường miệng và ranh giới bụng. Đo chiều dài nghỉ và kiểm trục quẫy ở 49 tư thế. FAST CPU 3.708 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv021). Mẫu 4,25 m có năm khe mang mỗi bên, hai gờ cuống đuôi và đầu vây ngực sẫm. Bóng dưới vây và viền sáng sống lưng không lấn vùng bụng trắng. Không cắt vây trong cung máy thử. Thân còn cứng ở nhịp tăng tốc, chưa dùng cho cận cảnh há hàm.
+- Đã qua test-assets SV021 SV036 SV069 SV024 SV026 SV027 và test-ocean. NG003 vào main qua [#13](https://github.com/thuexemayhanoi/bian-daiduong/pull/13) ở 3d940ed. Qua test-assets 161. 23 đạt, 133 cần sửa/kiểm, 5 chờ nghe. Lô 4 tiếp SV068 BC003 PT011 SV070 SV071. Chi phí API 0.

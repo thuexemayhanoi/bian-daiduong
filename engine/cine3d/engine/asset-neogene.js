@@ -135,3 +135,65 @@ export function neogeneAnimal(whale){
    fins.forEach((f,i)=>f.rotation.z=(i?1:-1)*.094*Math.sin(p+.57));
  }};
 }
+
+// A modern lamnid with a narrower peduncle and a distinct white flank margin.
+export function whiteShark(){
+ const root=new T.Group(),body=group(root),tail=group(body,0,0,-.887);
+ const back='#566573',white='#e6e6dd',dark=mat('#101b20'),lip=mat('#574745');
+ const rings=[
+ [-1,0,0,0],[-.95,.032,.036,0],[-.87,.044,.045,0],[-.78,.049,.055,0],
+ [-.64,.065,.075,0],[-.46,.093,.107,0],[-.26,.132,.148,.006],[-.05,.154,.185,.012],
+ [.14,.171,.205,.014],[.31,.169,.206,.013],[.48,.158,.184,.009],[.61,.149,.167,.002],
+ [.73,.133,.142,0],[.825,.114,.118,.001],[.91,.093,.094,.004],
+ [.98,.076,.069,.01],[1.038,.052,.045,.015],[1.085,.023,.023,.02],[1.095,0,0,.023]];
+ const grey=new T.Color(back),pale=new T.Color(white);
+ loft(body,rings,(z,w,h,y,c,s)=>[w*c,y+h*s,z],(c,s,i,j)=>{
+   const edge=-.22+.125*Math.sin(i*1.84)+.04*Math.cos(i*3.7+j*.35);
+   return grey.clone().multiplyScalar(1.18-.52*s+.055*Math.cos(i*5+j)).lerp(pale,T.MathUtils.smoothstep(edge-s,-.04,.06));
+ }).name='torso';
+ const wings=[];
+ for(const sign of [-1,1]){
+   function surface(z,f){
+     const i=rings.findIndex(q=>q[0]>=z),a=rings[i-1],b=rings[i];
+     const [,w,h,y]=a.map((v,k)=>T.MathUtils.lerp(v,b[k],(z-a[0])/(b[0]-a[0])));
+     return [sign*w*Math.sqrt(1-f*f),h*f+y,z];
+   }
+   const eye=surface(.833,.11);
+   bead(body,mat('#30404c'),eye,[.012,.021,.023]);
+   bead(body,dark,[eye[0]+sign*.006,eye[1],eye[2]],[.012,.017,.018]);
+   bead(body,mat('#dee6ec'),[eye[0]+sign*.017,eye[1]+.005,.836],[.0016,.003,.003]);
+   line(body,dark,.0045,[surface(.97,-.13),surface(.982,-.16),surface(.997,-.24)]);
+   const mouth=[[.684,-.29],[.692,-.38],[.73,-.46],[.825,-.55],[.91,-.69],[.959,-.89],[.968,-1]];
+   line(body,lip,.007,mouth.map(([z,h])=>surface(z,h-.045*(1+h))));
+   line(body,dark,.005,mouth.map(([z,h])=>surface(z,h)));
+   for(let k=0;k<5;k++){
+     const z=.427+.033*k;
+     line(body,dark,.004,[[z,-.36],[z+.009,-.15],[z+.014,.12],[z+.006,.36],[z-.013,.5]].map(v=>surface(...v))).name='gill';
+   }
+   const wing=group(body,sign*.134,-.065,.314);wings.push(wing);
+   const shape=[[0,0,.135,.037,0],[.055,-.041,.119,.032,-.021],[.13,-.084,.095,.026,-.042],
+     [.2,-.129,.084,.019,-.062],[.307,-.219,.065,.013,-.09],[.386,-.3,.036,.009,-.1],
+     [.414,-.339,.022,.005,-.096],[.444,-.387,0,0,-.083]];
+   loft(wing,shape,(x,z,w,h,y,c,s)=>[sign*x,y+h*s,z+w*c],
+     (c,s,i)=>grey.clone().lerp(pale,(1-s)*.5).lerp(dark.color,T.MathUtils.smoothstep(i,4,6))).name='pectoral';
+   foil(body,false,[[sign*.068,-.32,.084,.025,-.07],[sign*.127,-.369,.061,.018,-.103],
+     [sign*.165,-.415,.034,.01,-.114],[sign*.18,-.476,0,0,-.108]],back,white);
+   // Opposite small median fins and paired lateral keels.
+   foil(body,true,[[sign*.053,-.625,.082,.016,0],[sign*.096,-.648,.042,.013,0],
+     [sign*.13,-.69,.017,.007,0],[sign*.143,-.716,0,0,0]],sign>0?back:white,back);
+   bead(body,mat(back),[sign*.042,0,-.801],[.022,.009,.129]).name='keel';
+   foil(tail,true,[[0,-.061,.101,.038,0],[sign*.052,-.096,.084,.032,0],
+     [sign*.113,-.168,.068,.026,0],[sign*.194,-.255,.057,.019,0],[sign*.25,-.324,.033,.011,0],
+     [sign*.269,-.357,.019,.007,0],[sign*(sign>0?.329:.286),sign>0?-.456:-.401,0,0,0]],back,back);
+ }
+ foil(body,true,[[.162,.054,.216,.052,0],[.216,.033,.166,.043,0],[.277,.015,.11,.031,0],
+   [.339,-.026,.077,.023,0],[.394,-.076,.041,.013,0],[.427,-.117,.015,.007,0],[.437,-.137,0,0,0]],back,back).name='dorsal';
+ tail.name='fluke';
+ return {group:root,update(t,action){
+   const p=t*(action==='attack_surge'?4.75:3.25);
+   body.rotation.y=.068*Math.sin(p);
+   body.rotation.z=.034*Math.cos(.57*p);
+   tail.rotation.y=.36*Math.sin(p-.92);
+   wings.forEach((w,i)=>w.rotation.z=(i?1:-1)*.07*Math.cos(p+.46));
+ }};
+}

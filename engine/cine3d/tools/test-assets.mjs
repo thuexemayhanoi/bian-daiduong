@@ -165,6 +165,17 @@ for(const id of ids){
    assert(tufts.every((t,i)=>t.rotation.z!==rest[i]));
    tick(0);
  }
+ if(id==='SV021'){
+   const rig=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
+   assert(Math.abs(new THREE.Box3().setFromObject(rig).getSize(new THREE.Vector3()).z-4.25)<1e-6);
+   for(const [name,n] of [['gill',10],['keel',2],['pectoral',2],['dorsal',1]])assert.equal(g.getObjectsByProperty('name',name).length,n);
+   const tail=g.getObjectByName('fluke');
+   for(let i=0;i<=48;i++){
+     tick(i/24,'cruise');
+     assert.equal(tail.rotation.x,0);
+     assert(Math.abs(tail.rotation.y-.36*Math.sin(i/24*3.25-.92))<1e-6);
+   }
+ }
  if(id==='SV036'||id==='SV069'){
    const whale=id==='SV069',fin=g.getObjectByName('fluke');
    const bounds=o=>new THREE.Box3().setFromObject(o);
