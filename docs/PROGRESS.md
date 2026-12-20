@@ -155,3 +155,10 @@
 - Áp dụng cách tách chú thích và QA hai tỷ lệ khung: tạo công cụ độc lập `engine/cine3d/tools/render_depth_chart.py`. Không đổi ID, Matrix, engine, lịch hoặc cấu hình phim.
 - Đã đối chiếu các tầng độ sâu với NOAA Ocean Exploration và NOAA Ocean Service. Khoảng hiển thị đến 11.000 m là giới hạn bản minh họa.
 - Chạy `python3 engine/cine3d/tools/test_depth_chart.py`: 2 test đạt; kiểm cả 2 tỷ lệ và 5 mốc. Xuất và mở xem `docs/usage/depth-wide.jpg`, `docs/usage/depth-tall.jpg`: chữ nằm trong biên, các đường dóng đọc rõ. Đây là ảnh still, không phải render phim hoặc benchmark. Chi phí API 0.
+
+### BD-L001 · QA sau kiểm kê, lô 1 (SV001, SV067, SV019, BC004, BC005)
+
+- Fetch main `92cbbf6`. Đã đọc chỉ dẫn, sổ kho, backlog và hai sheet Autopilot/QA. Đối chiếu 80 SV + 26 PT + 31 BC + 10 NG + 8 DH + 6 AT = 161. Giữ 8 DH đã đạt mẫu tĩnh. Không sửa Matrix, không lấy tài nguyên bên ngoài, API 0.
+- Mở mẫu đầu/giữa/cuối 26 cú máy của A/B/C trong release `bd-l001-render` (mốc giây theo từng file). A lóa trán, B mất đàn cá gần 99,63 s, C tối thân khi vòng hông ở 33,49 s, góc 5–7 cắt hàm/đuôi, 14 cắt mồi, 17 khó tách cá đực. Đây là chẩn đoán bố cục, không chấm chuyển động từ các mẫu này.
+- Tách BC004, BC005 đạt riêng ở vòng 2. [Trước, sau, điểm từng tiêu chí và lệnh](ASSETS.md#qa-bd-l001--lô-1-phần-bối-cảnh). Ảnh và đoạn thử FAST CPU đo lại 1,499 s và 3,552 s. Đã duyệt toàn bộ 24 khung liên tiếp mỗi đoạn, độ phân giải xem ghép 224×126 mỗi bên, kiểm chi tiết thêm ở độ phân giải gốc. Không đánh giá nhịp phim ở 30 fps. Nền không có vật thể sống nên giải phẫu N/A. Không tự áp dụng kết quả cho góc có cá.
+- `node engine/cine3d/tools/test-assets.mjs BC004 BC005 BC003 BC018` và `node engine/cine3d/ocean/test-ocean.mjs` đều qua, gồm kiểm hạt chìm, tua ngược xác định, tia dò tiếp xúc nền, 27 cấu hình và 6 rig. Đếm cả instance cho BC005 được 35.912 tam giác. 10 đạt trong phạm vi tài sản, 146 cần sửa/kiểm, 5 chờ nghe. Tiếp SV001, SV067, SV019, sau đó SV020. Không mở cổng sản xuất.

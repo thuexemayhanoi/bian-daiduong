@@ -3,26 +3,51 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.084,
+  "elapsed_sec": 3.552,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    18912,
-    18912,
-    18912
+    35912,
+    35912,
+    35912
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Máy quay tĩnh": 8,
-    "Ánh sáng": 8,
-    "Kiến trúc": 7,
-    "Thiên nhiên": 7,
-    "Chuyển động": null
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
   },
-  "continuous_motion": "PENDING",
-  "basic_qa": "PENDING",
-  "notes": "Ba góc đã xem. Có hạt bề mặt và ánh đèn thiết bị, không tia mặt trời. Chi tiết phân bố trầm tích và hạt lơ lửng còn đơn giản, chưa xem chuỗi động."
+  "visual_review": "Đạt",
+  "scores": {
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Kiến trúc": 8,
+    "Thiên nhiên": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng": 9,
+    "Bóng": 9
+  },
+  "notes": "Vệt đèn loang mềm, đọc được hạt cả ở rìa vùng chiếu. Bóng ngắn dưới sỏi, máy lướt không xuyên đáy. Xa đèn ít chi tiết, không dùng làm cảnh gặp cá ở 580 m.",
+  "not_applicable": "Giải phẫu N/A vì đây là nền trầm tích.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/BC005.jpg",
+  "rounds": [
+    "Trước 0,943 s, thiếu chi tiết đáy",
+    "V1 4,384 s, mảnh vụn chưa bám đáy",
+    "V2 3,586 s, nội suy tam giác nền. Đo lại sau sửa bộ đếm."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "216ea78ccae8de28074ba38ac277a7ad279135c4a7f11d335b2a29dae2b77c01",
+    "mean_luma_0_12_23": [
+      51.512,
+      50.841,
+      49.348
+    ],
+    "max_mean_luma_step": 0.1917,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
