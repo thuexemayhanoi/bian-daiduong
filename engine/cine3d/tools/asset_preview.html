@@ -40,7 +40,7 @@ try{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const envType=a.type==='set'||a.type==='effect';
-  const large=a.id==='SV024'||a.id==='SV051'||a.id==='SV036'||a.id==='SV069';
+  const large=a.id==='PT018'||a.id==='SV024'||a.id==='SV051'||a.id==='SV036'||a.id==='SV069';
   const macro=large||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
   const stage=a.id==='SV001'&&new URL(location.href).searchParams.has('stage');
   // SV051 is a legend. Use stage units for its lights only, without a ruler.
@@ -122,7 +122,7 @@ try{
     const b=new THREE.Box3().setFromObject(model),center=b.getCenter(new THREE.Vector3());const span=Math.max(.011,b.getSize(new THREE.Vector3()).length());
     let dist=span*(a.type==='human'?2.02:1.22);
     if(a.type==='ship'||macro){
-      const pitch=a.id==='SV024'?[.12,.19,.74,1.55,.43,-.27][stat.views-1]:a.id==='SV051'?[.23,.27,.48,.81,.36,.15][stat.views-1]:a.id==='SV067'?[.04,.17,.42,.65,.21,-.24][stat.views-1]:macro?[.06,.05,.12,.23,.11,.15][stat.views-1]:.20;
+      const pitch=a.id==='PT018'?[.21,.15,.29][stat.views-1]:a.id==='SV024'?[.12,.19,.74,1.55,.43,-.27][stat.views-1]:a.id==='SV051'?[.23,.27,.48,.81,.36,.15][stat.views-1]:a.id==='SV067'?[.04,.17,.42,.65,.21,-.24][stat.views-1]:macro?[.06,.05,.12,.23,.11,.15][stat.views-1]:.20;
       const out=new THREE.Vector3(Math.sin(ang),pitch,Math.cos(ang)).normalize();
       const right=new THREE.Vector3().crossVectors(new THREE.Vector3(0,1,0),out).normalize();
       const up=new THREE.Vector3().crossVectors(out,right).normalize();
@@ -143,7 +143,7 @@ try{
      const floor=canvas.height-(macro?13:20);
      if(macro){
        // Calibrated at the focal plane, independent of the animal's angle and distance.
-       const mm=large?(a.length_m>6?2000:500):a.length_m>=.08?10:a.length_m>=.025?5:2;
+       const mm=a.id==='PT018'?5000:large?(a.length_m>6?2000:500):a.length_m>=.08?10:a.length_m>=.025?5:2;
        const center=new THREE.Box3().setFromObject(model).getCenter(new THREE.Vector3());
        const len=mm*.001*(stage?10:1)*canvas.height/(2*Math.tan(camera.fov*Math.PI/360)*center.distanceTo(camera.position));
        ctx.strokeStyle='#f8deaf';ctx.lineWidth=2;ctx.beginPath();
@@ -232,7 +232,7 @@ try{
       }else{
         if(envType)throw Error('No clip path for '+id);
         const myth=a.id==='SV051',squid=a.id==='SV024';
-        const yaw=squid?.84+.52*ease:myth?-.65+1.30*ease:.58+1.21*ease;
+        const yaw=a.id==='PT018'?.55+.87*ease:squid?.84+.52*ease:myth?-.65+1.30*ease:.58+1.21*ease;
         const axis=new THREE.Vector3(Math.sin(yaw),squid?.50-.21*ease:myth?.21:.14,Math.cos(yaw)).normalize();
         camera.position.copy(pivot).addScaledVector(axis,span*(myth?1.49-.035*ease:large?1.49-.12*ease:1.75-.15*ease));
         camera.lookAt(pivot);

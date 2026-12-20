@@ -204,6 +204,123 @@ function shipFinish(g,d,edge){
  }
 }
 
+// Exterior of a representative two-masted brig. All dimensions are for staging.
+function periodBrig(g,d){
+ const c=baseM,updates=[];
+ const o={...d.shape,sections:[[-1.78,.51,.214],[-1.57,.74,.174],[-1.15,.9,.11],[-.6,.98,.069],
+   [0,1,.059],[.73,.96,.085],[1.22,.75,.13],[1.59,.35,.18],[1.77,.018,.241]],
+   finish:{deck:'#ad744a',keel:'#653729'},trim:null};
+ const edge=hull(g,o,mat('#49302a'));
+ const oak=mat('#91552c'),pine=mat('#bc874b'),rope=mat('#392924');
+ for(const s of [-1,1]){
+   for(const [off,color] of [[.012,pine],[.066,c.dark],[.092,c.gold],[.124,oak],[.151,c.dark]]){
+     curve(g,color,edge.map(([z,w,h])=>{
+       const depth=o.draft*(.42+.58*w/o.beam);
+       return [s*w*Math.sqrt(Math.max(.01,1-(off/depth)**2)),h-off,z];
+     }),off===.066?.021:.009);
+   }
+   for(let i=1;i<edge.length-1;i+=2){
+     const [z,w,h]=edge[i];
+     tube(g,oak,[s*w,h,z],[s*w,h+.077,z],.009);
+   }
+   curve(g,pine,edge.map(([z,w,h])=>[s*w,h+.077,z]),.012);
+ }
+ // Close the curved transom below the windows.
+ const transom=new T.Shape();
+ transom.moveTo(-.193,.214);
+ for(let j=0;j<=32;j++){
+   const a=j*Math.PI/32;
+   transom.lineTo(-.194*Math.cos(a),.214-.208*Math.sin(a));
+ }
+ transom.closePath();
+ const planks=mat('#6f4428');planks.side=T.DoubleSide;
+ mesh(g,new T.ShapeGeometry(transom),planks,0,0,-1.779);
+ box(g,oak,0,.157,-1.778,.372,.111,.017);
+ box(g,oak,0,.187,-1.28,.47,.132,.56);
+ box(g,pine,0,.263,-1.28,.49,.022,.59);
+ for(let j=-2;j<=2;j++){
+   box(g,c.gold,j*.075,.197,-1.796,.063,.077,.019);
+   box(g,c.glass,j*.075,.197,-1.81,.049,.061,.015);
+ }
+ for(const z of [-.13,1.19]){
+   box(g,oak,0,z<0?.095:.164,z,.32,.081,.27);
+   for(let i=-3;i<=3;i++)box(g,c.dark,i*.04,z<0?.14:.21,z,.022,.008,.22);
+ }
+ tube(g,oak,[0,.195,1.53],[0,.61,2.31],.036,.013);
+ tube(g,rope,[0,.55,2.21],[0,.06,1.64],.006);
+ // A set of continuously curved cloth panels with fixed top edges.
+ function canvas(top,z,width,height,phase){
+   const geo=new T.PlaneGeometry(1,1,36,16),p=geo.attributes.position,colors=[];
+   const textile=mat('#ffffff',.92,0);
+   textile.side=T.DoubleSide;textile.vertexColors=true;
+   for(let j=0;j<p.count;j++){
+     const col=j%37,row=Math.floor(j/37);
+     const tint=new T.Color('#d1bd8c').multiplyScalar((col%6===0||row===16?.69:1)*(.92+.05*Math.cos(col*2.1)));
+     colors.push(...tint.toArray());
+   }
+   geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+   mesh(g,geo,textile).name='square-sail';
+   const update=t=>{
+     for(let j=0;j<p.count;j++){
+       const u=(j%37)/18-1,v=Math.floor(j/37)/16;
+       const belly=(1-u*u)*Math.sin(v*2.68);
+       const flap=v*v*Math.sin(8*u-3.7*t+phase);
+       const depth=.044+.073*v+belly*(.162+.027*Math.sin(3.7*t+phase))+.018*flap;
+       p.setXYZ(j,width*u*(1+.053*v),top-v*height+.037*u*u*v+.011*flap,z+depth);
+     }
+     p.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingSphere();geo.computeBoundingBox();
+   };
+   update(0);updates.push(update);
+ }
+ for(const [i,[z]] of o.masts.entries()){
+   const h=i?1.78:1.97,w=i?.577:.659;
+   tube(g,oak,[0,.035,z],[0,h,z],.041,.013).name='mast';
+   tube(g,pine,[-.115,.63*h,z],[.115,.63*h,z],.023);
+   for(const s of [-1,1]){
+     for(let j=0;j<4;j++){
+       tube(g,rope,[s*.31,.109,z-.39+.11*j],[s*.035,.645*h,z],.0046);
+     }
+     for(let j=1;j<=13;j++){
+       const a=j/15,x=s*(.31-.275*a),y=.109+(.645*h-.109)*a;
+       tube(g,rope,[x,y,z-.39*(1-a)],[x,y,z-.06*(1-a)],.0035);
+     }
+     tube(g,rope,[0,h*.93,z],[s*.28,.14,z-.68],.005);
+   }
+   for(let j=0;j<3;j++){
+     const width=w*(1-j*.19),top=h*(.47+.223*j);
+     tube(g,oak,[-width-.04,top,z+.036],[width+.04,top,z+.036],.016);
+     canvas(top,z,width,h*.192,i+j*1.67);
+   }
+ }
+ tube(g,rope,[0,1.97,-.56],[0,1.78,.6],.005);
+ tube(g,rope,[0,1.78,.6],[0,.61,2.31],.006);
+ // Jib is a separate triangular silhouette ahead of the square canvas.
+ const jib=new T.PlaneGeometry(1,1,16,24),cloth=jib.attributes.position;
+ const linen=mat('#ffffff',.93,0);linen.side=T.DoubleSide;linen.vertexColors=true;
+ const dye=[];
+ for(let i=0;i<cloth.count;i++){
+   const col=i%17,row=Math.floor(i/17);
+   const shade=(col%4===0||row===24?.65:1)*(.86+.1*Math.cos(.66*col+.08*row));
+   dye.push(...new T.Color('#cdb083').multiplyScalar(shade).toArray());
+ }
+ jib.setAttribute('color',new T.Float32BufferAttribute(dye,3));
+ mesh(g,jib,linen).name='jib';
+ const corners=[0,1.545,.95],clew=[0,.428,1.02],tack=[0,.657,2.244];
+ for(const side of [-1,1])tube(g,rope,clew,[side*.269,.18,.76],.004);
+ tube(g,rope,corners,[0,1.78,.6],.006);
+ tube(g,rope,tack,[0,.61,2.31],.007);
+ const fillJib=t=>{
+   for(let i=0;i<cloth.count;i++){
+     const u=(i%17)/16,v=Math.floor(i/17)/24;
+     const pt=V(...corners).lerp(V(...tack).lerp(V(...clew),u),v);
+     pt.x+=v*Math.sin(Math.PI*u)*(.194+.032*Math.sin(3.7*t+v)+.013*Math.sin(18*u+t));
+     cloth.setXYZ(i,...pt.toArray());
+   }
+   cloth.needsUpdate=true;jib.computeVertexNormals();jib.computeBoundingSphere();jib.computeBoundingBox();
+ };
+ fillJib(0);updates.push(fillJib);
+ return t=>updates.forEach(f=>f(t));
+}
 function vessel(g,d){
  const o=d.shape,c=baseM;
  const edge=hull(g,o,mat(o.color??'#3d4a4d'));
@@ -214,17 +331,6 @@ function vessel(g,d){
   if(o.gallery)for(let i=0;i<o.gallery;i++)for(const x of [-.34,-.18,0,.18,.34])
     box(g,c.gold,x,.23+i*.115,z-.15-.03*i,.075,.069,.035);
   if(o.beak)tube(g,c.wood,[0,.20,1.53],[0,.56,2.25],.04,.018);
-  if(d.id==='PT018'){
-    for(const [zm,ht] of o.masts)for(const k of [-1,1]){
-      tube(g,c.dark,[0,ht*.87,zm],[k*.35,.095,zm-.38],.006);
-      tube(g,c.dark,[0,ht*.87,zm],[k*.35,.095,zm+.24],.006);
-      for(let i=1;i<6;i++){const q=i/7,x=k*.35*(1-q);
-        tube(g,c.dark,[x,q*ht*.87,zm-.38*(1-q)],[x,q*ht*.87,zm+.24*(1-q)],.004);
-      }
-    }
-    tube(g,c.dark,[0,1.55,.6],[0,.54,2.22],.008);
-    tube(g,c.wood,[0,.22,-1.66],[0,.60,-1.85],.021,.012);
-  }
   if(o.oars)for(let j=0;j<o.oars;j++)for(const s of [-1,1]){
    const z=-1.27+j*2.40/Math.max(o.oars-1,1);
    tube(g,c.wood,[s*.16,.07,z],[s*.78,-.19,z-.28],.014);
@@ -692,7 +798,8 @@ function systems(g,d){
 export function buildShipDraft(def){
  const group=new T.Group();
  const model=new T.Group();group.add(model);
- if(def.shape){
+ const canvas=def.id==='PT018'?periodBrig(model,def):null;
+ if(def.shape&&!canvas){
    if(def.profile==='franklin-expedition-bark'){
     const a=new T.Group(),b=new T.Group();model.add(a,b);a.position.x=-.60;b.position.x=.60;
     if(def.shape.finish){a.position.x=-.54;b.position.x=.54;b.rotation.y=.11;}
@@ -700,10 +807,11 @@ export function buildShipDraft(def){
     if(def.shape.finish){shape.masts=shape.masts.map(([z,h,w,n,style],j)=>[z-.07,h*.94,w*.95,j===0?1:n,style]);shape.castles=[[-1.24,.20,.50,.57],[.89,.27,.45,.52]];}
     vessel(b,{...def,shape});b.scale.set(.94,.91,def.shape.finish?.969:.93);b.position.z=def.shape.finish?.50:.13;
    }else vessel(model,def);
- }else systems(model,def);
+ }else if(!canvas)systems(model,def);
  group.userData={draft:true,assetId:def.id,displayOnly:true};
  return {group,update(t){
   // Presentational movement only. None of the modeled parts operate or simulate systems.
+  if(canvas)canvas(t);
   model.rotation.z=Math.sin(t*.88)*(def.shape?.025:.014);
   model.rotation.x=Math.sin(t*.64+.21)*.016;
  }};
