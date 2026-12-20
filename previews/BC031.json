@@ -3,53 +3,49 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.013,
+  "elapsed_sec": 5.363,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    25730,
-    25730,
-    25730
+    142704,
+    142704,
+    142704
   ],
-  "visual_review": "Chưa đạt",
-  "visual_round": 3,
-  "scores": {
-    "Hình thể địa hình": 7,
-    "Tỉ lệ đúng nguồn": 6,
-    "Chất liệu và màu": 6,
-    "Ánh sáng và bóng đổ": 6,
-    "Thiên nhiên": 7
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
   },
-  "notes": "Đường bờ xa liền và chất biển có gợn nhỏ hơn bản nháp. Khoảng không vẫn thiếu chi tiết khí quyển và phản chiếu để làm cảnh tự chủ; chưa gắn đạo cụ thuyền và tuyệt đối không nhận là hải trình lịch sử.",
-  "qa_requirements": {
-    "sets_architecture": {
-      "status": "WAIVED",
-      "reason": "Cảnh tự nhiên, không có kiến trúc."
-    },
-    "nature": {
-      "score": 7,
-      "target": 8,
-      "status": "BELOW",
-      "scope": "still only"
-    },
-    "light_shadows": {
-      "score": 6,
-      "target": 9,
-      "status": "BELOW",
-      "scope": "still only"
-    },
-    "motion": {
-      "status": "PENDING",
-      "reason": "Không chấm chuyển động từ ảnh tĩnh."
-    },
-    "cinematography": {
-      "status": "PENDING",
-      "reason": "Không có chuỗi dựng."
-    },
-    "continuity": {
-      "status": "PENDING",
-      "reason": "Không có chuỗi dựng."
-    }
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể địa hình": 8,
+    "Tỉ lệ cảnh": 8,
+    "Chất liệu/màu": 8,
+    "Thiên nhiên": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mây và ba lớp bờ tách nhau, có khoảng mở ở giữa. Nước tối dưới sống sóng còn sắc xanh, vệt nắng trên đỉnh không lấn bọt. Máy xuống thấp vẫn thấy chân trời. Phản chiếu bờ xấp xỉ theo hướng, chưa gồm phản xạ tàu hoặc bóng nhân vật.",
+  "not_applicable": "Kiến trúc, giải phẫu và tỉ lệ địa lý N/A vì đây là cảnh truyền thuyết hư cấu, không có công trình hay sinh vật.",
+  "before": "../docs/qa/before/BC031.jpg",
+  "rounds": [
+    "4.760 s. 8,71% pixel khung đầu có kênh từ 250.",
+    "5.363 s. Giảm sáng trời, bổ sung phản chiếu bờ và sóng nhỏ."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "fa6d3fe0b077c9050a8d66637c6d389ebd3fd29064d28b45d37f5766337c726b",
+    "mean_luma_0_12_23": [
+      120.725,
+      117.792,
+      118.712
+    ],
+    "max_mean_luma_step": 0.5788,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
   }
 }

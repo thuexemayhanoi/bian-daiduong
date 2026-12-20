@@ -1,8 +1,9 @@
 // Procedural, unreviewed visual studies. Scene scale is for inspection, not a site survey.
 import * as T from 'three';
+import { sailingCoast } from './asset-coast.js';
 import { rng } from './util.js';
 
-const waveTags = new Set(['pack-ice', 'rogue-sea', 'bermuda-storm', 'biolum-surf', 'sailing-era']);
+const waveTags = new Set(['pack-ice', 'rogue-sea', 'bermuda-storm', 'biolum-surf']);
 const archaeology = new Set(['thonis', 'pavlopetri', 'baiae', 'port-royal', 'dwarka', 'atlit', 'kekova', 'yonaguni', 'doggerland', 'atlantis']);
 
 export function buildSetDraft(def) {
@@ -10,6 +11,7 @@ export function buildSetDraft(def) {
   if(!d?.profile || !d?.colors?.length) throw new Error('Missing set profile: '+def.id);
   const p=d.profile, R=rng(d.seed), root=new T.Group(), updates=[], palette=d.colors;
   root.name=def.id+' '+p; root.userData={assetId:def.id,review:'draft',notSurvey:true};
+  if(p==='sailing-era')return sailingCoast(root);
   const C={};
   function mat(c,light=false,opacity=1) {
     const k=[c,light,opacity].join('/');
@@ -118,7 +120,7 @@ export function buildSetDraft(def) {
     updates.push(t=>{g.position.z=Math.sin(t*.5+x*.12)*.42;g.position.y=.13*Math.sin(t*.8+z*.31);});
   }
   function waves(waveAmp=1,col=tone(0),crest=tone(2),rogue=false) {
-    const detail=['rogue-sea','bermuda-storm','biolum-surf','sailing-era','sargasso'].includes(p);
+    const detail=['rogue-sea','bermuda-storm','biolum-surf','sargasso'].includes(p);
     const seg=detail?105:55,geo=new T.PlaneGeometry(88,88,seg,seg);geo.rotateX(-Math.PI/2);
     const a=geo.attributes.position;
     const c=new T.Color(),s=new T.Color(col),h=new T.Color(crest),vertices=new Float32Array(a.count*3);
@@ -440,7 +442,7 @@ export function buildSetDraft(def) {
     }
     dust(140,12,.34,.055);
   } else if(waveTags.has(p)) {
-    const amp={ 'pack-ice':.47,'rogue-sea':2.58,'bermuda-storm':1.77,'biolum-surf':.62,'sailing-era':.90 }[p];
+    const amp={ 'pack-ice':.47,'rogue-sea':2.58,'bermuda-storm':1.77,'biolum-surf':.62 }[p];
     waves(amp,tone(0),tone(2),p==='rogue-sea');
     if(p==='pack-ice'){
       // BC019: layered polygonal floes rather than isolated sphere-like ice.
@@ -473,18 +475,18 @@ export function buildSetDraft(def) {
       }
       for(let k=0;k<13;k++)foam(jitter(32),jitter(29),.14+R()*.16,.3+R()*2,tone(2),.43);
     }
-    if(p==='rogue-sea'||p==='bermuda-storm'||p==='biolum-surf'||p==='sailing-era'){
-      // BC020, 021, 026, 031: fine crest particles follow the same analytic height as the sea.
+    if(p==='rogue-sea'||p==='bermuda-storm'||p==='biolum-surf'){
+      // BC020, 021, 026: fine crest particles follow the same analytic height as the sea.
       // These are illustrative wave shapes, never an estimate of a historical wave or storm.
-      const mode=p==='rogue-sea'?0:p==='bermuda-storm'?1:p==='biolum-surf'?2:3;
-      const n=[2150,1700,3000,1250][mode], poss=new Float32Array(3*n), origins=[],rgb=new Float32Array(3*n);
+      const mode=p==='rogue-sea'?0:p==='bermuda-storm'?1:2;
+      const n=[2150,1700,3000][mode], poss=new Float32Array(3*n), origins=[],rgb=new Float32Array(3*n);
       const dark=new T.Color(mode===2?'#167a9b':'#86969f'),light=new T.Color(mode===2?'#86e0ee':'#d8e7e9'),ink=new T.Color();
       for(let i=0;i<n;i++){
         origins.push(jitter(mode===2?41:58),jitter(45),R(),R()*.8+.2);
         ink.copy(dark).lerp(light,R()*R()*.97).toArray(rgb,i*3);
       }
       const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(poss,3));g.setAttribute('color',new T.BufferAttribute(rgb,3));
-      const cloud=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:[.075,.11,.067,.10][mode],transparent:true,opacity:mode===2?.9:.66,depthWrite:false,blending:mode===2?T.AdditiveBlending:T.NormalBlending}));
+      const cloud=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:[.075,.11,.067][mode],transparent:true,opacity:mode===2?.9:.66,depthWrite:false,blending:mode===2?T.AdditiveBlending:T.NormalBlending}));
       cloud.frustumCulled=false;root.add(cloud);
       const Y=(x,z,t)=>-.2+amp*(.48*Math.sin(z*.49+t*.68+x*.08)+.20*Math.cos(x*.48-z*.28-t*.43)+.11*Math.sin(x*.88+z*.92+t*.37))+
                             (mode===0?amp*1.65*Math.exp(-((z+4-t*.42)**2)*.26)*Math.exp(-x*x*.0036):0);
@@ -509,18 +511,6 @@ export function buildSetDraft(def) {
           line('#7893aa',[[x,y,z],[x-.25,y-.63,z+.08]],.012,shaft,true,.20);
         }
         updates.push(t=>{shaft.position.x=.41*Math.sin(t*.45);shaft.position.y=.65*Math.sin(t*.67);});
-      }
-      if(mode===3){
-        // A low, distant coast silhouette; no modern structure or stand-in historic vessel.
-        const q=group(0,0,-22.5);
-        plane(tone(3),0,q,(x,z)=>{
-          const width=Math.max(0,1-Math.abs(x+7)/24);
-          return -1.2+width*(3.25+.35*Math.sin(x*.85)+.91*Math.cos(x*.23))*Math.exp(-((z+.035*x*x)**2)/17);
-        },61);
-        for(let i=0;i<6;i++){
-          const x=-20+i*4.8,h=.62+1.09*Math.exp(-((x+10)**2)/72)+R()*.47;
-          rock(tone(3),x,.07,-23-R()*4.4,2.3,h,3.9);
-        }
       }
     }
   } else {
