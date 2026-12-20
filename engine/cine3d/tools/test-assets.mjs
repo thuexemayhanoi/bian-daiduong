@@ -114,6 +114,25 @@ for(const id of ids){
      }
    }
  }
+ if(id==='BC031'){
+   assert.equal(g.getObjectsByProperty('name','headland').length,3);
+   const swell=g.getObjectByName('swell');
+   const p=swell.geometry.attributes.position;
+   tick(0);
+   const rest=p.array.slice();
+   for(let f=1;f<=24;f++){
+     tick(f/12);
+     assert.equal(swell.material.uniforms.time.value,f/12);
+     for(let i=0;i<p.count;i+=19){
+       assert(Math.abs(p.getY(i))<.56,'Swell outside viewing range');
+       assert.equal(p.getX(i),rest[3*i]);
+       assert.equal(p.getZ(i),rest[3*i+2]);
+     }
+   }
+   assert.notDeepEqual(p.array,rest);
+   tick(0);
+   assert.deepEqual(p.array,rest);
+ }
  if(id==='BC030'){
    assert.equal(g.getObjectsByProperty('name','bench').length,40);
    const floor=g.getObjectByName('shelf'),tufts=g.getObjectsByProperty('name','tuft');

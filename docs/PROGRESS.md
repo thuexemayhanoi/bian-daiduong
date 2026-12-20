@@ -213,3 +213,8 @@
 
 - Vòng 1 (4,747 s) sửa vỏ và buồm vuông. Vòng 2 (5,101 s) bịt đuôi và nối góc dưới buồm mũi, vải còn phẳng. Vòng 3 thêm màu đường may và uốn nếp. Kiểm mốc treo và biến dạng tại bảy tấm. Tỉ lệ xét tương quan kiểu brig ở hồ sơ, 30 m là quy ước, không khẳng định trùng một hiện vật. FAST CPU 4.924 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-pt018). Hai cột, sáu buồm vuông và buồm mũi tam giác. Đường may có sắc độ, bóng vải trên boong và nẹp đồng đọc được từ mũi sang mạn. Sóng vải nhẹ và thân lắc đều, không cắt mũi hay đỉnh cột. Dây nhỏ khó đọc từ xa. Chỉ duyệt ngoại hình minh họa.
 - Đã qua test-assets PT018 PT011 PT017 PT019 PT020 PT021 PT022 SV024 SV051 và test-ocean. SV024 vào main qua [#10](https://github.com/thuexemayhanoi/bian-daiduong/pull/10) ở 54bca96. Đã chạy test-assets toàn kho. 20 đạt, 136 cần sửa/kiểm, 5 chờ nghe. Tiếp BC031 NG003 SV021. Chi phí API 0.
+
+### BD-L036 · lô 3 · BC031
+
+- PT018 đã vào main qua [#11](https://github.com/thuexemayhanoi/bian-daiduong/pull/11) ở a72a431. Mặt biển truyền thuyết hai vòng FAST CPU 4,760 / 5,363 s. Đã giảm sáng trời, thêm ba lớp bờ và phản chiếu gần đúng. Đã xem 24/24 khung thử. Chưa ghép tàu và Kraken. [Trước/sau, điểm và lệnh](ASSETS.md#qa-bc031).
+- Test bước sóng theo thời gian và kiểm trạng thái sau tua lại, hồi quy BC020 BC021 BC026 BC030 PT018 SV051, test-assets 161 và test-ocean đều qua. 21 đạt, 135 cần sửa/kiểm, 5 chờ nghe. Tiếp NG003 SV021. Chi phí API 0.
