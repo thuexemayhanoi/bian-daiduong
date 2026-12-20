@@ -3,7 +3,7 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.543,
+  "elapsed_sec": 1.499,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
@@ -12,15 +12,41 @@
     1088,
     1088
   ],
-  "visual_review": "Chưa đạt",
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
+  },
+  "visual_review": "Đạt",
   "scores": {
     "Tỉ lệ": 8,
     "Màu/chất liệu": 8,
-    "Chuyển động": null,
-    "Ánh sáng": 8,
     "Kiến trúc": 8,
-    "Thiên nhiên": 7
+    "Thiên nhiên": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng": 9
   },
-  "continuous_motion": "PENDING",
-  "notes": "Ba hướng nhìn có nền sáng tán xạ khác nhau, không đáy biển và không tia nắng trực tiếp. Hạt mềm hai lớp nhưng cột nước vẫn quá phẳng khi nhìn ngang; chưa đạt ánh sáng 9 và thiên nhiên 8. Không suy từ ảnh ra chuyển động."
+  "notes": "Ba hướng phân tầng rõ, không tia trực tiếp. Hai lớp hạt tách khỏi nền khi hạ góc máy, không lóe ở sát ống kính. Chỉ kiểm cột nước mở.",
+  "not_applicable": "Giải phẫu và bóng vật rắn N/A vì chỉ có nước và hạt tán xạ.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/BC004.jpg",
+  "rounds": [
+    "Trước 0,433 s, nền ngang phẳng",
+    "V1 1,422 s, hạt gần ống kính lớn",
+    "V2 1,507 s, mờ dần gần máy. Đo lại sau sửa bộ đếm."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "32d3b32c871c0e9d242d82a26f7cc3d8fe66e3519458f46a165b9de663d9de00",
+    "mean_luma_0_12_23": [
+      67.73,
+      55.832,
+      44.282
+    ],
+    "max_mean_luma_step": 1.6363,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

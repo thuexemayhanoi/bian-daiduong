@@ -21,13 +21,35 @@ for(const [mode,snow] of [['off',0],['basic',2],['full',2]]){
   assert.deepEqual(scene.group.children.filter(o=>o.isMesh).map(o=>o.name),['twilight-diffuse-ambient']);
   assert.equal(scene.group.children.filter(o=>o.isPoints).length,snow);
   scene.update(3);const frame=snap(scene.group);assert(valid(frame));
+  const dust=scene.group.children.filter(o=>o.isPoints);
+  const vertices=()=>dust.map(o=>o.geometry.attributes.position.array.slice());
+  const saved=vertices();
+  scene.update(3.1);
+  dust.forEach((o,k)=>{
+    const pos=o.geometry.attributes.position;
+    assert(pos.array.every(Number.isFinite));
+    assert(pos.getY(0)<saved[k][1], 'Snow should sink');
+  });
   scene.update(9);if(snow)assert.notDeepEqual(snap(scene.group),frame);
-  scene.update(3);assert.deepEqual(snap(scene.group),frame);
+  scene.update(3);assert.deepEqual(snap(scene.group),frame);assert.deepEqual(vertices(),saved);
 }
 for(const mode of ['off','basic','full']){
   const a=OCEAN_SETS.abyss_plain(look,{seed:9105,waterFX:mode,abyssSediment:true});
   const bed=a.group.getObjectByName('abyss-sediment-bed'),light=a.group.getObjectByName('abyss-instrument-light');
   assert(bed.geometry.attributes.color.count>9000);assert(light?.isSpotLight);assert.equal(a.light.sunI,0);
+  assert(bed.receiveShadow&&light.castShadow);
+  const grains=a.group.children.find(o=>o.isInstancedMesh);
+  assert(grains.castShadow&&grains.receiveShadow&&grains.count>0);
+  a.group.updateMatrixWorld(true);
+  const m=new THREE.Matrix4(),ray=new THREE.Raycaster();
+  for(let i=0;i<grains.count;i+=37){
+    grains.getMatrixAt(i,m);
+    const origin=new THREE.Vector3().setFromMatrixPosition(m);
+    origin.y+=1;
+    ray.set(origin,new THREE.Vector3(0,-1,0));
+    const hit=ray.intersectObject(bed,false)[0];
+    assert(hit&&Math.abs(hit.distance-1)<1e-5,'Fragment detached from bed');
+  }
   assert.equal(a.group.children.filter(o=>o.isPoints).length,mode==='off'?0:1);
   a.update(4);const f=snap(a.group);assert(valid(f));a.update(9);a.update(4);assert.deepEqual(snap(a.group),f);
 }

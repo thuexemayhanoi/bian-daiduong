@@ -21,13 +21,21 @@ function twilightColumn(r, mode){
   const group=new THREE.Group();
   const horizon=new THREE.Mesh(new THREE.SphereGeometry(145,32,18),new THREE.ShaderMaterial({
     side:THREE.BackSide,depthWrite:false,fog:false,toneMapped:false,
-    uniforms:{down:{value:new THREE.Color('#030d19')},mid:{value:new THREE.Color('#10334c')},up:{value:new THREE.Color('#30627a')}},
+    uniforms:{down:{value:new THREE.Color('#030d19')},mid:{value:new THREE.Color('#10334c')},up:{value:new THREE.Color('#326f83')}},
     vertexShader:`varying vec3 vDirection;
       void main(){vDirection=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
     fragmentShader:`varying vec3 vDirection;uniform vec3 down,mid,up;
-      void main(){float y=normalize(vDirection).y;
-        vec3 c=mix(mid,up,smoothstep(-.12,.85,y));
-        c=mix(c,down,smoothstep(.0,.9,-y));
+      // Low frequency variation from suspended matter. No surface or sun disk.
+      float scatter(vec3 p){
+        return sin(p.y*2.+sin(p.z))*cos(p.x+p.z)+.42*sin(4.*p.y+cos(p.x*3.)+p.z);
+      }
+      void main(){
+        vec3 d=normalize(vDirection);
+        float y=d.y+.036*scatter(d*3.)+.011*scatter(d*8.);
+        vec3 c=mix(mid,up,smoothstep(-.24,.83,y));
+        c=mix(c,down,smoothstep(-.09,.78,-y));
+        c*=1.+.11*scatter(d*6.)+.045*scatter(d*19.);
+        c.g+=.0026*scatter(d*4.)*smoothstep(-.7,.6,y);
         gl_FragColor=vec4(c,1.);
         #include <colorspace_fragment>
       }`
@@ -46,8 +54,8 @@ function twilightColumn(r, mode){
     const sprite=new THREE.DataTexture(pixels,edge,edge,THREE.RGBAFormat);
     sprite.minFilter=sprite.magFilter=THREE.LinearFilter;sprite.needsUpdate=true;
     for(const [count,width,range,radius,opacity,speed] of [
-      [mode==='full'?600:240,60,52,.105,.41,.22],
-      [mode==='full'?180:72,26,21,.135,.40,.39],
+      [mode==='full'?3600:2100,49,42,.165,.61,.045],
+      [mode==='full'?560:330,24,20,.118,.51,.072],
     ]){
       const points=new Float32Array(count*3);
       for(let i=0;i<count;i++){
@@ -58,11 +66,29 @@ function twilightColumn(r, mode){
       const o=new THREE.Points(geo,new THREE.PointsMaterial({
         color:'#96b7c5',map:sprite,size:radius,transparent:true,opacity,depthWrite:false,
       }));
-      o.name='twilight-marine-snow';dust.push({o,speed});group.add(o);
+      // Fade particles before crossing the lens. A point at the near plane can fill the frame.
+      o.material.onBeforeCompile=shader=>{
+        shader.vertexShader='varying float fade;\n'+shader.vertexShader.replace('#include <project_vertex>',
+          '#include <project_vertex>\nfade=smoothstep(.55,2.4,-mvPosition.z);');
+        shader.fragmentShader='varying float fade;\n'+shader.fragmentShader.replace('#include <map_particle_fragment>',
+          '#include <map_particle_fragment>\ndiffuseColor.a*=fade;');
+      };
+      o.name='twilight-marine-snow';dust.push({o,speed,range,origin:points.slice()});group.add(o);
     }
   }
   return {group,props:{},anchors:{},bg:'#10334c',
-    update(t){for(const {o,speed} of dust)o.position.set(.55*Math.sin(speed*t),-.34*Math.sin(speed*t*.6),.45*Math.cos(speed*t*.8));},
+    update(t){
+      for(const {o,speed,range,origin} of dust){
+        const p=o.geometry.attributes.position;
+        o.position.x=.32*Math.sin(speed*t);
+        for(let i=0;i<p.count;i++){
+          const sink=t*speed*(.65+.7*(i%17)/16);
+          p.setY(i,THREE.MathUtils.euclideanModulo(origin[i*3+1]+range/2-sink,range)-range/2);
+          p.setZ(i,origin[i*3+2]+.13*Math.sin(i+t*speed*2));
+        }
+        p.needsUpdate=true;
+      }
+    },
     fog:{color:'#10334c',near:5,far:54},
     light:{sky:'#7098b0',ground:'#071522',fill:.38,sun:'#8db8d0',sunI:.12,sunDir:[0,7,2],rim:'#69abc1',rimI:.14,shadowExtent:12},
   };
@@ -93,13 +119,15 @@ export function oceanSet(name, look, options={}) {
   floor.computeVertexNormals();
   let substrate=mat(ground);
   if(sediment){
-    const n=128,bytes=new Uint8Array(n*n*4),grain=rng(9185);
+    const n=512,bytes=new Uint8Array(n*n*4),grain=rng(9185);
     for(let j=0;j<n;j++)for(let i=0;i<n;i++){
-      const c=Math.round(192+57*(grain()-.5)),k=4*(j*n+i);
+      const u=i*2*Math.PI/n,w=j*2*Math.PI/n;
+      const bedform=12*Math.sin(w*4+Math.cos(u*2))+7*Math.sin(u*5+2*Math.sin(w*3));
+      const c=Math.round(196+bedform+74*(grain()-.5)),k=4*(j*n+i);
       bytes.set([c,c,c,255],k);
     }
     const texture=new THREE.DataTexture(bytes,n,n);
-    texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.repeat.set(44,44);
+    texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.repeat.set(17,17);
     texture.generateMipmaps=true;texture.minFilter=THREE.LinearMipmapLinearFilter;texture.magFilter=THREE.LinearFilter;
     texture.colorSpace=THREE.SRGBColorSpace;texture.needsUpdate=true;
     substrate=new THREE.MeshStandardMaterial({vertexColors:true,map:texture,bumpMap:texture,bumpScale:.022,roughness:.94});
@@ -110,14 +138,45 @@ export function oceanSet(name, look, options={}) {
     // The directional engine light below is off. This local light stands for an instrument.
     const lamp=new THREE.SpotLight('#d7e7ec',420*Number(options.lamp??1),36,.63,.80,1.9);  // options.lamp scales the instrument light (darker abyss)
     lamp.name='abyss-instrument-light';
+    lamp.castShadow=true;
+    lamp.shadow.mapSize.set(1024,1024);
+    lamp.shadow.camera.near=1;
+    lamp.shadow.normalBias=.008;
+    lamp.shadow.bias=-.00012;
     lamp.position.set(-4,5,7);lamp.target.position.set(0,-.7,-4);G.add(lamp.target,lamp);
-    const pebble=new THREE.IcosahedronGeometry(1,0),m=mat('#5b5855',.93);
+    // Sample the actual two triangles of each bed cell, including the seeded height jitter.
+    function bedY(x,z){
+      const u=(x+60)*96/120,w=(z+60)*96/120;
+      const col=Math.floor(u),row=Math.floor(w),i=97*row+col;
+      const a=u-col,b=w-row;
+      return bed.position.y+(a+b<=1 ?
+        v.getY(i)*(1-a-b)+v.getY(i+1)*a+v.getY(i+97)*b :
+        v.getY(i+98)*(a+b-1)+v.getY(i+97)*(1-a)+v.getY(i+1)*(1-b));
+    }
+    const pebble=new THREE.IcosahedronGeometry(1,0),m=mat('#675e50',.93);
     for(let i=0;i<24;i++){
       const x=(r()-.5)*22,z=(r()-.5)*26, a=.075+.32*r()**2;
-      const y=-.60+.088*Math.sin(x*.31+z*.13)+.041*Math.sin(z*1.17-x*.23);
+      const y=bedY(x,z)-.02*a;
       const o=mesh(G,pebble,m,[x,y,z],[a,a*(.19+r()*.30),a*(.53+r()*.58)]);
       o.rotation.y=r()*Math.PI*2;
+      o.castShadow=true;
     }
+    // Small detrital fragments follow the local sediment height, independent of the legacy RNG stream.
+    const flecks=rng(options.seed??9105);
+    const grains=new THREE.InstancedMesh(pebble,mat('#706a5d',.94),850);
+    const chip=new THREE.Object3D();
+    for(let i=0;i<grains.count;i++){
+      const x=(flecks()-.5)*16,z=4-flecks()*18;
+      const y=bedY(x,z);
+      const size=.014+.052*flecks()**4;
+      chip.position.set(x,y,z);
+      chip.rotation.y=flecks()*Math.PI;
+      chip.scale.set(size,.37*size,size*(.45+flecks()));
+      chip.updateMatrix();
+      grains.setMatrixAt(i,chip.matrix);
+    }
+    grains.castShadow=grains.receiveShadow=true;
+    G.add(grains);
   }
   const stone=mat(name==='hydrothermal_vents'?'#41484b':'#46585e');
   if(name!=='open_ocean'&&!sediment)for(let i=0;i<34;i++){

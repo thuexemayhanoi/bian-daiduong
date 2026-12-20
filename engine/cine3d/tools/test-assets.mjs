@@ -12,7 +12,7 @@ const sizes={SV:80,PT:26,BC:31,NG:10,DH:8,AT:6};
 const expected=Object.entries(sizes).flatMap(([p,c])=>Array.from({length:c},(_,i)=>p+String(i+1).padStart(3,'0'))).sort();
 assert.deepEqual(cat.map(x=>x.id).sort(),expected);
 const snap=g=>{g.updateMatrixWorld(true);const o=[];g.traverse(n=>o.push(...n.matrixWorld.elements));return o;};
-const tris=g=>{let n=0;g.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3;});return n;};
+const tris=g=>{let n=0;g.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3*(o.isInstancedMesh?o.count:1);});return n;};
 const ids=process.argv.slice(2);
 const extras=ids.some(id=>id.startsWith('XP'))?read('supplements.json'):[];
 assert(extras.every(x=>/^XP\d{3}$/.test(x.id)&&x.scope==='OPTIONAL_NOT_PART_OF_161'));
