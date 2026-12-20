@@ -26,34 +26,26 @@ function fin(parent,m,points,smooth=false){
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
  if(def.builder==='marine-floc')return makeSnow(g,body);
- const big=def.builder==='megalodon',male=def.builder==='seadevil-male',lantern=def.builder==='lanternfish';
+ if(def.builder==='lanternfish')return lanternfish(g,body);
+ const big=def.builder==='megalodon',male=def.builder==='seadevil-male';
  const skin=M(big?'#9cabae':male?'#967d69':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
  const finMat=M(big?'#465560':male?'#45362e':'#6f7c82',{side:THREE.DoubleSide});
  const eyes=M('#0e151a',{roughness:.23}), iris=M(big?'#394751':male?'#4c4941':'#778489');
  const l=big?1.65:1.0, w=big?.30:male?.16:.16,h=big?.28:male?.24:.23;
  spindle(male?[[-l,0,0],[-.91,.027,.042],[-.73,.063,.069],[-.53,.115,.117],[-.30,.146,.172],[-.06,.166,.207],[.19,.173,.197],[.40,.153,.167],[.58,.126,.128],[.74,.094,.092],[.88,.061,.059],[.97,.03,.032],[l,0,0]]:[[-l,.002,.002],[-.68*l,w*.31,h*.30],[-.32*l,w*.84,h*.86],[0,w,h],[.36*l,w*.94,h*.82],[.60*l,w*.71,h*.53],[.87*l,w*.35,h*.35],[l,0,0]],skin,body);
- const tail=joint(body,-l*.84);const tf=fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,big?.75:male?.16:.38],[-.5*l,.08],[-.59*l,big?-.51:male?-.15:-.34],[-.22,-.083],[0,-.05]],lantern);tf.rotation.y=-Math.PI/2;
+ const tail=joint(body,-l*.84);const tf=fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,big?.75:male?.16:.38],[-.5*l,.08],[-.59*l,big?-.51:male?-.15:-.34],[-.22,-.083],[0,-.05]]);tf.rotation.y=-Math.PI/2;
  if(!male){
-   if(lantern){const adipose=fin(body,finMat,[[-.45,h*.66],[-.51,h*.84],[-.57,h*.72],[-.62,h*.49]],true);adipose.rotation.y=-Math.PI/2;}
-   const f=fin(body,finMat,[[.45*l,h*.51],[.09*l,h*(big?2.8:1.75)],[-.22*l,h*1.20],[-.53*l,h*.61]],lantern);
+   const f=fin(body,finMat,[[.45*l,h*.51],[.09*l,h*(big?2.8:1.75)],[-.22*l,h*1.20],[-.53*l,h*.61]]);
    f.rotation.y=Math.PI/2;
  }
  for(const sign of [-1,1]){
-   const eyep=[sign*w*(lantern?.73:.875),h*.26,.43*l],r=big?.052:male?.039:.075;
+   const eyep=[sign*w*.875,h*.26,.43*l],r=big?.052:male?.039:.075;
    egg(body,iris,eyep,[r*.66,r,r]);egg(body,eyes,[eyep[0]+sign*r*.35,eyep[1],eyep[2]+r*.10],[r*.60,r*.76,r*.72]);
    const finJoint=joint(body,.06*l);finJoint.position.x=sign*w*.72;finJoint.position.y=-h*.32;
    fin(finJoint,finMat,[[0,0],[sign*w*(big?2.9:.95),-h*.35],[sign*w*.45,-h*.83],[0,-h*.58]]).rotation.x=Math.PI*.44;
-   if(lantern){
-     const pelvic=fin(body,finMat,[[0,0],[sign*.07,-.012],[sign*.061,-.049],[sign*.017,-.071],[-sign*.006,-.035]],true);
-     pelvic.position.set(sign*.071,-.167,-.18);pelvic.rotation.x=.84;
-   }
    if(big){ const mouth=egg(body,eyes,[sign*w*.31,-h*.40,.88*l],[.22,.022,.13]);mouth.rotation.y=sign*.49; }
    if(big)for(let i=0;i<5;i++){
      const gill=egg(body,eyes,[sign*(w-.001),-h*.08,.11*l+i*.044],[.005,.104,.011]);gill.rotation.x=.18;
-   }
-   if(!big&&!male){
-     const phot=M('#a5dfd6',{emissive:'#63a9aa',emissiveIntensity:.45});
-     for(let j=0;j<9;j++){const y=-h*(.38+.11*Math.sin(j));egg(body,phot,[sign*w*(.94-.044*j),y,.40-l*j*.126],[.014,.016,.018]);}
    }
    if(male){
      const line=new THREE.CatmullRomCurve3([[sign*.14,-.061,.48],[sign*.109,-.064,.655],[sign*.074,-.053,.80],[sign*.039,-.036,.93],[0,-.024,.986]].map(v=>new THREE.Vector3(...v)));
@@ -141,4 +133,88 @@ function makeSnow(g,body){
     body.rotation.set(.09*Math.sin(t*.61),.31*t,.1*Math.sin(t*.43));
     body.position.set(.055*Math.sin(t*.51),-.095*Math.tanh(t*.45),.032*Math.sin(t*.37));
   }};
+}
+
+// Membrane and rays share the same sampled rim and root. All coordinates are [x,y,z].
+function filament(parent,points,radius,mat){
+ const path=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));
+ return mesh(parent,new THREE.TubeGeometry(path,points.length*3,radius,5,false),mat);
+}
+function fan(parent,root,rim,count,membrane,wire){
+ const edge=new THREE.CatmullRomCurve3(rim.map(p=>new THREE.Vector3(...p)));
+ const v=[...root],idx=[];
+ for(let j=0;j<=2*count;j++){
+   const p=edge.getPoint(j/(2*count));
+   v.push(...p.toArray());
+   if(j)idx.push(0,j,j+1);
+   if(j%2===0){
+     const stem=p.clone().lerp(new THREE.Vector3(...root),.5);
+     filament(parent,[root,stem.toArray(),p.toArray()],.0027,wire);
+   }
+ }
+ const geo=new THREE.BufferGeometry();
+ geo.setAttribute('position',new THREE.Float32BufferAttribute(v,3));
+ geo.setIndex(idx);geo.computeVertexNormals();
+ mesh(parent,geo,membrane);
+}
+function lanternfish(g,body){
+ const rings=[[-.91,0,0],[-.84,.035,.054],[-.72,.045,.063],[-.56,.071,.088],
+   [-.33,.116,.146],[-.04,.154,.195],[.19,.165,.218],[.36,.162,.219],[.58,.148,.194],
+   [.71,.134,.168],[.82,.11,.129],[.92,.074,.081],[.98,.041,.045],[1,0,0]];
+ const skin=M('#b4c8cb',{vertexColors:true,roughness:.34,metalness:.31});
+ const bodyMesh=spindle(rings,skin,body);
+ const tint=bodyMesh.geometry.attributes.color;
+ for(let i=0;i<tint.count;i++){
+   const a=Math.sin(2*Math.PI*(i%28)/28);
+   const c=new THREE.Color('#e1d2b8').lerp(new THREE.Color('#324354'),(a+1)/2);
+   if(a>.1)c.lerp(new THREE.Color('#253541'),a*.47);
+   tint.setXYZ(i,c.r,c.g,c.b);
+ }
+ // Interpolate the spindle surface at a fractional height, including the taper at both ends.
+ const flank=(sign,z,h)=>{
+   const i=rings.findIndex(v=>v[0]>=z);
+   const a=rings[i-1],b=rings[i],f=(z-a[0])/(b[0]-a[0]);
+   const lerp=k=>a[k]+f*(b[k]-a[k]);
+   return [sign*lerp(1)*Math.sqrt(1-h*h),lerp(2)*h,z];
+ };
+ const membrane=M('#879dab',{transparent:true,opacity:.62,side:THREE.DoubleSide,depthWrite:false});
+ const rays=M('#5b7481'),seam=M('#253340'),silver=M('#bac6c4',{metalness:.25});
+ const eye=M('#0b131f',{roughness:.16}),iris=M('#9d8b6a',{roughness:.3});
+ const phot=M('#b7eee3',{emissive:'#5fcdce',emissiveIntensity:.64});
+ const gleam=M('#deeff5',{emissive:'#bfe9ff',emissiveIntensity:.5});
+ const tail=joint(body,-.81);
+ fan(tail,[0,0,0],[[0,.047,.03],[0,.21,-.35],[0,.276,-.53],[0,.09,-.405],[0,0,-.35],
+   [0,-.09,-.405],[0,-.254,-.53],[0,-.21,-.35],[0,-.046,.03]],18,membrane,rays);
+ fan(body,[0,.17,.1],[[0,.2,.3],[0,.354,.09],[0,.305,-.052],[0,.115,-.31]],12,membrane,rays);
+ fan(body,[0,-.1,-.36],[[0,-.16,-.17],[0,-.226,-.36],[0,-.116,-.6],[0,-.066,-.59]],9,membrane,rays);
+ egg(body,rays,[0,.092,-.57],[.014,.044,.067]).rotation.x=.52;
+ const fins=[];
+ for(const s of [-1,1]){
+   const eyeAt=flank(s,.706,.26);eyeAt[0]-=s*.016;
+   egg(body,iris,eyeAt,[.042,.098,.098]);
+   egg(body,eye,[eyeAt[0]+s*.014,eyeAt[1],.71],[.045,.083,.082]);
+   egg(body,gleam,[eyeAt[0]+s*.05,eyeAt[1]+.036,.733],[.005,.009,.01]);
+   const line=(pairs,r,m)=>filament(body,pairs.map(([z,h])=>flank(s,z,h)),r,m);
+   line([[.999,-.03],[.96,-.23],[.86,-.34],[.73,-.36],[.616,-.26]],.008,seam);
+   line([[.515,.69],[.436,.48],[.398,.09],[.41,-.38],[.482,-.75]],.008,seam);
+   line([[.518,.68],[.45,.47],[.413,.09],[.425,-.38],[.495,-.75]],.006,silver);
+   line([[.405,.24],[.18,.24],[-.04,.23],[-.33,.14],[-.56,.05],[-.76,0]],.0037,silver);
+   const fin=joint(body,.324);fin.position.set(...flank(s,.324,-.145));fins.push(fin);
+   fan(fin,[0,0,0],[[s*.12,.018,-.31],[s*.11,-.046,-.267],[s*.065,-.085,-.174],[s*.027,-.065,-.08]],7,membrane,rays);
+   fan(body,[s*.043,-.164,.025],[[s*.088,-.259,-.14],[s*.092,-.258,-.052],[s*.068,-.209,.026]],4,membrane,rays);
+   for(const [z,h] of [[.583,-.51],[.353,-.58],[.23,-.63],[.113,-.66],[-.017,-.67],[-.19,-.61],[-.295,-.52],[-.4,-.42],[-.50,-.36],[-.656,-.24]]){
+     const p=flank(s,z,h);
+     egg(body,seam,p,[.012,.023,.024]);
+     const lamp=egg(body,phot,[p[0]+s*.008,p[1]-.004,z],[.012,.014,.016]);
+     lamp.name='photophore';
+   }
+ }
+ return {group:g,update(t,action){
+   const surge=action==='attack_surge',p=t*(surge?10:6);
+   tail.rotation.y=(surge?.41:.26)*Math.sin(p-.7);
+   body.rotation.y=.065*Math.sin(p);
+   body.rotation.z=.036*Math.sin(t*2.4);
+   body.rotation.x=(surge?-.11:0)+.028*Math.sin(3*t);
+   fins.forEach((f,i)=>f.rotation.y=(i?1:-1)*.145*Math.sin(p+.35));
+ }};
 }

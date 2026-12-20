@@ -172,3 +172,8 @@
 
 - [#3](https://github.com/thuexemayhanoi/bian-daiduong/pull/3) đã gộp SV001 ở 9f3fd7d. Bổ sung đúng ảnh gốc chạy lại SV001 còn thiếu trong Git ở PR đó, sửa đường dẫn tương đối từ JSON.
 - SV067 vòng 1 đạt. [Mẫu trước/sau, điểm, lệnh](ASSETS.md#qa-bd-l001--lô-1-phần-sv067). FAST CPU 3,857 s, 24 khung liên tiếp, đo thêm 48 khung. Hai râu chồng theo góc cuối, chưa có tốc độ đo tại chỗ. Đã qua test-assets SV067 SV019 SV020 SV036 SV001 và test-ocean. 12 đạt, 144 cần sửa/kiểm, 5 chờ nghe. Tiếp SV019, sau đó lô 2 SV020 SV036 SV069 BC030 SV051.
+
+### BD-L001 · kết thúc lô 1 · SV019
+
+- Vòng 1 (4,018 s) bổ sung nắp mang, tia vây và 10 cặp đốm theo thiết diện. Vòng 2 đặt mắt sâu hơn để giảm phần mống mắt lộ chính diện. FAST CPU 4.006 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv019). Cá đèn lồng 8 cm, mắt lớn, vây mỡ và hàng sáng đi cùng thân. Có viền sáng bụng, bóng mềm dưới mang, vây tách nền. Không thấy cắt hay đốm bay ra khi quẫy. Tia mảnh dễ mất khi thu nhỏ. Mẫu cấp họ, không định danh bằng hàng sáng.
+- Đã qua test-assets SV019 SV020 SV036 SV067 SV001 và test-ocean. SV067 đã vào main qua [#4](https://github.com/thuexemayhanoi/bian-daiduong/pull/4), 6d35058. Hết lô 1, 13 đạt, 143 cần sửa/kiểm và 5 chờ nghe. Lô 2 bắt đầu với SV020.

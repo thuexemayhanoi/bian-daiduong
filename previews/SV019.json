@@ -3,28 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.913,
+  "elapsed_sec": 4.006,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9360,
-    9360,
-    9360,
-    9360,
-    9360,
-    9360
+    24774,
+    24774,
+    24774,
+    24774,
+    24774,
+    24774
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Máy quay tĩnh": 8,
-    "Ánh sáng": 8,
-    "Chuyển động": null
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4659613167317565,
+      0.5567312371753159
+    ],
+    "area": [
+      2218,
+      5334
+    ],
+    "meanEncodedLuma": [
+      75.99751889763712,
+      90.82860984699974
+    ],
+    "maxFrameLumaStep": 1.405804319718328,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "continuous_motion": "PENDING",
-  "basic_qa": "PENDING",
-  "notes": "Sáu góc đã xem; vây mỡ và vây bụng hiện diện, mắt gọn, thước không đè lên thân. Thiếu chi tiết tia vây và hoa văn đốm theo loài; chưa chấm chuyển động."
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.577181520080342
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Cá đèn lồng 8 cm, mắt lớn, vây mỡ và hàng sáng đi cùng thân. Có viền sáng bụng, bóng mềm dưới mang, vây tách nền. Không thấy cắt hay đốm bay ra khi quẫy. Tia mảnh dễ mất khi thu nhỏ. Mẫu cấp họ, không định danh bằng hàng sáng.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV019.jpg",
+  "rounds": [
+    "4,018 s mắt lồi ở chính diện",
+    "4,006 s thu mắt, giữ tia và đốm bám thân"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "8c8c949ce5693a5f1341c6ba28a79a9b2b392b522f1b7d964ea4c39f7c6b8134",
+    "mean_luma_0_12_23": [
+      67.348,
+      68.009,
+      68.287
+    ],
+    "max_mean_luma_step": 0.1362,
+    "pixels_luma_lt_3": 1848,
+    "pixels_any_channel_ge_250": 0
+  }
 }
