@@ -3,26 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.214,
+  "elapsed_sec": 6.835,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    34420,
-    34420,
-    34420,
-    34420,
-    34420,
-    34420
+    58600,
+    58600,
+    58600,
+    58600,
+    58600,
+    58600
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.512090837104226,
+      0.5888387003391378
+    ],
+    "area": [
+      4260,
+      5050
+    ],
+    "meanEncodedLuma": [
+      108.54604300184167,
+      110.20520167274235
+    ],
+    "maxFrameLumaStep": 0.717051257690656,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Tăng gờ lưng dạng đảo, vẫn còn giống một khối trơn lắp xúc tu, chưa có nước dạt/bọt và không chốt tỉ lệ từ truyền thuyết.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7886063006853556
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Lưng gồ dạng đảo, tám tay tỏa quanh thân và bọt lượn ở chân tay. Mắt hổ phách tách nền suốt đường máy. Sáng rõ gờ lưng và giác bám, vùng bóng dưới mắt và tay vẫn còn sắc độ. Đầu tay sau mảnh. Bọt chỉ minh họa, chưa thử ghép với mặt nước BC031.",
+  "not_applicable": "Kích thước sinh học và giải phẫu loài N/A vì là truyền thuyết. Kiến trúc và nền đáy N/A vì chỉ thử riêng thủy quái.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV051.jpg",
+  "rounds": [
+    "6.726 s. Tay gần che mắt khi máy quay sang hông.",
+    "Bổ sung bọt, nâng mắt và đổi đường máy. Lỗi biên 1.1284, dừng trước báo thời gian.",
+    "6.835 s. Lùi máy và hạ góc. Biên 0.789."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "ab9f6fcc9feeb60992e5f5ee8e8ac53a8dd57748f6a8804920cdfe8f639b6a08",
+    "mean_luma_0_12_23": [
+      62.599,
+      62.879,
+      62.752
+    ],
+    "max_mean_luma_step": 0.0494,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

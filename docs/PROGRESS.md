@@ -198,3 +198,8 @@
 
 - SV036 và SV069 vào main qua [#7](https://github.com/thuexemayhanoi/bian-daiduong/pull/7) ở 193abdd. BC030 sửa ba vòng, tách vỏ sò, làm mềm cạnh vỉa và tăng sáng lá. FAST CPU 5,734 / 6,576 / 6,747 s. [Trước/sau, điểm, lệnh](ASSETS.md#qa-bc030). Còn cạnh đa giác khi nhìn gần. Đã xem 24/24 khung thử, máy không chạm vỉa.
 - Test 40 vỉa, 31 gốc lá bám đáy và chuyển động, hồi quy BC029 BC031 SV036 SV069, test-ocean và test-assets đủ 161 mã đều qua. 17 đạt, 139 còn sửa/kiểm và 5 chờ nghe. Tiếp SV051. Chi phí API 0.
+
+### BD-L036 · lô 2 · SV051
+
+- Vòng 1 (6,726 s) tay che mắt khi xoay. Vòng 2 thêm bọt và nâng mắt nhưng máy quá sát, kiểm khung báo 1,1284 và dừng trước khi xuất thời gian. Vòng 3 hạ góc và lùi máy. Kiểm mẫu tiết diện tay tách nhau trên 48 khung, trừ gốc chung. Tỉ lệ chỉ xét tương quan tạo hình. FAST CPU 6.835 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv051). Lưng gồ dạng đảo, tám tay tỏa quanh thân và bọt lượn ở chân tay. Mắt hổ phách tách nền suốt đường máy. Sáng rõ gờ lưng và giác bám, vùng bóng dưới mắt và tay vẫn còn sắc độ. Đầu tay sau mảnh. Bọt chỉ minh họa, chưa thử ghép với mặt nước BC031.
+- Đã qua test-assets SV051 SV052 SV053 SV054 SV055 SV056 SV057 SV058 SV059 SV060 SV036 SV069 và test-ocean. BC030 đã vào main qua [#8](https://github.com/thuexemayhanoi/bian-daiduong/pull/8) ở 6746301. Đã chạy lại test-assets toàn kho. 18 đạt, 138 còn sửa/kiểm và 5 chờ nghe. Lô 3 tiếp SV024 PT018 NG003 BC031 SV021. Chi phí API 0.

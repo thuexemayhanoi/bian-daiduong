@@ -215,24 +215,104 @@ function figure(r,m,d,anim){
  }
  anim.push((t)=>{head.rotation.x=.08*Math.sin(t);});
 }
+// An island-like back and heaving branches from the legend. Stage units only.
+function kraken(r,anim,m){
+ const dome=new THREE.SphereGeometry(1,112,56),pos=dome.attributes.position,colors=[];
+ const peak=(x,z,a,b,w)=>Math.exp(-((x-a)**2+(z-b)**2)/w);
+ for(let i=0;i<pos.count;i++){
+   const x=pos.getX(i),z=pos.getZ(i),y=pos.getY(i);
+   const crag=.58*peak(x,z,-.23,-.1,.048)+.37*peak(x,z,.33,-.31,.078)
+     +.33*peak(x,z,-.56,.26,.052)+.27*peak(x,z,.46,.31,.042);
+   const ridge=.055*Math.sin(16*x+7*z)*Math.cos(11*z-4*x)+.03*Math.sin(29*z+7*x)
+     +.014*Math.cos(61*x-27*z)+.009*Math.cos(125*z+31*x);
+   const hill=Math.max(0,y)**1.45*(crag+ridge);
+   pos.setXYZ(i,1.36*x*(1+.048*Math.sin(5*z)),.14+.64*y+hill,1.25*z-.05);
+   const c=new THREE.Color('#264848').lerp(new THREE.Color('#607665'),.5+.44*y)
+     .lerp(new THREE.Color('#7e7159'),Math.min(1,Math.max(0,(y-.46)*1.65)))
+     .lerp(new THREE.Color('#b6aa83'),Math.max(0,hill-.16));
+   colors.push(...c.multiplyScalar(.88+ridge*2.65+.10*Math.sin(27*y+6*x)).toArray());
+ }
+ dome.computeVertexNormals();
+ dome.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+ mesh(r,dome,surface('#ffffff',{vertexColors:true,roughness:.73}));
+ const pupil=surface('#091b1f',{roughness:.19});
+ const iris=surface('#e68c35',{emissive:'#7a3108',roughness:.26});
+ for(const side of [-1,1]){
+   const orbit=group(r,[side*.46,.327,1.059]);
+   orbit.rotation.y=side*.4;
+   ell(orbit,m.skin,[0,0,0],[.31,.205,.155]);
+   ell(orbit,iris,[0,-.011,.107],[.17,.099,.078]);
+   ell(orbit,pupil,[0,-.008,.171],[.119,.026,.022]);
+   ell(orbit,m.skin,[0,.107,.093],[.24,.07,.077]).rotation.z=side*.24;
+ }
+ const sucker=new THREE.TorusGeometry(1,.27,6,10),rim=surface('#b78c65');
+ for(let i=0;i<8;i++){
+   const arm=group(r);
+   arm.name='kraken-arm';
+   arm.rotation.y=(i+.5)*Math.PI/4;
+   const lift=[.32,1.67,.76,1.28,.57,1.85,1.17,.39][i],k=i%2?1:-1;
+   const curl=new THREE.CatmullRomCurve3([
+     [0,.03,.82],[.07,-.08,1.4],[.09*k,-.20,1.9],
+     [.37*k,.03,2.32],[.44*k,.48*lift,2.46],[.26*k,.92*lift,2.39],
+     [-.03*k,lift,2.22],[-.16*k,.85*lift,2.15],[-.13*k,.75*lift,2.19]
+   ].map(V));
+   const n=64,segments=16,geo=new THREE.TubeGeometry(curl,n,1,segments,false);
+   const p=geo.attributes.position,tones=[];
+   for(let j=0;j<=n;j++){
+     const u=j/n,center=curl.getPointAt(u),radius=.305*(1-u)**1.25+.014;
+     for(let b=0;b<=segments;b++){
+       const ix=j*(segments+1)+b;
+       const normal=new THREE.Vector3().fromBufferAttribute(geo.attributes.normal,ix);
+       const point=center.clone().addScaledVector(normal,radius*(1+.046*Math.cos(b*Math.PI*.5)));
+       p.setXYZ(ix,...point.toArray());
+       const c=new THREE.Color('#356362').lerp(new THREE.Color('#b37c59'),Math.max(0,normal.z)*.86);
+       tones.push(...c.multiplyScalar(.91+.095*Math.sin(j*.63+b)).toArray());
+     }
+     if(j>=12&&j<56&&j%3===0){
+       const tangent=curl.getTangentAt(u);
+       const dir=new THREE.Vector3(0,-1,0).lerp(new THREE.Vector3(0,0,1),Math.min(1,u*1.85));
+       dir.addScaledVector(tangent,-dir.dot(tangent)).normalize();
+       const s=radius*.32;
+       const cup=mesh(arm,sucker,rim,center.clone().addScaledVector(dir,radius*.98).toArray(),[s,s,s]);
+       cup.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),dir);
+     }
+   }
+   geo.setAttribute('color',new THREE.Float32BufferAttribute(tones,3));
+   geo.computeVertexNormals();
+   mesh(arm,geo,surface('#ffffff',{vertexColors:true,roughness:.38}));
+   anim.push((t,surge)=>{
+     arm.scale.y=1+.083*Math.sin(2.65*t+i);
+     arm.rotation.x=(surge?.095:.057)*Math.sin(2.2*t+i*2.4);
+     arm.rotation.y=(i+.5)*Math.PI/4+.065*Math.sin(1.8*t-i);
+   });
+ }
+ // Broken wave crests connect the spray to the waterline.
+ for(let i=0;i<16;i++){
+   const pts=[];
+   for(let j=0;j<=18;j++){
+     const a=(i+j/20)*Math.PI/8,d=1.37+.19*Math.sin(8*a+2.18)+.041*Math.sin(29*a);
+     pts.push(V([d*Math.sin(a),.028*Math.sin(32*a),d*Math.cos(a)]));
+   }
+   const wave=mesh(r,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),28,.044,6,false),surface('#7ba8a6'));
+   wave.scale.y=.63;
+   anim.push(t=>{wave.position.y=.049+.045*Math.sin(4*t+i*Math.PI);});
+ }
+ const foam=surface('#bbd8ce',{roughness:.65}),bead=new THREE.IcosahedronGeometry(1,0);
+ for(let i=0;i<330;i++){
+   const a=i*2.39996323,d=1.35+.24*Math.sin(i*5.7)**2+.22*Math.sin(8*a+2.18);
+   const s=.009+.034*Math.sin(i*3.7)**4;
+   const drop=mesh(r,bead,foam,[Math.sin(a)*d,0,Math.cos(a)*d],[s,s*.75,s*1.7]);
+   drop.rotation.y=a+1.3;
+   anim.push(t=>{drop.position.y=.04+.035*Math.sin(4*t+8*a)+.16*Math.max(0,Math.cos(4*t-i))**8;});
+ }
+}
 function myth(d,r,anim,m){
  if(['leviathan','jormungandr','bakunawa'].includes(d.form)){serpent(r,m,d,anim);return;}
  if(d.form==='scylla'){sixNecks(r,m,anim);return;}
  if(d.form==='charybdis'){vortex(r,m,anim);return;}
  if(['ningen','umibozu'].includes(d.form)){figure(r,m,d,anim);return;}
- const clean=d.form==='akkorokamui',kr=d.form==='kraken';
- if(kr){
-  const stone=mesh(r,new THREE.IcosahedronGeometry(1,2),m.fin,[0,.31,-.21],[1.51,.42,1.13]);stone.rotation.y=.25;
-  const ridges=[[-.93,.43,.13,.39,.20,.45],[-.54,.55,-.52,.38,.21,.29],[.18,.65,-.49,.54,.20,.38],[.76,.49,-.32,.43,.14,.46]];
-  for(const [x,y,z,sx,sy,sz] of ridges){
-    const ridge=mesh(r,new THREE.IcosahedronGeometry(1,1),m.fin,[x,y,z],[sx,sy,sz]);ridge.rotation.set(x*.27,.53*x,-.32*z);
-  }
-  for(let i=0;i<12;i++){
-   const a=i*2.39996323,d0=.20+.069*i,rad=.135+.02*(i%3);
-   const slab=mesh(r,new THREE.IcosahedronGeometry(1,0),m.fin,[d0*Math.cos(a),.48+.10*Math.sin(i),d0*Math.sin(a)-.30],[rad*1.38,rad,rad*.75]);
-   slab.rotation.set(a*.37,a,.2*i);
-  }
- }
+ const clean=d.form==='akkorokamui';
+ if(d.form==='kraken')return kraken(r,anim,m);
  if(d.form==='lusca'){
   fusiform(r,d.color,d.belly,[[-1.63,0,0],[-1.24,.22,.21],[-.7,.37,.42],[0,.56,.61],[.65,.47,.48],[.96,.38,.28],[1.22,0,0]]);
   const tail=group(r,[0,0,-1.4]);fluke(tail,m.fin,.65,.51,true);
@@ -240,7 +320,7 @@ function myth(d,r,anim,m){
   ell(r,m.ink,[0,-.22,.89],[.36,.15,.40]);eyes(r,m.eye,.42,.21,.75,.056);
   anim.push((t,q)=>{tail.rotation.y=.24*Math.sin(t*2.5)*(q?1.2:1);});
  } else {
-  ell(r,m.skin,[0,kr?.01:.43,-.33],[kr?1.22:.68,kr?.39:.76,kr?1.03:.78]);ell(r,m.skin,[0,-.10,.38],[.64,.44,.55]);eyes(r,m.eye,.50,.10,.66,clean?.108:.085);
+  ell(r,m.skin,[0,.43,-.33],[.68,.76,.78]);ell(r,m.skin,[0,-.10,.38],[.64,.44,.55]);eyes(r,m.eye,.50,.10,.66,clean?.108:.085);
  }
  curlingArms(r,m,d,anim,8);
 }
