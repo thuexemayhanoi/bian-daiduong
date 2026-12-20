@@ -10,7 +10,7 @@ const finish=(c,r=.8,m=0)=>new T.MeshStandardMaterial({color:c,roughness:r,metal
 const specs={
  NG001:{style:'diver',top:0x193b48,lower:0x223342,trim:0xe6b740,skin:0x344b54,water:true},
  NG002:{style:'science',top:0x719cad,lower:0x283e55,trim:0xc88637,skin:0x887969,pose:'clipboard'},
- NG003:{style:'sail',top:0xaaa282,lower:0x577085,trim:0xab5c40,skin:0x76604b,pose:'heave'},
+ NG003:{style:'sail',top:0xd2b989,lower:0x537795,trim:0xab4327,skin:0x76604b,pose:'heave'},
  NG004:{style:'captain',top:0x283d58,lower:0x8c846d,trim:0xd0ab62,skin:0x736158,pose:'spyglass'},
  NG005:{style:'fisher',top:0x40596e,lower:0x38445a,trim:0xc8ac71,skin:0x876f58,pose:'basket'},
  NG006:{style:'crew',top:0xc96e33,lower:0xa65f40,trim:0xe8c280,skin:0x76736d,pose:'panel'},
@@ -51,7 +51,7 @@ function clothTube(parent,m,breath, a,b,c,d,depth, isLeg, striped=false){
  const rows=21,sides=16,buf=new Float32Array(rows*sides*3),clr=[],idx=[];
  for(let k=0;k<rows;k++)for(let j=0;j<sides;j++){
   if(k){const i=(k-1)*sides+j,n=(k-1)*sides+(j+1)%sides,iv=i+sides,nv=n+sides;idx.push(i,n,iv,n,nv,iv);}
-  if(striped){const c=new T.Color((j%4===0)?0xd1d3c7:0xffffff);clr.push(c.r,c.g,c.b);}
+  if(striped){const c=new T.Color((j%4===0)?0x747378:0xffffff);clr.push(c.r,c.g,c.b);}
  }
  const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));g.setIndex(idx);
  const material=striped?m.clone():m;
@@ -72,7 +72,7 @@ function clothTube(parent,m,breath, a,b,c,d,depth, isLeg, striped=false){
    bin.crossVectors(axis,norm).normalize();
    const f=u*(knots.length-1),i=Math.min(knots.length-2,Math.trunc(f));
    const taper=T.MathUtils.lerp(knots[i],knots[i+1],f-i) * ((k===0||k===rows-1)?.86:1);
-   const wr=d*taper;
+   const wr=d*taper*(striped?1+.84*u*u:1);
    for(let j=0;j<sides;j++){
     const th=j*Math.PI*2/sides,d0=1+breath*Math.sin(9*th+u*7)+.013*Math.cos(u*43-th*2)+.007*Math.sin(t*2+u*9);
     const a0=wr*Math.cos(th)*d0,b0=wr*Math.sin(th)*d0*depth;
@@ -117,8 +117,12 @@ function footwear(parent,p,cfg){
  const boot=cfg.water||['crew','deck','captain'].includes(cfg.style);
  ball(parent,hide,[0,-.028,.044],[.057,.066,.080]);
  ball(parent,hide,[0,-.047,.100],[.056,.038,.078]);
- const sole=cfg.water?p.low:cfg.style==='citizen'?p.low:p.metal;
+ const sole=cfg.style==='sail'?finish(0x473123):cfg.water?p.low:cfg.style==='citizen'?p.low:p.metal;
  ball(parent,sole,[0,-.072,.070],[.058,.014,.105]);
+ if(cfg.style==='sail'){
+   box(parent,p.dark,[0,-.019,.113],[.098,.014,.042],-.22);
+   box(parent,finish(0xba8958),[0,-.011,.113],[.041,.012,.027],-.22);
+ }
  if(boot)ball(parent,hide,[0,.016,.013],[.059,.045,.059]);
  if(cfg.style==='citizen'){
    for(const z of [.077,.12])box(parent,p.trim,[0,-.016,z],[.105,.011,.017],-.11);
@@ -181,9 +185,6 @@ function held(r,l,pal,s,cfg){
    tube(q,dark,[0,0,.055],[.027,.173,.027],Math.PI*.5);
    tube(q,trim,[0,0,.144],[.041,.035,.041],Math.PI*.5);
    tube(q,trim,[0,0,-.035],[.031,.028,.031],Math.PI*.5);
- }else if(cfg.pose==='heave'){
-   for(let i=0;i<3;i++)mesh(r,'ring',trim,[0,-.041,.052+i*.018],[.102,.119,.095],Math.PI*.29+i*.11,0,i*.4);
-   line(r,trim,[[0,-.028,.075],[.087,-.12,.087],[.111,-.162,.123]],.011);
  }else if(cfg.pose==='basket'){
    const q=group(r,0,-.051,.055);
    lathe(q,trim,[[0,-.12],[.07,-.12],[.12,-.083],[.13,.031],[.106,.035],[.099,-.071],[0,-.081]],[0,0,0]);
@@ -204,9 +205,18 @@ function apparel(r,h,pal,cfg){
    for(const x of [-.112,.112])box(r,trim,[x,.206,.124],[.055,.302,.022],0,0,-x*.73);
    box(r,trim,[0,.105,.142],[.31,.034,.018]);
  }else if(s==='sail'){
-   tube(h,dark,[0,.115,0],[.124,.022,.111]);ball(h,low,[0,.113,-.017],[.109,.048,.095]);
-   for(const x of [-.037,.037])box(r,trim,[x,.415,.137],[.044,.11,.019],0,0,-x*3.4);
-   box(r,trim,[0,.07,.12],[.282,.045,.017]);
+   // Short jacket, folded neckerchief, soft cap and a broad sash.
+   const band=finish(0xc79649),navy=finish(0x283b53);
+   lathe(h,navy,[[0,0],[.10,0],[.159,.004],[.16,.014],[.103,.018],[.105,.065],[.091,.089],[0,.091]],[0,.087,-.002]);
+   tube(h,band,[0,.115,0],[.106,.016,.106]);
+   garment(r,trim,[[.035,.145,.126],[.076,.146,.125],[.108,.141,.124]],.76,{folds:.042});
+   for(const sign of [-1,1]){
+     line(r,navy,[[sign*.056,.445,-.067],[sign*.113,.44,.033],[sign*.08,.404,.112],[sign*.015,.338,.142]],.028);
+     line(r,trim,[[sign*.085,.445,.06],[sign*.056,.387,.131],[sign*.014,.343,.15]],.014);
+     line(r,trim,[[0,.34,.155],[sign*.028,.296,.159],[sign*.05,.242,.149]],.016);
+     for(let j=0;j<3;j++)ball(r,band,[sign*.076,.14+.064*j,.112],[.009,.009,.009]);
+   }
+   ball(r,trim,[0,.338,.154],[.029,.026,.024]);
  }else if(s==='captain'){
    tube(h,dark,[0,.124,0],[.142,.023,.129]);
    for(let j=0;j<3;j++){
@@ -248,6 +258,55 @@ function apparel(r,h,pal,cfg){
    box(r,trim,[0,.071,.132],[.257,.043,.013]);
  }
 }
+// A length of rope held between the hands, with a hanging coil under the right grip.
+function ropeWork(body,hands,arms,legs,head){
+ const hemp=finish(0x93572c),fiber=finish(0xd5a56c);
+ const bundle=group(hands[1],0,-.046,.012);
+ bundle.name='hanging-coil';
+ for(let j=0;j<4;j++){
+   const path=[];
+   for(let k=0;k<=64;k++){
+     const a=k*Math.PI/32;
+     path.push(v((.084+.006*j)*Math.sin(a),(.157+j*.01)*(Math.cos(a)-1),.021*(j-1.5)+.008*Math.sin(2*a)));
+   }
+   const loop=new T.CatmullRomCurve3(path);
+   mesh(bundle,new T.TubeGeometry(loop,72,.010,8,false),hemp,[0,0,0],[1,1,1]);
+   const strand=path.map((p,i)=>p.clone().add(v(.008*Math.sin(i*2.1),0,.009*Math.cos(i*2.1))));
+   mesh(bundle,new T.TubeGeometry(new T.CatmullRomCurve3(strand),144,.0028,5,false),fiber,[0,0,0],[1,1,1]);
+ }
+ for(let k=0;k<3;k++)tube(bundle,hemp,[0,-.041-.014*k,0],[.089,.016,.052]);
+ line(bundle,hemp,[[.01,-.041,.041],[.045,-.14,.065],[.06,-.215,.078],[.032,-.28,.08]],.009);
+ const rope=tube(body,hemp,[0,0,0],[.012,1,.012]);
+ rope.name='rope';
+ const up=v(0,1,0),a=v(0,0,0),b=v(0,0,0);
+ for(const [, ,foot] of legs)foot.name='shoe';
+ return (t,work)=>{
+   const effort=work?.5-.5*Math.cos(t*3.1):.05;
+   const tilt=.045+effort*.167;
+   // Offset the pelvis pivot by the rest hip depth before pitching.
+   body.position.set(0,.916-.005*Math.sin(tilt),.005*(Math.cos(tilt)-1));
+   body.rotation.set(tilt,0,0);
+   head.rotation.set(.21-.06*effort,-.1+.069*Math.sin(t*1.7),0);
+   for(let i=0;i<2;i++){
+     const s=i?1:-1;
+     const [shoulder,elbow]=arms[i],[hip,knee,foot]=legs[i];
+     const stride=i?-.18:.18;
+     // Parent's pitch is countered at the hip so the feet remain planted.
+     hip.rotation.set(-tilt-stride-.16,0,s*.086);
+     knee.rotation.x=.32;
+     foot.quaternion.copy(hip.quaternion).premultiply(body.quaternion).multiply(knee.quaternion).invert();
+     shoulder.rotation.set(-.61-.61*effort-.06*s,0,s*.04);
+     elbow.rotation.set(-1.18+.85*effort,0,-s*.15);
+   }
+   body.updateWorldMatrix(true,true);
+   bundle.quaternion.copy(hands[1].getWorldQuaternion(new T.Quaternion())).invert();
+   bundle.rotateX(.07*Math.sin(3.1*t-.8));
+   body.worldToLocal(hands[0].localToWorld(a.set(0,-.046,.012)));
+   body.worldToLocal(hands[1].localToWorld(b.set(0,-.046,.012)));
+   rope.position.lerpVectors(a,b,.5);rope.scale.y=a.distanceTo(b);
+   rope.quaternion.setFromUnitVectors(up,b.sub(a).normalize());
+ };
+}
 export function buildHumanDraft(def){
  const cfg=specs[def.id];
  if(!cfg)throw new TypeError('Unknown human draft ID: '+def.id);
@@ -272,6 +331,12 @@ export function buildHumanDraft(def){
  for(const s of [-1,1]){
    const shoulder=group(body,s*.170,.378,0), elbow=group(shoulder,0,-.275,0),hand=group(elbow,0,-.228,0);
    cloth.push(clothTube(body,p.top,cfg.water?.007:.028,shoulder,elbow,hand,.063,.88,false));
+   if(cfg.style==='sail'){
+     ball(shoulder,p.top,[0,-.02,0],[.067,.073,.062]);
+     tube(hand,p.top,[0,.034,0],[.047,.059,.042]);
+     tube(hand,p.low,[0,.012,0],[.047,.012,.042]);
+     for(let j=0;j<4;j++)ball(hand,p.skin,[s*(j-1.5)*.016,-.053,.016],[.011,.022,.021]);
+   }
    const glove=cfg.water?p.low:p.skin;
    ball(hand,glove,[0,-.028,0],[.032,.054,.027]);
    ball(hand,glove,[-s*.023,-.022,.016],[.012,.032,.016]);
@@ -305,6 +370,7 @@ export function buildHumanDraft(def){
    }
  }
  apparel(body,h,p,cfg);held(hands[1],hands[0],p,1,cfg);
+ const heave=cfg.pose==='heave'?ropeWork(body,hands,arms,legs,h):null;
  const pose=(t,act='idle')=>{
    const work=act!=='idle'&&act!=='stand';
    const w=Math.sin(t*3.1),f=Math.sin(t*1.8), breathe=Math.sin(t*2.1);
@@ -317,6 +383,7 @@ export function buildHumanDraft(def){
      }
    }
    tail.forEach((o,i)=>o.rotation.set(.12*Math.sin(t*2.6-i*.55),.12*Math.sin(t*2-i*.55),.05*f));
+   if(heave)return heave(t,work);
    if(!work)return;
    if(cfg.water){
      body.rotation.x=cfg.style==='legend'?.94:1.42;body.position.y=.884+.04*breathe;
@@ -337,9 +404,6 @@ export function buildHumanDraft(def){
    if(cfg.pose==='clipboard'||cfg.pose==='panel'){
      body.rotation.x=.16;h.rotation.x=.19;arms[1][0].rotation.x=-.55;arms[1][1].rotation.x=-1.02;
      arms[0][0].rotation.x=-.48+.16*w;arms[0][1].rotation.x=-.71;
-   }else if(cfg.pose==='heave'){
-     body.rotation.x=.18+.12*w;body.rotation.y=.15*f;
-     for(let i=0;i<2;i++){arms[i][0].rotation.x=-1.07+.23*w;arms[i][1].rotation.x=-.54+.31*w;legs[i][0].rotation.x=i?.09:-.34;legs[i][1].rotation.x=.31;}
    }else if(cfg.pose==='spyglass'){
      body.rotation.y=.22*f;arms[1][0].rotation.set(-1.20,0,.22);arms[1][1].rotation.x=-1.02;h.rotation.y=.14*f;
    }else if(cfg.pose==='basket'||cfg.pose==='jar'){

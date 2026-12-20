@@ -218,3 +218,8 @@
 
 - PT018 đã vào main qua [#11](https://github.com/thuexemayhanoi/bian-daiduong/pull/11) ở a72a431. Mặt biển truyền thuyết hai vòng FAST CPU 4,760 / 5,363 s. Đã giảm sáng trời, thêm ba lớp bờ và phản chiếu gần đúng. Đã xem 24/24 khung thử. Chưa ghép tàu và Kraken. [Trước/sau, điểm và lệnh](ASSETS.md#qa-bc031).
 - Test bước sóng theo thời gian và kiểm trạng thái sau tua lại, hồi quy BC020 BC021 BC026 BC030 PT018 SV051, test-assets 161 và test-ocean đều qua. 21 đạt, 135 cần sửa/kiểm, 5 chờ nghe. Tiếp NG003 SV021. Chi phí API 0.
+
+### BD-L036 · lô 3 · NG003
+
+- Vòng 1 (3,704 s) cố định chân, để vòng dây rủ và sửa phục trang. Vòng 2 (3,977 s) chỉnh ngón, cổ tay, quần và giày. Kiểm 97 tư thế ở chân và điểm nắm. FAST CPU 3.977 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-ng003). Sọc quần, khăn cổ, cổ tay áo và các vòng dây tách rõ. Viền mũ, tay áo và quần có vùng tối chuyển mềm, đọc được bàn tay trên dây khi xoay máy. Chỉ dùng trung/toàn cảnh minh họa, chưa mô phỏng co ngón hoặc lực căng dây.
+- Đã qua test-assets NG001 NG002 NG003 NG004 NG005 NG006 NG007 NG008 NG009 NG010 PT018 SV024 và test-ocean. BC031 vào main qua [#12](https://github.com/thuexemayhanoi/bian-daiduong/pull/12) ở bee9092. Qua test-assets 161. 22 đạt, 134 cần sửa/kiểm, 5 chờ nghe. Tiếp SV021. Chi phí API 0.
