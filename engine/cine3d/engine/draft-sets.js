@@ -618,7 +618,54 @@ export function buildSetDraft(def) {
       }
       dust(133,13,.36,.052);
     }
-    if(p==='open'){plane(tone(0),-12,root,()=>.0);for(let i=0;i<5;i++)mesh(new T.ConeGeometry(1.62,21,12,1,true),tone(1),i*5-10,8,-8-i*.3,1,1,1,root,true,.051).rotation.z=.19;dust(230,19,.42,.09);}
+    if(p==='open'){
+      if(d.lightField==='soft-surface'){
+        // Illustrative radiance field for this preview, not a calibrated optics model.
+        const field=new T.Mesh(new T.SphereGeometry(175,32,16),new T.ShaderMaterial({
+          side:T.BackSide, depthWrite:false,
+          uniforms:{
+            elapsed:{value:0}, deepWater:{value:new T.Color('#09273e')},
+            sideWater:{value:new T.Color('#206186')}, surfaceTint:{value:new T.Color('#6bc9cb')}
+          },
+          vertexShader:`
+            varying vec3 worldPoint;
+            void main(){
+              worldPoint=(modelMatrix*vec4(position,1.)).xyz;
+              gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+            }`,
+          fragmentShader:`
+            uniform float elapsed;
+            uniform vec3 deepWater, sideWater, surfaceTint;
+            varying vec3 worldPoint;
+            void main(){
+              vec3 ray=normalize(worldPoint-cameraPosition);
+              float depth=max(1.,23.-cameraPosition.y);
+              float top=smoothstep(.02,.74,ray.y);
+              float transit=depth/max(.12,ray.y);
+              vec2 surface=cameraPosition.xz+ray.xz*transit;
+              float r=sin(.71*surface.x+.90*surface.y+elapsed*.42);
+              float s=sin(.51*surface.x-.79*surface.y-elapsed*.31+.37*r);
+              float ripples=pow(max(0.,.5+.26*r+.24*s),3.);
+              float veiling=exp(-transit*.026);
+              vec3 water=mix(deepWater,sideWater,smoothstep(-.85,.25,ray.y));
+              float upper=top*veiling;
+              vec3 rgb=mix(water,surfaceTint,clamp(upper*(.61+.31*ripples),0.,.75));
+              gl_FragColor=vec4(rgb,1.);
+              #include <tonemapping_fragment>
+              #include <colorspace_fragment>
+            }`
+        }));
+        field.name='open-ocean-radiance-field';
+        field.renderOrder=-10;
+        root.add(field);
+        updates.push(t=>{field.material.uniforms.elapsed.value=t;});
+        dust(230,19,.24,.066,'#83aec4');
+      }else{
+        plane(tone(0),-12,root,()=>.0);
+        for(let i=0;i<5;i++)mesh(new T.ConeGeometry(1.62,21,12,1,true),tone(1),i*5-10,8,-8-i*.3,1,1,1,root,true,.051).rotation.z=.19;
+        dust(230,19,.42,.09);
+      }
+    }
     if(p==='vent'){
       // BC006: irregular mineral chimneys, open apertures and a seeded effluent point field.
       const floor=(x,z)=>-.37+.10*Math.sin(x*.58)*Math.cos(z*.39)+.17*Math.sin(x*.29+z*.2);

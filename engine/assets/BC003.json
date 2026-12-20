@@ -10,6 +10,7 @@
   "scene": {
     "profile": "open",
     "seed": 69463,
+    "lightField": "soft-surface",
     "background": "#1c5078",
     "colors": [
       "#31516d",
