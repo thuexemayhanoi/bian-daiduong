@@ -768,12 +768,29 @@ export function buildSetDraft(def) {
         return -.29+.028*z+.10*normalNoise(x,z)+.048*Math.sin(z*.91+x*.33)+(.160+.036*Math.cos(z*.28))*edge**1.27;
       };
       const dim=new T.Color(tone(0)), lit=new T.Color(tone(1)), gray=new T.Color(tone(2)), col=new T.Color();
+      const mottled=d.sedimentFinish==='mottled';
+      const rand=rng((d.seed^0x17D35)>>>0);
+      const coarse=Float32Array.from({length:17*17},()=>rand());
+      const fine=Float32Array.from({length:37*37},()=>rand());
+      function sedimentPatch(n,grid,u,v){
+        const x=u*(n-1),z=v*(n-1);
+        const i=Math.min(n-2,Math.floor(x)),j=Math.min(n-2,Math.floor(z));
+        const a=x-i,b=z-j, sx=a*a*(3-2*a),sz=b*b*(3-2*b);
+        return T.MathUtils.lerp(T.MathUtils.lerp(grid[j*n+i],grid[j*n+i+1],sx),
+          T.MathUtils.lerp(grid[(j+1)*n+i],grid[(j+1)*n+i+1],sx),sz);
+      }
       for(let i=0;i<a.count;i++){
         const x=a.getX(i),z=a.getZ(i),y=level(x,z);a.setY(i,y);
         const breakup=.14*(normalNoise(x+12,z-7)+1)+.06*Math.cos(3.0*z+Math.sin(x))+.04*Math.sin(5.1*x-.3*z);
         const beam=Math.exp(-((x-1.1)**2/39+(z-1.6)**2/160));
         const ridge=Math.min(.19,Math.max(0,y*.028));
         col.copy(dim).lerp(lit,Math.max(0,Math.min(.95,beam*.76+breakup*.42+ridge))).lerp(gray,.06+Math.max(0,breakup*.32));
+        if(mottled){
+          // Break up a uniformly lit bed without inventing rocks, changing grade or moving the lamp.
+          const u=(x+34)/68,v=(z+34)/68;
+          const shade=.47+.83*sedimentPatch(17,coarse,u,v)+.23*sedimentPatch(37,fine,u,v);
+          col.multiplyScalar(shade);
+        }
         col.toArray(rgb,i*3);
       }
       g.setAttribute('color',new T.BufferAttribute(rgb,3));g.computeVertexNormals();

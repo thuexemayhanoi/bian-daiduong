@@ -167,3 +167,7 @@
 ### 21/12 — Lô nhánh Dot, khung 01:30 ICT: BC003 (pilot BD-L051)
 - **BC003**: thay các cột hình nón viền cứng và đáy giả bằng trường sáng mềm chỉ bật cho tài sản này. Ba góc trước/sau đã mở: nhìn lên có gợn ánh tán xạ, nhìn ngang có chuyển sắc, nhìn xuống tối dần không lộ đáy. Chất liệu và ánh sáng tĩnh 7/10: gợn còn đều, góc ngang còn trơn; thiếu cảnh động ghép sinh vật để duyệt tự nhiên và liên tục. Không mô phỏng quang học định lượng.
 - Kiểm cú pháp, `test-assets.mjs BC003 BC004 BC001` (161 mã kiểm kê), `test-ocean.mjs` (27 cấu hình) và kiểm riêng bật/tắt lớp cảnh, vị trí máy và giá trị thời gian đều PASS. FAST/CPU 1,29 s, 960 tam giác/góc. [Ảnh và biên bản](../previews/dot-20261221-0130). Lô này một nháp đã cải thiện, **0 đạt mới**. Không sửa phim, workflow, Matrix hay main.
+
+### 21/12 — Lô nhánh Dot, khung 02:30 ICT: BC018 (pilot BD-L086)
+- **BC018**: thêm biến thiên xám be nhẹ ở hai kích cỡ cho mặt trầm tích; rõ nhất ở góc cao. Ba góc ảnh trước/sau đã mở. Giữ nguyên vị trí đèn, đá, lưới đáy và góc máy. Vẫn thiếu chi tiết hạt sát đáy, bóng tiếp xúc, mặt cắt đối chiếu và mẫu động. Không nâng điểm, **0 đạt mới**; không dùng như dữ liệu địa hình.
+- `test-assets.mjs BC018 BC005 BC003`, `test-ocean.mjs` và kiểm riêng màu chạy lặp, hữu hạn, hình học/đèn không đổi đều PASS. FAST/CPU 1,584 s, 23.272 tam giác/góc. [Ảnh và JSON](../previews/dot-20261221-0230). Không sửa phim, Matrix, workflow hay main.

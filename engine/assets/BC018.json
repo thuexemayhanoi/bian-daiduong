@@ -10,6 +10,7 @@
   "scene": {
     "profile": "hadal",
     "seed": 70918,
+    "sedimentFinish": "mottled",
     "background": "#101c26",
     "colors": [
       "#35434a",
