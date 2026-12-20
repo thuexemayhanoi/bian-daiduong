@@ -162,3 +162,8 @@
 - Mở mẫu đầu/giữa/cuối 26 cú máy của A/B/C trong release `bd-l001-render` (mốc giây theo từng file). A lóa trán, B mất đàn cá gần 99,63 s, C tối thân khi vòng hông ở 33,49 s, góc 5–7 cắt hàm/đuôi, 14 cắt mồi, 17 khó tách cá đực. Đây là chẩn đoán bố cục, không chấm chuyển động từ các mẫu này.
 - Tách BC004, BC005 đạt riêng ở vòng 2. [Trước, sau, điểm từng tiêu chí và lệnh](ASSETS.md#qa-bd-l001--lô-1-phần-bối-cảnh). Ảnh và đoạn thử FAST CPU đo lại 1,499 s và 3,552 s. Đã duyệt toàn bộ 24 khung liên tiếp mỗi đoạn, độ phân giải xem ghép 224×126 mỗi bên, kiểm chi tiết thêm ở độ phân giải gốc. Không đánh giá nhịp phim ở 30 fps. Nền không có vật thể sống nên giải phẫu N/A. Không tự áp dụng kết quả cho góc có cá.
 - `node engine/cine3d/tools/test-assets.mjs BC004 BC005 BC003 BC018` và `node engine/cine3d/ocean/test-ocean.mjs` đều qua, gồm kiểm hạt chìm, tua ngược xác định, tia dò tiếp xúc nền, 27 cấu hình và 6 rig. Đếm cả instance cho BC005 được 35.912 tam giác. 10 đạt trong phạm vi tài sản, 146 cần sửa/kiểm, 5 chờ nghe. Tiếp SV001, SV067, SV019, sau đó SV020. Không mở cổng sản xuất.
+
+### BD-L001 · lô 1 tiếp SV001
+
+- BC004 và BC005 đã vào main qua [#2](https://github.com/thuexemayhanoi/bian-daiduong/pull/2), c5f15f2. Unit qua, benchmark sau gộp còn đợi runner.
+- SV001 đạt mẫu bơi vòng 2 sau sửa khe má, [trước/sau, điểm và kiểm hồi quy](ASSETS.md#qa-bd-l001--lô-1-phần-sv001). FAST CPU 6,054 → 10,155 s và 9,265 s ở 10×. Xem 24 khung liên tiếp mỗi cỡ, đo thêm 48 khung mỗi cỡ. Không xác nhận chuyển cảnh hoặc cú đớp trong phim. Test-assets SV001 SV019 SV020 SV067 SV036 và test-ocean đều qua. 11 đạt, 145 cần sửa/kiểm, 5 chờ nghe. Tiếp SV067 và SV019.

@@ -8,6 +8,8 @@ const lemo=process.env.LEMO_ROOT || path.join(repo,'engine/cine3d');
 const bins=process.env.CINE3D_CHROMIUM;
 if(bins && !path.isAbsolute(bins))throw Error('CINE3D_CHROMIUM needs an absolute path');
 const args=process.argv.slice(2);
+const stage=args.includes('--stage');
+if(stage)args.splice(args.indexOf('--stage'),1);
 const clip=args.includes('--clip');
 if(clip)args.splice(args.indexOf('--clip'),1);
 const motion=args.includes('--motion');
@@ -16,7 +18,8 @@ const at=args.indexOf('--out');
 let output=path.join(repo,'previews');
 if(at>=0){if(!args[at+1])throw Error('--out requires a directory');output=path.resolve(args[at+1]);args.splice(at,2);}
 const ids=args.flatMap(x=>x.split(',')).filter(Boolean);
-if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR] [--motion] [--clip]');
+if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR] [--motion] [--clip] [--stage]');
+if(stage&&ids.some(id=>id!=='SV001'))throw Error('--stage is calibrated for SV001 only');
 const catalog=JSON.parse(await fs.readFile(path.join(repo,'engine/assets/catalog.json'),'utf8'));
 const extra=ids.some(x=>x.startsWith('XP'))?JSON.parse(await fs.readFile(path.join(repo,'engine/assets/supplements.json'),'utf8')):[];
 const byId=new Map([...catalog,...extra].map(x=>[x.id,x]));
@@ -46,7 +49,7 @@ try{
  for(const id of ids){
   const started=Date.now();
   try{
-    await page.goto('http://127.0.0.1:'+server.address().port+'/engine/cine3d/tools/asset_preview.html?id='+id+(motion?'&motion=1':'')+(clip?'&clip=1':''));
+    await page.goto('http://127.0.0.1:'+server.address().port+'/engine/cine3d/tools/asset_preview.html?id='+id+(motion?'&motion=1':'')+(clip?'&clip=1':'')+(stage?'&stage=1':''));
     await page.waitForFunction(()=>globalThis.PREVIEW_READY||globalThis.PREVIEW_ERROR,null,{timeout:45000});
     const info=await page.evaluate(()=>({ready:globalThis.PREVIEW_READY,error:globalThis.PREVIEW_ERROR,metrics:globalThis.PREVIEW_METRICS}));
     if(!info.ready)throw Error(info.error);

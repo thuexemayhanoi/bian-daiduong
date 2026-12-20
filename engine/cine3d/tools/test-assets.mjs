@@ -28,6 +28,22 @@ for(const id of ids){
    }
    assert(!/NaN|Infinity/.test(wide+vert));console.log(id,'PASS SVG canvas and labels; not visual');continue;
  }
+ if(id==='SV001'){
+   for(const filmScale of [1,10]){
+     const character=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale});
+     const size=new THREE.Box3().setFromObject(character).getSize(new THREE.Vector3());
+     assert(Math.abs(size.z-d.length_m*filmScale)<1e-6);
+     const light=character.getObjectByProperty('isPointLight',true);
+     for(const action of ['attack','idle_swim']){
+       pose(character,{T:1.25,action});
+       assert(light.intensity>0 && light.intensity<.1);
+       assert(light.distance>size.z*.15 && light.distance<size.z*.4);
+       character.traverse(o=>{
+         if(o.isMesh)assert(o.geometry.attributes.position.array.every(Number.isFinite));
+       });
+     }
+   }
+ }
  let g,tick;
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}

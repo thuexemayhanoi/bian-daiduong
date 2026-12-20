@@ -93,7 +93,7 @@ export function graphicMarkup(a,mode){
 }
 function buildAnglerfish(def){
   // Deliberately procedural female seadevil proxy: not a scan or measured specimen.
-  const g=new THREE.Group(), skin=new THREE.MeshStandardMaterial({color:'#151c22',roughness:.76}), edge=new THREE.MeshStandardMaterial({color:'#333842',roughness:.74});
+  const g=new THREE.Group(), skin=new THREE.MeshStandardMaterial({color:'#242025',roughness:.76}), edge=new THREE.MeshStandardMaterial({color:'#392f31',roughness:.74});
   const mouth=new THREE.MeshStandardMaterial({color:'#071013',roughness:.86});
   const tooth=new THREE.MeshStandardMaterial({color:'#ddd6b5',roughness:.66});
   const light=new THREE.MeshStandardMaterial({color:'#caffde',emissive:'#81ffaf',emissiveIntensity:2.4,roughness:.47});
@@ -117,7 +117,7 @@ function buildAnglerfish(def){
   const curveZ=new THREE.CatmullRomCurve3(profiles.map(([z,rx,ry])=>new THREE.Vector3(z,rx,ry)));
   const curveY=new THREE.CatmullRomCurve3(profiles.map(([z,,,y])=>new THREE.Vector3(z,y,0)));
   const pos=[],ix=[],tones=[],ring=36,steps=58;
-  const baseColor=new THREE.Color('#1a2027'), flankColor=new THREE.Color('#2c2b31');
+  const baseColor=new THREE.Color('#19191e'), flankColor=new THREE.Color('#423338');
   for(let j=0;j<=steps;j++){
     const u=j/steps,{x:z,y:rx,z:ry}=curveZ.getPoint(u),cy=curveY.getPoint(u).y;
     for(let k=0;k<ring;k++){
@@ -133,27 +133,86 @@ function buildAnglerfish(def){
   surface.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
   surface.setAttribute('color',new THREE.Float32BufferAttribute(tones,3));surface.computeVertexNormals();
   add(body,surface,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.64,metalness:0}),[0,0,0]);
-  ell(body,[0,-.07,.63],[.38,.30,.09],mouth);
+  ell(body,[0,-.086,.635],[.355,.232,.142],mouth);
   const jaw=new THREE.Group();jaw.position.set(0,-.22,.43);body.add(jaw);
-  // lower jaw follows the belly contour (underbite), not a separate plate
-  ell(jaw,[0,-.03,.16],[.35,.085,.31],skin);
-  ell(jaw,[0,-.085,.04],[.33,.11,.30],skin);
-  const el=(points,thick,root,mat)=>{
-    const s=new THREE.Shape();s.moveTo(...points[0]);for(const p of points.slice(1))s.lineTo(...p);s.closePath();return add(root,new THREE.ExtrudeGeometry(s,{bevelEnabled:false,depth:thick}),mat,[0,0,0]);
-  };
-  let jfin=el([[0,.10],[-.21,.035],[-.41,.232],[-.48,.02],[-.46,-.26],[-.25,-.11],[0,-.09]],.019,ellTail,edge);jfin.rotation.y=-Math.PI/2;
-  const dorsal=el([[0,0],[-.055,.145],[-.149,.187],[-.273,.072],[-.31,0]],.014,body,edge);
-  dorsal.rotation.y=-Math.PI/2;dorsal.position.set(-.007,.269,-.32);
-  const anal=el([[0,0],[-.11,-.11],[-.26,-.037],[-.31,.013]],.012,body,edge);
-  anal.rotation.y=-Math.PI/2;anal.position.set(-.006,-.17,-.27);
-  ell(ellTail,[0,.025,-.14],[.117,.119,.235],skin);
+  // The arched lip and tooth roots follow the same profile in mandibular space.
+  function arc(root,points,r,material){
+    const path=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));
+    return add(root,new THREE.TubeGeometry(path,32,r,8,false),material,[0,0,0]);
+  }
+  const upperLip=q=>[q*.33,.022-.028*q*q,.845-.147*q*q];
+  const lowerLip=q=>[q*.32,.031+.009*q*q,.46-.196*q*q];
+  const arch=fn=>Array.from({length:17},(_,i)=>fn(i/8-1));
+  arc(body,arch(upperLip),.029,edge);
+  arc(jaw,arch(lowerLip),.037,edge);
+  ell(jaw,[0,-.036,.145],[.34,.122,.29],skin);
+  ell(jaw,[0,-.012,.245],[.325,.08,.215],skin);
+  // The dark throat deforms between the two arcs as the jaw opens.
+  const throat=new THREE.PlaneGeometry(1,1,32,10);
+  mouth.side=THREE.DoubleSide;
+  add(body,throat,mouth,[0,0,0]);
+  const cheeks=[-1,1].map(side=>{
+    const geo=new THREE.PlaneGeometry(1,1,8,8);
+    const mat=skin.clone();mat.side=THREE.DoubleSide;
+    add(body,geo,mat,[0,0,0]);
+    return {geo,side};
+  });
+  function flex(){
+    for(const {geo,side} of cheeks){
+      const points=geo.attributes.position;
+      for(let j=0;j<=8;j++){
+        const v=j/8;
+        const a=new THREE.Vector3(side*(.338+.028*v),.024,.702-.32*v);
+        const b=new THREE.Vector3(side*(.315-.036*v),.026,.264-.23*v).applyQuaternion(jaw.quaternion).add(jaw.position);
+        for(let i=0;i<=8;i++){
+          const u=i/8,p=a.clone().lerp(b,u);
+          points.setXYZ(j*9+i,p.x+side*.012*Math.sin(Math.PI*u),p.y,p.z);
+        }
+      }
+      points.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingSphere();
+    }
+    const pos=throat.attributes.position;
+    for(let i=0;i<=32;i++){
+      const q=i/16-1;
+      const a=new THREE.Vector3(...upperLip(q));
+      const b=new THREE.Vector3(...lowerLip(q)).applyQuaternion(jaw.quaternion).add(jaw.position);
+      for(let k=0;k<=10;k++){
+        const u=k/10,p=a.clone().lerp(b,u);
+        pos.setXYZ(k*33+i,p.x,p.y,p.z-.02-.095*Math.sin(Math.PI*u)*(1-q*q));
+      }
+    }
+    pos.needsUpdate=true;throat.computeVertexNormals();throat.computeBoundingSphere();
+  }
+  flex();
+  // Thin membranes and rays joined at the fin base.
+  const film=new THREE.MeshStandardMaterial({color:'#453937',side:THREE.DoubleSide,transparent:true,opacity:.78,roughness:.72});
+  function fan(parent,baseA,baseB,outline){
+    const path=new THREE.CatmullRomCurve3(outline.map(p=>new THREE.Vector3(...p)));
+    const verts=[],idx=[];
+    for(let i=0;i<=24;i++){
+      const a=new THREE.Vector3(...baseA).lerp(new THREE.Vector3(...baseB),i/24),b=path.getPoint(i/24);
+      verts.push(...a.toArray(),...b.toArray());
+      if(i%3===0)arc(parent,[a.toArray(),a.clone().lerp(b,.59).toArray(),b.toArray()],.004,edge);
+      const n=i*2;
+      if(i)idx.push(n-2,n-1,n,n,n-1,n+1);
+    }
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));geo.setIndex(idx);geo.computeVertexNormals();
+    add(parent,geo,film,[0,0,0]);
+  }
+  fan(ellTail,[0,.08,-.11],[0,-.04,-.11],[[0,.188,-.412],[0,.13,-.482],[0,-.043,-.516],[0,-.18,-.45],[0,-.178,-.41]]);
+  fan(body,[0,.31,-.22],[0,.116,-.57],[[0,.34,-.24],[0,.45,-.40],[0,.435,-.50],[0,.18,-.666]]);
+  fan(body,[0,-.16,-.29],[0,-.064,-.58],[[0,-.17,-.30],[0,-.28,-.43],[0,-.255,-.555],[0,-.10,-.675]]);
+  ell(ellTail,[0,.025,-.114],[.095,.104,.187],skin);
+  const fins=[];
   for(const side of [-1,1]){
-    ell(body,[side*.338,.23,.62],[.093,.085,.10],edge);
-    ell(body,[side*.392,.24,.633],[.046,.047,.053],eye);
-    ell(body,[side*.417,.245,.654],[.031,.033,.029],socket);
-    const peg=new THREE.Group();peg.position.set(side*.238,-.004,-.24);body.add(peg);
-    const fin=el([[0,0],[side*.24,.02],[side*.229,-.30],[side*.06,-.124]],.014,peg,edge);
-    fin.rotation.y=side*.4;fin.rotation.x=.29;
+    ell(body,[side*.314,.223,.635],[.080,.082,.082],skin);
+    ell(body,[side*.366,.23,.656],[.044,.047,.05],eye);
+    ell(body,[side*.392,.234,.675],[.029,.030,.029],socket);
+    ell(body,[side*.41,.25,.689],[.006,.006,.006],new THREE.MeshStandardMaterial({color:'#718591',roughness:.19}));
+    arc(body,[[side*.30,.064,.735],[side*.345,-.01,.64],[side*.361,-.085,.51],[side*.326,-.145,.45]],.041,skin);
+    const peg=new THREE.Group();peg.position.set(side*.28,.006,-.085);body.add(peg);fins.push(peg);
+    fan(peg,[0,.055,0],[0,-.052,.026],[[side*.13,.085,-.23],[side*.18,.02,-.269],[side*.209,-.11,-.25],[side*.139,-.134,-.15]]);
   }
   function fang(root,p,dir,length,radius,roll){
     // A taper curved into the mouth, not a uniform row of straight cones.
@@ -173,21 +232,27 @@ function buildAnglerfish(def){
   const upper=[.136,.079,.166,.103,.059,.151,.096,.173,.067,.137,.09];
   const lower=[.092,.138,.067,.12,.15,.064,.118,.091,.157,.078,.116];
   for(let j=0;j<11;j++){
-    const q=(j-5)/5,x=q*.329+.006*Math.sin(j*1.83),k=.844-.111*q*q;
-    fang(body,[x,-.011+.021*q*q,k],[-q*.21,-1,.12],upper[j],.011+(j%3)*.003,1.2+q*.84);
-    fang(jaw,[x*.91,.066,.337-.075*q*q],[-q*.27,1,-.22],lower[j],.010+(j%3)*.002,-1.9+q*.61);
+    const q=(j-5)/5+.012*Math.sin(j*1.83);
+    fang(body,upperLip(q),[-q*.21,-1,.12],upper[j],.009+(j%3)*.0018,1.2+q*.84);
+    fang(jaw,lowerLip(q),[-q*.22,1,-.13],lower[j],.009+(j%3)*.0016,-1.9+q*.61);
   }
   const lure=new THREE.Group();lure.position.set(0,.459,.284);body.add(lure);
   const pts=[new THREE.Vector3(0,0,.17),new THREE.Vector3(.001,.19,.22),new THREE.Vector3(.014,.25,.30),new THREE.Vector3(.034,.218,.414),new THREE.Vector3(.048,.141,.461)];
-  add(lure,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),26,.026,8,false),edge,[0,0,0]);
+  add(lure,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),26,.016,8,false),edge,[0,0,0]);
   ell(lure,[.048,.136,.463],[.053,.040,.064],light);
-  // the esca actually lights the face: a small shadowless point light (world distance, so it survives film scaling)
-  const glow=new THREE.PointLight('#8dffc0',Number(def.esca_light??1.6),2.6,2);glow.position.set(.048,.136,.50);lure.add(glow);
+  // Match inverse-square attenuation in 12 cm macro and enlarged staging rigs.
+  const glow=new THREE.PointLight('#8dffc0',0,.55,2);glow.position.set(.048,.136,.50);lure.add(glow);
   g.userData={id:def.id,parts:['body','jaw','tail','lure','fins','eyes','teeth']};
   return {group:g,update:(t,action='idle_swim')=>{
     z=Number(t)||0;const p=z*4,bite=action==='attack_surge';
     ellTail.rotation.y=Math.sin(p-.8)*(bite?.31:.12);lure.rotation.x=.05*Math.sin(p*.61);lure.rotation.z=.04*Math.sin(p*.79);
     jaw.rotation.x=bite?.51+.06*Math.sin(p):.19+.052*Math.sin(p*.7);body.rotation.z=.044*Math.sin(p*.51);
-    const pulse=.78+.22*Math.sin(z*1.3)*Math.sin(z*.37+1);light.emissiveIntensity=2.4*pulse;glow.intensity=Number(def.esca_light??1.6)*pulse;
+    const pulse=.78+.22*Math.sin(z*1.3)*Math.sin(z*.37+1);light.emissiveIntensity=1.35*pulse;
+    const scale=g.getWorldScale(new THREE.Vector3()).z;
+    // Three caps inverse-square attenuation at 100 for very small world distances.
+    glow.intensity=Number(def.esca_light??1.6)*.068*pulse*Math.max(scale*scale,.01/.045);
+    glow.distance=.57*scale;
+    fins.forEach((fin,i)=>{fin.rotation.y=(i?1:-1)*.14*Math.sin(p+.5);});
+    flex();
   }};
 }

@@ -3,26 +3,113 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.193,
+  "elapsed_sec": 10.155,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    20860,
-    20860,
-    20860,
-    20860,
-    20860,
-    20860
+    49696,
+    49696,
+    49696,
+    49696,
+    49696,
+    49696
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 8,
-    "Chuyển động": null,
-    "Ánh sáng": 8
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5536992076929421,
+      0.7001466964388948
+    ],
+    "area": [
+      6166,
+      9037
+    ],
+    "meanEncodedLuma": [
+      41.163222759797534,
+      44.9833577684062
+    ],
+    "maxFrameLumaStep": 0.27085494174500013,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đầu và thân liền khối, đuôi/vây nối rõ, răng cong dài ngắn khác nhau, cuống ngắn. Miệng và hàm còn đơn giản, chưa đủ đối chiếu tỉ lệ; ảnh không xác nhận chuyển động.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7103635579625285
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "CGI cái 12 cm. Mõm rộng, má nối hai hàm, răng cong bám môi và tia vây rõ. Đầu mồi hắt nhẹ trên trán, bóng dưới môi phân lớp, viền lưng tách nền cả hai cỡ. Đuôi và cuống lắc nhẹ, không thấy xuyên hay cắt khi bơi. Tỉ lệ chi tiết ước lượng, chưa duyệt cú đớp liên tục.",
+  "not_applicable": "Kiến trúc, đồ họa và âm thanh N/A vì đây là rig sinh vật.",
+  "before": "qa/before/SV001.jpg",
+  "rounds": [
+    "6,054 s, hết lóa, khe má nhìn nghiêng, trượt hình thể",
+    "10,155 s, vá má co giãn, kiểm thêm 10× 9,265 s"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "ad9874791faf90a8a41ed7fe6b3073a707658cfaf9eeb0a30913b29ce8504980",
+    "mean_luma_0_12_23": [
+      64.945,
+      64.305,
+      63.943
+    ],
+    "max_mean_luma_step": 0.0849,
+    "pixels_luma_lt_3": 259,
+    "pixels_any_channel_ge_250": 0
+  },
+  "stage10x": {
+    "elapsed_sec": 9.265,
+    "motionDiagnostic": {
+      "size": [
+        384,
+        216
+      ],
+      "fps": 24,
+      "frames": 48,
+      "coverageThresholdRGB": 12,
+      "extent": [
+        0.5536992076929421,
+        0.7001466964388947
+      ],
+      "area": [
+        6166,
+        9035
+      ],
+      "meanEncodedLuma": [
+        41.01679700102432,
+        44.59722968994575
+      ],
+      "maxFrameLumaStep": 0.25582670963164134,
+      "highlightFraction": [
+        0,
+        0
+      ]
+    },
+    "clip": {
+      "fps": 12,
+      "frames": 24,
+      "width": 480,
+      "height": 270,
+      "extent": 0.7103635579625278
+    }
+  }
 }
