@@ -137,3 +137,9 @@
 - CI của SV067 [50558526922](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50558526922) success. Thêm `--motion` chạy bám quanh chủ thể trên rig thật của SV019/SV020/SV067; mỗi mã 48 khung WebGL CPU, 384×216, tại 24 fps. Không ghi video hoặc thay preset xuất phim.
 - `node engine/cine3d/tools/asset_preview.mjs --motion SV019 SV020 SV067 --out <thư mục>`: cả 3 qua ngưỡng kỹ thuật. Biên hình chiếu lớn nhất 0.70 theo chuẩn mép khung 1.0; bước chênh sáng trung bình vùng chủ thể lớn nhất 0.96/255, không có điểm sáng ≥250 trong vùng nhận dạng. SV020 vẫn tối hơn rõ rệt (42.47–47.15/255). Số đo ngưỡng màu chỉ hợp nền trơn của phép thử, không đánh giá chiếu sáng phim.
 - `test-assets.mjs SV019 SV020 SV067` và `test-ocean.mjs` exit 0; mở ảnh tĩnh hồi quy cả ba. [Số liệu phép thử](qa/macro-motion-diagnostic.json) không chấm độ tự nhiên chuyển động. Kho vẫn **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lô cuối ưu tiên kiểm tra kết quả tự động và một sửa nhỏ SV020 nếu còn đủ thời gian; dừng trước 10:00 Hà Nội.
+
+### 20/12 — Claude (thay Codex hết quota), BD-L001 bước 1: sửa tài sản vòng 1
+- Môi trường: Lemo-Opuscar ghim `439b98a`, Chromium cục bộ `@sparticuz/chromium@153.0.0` (`CINE3D_CHROMIUM=/tmp/chromium`), `engine/cine3d/node_modules` là symlink cục bộ (không commit).
+- SV067: thay cụm "sỏi" đục bằng mảnh trắng trong mờ kết bằng màng nhầy, mảnh nhỏ và dày hơn. SV001: hàm dưới liền đường bụng (kiểu móm), bỏ tấm hàm rời, thu nhỏ khối miệng tối phía trước. Đã mở ảnh trước/sau.
+- `node tools/test-assets.mjs SV001 SV067 SV019`, `node ocean/test-ocean.mjs`: PASS.
+- Engine phim: thêm cast `kind: "asset"` (dựng từ `engine/assets/<MÃ>.json`, chuẩn hóa theo `length_m × filmScale`) để phim dùng được loài trong Asset Bible.

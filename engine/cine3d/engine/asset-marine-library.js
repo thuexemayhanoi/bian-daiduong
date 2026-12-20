@@ -26,16 +26,21 @@ function fin(parent,m,points,smooth=false){
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
  if(def.builder==='marine-floc'){
-   const colors=['#6c6e5f','#9d9474','#b7b190','#c9c6b5'].map(c=>M(c,{roughness:.97}));
+   // Marine snow: pale, translucent, loosely bound flecks in mucus (MBARI imagery), not opaque pebbles.
+   const colors=['#efeee6','#dcd8c8','#f6f5ef','#c9cdc4'].map(c=>M(c,{roughness:.92,transparent:true,opacity:.62,emissive:'#8f9894',emissiveIntensity:.10,depthWrite:false}));
    const grain=new THREE.IcosahedronGeometry(1,1);
    let seed=67012;const r=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
-   const lobes=[[-.20,.02,-.14,.27],[.14,.09,.12,.24],[.13,-.13,-.28,.18],[-.10,-.07,.26,.155]];
-   for(const [x,y,z,radius] of lobes)for(let n=0;n<29;n++){
-     const a=r()*Math.PI*2,h=2*r()-1,k=radius*Math.cbrt(r()),q=Math.sqrt(1-h*h);
-     const size=.016+.068*r()**2;
-     const p=mesh(body,grain,colors[Math.floor(r()*colors.length)],
-       [x+k*q*Math.cos(a),y+k*h*.57,z+k*q*Math.sin(a)],[size*(.85+r()*.96),size*(.4+r()*.40),size]);
-     p.rotation.set(r()*3,r()*3,r()*3);
+   const lobes=[[-.20,.02,-.14,.30],[.14,.09,.12,.27],[.13,-.13,-.28,.21],[-.10,-.07,.26,.18]];
+   const veil=M('#e9efe9',{roughness:.9,transparent:true,opacity:.10,depthWrite:false,emissive:'#7d8783',emissiveIntensity:.06});
+   for(const [x,y,z,radius] of lobes){
+     const v=mesh(body,new THREE.SphereGeometry(1,18,12),veil,[x,y,z],[radius*1.05,radius*.62,radius*.95]);v.castShadow=false;
+     for(let n=0;n<46;n++){
+       const a=r()*Math.PI*2,h=2*r()-1,k=radius*Math.cbrt(r()),q=Math.sqrt(1-h*h);
+       const size=.008+.034*r()**2;
+       const p=mesh(body,grain,colors[Math.floor(r()*colors.length)],
+         [x+k*q*Math.cos(a),y+k*h*.57,z+k*q*Math.sin(a)],[size*(.85+r()*.96),size*(.4+r()*.40),size]);
+       p.rotation.set(r()*3,r()*3,r()*3);p.castShadow=false;
+     }
    }
    // Short, curved filaments locally embedded in the lobes; no central spokes.
    for(let n=0;n<11;n++){

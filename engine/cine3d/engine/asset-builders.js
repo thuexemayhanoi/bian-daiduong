@@ -133,10 +133,11 @@ function buildAnglerfish(def){
   surface.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
   surface.setAttribute('color',new THREE.Float32BufferAttribute(tones,3));surface.computeVertexNormals();
   add(body,surface,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.64,metalness:0}),[0,0,0]);
-  ell(body,[0,-.08,.67],[.402,.33,.133],mouth);
+  ell(body,[0,-.07,.63],[.38,.30,.09],mouth);
   const jaw=new THREE.Group();jaw.position.set(0,-.22,.43);body.add(jaw);
-  ell(jaw,[0,-.052,.17],[.367,.141,.335],edge);
-  ell(jaw,[0,-.106,.108],[.36,.124,.29],skin);
+  // lower jaw follows the belly contour (underbite), not a separate plate
+  ell(jaw,[0,-.03,.16],[.35,.085,.31],skin);
+  ell(jaw,[0,-.085,.04],[.33,.11,.30],skin);
   const el=(points,thick,root,mat)=>{
     const s=new THREE.Shape();s.moveTo(...points[0]);for(const p of points.slice(1))s.lineTo(...p);s.closePath();return add(root,new THREE.ExtrudeGeometry(s,{bevelEnabled:false,depth:thick}),mat,[0,0,0]);
   };

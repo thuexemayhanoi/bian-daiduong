@@ -259,13 +259,30 @@ export function makeBot(look, spec) {
   return root;
 }
 
-export function makeCharacter(look, spec) { return isMarineKind(spec.kind) ? makeMarine(look, spec) : spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
+import { buildPreviewAsset } from './asset-builders.js';
+// Asset Bible species in films: cast spec {kind:'asset', def:<engine/assets/<ID>.json>, filmScale}. The builder's mesh is
+// normalised so its measured axis equals length_m x filmScale (default 10: a macro world where 12 cm reads as 1.2 m).
+function makeAssetCharacter(spec) {
+  const d = spec.def, built = buildPreviewAsset(d), inner = built.group, root = new THREE.Group();
+  const box = new THREE.Box3().setFromObject(inner), size = box.getSize(new THREE.Vector3());
+  const ax = d.measure_axis || 'z', L = Math.max(1e-6, size[ax]), want = (d.length_m || 1) * (spec.filmScale ?? 10) * (spec.scale ?? 1);
+  inner.scale.multiplyScalar(want / L);
+  const b2 = new THREE.Box3().setFromObject(inner), c = b2.getCenter(new THREE.Vector3());
+  inner.position.set(-c.x, -b2.min.y, -c.z);
+  inner.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  root.add(inner);
+  root.userData = { kind: 'asset', id: d.id, J: {}, S: spec, update: built.update, height: b2.getSize(new THREE.Vector3()).y, marine: true };
+  return root;
+}
+export function makeCharacter(look, spec) {
+  if (spec.kind === 'asset') return makeAssetCharacter(spec); return isMarineKind(spec.kind) ? makeMarine(look, spec) : spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
 
 // ---------------------------------------------------------------------------------------------------------------- pose
 // st = { t (shot-local s), T (film s), action, speed (m/s while moving), dist (m walked), u (0..1 progress of a one-shot action),
 //        expr {face params}, talk 0..1, look {yaw, pitch} (rad, relative to body), blink seed }
 export function pose(ch, st) {
   const { kind, J } = ch.userData; const T = st.T, a = st.action || 'idle';
+  if (kind === 'asset') { ch.userData.update && ch.userData.update(T, st.action === 'attack' ? 'attack_surge' : st.action || 'idle_swim'); return; }
   if (isMarineKind(kind)) { poseMarine(ch, st); return; }
   if (kind === 'horse') { horsePose(J, a, st, T); return; }
   // reset
