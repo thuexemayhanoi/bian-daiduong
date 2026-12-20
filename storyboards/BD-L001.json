@@ -1,0 +1,347 @@
+{
+ "id": "BD-L001",
+ "total_s": 508.3,
+ "fps": 24,
+ "resolution": "1920x1080",
+ "label": "Minh họa CGI",
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 24.08,
+   "segment": "A",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang"
+   ]
+  },
+  {
+   "t0": 24.08,
+   "t1": 43.78,
+   "segment": "A",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang"
+   ]
+  },
+  {
+   "t0": 43.78,
+   "t1": 64.23,
+   "segment": "B",
+   "set": "twilight_zone",
+   "camera": "move",
+   "subjects": [
+    "lf"
+   ]
+  },
+  {
+   "t0": 52.11,
+   "t1": 67.27,
+   "segment": "overlay",
+   "camera": "graphic",
+   "subjects": [
+    "DH002"
+   ]
+  },
+  {
+   "t0": 64.23,
+   "t1": 84.68,
+   "segment": "B",
+   "set": "twilight_zone",
+   "camera": "orbit",
+   "subjects": [
+    "lf"
+   ]
+  },
+  {
+   "t0": 84.68,
+   "t1": 117.13,
+   "segment": "B",
+   "set": "twilight_zone",
+   "camera": "move",
+   "subjects": [
+    "lf"
+   ]
+  },
+  {
+   "t0": 117.13,
+   "t1": 143.68,
+   "segment": "B",
+   "set": "twilight_zone",
+   "camera": "orbit",
+   "subjects": [
+    "lf"
+   ]
+  },
+  {
+   "t0": 143.68,
+   "t1": 160.51,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "reveal_from_dark",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 160.51,
+   "t1": 177.34,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 177.34,
+   "t1": 194.16,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 194.16,
+   "t1": 210.99,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 210.99,
+   "t1": 223.51,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 219.92,
+   "t1": 240.09,
+   "segment": "overlay",
+   "camera": "graphic",
+   "subjects": [
+    "DH005"
+   ]
+  },
+  {
+   "t0": 223.51,
+   "t1": 236.02,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 236.02,
+   "t1": 248.54,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 248.54,
+   "t1": 266.86,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 266.86,
+   "t1": 285.19,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 285.19,
+   "t1": 303.51,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 303.51,
+   "t1": 321.83,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 321.83,
+   "t1": 340.56,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 340.56,
+   "t1": 359.3,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 359.3,
+   "t1": 378.01,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 378.01,
+   "t1": 406.18,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 406.18,
+   "t1": 422.77,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 422.77,
+   "t1": 439.36,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 439.36,
+   "t1": 455.95,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 455.95,
+   "t1": 477.62,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "orbit",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  },
+  {
+   "t0": 477.62,
+   "t1": 508.3,
+   "segment": "C",
+   "set": "abyss_plain",
+   "camera": "move",
+   "subjects": [
+    "ang",
+    "lf",
+    "male",
+    "prey"
+   ]
+  }
+ ]
+}

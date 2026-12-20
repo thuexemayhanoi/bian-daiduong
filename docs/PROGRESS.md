@@ -143,3 +143,10 @@
 - SV067: thay cụm "sỏi" đục bằng mảnh trắng trong mờ kết bằng màng nhầy, mảnh nhỏ và dày hơn. SV001: hàm dưới liền đường bụng (kiểu móm), bỏ tấm hàm rời, thu nhỏ khối miệng tối phía trước. Đã mở ảnh trước/sau.
 - `node tools/test-assets.mjs SV001 SV067 SV019`, `node ocean/test-ocean.mjs`: PASS.
 - Engine phim: thêm cast `kind: "asset"` (dựng từ `engine/assets/<MÃ>.json`, chuẩn hóa theo `length_m × filmScale`) để phim dùng được loài trong Asset Bible.
+
+### 20/12 — Claude, BD-L001 bước 2–3 (research, kịch bản, giọng, storyboard, phim phân đoạn)
+- research/BD-L001.md: 8 nguồn (MBARI 2014, NatGeo 2025, Hendry 2018 mBio, Baker 2019 eLife, Fishes of Australia, Pietsch 2005, Bergman 2026, Martini & Haddock 2017). Không nói cá đực *Melanocetus* dính vĩnh viễn.
+- scripts/BD-L001.md + films/BD-L001/lines.json: 57 câu, 10 chương. Giọng VieNeu "Thiện Minh", QA pass, 336 s lời.
+- films/BD-L001/build_film.py dựng timeline từ dur.json thật: 8,5 phút (ngắn hơn 10 phút của Matrix vì chỉ giữ nội dung có nguồn; ghi trong QA). Xuất 3 đoạn engine/cine3d/ocean/BD-L001/{A,B,C}/film.json và storyboards/BD-L001.json.
+- Engine: film.json nhận `env`, `exposure` (biển thẳm tối thật), set abyss nhận `lamp`; SV001 có đèn điểm ở bầu đèn (esca_light) và nhịp sáng. test-assets + test-ocean PASS; stills đã xem trước khi render.
+- Render 1080p 24 fps trên GitHub Actions (.github/workflows/render-bd-l001.yml, 21 khúc 600 khung song song, release bd-l001-render) vì máy làm việc 2,5 s/khung.

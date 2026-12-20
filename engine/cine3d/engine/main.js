@@ -69,6 +69,8 @@ async function main() {
     if (CL.sky) scene.background = new THREE.Color(CL.sky);
     if (CL.fog) scene.fog = new THREE.Fog(CL.fog[0], CL.fog[1], CL.fog[2]);
   }
+  if (F.env != null) scene.environmentIntensity = +F.env;           // film-level override (e.g. a dark abyss without studio fill)
+  if (F.exposure != null) renderer.toneMappingExposure = +F.exposure;
   const fx = { ...(F.fx || {}), _rig: rig, _scene: scene };
 
   // ---- cast: rigs + per-frame blocking table (position, heading, distance walked, speed)

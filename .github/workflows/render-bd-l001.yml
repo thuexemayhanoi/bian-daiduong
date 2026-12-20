@@ -1,0 +1,107 @@
+name: Render BD-L001 (1080p, song song)
+# Kết xuất 3 đoạn phim BD-L001 (engine/cine3d/ocean/BD-L001/{A,B,C}/film.json) theo từng khúc 600 khung trên nhiều runner,
+# ghép không nén lại từng đoạn và đăng A.mp4, B.mp4, C.mp4 (chỉ hình, chưa tiếng) vào release "bd-l001-render".
+# Tiếng, phụ đề, sơ đồ và bản giao được làm ở máy làm việc (docs/qa/BD-L001.md). Không đăng YouTube.
+on:
+  push:
+    branches: [main]
+    paths: ['engine/cine3d/ocean/BD-L001/**', '.github/workflows/render-bd-l001.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-bd-l001
+  cancel-in-progress: true
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/c3-ocean/lemo
+  LEMO: /home/runner/c3-ocean/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/c3-ocean/pw
+  TAG: bd-l001-render
+  CHUNK: 600
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: engine/cine3d/ocean/BD-L001, persist-credentials: false}
+      - id: m
+        run: |
+          m=$(python3 - <<'EOF'
+          import json, math, os
+          out = []
+          for seg in 'ABC':
+              F = json.load(open(f'engine/cine3d/ocean/BD-L001/{seg}/film.json'))
+              n = math.ceil(F['dur'] * F['fps']); c = int(os.environ['CHUNK'])
+              out += [{'seg': seg, 'f0': f, 'f1': min(n, f + c)} for f in range(0, n, c)]
+          print(json.dumps({'include': out}))
+          EOF
+          )
+          echo "matrix=$m" >> "$GITHUB_OUTPUT"; echo "$m" | python3 -c "import json,sys;print(len(json.load(sys.stdin)['include']),'chunks')"
+      - name: Release chứa kết quả
+        env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "BD-L001 render (chỉ hình)" --notes "Khúc hình BD-L001 do workflow render-bd-l001 tạo. Không phải bản phát hành."
+          for a in $(gh release view "$TAG" --json assets --jq '.assets[].name'); do gh release delete-asset "$TAG" "$a" -y; done
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine/cine3d
+            engine/assets
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/c3-ocean/lemo
+            /home/runner/c3-ocean/pw
+          key: lemo-${{ env.LEMO_SHA }}-pw
+      - name: Toolchain CPU đã ghim
+        working-directory: engine/cine3d
+        run: bash tools/ci_v2.sh setup
+      - name: Render khúc ${{ matrix.seg }} ${{ matrix.f0 }}-${{ matrix.f1 }}
+        working-directory: engine/cine3d
+        env: {SEG: '${{ matrix.seg }}', F0: '${{ matrix.f0 }}', F1: '${{ matrix.f1 }}'}
+        run: |
+          d="$RUNNER_TEMP/c"; mkdir -p "$d"
+          for i in 1 2; do
+            node tools/render_v2.mjs "ocean/BD-L001/$SEG/film.json" --f0 "$F0" --f1 "$F1" --fps 24 --w 1920 --h 1080 --profile FAST --dir "$d" > "$d.log" 2>&1 && break
+            echo "::warning::attempt $i failed: $(tail -c 400 "$d.log" | tr '\n' ' ')"; [ $i = 2 ] && exit 1
+          done
+          jq -c '{frames, s_per_frame, wall_s}' "$d/chunk.json" || true
+          tar -C "$d" -cf "$RUNNER_TEMP/${SEG}_$(printf %06d "$F0").tar" .
+      - name: Tải khúc lên release
+        env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', SEG: '${{ matrix.seg }}', F0: '${{ matrix.f0 }}'}
+        run: gh release upload "$TAG" "$RUNNER_TEMP/${SEG}_$(printf %06d "$F0").tar" --clobber
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: engine/cine3d, persist-credentials: false}
+      - name: Ghép từng đoạn (không nén lại) và đăng
+        working-directory: engine/cine3d
+        env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        run: |
+          command -v ffprobe >/dev/null || { sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; }
+          mkdir -p "$RUNNER_TEMP/dl"; gh release download "$TAG" -p '*.tar' -D "$RUNNER_TEMP/dl"
+          for seg in A B C; do
+            dirs=()
+            for t in "$RUNNER_TEMP"/dl/${seg}_*.tar; do x="${t%.tar}"; mkdir -p "$x"; tar -xf "$t" -C "$x"; dirs+=("$x"); done
+            node tools/assemble_v2.mjs "ocean/BD-L001/$seg/film.json" "${dirs[@]}" --out "$RUNNER_TEMP/$seg.mp4"
+            ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height -of csv=p=0 "$RUNNER_TEMP/$seg.mp4"
+          done
+          gh release upload "$TAG" "$RUNNER_TEMP/A.mp4" "$RUNNER_TEMP/B.mp4" "$RUNNER_TEMP/C.mp4" --clobber
+          for t in "$RUNNER_TEMP"/dl/*.tar; do gh release delete-asset "$TAG" "$(basename "$t")" -y; done

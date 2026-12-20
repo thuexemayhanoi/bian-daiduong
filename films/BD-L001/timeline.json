@@ -1,0 +1,571 @@
+{
+ "id": "BD-L001",
+ "fps": 24,
+ "total": 508.3,
+ "segments": {
+  "A": {
+   "t0": 0.0,
+   "t1": 43.78
+  },
+  "B": {
+   "t0": 43.78,
+   "t1": 143.68
+  },
+  "C": {
+   "t0": 143.68,
+   "t1": 508.3
+  }
+ },
+ "chapters": [
+  {
+   "ch": "c0",
+   "title": "Mở đầu",
+   "t0": 4.0,
+   "t1": 43.78,
+   "seg": "A",
+   "n": 0
+  },
+  {
+   "ch": "c1",
+   "title": "Nơi mặt trời không chạm tới",
+   "t0": 43.78,
+   "t1": 84.68,
+   "seg": "B",
+   "n": 1
+  },
+  {
+   "ch": "c1b",
+   "title": "Ánh sáng sống ở khắp nơi",
+   "t0": 84.68,
+   "t1": 143.68,
+   "seg": "B",
+   "n": 2
+  },
+  {
+   "ch": "c2",
+   "title": "Cá quỷ đen",
+   "t0": 143.68,
+   "t1": 210.99,
+   "seg": "C",
+   "n": 3
+  },
+  {
+   "ch": "c3",
+   "title": "Chiếc cần câu",
+   "t0": 210.99,
+   "t1": 248.54,
+   "seg": "C",
+   "n": 4
+  },
+  {
+   "ch": "c4",
+   "title": "Ngọn đèn sống",
+   "t0": 248.54,
+   "t1": 321.83,
+   "seg": "C",
+   "n": 5
+  },
+  {
+   "ch": "c5",
+   "title": "Vì sao phải phát sáng",
+   "t0": 321.83,
+   "t1": 359.3,
+   "seg": "C",
+   "n": 6
+  },
+  {
+   "ch": "c6",
+   "title": "Săn mồi bằng sự kiên nhẫn",
+   "t0": 359.3,
+   "t1": 406.18,
+   "seg": "C",
+   "n": 7
+  },
+  {
+   "ch": "c7",
+   "title": "Con đực tí hon",
+   "t0": 406.18,
+   "t1": 455.95,
+   "seg": "C",
+   "n": 8
+  },
+  {
+   "ch": "c8",
+   "title": "Những điều còn bí ẩn",
+   "t0": 455.95,
+   "t1": 499.3,
+   "seg": "C",
+   "n": 9
+  }
+ ],
+ "lines": [
+  {
+   "id": "l00",
+   "ch": "c0",
+   "t": 4.0,
+   "dur": 3.42,
+   "sub": "Hãy tưởng tượng bạn đang chìm dần xuống biển, sâu hơn, rồi sâu hơn nữa.",
+   "seg": "A"
+  },
+  {
+   "id": "l01",
+   "ch": "c0",
+   "t": 9.22,
+   "dur": 4.03,
+   "sub": "Ánh sáng nhạt dần, màu xanh biến mất, và cuối cùng chỉ còn lại bóng tối tuyệt đối.",
+   "seg": "A"
+  },
+  {
+   "id": "l02",
+   "ch": "c0",
+   "t": 15.05,
+   "dur": 4.79,
+   "sub": "Rồi giữa khoảng đen ấy, một đốm sáng nhỏ bỗng hiện ra, lơ lửng, khẽ đung đưa như đang mời gọi.",
+   "seg": "A"
+  },
+  {
+   "id": "l03",
+   "ch": "c0",
+   "t": 21.64,
+   "dur": 5.99,
+   "sub": "Đó không phải là một ngôi sao. Đó là chiếc đèn của một trong những loài cá kỳ lạ nhất hành tinh: cá cần câu biển sâu.",
+   "seg": "A"
+  },
+  {
+   "id": "l04",
+   "ch": "c0",
+   "t": 29.43,
+   "dur": 7.55,
+   "sub": "Chiếc đèn ấy hoạt động thế nào? Ai đã thắp sáng nó? Và vì sao một con cá lại cần mang đèn trên đầu? Hãy cùng lặn xuống để tìm câu trả lời.",
+   "seg": "A"
+  },
+  {
+   "id": "l05",
+   "ch": "c1",
+   "t": 48.28,
+   "dur": 2.33,
+   "sub": "Ánh nắng mặt trời chỉ xuyên được vài trăm mét nước biển.",
+   "seg": "B"
+  },
+  {
+   "id": "l06",
+   "ch": "c1",
+   "t": 52.41,
+   "dur": 5.79,
+   "sub": "Từ khoảng 200 đến 1.000 mét là tầng chạng vạng, nơi chỉ còn một chút ánh sáng xanh mờ nhạt rơi xuống từ phía trên.",
+   "seg": "B"
+  },
+  {
+   "id": "l07",
+   "ch": "c1",
+   "t": 60.0,
+   "dur": 5.87,
+   "sub": "Sâu hơn nữa, ánh sáng mặt trời biến mất hoàn toàn. Nước lạnh, áp suất đè nặng, và thức ăn vô cùng khan hiếm.",
+   "seg": "B"
+  },
+  {
+   "id": "l08",
+   "ch": "c1",
+   "t": 67.67,
+   "dur": 6.64,
+   "sub": "Thứ thức ăn phổ biến nhất ở đây là những mảnh vụn hữu cơ trôi xuống từ tầng nước phía trên, mà các nhà khoa học gọi là tuyết biển.",
+   "seg": "B"
+  },
+  {
+   "id": "l09",
+   "ch": "c1",
+   "t": 76.11,
+   "dur": 6.77,
+   "sub": "Trong thế giới không có mặt trời này, rất nhiều sinh vật tự tạo ra ánh sáng của riêng mình. Và cá cần câu là một trong những bậc thầy.",
+   "seg": "B"
+  },
+  {
+   "id": "l10",
+   "ch": "c1b",
+   "t": 89.18,
+   "dur": 2.73,
+   "sub": "Nhưng cá cần câu không hề đơn độc trong việc phát sáng.",
+   "seg": "B"
+  },
+  {
+   "id": "l11",
+   "ch": "c1b",
+   "t": 93.71,
+   "dur": 9.4,
+   "sub": "Năm 2017, hai nhà khoa học của MBARI đã phân tích hơn 350.000 lượt quan sát sinh vật ở vịnh Monterey, từ mặt nước xuống tới 4.000 mét.",
+   "seg": "B"
+  },
+  {
+   "id": "l12",
+   "ch": "c1b",
+   "t": 104.91,
+   "dur": 4.02,
+   "sub": "Kết quả: khoảng ba phần tư số sinh vật họ nhìn thấy có khả năng tự phát sáng.",
+   "seg": "B"
+  },
+  {
+   "id": "l13",
+   "ch": "c1b",
+   "t": 110.73,
+   "dur": 3.33,
+   "sub": "Điều bất ngờ hơn là tỉ lệ này gần như giống nhau ở mọi độ sâu.",
+   "seg": "B"
+  },
+  {
+   "id": "l14",
+   "ch": "c1b",
+   "t": 115.86,
+   "dur": 4.51,
+   "sub": "Ánh sáng sinh học là ánh sáng lạnh, sinh ra từ một phản ứng hóa học, gần như không tỏa nhiệt.",
+   "seg": "B"
+  },
+  {
+   "id": "l15",
+   "ch": "c1b",
+   "t": 122.17,
+   "dur": 5.6,
+   "sub": "Những chú cá đèn lồng nhỏ bé, chỉ dài cỡ một ngón tay, mang những chấm sáng li ti dọc thân như một chuỗi đèn.",
+   "seg": "B"
+  },
+  {
+   "id": "l16",
+   "ch": "c1b",
+   "t": 129.57,
+   "dur": 8.31,
+   "sub": "Ở dưới 2.000 mét, các nhà khoa học vẫn chưa xác định được 20–40% số sinh vật có phát sáng hay không. Biển sâu vẫn còn quá nhiều điều chưa biết.",
+   "seg": "B"
+  },
+  {
+   "id": "l17",
+   "ch": "c2",
+   "t": 148.18,
+   "dur": 3.62,
+   "sub": "Cá cần câu biển sâu có khoảng 180 loài, chia thành 11 họ.",
+   "seg": "C"
+  },
+  {
+   "id": "l18",
+   "ch": "c2",
+   "t": 153.6,
+   "dur": 4.4,
+   "sub": "Nổi tiếng nhất trong số đó là cá quỷ đen, tên khoa học Melanocetus johnsonii.",
+   "seg": "C"
+  },
+  {
+   "id": "l19",
+   "ch": "c2",
+   "t": 159.8,
+   "dur": 3.77,
+   "sub": "Con cái chỉ dài khoảng 15 cm, nhỏ hơn một bàn tay người lớn.",
+   "seg": "C"
+  },
+  {
+   "id": "l20",
+   "ch": "c2",
+   "t": 165.37,
+   "dur": 6.22,
+   "sub": "Thân nó tròn, da trơn và sẫm màu, cái miệng khổng lồ gần như dựng đứng, với những chiếc răng dài, nhọn và cong vào trong.",
+   "seg": "C"
+  },
+  {
+   "id": "l21",
+   "ch": "c2",
+   "t": 173.39,
+   "dur": 4.07,
+   "sub": "Trông thì đáng sợ, nhưng các chuyên gia nói rằng cơ thể nó phần lớn mềm và nhũn.",
+   "seg": "C"
+  },
+  {
+   "id": "l22",
+   "ch": "c2",
+   "t": 179.26,
+   "dur": 5.99,
+   "sub": "Loài cá này thường sống ở độ sâu từ khoảng 200 đến 2.000 mét, và cực kỳ hiếm khi được nhìn thấy khi còn sống.",
+   "seg": "C"
+  },
+  {
+   "id": "l23",
+   "ch": "c2",
+   "t": 187.05,
+   "dur": 11.41,
+   "sub": "Năm 2014, robot lặn của Viện Nghiên cứu Thủy cung Vịnh Monterey (MBARI) đã quay được nó ở độ sâu khoảng 580 mét. Đó là lần đầu tiên loài cá này được ghi hình trong môi trường sống tự nhiên.",
+   "seg": "C"
+  },
+  {
+   "id": "l24",
+   "ch": "c2",
+   "t": 200.26,
+   "dur": 8.93,
+   "sub": "Mười một năm sau, đầu năm 2025, các thợ lặn ở quần đảo Canary bất ngờ gặp một con bơi gần mặt nước. Lý do nó lên cao như vậy đến nay vẫn chưa rõ.",
+   "seg": "C"
+  },
+  {
+   "id": "l25",
+   "ch": "c3",
+   "t": 215.49,
+   "dur": 2.93,
+   "sub": "Điểm đặc biệt nhất của cá cần câu nằm ngay trên đầu nó.",
+   "seg": "C"
+  },
+  {
+   "id": "l26",
+   "ch": "c3",
+   "t": 220.22,
+   "dur": 4.39,
+   "sub": "Đó là một chiếc cần câu thật sự. Các nhà sinh học gọi phần cần là illicium.",
+   "seg": "C"
+  },
+  {
+   "id": "l27",
+   "ch": "c3",
+   "t": 226.41,
+   "dur": 5.47,
+   "sub": "Thực chất, nó là tia vây lưng đầu tiên, đã biến đổi qua hàng triệu năm tiến hóa thành một chiếc cần dài và linh hoạt.",
+   "seg": "C"
+  },
+  {
+   "id": "l28",
+   "ch": "c3",
+   "t": 233.68,
+   "dur": 5.01,
+   "sub": "Ở đầu cần là một bầu nhỏ gọi là esca. Và chính chiếc bầu này mới là nơi phát ra ánh sáng.",
+   "seg": "C"
+  },
+  {
+   "id": "l29",
+   "ch": "c3",
+   "t": 240.49,
+   "dur": 6.25,
+   "sub": "Hình dạng của bầu đèn khác nhau giữa các loài, đến mức các nhà khoa học có thể dựa vào nó để phân biệt từng loài cá cần câu.",
+   "seg": "C"
+  },
+  {
+   "id": "l30",
+   "ch": "c4",
+   "t": 253.04,
+   "dur": 3.05,
+   "sub": "Nhưng đây mới là điều bất ngờ nhất: con cá không tự phát sáng.",
+   "seg": "C"
+  },
+  {
+   "id": "l31",
+   "ch": "c4",
+   "t": 257.89,
+   "dur": 3.01,
+   "sub": "Ánh sáng đến từ vô số vi khuẩn phát quang sống bên trong bầu đèn.",
+   "seg": "C"
+  },
+  {
+   "id": "l32",
+   "ch": "c4",
+   "t": 262.7,
+   "dur": 8.49,
+   "sub": "Ở loài cá quỷ đen, đó là một loài vi khuẩn thuộc chi Enterovibrio, được các nhà khoa học đặt tên tạm là 'Candidatus Enterovibrio escacola', nghĩa là cư dân của bầu đèn.",
+   "seg": "C"
+  },
+  {
+   "id": "l33",
+   "ch": "c4",
+   "t": 272.99,
+   "dur": 4.83,
+   "sub": "Năm 2018, lần đầu tiên các nhà khoa học giải mã bộ gen của những vi khuẩn này.",
+   "seg": "C"
+  },
+  {
+   "id": "l34",
+   "ch": "c4",
+   "t": 279.62,
+   "dur": 7.82,
+   "sub": "Họ phát hiện bộ gen của chúng đã teo lại khoảng một nửa so với họ hàng sống tự do ngoài biển. Chúng mất gần hết khả năng tự tạo nhiều chất dinh dưỡng thiết yếu.",
+   "seg": "C"
+  },
+  {
+   "id": "l35",
+   "ch": "c4",
+   "t": 289.24,
+   "dur": 7.08,
+   "sub": "Điều đó gợi ý rằng con cá có lẽ đang nuôi chúng. Đổi lại, vi khuẩn thắp sáng cho chiếc đèn. Một cuộc trao đổi sòng phẳng giữa bóng tối.",
+   "seg": "C"
+  },
+  {
+   "id": "l36",
+   "ch": "c4",
+   "t": 298.12,
+   "dur": 8.18,
+   "sub": "Một nghiên cứu năm 2019 còn cho thấy cá con không thừa hưởng vi khuẩn từ mẹ. Có lẽ mỗi con cá phải tự thu nhận chúng từ nước biển xung quanh.",
+   "seg": "C"
+  },
+  {
+   "id": "l37",
+   "ch": "c4",
+   "t": 308.1,
+   "dur": 5.93,
+   "sub": "Làm thế nào những vi khuẩn bé xíu tìm được đúng chiếc bầu đèn giữa đại dương mênh mông, đến nay vẫn là một câu hỏi lớn.",
+   "seg": "C"
+  },
+  {
+   "id": "l38",
+   "ch": "c5",
+   "t": 326.33,
+   "dur": 2.11,
+   "sub": "Vậy con cá dùng ánh sáng ấy để làm gì?",
+   "seg": "C"
+  },
+  {
+   "id": "l39",
+   "ch": "c5",
+   "t": 330.24,
+   "dur": 7.57,
+   "sub": "Giả thuyết được nhiều người ủng hộ nhất là để dụ mồi. Ở nơi tối đen, một đốm sáng nhỏ rất dễ thu hút những con cá, con tôm tò mò bơi lại gần.",
+   "seg": "C"
+  },
+  {
+   "id": "l40",
+   "ch": "c5",
+   "t": 339.61,
+   "dur": 7.42,
+   "sub": "Nhưng cũng có những giả thuyết khác: ánh sáng có thể giúp đánh lạc hướng kẻ săn mồi, hoặc là tín hiệu để con đực tìm thấy con cái trong bóng tối.",
+   "seg": "C"
+  },
+  {
+   "id": "l41",
+   "ch": "c5",
+   "t": 348.83,
+   "dur": 8.67,
+   "sub": "Điều thú vị là chưa ai thực sự quan sát trực tiếp con cá dùng đèn để làm việc gì. Tất cả vẫn là những suy luận từ hình dạng cơ thể và vài lần quan sát hiếm hoi.",
+   "seg": "C"
+  },
+  {
+   "id": "l42",
+   "ch": "c6",
+   "t": 363.8,
+   "dur": 3.47,
+   "sub": "Ở nơi thức ăn khan hiếm, bơi đi tìm mồi là một việc rất tốn sức.",
+   "seg": "C"
+  },
+  {
+   "id": "l43",
+   "ch": "c6",
+   "t": 369.07,
+   "dur": 7.44,
+   "sub": "Vì vậy, các nhà khoa học cho rằng cá cần câu chọn một chiến thuật khác: lơ lửng thật yên, gần như bất động, và để chiếc đèn làm việc thay mình.",
+   "seg": "C"
+  },
+  {
+   "id": "l44",
+   "ch": "c6",
+   "t": 378.31,
+   "dur": 3.6,
+   "sub": "Khi một con mồi tiến lại đủ gần, cái miệng khổng lồ mở ra trong nháy mắt.",
+   "seg": "C"
+  },
+  {
+   "id": "l45",
+   "ch": "c6",
+   "t": 383.71,
+   "dur": 4.29,
+   "sub": "Những chiếc răng cong vào trong giống như một cái lồng: con mồi đã vào thì rất khó thoát ra.",
+   "seg": "C"
+  },
+  {
+   "id": "l46",
+   "ch": "c6",
+   "t": 389.8,
+   "dur": 9.58,
+   "sub": "Với cái miệng rộng và cơ thể co giãn, cá cần câu có thể nuốt được những con mồi có kích thước không hề nhỏ so với chính nó. Ở nơi mỗi bữa ăn đều quý giá, không thể bỏ lỡ cơ hội nào.",
+   "seg": "C"
+  },
+  {
+   "id": "l47",
+   "ch": "c7",
+   "t": 410.68,
+   "dur": 4.12,
+   "sub": "Tất cả những gì chúng ta vừa nói đều là về con cái. Còn con đực thì sao?",
+   "seg": "C"
+  },
+  {
+   "id": "l48",
+   "ch": "c7",
+   "t": 416.6,
+   "dur": 5.93,
+   "sub": "Con đực của cá quỷ đen nhỏ hơn con cái rất nhiều, chỉ vài cm, thân thon dài và không có chiếc đèn nào cả.",
+   "seg": "C"
+  },
+  {
+   "id": "l49",
+   "ch": "c7",
+   "t": 424.33,
+   "dur": 5.27,
+   "sub": "Bù lại, nó có cơ quan khứu giác rất lớn, có lẽ để đánh hơi tìm con cái giữa bóng tối mênh mông.",
+   "seg": "C"
+  },
+  {
+   "id": "l50",
+   "ch": "c7",
+   "t": 431.4,
+   "dur": 8.52,
+   "sub": "Có thể bạn từng nghe rằng cá cần câu đực sẽ cắn vào con cái rồi hòa làm một với nó mãi mãi. Điều đó có thật, nhưng chỉ ở một số họ cá cần câu khác.",
+   "seg": "C"
+  },
+  {
+   "id": "l51",
+   "ch": "c7",
+   "t": 441.72,
+   "dur": 9.43,
+   "sub": "Ở cá quỷ đen, con đực sống tự do suốt đời. Nó chỉ bám tạm thời vào con cái trong lúc giao phối, để lại những vết sẹo nhỏ mà các nhà khoa học tìm thấy trên cơ thể con cái.",
+   "seg": "C"
+  },
+  {
+   "id": "l52",
+   "ch": "c8",
+   "t": 460.45,
+   "dur": 4.27,
+   "sub": "Dù đã được biết đến từ thế kỷ 19, cá quỷ đen vẫn còn giữ rất nhiều bí mật.",
+   "seg": "C"
+  },
+  {
+   "id": "l53",
+   "ch": "c8",
+   "t": 466.52,
+   "dur": 7.17,
+   "sub": "Chúng ta chưa biết chắc con cá điều khiển độ sáng của chiếc đèn bằng cách nào, vi khuẩn vào bầu đèn từ lúc nào, hay mỗi con cá sống được bao lâu.",
+   "seg": "C"
+  },
+  {
+   "id": "l54",
+   "ch": "c8",
+   "t": 475.49,
+   "dur": 5.39,
+   "sub": "Mỗi lần có người nhìn thấy một con cá cần câu còn sống, đó lại là một sự kiện hiếm hoi của ngành hải dương học.",
+   "seg": "C"
+  },
+  {
+   "id": "l55",
+   "ch": "c8",
+   "t": 482.68,
+   "dur": 6.48,
+   "sub": "Và có lẽ ở đâu đó, ngay lúc này, dưới hàng nghìn mét nước, một chiếc đèn nhỏ vẫn đang lặng lẽ sáng lên trong bóng tối, chờ đợi.",
+   "seg": "C"
+  },
+  {
+   "id": "l56",
+   "ch": "c8",
+   "t": 490.96,
+   "dur": 6.54,
+   "sub": "Nếu bạn muốn tiếp tục khám phá những bí ẩn của đại dương, hãy theo dõi kênh Bí Ẩn Đại Dương. Hẹn gặp lại bạn ở độ sâu tiếp theo.",
+   "seg": "C"
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "DH002",
+   "t0": 52.11,
+   "t1": 67.27
+  },
+  {
+   "id": "DH005",
+   "t0": 219.92,
+   "t1": 240.09
+  }
+ ]
+}

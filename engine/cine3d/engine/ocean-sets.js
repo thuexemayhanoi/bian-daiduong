@@ -108,7 +108,7 @@ export function oceanSet(name, look, options={}) {
   if(sediment){
     bed.name='abyss-sediment-bed';
     // The directional engine light below is off. This local light stands for an instrument.
-    const lamp=new THREE.SpotLight('#d7e7ec',420,36,.63,.80,1.9);
+    const lamp=new THREE.SpotLight('#d7e7ec',420*Number(options.lamp??1),36,.63,.80,1.9);  // options.lamp scales the instrument light (darker abyss)
     lamp.name='abyss-instrument-light';
     lamp.position.set(-4,5,7);lamp.target.position.set(0,-.7,-4);G.add(lamp.target,lamp);
     const pebble=new THREE.IcosahedronGeometry(1,0),m=mat('#5b5855',.93);

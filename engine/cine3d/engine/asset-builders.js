@@ -96,7 +96,7 @@ function buildAnglerfish(def){
   const g=new THREE.Group(), skin=new THREE.MeshStandardMaterial({color:'#151c22',roughness:.76}), edge=new THREE.MeshStandardMaterial({color:'#333842',roughness:.74});
   const mouth=new THREE.MeshStandardMaterial({color:'#071013',roughness:.86});
   const tooth=new THREE.MeshStandardMaterial({color:'#ddd6b5',roughness:.66});
-  const light=new THREE.MeshStandardMaterial({color:'#caffde',emissive:'#81ffaf',emissiveIntensity:.8,roughness:.47});
+  const light=new THREE.MeshStandardMaterial({color:'#caffde',emissive:'#81ffaf',emissiveIntensity:2.4,roughness:.47});
   const eye=new THREE.MeshStandardMaterial({color:'#372e2c',roughness:.27});
   const socket=new THREE.MeshStandardMaterial({color:'#161718',roughness:.85});
   const body=new THREE.Group();g.add(body);
@@ -181,10 +181,13 @@ function buildAnglerfish(def){
   const pts=[new THREE.Vector3(0,0,.17),new THREE.Vector3(.001,.19,.22),new THREE.Vector3(.014,.25,.30),new THREE.Vector3(.034,.218,.414),new THREE.Vector3(.048,.141,.461)];
   add(lure,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),26,.026,8,false),edge,[0,0,0]);
   ell(lure,[.048,.136,.463],[.053,.040,.064],light);
+  // the esca actually lights the face: a small shadowless point light (world distance, so it survives film scaling)
+  const glow=new THREE.PointLight('#8dffc0',Number(def.esca_light??1.6),2.6,2);glow.position.set(.048,.136,.50);lure.add(glow);
   g.userData={id:def.id,parts:['body','jaw','tail','lure','fins','eyes','teeth']};
   return {group:g,update:(t,action='idle_swim')=>{
     z=Number(t)||0;const p=z*4,bite=action==='attack_surge';
     ellTail.rotation.y=Math.sin(p-.8)*(bite?.31:.12);lure.rotation.x=.05*Math.sin(p*.61);lure.rotation.z=.04*Math.sin(p*.79);
     jaw.rotation.x=bite?.51+.06*Math.sin(p):.19+.052*Math.sin(p*.7);body.rotation.z=.044*Math.sin(p*.51);
+    const pulse=.78+.22*Math.sin(z*1.3)*Math.sin(z*.37+1);light.emissiveIntensity=2.4*pulse;glow.intensity=Number(def.esca_light??1.6)*pulse;
   }};
 }
