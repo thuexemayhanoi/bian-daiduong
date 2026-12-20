@@ -906,39 +906,130 @@ export function buildSetDraft(def) {
         rock(tone(i%3),x,H(x,z)-.27,z,r,r*.36,r*.89);
       }
     }
-    if(p==='mesozoic'||p==='neogene'){
-      plane(tone(0),-.40,root,(x,z)=>p==='neogene'?.72*Math.sin(x*.094)+.39*Math.cos(z*.31)+.08*Math.sin(1.9*z+.045*x*x):.22*Math.sin(x*.18)+.39*Math.cos(z*.24));
-      scatter(34,42,.86);
-      if(p==='neogene'){
-        for(let i=0;i<15;i++)rock(tone(1+i%2),i*2.1-16,.48+R()*.42,-11+jitter(6),1.9+R(),.37+R()*.44,1.5+R());
-        for(let i=0;i<9;i++){
-          const x=jitter(28),z=jitter(27);
-          for(let j=0;j<3;j++)rock(tone(1+j%2),x+.38*j,.16+j*.12,z+.26*j,.62+j*.13,.13+(j%2)*.17,.83+j*.14);
-        }
-        for(let i=0;i<7;i++){const x=jitter(28),z=jitter(24)-2.5;kelp(x,z,.70+R()*1.30,tone(2),.51);}
-      }else{
-        // BC029: generalized shelf, with extinct cephalopod silhouettes as corroborating context.
-        // No index fossil/species attribution or conflation of two ages.
-        for(let i=0;i<14;i++){
-          const x=i<4?-2.7+i*1.6:jitter(19),z=i<4?3.9+(i%2)*1.2:jitter(18),ground=-.40+.22*Math.sin(x*.18)+.39*Math.cos(z*.24),g=group(x,ground+.081+R()*.066,z);
-          g.rotation.set(1.49,jitter(.28),R()*6.28);
-          const K=.60+R()*.66,n=39,pts=[];
-          for(let j=0;j<n;j++){
-            const u=j/(n-1),a=u*Math.PI*3.8,r=K*(.08+.61*u*u);
-            pts.push([Math.sin(a)*r,Math.cos(a)*r,0]);
-            if(j>16&&j%3===0)ell(tone(1),Math.sin(a)*r,Math.cos(a)*r,.02,.107*K,.1*K,.094*K,g);
+    if(p==='neogene'){
+      // An illustrative shelf with a rippled sandy channel between eroded benches.
+      const bed=(x,z)=>-.43+.33*Math.cos(.67*x+.13*z)+.21*Math.sin(.64*z+.36*x)
+        +.045*Math.sin(6.8*z+.28*x*x)+.095*Math.cos(1.5*x-.69*z);
+      const geo=new T.PlaneGeometry(42,42,212,212);
+      geo.rotateX(-Math.PI/2);
+      const pos=geo.attributes.position,colors=[];
+      for(let i=0;i<pos.count;i++){
+        const x=pos.getX(i),z=pos.getZ(i),y=bed(x,z);
+        pos.setY(i,y);
+        const sand=new T.Color('#b6a786').lerp(new T.Color('#556e62'),.28-.39*y+.19*Math.sin(.63*x+z)+.07*R());
+        const shaft=Math.sin(.73*x+.46*z+.47*Math.sin(z))*.16;
+        const wave=.77+shaft+.095*Math.sin(z*6.8+.28*x*x)+.1*Math.sin(3*x+.8*z)+.22*R();
+        colors.push(...sand.multiplyScalar(wave).toArray());
+      }
+      geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));geo.computeVertexNormals();
+      const floor=mesh(geo,tone(0),0,0,0);
+      floor.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.94});
+      floor.name='shelf';
+      // A continuous polygonal outcrop per bench, with ledges in the same mesh.
+      function bluff(x,z,w,h,l){
+        const v=[],c=[],ix=[],N=18,aspect=R()*6.28;
+        const slices=[[-.55,.82],[-.11,1],[.22,.93],[.25,.84],[.29,.95],[.51,.92],[.58,.73],[.63,.85],[.84,.74],[.96,.54],[1,0]];
+        for(const [i,[y,r]] of slices.entries()){
+          for(let j=0;j<N;j++){
+            const a=2*Math.PI*j/N,q=r*(1+.13*Math.sin(4*a+aspect)+.08*Math.sin(7*a)+.047*R());
+            v.push(w*(q*Math.cos(a)-.09*y),h*(y+.06*q*Math.sin(a*3+aspect)+.024*q*R()),l*q*Math.sin(a));
+            const color=new T.Color(['#555a50','#73664e','#967d59','#413d32','#77634e','#8b7c64','#4c4a3a','#87816b','#756f56','#606a46','#687553'][i]);
+            c.push(...color.multiplyScalar(.69+.44*R()).toArray());
+            if(!i)continue;
+            const a0=(i-1)*N+j,a1=(i-1)*N+(j+1)%N;
+            ix.push(a0,a0+N,a1,a1,a0+N,a1+N);
           }
-          line(i%2?tone(2):'#ae9874',pts,.095*K,g);
         }
-        for(let i=0;i<20;i++){
-          const x=jitter(24),z=-3-R()*9,s=.58+R()*.91;
-          rock(tone(i%3),x,-.12+.08*R(),z,s,s*.27,s*.81);
+        const b=new T.BufferGeometry();
+        b.setAttribute('position',new T.Float32BufferAttribute(v,3));b.setAttribute('color',new T.Float32BufferAttribute(c,3));
+        b.setIndex(ix);b.computeVertexNormals();
+        const block=mesh(b,tone(1),x,bed(x,z),z);
+        block.material=floor.material;block.name='bench';
+        // Blend the facet and shared normals to keep bedding legible without razor edges.
+        const flat=b.toNonIndexed(),rounded=flat.attributes.normal.clone();
+        flat.computeVertexNormals();
+        const normals=flat.attributes.normal;
+        for(let j=0;j<normals.count;j++){
+          const n=new T.Vector3().fromBufferAttribute(normals,j)
+            .lerp(new T.Vector3().fromBufferAttribute(rounded,j),.71).normalize();
+          normals.setXYZ(j,n.x,n.y,n.z);
         }
+        block.geometry=flat;
+        block.rotation.z=.06*Math.sin(z);
+      }
+      for(const s of [-1,1])for(let j=0;j<14;j++){
+        const z=6-j*1.32,x=s*(4.23+1.27*Math.cos(j*.77)+R()*2);
+        bluff(x,z,.9+R()*2,.68+R()*1.95,1.35+R());
+      }
+      for(let j=0;j<12;j++)bluff(j*2.3-12,-13+jitter(4),2.2+R(),2.1+R()*3,2+R());
+      const shell=new T.SphereGeometry(1,9,4,0,Math.PI*2,0,Math.PI*.49);
+      for(let i=0;i<240;i++){
+        const x=jitter(16),z=jitter(20)-2,w=.045+.24*R()**2;
+        const piece=rock(tone(i%2),x,bed(x,z)-.023,z,w,.51*w,.84*w);
+        piece.rotation.z=.2*Math.sin(i);
+        if(i%4===0){
+          const u=x+.49*Math.sin(i)+.21,k=z+.48*Math.cos(i);
+          const s=mesh(shell,i%8?'#bda886':'#ddd0af',u,bed(u,k)-.01,k,.103,.043,.127);
+          s.rotation.y=i*.61;
+        }
+      }
+      const gravel=new T.IcosahedronGeometry(1,0);
+      for(let i=0;i<780;i++){
+        const z=jitter(12),x=jitter(4)+1.04*Math.sin(2*z),w=.012+R()**3*.055;
+        const a=mesh(gravel,i%3?tone(1):'#5d5848',x,bed(x,z)-.006,z,w,w*.59,w*.76);
+        a.rotation.y=i*.7;
+      }
+      // Small tufts rooted in the channel margin. No taxonomic attribution.
+      for(let i=0;i<31;i++){
+        const x=(i%2?1:-1)*(1.05+R()*1.02),z=5-R()*14;
+        const tuft=group(x,bed(x,z)-.04,z);tuft.name='tuft';
+        for(let j=0;j<5;j++){
+          const a=1.257*j,h=.27+R()*.72;
+          const blade=mesh(new T.PlaneGeometry(.067,h,1,8),j%2?'#7c9553':'#638456',0,h/2,0,1,1,1,tuft);
+          const v=blade.geometry.attributes.position;
+          for(let k=0;k<v.count;k++){
+            const u=v.getY(k)/h+.5;
+            v.setX(k,v.getX(k)*(1-u**3)+u*u*h*.48+.048*Math.sin(u*7.5+j)*u);
+          }
+          blade.geometry.computeVertexNormals();
+          blade.rotation.y=a;
+          blade.material.emissive.set('#1c3017');
+        }
+        updates.push(t=>tuft.rotation.z=.22*Math.sin(1.7*t+.41*z));
+      }
+      dust(640,7,.39,.034,'#c5d7b7',26);
+    }
+    if(p==='mesozoic'){
+      plane(tone(0),-.40,root,(x,z)=>.22*Math.sin(x*.18)+.39*Math.cos(z*.24));
+      scatter(34,42,.86);
+      // BC029: generalized shelf, with extinct cephalopod silhouettes as corroborating context.
+      // No index fossil/species attribution or conflation of two ages.
+      for(let i=0;i<14;i++){
+        const x=i<4?-2.7+i*1.6:jitter(19),z=i<4?3.9+(i%2)*1.2:jitter(18),ground=-.40+.22*Math.sin(x*.18)+.39*Math.cos(z*.24),g=group(x,ground+.081+R()*.066,z);
+        g.rotation.set(1.49,jitter(.28),R()*6.28);
+        const K=.60+R()*.66,n=39,pts=[];
+        for(let j=0;j<n;j++){
+          const u=j/(n-1),a=u*Math.PI*3.8,r=K*(.08+.61*u*u);
+          pts.push([Math.sin(a)*r,Math.cos(a)*r,0]);
+          if(j>16&&j%3===0)ell(tone(1),Math.sin(a)*r,Math.cos(a)*r,.02,.107*K,.1*K,.094*K,g);
+        }
+        line(i%2?tone(2):'#ae9874',pts,.095*K,g);
+      }
+      for(let i=0;i<20;i++){
+        const x=jitter(24),z=-3-R()*9,s=.58+R()*.91;
+        rock(tone(i%3),x,-.12+.08*R(),z,s,s*.27,s*.81);
       }
       dust(190,18,.36,.076);
     }
   }
   if(!root.children.length)throw Error('Unhandled BC template: '+p);
+  if(p==='neogene'){
+    const background=new T.Color('#165569');
+    const cameras=[[[2.3,4.8,9],[0,.37,-2]],[[.3,1.25,4.5],[-2,.43,-2.2]],[[.1,12,4.2],[0,0,-1.8]]].map(([position,target])=>({position,target}));
+    const update=t=>updates.forEach(fn=>fn(t));
+    update(0);
+    return {group:root,update,background,fog:new T.FogExp2(background,.067),cameras};
+  }
   const bg=new T.Color(d.background), depth=Number(d.fogFar||46);
   const fog=new T.Fog(bg, d.fogNear??3, depth);
   const cameras=(d.cameras??[[[11,7,15],[0,.7,0]],[[-11,3.5,15],[0,1.1,-2]],[[.9,19,11],[0,0,0]]]).map(v=>({position:v[0],target:v[1]}));

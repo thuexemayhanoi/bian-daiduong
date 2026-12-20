@@ -193,3 +193,8 @@
 - Vòng 1 (2,712 s) bỏ khối hàm rời và sửa chiều quạt đuôi. Vòng 2 thêm viền cằm bám thiết diện, hạ độ bóng. Tỉ lệ mô hình SV036/SV069 đo lại là 6:1. Hai đoạn xem song song, máy riêng từng con. FAST CPU 2.786 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv069). Cá voi tấm sừng 2,5 m minh họa, lưng thuôn, cằm liền thân, thùy đuôi ngang quạt lên xuống. Viền sáng lưng và bóng dưới gốc vây còn chi tiết. Không thấy xuyên hình. Chỉ gợi hàng tấm sừng, chưa thể đếm từ cảnh rộng.
 - Đã qua test-assets SV036 SV069 SV001 SV019 SV020 SV067 SV062 SV068 SV070 SV074 SV077 và test-ocean. Tìm thấy hàm sideBend của SV068 bị bỏ khi dọn mô hình cũ. Đã khôi phục trước gộp và chạy lại toàn kho. 16 đạt, 140 cần sửa/kiểm, 5 chờ nghe. Tiếp BC030 và SV051.
 - Chạy thêm `node engine/cine3d/tools/test-assets.mjs $(node -p "require('./engine/assets/catalog.json').map(s=>s.id).join(' ')")` qua 161 mã về kỹ thuật. Lệnh chỉ xác nhận cấu trúc SVG đối với AT001–005. Chưa chấm nghe.
+
+### BD-L021 · lô 2 · BC030
+
+- SV036 và SV069 vào main qua [#7](https://github.com/thuexemayhanoi/bian-daiduong/pull/7) ở 193abdd. BC030 sửa ba vòng, tách vỏ sò, làm mềm cạnh vỉa và tăng sáng lá. FAST CPU 5,734 / 6,576 / 6,747 s. [Trước/sau, điểm, lệnh](ASSETS.md#qa-bc030). Còn cạnh đa giác khi nhìn gần. Đã xem 24/24 khung thử, máy không chạm vỉa.
+- Test 40 vỉa, 31 gốc lá bám đáy và chuyển động, hồi quy BC029 BC031 SV036 SV069, test-ocean và test-assets đủ 161 mã đều qua. 17 đạt, 139 còn sửa/kiểm và 5 chờ nghe. Tiếp SV051. Chi phí API 0.
