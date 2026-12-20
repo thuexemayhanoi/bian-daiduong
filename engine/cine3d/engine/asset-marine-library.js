@@ -44,8 +44,16 @@ export function makeExtraMarine(def){
    let seed=67012;const r=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
    const lobes=[[-.20,.02,-.14,.30],[.14,.09,.12,.27],[.13,-.13,-.28,.21],[-.10,-.07,.26,.18]];
    const veil=M('#e9efe9',{roughness:.9,transparent:true,opacity:.10,depthWrite:false,emissive:'#7d8783',emissiveIntensity:.06});
+   const veilShape=new THREE.SphereGeometry(1,18,12);
+   const xyz=veilShape.attributes.position;
+   for(let i=0;i<xyz.count;i++){
+     const x=xyz.getX(i),y=xyz.getY(i),z=xyz.getZ(i);
+     const ripple=1+.16*Math.sin(3.8*x+2.7*y)*Math.cos(4.1*z-2*y)+.09*Math.sin(6*x-3*y+2*z);
+     xyz.setXYZ(i,x*ripple,y*ripple,z*ripple);
+   }
+   veilShape.computeVertexNormals();
    for(const [x,y,z,radius] of lobes){
-     const v=mesh(body,new THREE.SphereGeometry(1,18,12),veil,[x,y,z],[radius*1.05,radius*.62,radius*.95]);v.castShadow=false;
+     const v=mesh(body,veilShape,veil,[x,y,z],[radius*1.05,radius*.62,radius*.95]);v.castShadow=false;
      for(let n=0;n<46;n++){
        const a=r()*Math.PI*2,h=2*r()-1,k=radius*Math.cbrt(r()),q=Math.sqrt(1-h*h);
        const size=.008+.034*r()**2;

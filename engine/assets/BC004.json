@@ -1,1 +1,1 @@
-{"id":"BC004","type":"set","preset":"twilight_zone","background":"#112c48","options":{"seed":9104,"waterFX":"basic","midwaterColumn":true},"label":"CGI tầng chạng vạng · khoảng 200–1.000 m","compiled_preview_only":true}
+{"id":"BC004","type":"set","preset":"twilight_zone","background":"#112c48","options":{"seed":9104,"waterFX":"basic","midwaterColumn":true,"midwaterSnowDepth":true},"label":"CGI tầng chạng vạng · khoảng 200–1.000 m","compiled_preview_only":true}

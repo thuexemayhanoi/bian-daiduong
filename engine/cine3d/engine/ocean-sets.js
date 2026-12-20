@@ -17,7 +17,7 @@ function mesh(g, geo, m, p, s) {
   x.receiveShadow=true; g.add(x); return x;
 }
 // Open-water twilight, optional to preserve the framing of legacy scenes.
-function twilightColumn(r, mode){
+function twilightColumn(r, mode, depthLayer=false){
   const group=new THREE.Group();
   const horizon=new THREE.Mesh(new THREE.SphereGeometry(145,32,18),new THREE.ShaderMaterial({
     side:THREE.BackSide,depthWrite:false,fog:false,toneMapped:false,
@@ -47,7 +47,7 @@ function twilightColumn(r, mode){
     sprite.minFilter=sprite.magFilter=THREE.LinearFilter;sprite.needsUpdate=true;
     for(const [count,width,range,radius,opacity,speed] of [
       [mode==='full'?600:240,60,52,.105,.41,.22],
-      [mode==='full'?180:72,26,21,.135,.40,.39],
+      [mode==='full'?180:72,depthLayer?16:26,depthLayer?14:21,depthLayer?.15:.135,depthLayer?.47:.40,.39],
     ]){
       const points=new Float32Array(count*3);
       for(let i=0;i<count;i++){
@@ -83,7 +83,7 @@ export function oceanSet(name, look, options={}) {
   const G=new THREE.Group(), r=rng(Number(options.seed??741)>>>0), props={};
   const mode=options.waterFX??'basic';
   if(!['off','basic','full'].includes(mode))throw new Error('invalid waterFX');
-  if(name==='twilight_zone'&&options.midwaterColumn===true)return twilightColumn(r,mode);
+  if(name==='twilight_zone'&&options.midwaterColumn===true)return twilightColumn(r,mode,options.midwaterSnowDepth===true);
   const sediment=name==='abyss_plain'&&options.abyssSediment===true;
   const movers=[], beams=[], drifting=[];
   const rock=new THREE.IcosahedronGeometry(1,1);
