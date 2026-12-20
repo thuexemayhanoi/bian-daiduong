@@ -1,3 +1,4 @@
+import { neogeneAnimal } from './asset-neogene.js';
 import * as THREE from 'three';
 
 const TAU=2*Math.PI;
@@ -78,49 +79,6 @@ function turtle(p,mode){
  }
  const tail=obj(p,0,-.07,-.78); egg(tail,skin,[0,0,-.15],[.08,.065,.23]);
  return (t,q)=>{const f=q==='attack_surge'?1.3:.87;for(const [o,s,r] of joints){o.rotation.z=s*.43*bent(t*3.6+r*.8,f);o.rotation.y=s*.13*bent(t*3.6+r*.8,f);} swim(tail,p,t,q);};
-}
-function whale(p,style){
- const hum=style==='hump',haf=style==='haf',foss=style==='fossil';
- const skin=mat(haf?'#47564c':hum?'#435868':foss?'#536864':'#677983');
- const pale=mat(hum?'#d3cfbd':foss?'#aaa98c':'#a1adac'),dark=mat('#242f31');
- const w=hum?.43:style==='dolphin'?.31:.41;
- loft(p,skin,[[-1.57,.03,.04,-.06],[-1.37,.095,.09,-.02],[-1.03,.18,.21,0],[-.68,w*.86,.31,.03],[-.27,w,.40,.05],[.18,w,.36,.058],[.56,w*.89,.26,.07],[.83,w*.65,.18,.076],[1.05,w*.32,.105,.077],[1.12,.008,.008,.06]]);
- if(style==='dolphin'){
-  egg(p,skin,[0,.057,1.03],[.18,.13,.29]);
-  egg(p,pale,[0,-.061,1.10],[.13,.058,.239]);
- }else{
-  if(foss){
-   egg(p,pale,[0,-.113,.64],[w*.65,.085,.47]);
-   // Illustrative visible baleen fringe, not a reproduced fossil plate count.
-   const baleen=mat('#706d55');
-   for(const side of [-1,1])for(let i=0;i<16;i++){
-    const z=.48+.031*i, x=side*w*(.78-.22*(i/16)**2);
-    line(p,baleen,[[x,-.103,z],[x*.965,-.147,z+.012]],.004,5);
-   }
-  }else egg(p,pale,[0,-.14,.63],[w*.73,.136,.43]);
-  const lim=hum?5:3;
-  for(let i=-lim;i<=lim;i++){const x=i*.042;line(p,dark,[[x,-.169,.31],[x*.98,-.225,.55],[x*.73,-.225,.79]],.005,7);}
- }
- for(const s of [-1,1]){
-  eye(p,s*w*.82,.068,.73,.035);
-  line(p,dark,[[s*w*.86,-.038,.61],[s*w*.66,-.038,.86],[s*w*.30,-.065,1.065]],.011,7);
- }
- const dorsal=obj(p,0,.29,-.54);
- const f=blade(dorsal,skin,[[.38,0],[.11,style==='dolphin'?.48:foss?.13:.20],[-.19,.19],[-.30,0]]);
- f.rotation.y=Math.PI/2;
- const pecs=[];
- for(const s of [-1,1]){
-  const o=obj(p,s*w*.74,-.108,.33);foil(o,hum?pale:skin,s,hum?1.15:.56,hum?.69:.43);pecs.push([o,s]);
- }
- if(hum){
-  for(const s of [-1,1])for(let j=0;j<4;j++)egg(p,skin,[s*(.07+.036*j),.18-.022*j,.91-.06*j],[.049,.044,.060]);
- }
- if(haf){
-  const lip=egg(p,dark,[0,-.104,1.02],[.262,.079,.078]);lip.rotation.x=.19;
-  egg(p,skin,[0,.03,.93],[.295,.117,.205]);
- }
- const j=obj(p,0,-.06,-1.40);htail(j,skin,hum?.75:.58,.43);
- return(t,q)=>{swim(j,p,t,q,'horizontal');for(const [o,s] of pecs)o.rotation.z=s*.17*bent(t*3.2+(s>0?.25:0));if(haf)p.rotation.x=.075*bent(t*1.7);};
 }
 const sideBend=s=>s*.29;
 function seal(p){
@@ -1041,11 +999,12 @@ function refinedBaitSchool(p){
 const make={
  SV061:aspidocheloneIsland,SV062:refinedHafgufa,SV063:p=>refinedLegendSerpent(p,true),
  SV064:p=>refinedLegendSerpent(p,false),SV065:refinedMerfolk,SV066:refinedBaitSchool,SV068:seal,
- SV069:p=>whale(p,'fossil'),SV070:snail,SV071:amphipod,SV072:refinedVent,SV073:refinedGreenTurtle,
+ SV070:snail,SV071:amphipod,SV072:refinedVent,SV073:refinedGreenTurtle,
  SV074:refinedBottlenose,SV075:refinedMoonJellies,SV076:refinedLongfinShoal,SV077:refinedHumpback,
  SV078:refinedBottomPair,SV079:refinedCoralAnemone,SV080:refinedGull,
 };
 export function buildMiscSVDraft(def){
+ if(def.id==='SV069')return neogeneAnimal(true);
  const spawn=make[def.id];if(!spawn)throw new Error('Unknown miscellaneous marine draft: '+def.id);
  const group=new THREE.Group(),model=obj(group);const pose=spawn(model);
  function update(t,act='idle_swim'){if(!Number.isFinite(t))throw new RangeError('Pose time must be finite');pose(t,act);group.updateMatrixWorld(true);}

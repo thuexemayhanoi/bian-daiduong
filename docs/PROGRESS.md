@@ -182,3 +182,14 @@
 
 - Vòng 1 (2,908 s) thêm màng và tia vây, mắt và đường hàm. Vòng 2 hạ sắc độ vùng khứu giác và tăng hắt bụng. Ảnh và 24 PNG SV019 sau tách hàm tính thiết diện giống từng byte so với lần duyệt. FAST CPU 2.99 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv020). Mẫu đực 25 mm, thon, mắt và vùng khứu giác riêng, không có cần hay đèn. Ánh viền lưng và hắt nhẹ dưới hàm giữ chi tiết vây. Đuôi quẫy ngang, không thấy xuyên hay cắt. Cần kiểm lại kích thước hiển thị khi đứng cạnh cá cái ở C17.
 - Đã qua test-assets SV020 SV019 SV036 SV001 SV067 và test-ocean. SV019 đã vào main qua [#5](https://github.com/thuexemayhanoi/bian-daiduong/pull/5), 10d957b. 14 đạt, 142 cần sửa/kiểm và 5 chờ nghe. Tiếp SV036, SV069, BC030, SV051.
+
+### BD-L021 · lô 2 · SV036
+
+- Đợt sau kiểm kê. Vòng 1 (3,458 s) thay thân và vây, vòng 2 đưa máy gần hơn. Theo phương án Cooper, đầu đến mép mang sau 29,67%, đuôi cao 24,00%, vây lưng nhô 9,04% chiều dài. Đây là chọn lựa tạo hình trong các giả thuyết nêu ở hồ sơ. FAST CPU 3.467 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv036). Tái dựng giả thuyết 15 m. Năm khe mang mỗi bên bám thiết diện. Lưng xanh xám, bụng nhạt, bóng vây ngực rõ. Đuôi quẫy ngang, không cắt khung. Chỉ chấm bơi, miệng đóng và chưa có hoạt cảnh săn.
+- Đã qua test-assets SV036 SV069 SV001 SV019 SV020 SV067 SV062 SV068 SV070 SV074 SV077 và test-ocean. SV020 đã vào main qua [#6](https://github.com/thuexemayhanoi/bian-daiduong/pull/6), 9270d3d. Cả 6 mẫu 3D BD-L001 đã đạt bài thử riêng.
+
+### BD-L021 · lô 2 · SV069
+
+- Vòng 1 (2,712 s) bỏ khối hàm rời và sửa chiều quạt đuôi. Vòng 2 thêm viền cằm bám thiết diện, hạ độ bóng. Tỉ lệ mô hình SV036/SV069 đo lại là 6:1. Hai đoạn xem song song, máy riêng từng con. FAST CPU 2.786 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv069). Cá voi tấm sừng 2,5 m minh họa, lưng thuôn, cằm liền thân, thùy đuôi ngang quạt lên xuống. Viền sáng lưng và bóng dưới gốc vây còn chi tiết. Không thấy xuyên hình. Chỉ gợi hàng tấm sừng, chưa thể đếm từ cảnh rộng.
+- Đã qua test-assets SV036 SV069 SV001 SV019 SV020 SV067 SV062 SV068 SV070 SV074 SV077 và test-ocean. Tìm thấy hàm sideBend của SV068 bị bỏ khi dọn mô hình cũ. Đã khôi phục trước gộp và chạy lại toàn kho. 16 đạt, 140 cần sửa/kiểm, 5 chờ nghe. Tiếp BC030 và SV051.
+- Chạy thêm `node engine/cine3d/tools/test-assets.mjs $(node -p "require('./engine/assets/catalog.json').map(s=>s.id).join(' ')")` qua 161 mã về kỹ thuật. Lệnh chỉ xác nhận cấu trúc SVG đối với AT001–005. Chưa chấm nghe.

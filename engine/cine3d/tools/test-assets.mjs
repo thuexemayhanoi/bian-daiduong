@@ -48,6 +48,26 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV036'||id==='SV069'){
+   const whale=id==='SV069',fin=g.getObjectByName('fluke');
+   const bounds=o=>new THREE.Box3().setFromObject(o);
+   const rest=bounds(g),len=rest.max.z-rest.min.z;
+   const rig=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
+   assert(Math.abs(bounds(rig).getSize(new THREE.Vector3()).z-(whale?2.5:15))<1e-6);
+   if(!whale){
+     const gills=g.getObjectsByProperty('name','gill');
+     assert.equal(gills.length,10);
+     const last=Math.min(...gills.map(o=>bounds(o).min.z));
+     const head=(rest.max.z-last)/len;
+     const tail=bounds(fin).getSize(new THREE.Vector3()).y/len;
+     const dorsal=(bounds(g.getObjectByName('dorsal')).max.y-bounds(g.getObjectByName('torso')).max.y)/len;
+     assert(Math.abs(head-.29)<.016&&Math.abs(tail-.24)<.012&&Math.abs(dorsal-.10)<.015);
+     console.log('SV036 head, caudal height, exposed dorsal / total length',head,tail,dorsal);
+   }
+   tick(.54,'cruise');
+   assert(Math.abs(fin.rotation[whale?'x':'y'])>.1);
+   assert.equal(fin.rotation[whale?'y':'x'],0);
+ }
  if(id==='SV020'){
    const rig=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
    assert(Math.abs(new THREE.Box3().setFromObject(rig).getSize(new THREE.Vector3()).z-.025)<1e-6);

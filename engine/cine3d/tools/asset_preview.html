@@ -40,7 +40,8 @@ try{
   const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const envType=a.type==='set'||a.type==='effect';
-  const macro=a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
+  const large=a.id==='SV036'||a.id==='SV069';
+  const macro=large||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
   const stage=a.id==='SV001'&&new URL(location.href).searchParams.has('stage');
   const modelLength=stage?10*a.length_m:a.length_m;
   const macroScale=macro?modelLength/.025:1;
@@ -59,7 +60,7 @@ try{
     key.position.multiplyScalar(.015*macroScale);key.target.position.set(0,.06+modelLength*.23,0);key.position.add(key.target.position);scene.add(key.target);
     key.shadow.camera.updateProjectionMatrix();key.shadow.normalBias=.000015*macroScale;key.shadow.bias=-.00004;
     rim.color.set('#9bd2eb');rim.intensity=2.05;
-    if(a.id==='SV001'||a.id==='SV020'){
+    if(large||a.id==='SV001'||a.id==='SV020'){
       rim.intensity=4;amb.groundColor.set('#7993a0');
       const bounce=new THREE.DirectionalLight('#bdcfde',.8);bounce.position.set(-5,-3,1);scene.add(bounce);
     }
@@ -91,7 +92,7 @@ try{
     if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
     else if(a.options?.abyssSediment)scene.fog=new THREE.Fog(env.fog.color,env.fog.near,env.fog.far);
   } else {
-    if(macro)scene.background=new THREE.Color('#25495d');else scene.add(ground);
+    if(macro)scene.background=new THREE.Color(large?'#19415b':'#25495d');else scene.add(ground);
     if(a.builder==='engine-kind'){model=makeCharacter(LOOKS.photoreal,{...a.spec});tick=(t,act)=>pose(model,{T:t,u:.63,action:act});}
     else{const o=buildPreviewAsset(a);model=o.group;tick=o.update;}
     const box=new THREE.Box3().setFromObject(model);
@@ -126,7 +127,7 @@ try{
       }
       camera.position.copy(center).addScaledVector(out,Math.max(macro?.004:.015,dist)*(macro?1.20:1.17));
     }else camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);
-    camera.near=macro?.0004:.001;
+    camera.near=large?.02:macro?.0004:.001;
     camera.far=macro?.25*macroScale:Math.max(430,camera.position.distanceTo(center)+span*2);
     camera.lookAt(center);
    }
@@ -135,13 +136,13 @@ try{
      const floor=canvas.height-(macro?13:20);
      if(macro){
        // Calibrated at the focal plane, independent of the animal's angle and distance.
-       const mm=a.length_m>=.08?10:a.length_m>=.025?5:2;
+       const mm=large?(a.length_m>6?2000:500):a.length_m>=.08?10:a.length_m>=.025?5:2;
        const center=new THREE.Box3().setFromObject(model).getCenter(new THREE.Vector3());
        const len=mm*.001*(stage?10:1)*canvas.height/(2*Math.tan(camera.fov*Math.PI/360)*center.distanceTo(camera.position));
        ctx.strokeStyle='#f8deaf';ctx.lineWidth=2;ctx.beginPath();
        ctx.moveTo(11,floor-4);ctx.lineTo(11,floor+3);ctx.moveTo(11,floor);ctx.lineTo(11+len,floor);
        ctx.lineTo(11+len,floor+3);ctx.lineTo(11+len,floor-4);ctx.stroke();
-       ctx.fillStyle='#ffedc8';ctx.font='12px sans-serif';ctx.fillText(mm+' mm',17+len,floor+3);
+       ctx.fillStyle='#ffedc8';ctx.font='12px sans-serif';ctx.fillText(large?(mm/1000)+' m':mm+' mm',17+len,floor+3);
      }else{
        const m=Math.max(1.8,a.length_m), px=83/m,x=canvas.width-100;
        ctx.fillStyle='#132a32dd';ctx.fillRect(x-7,floor-95,103,100);
@@ -222,7 +223,7 @@ try{
         if(envType)throw Error('No clip path for '+id);
         const yaw=.58+1.21*ease;
         const axis=new THREE.Vector3(Math.sin(yaw),.14,Math.cos(yaw)).normalize();
-        camera.position.copy(pivot).addScaledVector(axis,span*(1.75-.15*ease));
+        camera.position.copy(pivot).addScaledVector(axis,span*(large?1.49-.12*ease:1.75-.15*ease));
         camera.lookAt(pivot);
         camera.updateMatrixWorld();
         const b=new THREE.Box3().setFromObject(model);
