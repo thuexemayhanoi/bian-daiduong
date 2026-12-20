@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.944,
+  "elapsed_sec": 2.742,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8520,
-    8520,
-    8520,
-    8520,
-    8520,
-    8520
+    14488,
+    14488,
+    14488,
+    14488,
+    14488,
+    14488
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.3439175841922354,
+      0.5746790689947521
+    ],
+    "area": [
+      1258,
+      3070
+    ],
+    "meanEncodedLuma": [
+      96.07675198696901,
+      106.58376391096968
+    ],
+    "maxFrameLumaStep": 0.7327998407383944,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Thân lượn liền, sáu nếp mang, răng ba nhánh sơ bộ và đuôi lệch. Vây cuối thân còn thẳng cạnh; cần kiểm vị trí nếp mang, đầu, bộ vây và chuyển động theo mẫu thật.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7317936341572331
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Rìa lưng sáng trên nền lam, bóng bên dưới từng nếp mang và gốc vây. Vây hậu môn và đuôi đổi hướng cùng thân. Nếp mang khá đều, không dùng thay hình giải phẫu.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV012.jpg",
+  "rounds": [
+    "2,703 s đặt lại đầu và bộ vây, sửa cắt đuôi",
+    "2,842 s nối má, dựng mép mang",
+    "2,742 s tăng tách nền và sửa chân răng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "4ebb3e362ba4275de0e81e8b8fc2d9a47a220e10a2ef6b3fe69a911c66eed4d9",
+    "mean_luma_0_12_23": [
+      68.135,
+      68.52,
+      68.628
+    ],
+    "max_mean_luma_step": 0.0696,
+    "pixels_luma_lt_3": 3,
+    "pixels_any_channel_ge_250": 0
+  }
 }

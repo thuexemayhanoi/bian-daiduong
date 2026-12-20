@@ -298,3 +298,28 @@
 
 - 2,389 s thay thân và vây dọc · 2,290 s nối đường môi, thu mắt và giảm biên độ vây. Đối chiếu ảnh Careproctus kamikawai của MBARI để chọn dáng trong họ Liparidae. Đầu tròn, thân thuôn về sau, vùng phình trước đến gốc vây dài khoảng một phần tư trục. Gốc cặp vây ngực và đuôi nằm trong thân ở 288 lần kiểm qua 96 tư thế. FAST CPU 2.29 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv010). Nền hồng không cháy trên lưng, thấy ánh bên và bóng dưới má. Vây ngực xòe, vây lưng và hậu môn theo sóng đuôi. Không mô phỏng đĩa bám hay hành vi đào bùn.
 - Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. Qua thêm test-assets toàn kho 161. Tổng trên nhánh 37 đạt, 119 cần sửa hoặc kiểm, 5 chờ nghe. BC018 riêng [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17) chưa gộp. Tính cả nhánh đó có 38 mã đạt QA và 118 cần sửa hoặc kiểm. Lô kế SV011–015. Chi phí API 0.
+
+### Lô 7 · SV011
+
+- 3,373 s thay thân và đuôi · 3,479 s nối má, đổi thước và tư thế há miệng · 3,441 s neo răng và nối họng. Ảnh và hình nhìn ngang cho khoảng mõm tới mắt gần 15% chiều dài, mô hình 0,47/3,2. Năm khe mang mỗi bên. Kiểm chân của 40 chóp răng bằng tia ở tư thế cuối. Khe dọc nhỏ nhất giữa hai hàng 0,0544 đơn vị qua 96 tư thế. FAST CPU 3.441 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv011). Mõm dẹt, da hồng, đuôi dài lệch. Ánh lưng liên tục qua hai vây thấp và bóng dưới mõm vẫn thấy hàng răng. Hàm chỉ trượt nhẹ lúc bơi, chưa diễn lại toàn bộ pha bắt mồi.
+- Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean. SV006–010 đã vào main ở 4fac659 qua [#19](https://github.com/thuexemayhanoi/bian-daiduong/pull/19).
+
+### Lô 7 · SV012
+
+- 2,703 s đặt lại đầu và bộ vây, sửa cắt đuôi · 2,842 s nối má, dựng mép mang · 2,742 s tăng tách nền và sửa chân răng. Sáu nếp mang mỗi bên nằm trước vây ngực. Thân dài, bề cao đoạn giữa xấp xỉ 7% dọc trục, vây lưng lùi vào phần ba sau theo hình nhìn nghiêng. 120 chóp răng kiểm chân bằng tia ở tư thế cuối, khe dọc nhỏ nhất 0,0568 qua 96 tư thế. FAST CPU 2.742 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv012). Rìa lưng sáng trên nền lam, bóng bên dưới từng nếp mang và gốc vây. Vây hậu môn và đuôi đổi hướng cùng thân. Nếp mang khá đều, không dùng thay hình giải phẫu.
+- Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean.
+
+### Lô 7 · SV013
+
+- 13,000 s thay cụm, nền và lá mang · 9,873 s tăng kích thước tán, giảm số cạnh và đưa máy gần hơn. MBARI cho thấy nhiều cỡ ống và tán cong dài hơn đường kính miệng vài lần. Mẫu 23 ống có tán vươn khoảng 3,8 lần đường kính khi mở. Chiều cao 1,6 m tính cả đá. Khoảng hở nhỏ nhất giữa ống 0,0219 đơn vị ở 241 cao độ, gốc không dịch ở 96 tư thế. FAST CPU 9.873 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv013). Ánh tản trên ống trắng, bóng giữa các gốc và trên đá. Tán đỏ cong, có thể khuất một phần sau ống khác. Co tán giản lược, đá nền còn cạnh.
+- Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean. Giữ Matrix nguyên vẹn.
+
+### Lô 7 · SV014
+
+- 5,935 s dựng lại giáp và mắt, thấy thân xuyên giáp · 5,991 s thu lõi và nối đốt đuôi · 6,088 s làm rõ mép giáp bằng bóng và giảm đèn bù. Đối chiếu thân bầu, mắt bên và râu phân đốt theo ảnh Bathynomus. Rộng tối đa xấp xỉ 0,87 trên chiều dài thân 1,96, không tính râu. 0,37 m trong preview đo trọn trục z có râu. Bảy giáp ngực, năm đốt bụng, bảy đôi chân. Hộp bao các bàn chân kề cùng bên cách tối thiểu 0,0256 đơn vị qua 96 tư thế. FAST CPU 6.088 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv014). Viền sáng và bóng dưới từng giáp, mắt đen tách trán, chân và râu cử động. Không còn mảng thân xuyên giáp như lượt đầu. Mẫu bước tại chỗ, chưa thử vùi bùn.
+- Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean. Cần kiểm tiếp xúc và bóng trên nền thật khi ghép cảnh.
+
+### Lô 7 · SV015
+
+- 5,633 s thay mũ, thùy và 12 xúc tu · 6,080 s làm tròn mũ và tăng độ rõ đầu xúc tu. Đối chiếu hình Periphylla có mũ ngang rộng hơn chiều cao phần vòm. Mẫu rộng 0,91 trên chiều cao vòm 0,66, thước 22 cm đo cả xúc tu. Kiểm 12 xúc tu tại 39 tiết diện tương ứng qua 96 tư thế, khoảng hở nhỏ nhất đo được 0,0844 đơn vị. FAST CPU 6.08 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv015). Mũ trong có gờ và lõi đỏ, ánh rìa dịch liên tục, thấy bóng ở dưới các thùy. Xúc tu chồng hình chiếu lúc nghiêng. Chưa mô phỏng phát quang tự vệ hoặc khúc xạ.
+- Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean. Qua thêm test-assets toàn kho. Trên nhánh có 42 mã đạt gồm 8 DH, 114 cần sửa hoặc kiểm, 5 chờ nghe. BC018 đạt riêng ở [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17), chưa gộp. Tính cả nhánh đó có 43 đạt và 113 cần sửa hoặc kiểm. Lô kế SV016, SV017, SV018, SV022, SV023. API 0.
