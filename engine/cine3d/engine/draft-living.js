@@ -795,6 +795,78 @@ function livingWhales(d,g,upd){
  }
  upd.push((t,q)=>{tailRoot.rotation.x=.24*q*Math.sin(t*3.71);root.rotation.x=.067*Math.sin(t*1.91);});
 }
+// Rest pose along +Z. The two feeding tentacles extend beyond the eight arms.
+function architeuthis(g,upd){
+ const root=joint(g);
+ const flesh=mat('#a4514a',{roughness:.42,side:T.DoubleSide}),rim=mat('#d29686',{roughness:.43});
+ const mantle=spindle(root,mat('#ffffff',{vertexColors:true,side:T.DoubleSide,roughness:.47}),
+   [[-1.28,0,0],[-1.225,.046,.041],[-1.14,.077,.064],[-1,.107,.093],[-.88,.13,.115],[-.69,.147,.136],
+    [-.49,.156,.142],[-.32,.151,.139],[-.17,.138,.124],[-.064,.137,.121],[-.044,.145,.126],[-.034,.122,.103]],64);
+ mantle.name='mantle';
+ const colors=mantle.geometry.attributes.color;
+ for(let i=0;i<colors.count;i++){
+   const a=i/64*Math.PI*2;
+   const pigment=.96+.072*Math.sin(i*3.47)+.06*Math.cos(10*a+i*.1);
+   const c=new T.Color('#923c31').lerp(new T.Color('#d58170'),.39-.38*Math.cos(a));
+   colors.setXYZ(i,...c.multiplyScalar(pigment).toArray());
+ }
+ ell(root,flesh,[0,-.005,.019],[.119,.112,.186]);
+ ell(root,flesh,[0,0,.126],[.128,.124,.081]);
+ ell(root,rim,[0,-.09,.018],[.04,.042,.116]).rotation.x=.22;
+ for(const s of [-1,1]){
+   ell(root,rim,[s*.095,.017,.067],[.065,.075,.082]);
+   ell(root,eye,[s*.128,.015,.071],[.041,.058,.064]);
+   ell(root,ivory,[s*.165,.032,.08],[.006,.01,.009]);
+   // Rounded posterior fins, flexing progressively away from the mantle.
+   const wing=taperedSkin(root,mat('#b4665b',{side:T.DoubleSide,roughness:.45}),(u,a,t,q)=>{
+     const width=.207*Math.pow(Math.sin(Math.PI*u),.63)*(1.12-.37*u);
+     const v=(1+Math.cos(a))*.5;
+     return [s*(.03+.059*u+width*v),.014+width*(.11*v+.07*Math.sin(a)+.38*v*v*q*Math.sin(3.7*t+u*2)), -1.235+.438*u];
+   },34,26);
+   wing.mesh.name='posterior-fin';
+   upd.push(wing.sample);
+ }
+ const lip=new T.TorusGeometry(1,.24,5,9);
+ for(let i=0;i<10;i++){
+   const long=i>=8;
+   const angle=(long?(i===8?7:8):i===7?9:i)*Math.PI/5;
+   const length=long?2.86:.92+.055*Math.cos(i*1.77);
+   const pos=(u,t,q)=>{
+     const a=angle+.105*u*Math.sin(3*t-6*u+i*.57);
+     const d=long?.112+.59*u:.108+.21*u+.032*u*Math.sin(2*t+i);
+     return [d*Math.cos(a)+.049*u*u*Math.sin(2.5*t-6*u),
+       d*Math.sin(a)+.127*q*u*u*Math.sin(3.3*t-7*u+i*.3),.137+length*u];
+   };
+   const radius=u=>long?.013+.009*(1-u)+.024*Math.exp(-((u-.937)**2)/.0016)-.014*u**78:.003+.029*(1-u)**.77;
+   const tube=taperedSkin(root,flesh,(u,a,t,q)=>{
+     const [x,y,z]=pos(u,t,q),r=radius(u);
+     return [x+r*Math.cos(a),y+r*Math.sin(a),z];
+   },long?96:36,16);
+   tube.mesh.name=long?'feeding-tentacle':'short-arm';
+   const cups=[];
+   for(let j=0;j<(long?24:16);j++){
+     const u=long?.889+.004*j:.12+.047*j;
+     const size=radius(u)*.27;
+     const ring=make(root,lip,rim,[0,0,0],[size,size,size]);
+     cups.push({ring,u,a:angle+Math.PI+(j%2?-.34:.34)});
+   }
+   upd.push((t,q)=>{
+     tube.sample(t,q);
+     for(const {ring,u,a} of cups){
+       const [x,y,z]=pos(u,t,q),r=radius(u);
+       const normal=new T.Vector3(Math.cos(a),Math.sin(a),0);
+       ring.quaternion.setFromUnitVectors(new T.Vector3(0,0,1),normal);
+       ring.position.set(x,y,z).addScaledVector(normal,r);
+     }
+   });
+ }
+ upd.push((t,q)=>{
+   const breath=1+.045*q*Math.sin(3.7*t);
+   mantle.scale.set(breath,breath,1);
+   root.rotation.y=.072*Math.sin(t*2);
+ });
+ for(const fn of upd)fn(0,0);
+}
 function livingGiantSquid(d,g,upd){
  const stout=d.variant==='colossal';
  const root=joint(g), flesh=mat('#a36768',{roughness:.62,side:T.DoubleSide}), skin=mat('#a56262',{roughness:.57,vertexColors:true,side:T.DoubleSide}), thin=mat('#98636d',{roughness:.63,side:T.DoubleSide,transparent:true,opacity:.86});
@@ -1073,7 +1145,7 @@ function livingMoray(d,g,upd){
 export function buildLivingDraft(d){
  const group=new T.Group(),updates=[],skin=mat(d.color),fin=mat(d.accent,{side:T.DoubleSide});
  if(d.qaRevision==='dec20-body-v2'){
- const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:livingVampire,glass:clearCephalopods,dumbo:clearCephalopods,blob:livingBlob,tube:livingRiftia,isopod:livingIsopod,snailfish:livingSnailfish,goblin:livingGoblin,frilled:livingFrill,crown:livingCoronates,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:livingGiantSquid,colossal:livingGiantSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
+ const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:livingVampire,glass:clearCephalopods,dumbo:clearCephalopods,blob:livingBlob,tube:livingRiftia,isopod:livingIsopod,snailfish:livingSnailfish,goblin:livingGoblin,frilled:livingFrill,crown:livingCoronates,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:livingGiantSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
  if(!hi)throw Error('Missing QA builder '+d.variant);hi(d,group,updates);
  }else switch(d.family){
  case 'fish':bodyFish(d,group,skin,fin,updates);break;
