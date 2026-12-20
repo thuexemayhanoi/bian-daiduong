@@ -48,6 +48,24 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV068'){
+   for(const n of ['hindWeb','foreWeb'])assert.equal(g.getObjectsByProperty('name',n).length,2);
+   const rear=g.getObjectByName('hind'),coat=g.getObjectByName('coat');
+   assert.equal(coat.geometry.attributes.color.count,coat.geometry.attributes.position.count);
+   for(let i=0;i<48;i++){
+     tick(i/24,'cruise');
+     assert.equal(rear.rotation.x,0);
+     assert(Math.abs(rear.rotation.y-.42*Math.sin(i*3.9/24-.82))<1e-6);
+   }
+ }
+ if(id==='BC003'){
+   const dome=g.getObjectByName('upperWater');
+   assert.equal(dome.material.side,THREE.BackSide);
+   assert.equal(g.children.filter(c=>c.isPoints).length,3);
+   tick(1.35);
+   assert.equal(dome.material.uniforms.time.value,1.35);
+   for(const [pos] of d.scene.cameras)assert(new THREE.Vector3(...pos).length()<dome.geometry.parameters.radius);
+ }
  if(id==='NG003'){
    const feet=g.getObjectsByProperty('name','shoe'),rope=g.getObjectByName('rope');
    const coil=g.getObjectByName('hanging-coil'),vec=()=>new THREE.Vector3();

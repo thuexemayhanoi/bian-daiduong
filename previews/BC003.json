@@ -3,21 +3,48 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.644,
+  "elapsed_sec": 1.762,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    3260,
-    3260,
-    3260
+    2976,
+    2976,
+    2976
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Thiên nhiên": 7,
-    "Màu/chất liệu": 7,
-    "Ánh sáng": 6,
-    "Góc máy": 7
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
   },
-  "notes": "Đã bỏ nhãn sát đáy ở biển khơi và tách ba góc; tia sáng còn dạng cột quá rõ, thiếu gradient theo chiều sâu và hiệu ứng mặt nước."
+  "visual_review": "Đạt",
+  "scores": {
+    "Thiên nhiên": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Ánh sáng": 9,
+    "Chuyển động": 7
+  },
+  "notes": "Lia từ mặt nước xuống vùng xanh đậm, tia không còn đáy tròn, hạt trôi ở ba lớp. Còn cách điệu gợn sóng và tán xạ.",
+  "not_applicable": "Tỉ lệ vật chuẩn, bóng tiếp xúc, kiến trúc và nền đáy N/A vì cảnh nước trống, không có vật chắn.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/BC003.jpg",
+  "rounds": [
+    "2,128 s. Bỏ cột sáng và đáy. Gợn lặp.",
+    "2,065 s. Đổi hướng gợn, hạt tròn. Có mảng sáng bị ép về một mức.",
+    "1,762 s. Nén mềm vùng sáng, giảm uốn mặt sóng."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "58c050c613c8f02891dcbdb4e07693accea71088fa08b247c07afac6f2f68834",
+    "mean_luma_0_12_23": [
+      146.922,
+      107.311,
+      68.724
+    ],
+    "max_mean_luma_step": 6.1052,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

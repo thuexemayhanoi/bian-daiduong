@@ -3,26 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.651,
+  "elapsed_sec": 7.268,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    11656,
-    11656,
-    11656,
-    11656,
-    11656,
-    11656
+    35584,
+    35584,
+    35584,
+    35584,
+    35584,
+    35584
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.44766081334210106,
+      0.5606861607717634
+    ],
+    "area": [
+      2558,
+      5476
+    ],
+    "meanEncodedLuma": [
+      139.06499841029637,
+      143.97507304452677
+    ],
+    "maxFrameLumaStep": 0.7899898112011385,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đã làm thân liền thay cho hai khối; mặt còn giống thú đồ chơi, đốm lông lặp và vây sau thiếu biểu đạt.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.6872217649467656
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mõm ngắn, hai khe mũi, râu, đốm từ màu đỉnh lưới và hai chân sau có màng. Bóng dưới cổ và chi trước có chuyển sắc, không mất chân sau vào nền. Góc ngang hai chi sau che nhau theo hướng nhìn. Chưa mô phỏng từng sợi lông, chỉ dùng cỡ vừa và xa.",
+  "not_applicable": "Đáy và kiến trúc N/A vì mẫu hải cẩu 1,5 m giữa nước.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV068.jpg",
+  "rounds": [
+    "5,861 s. Sửa mặt, thân, chân và đốm lông.",
+    "7,008 s. Phá lặp và sửa tư thế. Chân sau tối.",
+    "7,268 s. Chỉnh trán, đầu chi và độ sáng màng."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "a82708d7f82b800853cdbbaea84c23a6f40d7ede949903e190cc9d5be4f78cf2",
+    "mean_luma_0_12_23": [
+      62.995,
+      65.392,
+      66.043
+    ],
+    "max_mean_luma_step": 0.3456,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
