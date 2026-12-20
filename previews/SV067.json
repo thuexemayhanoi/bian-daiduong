@@ -3,28 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.032,
+  "elapsed_sec": 3.857,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9896,
-    9896,
-    9896,
-    9896,
-    9896,
-    9896
+    17532,
+    17532,
+    17532,
+    17532,
+    17532,
+    17532
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ": 6,
-    "Màu/chất liệu": 6,
-    "Máy quay tĩnh": 7,
-    "Ánh sáng": 7,
-    "Chuyển động": null
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.645309243970252,
+      0.7913168176863439
+    ],
+    "area": [
+      2035,
+      2348
+    ],
+    "meanEncodedLuma": [
+      141.21845106575975,
+      146.98827248722336
+    ],
+    "maxFrameLumaStep": 1.589686925107685,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "continuous_motion": "PENDING",
-  "basic_qa": "PENDING",
-  "notes": "Đã mở 6 khung; kết tụ nhiều cỡ và sợi ngắn tự nhiên hơn. Một góc còn sát lớp thước. Vật liệu còn đặc, không phải phù du sống; chưa duyệt chuỗi động."
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.9060989169055748
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Cụm 12 mm có sợi mờ và mảnh dẹt. Chân chèo khoảng 2 mm, tách khỏi đám chìm. Thấy nhịp chân và râu, đôi râu chồng nhau theo phối cảnh ở cuối. Bóng nhẹ ở hạt lớn, không lóa hoặc đổ bóng đặc trên sợi mỏng. Chưa đo tốc độ sinh học.",
+  "not_applicable": "Vây cá và bóng nền N/A vì mẫu trôi giữa cột nước.",
+  "before": "../docs/qa/before/SV067.jpg",
+  "rounds": [
+    "Vòng 1 thêm mẫu sống và thay các bọc hình cầu, duyệt cả 24 khung."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "670601b5b6b8ab309227fa8422b7c0264533401765921120f2adc81145039e03",
+    "mean_luma_0_12_23": [
+      69.044,
+      69.202,
+      69.367
+    ],
+    "max_mean_luma_step": 0.0431,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

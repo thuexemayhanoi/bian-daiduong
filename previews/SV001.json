@@ -59,7 +59,7 @@
   },
   "notes": "CGI cái 12 cm. Mõm rộng, má nối hai hàm, răng cong bám môi và tia vây rõ. Đầu mồi hắt nhẹ trên trán, bóng dưới môi phân lớp, viền lưng tách nền cả hai cỡ. Đuôi và cuống lắc nhẹ, không thấy xuyên hay cắt khi bơi. Tỉ lệ chi tiết ước lượng, chưa duyệt cú đớp liên tục.",
   "not_applicable": "Kiến trúc, đồ họa và âm thanh N/A vì đây là rig sinh vật.",
-  "before": "qa/before/SV001.jpg",
+  "before": "../docs/qa/before/SV001.jpg",
   "rounds": [
     "6,054 s, hết lóa, khe má nhìn nghiêng, trượt hình thể",
     "10,155 s, vá má co giãn, kiểm thêm 10× 9,265 s"

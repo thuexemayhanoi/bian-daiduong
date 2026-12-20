@@ -25,39 +25,7 @@ function fin(parent,m,points,smooth=false){
 }
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
- if(def.builder==='marine-floc'){
-   // Marine snow: pale, translucent, loosely bound flecks in mucus (MBARI imagery), not opaque pebbles.
-   const colors=['#efeee6','#dcd8c8','#f6f5ef','#c9cdc4'].map(c=>M(c,{roughness:.92,transparent:true,opacity:.62,emissive:'#8f9894',emissiveIntensity:.10,depthWrite:false}));
-   const grain=new THREE.IcosahedronGeometry(1,1);
-   let seed=67012;const r=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
-   const lobes=[[-.20,.02,-.14,.30],[.14,.09,.12,.27],[.13,-.13,-.28,.21],[-.10,-.07,.26,.18]];
-   const veil=M('#e9efe9',{roughness:.9,transparent:true,opacity:.10,depthWrite:false,emissive:'#7d8783',emissiveIntensity:.06});
-   for(const [x,y,z,radius] of lobes){
-     const v=mesh(body,new THREE.SphereGeometry(1,18,12),veil,[x,y,z],[radius*1.05,radius*.62,radius*.95]);v.castShadow=false;
-     for(let n=0;n<46;n++){
-       const a=r()*Math.PI*2,h=2*r()-1,k=radius*Math.cbrt(r()),q=Math.sqrt(1-h*h);
-       const size=.008+.034*r()**2;
-       const p=mesh(body,grain,colors[Math.floor(r()*colors.length)],
-         [x+k*q*Math.cos(a),y+k*h*.57,z+k*q*Math.sin(a)],[size*(.85+r()*.96),size*(.4+r()*.40),size]);
-       p.rotation.set(r()*3,r()*3,r()*3);p.castShadow=false;
-     }
-   }
-   // Short, curved filaments locally embedded in the lobes; no central spokes.
-   for(let n=0;n<11;n++){
-     const [x,y,z,k]=lobes[n%lobes.length],a=n*2.39996;
-     const curve=new THREE.CatmullRomCurve3([
-       [x,y,z],[x+.55*k*Math.cos(a),y+.31*k,z+.53*k*Math.sin(a)],
-       [x+k*Math.cos(a),y+.13*k,z+k*Math.sin(a)],
-       [x+1.11*k*Math.cos(a),y-.26*k,z+1.1*k*Math.sin(a)],
-     ].map(v=>new THREE.Vector3(...v)));
-     mesh(body,new THREE.TubeGeometry(curve,7,.0038,4,false),colors[n%3]);
-   }
-   return {group:g,update(t){
-     const phase=Math.max(0,t);
-     body.rotation.set(.14*Math.sin(phase*.61),.31*phase,.19*Math.sin(phase*.43));
-     body.position.set(.055*Math.sin(phase*.51),-.095*Math.tanh(phase*.45),.032*Math.sin(phase*.37));
-   }};
- }
+ if(def.builder==='marine-floc')return makeSnow(g,body);
  const big=def.builder==='megalodon',male=def.builder==='seadevil-male',lantern=def.builder==='lanternfish';
  const skin=M(big?'#9cabae':male?'#967d69':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
  const finMat=M(big?'#465560':male?'#45362e':'#6f7c82',{side:THREE.DoubleSide});
@@ -93,4 +61,84 @@ export function makeExtraMarine(def){
    }
  }
  return {group:g,update(t,action){const q=action==='attack_surge';tail.rotation.y=(q?.34:.21)*Math.sin(t*(big?4:7));body.rotation.y=.08*Math.sin(3.3*t);body.rotation.x=(q?-.11:0)+.04*Math.sin(4*t);}};
+}
+
+// SV067. One non-living floc plus a separate illustrative planktonic copepod.
+function strand(parent,points,width,mat){
+  const path=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));
+  const s=mesh(parent,new THREE.TubeGeometry(path,10,width,5,false),mat);
+  s.castShadow=false;
+  return s;
+}
+function addPlankton(parent){
+  const swimmer=joint(parent,0);
+  swimmer.name='copepod';
+  const shell=M('#ecbb7b',{roughness:.34,transparent:true,opacity:.76,depthWrite:false});
+  const limbs=M('#ffe5bc',{roughness:.51});
+  const gut=M('#b25228');
+  const eye=M('#401e21',{roughness:.26});
+  egg(swimmer,gut,[0,.004,.017],[.012,.014,.038]);
+  egg(swimmer,shell,[0,0,.037],[.031,.031,.045]).castShadow=false;
+  egg(swimmer,eye,[0,.021,.067],[.007,.007,.007]);
+  for(let i=0;i<6;i++){
+    const r=.029-i*.0043;
+    egg(swimmer,shell,[0,0,.006-i*.014],[r,r,.013]).castShadow=false;
+  }
+  const arms=[],legs=[];
+  for(const side of [-1,1]){
+    const arm=joint(swimmer,.057);arm.position.x=side*.014;
+    arms.push(arm);
+    strand(arm,[[0,0,0],[.035*side,.015,.036],[.09*side,.028,.051],[.149*side,.045,.036]],.003,limbs);
+    strand(swimmer,[[0,0,-.066],[.005*side,0,-.079],[.015*side,.003,-.095]],.0026,limbs);
+    for(let i=0;i<4;i++){
+      const leg=joint(swimmer,.025-.013*i);
+      legs.push(leg);
+      strand(leg,[[0,-.01,0],[.023*side,-.031,0],[.03*side,-.041,-.019]],.003,limbs);
+    }
+  }
+  function swim(t){
+    // Keep the two subjects on separate depth planes even at full roll.
+    swimmer.position.set(.13+.056*Math.sin(t*3),.354+.036*Math.sin(t*3.6),.02+.08*Math.sin(2.8*t));
+    swimmer.rotation.set(-.38+.21*Math.cos(3.6*t),-.62+.37*Math.sin(1.7*t),.37);
+    arms.forEach((a,i)=>a.rotation.y=(i?1:-1)*.23*Math.sin(t*6));
+    legs.forEach((l,i)=>l.rotation.x=.48*Math.sin(t*13-.7*(i%4)));
+  }
+  swim(0);return swim;
+}
+function makeSnow(g,body){
+  body.name='aggregate';
+  const swim=addPlankton(g);
+  const debris=['#eddcbf','#9ba595','#c9ddda','#c2a576'].map(c=>M(c,{roughness:.89,side:THREE.DoubleSide}));
+  const mucus=M('#ccd9c9',{transparent:true,opacity:.43,depthWrite:false});
+  const speck=new THREE.IcosahedronGeometry(1,0);
+  let seed=67012;
+  const r=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+  const nodes=[[-.21,.022,-.18],[.07,.074,.095],[.18,-.093,-.26],[-.07,-.05,.28],[-.29,-.095,.135],[.285,-.045,.095]];
+  for(const [i,center] of nodes.entries()){
+    const tip=nodes[(i+1)%nodes.length];
+    const blend=(p,q,k)=>p.map((v,j)=>v+(q[j]-v)*k);
+    const scatter=(p,v)=>p.map((x,j)=>x+v*(r()-.5)*(j===1?.58:1));
+    strand(body,[center,scatter(blend(center,tip,.42),.16),tip],.004,mucus);
+    for(let b=0;b<6;b++){
+      const end=scatter(center,.41);
+      const elbow=scatter(blend(center,end,.6),.13);
+      strand(body,[center,elbow,end],.0017+.0029*r(),mucus);
+      for(let n=0;n<12;n++){
+        const p=scatter(n<6?blend(center,elbow,r()):blend(elbow,end,r()),.071);
+        const s=.004+.025*r()**3;
+        const f=mesh(body,speck,debris[Math.floor(4*r())],p,[s*(.61+r()),s*(.16+.46*r()),s]);
+        f.rotation.set(r()*3,r()*3,r()*3);
+        f.castShadow=s>.012;
+      }
+      if(b%2===0){
+        const frustule=mesh(body,new THREE.CylinderGeometry(.015,.013,.027,9,1,true),debris[1],end);
+        frustule.rotation.set(r()*3,r()*3,r()*3);
+      }
+    }
+  }
+  return {group:g,update(t){
+    swim(t);
+    body.rotation.set(.09*Math.sin(t*.61),.31*t,.1*Math.sin(t*.43));
+    body.position.set(.055*Math.sin(t*.51),-.095*Math.tanh(t*.45),.032*Math.sin(t*.37));
+  }};
 }

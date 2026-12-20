@@ -48,6 +48,17 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV067'){
+   const floc=g.getObjectByName('aggregate'),plankton=g.getObjectByName('copepod');
+   const bounds=o=>new THREE.Box3().setFromObject(o);
+   assert.equal(bounds(g).getSize(new THREE.Vector3()).z,bounds(floc).getSize(new THREE.Vector3()).z);
+   let last=Infinity;
+   for(let i=0;i<=240;i++){
+     tick(i/24);g.updateMatrixWorld(true);
+     assert(floc.position.y<last);last=floc.position.y;
+     assert(bounds(floc).max.y<bounds(plankton).min.y,'Snow touches plankton');
+   }
+ }
  for(const action of ['cruise','attack_surge','idle_swim']){
    tick(.5,action);
    const before=snap(g); assert(before.every(Number.isFinite));
