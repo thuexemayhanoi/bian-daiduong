@@ -48,6 +48,22 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='PT018'){
+   assert.equal(g.getObjectsByProperty('name','mast').length,2);
+   const sails=g.getObjectsByProperty('name','square-sail');
+   assert.equal(sails.length,6);
+   for(const panel of [...sails,g.getObjectByName('jib')]){
+     const p=panel.geometry.attributes.position;
+     tick(0);
+     const rest=p.array.slice();
+     tick(.6);
+     assert(p.array.every(Number.isFinite));
+     assert.deepEqual(p.array.slice(0,3),rest.slice(0,3));
+     assert.notDeepEqual(p.array,rest);
+     tick(0);
+     assert.deepEqual(p.array,rest);
+   }
+ }
  if(id==='SV024'){
    const short=g.getObjectsByProperty('name','short-arm'),long=g.getObjectsByProperty('name','feeding-tentacle');
    assert.equal(short.length,8);

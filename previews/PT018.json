@@ -3,23 +3,75 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.522,
+  "elapsed_sec": 4.924,
   "category": "Tàu / đồ vật",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    4066,
-    4066,
-    4066
+    18996,
+    18996,
+    18996
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5094633125263952,
+      0.6755924381428754
+    ],
+    "area": [
+      4346,
+      6495
+    ],
+    "meanEncodedLuma": [
+      104.70437768442284,
+      141.58312862402227
+    ],
+    "maxFrameLumaStep": 2.6809559660199227,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Thêm dây giằng, ratline và tay lái trang trí, đã bỏ cắt khung; buồm còn cứng và mẫu 30 m chưa đối chiếu một tàu cụ thể.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.828043972541929
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Hai cột, sáu buồm vuông và buồm mũi tam giác. Đường may có sắc độ, bóng vải trên boong và nẹp đồng đọc được từ mũi sang mạn. Sóng vải nhẹ và thân lắc đều, không cắt mũi hay đỉnh cột. Dây nhỏ khó đọc từ xa. Chỉ duyệt ngoại hình minh họa.",
+  "not_applicable": "Giải phẫu và thiên nhiên N/A vì chỉ xét thân thuyền và buồm trên nền kiểm tra.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/PT018.jpg",
+  "rounds": [
+    "4.747 s. Góc dưới buồm mũi trông rời.",
+    "5.101 s. Khép đuôi, nối góc và làm buồm mũi biến dạng nhưng vải còn phẳng màu.",
+    "4.924 s. Thêm đường may và tương phản nếp gấp."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "e63af59cb8f3ab90e012e88c9b64d99f99922179e5186ec72586fd951d9ec7db",
+    "mean_luma_0_12_23": [
+      65.389,
+      66.114,
+      64.297
+    ],
+    "max_mean_luma_step": 0.2393,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

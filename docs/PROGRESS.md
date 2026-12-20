@@ -208,3 +208,8 @@
 
 - Vòng 1 (5,512 s) lộ giao tiết diện ở z=0,22 ngay khung 0. Vòng 2 chỉnh chỗ bám, màu da, vây và đường máy. Thử 121 mặt cắt dọc từ z=0,22 qua 48 tư thế, tám tay và hai xúc tu không chồng ở các mẫu. Áo chiếm 29,13% chiều dài dàn mẫu 8,8 m, không suy ra tỉ lệ cố định của loài. FAST CPU 5.508 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv024). Áo dài thuôn, vây sau tròn uốn được, mắt và hai chùy xúc tu tách rõ. Ánh viền dọc áo, bóng dưới tay và hốc mắt không mất chi tiết. Thước không che xúc tu. Từng giác bám vẫn nhỏ ở cảnh toàn. Chưa thử động tác chụp mồi.
 - Đã qua test-assets SV024 SV025 SV006 SV007 SV008 SV031 SV051 SV036 SV069 và test-ocean. SV051 đã vào main qua [#9](https://github.com/thuexemayhanoi/bian-daiduong/pull/9) ở af2b330. Chạy lại test-assets toàn kho. 19 đạt, 137 còn sửa/kiểm, 5 chờ nghe. Lô 3 tiếp PT018 NG003 BC031 SV021. Chi phí API 0.
+
+### BD-L036 · lô 3 · PT018
+
+- Vòng 1 (4,747 s) sửa vỏ và buồm vuông. Vòng 2 (5,101 s) bịt đuôi và nối góc dưới buồm mũi, vải còn phẳng. Vòng 3 thêm màu đường may và uốn nếp. Kiểm mốc treo và biến dạng tại bảy tấm. Tỉ lệ xét tương quan kiểu brig ở hồ sơ, 30 m là quy ước, không khẳng định trùng một hiện vật. FAST CPU 4.924 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-pt018). Hai cột, sáu buồm vuông và buồm mũi tam giác. Đường may có sắc độ, bóng vải trên boong và nẹp đồng đọc được từ mũi sang mạn. Sóng vải nhẹ và thân lắc đều, không cắt mũi hay đỉnh cột. Dây nhỏ khó đọc từ xa. Chỉ duyệt ngoại hình minh họa.
+- Đã qua test-assets PT018 PT011 PT017 PT019 PT020 PT021 PT022 SV024 SV051 và test-ocean. SV024 vào main qua [#10](https://github.com/thuexemayhanoi/bian-daiduong/pull/10) ở 54bca96. Đã chạy test-assets toàn kho. 20 đạt, 136 cần sửa/kiểm, 5 chờ nghe. Tiếp BC031 NG003 SV021. Chi phí API 0.
