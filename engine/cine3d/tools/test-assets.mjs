@@ -86,6 +86,57 @@ for(const id of ids){
    console.log(id,id==='SV003'?{maxLens}:id==='SV005'?{maxThroat}:barb?{minGap,maxBarb}:{minGap});
    assert(maxLens<1 && minGap>.001 && maxBarb<-.175 && maxThroat<1);
  }
+ if(['SV006','SV007','SV008'].includes(id)){
+   const glass=id==='SV007';
+   const limbs=g.getObjectsByProperty('name',glass?'short-arm':'webbed-arm');
+   const threads=g.getObjectsByProperty('name',glass?'tentacle':'filament');
+   assert.equal(limbs.length,8);
+   assert.equal(threads.length,id==='SV008'?0:2);
+   assert.equal(g.getObjectsByProperty('name','swimming-fin').length,2);
+   const point=(o,i)=>new THREE.Vector3().fromBufferAttribute(o.geometry.attributes.position,i);
+   let gap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);
+     const rows=glass?36:40;
+     for(let r=0;r<=rows;r++){
+       const pts=(glass?[...limbs,...threads]:limbs).map(limb=>{
+         const a=point(limb,r*12),b=point(limb,r*12+6);
+         return [a.clone().lerp(b,.5),a.distanceTo(b)*.5];
+       });
+       for(let j=0;j<pts.length;j++)for(let k=0;k<j;k++){
+         const [a,ra]=pts[j],[b,rb]=pts[k];
+         gap=Math.min(gap,a.distanceTo(b)-ra-rb);
+       }
+     }
+     if(id==='SV006'){
+        for(const thread of threads)for(let j=9;j<49;j++){
+          const p=point(thread,j*7);
+          assert(Math.hypot(p.x,p.y)>.2);
+        }
+     }
+   }
+   console.log(id,'minimum sampled arm separation',gap);assert(gap>.001);
+ }
+ if(['SV009','SV010'].includes(id)){
+   const body=g.getObjectByName('demersal-body'),end=g.getObjectByName('caudal');
+   const fins=g.getObjectsByProperty('name','pectoral');
+   assert.equal(fins.length,2);
+   const ray=new THREE.Raycaster(),down=new THREE.Vector3(0,-1,0);
+   let count=0;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     assert(body.geometry.attributes.position.array.every(Number.isFinite));
+     for(const joint of [...fins,end]){
+       const c=joint.getWorldPosition(new THREE.Vector3());
+       ray.set(c.clone().addScaledVector(down,-1),down);
+       const top=ray.intersectObject(body)[0];
+       ray.set(c.clone().addScaledVector(down,1),down.clone().negate());
+       const bottom=ray.intersectObject(body)[0];
+       if(top && bottom && top.point.y>c.y && bottom.point.y<c.y)count++;
+     }
+   }
+   console.log(id,'fin roots inside body',count);assert.equal(count,288);
+ }
  if(id==='PT011'){
    assert.equal(g.userData.displayOnly,true);
    const shape=g.getObjectByName('float-shell'),ball=g.getObjectByName('observation-ball');

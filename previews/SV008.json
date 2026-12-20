@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.953,
+  "elapsed_sec": 4.669,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    34058,
-    34058,
-    34058,
-    34058,
-    34058,
-    34058
+    49816,
+    49816,
+    49816,
+    49816,
+    49816,
+    49816
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5175101699532436,
+      0.708822497924368
+    ],
+    "area": [
+      3639,
+      6190
+    ],
+    "meanEncodedLuma": [
+      148.83255608083823,
+      162.2476440350863
+    ],
+    "maxFrameLumaStep": 1.31587060032399,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Dáng gọn, màng nối tám tay và đôi “tai” có nhịp khớp. Vây còn góc cạnh, màng quá sắc ở mút và chưa có clip đánh giá cách bơi.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7798650923706548
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Bóng dưới đôi vây thay đổi liên tục theo nhịp quạt, màn giữa các tay sáng hơn nếp gấp, mắt và đầu tay tách nền. Một phần vây xa khuất sau áo ở góc nghiêng. Chưa thử bò sát đáy.",
+  "not_applicable": "Kiến trúc và đáy N/A vì mẫu bơi tự do.",
+  "before": "../docs/qa/before/SV008.jpg",
+  "rounds": [
+    "4,802 s dựng màng tám tay",
+    "4,754 s giảm bán kính gốc tay sau khi phát hiện chồng lấn",
+    "4,669 s sửa hướng vây, lùi máy"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "d0476c893e657f12b5bd67ad15c4a105710e922ef8280dce473d926843a644df",
+    "mean_luma_0_12_23": [
+      72.929,
+      73.66,
+      74.381
+    ],
+    "max_mean_luma_step": 0.2168,
+    "pixels_luma_lt_3": 168,
+    "pixels_any_channel_ge_250": 0
+  }
 }

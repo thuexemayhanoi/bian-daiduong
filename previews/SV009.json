@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.71,
+  "elapsed_sec": 5.696,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    6506,
-    6506,
-    6506,
-    6506,
-    6506,
-    6506
+    51284,
+    51284,
+    51284,
+    51284,
+    51284,
+    51284
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.47831932861120724,
+      0.5650220144285053
+    ],
+    "area": [
+      3685,
+      5575
+    ],
+    "meanEncodedLuma": [
+      92.34784661965836,
+      94.94756929661347
+    ],
+    "maxFrameLumaStep": 0.45781874849608073,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Bỏ “mũi” tròn phóng đại, thân đầu phình và vây bè sát đáy. Hai mảng má vẫn rõ đường ghép, bề mặt trơn và chưa chốt mẫu Psychrolutes cụ thể.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7220046232957658
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Màu xám tím có đốm sáng, cằm rộng, má liền da. Ánh viền trên lưng và bóng dọc mép hàm giữ rõ khối đầu. Đốm da còn hơi đều và mẫu thử chưa có ổ trứng.",
+  "not_applicable": "Kiến trúc và bóng trên nền đáy N/A vì thử bơi tách nền. Khi ghép cảnh đáy phải kiểm lại khoảng cách và bóng.",
+  "before": "../docs/qa/before/SV009.jpg",
+  "rounds": [
+    "3,083 s thân bè và vây sát đáy",
+    "5,696 s nối môi, chỉnh mắt và thêm đốm"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "792428a3b2d65a1fc1fd60716913e6b84be1555456a0a19407baf458754c620c",
+    "mean_luma_0_12_23": [
+      68.931,
+      69.419,
+      69.653
+    ],
+    "max_mean_luma_step": 0.1103,
+    "pixels_luma_lt_3": 429,
+    "pixels_any_channel_ge_250": 0
+  }
 }
