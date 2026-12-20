@@ -29,7 +29,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV017 | Cua Yeti | Sinh vật | [JSON](../engine/assets/SV017.json) | [PASS kỹ thuật](../previews/SV017.json) | [Biên bản ảnh](../previews/SV017.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Càng có ngón gập, lông tơ phủ rõ, chân khớp riêng. Thân còn trơn và chiều dài càng/tơ chưa đo theo mẫu Kiwa; cần điều chỉnh ánh sáng ngà. [Nguồn](assets/SV017.md). |
 | SV018 | Ốc chân vảy | Sinh vật | [JSON](../engine/assets/SV018.json) | [PASS kỹ thuật](../previews/SV018.json) | [Biên bản ảnh](../previews/SV018.json) | Hình thể 6; Tỉ lệ theo nguồn 6; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 6 | Chưa đạt | Vảy chồng ở chân và vỏ xoắn hơn bản đầu, nhưng đỉnh vỏ còn nhọn dạng mép gãy, hông vỏ quá tối để đọc. Quần thể đen chỉ là một phương án. [Nguồn](assets/SV018.md). |
 | SV019 | Cá đèn lồng | Sinh vật | [JSON](../engine/assets/SV019.json) | [PASS kỹ thuật](../previews/SV019.json) | [Trước](https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV019.jpg) · [Sau](../previews/SV019.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Cá đèn lồng 8 cm, mắt lớn, vây mỡ và hàng sáng đi cùng thân. Có viền sáng bụng, bóng mềm dưới mang, vây tách nền. Không thấy cắt hay đốm bay ra khi quẫy. Tia mảnh dễ mất khi thu nhỏ. Mẫu cấp họ, không định danh bằng hàng sáng. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 4.006 s. [Nguồn](assets/SV019.md). |
-| SV020 | Cá quỷ đen (Melanocetus) | Sinh vật | [JSON](../engine/assets/SV020.json) | [PASS kỹ thuật](../previews/SV020.json) | [JPG](../previews/SV020.jpg) | Hình thể 6; Tỉ lệ 6; Màu/chất liệu 6; Máy quay tĩnh 8; Ánh sáng 7; Chuyển động chưa chấm | Chưa đạt | Đã mở 6 góc mới; 1.083 s FAST/CPU. Chưa đủ bằng chứng xếp Đạt cơ bản toàn phần. [Nguồn](assets/SV020.md).  [Bài thử macro 48 khung: qua kỹ thuật](qa/macro-motion-diagnostic.json). |
+| SV020 | Cá quỷ đen (Melanocetus) | Sinh vật | [JSON](../engine/assets/SV020.json) | [PASS kỹ thuật](../previews/SV020.json) | [Trước](qa/before/SV020.jpg) · [Sau](../previews/SV020.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mẫu đực 25 mm, thon, mắt và vùng khứu giác riêng, không có cần hay đèn. Ánh viền lưng và hắt nhẹ dưới hàm giữ chi tiết vây. Đuôi quẫy ngang, không thấy xuyên hay cắt. Cần kiểm lại kích thước hiển thị khi đứng cạnh cá cái ở C17. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 2.99 s. [Nguồn](assets/SV020.md). |
 | SV021 | Cá mập trắng | Sinh vật | [JSON](../engine/assets/SV021.json) | [PASS kỹ thuật](../previews/SV021.json) | [JPG](../previews/SV021.jpg) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đã rõ lưng tối/bụng sáng, mang và vây lưng nhỏ; cần làm mượt chuyển thân-vây, sắc độ và duyệt bơi liên tục. [Nguồn](assets/SV021.md). |
 | SV022 | Cá voi sát thủ | Sinh vật | [JSON](../engine/assets/SV022.json) | [PASS kỹ thuật](../previews/SV022.json) | [Biên bản ảnh](../previews/SV022.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đuôi ngang, vây ngực bè, mảng trắng/đốm yên hòa vào thân thay vì gắn khối ngoài. Điểm rìa mảng còn bậc theo lưới và vây đực sừng nhọn; thiếu đoạn bơi. [Nguồn](assets/SV022.md). |
 | SV023 | Cá nhà táng | Sinh vật | [JSON](../engine/assets/SV023.json) | [PASS kỹ thuật](../previews/SV023.json) | [Biên bản ảnh](../previews/SV023.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu hình hộp, miệng mảnh và lỗ thở lệch trái; đuôi ngang và vây nhỏ. Bề mặt còn ít nếp, mắt/hàm thiếu chi tiết và mép fluke mỏng. [Nguồn](assets/SV023.md). |
@@ -214,5 +214,15 @@ Vòng 1 (4,018 s) bổ sung nắp mang, tia vây và 10 cặp đốm theo thiế
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV019 --out out/lantern2
 node engine/cine3d/tools/test-assets.mjs SV019 SV020 SV036 SV067 SV001
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV020
+
+Vòng 1 (2,908 s) thêm màng và tia vây, mắt và đường hàm. Vòng 2 hạ sắc độ vùng khứu giác và tăng hắt bụng. Ảnh và 24 PNG SV019 sau tách hàm tính thiết diện giống từng byte so với lần duyệt. 9378 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 352 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV020.json) cho độ chói trung bình trên chủ thể 64.34–69.35, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.581 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV020 --out out/male2
+node engine/cine3d/tools/test-assets.mjs SV020 SV019 SV036 SV001 SV067
 node engine/cine3d/ocean/test-ocean.mjs
 ```

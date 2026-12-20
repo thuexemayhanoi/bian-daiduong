@@ -48,6 +48,12 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV020'){
+   const rig=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
+   assert(Math.abs(new THREE.Box3().setFromObject(rig).getSize(new THREE.Vector3()).z-.025)<1e-6);
+   assert(!rig.getObjectByProperty('isLight',true));
+   assert(!rig.getObjectByName('photophore'));
+ }
  if(id==='SV019'){
    const lights=g.getObjectsByProperty('name','photophore');
    assert.equal(lights.length,20);

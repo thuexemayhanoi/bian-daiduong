@@ -59,7 +59,7 @@ try{
     key.position.multiplyScalar(.015*macroScale);key.target.position.set(0,.06+modelLength*.23,0);key.position.add(key.target.position);scene.add(key.target);
     key.shadow.camera.updateProjectionMatrix();key.shadow.normalBias=.000015*macroScale;key.shadow.bias=-.00004;
     rim.color.set('#9bd2eb');rim.intensity=2.05;
-    if(a.id==='SV001'){
+    if(a.id==='SV001'||a.id==='SV020'){
       rim.intensity=4;amb.groundColor.set('#7993a0');
       const bounce=new THREE.DirectionalLight('#bdcfde',.8);bounce.position.set(-5,-3,1);scene.add(bounce);
     }

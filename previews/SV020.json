@@ -3,28 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.083,
+  "elapsed_sec": 2.99,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    2464,
-    2464,
-    2464,
-    2464,
-    2464,
-    2464
+    9378,
+    9378,
+    9378,
+    9378,
+    9378,
+    9378
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ": 6,
-    "Màu/chất liệu": 6,
-    "Máy quay tĩnh": 8,
-    "Ánh sáng": 7,
-    "Chuyển động": null
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.3917698283576563,
+      0.5625537419849074
+    ],
+    "area": [
+      1980,
+      4902
+    ],
+    "meanEncodedLuma": [
+      64.33992392546546,
+      69.346784994775
+    ],
+    "maxFrameLumaStep": 0.7926184136177596,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "continuous_motion": "PENDING",
-  "basic_qa": "PENDING",
-  "notes": "Sáu góc đã mở. Cận cảnh không cắt đuôi, bỏ vạch chân trời giả; đường hàm liền, đầu/mắt/vây vẫn giản lược, vùng bụng còn tối. Chưa có chuỗi động, chưa đạt cơ bản toàn phần."
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.581087640741331
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mẫu đực 25 mm, thon, mắt và vùng khứu giác riêng, không có cần hay đèn. Ánh viền lưng và hắt nhẹ dưới hàm giữ chi tiết vây. Đuôi quẫy ngang, không thấy xuyên hay cắt. Cần kiểm lại kích thước hiển thị khi đứng cạnh cá cái ở C17.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV020.jpg",
+  "rounds": [
+    "2,908 s mũi dễ nhầm với mắt",
+    "2,990 s giảm độ sáng và kích thước vùng khứu giác"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "9d27d2173b0becea81187beff82a173638ff3c471c7c9768066bc94a10cef002",
+    "mean_luma_0_12_23": [
+      66.755,
+      66.732,
+      66.851
+    ],
+    "max_mean_luma_step": 0.0638,
+    "pixels_luma_lt_3": 272,
+    "pixels_any_channel_ge_250": 0
+  }
 }
