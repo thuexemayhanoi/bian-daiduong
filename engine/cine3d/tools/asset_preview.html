@@ -41,7 +41,7 @@ try{
   renderer.setPixelRatio(1);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const envType=a.type==='set'||a.type==='effect';
   const sailor=a.id==='NG003';
-  const large=sailor||a.id==='PT018'||a.id==='SV024'||a.id==='SV051'||a.id==='SV036'||a.id==='SV069';
+  const large=a.id==='SV021'||sailor||a.id==='PT018'||a.id==='SV024'||a.id==='SV051'||a.id==='SV036'||a.id==='SV069';
   const macro=large||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
   const stage=a.id==='SV001'&&new URL(location.href).searchParams.has('stage');
   // SV051 is a legend. Use stage units for its lights only, without a ruler.

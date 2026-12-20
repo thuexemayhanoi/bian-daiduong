@@ -1,3 +1,4 @@
+import {whiteShark} from './asset-neogene.js';
 // First-pass procedural ocean rigs. Normalized geometry; scene preview applies display length.
 import * as T from 'three';
 const sphere=new T.SphereGeometry(1,20,12);
@@ -1143,6 +1144,7 @@ function livingMoray(d,g,upd){
  });
 }
 export function buildLivingDraft(d){
+ if(d.id==='SV021')return whiteShark();
  const group=new T.Group(),updates=[],skin=mat(d.color),fin=mat(d.accent,{side:T.DoubleSide});
  if(d.qaRevision==='dec20-body-v2'){
  const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:livingVampire,glass:clearCephalopods,dumbo:clearCephalopods,blob:livingBlob,tube:livingRiftia,isopod:livingIsopod,snailfish:livingSnailfish,goblin:livingGoblin,frilled:livingFrill,crown:livingCoronates,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:livingGiantSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
