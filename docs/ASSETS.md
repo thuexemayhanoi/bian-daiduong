@@ -33,7 +33,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV021 | Cá mập trắng | Sinh vật | [JSON](../engine/assets/SV021.json) | [PASS kỹ thuật](../previews/SV021.json) | [JPG](../previews/SV021.jpg) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đã rõ lưng tối/bụng sáng, mang và vây lưng nhỏ; cần làm mượt chuyển thân-vây, sắc độ và duyệt bơi liên tục. [Nguồn](assets/SV021.md). |
 | SV022 | Cá voi sát thủ | Sinh vật | [JSON](../engine/assets/SV022.json) | [PASS kỹ thuật](../previews/SV022.json) | [Biên bản ảnh](../previews/SV022.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đuôi ngang, vây ngực bè, mảng trắng/đốm yên hòa vào thân thay vì gắn khối ngoài. Điểm rìa mảng còn bậc theo lưới và vây đực sừng nhọn; thiếu đoạn bơi. [Nguồn](assets/SV022.md). |
 | SV023 | Cá nhà táng | Sinh vật | [JSON](../engine/assets/SV023.json) | [PASS kỹ thuật](../previews/SV023.json) | [Biên bản ảnh](../previews/SV023.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu hình hộp, miệng mảnh và lỗ thở lệch trái; đuôi ngang và vây nhỏ. Bề mặt còn ít nếp, mắt/hàm thiếu chi tiết và mép fluke mỏng. [Nguồn](assets/SV023.md). |
-| SV024 | Mực khổng lồ | Sinh vật | [JSON](../engine/assets/SV024.json) | [PASS kỹ thuật](../previews/SV024.json) | [Biên bản ảnh](../previews/SV024.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Áo thon, hai xúc tu kéo có chùy/giác và tám tay thuôn; mắt lớn hơn. Vây còn thẳng cạnh và phần xúc tu ở vài góc sát thước chèn, độ mềm không chấm từ ảnh. [Nguồn](assets/SV024.md). |
+| SV024 | Mực khổng lồ | Sinh vật | [JSON](../engine/assets/SV024.json) | [PASS kỹ thuật](../previews/SV024.json) | [Trước](qa/before/SV024.jpg) · [Sau](../previews/SV024.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Áo dài thuôn, vây sau tròn uốn được, mắt và hai chùy xúc tu tách rõ. Ánh viền dọc áo, bóng dưới tay và hốc mắt không mất chi tiết. Thước không che xúc tu. Từng giác bám vẫn nhỏ ở cảnh toàn. Chưa thử động tác chụp mồi. Kiến trúc và đáy biển N/A vì mực bơi trong cột nước. 5.508 s. [Nguồn](assets/SV024.md). |
 | SV025 | Mực ống khổng lồ Nam Cực | Sinh vật | [JSON](../engine/assets/SV025.json) | [PASS kỹ thuật](../previews/SV025.json) | [Biên bản ảnh](../previews/SV025.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Áo dày và vây rộng, mắt lớn, hai chùy xúc tu có móc vòng đơn giản. Chưa dựng cơ chế móc xoay và số móc/tỉ lệ theo một mẫu Te Papa. [Nguồn](assets/SV025.md). |
 | SV026 | Cá mập hổ | Sinh vật | [JSON](../engine/assets/SV026.json) | [PASS kỹ thuật](../previews/SV026.json) | [Biên bản ảnh](../previews/SV026.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu tù hơn, sọc tối tích hợp thân và đuôi lệch. Sọc còn nhòe theo sắc độ; cần đối chiếu tuổi/độ nhạt và tiết diện hơn. [Nguồn](assets/SV026.md). |
 | SV027 | Cá mập đầu búa | Sinh vật | [JSON](../engine/assets/SV027.json) | [PASS kỹ thuật](../previews/SV027.json) | [Biên bản ảnh](../previews/SV027.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu hai đầu mắt rõ, vây lưng cao và đuôi bất đối xứng. Mảng đầu sắc cạnh và sáng hơn thân, tỉ lệ đầu búa chưa đạt theo mẫu Sphyrna mokarran. [Nguồn](assets/SV027.md). |
@@ -264,5 +264,15 @@ Vòng 1 (6,726 s) tay che mắt khi xoay. Vòng 2 thêm bọt và nâng mắt nh
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV051 --out out/kr3
 node engine/cine3d/tools/test-assets.mjs SV051 SV052 SV053 SV054 SV055 SV056 SV057 SV058 SV059 SV060 SV036 SV069
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV024
+
+Vòng 1 (5,512 s) lộ giao tiết diện ở z=0,22 ngay khung 0. Vòng 2 chỉnh chỗ bám, màu da, vây và đường máy. Thử 121 mặt cắt dọc từ z=0,22 qua 48 tư thế, tám tay và hai xúc tu không chồng ở các mẫu. Áo chiếm 29,13% chiều dài dàn mẫu 8,8 m, không suy ra tỉ lệ cố định của loài. 40104 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 320 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV024.json) cho độ chói trung bình trên chủ thể 92.54–94.11, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.753 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV024 --out out/squid2
+node engine/cine3d/tools/test-assets.mjs SV024 SV025 SV006 SV007 SV008 SV031 SV051 SV036 SV069
 node engine/cine3d/ocean/test-ocean.mjs
 ```

@@ -48,6 +48,34 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV024'){
+   const short=g.getObjectsByProperty('name','short-arm'),long=g.getObjectsByProperty('name','feeding-tentacle');
+   assert.equal(short.length,8);
+   assert.equal(long.length,2);
+   assert.equal(g.getObjectsByProperty('name','posterior-fin').length,2);
+   const zSize=o=>new THREE.Box3().setFromObject(o).getSize(new THREE.Vector3()).z;
+   const ratio=zSize(g.getObjectByName('mantle'))/zSize(g);
+   console.log(id,'mantle length / total',ratio);
+   assert(ratio>.27&&ratio<.31);
+   // Compare the rings in common local space along the shared Z axis.
+   for(let f=0;f<48;f++){
+     tick(f/24,'cruise');
+     for(let step=0;step<=120;step++){
+       const z=.22+.023*step,prior=[];
+       for(const o of short.concat(long)){
+         const p=o.geometry.attributes.position;
+         const end=p.getZ(p.count-1);
+         if(z>end)continue;
+         const idx=(p.count/16-1)*(z-p.getZ(0))/(end-p.getZ(0));
+         const a=Math.floor(idx)*16,b=Math.min(p.count-16,a+16),u=idx%1;
+         const get=i=>new THREE.Vector3().fromBufferAttribute(p,a+i).lerp(new THREE.Vector3().fromBufferAttribute(p,b+i),u);
+         const center=get(0).lerp(get(8),.5),radius=center.distanceTo(get(0));
+         for(const old of prior)assert(center.distanceTo(old.center)>radius+old.radius,'Arm intersection at '+z+' t='+f);
+         prior.push({center,radius});
+       }
+     }
+   }
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));

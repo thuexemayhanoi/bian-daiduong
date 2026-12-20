@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.598,
+  "elapsed_sec": 5.508,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    43288,
-    43288,
-    43288,
-    43288,
-    43288,
-    43288
+    40104,
+    40104,
+    40104,
+    40104,
+    40104,
+    40104
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.44317313474829734,
+      0.5663491145480904
+    ],
+    "area": [
+      831,
+      2004
+    ],
+    "meanEncodedLuma": [
+      92.5393943529411,
+      94.11073925381032
+    ],
+    "maxFrameLumaStep": 0.9309056886230422,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Áo thon, hai xúc tu kéo có chùy/giác và tám tay thuôn; mắt lớn hơn. Vây còn thẳng cạnh và phần xúc tu ở vài góc sát thước chèn, độ mềm không chấm từ ảnh.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7531339643495149
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Áo dài thuôn, vây sau tròn uốn được, mắt và hai chùy xúc tu tách rõ. Ánh viền dọc áo, bóng dưới tay và hốc mắt không mất chi tiết. Thước không che xúc tu. Từng giác bám vẫn nhỏ ở cảnh toàn. Chưa thử động tác chụp mồi.",
+  "not_applicable": "Kiến trúc và đáy biển N/A vì mực bơi trong cột nước.",
+  "before": "../docs/qa/before/SV024.jpg",
+  "rounds": [
+    "5.512 s. Gốc tay chạm nhau tại z=0.22, vây sau bị khuất.",
+    "5.508 s. Chia lại vị trí gốc, nới vây và quay chếch từ trên."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "4e0388a601c8e26c6c8e56da736b7347ac87d272c4303aa4a85e89b411f4619d",
+    "mean_luma_0_12_23": [
+      59.297,
+      59.425,
+      59.481
+    ],
+    "max_mean_luma_step": 0.0221,
+    "pixels_luma_lt_3": 167,
+    "pixels_any_channel_ge_250": 0
+  }
 }
