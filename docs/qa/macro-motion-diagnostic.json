@@ -1,0 +1,90 @@
+{
+  "kind": "FAST/CPU macro diagnostic only",
+  "assets": {
+    "SV019": {
+      "size": [
+        384,
+        216
+      ],
+      "fps": 24,
+      "frames": 48,
+      "coverageThresholdRGB": 12,
+      "extent": [
+        0.47766140297431564,
+        0.556843039991283
+      ],
+      "area": [
+        1967,
+        5122
+      ],
+      "meanEncodedLuma": [
+        81.38396109829455,
+        89.43916822655345
+      ],
+      "maxFrameLumaStep": 0.9558334758069265,
+      "highlightFraction": [
+        0,
+        0
+      ]
+    },
+    "SV020": {
+      "size": [
+        384,
+        216
+      ],
+      "fps": 24,
+      "frames": 48,
+      "coverageThresholdRGB": 12,
+      "extent": [
+        0.38219486912001877,
+        0.5672965351856377
+      ],
+      "area": [
+        1674,
+        4118
+      ],
+      "meanEncodedLuma": [
+        42.46589531960529,
+        47.14749333998692
+      ],
+      "maxFrameLumaStep": 0.942634757391005,
+      "highlightFraction": [
+        0,
+        0
+      ]
+    },
+    "SV067": {
+      "size": [
+        384,
+        216
+      ],
+      "fps": 24,
+      "frames": 48,
+      "coverageThresholdRGB": 12,
+      "extent": [
+        0.5825964114861731,
+        0.6992810227606853
+      ],
+      "area": [
+        4486,
+        5715
+      ],
+      "meanEncodedLuma": [
+        132.3650979573909,
+        136.99576674047904
+      ],
+      "maxFrameLumaStep": 0.8133089909995874,
+      "highlightFraction": [
+        0,
+        0
+      ]
+    }
+  },
+  "limits": {
+    "maxProjectedExtent": 0.96,
+    "minForegroundPixels": 250,
+    "maxHighlightFraction": 0.03,
+    "maxEncodedMeanLumaStep": 12
+  },
+  "productionReview": "NOT_EVALUATED"
+}

@@ -145,6 +145,41 @@ try{
    }
    stat.triangles.push(measure(model));
   }
+  if(new URL(location.href).searchParams.has('motion')&&macro){
+    // Separate diagnostic, not a shot or an aesthetic score. Use actual rendered pixels.
+    const w=384,h=216,rate=24,count=48;
+    const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
+    const ctx=canvas.getContext('2d',{willReadFrequently:true});
+    renderer.setSize(w,h,false);camera.aspect=w/h;
+    const records=[];
+    for(let f=0;f<count;f++){
+      const t=f/rate,u=f/(count-1),ease=u*u*(3-2*u);
+      tick(t,'cruise');model.updateMatrixWorld(true);
+      const box=new THREE.Box3().setFromObject(model),center=box.getCenter(new THREE.Vector3());
+      const span=box.getSize(new THREE.Vector3()).length(),angle=.40+1.56*ease;
+      const boom=new THREE.Vector3(Math.sin(angle),.17,Math.cos(angle)).normalize();
+      camera.position.copy(center).addScaledVector(boom,span*(1.80-.18*ease));
+      camera.lookAt(center);camera.updateProjectionMatrix();camera.updateMatrixWorld(true);
+      let extent=0;
+      for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+        const p=new THREE.Vector3(x,y,z).project(camera);extent=Math.max(extent,Math.abs(p.x),Math.abs(p.y));
+      }
+      renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
+      const pixels=ctx.getImageData(0,0,w,h).data,lum=(r,g,b)=>.2126*r+.7152*g+.0722*b;
+      const base=[pixels[0],pixels[1],pixels[2]];
+      let sum=0,area=0,clipped=0;
+      for(let i=0;i<pixels.length;i+=4){
+        if(Math.abs(pixels[i]-base[0])+Math.abs(pixels[i+1]-base[1])+Math.abs(pixels[i+2]-base[2])<12)continue;
+        area++;sum+=lum(pixels[i],pixels[i+1],pixels[i+2]);
+        if(Math.max(pixels[i],pixels[i+1],pixels[i+2])>=250)clipped++;
+      }
+      records.push({t,extent,area,mean:area?sum/area:0,highlightFraction:area?clipped/area:0});
+    }
+    const extrema=(k)=>[Math.min(...records.map(x=>x[k])),Math.max(...records.map(x=>x[k]))];
+    const jump=Math.max(...records.slice(1).map((f,i)=>Math.abs(f.mean-records[i].mean)));
+    stat.motionDiagnostic={size:[w,h],fps:rate,frames:count,coverageThresholdRGB:12,extent:extrema('extent'),area:extrema('area'),
+      meanEncodedLuma:extrema('mean'),maxFrameLumaStep:jump,highlightFraction:extrema('highlightFraction')};
+  } else if(new URL(location.href).searchParams.has('motion')) throw Error('Motion diagnostic requires SV019, SV020 or SV067');
   renderer.dispose();
  }
  globalThis.PREVIEW_METRICS=stat;globalThis.PREVIEW_READY=true;

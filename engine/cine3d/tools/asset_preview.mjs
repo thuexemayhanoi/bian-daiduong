@@ -8,11 +8,13 @@ const lemo=process.env.LEMO_ROOT || path.join(repo,'engine/cine3d');
 const bins=process.env.CINE3D_CHROMIUM;
 if(bins && !path.isAbsolute(bins))throw Error('CINE3D_CHROMIUM needs an absolute path');
 const args=process.argv.slice(2);
+const motion=args.includes('--motion');
+if(motion)args.splice(args.indexOf('--motion'),1);
 const at=args.indexOf('--out');
 let output=path.join(repo,'previews');
 if(at>=0){if(!args[at+1])throw Error('--out requires a directory');output=path.resolve(args[at+1]);args.splice(at,2);}
 const ids=args.flatMap(x=>x.split(',')).filter(Boolean);
-if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR]');
+if(!ids.length||ids.some(x=>!/^(SV|PT|BC|NG|DH|AT|XP)\d{3}$/.test(x)))throw Error('Usage: asset_preview.mjs ID[,ID] ... [--out DIR] [--motion]');
 const catalog=JSON.parse(await fs.readFile(path.join(repo,'engine/assets/catalog.json'),'utf8'));
 const extra=ids.some(x=>x.startsWith('XP'))?JSON.parse(await fs.readFile(path.join(repo,'engine/assets/supplements.json'),'utf8')):[];
 const byId=new Map([...catalog,...extra].map(x=>[x.id,x]));
@@ -42,7 +44,7 @@ try{
  for(const id of ids){
   const started=Date.now();
   try{
-    await page.goto('http://127.0.0.1:'+server.address().port+'/engine/cine3d/tools/asset_preview.html?id='+id);
+    await page.goto('http://127.0.0.1:'+server.address().port+'/engine/cine3d/tools/asset_preview.html?id='+id+(motion?'&motion=1':''));
     await page.waitForFunction(()=>globalThis.PREVIEW_READY||globalThis.PREVIEW_ERROR,null,{timeout:45000});
     const info=await page.evaluate(()=>({ready:globalThis.PREVIEW_READY,error:globalThis.PREVIEW_ERROR,metrics:globalThis.PREVIEW_METRICS}));
     if(!info.ready)throw Error(info.error);
@@ -50,6 +52,10 @@ try{
     const result={id,width:1280,height:870,profile:'FAST/CPU',elapsed_sec:+((Date.now()-started)/1000).toFixed(3),...info.metrics,visual_review:'PENDING'};
     await fs.writeFile(path.join(output,id+'.json'),JSON.stringify(result,null,2)+'\n');
     console.log(JSON.stringify(result));
+    if(motion){
+      const d=result.motionDiagnostic;
+      if(!d||d.frames!==48||!Number.isFinite(d.maxFrameLumaStep)||d.extent[1]>.96||d.area[0]<250||d.highlightFraction[1]>.03||d.maxFrameLumaStep>12)throw Error('Motion diagnostic exceeded technical limits: '+JSON.stringify(d));
+    }
   }catch(e){fail++;console.error(id+': '+e.message);}
  }
 }finally{await browser?.close();server.close();}
