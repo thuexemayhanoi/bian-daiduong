@@ -177,3 +177,8 @@
 
 - Vòng 1 (4,018 s) bổ sung nắp mang, tia vây và 10 cặp đốm theo thiết diện. Vòng 2 đặt mắt sâu hơn để giảm phần mống mắt lộ chính diện. FAST CPU 4.006 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv019). Cá đèn lồng 8 cm, mắt lớn, vây mỡ và hàng sáng đi cùng thân. Có viền sáng bụng, bóng mềm dưới mang, vây tách nền. Không thấy cắt hay đốm bay ra khi quẫy. Tia mảnh dễ mất khi thu nhỏ. Mẫu cấp họ, không định danh bằng hàng sáng.
 - Đã qua test-assets SV019 SV020 SV036 SV067 SV001 và test-ocean. SV067 đã vào main qua [#4](https://github.com/thuexemayhanoi/bian-daiduong/pull/4), 6d35058. Hết lô 1, 13 đạt, 143 cần sửa/kiểm và 5 chờ nghe. Lô 2 bắt đầu với SV020.
+
+### BD-L001 · lô 2 · SV020
+
+- Vòng 1 (2,908 s) thêm màng và tia vây, mắt và đường hàm. Vòng 2 hạ sắc độ vùng khứu giác và tăng hắt bụng. Ảnh và 24 PNG SV019 sau tách hàm tính thiết diện giống từng byte so với lần duyệt. FAST CPU 2.99 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv020). Mẫu đực 25 mm, thon, mắt và vùng khứu giác riêng, không có cần hay đèn. Ánh viền lưng và hắt nhẹ dưới hàm giữ chi tiết vây. Đuôi quẫy ngang, không thấy xuyên hay cắt. Cần kiểm lại kích thước hiển thị khi đứng cạnh cá cái ở C17.
+- Đã qua test-assets SV020 SV019 SV036 SV001 SV067 và test-ocean. SV019 đã vào main qua [#5](https://github.com/thuexemayhanoi/bian-daiduong/pull/5), 10d957b. 14 đạt, 142 cần sửa/kiểm và 5 chờ nghe. Tiếp SV036, SV069, BC030, SV051.
