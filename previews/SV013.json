@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.909,
+  "elapsed_sec": 9.873,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    36096,
-    36096,
-    36096,
-    36096,
-    36096,
-    36096
+    81128,
+    81128,
+    81128,
+    81128,
+    81128,
+    81128
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5391711030788321,
+      0.5823392200906484
+    ],
+    "area": [
+      2970,
+      3577
+    ],
+    "meanEncodedLuma": [
+      125.69862599326527,
+      132.90504014532158
+    ],
+    "maxFrameLumaStep": 3.1229018030910822,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Ống mọc khác chiều cao với miệng ống và búi mang đỏ tách sợi, tạo pose rút bớt. Thiếu nền miệng phun/nhóm tuổi, kích thước mẫu cụm chưa đối chiếu mẫu hiện trường.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.739383738798054
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Ánh tản trên ống trắng, bóng giữa các gốc và trên đá. Tán đỏ cong, có thể khuất một phần sau ống khác. Co tán giản lược, đá nền còn cạnh.",
+  "not_applicable": "Kiến trúc, bơi và tấn công N/A vì sinh vật bám đá. Thử co tán và dao động.",
+  "before": "../docs/qa/before/SV013.jpg",
+  "rounds": [
+    "13,000 s thay cụm, nền và lá mang",
+    "9,873 s tăng kích thước tán, giảm số cạnh và đưa máy gần hơn"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "0d9138e59481c098de694e3fc0e756b44b572dc14ac9523139c352027b426aca",
+    "mean_luma_0_12_23": [
+      70.634,
+      70.767,
+      70.799
+    ],
+    "max_mean_luma_step": 0.2035,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.054,
+  "elapsed_sec": 6.08,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    14784,
-    14784,
-    14784,
-    14784,
-    14784,
-    14784
+    35728,
+    35728,
+    35728,
+    35728,
+    35728,
+    35728
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.564419878054795,
+      0.6004423597601406
+    ],
+    "area": [
+      3107,
+      3436
+    ],
+    "meanEncodedLuma": [
+      99.79353050058175,
+      102.61836773997567
+    ],
+    "maxFrameLumaStep": 0.6092661125985472,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Mũ cao một khối, cổ rãnh và 12 xúc tu đọc rõ. Chưa thấy tự nhiên vùng trung tâm/lobes và cần phân bố độ trong theo hình mẫu Periphylla.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7627347127643167
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mũ trong có gờ và lõi đỏ, ánh rìa dịch liên tục, thấy bóng ở dưới các thùy. Xúc tu chồng hình chiếu lúc nghiêng. Chưa mô phỏng phát quang tự vệ hoặc khúc xạ.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV015.jpg",
+  "rounds": [
+    "5,633 s thay mũ, thùy và 12 xúc tu",
+    "6,080 s làm tròn mũ và tăng độ rõ đầu xúc tu"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "2232275a29a30cd38e17cbb617e968ffe507da146c01d8362f01a029f875bb96",
+    "mean_luma_0_12_23": [
+      68.809,
+      69.054,
+      69.169
+    ],
+    "max_mean_luma_step": 0.053,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

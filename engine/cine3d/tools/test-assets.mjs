@@ -137,6 +137,92 @@ for(const id of ids){
    }
    console.log(id,'fin roots inside body',count);assert.equal(count,288);
  }
+ if(id==='SV011'||id==='SV012'){
+   const find=name=>g.getObjectsByProperty('name',name);
+   assert.equal(find('gill-slit').length,id==='SV011'?10:12);
+   const teeth=find('cusp'),body=find('shark-skin')[0],root=find('dental-root')[0];
+   assert.equal(teeth.length,id==='SV011'?40:120);
+   let clearance=1,travel=0;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     const heights=teeth.map(m=>root.worldToLocal(m.localToWorld(new THREE.Vector3(0,.5,0))).y);
+     clearance=Math.min(clearance,Math.min(...heights.slice(teeth.length/2))-Math.max(...heights.slice(0,teeth.length/2)));
+     assert(body.geometry.attributes.position.array.every(Number.isFinite));
+     travel=Math.max(travel,Math.abs(body.geometry.attributes.position.getX(0)));
+   }
+   console.log(id,'vertical cusp gap and lateral tail travel',clearance,travel);
+   assert(clearance>.01 && travel>.25);
+   for(const m of teeth){
+     const base=m.localToWorld(new THREE.Vector3(0,-.5,0)),bed=m.parent.children.find(n=>n.name==='tooth-bed');
+     const dir=new THREE.Vector3(0,1,0);
+     for(const sign of [1,-1]){
+       const ray=new THREE.Raycaster(base.clone().addScaledVector(dir,sign),dir.clone().multiplyScalar(-sign));
+       assert(ray.intersectObject(bed)[0]?.distance<1,'detached dental cusp '+m.position.toArray());
+     }
+   }
+ }
+ if(id==='SV013'){
+   const stems=g.getObjectsByProperty('name','riftia-tube');
+   assert.equal(stems.length,23);
+   const plumes=g.getObjectsByProperty('name','red-plume');
+   assert.equal(plumes.length,23);
+   g.updateMatrixWorld(true);
+   const zero=stems.map(o=>o.matrixWorld.clone());
+   let gap=Infinity;
+   for(let k=0;k<241;k++){
+     const y=.005*k,sections=[];
+     for(const stem of stems){
+       const pos=stem.geometry.attributes.position,level=60*(1-y/pos.getY(0));
+       if(level<0)continue;
+       const i=Math.min(Math.floor(level),59),read=(row,j)=>new THREE.Vector3().fromBufferAttribute(pos,row*14+j);
+       const sample=j=>read(i,j).lerp(read(i+1,j),level-i);
+       const l=sample(0),r=sample(7),p=stem.localToWorld(l.clone().lerp(r,.5)),w=l.distanceTo(r)/2;
+       for(const [point,width] of sections)gap=Math.min(gap,p.distanceTo(point)-w-width);
+       sections.push([p,w]);
+     }
+   }
+   console.log(id,'minimum tube clearance at 241 levels',gap);assert(gap>.01);
+   for(let f=0;f<96;f++){
+     tick(f/24,f<48?'cruise':'attack_surge');g.updateMatrixWorld(true);
+     assert(stems.every((m,i)=>m.matrixWorld.equals(zero[i])));
+     assert(plumes.every(m=>m.scale.y>.27 && m.scale.y<=1));
+   }
+ }
+ if(id==='SV014'){
+   for(const [name,n] of [['walking-leg',14],['pereonite',7],['pleonite',5],['antenna',2]])assert.equal(g.getObjectsByProperty('name',name).length,n);
+   let gap=Infinity,lowest=Infinity,highest=-Infinity;
+   const feet=g.getObjectsByProperty('name','foot');
+   assert.equal(feet.length,14);
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     const boxes=feet.map(m=>new THREE.Box3().setFromObject(m,true));
+     for(let j=0;j<14;j++){
+       lowest=Math.min(lowest,boxes[j].min.y);highest=Math.max(highest,boxes[j].min.y);
+       if(j%7)gap=Math.min(gap,boxes[j-1].min.z-boxes[j].max.z);
+     }
+   }
+   console.log(id,'foot box gap, vertical range',gap,lowest,highest);
+   assert(gap>0 && highest-lowest>.02);
+ }
+ if(id==='SV015'){
+   const arms=g.getObjectsByProperty('name','helmet-tentacle');
+   assert.equal(arms.length,12);
+   let gap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     for(let j=0;j<=38;j++){
+       const ring=[];
+       for(const arm of arms){
+         const pos=arm.geometry.attributes.position;
+         const point=k=>arm.localToWorld(new THREE.Vector3().fromBufferAttribute(pos,10*j+k));
+         const a=point(0),b=point(5),p=a.clone().lerp(b,.5),r=a.distanceTo(b)/2;
+         for(const [center,radius] of ring)gap=Math.min(gap,center.distanceTo(p)-r-radius);
+         ring.push([p,r]);
+       }
+     }
+   }
+   console.log(id,'minimum clearance at matching tentacle stations',gap);assert(gap>.05);
+ }
  if(id==='PT011'){
    assert.equal(g.userData.displayOnly,true);
    const shape=g.getObjectByName('float-shell'),ball=g.getObjectByName('observation-ball');
