@@ -3,26 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.361,
+  "elapsed_sec": 2.786,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    4916,
-    4916,
-    4916,
-    4916,
-    4916,
-    4916
+    15672,
+    15672,
+    15672,
+    15672,
+    15672,
+    15672
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4174515200877106,
+      0.5585255716880756
+    ],
+    "area": [
+      1958,
+      4011
+    ],
+    "meanEncodedLuma": [
+      96.25355401958039,
+      98.4126862104195
+    ],
+    "maxFrameLumaStep": 0.397292348610236,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Bổ sung viền tấm sừng minh họa và hạ vây lưng; đầu/thân còn quá tròn, thiếu đối chiếu hình thái từ hầm xương và chưa đủ chuyển động.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.6886544912035839
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Cá voi tấm sừng 2,5 m minh họa, lưng thuôn, cằm liền thân, thùy đuôi ngang quạt lên xuống. Viền sáng lưng và bóng dưới gốc vây còn chi tiết. Không thấy xuyên hình. Chỉ gợi hàng tấm sừng, chưa thể đếm từ cảnh rộng.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV069.jpg",
+  "rounds": [
+    "2,712 s cằm thiếu viền",
+    "2,786 s bổ sung viền, chỉnh chất da"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "9cb52a875b32bb4715edc21e77a6af539a30bf0d8878713e47974697b2f7ab29",
+    "mean_luma_0_12_23": [
+      60.084,
+      60.975,
+      61.086
+    ],
+    "max_mean_luma_step": 0.1061,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

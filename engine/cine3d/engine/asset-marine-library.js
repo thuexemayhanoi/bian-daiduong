@@ -1,3 +1,4 @@
+import { neogeneAnimal } from './asset-neogene.js';
 import * as THREE from 'three';
 const M=(color,opts={})=>new THREE.MeshStandardMaterial({color,roughness:.57,...opts});
 function mesh(parent,geo,mat,p=[0,0,0],s=[1,1,1]){
@@ -19,34 +20,13 @@ function spindle(stations,skin,p){
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(a,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(c,3));geo.setIndex(idx);geo.computeVertexNormals();
  return mesh(p,geo,skin);
 }
-function fin(parent,m,points,smooth=false){
- const shape=new THREE.Shape();shape.moveTo(...points[0]);if(smooth) shape.splineThru(points.slice(1).map(v=>new THREE.Vector2(...v)));else points.slice(1).forEach(x=>shape.lineTo(...x));shape.closePath();
- return mesh(parent,new THREE.ExtrudeGeometry(shape,{depth:.025,bevelEnabled:false}),m);
-}
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
  if(def.builder==='marine-floc')return makeSnow(g,body);
  if(def.builder==='lanternfish')return lanternfish(g,body);
  if(def.builder==='seadevil-male')return maleSeadevil(g,body);
- const skin=M('#9cabae',{vertexColors:true});
- const finMat=M('#465560',{side:THREE.DoubleSide});
- const eyes=M('#0e151a',{roughness:.23}),iris=M('#394751');
- const l=1.65,w=.30,h=.28;
- spindle([[-l,.002,.002],[-.68*l,w*.31,h*.30],[-.32*l,w*.84,h*.86],[0,w,h],[.36*l,w*.94,h*.82],[.60*l,w*.71,h*.53],[.87*l,w*.35,h*.35],[l,0,0]],skin,body);
- const tail=joint(body,-l*.84);
- fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,.75],[-.5*l,.08],[-.59*l,-.51],[-.22,-.083],[0,-.05]]).rotation.y=-Math.PI/2;
- fin(body,finMat,[[.45*l,h*.51],[.09*l,h*2.8],[-.22*l,h*1.20],[-.53*l,h*.61]]).rotation.y=Math.PI/2;
- for(const sign of [-1,1]){
-   const eyep=[sign*w*.875,h*.26,.43*l],r=.052;
-   egg(body,iris,eyep,[r*.66,r,r]);egg(body,eyes,[eyep[0]+sign*r*.35,eyep[1],eyep[2]+r*.10],[r*.60,r*.76,r*.72]);
-   const finJoint=joint(body,.06*l);finJoint.position.x=sign*w*.72;finJoint.position.y=-h*.32;
-   fin(finJoint,finMat,[[0,0],[sign*w*2.9,-h*.35],[sign*w*.45,-h*.83],[0,-h*.58]]).rotation.x=Math.PI*.44;
-   const mouth=egg(body,eyes,[sign*w*.31,-h*.40,.88*l],[.22,.022,.13]);mouth.rotation.y=sign*.49;
-   for(let i=0;i<5;i++){
-     const gill=egg(body,eyes,[sign*(w-.001),-h*.08,.11*l+i*.044],[.005,.104,.011]);gill.rotation.x=.18;
-   }
- }
- return {group:g,update(t,action){const q=action==='attack_surge';tail.rotation.y=(q?.34:.21)*Math.sin(t*4);body.rotation.y=.08*Math.sin(3.3*t);body.rotation.x=(q?-.11:0)+.04*Math.sin(4*t);}};
+ if(def.builder==='megalodon')return neogeneAnimal(false);
+ throw Error('Unknown marine asset '+def.id);
 }
 
 // SV067. One non-living floc plus a separate illustrative planktonic copepod.

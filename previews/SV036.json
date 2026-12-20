@@ -3,26 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.707,
+  "elapsed_sec": 3.467,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    6084,
-    6084,
-    6084,
-    6084,
-    6084,
-    6084
+    11328,
+    11328,
+    11328,
+    11328,
+    11328,
+    11328
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.48782332347630497,
+      0.555903325418028
+    ],
+    "area": [
+      1810,
+      3927
+    ],
+    "meanEncodedLuma": [
+      102.42817019256312,
+      107.57783374168775
+    ],
+    "maxFrameLumaStep": 0.9439774842907553,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "3 lượt. Dáng và đuôi thon đọc được, nhưng khe mang, chuyển cổ-thân và vây còn thô; không dùng làm tái dựng khoa học.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.6782800883580942
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Tái dựng giả thuyết 15 m. Năm khe mang mỗi bên bám thiết diện. Lưng xanh xám, bụng nhạt, bóng vây ngực rõ. Đuôi quẫy ngang, không cắt khung. Chỉ chấm bơi, miệng đóng và chưa có hoạt cảnh săn.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV036.jpg",
+  "rounds": [
+    "3,458 s, khung bơi xa",
+    "3,467 s, kéo gần và giảm bóng gắt"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "c9d7538eee3351d6edf4984358e15ba5f8c56c7c198e6933a07de21ee892fccf",
+    "mean_luma_0_12_23": [
+      60.306,
+      61.462,
+      61.396
+    ],
+    "max_mean_luma_step": 0.1503,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
