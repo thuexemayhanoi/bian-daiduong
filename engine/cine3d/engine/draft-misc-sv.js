@@ -146,31 +146,83 @@ function bait(p){
  }};
 }
 function snail(p){
- const skin=mat('#eed0c6',{roughness:.4}),fin=mat('#d09896',{transparent:true,opacity:.69,depthWrite:false});
- loft(p,skin,[[-.91,.005,.012],[-.65,.055,.079],[-.34,.11,.114],[-.06,.19,.171],[.20,.264,.202],[.40,.306,.218],[.62,.269,.176],[.78,.17,.112],[.83,.006,.018]],32);
- for(const s of [-1,1])eye(p,s*.247,.079,.61,.034);
- line(p,mat('#875d68'),[[-.212,-.066,.667],[0,-.111,.789],[.212,-.066,.667]],.016);
- const j=obj(p,0,0,-.37);let f=blade(j,fin,[[.28,.04],[.09,.21],[-.42,.195],[-.54,.035],[-.36,-.14],[.21,-.043]],.013);f.rotation.y=-Math.PI/2;
- const fins=[];
- for(const s of [-1,1]){
-  const k=obj(p,s*.205,-.018,.31);foil(k,fin,s,.27,.45);k.rotation.y=s*-.18;
-  for(let i=0;i<6;i++)line(k,fin,[[0,0,0],[s*.17,.009,-i*.036],[s*(.31-i*.031),0,-.073-i*.025]],.006,6);
-  fins.push([k,s]);
+ // Soft tissue envelope follows the lateral reference specimen, not a depth limit.
+ const gel=mat('#ffffff',{vertexColors:true,roughness:.39});
+ const base=mat('#be8875',{roughness:.47}),rim=mat('#e0aa8b',{transparent:true,opacity:.48,depthWrite:false});
+ const veil=mat('#f1bc97',{transparent:true,opacity:.53,depthWrite:false,roughness:.47});
+ const rings=[[-1.04,0,0,.04],[-.96,.009,.012,.04],[-.84,.019,.021,.043],[-.7,.029,.033,.046],
+  [-.54,.041,.047,.047],[-.31,.055,.062,.047],[-.12,.067,.081,.038],[.036,.086,.11,.023],
+  [.177,.134,.139,.002],[.254,.175,.185,-.034],[.344,.196,.201,-.043],[.455,.201,.202,-.039],
+  [.582,.187,.19,-.024],[.657,.173,.176,-.019],[.702,.159,.157,-.018],[.751,.136,.131,-.026],[.817,.092,.089,-.047],
+  [.862,.036,.048,-.051],[.875,0,0,-.052]];
+ const dense=[];
+ for(let i=1;i<rings.length;i++)for(let j=0;j<4;j++)dense.push(rings[i-1].map((v,k)=>v+(rings[i][k]-v)*j/4));
+ dense.push(rings.at(-1));
+ const trunk=loft(p,gel,dense,40),color=[];
+ const cream=new THREE.Color('#e5c4a6'),rose=new THREE.Color('#c8837c'),gut=new THREE.Color('#ac735f');
+ for(const [z] of dense)for(let j=0;j<40;j++){
+   const a=TAU*j/40,y=Math.sin(a);
+   const c=cream.clone().lerp(rose,.50*Math.exp(-32*(z-.56)**2)+.13*(1-y));
+   c.lerp(gut,.41*Math.exp(-28*(z-.307)**2-3*(y+.16)**2)+.38*Math.exp(-15*y*y-3*(z+.4)**2));
+   color.push(...c.multiplyScalar(1+.044*Math.sin(83*z+5*a)+.023*Math.cos(163*z-15*a)).toArray());
  }
- return(t,q)=>{swim(j,p,t,q);for(const [k,s] of fins)k.rotation.z=s*.25*bent(t*4.4);};
+ trunk.geometry.setAttribute('color',new THREE.Float32BufferAttribute(color,3));trunk.name='gel';
+ const flex=[trunk],arms=[];
+ for(const s of [-1,1]){
+   eye(p,s*.133,.024,.741,.018);
+   line(p,base,[[0,-.079,.872],[s*.063,-.092,.835],[s*.123,-.096,.761],[s*.162,-.077,.683]],.005);
+   line(p,base,[[s*.182,.049,.549],[s*.195,-.015,.534],[s*.182,-.092,.55]],.005);
+   const fan=obj(p,s*.159,.018,.561);
+   const vertices=[0,0,0],ix=[];
+   for(let i=0;i<=22;i++){
+     const a=-.12+i*.154,round=Math.sin(Math.PI*i/22);
+     const x=s*(.039+.111*round),y=-.072-.127*Math.cos(a),z=-.044-.205*round;
+     vertices.push(x,y,z);
+     if(i>0)ix.push(0,i,i+1);
+     if(i%2===0)line(fan,rim,[[0,0,0],[x*.55,y*.55,z*.55],[x,y,z]],.0024,5);
+   }
+   const geo=new THREE.BufferGeometry();
+   geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(ix);geo.computeVertexNormals();
+   mesh(fan,geo,veil).name='chestFan';arms.push(fan);
+   const border=[],idx=[];
+   for(const [z,w,h,cy] of dense){
+     if(z>(s>0?.594:.193))break;
+     const depth=.054*THREE.MathUtils.smoothstep(z,-1.05,-.74)*(1-THREE.MathUtils.smoothstep(z,s>0?.34:-.11,s>0?.6:.21));
+     const k=border.length/3;
+     border.push(0,cy+s*h*.72,z,0,cy+s*(h+depth),z);
+     if(k>0)idx.push(k-2,k,k+1,k-2,k+1,k-1);
+   }
+   const wing=new THREE.BufferGeometry();
+   wing.setAttribute('position',new THREE.Float32BufferAttribute(border,3));wing.setIndex(idx);wing.computeVertexNormals();
+   const edge=mesh(p,wing,veil);edge.name='softFin';flex.push(edge);
+ }
+ const rest=flex.map(m=>m.geometry.attributes.position.array.slice());
+ return(t,q)=>{
+   const phase=t*(q==='attack_surge'?6.9:4.76);
+   flex.forEach(({geometry},k)=>{
+     const pos=geometry.attributes.position;
+     for(let i=0;i<pos.count;i++){
+       const z=rest[k][3*i+2],u=Math.max(0,.27-z);
+       pos.setX(i,rest[k][3*i]+.135*u*u*Math.sin(phase-u*3.3));
+     }
+     pos.needsUpdate=true;geometry.computeVertexNormals();geometry.computeBoundingBox();geometry.computeBoundingSphere();
+   });
+   arms.forEach((arm,i)=>arm.rotation.z=(i?1:-1)*.28*Math.sin(phase+.6));
+   p.rotation.y=.057*Math.sin(phase);p.rotation.z=.045*Math.sin(phase*.68);
+ };
 }
 function amphipod(p){
  // SV071: original proxy based on lateral silhouette in Jamieson & Weston,
  // J. Crust. Biol. 2023 fig. 1E and Kobayashi et al. fig. 1. Not a specimen mesh.
  const cuticle=mat('#ffffff',{vertexColors:true,roughness:.47});
- const hingeMat=mat('#a26f57',{roughness:.48}),coxaMat=mat('#c68e72',{roughness:.52});
+ const coxaMat=mat('#98613c',{roughness:.41});
  const limbMat=mat('#c29a7a',{roughness:.50}), distal=mat('#e3b894',{roughness:.46});
- const eyeMat=mat('#a97542',{roughness:.40}), heel=mat('#bc8966',{roughness:.42});
+ const eyeMat=mat('#92552a',{roughness:.40}), heel=mat('#bc8966',{roughness:.42});
  const thorax= obj(p), pleon=obj(p,0,.002,-.37);
  const detailed=(root,stations,opt={})=>{
    const N=26, pos=[],color=[],idx=[];
-   const dark=new THREE.Color(opt.shadow??'#b47e56'),lit=new THREE.Color(opt.dorsal??'#e3bd93');
-   const edge=new THREE.Color(opt.edge??'#9b6f54'),v=new THREE.Color();
+   const dark=new THREE.Color(opt.shadow??'#995b31'),lit=new THREE.Color(opt.dorsal??'#d1a264');
+   const edge=new THREE.Color(opt.edge??'#835330'),v=new THREE.Color();
    for(let k=0;k<stations.length;k++){
      const [z,w,h,cy,blend=0]=stations[k];
      for(let j=0;j<N;j++){
@@ -178,7 +230,7 @@ function amphipod(p){
        const left=cos<0?-1:1;
        const x=left*Math.pow(Math.abs(cos),.91);
        pos.push(w*x,cy+h*sin,z);
-       const mottling=.059*Math.sin(q*6.5+z*53)+.041*Math.sin(q*13.2-z*89);
+       const mottling=.19*Math.sin(q*6.5+z*53)+.111*Math.sin(q*13.2-z*89);
        v.lerpColors(dark,lit,Math.min(1,Math.max(0,.56+.32*sin+mottling)));
        v.lerp(edge,blend);
        color.push(v.r,v.g,v.b);
@@ -197,7 +249,7 @@ function amphipod(p){
  for(let i=0;i<tFit.length-1;i++){
    const [za,w,h,y]=tFit[i],[zb,w2,h2,y2]=tFit[i+1], sp=zb-za;
    // Grooves overlap shallowly before each shell plate; never split into beads.
-   ridge.push([za,w*.957,h*.961,y,.20],
+   ridge.push([za,w*.957,h*.958,y,.34],
     [za+sp*.16,w*1.015,h*1.015,y+(y2-y)*.16,.025],
     [za+sp*.67,(w+w2)*.511,(h+h2)*.509,y+(y2-y)*.67,.045],
     [zb-sp*.10,w2*1.002,h2*1.002,y2,.085]);
@@ -207,9 +259,12 @@ function amphipod(p){
  const aRidge=[];
  for(let i=0;i<aFit.length-1;i++){
   const [z,w,h,y]=aFit[i],[z2,w2,h2,y2]=aFit[i+1];
-  aRidge.push([z,w*.95,h*.97,y,.16],[(z+z2)*.5,(w+w2)*.517,(h+h2)*.516,(y+y2)*.5,.05]);
+  aRidge.push([z,w*.91,h*.934,y,.39],
+    [z+.13*(z2-z),w*1.019,h*1.027,y+.13*(y2-y),.12],
+    [(z+z2)*.5,(w+w2)*.509,(h+h2)*.517,(y+y2)*.5,.01],
+    [z+.89*(z2-z),w2*.97,h2*.99,y2,.10]);
  }
- aRidge.push(aFit.at(-1));detailed(pleon,aRidge,{dorsal:'#d6aa87',shadow:'#af7d5d'});
+ aRidge.push(aFit.at(-1));detailed(pleon,aRidge,{dorsal:'#c69b5e',shadow:'#925834'});
  // No black beads: sessile low-contrast structures against the head surface.
  for(const d of [-1,1]){
   const e=egg(thorax,eyeMat,[d*.091,.046,.466],[.007,.021,.022]);e.rotation.x=-.47;
@@ -224,7 +279,7 @@ function amphipod(p){
  };
  for(const d of [-1,1]){
    for(const k of [0,1]){
-     const ap=obj(thorax,d*(.045+k*.022),.010-k*.049,.529-k*.004);
+     const ap=obj(thorax,d*(.038+k*.014),.010-k*.049,.516-k*.004);
      const tips=k===0?[[0,0,0],[d*.044,.056,.062],[d*.123,.084,.20],[d*.158,.065,.28],[d*.182,.048,.37]]:
         [[0,0,0],[d*.055,-.008,.086],[d*.113,-.038,.186],[d*.138,-.108,.214],[d*.147,-.124,.295]];
      for(let i=0;i<tips.length-1;i++){
@@ -235,12 +290,13 @@ function amphipod(p){
      antenna.push([ap,d,k]);
    }
    for(let i=0;i<7;i++){
-    const z=.36-i*.105, x=d*(i<2?.080:.104), y=-.102-(i<4?.019:0);
-    const f=obj(thorax,x,y,z), width=i<2?.054:i<4?.056:.044, cy=i<2?.047:.061;
-    const plate=obj(thorax,x+d*.022,y+.042,z);
+    const z=.36-i*.105, x=d*(i<2?.085:.108), y=-.102-(i<4?.019:0);
+    const f=obj(thorax,x,y,z), width=[.039,.053,.056,.073,.063,.052,.042][i],cy=[.069,.078,.092,.101,.067,.055,.046][i];
+    const plate=obj(thorax,x+d*(i<2?.025:.031),y+.055,z);
     const shield=blade(plate,coxaMat,[[0,cy*.82],[width*.91,cy*.51],[width*.69,-cy*.52],[width*.19,-cy*.99],[-width*.73,-cy*.81],[-width*.92,cy*.26]],.021);
-    shield.rotation.y=Math.PI/2;shield.rotation.z=.10-d*.16;
-    const dir=i<3?1:-1, fLen=i<2?.070:.105+(i%3)*.020;
+    shield.name='coxa';shield.rotation.y=Math.PI/2;shield.rotation.z=.16-.047*i;
+    line(plate,distal,[[d*.012,-cy*.47,-width*.62],[d*.013,-cy*.88,-width*.12],[d*.011,-cy*.77,width*.61]],.003,6);
+    const dir=i<4?1:-1, fLen=i<2?.055:.078+(i%3)*.016;
     const a=[0,0,0],b=[d*.059,-fLen,dir*.029],v=[d*.082,-fLen-.036,dir*.055];
     seg(f,limbMat,a,b,.026,.018);
     seg(f,limbMat,b,v,.018,.013);
@@ -248,7 +304,11 @@ function amphipod(p){
     const upper=obj(f,...v), w=[d*.052,-.056,dir*.053], end=[d*.073,-.083,dir*.107];
     seg(upper,distal,[0,0,0],w,.013,.010);seg(upper,distal,w,end,.010,.005);
     const claw=[d*.062,-.095,dir*.131];seg(upper,heel,end,claw,.005,.0026);
-    if(i<2)seg(upper,heel,w,[d*.043,-.036,dir*.097],.009,.0039);
+    if(i<2){
+      const palm=egg(upper,heel,[d*.062,-.067,.078],[.019,.028,.041]);
+      palm.rotation.x=.39;palm.name='gnathopod';
+      line(upper,distal,[[d*.062,-.095,.131],[d*.062,-.060,.126],[d*.065,-.045,.103]],.005,7);
+    }
     legs.push([f,upper,d,i]);
    }
    for(let i=0;i<3;i++){
@@ -257,9 +317,13 @@ function amphipod(p){
      const fl=blade(o,distal,[[0,0],[d*.035,-.037],[d*.088,-.060],[d*.076,-.094],[d*.030,-.058]],.008);fl.rotation.y=d*.42;
      swimlets.push([o,d,i]);
    }
-   for(const a of [0,1]){
-     line(pleon,distal,[[d*.025,-.141,-.505],[d*(.063+.021*a),-.156,-.599],[d*(.14+.021*a),-.17,-.66+a*.055]],a?.013:.018,6);
+   for(let i=0;i<3;i++){
+     const root=[d*.032,-.157-i*.025,-.467-i*.049],end=[d*(.067+i*.014),-.235,-.603-i*.032];
+     const stem=seg(pleon,heel,root,end,.018,.012);stem.name='uropod';
+     for(const k of [-1,1])seg(pleon,distal,end,[end[0]+d*(.023+k*.017),-.223+k*.019,-.696-i*.026],.011,.0019);
    }
+   const tip=loft(pleon,coxaMat,[[-.68,0,0,-.218],[-.612,.018,.024,-.225],[-.538,.017,.034,-.215]]);
+   tip.position.x=d*.012;tip.name='telsonLobe';
  }
  return(t,q)=>{
    const active=q==='attack_surge', idle=q==='idle_swim',

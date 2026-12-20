@@ -757,17 +757,76 @@ function systems(g,d){
  if(d.id==='PT024'&&d.variant==='weathered-stone-set')return submergedStoneProps(g);
  if(d.id==='PT025'&&d.variant==='nautical-curio-set')return maritimeCurioProps(g);
  if(kind==='trieste'){
-  ell(g,c.white,0,.1,0,.43,.44,1.73);
-  box(g,c.dark,0,.47,-.22,.26,.16,1.19);
-  for(const side of [-1,1]){
-   tube(g,c.dark,[side*.35,-.08,-1.18],[side*.35,-.08,1.15],.025);
-   tube(g,c.iron,[side*.14,-.14,.29],[side*.20,-.35,.29],.048);
-   curve(g,c.iron,[[side*.15,.49,.54],[side*.15,.61,.35],[side*.15,.61,-.54],[side*.15,.49,-.81]],.011);
+  // Exterior vignette. Relative proportions from the Smithsonian / USNEL side view.
+  // No interior geometry, mechanisms, operational controls or articulated equipment.
+  g.rotation.y=Math.PI;
+  const chalk=mat('#c3c2b6',.63,.11),band=mat('#333739',.78),rim=mat('#929488',.62,.23);
+  const outline=[[-1.77,.275,.13],[-1.59,.312,.096],[-1.32,.36,.052],[-.97,.414,.009],
+    [-.77,.429,0],[.81,.429,0],[1.13,.412,.009],[1.41,.363,.042],[1.66,.327,.062],[1.77,.31,.076]];
+  const profile=z=>{
+    const k=Math.max(1,outline.findIndex(v=>v[0]>=z)),a=outline[k-1],b=outline[k];
+    return a.map((v,i)=>T.MathUtils.lerp(v,b[i],(z-a[0])/(b[0]-a[0])));
+  };
+  const marks=[-1.429,-1.23,-1.017,-.78,-.49,-.065,.29,.622,.897,1.13,1.34,1.54];
+  const rings=[...new Set([...outline.map(v=>v[0]),...marks.flatMap(z=>[z-.03,z+.03])])].sort((a,b)=>a-b);
+  const xyz=[],indices=[],rgb=[];
+  // Duplicate edge vertices to keep the painted bands crisp without z fighting.
+  const shellMat=mat('#ffffff',.67,.12);shellMat.vertexColors=true;shellMat.side=T.DoubleSide;
+  for(let j=1;j<rings.length;j++){
+    const start=xyz.length/3,mid=(rings[j-1]+rings[j])/2;
+    const color=marks.some(x=>Math.abs(x-mid)<.03)?band.color:chalk.color;
+    for(const z of [rings[j-1],rings[j]]){
+      const [,r,cy]=profile(z);
+      for(let k=0;k<=56;k++){
+        const a=k*Math.PI/28;
+        xyz.push(r*Math.cos(a),.075+cy+r*Math.sin(a),z+.08*Math.cos(a)**2*Math.exp(-24*(z+.065)**2));
+        rgb.push(...color.clone().multiplyScalar(.95+.042*Math.sin(k*1.7+j*.283)).toArray());
+        if(z===rings[j]&&k>0){
+          const m=start+k-1;
+          indices.push(m,m+1,m+57,m+1,m+58,m+57);
+        }
+      }
+    }
   }
-  ell(g,c.dark,0,-.52,.29,.33,.33,.33);
-  tor(g,c.gold,0,-.515,.582,.11,.025);ell(g,c.glass,0,-.515,.609,.088,.088,.038);
-  tube(g,c.iron,[0,.38,-.85],[0,.95,-.85],.052,.032);
-  for(const s of [-1,1]){tube(g,c.iron,[s*.30,.14,-1.26],[s*.62,.12,-1.48],.034);ell(g,c.red,s*.58,.11,-1.51,.105,.11,.19);}
+  const geo=new T.BufferGeometry();
+  geo.setAttribute('position',new T.Float32BufferAttribute(xyz,3));
+  geo.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
+  geo.setIndex(indices);geo.computeVertexNormals();
+  mesh(g,geo,shellMat).name='float-shell';
+  for(const i of [0,outline.length-1]){
+    const [z,r,y]=outline[i];
+    mesh(g,new T.CircleGeometry(r,56),chalk,0,y+.075,z).rotation.y=i?0:Math.PI;
+    tor(g,rim,0,y+.075,z,r,.012);
+  }
+  const cabin=mesh(g,new T.SphereGeometry(.309,40,26),mat('#a2a49d',.66,.28),0,-.605,.093);
+  cabin.name='observation-ball';
+  for(const dy of [-.104,.11]){
+    tor(g,rim,0,-.605+dy,.093,.291,.008).rotation.x=Math.PI/2;
+  }
+  tor(g,c.iron,0,-.605,-.201,.091,.018);
+  ell(g,c.glass,0,-.605,-.211,.078,.078,.021);
+  box(g,chalk,0,.681,.463,.235,.385,.269);
+  box(g,rim,0,.879,.463,.276,.026,.302);
+  box(g,rim,0,.504,.051,.27,.043,2.81);
+  box(g,rim,0,-.254,1.463,.068,.361,.593).rotation.x=-.14;
+  for(const z of [-1.788,1.788]){
+    for(let i=0;i<8;i++){
+      const a=i*Math.PI/4;
+      ell(g,rim,.24*Math.sin(a),.17+.24*Math.cos(a),z,.013,.013,.019);
+    }
+  }
+  for(const z of [-.658,.14,.759])for(const s of [-1,1]){
+    const trim=tor(g,rim,s*.388,-.106,z,.062,.007);
+    trim.rotation.order='ZYX';trim.rotation.y=Math.PI/2;trim.rotation.z=-s*.44;
+  }
+  for(const s of [-1,1]){
+    for(let i=0;i<3;i++)box(g,c.iron,s*.119,.795,.386+.077*i,.008,.054,.038);
+    curve(g,rim,[[s*.118,.521,-1.368],[s*.118,.61,-1.34],[s*.118,.61,-.9],
+      [s*.118,.615,.35],[s*.118,.606,1.34],[s*.118,.51,1.41]],.009);
+    for(let i=0;i<10;i++)tube(g,rim,[s*.118,.514,-1.34+i*.301],[s*.118,.61,-1.34+i*.301],.006);
+    for(const z of [-.929,.811])ell(g,rim,s*.097,-.34,z,.094,.101,.173);
+    for(const z of [-.229,.395])tube(g,rim,[s*.128,-.285,z],[s*.123,-.571,z*.71],.023);
+  }
  }else if(kind==='modernSub'){
   ell(g,c.gold,0,0,0,.55,.52,1.17);ell(g,c.glass,0,.01,.78,.42,.41,.45);
   for(const s of [-1,1]){ell(g,c.white,s*.46,.26,-.30,.17,.16,.72);tube(g,c.dark,[s*.63,-.36,-1],[s*.63,-.35,1],.051);ell(g,c.white,s*.55,.02,.14,.14,.15,.23);}

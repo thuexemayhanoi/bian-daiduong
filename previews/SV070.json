@@ -3,26 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.886,
+  "elapsed_sec": 3.651,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    2980,
-    2980,
-    2980,
-    2980,
-    2980,
-    2980
+    9388,
+    9388,
+    9388,
+    9388,
+    9388,
+    9388
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.44919880778259985,
+      0.5563945062785761
+    ],
+    "area": [
+      2656,
+      5126
+    ],
+    "meanEncodedLuma": [
+      154.4578724166357,
+      162.1979096816119
+    ],
+    "maxFrameLumaStep": 0.8198795136849526,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Thân chuyển liên tục và vây ngực bớt rộng; đuôi, vây và độ trong mờ chưa thuyết phục, chưa có duyệt bơi liên tục.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.5852470116260466
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Vây ngực hình quạt, đuôi dài thuôn. Màng lưng sáng tách nền, vùng má và bụng không cháy khi xoay. Màu mô phỏng, chưa dựng nội tạng hoặc tán xạ dưới da vật lý.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV070.jpg",
+  "rounds": [
+    "4,528 s. Kéo dài đuôi, làm màng trong, góc trước còn tam giác.",
+    "3,651 s. Bo quạt ngực, làm mềm trán và gốc màng."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "1007ce5d926458faee63a3b384c119bb02d67f710b882a0c206301ec192d4097",
+    "mean_luma_0_12_23": [
+      70.704,
+      72.319,
+      72.255
+    ],
+    "max_mean_luma_step": 0.2711,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

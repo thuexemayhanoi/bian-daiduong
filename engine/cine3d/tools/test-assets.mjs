@@ -48,6 +48,46 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='PT011'){
+   assert.equal(g.userData.displayOnly,true);
+   const shape=g.getObjectByName('float-shell'),ball=g.getObjectByName('observation-ball');
+   const bounds=o=>new THREE.Box3().setFromObject(o).getSize(new THREE.Vector3());
+   const aspect=bounds(shape).y/bounds(shape).z,relative=bounds(ball).y/bounds(shape).z;
+   console.log('PT011 projected float and ball heights / float length',aspect,relative);
+   assert(Math.abs(aspect-.25)<.02&&Math.abs(relative-.17)<.015);
+   const local=ball.position.clone();
+   for(let i=0;i<=48;i++){tick(i/24);assert(ball.position.equals(local));}
+ }
+ if(id==='SV070'){
+   const body=g.getObjectByName('gel').geometry.attributes.position;
+   const fins=g.getObjectsByProperty('name','softFin');
+   assert.equal(fins.length,2);assert.equal(g.getObjectsByProperty('name','chestFan').length,2);
+   for(let i=0;i<=48;i++){
+     tick(i/24,'cruise');
+     for(const fin of fins){
+       const v=fin.geometry.attributes.position;
+       for(let j=0;j<v.count;j+=2){
+         // Median fin center and torso center share a displacement along the full swimming wave.
+         const center=(body.getX(j*20)+body.getX(j*20+20))/2;
+         assert(Math.abs(v.getX(j)-center)<1e-6);
+         assert.equal(v.getZ(j),body.getZ(j*20));
+       }
+     }
+   }
+ }
+ if(id==='SV071'){
+   for(const [name,n] of [['gnathopod',4],['coxa',14],['uropod',6],['telsonLobe',2]]){
+     assert.equal(g.getObjectsByProperty('name',name).length,n);
+   }
+   const claws=g.getObjectsByProperty('name','gnathopod');
+   let last;
+   for(let i=0;i<48;i++){
+     tick(i/24,'cruise');
+     const xyz=claws.map(o=>o.getWorldPosition(new THREE.Vector3()));
+     if(last)xyz.forEach((v,k)=>assert(v.distanceTo(last[k])<.055));
+     last=xyz;
+   }
+ }
  if(id==='SV068'){
    for(const n of ['hindWeb','foreWeb'])assert.equal(g.getObjectsByProperty('name',n).length,2);
    const rear=g.getObjectByName('hind'),coat=g.getObjectByName('coat');
