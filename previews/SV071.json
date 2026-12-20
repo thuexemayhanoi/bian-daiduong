@@ -3,26 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.24,
+  "elapsed_sec": 4.504,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    16724,
-    16724,
-    16724,
-    16724,
-    16724,
-    16724
+    20380,
+    20380,
+    20380,
+    20380,
+    20380,
+    20380
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5060200273357873,
+      0.5680101999982499
+    ],
+    "area": [
+      2903,
+      5755
+    ],
+    "meanEncodedLuma": [
+      126.69243898029309,
+      134.09677123138405
+    ],
+    "maxFrameLumaStep": 0.6781111165713014,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Giáp liền và hẹp ngang, đã có chân/râu phân đốt. Cần đối chiếu gốc chân và đuôi từ mẫu, tăng chi tiết bóng; chưa duyệt chuyển động trên chuỗi cảnh. Chữ preview dùng đúng amphipod, không gọi bộ chân đều.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.5759386022154509
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Đốt giáp và phần bụng tách nhờ bóng ở rãnh, râu và các chân rõ ở góc chéo, đôi lúc chồng theo hướng nhìn ngang. Chưa đủ chi tiết hiển vi để dùng làm khóa phân loại.",
+  "not_applicable": "Nền đáy và kiến trúc N/A vì mẫu amphipod bơi tách cảnh. 35 mm là chiều chiếu toàn mẫu gồm râu.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV071.jpg",
+  "rounds": [
+    "3,650 s. Dựng chân xúc vệ, coxa và đuôi. Chuyển màu thân và bụng đột ngột.",
+    "4,504 s. Chỉnh chân râu, bổ sung rãnh đốt, cân lại tông nâu."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "4335a192a3c3332de3f9297e0692bf3ec29a962341e125fec9d12315a7309de6",
+    "mean_luma_0_12_23": [
+      69.519,
+      70.786,
+      71.475
+    ],
+    "max_mean_luma_step": 0.1247,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

@@ -238,3 +238,18 @@
 
 - Bỏ hình nón và đáy kỹ thuật. Sửa lặp và vùng trắng phẳng. FAST CPU 2,128 / 2,065 / 1,762 s. [Ảnh, điểm và lệnh](ASSETS.md#qa-bc003). Sóng còn cách điệu, chưa kiểm ghép cùng cá mập.
 - Qua test-assets 10 mã liên quan, test-ocean và test-assets 161. 25 đạt, 131 cần sửa/kiểm, 5 chờ nghe. Tiếp PT011 SV070 SV071 rồi BC018. Chi phí API 0.
+
+### BD-L086 · lô 4 · PT011
+
+- Vòng 1 (3,461 s) dựng lại phao có đai, tháp, buồng cầu. Vòng 2 (3,884 s) sửa hướng mũi và cửa nhìn, mép đuôi và viền sơn. Đối chiếu ảnh US Navy Electronics Laboratory ở Smithsonian Ocean. Cao thân và đường kính cầu so với dài phao xấp xỉ 1/4 và 1/6 trên ảnh, đo mô hình được 0,242 và 0,175. FAST CPU 3.884 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-pt011). Dải tối nổi trên thân sơn sáng. Bóng dưới thân và buồng cầu chuyển mềm, lan can mảnh đọc rõ nhất ở góc ngang. Giới hạn ở hình dáng ngoài theo ảnh, không khẳng định cấu hình chi tiết chuyến lặn.
+- Đã qua test-assets PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018 và test-ocean. SV068 và BC003 vào main qua [#15](https://github.com/thuexemayhanoi/bian-daiduong/pull/15) ở c0e335f.
+
+### BD-L086 · lô 4 · SV070
+
+- Vòng 1 (4,528 s) đối chiếu ảnh nghiêng P. swirei ở University of Washington. Từ mõm tới sau bụng phồng khoảng 2/5 chiều dài và đuôi thon dần. Vòng 2 (3,651 s) sửa biên vây ngực và trán. Kiểm 49 tư thế để gốc hai màng không rời thân. FAST CPU 3.651 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv070). Vây ngực hình quạt, đuôi dài thuôn. Màng lưng sáng tách nền, vùng má và bụng không cháy khi xoay. Màu mô phỏng, chưa dựng nội tạng hoặc tán xạ dưới da vật lý.
+- Đã qua test-assets PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018 và test-ocean. Cỡ mẫu 21 cm là quy ước dựng.
+
+### BD-L086 · lô 4 · SV071
+
+- Vòng 1 (3,650 s) đối chiếu dáng lưng cong và phần sau thuôn khoảng một phần ba thân ở Hình 1 của Kobayashi và cộng sự (PLOS ONE, 2019). Dựng hai đôi chân xúc vệ, bảy đôi tấm coxa, ba đôi chân đuôi. Vòng 2 (4,504 s) sửa gốc râu, màu và đốt bụng. Kiểm quỹ đạo đầu chi trong 48 tư thế. FAST CPU 4.504 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv071). Đốt giáp và phần bụng tách nhờ bóng ở rãnh, râu và các chân rõ ở góc chéo, đôi lúc chồng theo hướng nhìn ngang. Chưa đủ chi tiết hiển vi để dùng làm khóa phân loại.
+- Đã qua test-assets PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018 và test-ocean. Qua test-assets 161. Kết lô 4 có 28 đạt, 128 cần sửa/kiểm, 5 chờ nghe. Tiếp BC018 SV002 SV003 SV004 SV005. Chi phí API 0.

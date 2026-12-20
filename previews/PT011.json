@@ -3,23 +3,74 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.428,
+  "elapsed_sec": 3.884,
   "category": "Tàu / đồ vật",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    2368,
-    2368,
-    2368
+    16224,
+    16224,
+    16224
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.504661619722778,
+      0.6573023085766047
+    ],
+    "area": [
+      4555,
+      9710
+    ],
+    "meanEncodedLuma": [
+      150.3660415051259,
+      158.33001778265785
+    ],
+    "maxFrameLumaStep": 0.9086865974325065,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Thêm gờ và liên kết giữa thân nổi và buồng áp lực. Chưa đối chiếu đầy đủ hình dáng cấu hình năm 1960; thân vẫn là khối trơn.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7926815520624928
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Dải tối nổi trên thân sơn sáng. Bóng dưới thân và buồng cầu chuyển mềm, lan can mảnh đọc rõ nhất ở góc ngang. Giới hạn ở hình dáng ngoài theo ảnh, không khẳng định cấu hình chi tiết chuyến lặn.",
+  "not_applicable": "Cấu tạo, chức năng và chuyển động thiết bị N/A vì chỉ minh họa ngoại thất. Chuyển động chấm theo máy đi vòng và dao động cả khối.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/PT011.jpg",
+  "rounds": [
+    "3,461 s. Thân và đai theo ảnh nghiêng. Hướng cửa nhìn chưa khớp.",
+    "3,884 s. Sửa hướng minh họa, vành và độ tương phản đuôi."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "32a9730310b125104b1839068a1b9dfa8769f472e69bfcd686a5e7e72494e4ff",
+    "mean_luma_0_12_23": [
+      68.072,
+      72.153,
+      73.837
+    ],
+    "max_mean_luma_step": 0.4506,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
