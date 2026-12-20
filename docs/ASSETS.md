@@ -10,7 +10,7 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 
 | Mã | Tên | Loại | File | Test | Ảnh | Điểm | Trạng thái | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
-| SV001 | Cá cần câu | Sinh vật | [JSON](../engine/assets/SV001.json) | [PASS kỹ thuật](../previews/SV001.json) | [JPG](../previews/SV001.jpg) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 8; Chuyển động chờ; Ánh sáng 8 | Chưa đạt | Đầu và thân liền khối, đuôi/vây nối rõ, răng cong dài ngắn khác nhau, cuống ngắn. Miệng và hàm còn đơn giản, chưa đủ đối chiếu tỉ lệ; ảnh không xác nhận chuyển động. 1.193 s. [Nguồn](assets/SV001.md). |
+| SV001 | Cá cần câu | Sinh vật | [JSON](../engine/assets/SV001.json) | [PASS kỹ thuật](../previews/SV001.json) | [Trước](qa/before/SV001.jpg) · [Sau](../previews/SV001.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | CGI cái 12 cm. Mõm rộng, má nối hai hàm, răng cong bám môi và tia vây rõ. Đầu mồi hắt nhẹ trên trán, bóng dưới môi phân lớp, viền lưng tách nền cả hai cỡ. Đuôi và cuống lắc nhẹ, không thấy xuyên hay cắt khi bơi. Tỉ lệ chi tiết ước lượng, chưa duyệt cú đớp liên tục. Kiến trúc, đồ họa và âm thanh N/A vì đây là rig sinh vật. 10.155 s. [Nguồn](assets/SV001.md). |
 | SV002 | Cá răng nanh | Sinh vật | [JSON](../engine/assets/SV002.json) | [PASS kỹ thuật](../previews/SV002.json) | [Biên bản ảnh](../previews/SV002.json) | Hình thể 7; Tỉ lệ theo nguồn 6; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 6 | Chưa đạt | Đầu cao, miệng rõ hai hàng và cặp nanh dưới; chân răng còn quá dày, góc hông tối, tỉ lệ răng chưa đo theo mẫu vật. [Nguồn](assets/SV002.md). |
 | SV003 | Cá mắt thùng | Sinh vật | [JSON](../engine/assets/SV003.json) | [PASS kỹ thuật](../previews/SV003.json) | [Biên bản ảnh](../previews/SV003.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Vòm trong đặt lộ mắt ống có khớp xoay, cặp lỗ mũi tách riêng. Ranh giới vòm còn gắt và vây dàn rộng còn phẳng. [Nguồn](assets/SV003.md). |
 | SV004 | Cá rồng biển sâu | Sinh vật | [JSON](../engine/assets/SV004.json) | [PASS kỹ thuật](../previews/SV004.json) | [Biên bản ảnh](../previews/SV004.json) | Hình thể 7; Tỉ lệ theo nguồn 6; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 6 | Chưa đạt | Thân liền không còn rời khúc, thêm hai hàng đốm, râu và răng; thân và vây còn dựng cấp họ, chưa đối chiếu mẫu đúng loài hoặc UV chi tiết. [Nguồn](assets/SV004.md). |
@@ -183,3 +183,16 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```
 
 Mỗi đoạn 2 giây, 480×270, 12 fps. Đã duyệt cả chuỗi H.264 theo thứ tự 0–23 và soi PNG 0/12/23. BC004 hạ góc nhìn, BC005 tiến chéo xuống vùng sáng. Độ chói trung bình (0–255 theo hệ số 0,2126/0,7152/0,0722) lần lượt 67,73 → 55,83 → 44,28 và 51,51 → 50,84 → 49,35. Bước nhảy trung bình khung lớn nhất 1,64 và 0,20 trở xuống. Cả hai có 0 pixel độ chói dưới 3 và 0 pixel có kênh từ 250. Điểm áp dụng cho bối cảnh trống theo cấu hình tài sản, chưa xác nhận ánh sáng trên cá khi ghép cảnh.
+
+### QA BD-L001 · lô 1 phần SV001
+
+Vòng 1 (6,054 s) hạ ánh hắt, còn khe má. Vòng 2 (10,155 s) nối má biến dạng theo môi, bổ sung tia vây. Mẫu nữ 120 mm theo [hồ sơ](assets/SV001.md), trục Z đo lại 0,12 và 1,20 đơn vị. [Đo trên chủ thể](../previews/SV001.json) ở 48 khung mỗi cỡ cho độ chói trung bình 41,16–44,98 và 41,02–44,60, tỉ lệ điểm sáng từ 250 bằng 0. Hai đoạn bơi 2 s xem ghép 256×144 mỗi bên, xem thêm PNG gốc 0/12/23 ở cỡ thật. Điểm ánh sáng chỉ áp dụng cấu hình macro. Cỡ 10× (9,265 s) kiểm tỉ lệ và ánh hắt, chưa ghép vào phim. Bộ thước mm thay hình người để tránh che thân. Mở lại SV019, SV020, SV067 (1,511 / 0,677 / 0,464 s), cả ba còn cần sửa mô hình.
+
+```sh
+export CINE3D_CHROMIUM=/usr/bin/chromium
+node engine/cine3d/tools/asset_preview.mjs --clip --motion SV001 --out out/fish2
+node engine/cine3d/tools/asset_preview.mjs --clip --motion --stage SV001 --out out/stage2
+node engine/cine3d/tools/asset_preview.mjs SV019 SV020 SV067 --out out/ruler
+node engine/cine3d/tools/test-assets.mjs SV001 SV019 SV020 SV067 SV036
+node engine/cine3d/ocean/test-ocean.mjs
+```
