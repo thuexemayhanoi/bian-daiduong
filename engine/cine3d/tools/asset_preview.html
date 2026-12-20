@@ -74,6 +74,9 @@ try{
     const d=buildPreviewAsset(a);model=d.group;tick=d.update;draftCameras=d.cameras;previewGroups=d.previewGroups;
     if(d.background)scene.background=new THREE.Color(d.background);
     if(d.fog)scene.fog=d.fog;
+    if(a.id==='BC018'){
+      amb.color.set('#92b1c5');amb.intensity=.265;key.intensity=rim.intensity=0;
+    }
     if(a.id==='BC030'){
       key.position.set(-9,15,4);key.color.set('#c5e7d8');key.intensity=2.8;
       Object.assign(key.shadow.camera,{left:-12,right:12,top:12,bottom:-12,near:.5,far:45});
@@ -221,7 +224,10 @@ try{
     for(let i=0;i<frames;i++){
       const t=i/fps,u=i/(frames-1),ease=u*u*(3-2*u);
       tick(t,'cruise');
-      if(a.id==='BC003'){
+      if(a.id==='BC018'){
+        camera.position.set(-2.91+3.65*ease,1.83-.69*ease,5.56-1.4*ease);
+        camera.lookAt(.19,-.32,-2.3);
+      }else if(a.id==='BC003'){
         camera.position.set(-2+3*ease,8-.9*ease,7-1.2*ease);
         camera.lookAt(1,16-10*ease,-5);
       }else if(a.id==='BC031'){

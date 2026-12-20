@@ -703,13 +703,15 @@ export function buildSetDraft(def) {
     if(p==='hadal'){
       // BC018: sediment-dominated hadal floor, with banks receding out of the lamp cone.
       // Heights and camera distances are exhibition units, explicitly not trench bathymetry.
-      const g=new T.PlaneGeometry(68,68,86,86);g.rotateX(-Math.PI/2);
+      const g=new T.PlaneGeometry(56,56,228,228);g.rotateX(-Math.PI/2);
       const a=g.attributes.position, rgb=new Float32Array(a.count*3);
       const normalNoise=(x,z)=>.56*Math.sin(.58*x+.25*z)+.27*Math.sin(1.42*z-.42*x)+.17*Math.sin(2.16*x+1.55*z);
       const level=(x,z)=>{
-        const shift=1.4*Math.sin(z*.082)+.044*z;
-        const edge=Math.max(0,Math.abs(x-shift)-5.4-1.2*Math.sin(z*.12));
-        return -.29+.028*z+.10*normalNoise(x,z)+.048*Math.sin(z*.91+x*.33)+(.160+.036*Math.cos(z*.28))*edge**1.27;
+        const shift=1.6*Math.sin(z*.148)+.16*z+.28*Math.sin(z*.67);
+        const edge=Math.max(0,Math.abs(x-shift)-4.51-1.2*Math.sin(z*.28)-.41*Math.cos(z*.59+x*.6));
+        const pockets=.035*Math.cos(4.33*x+.25*z+1.95*Math.sin(2*z))*Math.sin(2.61*z-x*.6);
+        const lowShelf=.32*Math.exp(-((x+2.34+.95*Math.cos(z*1.15))**2/.81+(z+2.93)**2/9));
+        return -.29+.66*pockets+lowShelf+.028*z+.10*normalNoise(x,z)+.048*Math.sin(z*.91+x*.33)+(.153+.039*Math.cos(z*.51)+.027*normalNoise(x,z))*edge**1.22;
       };
       const dim=new T.Color(tone(0)), lit=new T.Color(tone(1)), gray=new T.Color(tone(2)), col=new T.Color();
       for(let i=0;i<a.count;i++){
@@ -721,35 +723,53 @@ export function buildSetDraft(def) {
         col.toArray(rgb,i*3);
       }
       g.setAttribute('color',new T.BufferAttribute(rgb,3));g.computeVertexNormals();
-      const texN=128,grayPixels=new Uint8Array(texN*texN*4),tau=Math.PI*2;
+      const texN=384,grayPixels=new Uint8Array(texN*texN*4),tau=Math.PI*2;
       let state=d.seed>>>0;
       for(let z=0;z<texN;z++)for(let x=0;x<texN;x++){
         state=(Math.imul(1664525,state)+1013904223)>>>0;
         const i=4*(z*texN+x), f=x/texN*tau, q=z/texN*tau;
-        const v=Math.round(124+19*Math.sin(2*f+3*q)+17*Math.cos(f-5*q)+4*Math.sin(9*q+Math.sin(3*f))+((state>>>24)-128)*.31);
+        const v=Math.round(171+16*Math.sin(2*f+3*q+Math.cos(f*4))+13*Math.cos(f-5*q+Math.cos(f*7))+8*Math.sin(17*q+Math.sin(3*f))+((state>>>24)-128)*.36);
         grayPixels[i]=grayPixels[i+1]=grayPixels[i+2]=v;grayPixels[i+3]=255;
       }
       const micro=new T.DataTexture(grayPixels,texN,texN,T.RGBAFormat);micro.wrapS=micro.wrapT=T.RepeatWrapping;
-      micro.repeat.set(12,12);micro.magFilter=T.LinearFilter;micro.minFilter=T.LinearMipmapLinearFilter;micro.generateMipmaps=true;micro.needsUpdate=true;
-      const bed=new T.Mesh(g,new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.97,bumpMap:micro,bumpScale:.043}));bed.receiveShadow=true;root.add(bed);
+      micro.repeat.set(9,9);micro.magFilter=T.LinearFilter;micro.minFilter=T.LinearMipmapLinearFilter;micro.generateMipmaps=true;micro.needsUpdate=true;
+      const bed=new T.Mesh(g,new T.MeshStandardMaterial({color:'#fff8ec',vertexColors:true,roughness:.97,map:micro,bumpMap:micro,bumpScale:.17}));bed.name='silt';bed.receiveShadow=bed.castShadow=true;root.add(bed);
       // Sediment protrusions only: a sparse, low-relief population softened by deposition.
       // Limit hard exposed rock to the margins instead of scattering boulders across the basin.
-      const noduleCols=['#596262','#65706e','#686f6b','#77786d','#555f60'];
-      for(let i=0;i<83;i++){
-        const x=jitter(18),z=jitter(29),s=.018+.18*(R()**2.3),h=s*(.28+R()*.26);
-        const v=rock(noduleCols[i%5],x,level(x,z)+h*.42+.012,z,s,h,s*(.44+R()*.67));
-        v.rotation.z=jitter(.36);v.rotation.x=jitter(.16);
+      const noduleCols=['#514d48','#665e54','#71685d','#736d5c','#4d4c49'];
+      for(let i=0;i<97;i++){
+        const x=jitter(15),z=jitter(16)-1,s=.023+.069*(R()**3.2),h=s*(.18+R()*.28);
+        const v=rock(noduleCols[i%5],x,level(x,z)+h*.075,z,s,h,s*(.44+R()*.67));
+        v.rotation.z=jitter(.28);v.rotation.x=jitter(.16);
       }
       for(let i=0;i<23;i++){
-        const x=(i%2?1:-1)*(9.4+R()*7.3),z=-6+jitter(33),s=.29+R()*1.22,h=s*(.16+R()*.32);
+        const x=(i%2?1:-1)*(6.2+R()*6.9),z=-6+jitter(33),s=.29+R()*1.22,h=s*(.16+R()*.32);
         const v=rock(tone(i%7===0?0:3),x,level(x,z)+h*.14,z,s*(.78+R()),h,s*(.49+R()));
         v.rotation.z=jitter(.31);
       }
+      // Eroded patches on one side only. Sink the lower edge into the fines.
+      for(let j=0;j<13;j++){
+        const x=-2.25+.65*Math.cos(j*.79)+jitter(.87),z=-2.8+jitter(1.54);
+        const r=.037+.176*R()**1.9;
+        const patch=rock(noduleCols[j%5],x,level(x,z)-.014,z,r,r*(.27+.44*R()),r*(.64+.35*R()));
+        patch.rotation.x=jitter(.32);patch.rotation.z=jitter(.61);
+      }
       // A constrained lamp pool hints at documentary vehicle lighting, never sunlight.
-      const lamp=new T.SpotLight('#d6e6fa',46,17,Math.PI*.228,.65,1.55);
-      lamp.position.set(-2.1,2.8,6.2);lamp.target.position.set(1.4,-.4,-3.3);
+      const lamp=new T.SpotLight('#f4f7ff',218,18,Math.PI*.226,.83,1.63);
+      lamp.name='inspection-light';lamp.castShadow=true;
+      lamp.shadow.mapSize.set(1024,1024);lamp.shadow.bias=-.00019;
+      lamp.shadow.normalBias=.007;lamp.shadow.camera.near=.2;
+      lamp.position.set(-2.1,3.2,4.62);lamp.target.position.set(.72,-.4,-2.94);
       root.add(lamp,lamp.target);
-      dust(84,8,.26,.052,'#a9bbc2',38);
+      dust(440,7,.26,.025,'#a9bbc2',18);
+      const motes=root.children.at(-1);
+      motes.name='hadal-motes';
+      motes.material.onBeforeCompile=shader=>{
+        shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',
+          'diffuseColor.a*=1.-smoothstep(.04,.5,length(gl_PointCoord-.5));\n#include <opaque_fragment>');
+      };
+      const scatterLight=new T.PointLight('#7cadd4',9,11,1.6);
+      scatterLight.position.set(3.25,2.89,2.3);root.add(scatterLight);
     }
     if(p==='sargasso'){
       waves(.38,tone(0),tone(2));
@@ -1020,6 +1040,13 @@ export function buildSetDraft(def) {
     const update=t=>updates.forEach(fn=>fn(t));
     update(0);
     return {group:root,update,background,fog:new T.FogExp2(background,.067),cameras};
+  }
+  if(p==='hadal'){
+    const background=new T.Color('#081624');
+    const cameras=[[[3.4,4.35,8.11],[.46,.45,-3.4]],[[-1.84,1.03,4.41],[.11,-.37,-2.5]],
+      [[-1.24,8.3,4.76],[.04,-.1,-1.73]]].map(([position,target])=>({position,target}));
+    const update=t=>updates.forEach(fn=>fn(t));update(0);
+    return {group:root,update,cameras,background,fog:new T.FogExp2(background,.068)};
   }
   const bg=new T.Color(d.background), depth=Number(d.fogFar||46);
   const fog=new T.Fog(bg, d.fogNear??3, depth);

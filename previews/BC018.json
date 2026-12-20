@@ -3,35 +3,50 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.399,
+  "elapsed_sec": 5.947,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    23272,
-    23272,
-    23272
+    114608,
+    114608,
+    114608
   ],
-  "visual_review": "Chưa đạt",
-  "visual_round": 3,
-  "visual_scores": {
-    "terrain_shape": 7,
-    "source_scale": 6,
-    "materials_color": 6,
-    "motion": 5,
-    "lighting_shadows": 7,
-    "architecture": null,
-    "nature": 7
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
   },
-  "visual_evidence": "Three FAST/CPU camera stills viewed; motion score constrained to still snapshots; non-survey scale; sand microtexture not yet convincing at this framing.",
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể địa hình": 7,
-    "Tỉ lệ đúng nguồn": 6,
-    "Chất liệu và màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng và bóng đổ": 7,
-    "Thiên nhiên": 7
+    "Hình thể địa hình": 8,
+    "Thiên nhiên": 8,
+    "Tỉ lệ tương đối": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Ba vòng có mở ảnh: đã rõ nền trầm tích, dốc và vùng đèn thiết bị; thiếu mặt cắt khảo sát và bóng sát đáy. Kiến trúc không áp dụng.",
-  "continuous_motion": "PENDING"
+  "notes": "Đèn rọi xiên giữ được vân nền và bóng tiếp xúc dưới cụm đá lệch trái. Ba góc đọc được chuyển từ lòng bồn ít gồ sang dốc ngoài rìa. Hạt trôi khó thấy ở vùng xa. Chỉ dùng cho cảnh cục bộ, không suy tọa độ, độ sâu hay độ dốc thật từ CGI.",
+  "not_applicable": "Kiến trúc N/A vì không có công trình.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/BC018.jpg",
+  "rounds": [
+    "6,104 s · đá quá lớn, cỡ đều",
+    "5,848 s · hạt mặt nền mịn hơn, còn dải đá xanh và đốm vuông",
+    "5,947 s · giảm tương phản đá và làm mềm hạt lơ lửng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "dd3672ceb45fd6387d5f41847962f7c35e16a94e266d6f2f32d2b1b326abf23a",
+    "mean_luma_0_12_23": [
+      68.397,
+      83.595,
+      84.249
+    ],
+    "max_mean_luma_step": 1.7951,
+    "pixels_luma_lt_3": 664,
+    "pixels_any_channel_ge_250": 0
+  }
 }
