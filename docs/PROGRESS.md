@@ -167,3 +167,8 @@
 
 - BC004 và BC005 đã vào main qua [#2](https://github.com/thuexemayhanoi/bian-daiduong/pull/2), c5f15f2. Unit qua, benchmark sau gộp còn đợi runner.
 - SV001 đạt mẫu bơi vòng 2 sau sửa khe má, [trước/sau, điểm và kiểm hồi quy](ASSETS.md#qa-bd-l001--lô-1-phần-sv001). FAST CPU 6,054 → 10,155 s và 9,265 s ở 10×. Xem 24 khung liên tiếp mỗi cỡ, đo thêm 48 khung mỗi cỡ. Không xác nhận chuyển cảnh hoặc cú đớp trong phim. Test-assets SV001 SV019 SV020 SV067 SV036 và test-ocean đều qua. 11 đạt, 145 cần sửa/kiểm, 5 chờ nghe. Tiếp SV067 và SV019.
+
+### BD-L001 · lô 1 tiếp SV067
+
+- [#3](https://github.com/thuexemayhanoi/bian-daiduong/pull/3) đã gộp SV001 ở 9f3fd7d. Bổ sung đúng ảnh gốc chạy lại SV001 còn thiếu trong Git ở PR đó, sửa đường dẫn tương đối từ JSON.
+- SV067 vòng 1 đạt. [Mẫu trước/sau, điểm, lệnh](ASSETS.md#qa-bd-l001--lô-1-phần-sv067). FAST CPU 3,857 s, 24 khung liên tiếp, đo thêm 48 khung. Hai râu chồng theo góc cuối, chưa có tốc độ đo tại chỗ. Đã qua test-assets SV067 SV019 SV020 SV036 SV001 và test-ocean. 12 đạt, 144 cần sửa/kiểm, 5 chờ nghe. Tiếp SV019, sau đó lô 2 SV020 SV036 SV069 BC030 SV051.
