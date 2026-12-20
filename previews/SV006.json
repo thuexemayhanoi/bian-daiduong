@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.614,
+  "elapsed_sec": 6.211,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    33968,
-    33968,
-    33968,
-    33968,
-    33968,
-    33968
+    52112,
+    52112,
+    52112,
+    52112,
+    52112,
+    52112
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4991989558723446,
+      0.719197125616086
+    ],
+    "area": [
+      4057,
+      6582
+    ],
+    "meanEncodedLuma": [
+      81.12437896084779,
+      93.1907226522057
+    ],
+    "maxFrameLumaStep": 1.8250617003880905,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Màng giữa tám tay, đuôi áo và đôi vây mới đọc rõ hơn; màng còn phẳng/răng cưa và sợi thu gom chưa mô tả hết khi cuộn. Pose tấn công ở trang preview chỉ là nhãn công cụ, không phải tuyên bố hành vi.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8591245657325043
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Màng đỏ co mở, bóng ở các nếp và ánh bóng trên áo thay đổi theo góc nhìn. Hai sợi thu gom cùng thấy ở góc trước, một sợi khuất ở góc ngang. Chưa mô phỏng lộn màng tự vệ.",
+  "not_applicable": "Kiến trúc và đáy N/A vì mẫu bơi tự do.",
+  "before": "../docs/qa/before/SV006.jpg",
+  "rounds": [
+    "6,147 s dựng màng và cặp sợi",
+    "6,050 s lùi máy, chỉnh chân tay",
+    "6,211 s sửa hướng bề mặt vây"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "a55e093c531f3cc6943ef6fde2139cd4773ff79481154c813f614fdb640098ef",
+    "mean_luma_0_12_23": [
+      68.736,
+      68.287,
+      68.535
+    ],
+    "max_mean_luma_step": 0.0919,
+    "pixels_luma_lt_3": 94,
+    "pixels_any_channel_ge_250": 0
+  }
 }

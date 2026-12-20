@@ -273,3 +273,28 @@
 
 - 2,579 s dựng màng có nếp · 2,353 s sửa điểm tiếp giáp họng và giảm độ phồng · 2,486 s khớp tiết diện đầu và thân. Hình Eurypharynx cho thấy hàm khoảng một phần tư chiều dài tính cả đuôi uốn, mô hình khoảng 0,72 trên 2,94. Vây dài dọc thân, mắt nhỏ gần mõm. Qua 96 tư thế, gốc túi nằm trong họng và điểm sáng nằm tại đầu mút đuôi. FAST CPU 2.486 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv005). Màng túi có nếp theo hàm, bóng dưới họng và ánh viền lưng tách rõ. Đuôi roi có thể mờ khi thu nhỏ. Chưa kiểm tư thế phồng cực đại.
 - Đã qua test-assets SV002 SV003 SV004 SV005 SV001 SV019 SV020 SV021 SV024 SV067 SV070 SV071 và test-ocean. Qua cả test-assets 161. Trên nhánh này có 32 đạt, 124 cần sửa/kiểm và 5 chờ nghe. BC018 đã qua QA riêng ở [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17), chờ gộp. Tính cả BC018 là 33 đạt và 123 cần sửa/kiểm. Tiếp SV006–010. Chi phí API 0.
+
+### Lô 6 · SV006
+
+- 6,147 s dựng màng và cặp sợi · 6,050 s lùi máy, chỉnh chân tay · 6,211 s sửa hướng bề mặt vây. Theo ba ảnh MBARI, áo ngắn và màng xòe chiếm trên nửa chiều dài khi duỗi. Phần từ gốc đến ngọn tay dài xấp xỉ 1,01–1,19 đơn vị so với đoạn phía sau 0,81. Tám tay và hai sợi tách riêng. Khoảng hở tối thiểu giữa tay ở các tiết diện lấy mẫu là 0,035 đơn vị qua 96 tư thế. FAST CPU 6.211 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv006). Màng đỏ co mở, bóng ở các nếp và ánh bóng trên áo thay đổi theo góc nhìn. Hai sợi thu gom cùng thấy ở góc trước, một sợi khuất ở góc ngang. Chưa mô phỏng lộn màng tự vệ.
+- Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. SV002–005 vào main ở 416cbeb qua [#18](https://github.com/thuexemayhanoi/bian-daiduong/pull/18).
+
+### Lô 6 · SV007
+
+- 1,900 s áo trong, hai xúc tu và tám tay · 2,132 s tách gốc tay và tạo khối cơ quan · 2,111 s bo khối cơ quan và chỉnh sắc tố. Đối chiếu ảnh Galiteuthis phyllura trên trang Cranchiidae của MBARI. Đầu đến chót cặp xúc tu thu chiếm khoảng một phần ba dọc trục, áo dài vuốt nhọn với hai vây nhỏ ở cuối. Tám tay và hai xúc tu có khoảng hở tối thiểu 0,0049 đơn vị khi lấy mẫu 96 tư thế. FAST CPU 2.111 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv007). Viền áo trong thấy được trên nền lam và khối nội tạng sáng ở một phần ba trước áo. Không cháy quanh mắt. Tư thế ngang có chồng hình chiếu của tay. Chưa mô phỏng tán xạ và khúc xạ trong mô.
+- Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. Chỉ dùng để minh họa mẫu đã chọn trong họ Cranchiidae.
+
+### Lô 6 · SV008
+
+- 4,802 s dựng màng tám tay · 4,754 s giảm bán kính gốc tay sau khi phát hiện chồng lấn · 4,669 s sửa hướng vây, lùi máy. Theo ảnh Grimpoteuthis bathynectes của NOAA, chiều dài dọc trục phần sau gần 2/5, các tay uốn dài về trước. Áo tới gốc tay khoảng 0,83 đơn vị so với tay khoảng 1,05. Kiểm 96 tư thế, khoảng hở giữa tay nhỏ nhất đo trên các tiết diện tương ứng là 0,00645 đơn vị. FAST CPU 4.669 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv008). Bóng dưới đôi vây thay đổi liên tục theo nhịp quạt, màn giữa các tay sáng hơn nếp gấp, mắt và đầu tay tách nền. Một phần vây xa khuất sau áo ở góc nghiêng. Chưa thử bò sát đáy.
+- Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. Dáng và màu minh họa cấp chi.
+
+### Lô 6 · SV009
+
+- 3,083 s thân bè và vây sát đáy · 5,696 s nối môi, chỉnh mắt và thêm đốm. Ảnh MBARI ở biển Beaufort cho thấy thân trước phình rộng rồi giảm nhanh bề ngang sau vây ngực. Mẫu có bề ngang tối đa 0,822 trên chiều dài 1,83 và đuôi hẹp. Kiểm 288 vị trí gốc vây ngực và đuôi bằng tia từ hai phía ở 96 tư thế. FAST CPU 5.696 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv009). Màu xám tím có đốm sáng, cằm rộng, má liền da. Ánh viền trên lưng và bóng dọc mép hàm giữ rõ khối đầu. Đốm da còn hơi đều và mẫu thử chưa có ổ trứng.
+- Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. Giữ Psychrolutes ở cấp chi. Cá trên ảnh dài khoảng 18 cm, mẫu trong kho 29 cm, không đồng nhất hai cá thể.
+
+### Lô 6 · SV010
+
+- 2,389 s thay thân và vây dọc · 2,290 s nối đường môi, thu mắt và giảm biên độ vây. Đối chiếu ảnh Careproctus kamikawai của MBARI để chọn dáng trong họ Liparidae. Đầu tròn, thân thuôn về sau, vùng phình trước đến gốc vây dài khoảng một phần tư trục. Gốc cặp vây ngực và đuôi nằm trong thân ở 288 lần kiểm qua 96 tư thế. FAST CPU 2.29 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv010). Nền hồng không cháy trên lưng, thấy ánh bên và bóng dưới má. Vây ngực xòe, vây lưng và hậu môn theo sóng đuôi. Không mô phỏng đĩa bám hay hành vi đào bùn.
+- Đã qua test-assets SV006 SV007 SV008 SV009 SV010 SV002 SV003 SV004 SV005 SV024 SV051 SV070 và test-ocean. Qua thêm test-assets toàn kho 161. Tổng trên nhánh 37 đạt, 119 cần sửa hoặc kiểm, 5 chờ nghe. BC018 riêng [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17) chưa gộp. Tính cả nhánh đó có 38 mã đạt QA và 118 cần sửa hoặc kiểm. Lô kế SV011–015. Chi phí API 0.
