@@ -127,3 +127,8 @@
 - CI của SV019 [50547344180](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50547344180) kết luận success. Thêm tùy chọn nền trầm tích, sỏi nhỏ thưa, đèn thiết bị có suy giảm, sương che rìa và ba góc phân biệt. Preset cũ không đổi nếu không bật tùy chọn.
 - `node engine/cine3d/tools/test-assets.mjs BC005 BC004 BC018`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs BC005 BC004 --out <thư mục>`: exit 0. Ocean có 27 cấu hình. Đã mở ba góc trước/sau và ảnh hồi quy BC004. Sau khi bỏ vân lặp, ảnh cuối BC005 1.084 s FAST/CPU, 18.912 tam giác.
 - Máy quay tĩnh 8, ánh sáng 8, trầm tích còn thiếu chi tiết; chưa có chuỗi động để chấm, **chưa đạt sản xuất**. Kho **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lô kế ưu tiên SV067. Không dựng/đăng phim.
+
+### 20/12 — Lượt QA 07:15, SV067 (BD-L001)
+- CI lô BC005 [50552881136](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50552881136) đã success. SV067 thay khung sợi tỏa tâm bằng cụm mảnh hữu cơ nhiều cỡ, sợi cong ngắn, nền macro không chân trời, điều chỉnh độ cao máy theo góc.
+- `node engine/cine3d/tools/test-assets.mjs SV067 SV019 SV020`, `node engine/cine3d/ocean/test-ocean.mjs`, `node engine/cine3d/tools/asset_preview.mjs SV067 SV019 --out <thư mục>`: exit 0. Đã mở 6 ảnh trước/sau và ảnh hồi quy SV019. SV067 1.032 s FAST/CPU, 9.896 tam giác.
+- Máy quay tĩnh 7, ánh sáng 7; thiếu vẻ bán trong, mẫu phù du sống và chuỗi động. Chưa đạt sản xuất; kho **8 đạt tĩnh / 148 chưa đạt / 5 chờ nghe**. Lượt kế ưu tiên phép thử camera/ánh sáng ngắn của cụm pilot. Không dựng/đăng phim.

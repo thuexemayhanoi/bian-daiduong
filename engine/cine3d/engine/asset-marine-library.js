@@ -26,17 +26,32 @@ function fin(parent,m,points,smooth=false){
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
  if(def.builder==='marine-floc'){
-   const core=M('#aa9470',{roughness:1}), chips=M('#ccd0b3',{roughness:.96}), arms=[];
-   for(let i=0;i<41;i++){
-    const a=i*2.3999632297,u=(i+.5)/41,t=.16+.37*Math.sqrt(u), a0=[Math.cos(a)*t+.09*Math.sin(i),Math.sin(a*1.54)*t*.66,Math.sin(a)*t*.83],b=a0.map((v,k)=>v*.71+.055*Math.sin(i*3.2+k));
-    const ra=.027+.059*(1-u);
-    const p=egg(body,i%3===0?chips:core,a0,[ra*1.5,ra*.63,ra]);p.rotation.y=a;
-    const x0=a0.map((v,k)=>v*.51+.091*Math.sin(a*1.6+k*3));
-    const curve=new THREE.CatmullRomCurve3([x0,b,a0].map(k=>new THREE.Vector3(...k)));
-    mesh(body,new THREE.TubeGeometry(curve,6,.008+(i%4)*.002,5,false),core);
-    arms.push(p);
+   const colors=['#6c6e5f','#9d9474','#b7b190','#c9c6b5'].map(c=>M(c,{roughness:.97}));
+   const grain=new THREE.IcosahedronGeometry(1,1);
+   let seed=67012;const r=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+   const lobes=[[-.20,.02,-.14,.27],[.14,.09,.12,.24],[.13,-.13,-.28,.18],[-.10,-.07,.26,.155]];
+   for(const [x,y,z,radius] of lobes)for(let n=0;n<29;n++){
+     const a=r()*Math.PI*2,h=2*r()-1,k=radius*Math.cbrt(r()),q=Math.sqrt(1-h*h);
+     const size=.016+.068*r()**2;
+     const p=mesh(body,grain,colors[Math.floor(r()*colors.length)],
+       [x+k*q*Math.cos(a),y+k*h*.57,z+k*q*Math.sin(a)],[size*(.85+r()*.96),size*(.4+r()*.40),size]);
+     p.rotation.set(r()*3,r()*3,r()*3);
    }
-   return {group:g,update(t){body.rotation.y=.51*t;body.rotation.z=.18*Math.sin(t*.75);body.position.y=.028*Math.sin(t*.92);}};
+   // Short, curved filaments locally embedded in the lobes; no central spokes.
+   for(let n=0;n<11;n++){
+     const [x,y,z,k]=lobes[n%lobes.length],a=n*2.39996;
+     const curve=new THREE.CatmullRomCurve3([
+       [x,y,z],[x+.55*k*Math.cos(a),y+.31*k,z+.53*k*Math.sin(a)],
+       [x+k*Math.cos(a),y+.13*k,z+k*Math.sin(a)],
+       [x+1.11*k*Math.cos(a),y-.26*k,z+1.1*k*Math.sin(a)],
+     ].map(v=>new THREE.Vector3(...v)));
+     mesh(body,new THREE.TubeGeometry(curve,7,.0038,4,false),colors[n%3]);
+   }
+   return {group:g,update(t){
+     const phase=Math.max(0,t);
+     body.rotation.set(.14*Math.sin(phase*.61),.31*phase,.19*Math.sin(phase*.43));
+     body.position.set(.055*Math.sin(phase*.51),-.095*Math.tanh(phase*.45),.032*Math.sin(phase*.37));
+   }};
  }
  const big=def.builder==='megalodon',male=def.builder==='seadevil-male',lantern=def.builder==='lanternfish';
  const skin=M(big?'#9cabae':male?'#967d69':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
