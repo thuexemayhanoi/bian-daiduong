@@ -72,6 +72,12 @@ try{
     const d=buildPreviewAsset(a);model=d.group;tick=d.update;draftCameras=d.cameras;previewGroups=d.previewGroups;
     if(d.background)scene.background=new THREE.Color(d.background);
     if(d.fog)scene.fog=d.fog;
+    if(a.id==='BC030'){
+      key.position.set(-9,15,4);key.color.set('#c5e7d8');key.intensity=2.8;
+      Object.assign(key.shadow.camera,{left:-12,right:12,top:12,bottom:-12,near:.5,far:45});
+      key.shadow.camera.updateProjectionMatrix();key.shadow.normalBias=.018;
+      amb.color.set('#85cbdc');amb.intensity=1.04;rim.intensity=.44;
+    }
   }else if(a.type==='set'){
     const build=OCEAN_SETS[a.preset];if(!build)throw Error('Ocean preset unavailable: '+a.preset);
     const env=build(LOOKS.photoreal,{...a.options,waterFX:'basic'});model=env.group;tick=t=>env.update(t);
@@ -213,7 +219,10 @@ try{
     for(let i=0;i<frames;i++){
       const t=i/fps,u=i/(frames-1),ease=u*u*(3-2*u);
       tick(t,'cruise');
-      if(a.options?.midwaterColumn){
+      if(a.id==='BC030'){
+        camera.position.set(.42-1.15*ease,2.17-.37*ease,6.1-1.7*ease);
+        camera.lookAt(-1.23-.43*ease,.48,-2.3);
+      }else if(a.options?.midwaterColumn){
         camera.position.set(-.7+1.4*ease,2.4,4.5-ease);
         camera.lookAt(0,3.4-2*ease,-1.5);
       }else if(a.options?.abyssSediment){

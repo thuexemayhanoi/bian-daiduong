@@ -3,24 +3,50 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.664,
+  "elapsed_sec": 6.747,
   "category": "Bối cảnh",
   "views": 3,
   "renderer": "WebGL",
   "triangles": [
-    17120,
-    17120,
-    17120
+    145348,
+    145348,
+    145348
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 6,
-    "Kiến trúc": 6,
-    "Thiên nhiên": 6
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
   },
-  "notes": "Bổ sung địa hình gợn và cụm vỉa; mặt đáy còn trống, mảng tảo và sương chưa thể hiện đủ thềm Pisco.",
-  "continuous_motion": "PENDING"
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể địa hình": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9,
+    "Thiên nhiên": 8
+  },
+  "notes": "Rãnh cát gợn, vỉa phân lớp, sỏi và vỏ tách nhau. Bóng đổ mềm, mép vỉa sáng và khe đá còn chi tiết. Máy tiến dọc rãnh, thấy đường đáy suốt đoạn, lá lắc nhẹ. Vài cạnh còn đa giác. Không suy ra kích thước thực hoặc sự đồng hiện các loài từ cảnh này.",
+  "not_applicable": "Kiến trúc và giải phẫu N/A vì đây là địa hình không có công trình hay động vật.",
+  "before": "https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/BC030.jpg",
+  "rounds": [
+    "5.734 s. Vỏ sò lặp sát sỏi.",
+    "6.576 s. Tách vỏ sò, cạnh đá gắt và lá tối.",
+    "6.747 s. Pha pháp tuyến mặt với đỉnh và nâng sáng lá."
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "fcd58b5f6979e7f41e7e0b21198a159042a343eeef3f52c8f8846cde4509b83c",
+    "mean_luma_0_12_23": [
+      82.674,
+      82.086,
+      81.091
+    ],
+    "max_mean_luma_step": 0.1397,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

@@ -48,6 +48,22 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='BC030'){
+   assert.equal(g.getObjectsByProperty('name','bench').length,40);
+   const floor=g.getObjectByName('shelf'),tufts=g.getObjectsByProperty('name','tuft');
+   assert.equal(tufts.length,31);
+   g.updateMatrixWorld(true);
+   for(const tuft of tufts){
+     const root=tuft.getWorldPosition(new THREE.Vector3());
+     const ray=new THREE.Raycaster(root.clone().add(new THREE.Vector3(0,2,0)),new THREE.Vector3(0,-1,0));
+     const hit=ray.intersectObject(floor)[0];
+     assert(hit && hit.point.y >= root.y && hit.point.y-root.y<.10);
+   }
+   const rest=tufts.map(t=>t.rotation.z);
+   tick(.41);
+   assert(tufts.every((t,i)=>t.rotation.z!==rest[i]));
+   tick(0);
+ }
  if(id==='SV036'||id==='SV069'){
    const whale=id==='SV069',fin=g.getObjectByName('fluke');
    const bounds=o=>new THREE.Box3().setFromObject(o);
