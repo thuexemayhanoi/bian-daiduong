@@ -149,4 +149,4 @@
 - scripts/BD-L001.md + films/BD-L001/lines.json: 57 câu, 10 chương. Giọng VieNeu "Thiện Minh", QA pass, 336 s lời.
 - films/BD-L001/build_film.py dựng timeline từ dur.json thật: 8,5 phút (ngắn hơn 10 phút của Matrix vì chỉ giữ nội dung có nguồn; ghi trong QA). Xuất 3 đoạn engine/cine3d/ocean/BD-L001/{A,B,C}/film.json và storyboards/BD-L001.json.
 - Engine: film.json nhận `env`, `exposure` (biển thẳm tối thật), set abyss nhận `lamp`; SV001 có đèn điểm ở bầu đèn (esca_light) và nhịp sáng. test-assets + test-ocean PASS; stills đã xem trước khi render.
-- Render 1080p 24 fps trên GitHub Actions (.github/workflows/render-bd-l001.yml, 21 khúc 600 khung song song, release bd-l001-render) vì máy làm việc 2,5 s/khung.
+- Render 1080p 30 fps trên GitHub Actions (.github/workflows/render-bd-l001.yml, 21 khúc 750 khung song song, 30 fps theo Q09, release bd-l001-render) vì máy làm việc 2,5 s/khung.

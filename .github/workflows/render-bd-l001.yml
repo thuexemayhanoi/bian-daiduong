@@ -18,7 +18,7 @@ env:
   LEMO: /home/runner/c3-ocean/lemo
   PLAYWRIGHT_BROWSERS_PATH: /home/runner/c3-ocean/pw
   TAG: bd-l001-render
-  CHUNK: 600
+  CHUNK: 750
 jobs:
   plan:
     runs-on: ubuntu-24.04
@@ -77,7 +77,7 @@ jobs:
         run: |
           d="$RUNNER_TEMP/c"; mkdir -p "$d"
           for i in 1 2; do
-            node tools/render_v2.mjs "ocean/BD-L001/$SEG/film.json" --f0 "$F0" --f1 "$F1" --fps 24 --w 1920 --h 1080 --profile FAST --dir "$d" > "$d.log" 2>&1 && break
+            node tools/render_v2.mjs "ocean/BD-L001/$SEG/film.json" --f0 "$F0" --f1 "$F1" --fps 30 --w 1920 --h 1080 --profile FAST --dir "$d" > "$d.log" 2>&1 && break
             echo "::warning::attempt $i failed: $(tail -c 400 "$d.log" | tr '\n' ' ')"; [ $i = 2 ] && exit 1
           done
           jq -c '{frames, s_per_frame, wall_s}' "$d/chunk.json" || true

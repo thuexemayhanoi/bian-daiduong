@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 OUT = ROOT / 'engine/cine3d/ocean/BD-L001'
 A = lambda i: json.loads((ROOT / f'engine/assets/{i}.json').read_text(encoding='utf-8'))
 
-FPS, GAP, CARD = 24, 1.8, 4.5
+FPS, GAP, CARD = 30, 1.8, 4.5
 BREATH = {"c0": 5.0, "c1b": 4.0, "c4": 6.0, "c6": 5.0, "c7": 3.0}   # khoảng thở không lời sau các chương này
 INTRO, OUTRO = 4.0, 9.0
 SEG_OF = {'c0': 'A', 'c1': 'B', 'c1b': 'B'}               # còn lại: C
