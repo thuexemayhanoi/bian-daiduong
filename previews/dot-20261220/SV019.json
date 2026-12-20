@@ -1,0 +1,45 @@
+{
+  "id": "SV019",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 5.623,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    10512,
+    10512,
+    10512,
+    10512,
+    10512,
+    10512
+  ],
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.47766140297431564,
+      0.556843039991283
+    ],
+    "area": [
+      1967,
+      5122
+    ],
+    "meanEncodedLuma": [
+      81.48761522842823,
+      89.59279120305459
+    ],
+    "maxFrameLumaStep": 0.9116003107675823,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "visual_review": "PENDING"
+}

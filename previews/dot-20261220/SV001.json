@@ -1,0 +1,19 @@
+{
+  "id": "SV001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.801,
+  "category": "Sinh vật",
+  "views": 6,
+  "renderer": "WebGL",
+  "triangles": [
+    20860,
+    20860,
+    20860,
+    20860,
+    20860,
+    20860
+  ],
+  "visual_review": "PENDING"
+}

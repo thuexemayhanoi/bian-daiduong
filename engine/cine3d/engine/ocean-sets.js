@@ -67,6 +67,17 @@ function twilightColumn(r, mode){
     light:{sky:'#7098b0',ground:'#071522',fill:.38,sun:'#8db8d0',sunI:.12,sunDir:[0,7,2],rim:'#69abc1',rimI:.14,shadowExtent:12},
   };
 }
+function sedimentToneField(seed, cells){
+  const random=rng(seed), stride=cells+1;
+  const values=Float32Array.from({length:stride*stride},()=>random()-.5);
+  const fade=t=>t*t*(3-2*t);
+  return (u,v)=>{
+    const x=THREE.MathUtils.clamp(u,0,1)*cells,z=THREE.MathUtils.clamp(v,0,1)*cells;
+    const i=Math.min(cells-1,Math.floor(x)),j=Math.min(cells-1,Math.floor(z)),a=j*stride+i;
+    const tx=fade(x-i),tz=fade(z-j);
+    return THREE.MathUtils.lerp(THREE.MathUtils.lerp(values[a],values[a+1],tx),THREE.MathUtils.lerp(values[a+stride],values[a+stride+1],tx),tz);
+  };
+}
 export function oceanSet(name, look, options={}) {
   const [bg,ground,near,far,sunI,shallow]=CONFIG[name];
   const G=new THREE.Group(), r=rng(Number(options.seed??741)>>>0), props={};
@@ -82,10 +93,19 @@ export function oceanSet(name, look, options={}) {
   for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29));
   if(sediment){
     const colors=new Float32Array(v.count*3),tone=new THREE.Color(),low=new THREE.Color('#4e5658'),high=new THREE.Color('#938b7b');
+    const varied=options.abyssSedimentVariation===true;
+    const sedimentSeed=Number(options.seed??741)>>>0;
+    const broad=varied?sedimentToneField(sedimentSeed^0x631A,8):null;
+    const fine=varied?sedimentToneField(sedimentSeed^0x8B12,22):null;
     for(let i=0;i<v.count;i++){
       const x=v.getX(i),z=v.getZ(i);
       v.setY(i,-.19+.088*Math.sin(x*.31+z*.13)+.041*Math.sin(z*1.17-x*.23)+.024*(r()-.5));
-      tone.lerpColors(low,high,THREE.MathUtils.clamp(.52+.16*Math.cos(z*.69+x*.12)+.13*Math.sin(x*1.09)+.42*(r()-.5),0,1));
+      const grain=r()-.5;
+      const u=(x+60)/120,w=(z+60)/120;
+      // BC005 opts in only to color variation; geometry, prop placements and existing film presets stay unchanged.
+      const weight=varied?.52+.28*broad(u,w)+.14*fine(u,w)+.21*grain:
+        .52+.16*Math.cos(z*.69+x*.12)+.13*Math.sin(x*1.09)+.42*grain;
+      tone.lerpColors(low,high,THREE.MathUtils.clamp(weight,0,1));
       colors.set(tone.toArray(),3*i);
     }
     floor.setAttribute('color',new THREE.BufferAttribute(colors,3));

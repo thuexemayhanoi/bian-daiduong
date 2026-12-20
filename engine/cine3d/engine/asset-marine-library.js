@@ -23,6 +23,18 @@ function fin(parent,m,points,smooth=false){
  const shape=new THREE.Shape();shape.moveTo(...points[0]);if(smooth) shape.splineThru(points.slice(1).map(v=>new THREE.Vector2(...v)));else points.slice(1).forEach(x=>shape.lineTo(...x));shape.closePath();
  return mesh(parent,new THREE.ExtrudeGeometry(shape,{depth:.025,bevelEnabled:false}),m);
 }
+// Subtle, schematic soft rays on both sides of a flattened fin; not a species-diagnostic ray count.
+function finRays(f,material,root,tips){
+ for(const z of [-.001,.026])for(const [x,y] of tips){
+   const [sx,sy]=root;
+   const curve=new THREE.CatmullRomCurve3([
+     new THREE.Vector3(sx,sy,z),
+     new THREE.Vector3(sx+(x-sx)*.56,sy+(y-sy)*.49,z),
+     new THREE.Vector3(x,y,z),
+   ]);
+   mesh(f,new THREE.TubeGeometry(curve,6,.0023,4,false),material).castShadow=false;
+ }
+}
 export function makeExtraMarine(def){
  const g=new THREE.Group(), body=joint(g,0);
  if(def.builder==='marine-floc'){
@@ -59,16 +71,19 @@ export function makeExtraMarine(def){
    }};
  }
  const big=def.builder==='megalodon',male=def.builder==='seadevil-male',lantern=def.builder==='lanternfish';
- const skin=M(big?'#9cabae':male?'#967d69':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
- const finMat=M(big?'#465560':male?'#45362e':'#6f7c82',{side:THREE.DoubleSide});
+ const skin=M(big?'#9cabae':male?'#a58e7b':'#a9aaa4',{vertexColors:true,...(male?{roughness:.76}:{})});
+ const finMat=M(big?'#465560':male?'#59483d':'#6f7c82',{side:THREE.DoubleSide});
  const eyes=M('#0e151a',{roughness:.23}), iris=M(big?'#394751':male?'#4c4941':'#778489');
  const l=big?1.65:1.0, w=big?.30:male?.16:.16,h=big?.28:male?.24:.23;
  spindle(male?[[-l,0,0],[-.91,.027,.042],[-.73,.063,.069],[-.53,.115,.117],[-.30,.146,.172],[-.06,.166,.207],[.19,.173,.197],[.40,.153,.167],[.58,.126,.128],[.74,.094,.092],[.88,.061,.059],[.97,.03,.032],[l,0,0]]:[[-l,.002,.002],[-.68*l,w*.31,h*.30],[-.32*l,w*.84,h*.86],[0,w,h],[.36*l,w*.94,h*.82],[.60*l,w*.71,h*.53],[.87*l,w*.35,h*.35],[l,0,0]],skin,body);
  const tail=joint(body,-l*.84);const tf=fin(tail,finMat,[[0,.05],[-.18,.10],[-.63*l,big?.75:male?.16:.38],[-.5*l,.08],[-.59*l,big?-.51:male?-.15:-.34],[-.22,-.083],[0,-.05]],lantern);tf.rotation.y=-Math.PI/2;
+ const rayMat=lantern?M('#95a2a6',{roughness:.72}):null;
+ if(lantern)finRays(tf,rayMat,[-.14,0],[[-.48,.24],[-.43,.16],[-.42,.09],[-.42,-.055],[-.47,-.126],[-.52,-.21]]);
  if(!male){
    if(lantern){const adipose=fin(body,finMat,[[-.45,h*.66],[-.51,h*.84],[-.57,h*.72],[-.62,h*.49]],true);adipose.rotation.y=-Math.PI/2;}
    const f=fin(body,finMat,[[.45*l,h*.51],[.09*l,h*(big?2.8:1.75)],[-.22*l,h*1.20],[-.53*l,h*.61]],lantern);
    f.rotation.y=Math.PI/2;
+   if(lantern)finRays(f,rayMat,[.17,.148],[[.20,.247],[.13,.319],[.05,.333],[-.045,.301],[-.14,.27],[-.20,.231]]);
  }
  for(const sign of [-1,1]){
    const eyep=[sign*w*(lantern?.73:.875),h*.26,.43*l],r=big?.052:male?.039:.075;
