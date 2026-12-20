@@ -42,7 +42,8 @@ try{
   const envType=a.type==='set'||a.type==='effect';
   const sailor=a.id==='NG003';
   const large=a.id==='PT011'||a.id==='SV068'||a.id==='SV021'||sailor||a.id==='PT018'||a.id==='SV024'||a.id==='SV051'||a.id==='SV036'||a.id==='SV069';
-  const macro=large||a.id==='SV071'||a.id==='SV070'||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
+  const abyssFish=['SV002','SV003','SV004','SV005'].includes(a.id);
+  const macro=abyssFish||large||a.id==='SV071'||a.id==='SV070'||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
   const stage=a.id==='SV001'&&new URL(location.href).searchParams.has('stage');
   // SV051 is a legend. Use stage units for its lights only, without a ruler.
   const modelLength=a.id==='PT011'?3.54:a.id==='SV051'?5:stage?10*a.length_m:a.length_m;
@@ -62,7 +63,7 @@ try{
     key.position.multiplyScalar(.015*macroScale);key.target.position.set(0,.06+modelLength*.23,0);key.position.add(key.target.position);scene.add(key.target);
     key.shadow.camera.updateProjectionMatrix();key.shadow.normalBias=.000015*macroScale;key.shadow.bias=-.00004;
     rim.color.set('#9bd2eb');rim.intensity=2.05;
-    if(large||a.id==='SV001'||a.id==='SV020'){
+    if(abyssFish||large||a.id==='SV001'||a.id==='SV020'){
       rim.intensity=4;amb.groundColor.set('#7993a0');
       const bounce=new THREE.DirectionalLight('#bdcfde',.8);bounce.position.set(-5,-3,1);scene.add(bounce);
     }
@@ -133,7 +134,7 @@ try{
         const q=new THREE.Vector3(x,y,z).sub(center);
         dist=Math.max(dist,q.dot(out)+Math.max(Math.abs(q.dot(right))/h,Math.abs(q.dot(up))/v));
       }
-      camera.position.copy(center).addScaledVector(out,Math.max(macro?.004:.015,dist)*(macro?1.20:1.17));
+      camera.position.copy(center).addScaledVector(out,Math.max(macro?.004:.015,dist)*(abyssFish?1.10:macro?1.20:1.17));
     }else camera.position.set(center.x+Math.sin(ang)*dist,center.y+span*.24,center.z+Math.cos(ang)*dist);
     camera.near=large?.02:macro?.0004:.001;
     camera.far=macro?.25*macroScale:Math.max(430,camera.position.distanceTo(center)+span*2);
@@ -239,9 +240,9 @@ try{
       }else{
         if(envType)throw Error('No clip path for '+id);
         const myth=a.id==='SV051',squid=a.id==='SV024';
-        const yaw=sailor?.38+.69*ease:a.id==='PT018'?.55+.87*ease:squid?.84+.52*ease:myth?-.65+1.30*ease:.58+1.21*ease;
+        const yaw=abyssFish?.78+.99*ease:sailor?.38+.69*ease:a.id==='PT018'?.55+.87*ease:squid?.84+.52*ease:myth?-.65+1.30*ease:.58+1.21*ease;
         const axis=new THREE.Vector3(Math.sin(yaw),squid?.50-.21*ease:myth?.21:.14,Math.cos(yaw)).normalize();
-        camera.position.copy(pivot).addScaledVector(axis,span*(sailor?2.04-.13*ease:myth?1.49-.035*ease:large?1.49-.12*ease:1.75-.15*ease));
+        camera.position.copy(pivot).addScaledVector(axis,span*(sailor?2.04-.13*ease:myth?1.49-.035*ease:abyssFish?1.43-.116*ease:large?1.49-.12*ease:1.75-.15*ease));
         camera.lookAt(pivot);
         camera.updateMatrixWorld();
         const b=new THREE.Box3().setFromObject(model);

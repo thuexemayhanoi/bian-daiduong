@@ -48,6 +48,44 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(['SV002','SV003','SV004','SV005'].includes(id)){
+   const lenses=g.getObjectsByProperty('name','lens'),hood=g.getObjectByName('dome');
+   const teeth=g.getObjectsByProperty('name','fang');
+   const barb=g.getObjectByName('barbel'),sac=g.getObjectByName('sac'),throat=g.getObjectByName('throat');
+   const sample=(o,i)=>o.localToWorld(new THREE.Vector3().fromBufferAttribute(o.geometry.attributes.position,i));
+   let maxLens=0,minGap=Infinity,maxBarb=-Infinity,maxThroat=0;
+   for(const act of ['cruise','attack_surge'])for(let f=0;f<48;f++){
+     tick(f/24,act);g.updateMatrixWorld(true);
+     if(id==='SV003'){
+       assert.equal(lenses.length,2);
+       for(const l of lenses)for(let i=0;i<l.geometry.attributes.position.count;i++){
+         maxLens=Math.max(maxLens,hood.worldToLocal(sample(l,i)).length());
+       }
+     }
+     if(id==='SV002'||id==='SV004'){
+       const upper=teeth.filter(t=>t.parent===g),lower=teeth.filter(t=>t.parent!==g);
+       assert.equal(upper.length,id==='SV002'?12:16);assert.equal(upper.length,lower.length);
+       const lines=ts=>ts.map(t=>Array.from({length:11},(_,i)=>{
+          const a=sample(t,8*i),b=sample(t,8*i+4);
+          return {p:a.clone().lerp(b,.5),r:a.distanceTo(b)/2};
+       }));
+       const top=lines(upper),bottom=lines(lower);
+       for(const row of top)for(const col of bottom)for(const a of row)for(const b of col){
+         minGap=Math.min(minGap,a.p.distanceTo(b.p)-a.r-b.r);
+       }
+       if(barb)for(let i=8*6;i<barb.children[0].geometry.attributes.position.count;i++){
+          maxBarb=Math.max(maxBarb,g.worldToLocal(sample(barb.children[0],i)).y);
+       }
+     }
+     if(id==='SV005'){
+       maxThroat=Math.max(maxThroat,throat.worldToLocal(sample(sac,0)).length());
+       const tail=g.getObjectByName('eel-back'),end=g.getObjectByName('caudal-tip');
+       assert(end.getWorldPosition(new THREE.Vector3()).distanceTo(sample(tail,80*36))<.004);
+     }
+   }
+   console.log(id,id==='SV003'?{maxLens}:id==='SV005'?{maxThroat}:barb?{minGap,maxBarb}:{minGap});
+   assert(maxLens<1 && minGap>.001 && maxBarb<-.175 && maxThroat<1);
+ }
  if(id==='PT011'){
    assert.equal(g.userData.displayOnly,true);
    const shape=g.getObjectByName('float-shell'),ball=g.getObjectByName('observation-ball');

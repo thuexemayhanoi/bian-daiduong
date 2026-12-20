@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.076,
+  "elapsed_sec": 2.486,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    5302,
-    5302,
-    5302,
-    5302,
-    5302,
-    5302
+    16928,
+    16928,
+    16928,
+    16928,
+    16928,
+    16928
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.3921186366917528,
+      0.5736195925333377
+    ],
+    "area": [
+      1382,
+      2584
+    ],
+    "meanEncodedLuma": [
+      59.98580631834735,
+      64.6627934679843
+    ],
+    "maxFrameLumaStep": 0.4045388483127397,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đuôi thuôn liền có đốm sáng, hàm có bản lề và túi; môi vẫn thành dải rời và túi nhìn như bóng tách khỏi hàm, góc chéo sát mép.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.72583526897719
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Màng túi có nếp theo hàm, bóng dưới họng và ánh viền lưng tách rõ. Đuôi roi có thể mờ khi thu nhỏ. Chưa kiểm tư thế phồng cực đại.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV005.jpg",
+  "rounds": [
+    "2,579 s dựng màng có nếp",
+    "2,353 s sửa điểm tiếp giáp họng và giảm độ phồng",
+    "2,486 s khớp tiết diện đầu và thân"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "b26c42c80481ff04042e9140f7078d0b9ff3a3cc4668878700858c7d2e47051b",
+    "mean_luma_0_12_23": [
+      66.536,
+      66.464,
+      66.593
+    ],
+    "max_mean_luma_step": 0.0225,
+    "pixels_luma_lt_3": 8,
+    "pixels_any_channel_ge_250": 0
+  }
 }
