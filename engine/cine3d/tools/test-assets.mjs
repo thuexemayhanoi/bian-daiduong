@@ -48,6 +48,28 @@ for(const id of ids){
  if(d.type==='set'&&d.preset&&d.builder!=='set-draft'){const b=OCEAN_SETS[d.preset](LOOKS.photoreal,d.options);g=b.group;tick=b.update;}
  else if(d.builder==='engine-kind'){g=makeCharacter(LOOKS.photoreal,d.spec);tick=(t,a)=>pose(g,{T:t,u:.63,action:a});}
  else{const b=buildPreviewAsset(d);g=b.group;tick=b.update;}
+ if(id==='SV051'){
+   assert.equal(d.length_m,undefined);
+   assert(d.label.includes('Truyền thuyết'));
+   const arms=g.getObjectsByProperty('name','kraken-arm');
+   assert.equal(arms.length,8);
+   // Sweep sampled cross sections of distinct arms, excluding their common root.
+   for(let f=0;f<48;f++){
+     tick(f/24,'cruise');
+     g.updateMatrixWorld(true);
+     const other=[];
+     for(const arm of arms){
+       const path=arm.children.find(o=>o.geometry.type==='TubeGeometry').geometry.parameters.path;
+       const sections=[];
+       for(let j=12;j<=64;j+=2){
+         const u=j/64,p=arm.localToWorld(path.getPointAt(u)),r=(.305*(1-u)**1.25+.014)*1.14;
+         for(const b of other)assert(p.distanceToSquared(b.p)>(r+b.r)**2,'Kraken arms overlap');
+         sections.push({p,r});
+       }
+       other.push(...sections);
+     }
+   }
+ }
  if(id==='BC030'){
    assert.equal(g.getObjectsByProperty('name','bench').length,40);
    const floor=g.getObjectByName('shelf'),tufts=g.getObjectsByProperty('name','tuft');
