@@ -1,4 +1,5 @@
 // Procedural, unreviewed visual studies. Scene scale is for inspection, not a site survey.
+import { openOcean } from './asset-open-ocean.js';
 import * as T from 'three';
 import { sailingCoast } from './asset-coast.js';
 import { rng } from './util.js';
@@ -12,6 +13,7 @@ export function buildSetDraft(def) {
   const p=d.profile, R=rng(d.seed), root=new T.Group(), updates=[], palette=d.colors;
   root.name=def.id+' '+p; root.userData={assetId:def.id,review:'draft',notSurvey:true};
   if(p==='sailing-era')return sailingCoast(root);
+  if(p==='open')return openOcean(root,d,R);
   const C={};
   function mat(c,light=false,opacity=1) {
     const k=[c,light,opacity].join('/');
@@ -608,7 +610,6 @@ export function buildSetDraft(def) {
       }
       dust(133,13,.36,.052);
     }
-    if(p==='open'){plane(tone(0),-12,root,()=>.0);for(let i=0;i<5;i++)mesh(new T.ConeGeometry(1.62,21,12,1,true),tone(1),i*5-10,8,-8-i*.3,1,1,1,root,true,.051).rotation.z=.19;dust(230,19,.42,.09);}
     if(p==='vent'){
       // BC006: irregular mineral chimneys, open apertures and a seeded effluent point field.
       const floor=(x,z)=>-.37+.10*Math.sin(x*.58)*Math.cos(z*.39)+.17*Math.sin(x*.29+z*.2);

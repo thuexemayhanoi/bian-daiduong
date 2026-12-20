@@ -228,3 +228,13 @@
 
 - Vòng 1 (3,628 s) dựng lại thân, vây và gờ cuống đuôi. Vòng 2 (3,708 s) làm dày vùng đầu, chỉnh đường miệng và ranh giới bụng. Đo chiều dài nghỉ và kiểm trục quẫy ở 49 tư thế. FAST CPU 3.708 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv021). Mẫu 4,25 m có năm khe mang mỗi bên, hai gờ cuống đuôi và đầu vây ngực sẫm. Bóng dưới vây và viền sáng sống lưng không lấn vùng bụng trắng. Không cắt vây trong cung máy thử. Thân còn cứng ở nhịp tăng tốc, chưa dùng cho cận cảnh há hàm.
 - Đã qua test-assets SV021 SV036 SV069 SV024 SV026 SV027 và test-ocean. NG003 vào main qua [#13](https://github.com/thuexemayhanoi/bian-daiduong/pull/13) ở 3d940ed. Qua test-assets 161. 23 đạt, 133 cần sửa/kiểm, 5 chờ nghe. Lô 4 tiếp SV068 BC003 PT011 SV070 SV071. Chi phí API 0.
+
+### BD-L051 · lô 4 · SV068
+
+- Vòng 1 (5,861 s) dựng lại mõm, lớp lông và hai cặp chân. Vòng 2 (7,008 s) phá lặp đốm, đổi góc chân. Vòng 3 (7,268 s) làm tròn trán, thu ngón vào màng, nâng sáng chân sau. Kiểm trục quẫy ở 48 tư thế. FAST CPU 7.268 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv068). Mõm ngắn, hai khe mũi, râu, đốm từ màu đỉnh lưới và hai chân sau có màng. Bóng dưới cổ và chi trước có chuyển sắc, không mất chân sau vào nền. Góc ngang hai chi sau che nhau theo hướng nhìn. Chưa mô phỏng từng sợi lông, chỉ dùng cỡ vừa và xa.
+- Đã qua test-assets SV068 BC003 SV021 SV069 BC004 BC005 BC030 BC031 SV070 SV071 và test-ocean. SV021 vào main qua [#14](https://github.com/thuexemayhanoi/bian-daiduong/pull/14) ở 0eac6bc.
+
+### BD-L051 · lô 4 · BC003
+
+- Bỏ hình nón và đáy kỹ thuật. Sửa lặp và vùng trắng phẳng. FAST CPU 2,128 / 2,065 / 1,762 s. [Ảnh, điểm và lệnh](ASSETS.md#qa-bc003). Sóng còn cách điệu, chưa kiểm ghép cùng cá mập.
+- Qua test-assets 10 mã liên quan, test-ocean và test-assets 161. 25 đạt, 131 cần sửa/kiểm, 5 chờ nghe. Tiếp PT011 SV070 SV071 rồi BC018. Chi phí API 0.

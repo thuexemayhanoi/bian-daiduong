@@ -82,17 +82,54 @@ function turtle(p,mode){
 }
 const sideBend=s=>s*.29;
 function seal(p){
- const fur=mat('#8d8475'),dark=mat('#353b38'),spots=mat('#595c53');
- loft(p,fur,[[-1.10,.015,.025],[-.91,.18,.137],[-.69,.32,.23],[-.35,.43,.34],[.02,.413,.334],[.38,.312,.253],[.63,.251,.206],[.80,.20,.164],[.94,.05,.045]]);
- egg(p,spots,[0,.01,.885],[.165,.133,.18]);egg(p,dark,[0,.057,1.015],[.064,.044,.052]);
- for(const s of [-1,1]){
-  eye(p,s*.212,.17,.774,.055);
-  for(let i=0;i<4;i++)line(p,mat('#a8997d'),[[s*.075,-.004,.982],[s*.18,-.012-i*.013,1.095],[s*.304,-.026-i*.024,1.174]],.004,7);
-  for(let i=0;i<12;i++)egg(p,spots,[s*(.38-.012*(i%4)),.03+.081*Math.sin(i*2.1),-.79+i*.081],[.037,.028,.04]);
-  const f=obj(p,s*.32,-.105,.32);foil(f,fur,s,.32,.44);f.rotation.y=sideBend(s);
+ const dark=mat('#26282a'),web=mat('#898579'),pale=mat('#c4bda9'),lip=mat('#5d5148');
+ // Build the coat into the mesh. Spots follow both the taper and the swimming pose.
+ const rings=[[-1.04,.018,.027,0],[-.96,.113,.102,0],[-.79,.21,.17,0],[-.51,.273,.226,.009],
+   [-.23,.31,.267,.01],[.07,.307,.259,.013],[.27,.269,.235,.017],[.48,.204,.18,.023],
+   [.601,.182,.156,.034],[.664,.186,.164,.043],[.699,.185,.167,.045],[.741,.182,.163,.044],[.789,.171,.148,.046],
+   [.879,.135,.105,.022],[.951,.08,.067,.012],[.99,0,0,.01]];
+ const rows=[];
+ for(let i=1;i<rings.length;i++)for(let j=0;j<10;j++)rows.push(rings[i-1].map((v,k)=>v+(rings[i][k]-v)*j/10));
+ rows.push(rings.at(-1));
+ const coat=loft(p,mat('#ffffff',{vertexColors:true,roughness:.78}),rows,88);
+ coat.name='coat';
+ const colors=[],top=new THREE.Color('#645f57'),light=new THREE.Color('#c9bda7'),spot=new THREE.Color('#343536');
+ for(const [z] of rows)for(let j=0;j<88;j++){
+   const a=TAU*j/88,s=Math.sin(a);
+   const fleck=Math.sin(42*z+2.8*Math.sin(5*a+1.6*z)+.56*Math.cos(24*z+7*a))*Math.cos(19*a+6*z+1.75*Math.sin(11*z-3*a))+.34*Math.sin(64*z-9*a);
+   const c=top.clone().lerp(light,.52-.43*s+.07*Math.sin(11*a+9*z));
+   c.lerp(spot,THREE.MathUtils.smoothstep(fleck,.49,.92)*.88*(1-THREE.MathUtils.smoothstep(z,.38,.81)));
+   colors.push(...c.multiplyScalar(1+.06*Math.sin(149*z-29*a)).toArray());
  }
- const j=obj(p,0,-.04,-1.02);htail(j,fur,.37,.45);
- return(t,q)=>swim(j,p,t,q,'horizontal');
+ coat.geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+ const rear=obj(p,0,0,-.893),front=[];rear.name='hind';
+ for(const s of [-1,1]){
+   egg(p,web,[s*.136,.082,.848],[.025,.041,.05]);
+   eye(p,s*.156,.082,.848,.030);
+   egg(p,pale,[s*.047,.012,.934],[.063,.064,.066]);
+   const nose=egg(p,dark,[s*.023,.056,.99],[.011,.029,.008]);nose.rotation.z=-s*.51;
+   line(p,lip,[[0,-.031,.988],[s*.039,-.044,.96],[s*.099,-.03,.917],[s*.143,-.024,.84]],.004);
+   for(let i=0;i<7;i++){
+     const y=.032-i*.009;
+     line(p,pale,[[s*.082,y,.956],[s*.152,y-.004,.995],[s*(.228+.054*Math.sin(i)),y-i*.006,1.015-i*.012]],.0022,8);
+   }
+   const f=obj(p,s*.218,-.082,.293);front.push(f);
+   const hind=obj(rear,s*.065,0,0);
+   for(const [node,back] of [[f,false],[hind,true]]){
+     const blade=loft(node,web,[[-.436,0,0],[-.405,.072,.012],[-.34,.109,.019],[-.24,.087,.027],[-.14,.066,.038],[-.068,.062,.052],[0,.054,.045]],24);
+     blade.name=back?'hindWeb':'foreWeb';
+     for(let i=-2;i<=2;i++){
+       line(node,web,[[i*.012,0,-.116],[i*.031,.014,-.265],[i*.046,0,-.36],[i*.031,0,-.412+.006*Math.abs(i)]],.009);
+     }
+   }
+   hind.rotation.y=-s*.36;hind.rotation.z=s*.91;
+ }
+ return(t,q)=>{
+   const phase=t*(q==='attack_surge'?5.37:3.9);
+   rear.rotation.y=.42*bent(phase-.82);
+   p.rotation.y=.094*bent(phase);p.rotation.z=.067*bent(phase*.6);
+   front.forEach((f,i)=>{f.rotation.x=-.47+.16*bent(phase+.4);f.rotation.y=(i?1:-1)*(-.68+.14*bent(phase));});
+ };
 }
 function bait(p){
  const school=[];const m=mat('#a2b6bb',{metalness:.14}),tint=mat('#6c8d94');
