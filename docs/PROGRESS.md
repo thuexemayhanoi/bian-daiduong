@@ -249,6 +249,16 @@
 - Vòng 1 (4,528 s) đối chiếu ảnh nghiêng P. swirei ở University of Washington. Từ mõm tới sau bụng phồng khoảng 2/5 chiều dài và đuôi thon dần. Vòng 2 (3,651 s) sửa biên vây ngực và trán. Kiểm 49 tư thế để gốc hai màng không rời thân. FAST CPU 3.651 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv070). Vây ngực hình quạt, đuôi dài thuôn. Màng lưng sáng tách nền, vùng má và bụng không cháy khi xoay. Màu mô phỏng, chưa dựng nội tạng hoặc tán xạ dưới da vật lý.
 - Đã qua test-assets PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018 và test-ocean. Cỡ mẫu 21 cm là quy ước dựng.
 
+### BD-L086 · lô 5 · BC018
+
+- PT011 SV070 SV071 đã vào main ở 83a7770 qua [#16](https://github.com/thuexemayhanoi/bian-daiduong/pull/16). BC018 FAST CPU qua ba vòng. 6,104 s · đá quá lớn, cỡ đều · 5,848 s · hạt mặt nền mịn hơn, còn dải đá xanh và đốm vuông · 5,947 s · giảm tương phản đá và làm mềm hạt lơ lửng. [Trước/sau, điểm, mặt cắt và lệnh](ASSETS.md#qa-bc018). Đèn rọi xiên giữ được vân nền và bóng tiếp xúc dưới cụm đá lệch trái. Ba góc đọc được chuyển từ lòng bồn ít gồ sang dốc ngoài rìa. Hạt trôi khó thấy ở vùng xa. Chỉ dùng cho cảnh cục bộ, không suy tọa độ, độ sâu hay độ dốc thật từ CGI.
+- Qua test-assets 9 mã liên quan, 161 mã toàn kho và test-ocean. Mốc cũ của nhánh khi tách ở 83a7770 có 29 đạt, 127 cần sửa/kiểm, 5 chờ nghe. Chi phí API 0.
+
+### Đồng bộ BC018 với main sau lô 7
+
+- SV011–015 đã gộp qua [#20](https://github.com/thuexemayhanoi/bian-daiduong/pull/20), Ocean V1 sau gộp thành công ở e4a264a. Đã giữ các hồ sơ lô 5–7 khi đồng bộ [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17).
+- BC018 kiểm lại 5,481 s FAST CPU, ảnh và cả 24 khung trùng bản duyệt. Qua lại 9 mã liên quan, toàn bộ 161 mã kỹ thuật và test-ocean. [Lệnh và giới hạn](ASSETS.md#qa-bc018). Có 43 mã đạt trên nhánh tích hợp, 113 mã cần sửa hoặc kiểm và 5 chờ nghe. Tiếp SV016–018, SV022 và SV023.
+
 ### BD-L086 · lô 4 · SV071
 
 - Vòng 1 (3,650 s) đối chiếu dáng lưng cong và phần sau thuôn khoảng một phần ba thân ở Hình 1 của Kobayashi và cộng sự (PLOS ONE, 2019). Dựng hai đôi chân xúc vệ, bảy đôi tấm coxa, ba đôi chân đuôi. Vòng 2 (4,504 s) sửa gốc râu, màu và đốt bụng. Kiểm quỹ đạo đầu chi trong 48 tư thế. FAST CPU 4.504 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv071). Đốt giáp và phần bụng tách nhờ bóng ở rãnh, râu và các chân rõ ở góc chéo, đôi lúc chồng theo hướng nhìn ngang. Chưa đủ chi tiết hiển vi để dùng làm khóa phân loại.

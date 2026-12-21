@@ -273,6 +273,31 @@ for(const id of ids){
      assert(Math.abs(rear.rotation.y-.42*Math.sin(i*3.9/24-.82))<1e-6);
    }
  }
+ if(id==='BC018'){
+   const bed=g.getObjectByName('silt'),lamp=g.getObjectByName('inspection-light');
+   assert(bed.receiveShadow&&lamp.castShadow&&lamp.isSpotLight);
+   assert.equal(g.getObjectsByProperty('isDirectionalLight',true).length,0);
+   const b=g.getObjectByName('hadal-motes');
+   tick(0);const rest=b.position.clone();tick(1.5);assert(b.position.distanceTo(rest)>.1);
+   const ray=new THREE.Raycaster();
+   let minClearance=Infinity;
+   for(let i=0;i<24;i++){
+     const u=i/23,f=u*u*(3-2*u);
+     ray.set(new THREE.Vector3(-2.91+3.65*f,1.83-.69*f,5.56-1.4*f),new THREE.Vector3(0,-1,0));
+     const floor=ray.intersectObject(bed)[0];assert(floor);
+     minClearance=Math.min(minClearance,floor.distance);
+   }
+   // Relative relief across the patch only. No georeferencing or absolute depths.
+   const xSection=Array.from({length:81},(_,i)=>{
+     ray.set(new THREE.Vector3(i*.25-10,12,0),new THREE.Vector3(0,-1,0));
+     return ray.intersectObject(bed)[0].point.y;
+   });
+   const relief=h=>Math.max(...h)-Math.min(...h);
+   const ratio=relief(xSection.slice(28,53))/relief(xSection);
+   console.log('BC018 central relief / full section',ratio);
+   assert(ratio>0 && ratio<.2);
+   assert(minClearance>1);console.log('BC018 minimum camera clearance',minClearance);
+ }
  if(id==='BC003'){
    const dome=g.getObjectByName('upperWater');
    assert.equal(dome.material.side,THREE.BackSide);
