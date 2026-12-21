@@ -1,0 +1,46 @@
+{
+  "id": "BC022",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 2.54,
+  "category": "B\u1ed1i c\u1ea3nh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    78626,
+    78626,
+    78626
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
+  },
+  "visual_review": "PENDING",
+  "stem_surface_test": {
+    "method": "Raycast to actual wave triangle below each stem's world X/Z; target stem origin 0.025 model units below surface, tolerance 0.04; inspection fixture, not measured biology.",
+    "runs": [
+      {
+        "mode": "after",
+        "frames": 24,
+        "stems": 136,
+        "samples": 3264,
+        "meanOffsetError": 1.0588910071267442e-08,
+        "maxOffsetError": 7.130249487369289e-08,
+        "overTolerance": 0
+      },
+      {
+        "mode": "before",
+        "frames": 24,
+        "stems": 136,
+        "samples": 3264,
+        "meanOffsetError": 0.13669232745488252,
+        "maxOffsetError": 0.4319765430038943,
+        "overTolerance": 2710
+      }
+    ]
+  }
+}

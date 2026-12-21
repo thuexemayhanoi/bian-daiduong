@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TẢO SARGASSUM NỔI · bố cục minh họa",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "dot-draft-surface-fronds",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "sargasso",
+    "raftStyle": "surface-fronds",
     "seed": 71306,
     "background": "#588398",
     "colors": [

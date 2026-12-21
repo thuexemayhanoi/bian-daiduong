@@ -138,6 +138,15 @@ export function buildSetDraft(def) {
       geo.attributes.color.needsUpdate=true;geo.computeVertexNormals();
     };
     paint(0);updates.push(paint);
+    return (x,z)=>{
+      const sx=Math.min(seg,Math.max(0,(x+44)*seg/88));
+      const sz=Math.min(seg,Math.max(0,(z+44)*seg/88));
+      const ix=Math.min(seg-1,Math.floor(sx)),iz=Math.min(seg-1,Math.floor(sz));
+      const u=sx-ix,v=sz-iz,j=ix+iz*(seg+1);
+      const nw=a.getY(j),ne=a.getY(j+1),sw=a.getY(j+seg+1),se=a.getY(j+seg+2);
+      // Match the index diagonal of PlaneGeometry, not a smoother replacement surface.
+      return ocean.position.y+(u+v<=1?nw*(1-u-v)+ne*u+sw*v:se*(u+v-1)+ne*(1-v)+sw*(1-u));
+    };
   }
   function seabedRing(radius,width,c,drop=0,depth=.55,base=.2,steps=40){
     const g=group();
@@ -844,23 +853,39 @@ export function buildSetDraft(def) {
       dust(84,8,.26,.052,'#a9bbc2',38);
     }
     if(p==='sargasso'){
-      waves(.38,tone(0),tone(2));
+      const surfaceFronds=d.raftStyle==='surface-fronds';
+      const waveY=waves(.38,tone(0),tone(2));
       const fields=[[-9,3],[-4,2],[-1,4],[2,1],[5,-1],[9,-3],[12,-5],[6,5]];
       const frondGeo=new T.SphereGeometry(1,7,4);
       for(let i=0;i<fields.length;i++){
-        const [x,z]=fields[i],g=group(x,.13,z);
+        const [x,z]=fields[i],g=group(x,surfaceFronds?0:.13,z);
+        const stems=[];
         const col=['#716644','#897445','#aa8e51','#8d8253'];
         for(let j=0;j<17;j++){
           const f=j*2.399,c=.25+.59*Math.sqrt(j),a=Math.sin(f)*c,b=Math.cos(f)*c*.54,v=.5+R()*.66;
           const plant=group(a,R()*.075,b,g);plant.rotation.y=f;
+          if(surfaceFronds){
+            const f0=.8+.24*R();
+            plant.scale.set(f0,1,.69+.52*R());
+            stems.push(plant);
+          }
           line(col[(i+j)%4],[[0,0,-.32*v],[.12,.03,0],[-.14,.08,.40*v]],.022,plant);
           for(let k=0;k<5;k++){
             const side=k%2?-1:1,zz=-.23+k*.14;
-            mesh(frondGeo,col[k%4],side*.11,.064,zz,.16*v,.024,.079*v,plant).rotation.y=side*.43;
+            const w=surfaceFronds?.13+.10*R():.16,L=surfaceFronds?.05+.057*R():.079;
+            const leaf=mesh(frondGeo,col[surfaceFronds?(i+j+k)%4:k%4],side*.11,.064,zz,w*v,.024,L*v,plant);
+            leaf.rotation.y=side*(surfaceFronds?.25+.51*R():.43);
             if(k%2===0)mesh(frondGeo,col[2],side*.065,.064,zz+.06,.042,.042,.044,plant);
           }
         }
-        updates.push(t=>{g.position.y=-.13+.14*Math.sin(z*.49+t*.68+x*.08)+.066*Math.cos(x*.48-z*.28-t*.43);g.rotation.x=.082*Math.sin(t*.58+z);});
+        if(surfaceFronds)updates.push(t=>{
+          g.position.x=x+.08*Math.sin(t*.43+i);
+          g.position.z=z+.11*Math.sin(t*.27+i*.8);
+          for(const plant of stems){
+            plant.position.y=waveY(g.position.x+plant.position.x,g.position.z+plant.position.z)-.025;
+          }
+        });
+        else updates.push(t=>{g.position.y=-.13+.14*Math.sin(z*.49+t*.68+x*.08)+.066*Math.cos(x*.48-z*.28-t*.43);g.rotation.x=.082*Math.sin(t*.58+z);});
       }
     }
     if(p==='bluehole'){

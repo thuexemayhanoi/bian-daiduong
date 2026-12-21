@@ -198,3 +198,6 @@
 
 ### Dot 21/12, lượt 16:30 · BC024 vòng tiếp
 - Tách lỗi sỏi nổi khỏi bài toán quang học. Tia trung tâm/hộp bao: 70/85 → 0/85 khe vượt 0,004 đơn vị; 0 mẫu chìm hẳn theo phép gần đúng. Đã mở ba ảnh trước/sau và 24 khung chẩn đoán; không đổi 15.988 tam giác/góc. BC024/BC023 trên Dot, BC024/BC018 trên main 0a1803b áp hai patch cục bộ, test-ocean 27 preset PASS kỹ thuật. Đây là lần sửa thứ hai của BC024, không tính mã mới hoặc đổi Chưa đạt. [Bằng chứng](assets/BC024.md). API 0.
+
+### Dot 21/12, lượt 17:30 · BC022 bè tảo Sargasso
+- Gốc nhánh theo tam giác mặt sóng, lá bớt đồng dạng. 2.710 → 0/3.264 mẫu vượt ngưỡng cao độ gốc; giữ 78.626 tam giác/góc. Đã mở 3 góc và chuỗi 24 khung FAST CPU ở main thử nghiệm ghép patch. Test-assets BC022/BC023 trên Dot, BC022/BC018 trên main 0a1803b, test-ocean 27 cấu hình PASS kỹ thuật. Lóa nước, nhịp cụm và tỷ lệ/ghép cảnh còn thiếu; không đổi Chưa đạt. [Bằng chứng](assets/BC022.md). API 0.
