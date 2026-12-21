@@ -696,4 +696,4 @@ Thứ tự 07, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 
 ## Phim 08 — BD-L004 (đang sản xuất)
-- Lô giao 02, 11:00 theo Matrix: Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào? Đã soạn 108 câu/9 chương, nghiên cứu MBARI, NOAA và bài báo thị giác, chạy TTS CPU. Chưa render/giao, chưa cập nhật workbook (chỉ sau phim 10).
+- Lô giao 02, 11:00 theo Matrix: Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào? Đã soạn 108 câu/9 chương, nghiên cứu MBARI, NOAA và bài báo thị giác; TTS CPU run 50777055816. Render run 50777169541 đủ 29 plate, đã xem ảnh đại diện, bỏ dragon6 và dragon11 (góc nhỏ/tối), 27 plate chấp nhận bản nháp; 14 card đã kiểm bố cục. Artifact 17426519108 (dragon-a), 17428295156 (dragon-b), 17427254107 (macro), 17426358845 (glow), 17426519194 (context); kiểm hạn trước khi phục hồi. Script dựng, mix, metadata, và REPRODUCE.md đã bổ sung. Chưa master/giao, chưa cập nhật workbook. Giữ HOLD biên tập và không công bố.
