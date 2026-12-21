@@ -1,0 +1,228 @@
+{
+  "id": "BD-L012",
+  "title": "Cá mập mang xếp: Dáng vẻ như sinh vật thời cổ đại",
+  "target_seconds": 660,
+  "source": "SV012 living-draft frilled deepShark rig; CGI 960x540 15 fps; stylized slope/open water and squid silhouettes",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một bóng dáng khác thường",
+      "mode": "hero",
+      "graphic": "ident",
+      "narration_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004",
+        "l005",
+        "l006",
+        "l007"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 0,
+      "target_end_seconds": 60
+    },
+    {
+      "id": "c01",
+      "title": "Nhận dạng qua đường nét cơ thể",
+      "mode": "side",
+      "graphic": "body",
+      "narration_ids": [
+        "l008",
+        "l009",
+        "l010",
+        "l011",
+        "l012",
+        "l013",
+        "l014",
+        "l015"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 60,
+      "target_end_seconds": 120
+    },
+    {
+      "id": "c02",
+      "title": "Sáu nếp mang và tên gọi",
+      "mode": "gills",
+      "graphic": "gills",
+      "narration_ids": [
+        "l016",
+        "l017",
+        "l018",
+        "l019",
+        "l020",
+        "l021",
+        "l022",
+        "l023"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 120,
+      "target_end_seconds": 180
+    },
+    {
+      "id": "c03",
+      "title": "Chiếc miệng và bộ răng ba chóp",
+      "mode": "teeth",
+      "graphic": "teeth",
+      "narration_ids": [
+        "l024",
+        "l025",
+        "l026",
+        "l027",
+        "l028",
+        "l029",
+        "l030",
+        "l031"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 180,
+      "target_end_seconds": 240
+    },
+    {
+      "id": "c04",
+      "title": "Sườn dốc dưới vùng sáng",
+      "mode": "deep",
+      "graphic": "depth",
+      "narration_ids": [
+        "l032",
+        "l033",
+        "l034",
+        "l035",
+        "l036",
+        "l037",
+        "l038",
+        "l039"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 240,
+      "target_end_seconds": 300
+    },
+    {
+      "id": "c05",
+      "title": "Chuyển động của một cơ thể thuôn dài",
+      "mode": "swim",
+      "graphic": "motion",
+      "narration_ids": [
+        "l040",
+        "l041",
+        "l042",
+        "l043",
+        "l044",
+        "l045",
+        "l046",
+        "l047"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 300,
+      "target_end_seconds": 360
+    },
+    {
+      "id": "c06",
+      "title": "Những dấu vết trong dạ dày",
+      "mode": "feed",
+      "graphic": "diet",
+      "narration_ids": [
+        "l048",
+        "l049",
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054",
+        "l055"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 360,
+      "target_end_seconds": 420
+    },
+    {
+      "id": "c07",
+      "title": "Từ chiếc răng đến giả thuyết săn mồi",
+      "mode": "feed",
+      "graphic": "hypothesis",
+      "narration_ids": [
+        "l056",
+        "l057",
+        "l058",
+        "l059",
+        "l060",
+        "l061",
+        "l062",
+        "l063"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 420,
+      "target_end_seconds": 480
+    },
+    {
+      "id": "c08",
+      "title": "Vòng đời chậm và dữ liệu sinh sản",
+      "mode": "macro",
+      "graphic": "repro",
+      "narration_ids": [
+        "l064",
+        "l065",
+        "l066",
+        "l067",
+        "l068",
+        "l069",
+        "l070",
+        "l071"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 480,
+      "target_end_seconds": 540
+    },
+    {
+      "id": "c09",
+      "title": "Một dòng dõi mang nhiều nét cổ",
+      "mode": "side",
+      "graphic": "history",
+      "narration_ids": [
+        "l072",
+        "l073",
+        "l074",
+        "l075",
+        "l076",
+        "l077",
+        "l078",
+        "l079"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 540,
+      "target_end_seconds": 600
+    },
+    {
+      "id": "c10",
+      "title": "Điều đã biết và điều chưa biết",
+      "mode": "hero",
+      "graphic": "sources",
+      "narration_ids": [
+        "l080",
+        "l081",
+        "l082",
+        "l083",
+        "l084",
+        "l085",
+        "l086",
+        "l087"
+      ],
+      "camera": "dolly/orbit / real 3D render, not field footage",
+      "audio": "original pad + ocean_audio SFX, duck narration",
+      "target_start_seconds": 600,
+      "target_end_seconds": 660
+    }
+  ]
+}
