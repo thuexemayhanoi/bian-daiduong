@@ -71,11 +71,11 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV059 | Bakunawa | Sinh vật | [JSON](../engine/assets/SV059.json) | [PASS kỹ thuật](../previews/SV059.json) | [Trước](qa/before/SV059.jpg) · [Sau](../previews/SV059.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Sống lưng và sừng bắt sáng, vảy giữ màu trong bóng. Hai hàm và chóp đuôi trong khung suốt cú quét. Râu chiếu lên răng khi nhìn ngang. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 7.406 s. [Nguồn](assets/SV059.md). |
 | SV060 | Lusca | Sinh vật | [JSON](../engine/assets/SV060.json) | [PASS kỹ thuật](../previews/SV060.json) | [Trước](qa/before/SV060.jpg) · [Sau](../previews/SV060.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bụng nhạt và gờ lưng tách khỏi nền. Bóng tay dưới bụng rõ, khe mang còn nét. Góc chéo có chồng hình giữa các tay. Không thấy cắt hàm hoặc đuôi. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 11.001 s. [Nguồn](assets/SV060.md). |
 | SV061 | Aspidochelone | Sinh vật | [JSON](../engine/assets/SV061.json) | [PASS kỹ thuật](../previews/SV061.json) | [Trước](qa/before/SV061.jpg) · [Sau](../previews/SV061.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Vây và đuôi giữ trong khung. Ánh xiên làm rõ gờ bờ đất và bóng ở chân đá. Bếp nguội chỉ đọc rõ từ góc cao, không có lửa. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 7.34 s. [Nguồn](assets/SV061.md). |
-| SV062 | Hafgufa | Sinh vật | [JSON](../engine/assets/SV062.json) | [PASS kỹ thuật](../previews/SV062.json) | [Biên bản ảnh](../previews/SV062.json) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng/bóng 7 | Chưa đạt | Tách hàm hoạt động và hốc miệng, thêm vân màu ở phần lưng và thân liền. Tư thế há miệng chỉ minh họa mô-típ nhử cá trong văn bản; nếp miệng và vây đuôi còn cứng. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục. [Nguồn](assets/SV062.md). |
-| SV063 | Makara | Sinh vật | [JSON](../engine/assets/SV063.json) | [PASS kỹ thuật](../previews/SV063.json) | [Biên bản ảnh](../previews/SV063.json) | Hình thể 8; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng/bóng 7 | Chưa đạt | Thay thân chuỗi khối bằng thân uốn liền, thêm vòi, ngà, các mấu trang trí. Đây chỉ là một cách diễn giải nghệ thuật; tiết diện đuôi và vật liệu còn đơn giản, không gán tỉ lệ sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục. [Nguồn](assets/SV063.md). |
-| SV064 | Thuồng luồng | Sinh vật | [JSON](../engine/assets/SV064.json) | [PASS kỹ thuật](../previews/SV064.json) | [Biên bản ảnh](../previews/SV064.json) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng/bóng 7 | Chưa đạt | Thân uốn liền thay cho chuỗi khối, có râu, mào, vây và sắc da khác Makara. Mấu lưng còn đều và mặt hiền; văn bản không đủ để xác nhận hình thái cố định. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục. [Nguồn](assets/SV064.md). |
-| SV065 | Người cá | Sinh vật | [JSON](../engine/assets/SV065.json) | [PASS kỹ thuật](../previews/SV065.json) | [Biên bản ảnh](../previews/SV065.json) | Hình thể 7; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng/bóng 7 | Chưa đạt | Thêm tóc, tay có khớp, áo kín và đuôi uốn liền; khuôn mặt hư cấu. Khớp vai/mặt còn hoạt hình và bóng đuôi đậm; không gán chiều dài sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục. [Nguồn](assets/SV065.md). |
-| SV066 | Đàn cá nhỏ (cá mồi) | Sinh vật | [JSON](../engine/assets/SV066.json) | [PASS kỹ thuật](../previews/SV066.json) | [Biên bản ảnh](../previews/SV066.json) | Hình thể 8; Tỉ lệ 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng/bóng 7 | Chưa đạt | Từ 11 lên 22 mẫu có các loại vây và màu lưng/bụng; nhóm thu lại và đổi hướng đồng bộ, không mô phỏng hành vi của cả quần thể. Các hàng cá và bóng nền còn đều; chưa xác thực tỉ lệ theo mẫu vật. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục. [Nguồn](assets/SV066.md). |
+| SV062 | Hafgufa | Sinh vật | [JSON](../engine/assets/SV062.json) | [PASS kỹ thuật](../previews/SV062.json) | [Trước](qa/before/SV062.jpg) · [Sau](../previews/SV062.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Hàm luôn rõ khi xoay. Nếp cằm ấm, vòm miệng có bóng chuyển, viền bụng tách nền. Lúc nhìn thẳng, hàm che thân. Chưa có mặt nước và cá mồi. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 10.037 s. [Nguồn](assets/SV062.md). |
+| SV063 | Makara | Sinh vật | [JSON](../engine/assets/SV063.json) | [PASS kỹ thuật](../previews/SV063.json) | [Trước](qa/before/SV063.jpg) · [Sau](../previews/SV063.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Sống lưng vàng và nếp vòi sáng rõ trên nền lam, bóng dưới hàm vẫn hiện răng. Vòi che một phần mắt ở góc chính diện. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 20.94 s. [Nguồn](assets/SV063.md). |
+| SV064 | Thuồng luồng | Sinh vật | [JSON](../engine/assets/SV064.json) | [PASS kỹ thuật](../previews/SV064.json) | [Trước](qa/before/SV064.jpg) · [Sau](../previews/SV064.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Sừng ngà bắt sáng, các lớp vảy xanh có bóng mềm. Đầu, đuôi đều lọt khung khi uốn chữ S. Râu có lúc chiếu ngang răng. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 19.212 s. [Nguồn](assets/SV064.md). |
+| SV065 | Người cá | Sinh vật | [JSON](../engine/assets/SV065.json) | [PASS kỹ thuật](../previews/SV065.json) | [Trước](qa/before/SV065.jpg) · [Sau](../previews/SV065.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9, Trang phục 8, Phụ kiện 8 | Đạt | Áo chàm kín, đai và vòng tay màu đồng. Bóng búi tóc có chuyển sắc, viền đuôi xanh rõ. Vai che gốc đuôi ở góc thẳng, góc nghiêng tách rõ. Mặt cách điệu. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 6.182 s. [Nguồn](assets/SV065.md). |
+| SV066 | Đàn cá nhỏ (cá mồi) | Sinh vật | [JSON](../engine/assets/SV066.json) | [PASS kỹ thuật](../previews/SV066.json) | [Trước](qa/before/SV066.jpg) · [Sau](../previews/SV066.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bụng bạc giữ chi tiết, bóng dưới nắp mang và viền lưng xanh tách nền. Toàn đàn lọt khung, vài con che nhau theo hướng nhìn. Góc thứ sáu kiểm riêng mắt và mõm. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 14.331 s. [Nguồn](assets/SV066.md). |
 | SV067 | Sinh vật phù du và tuyết biển | Sinh vật | [JSON](../engine/assets/SV067.json) | [PASS kỹ thuật](../previews/SV067.json) | [Trước](qa/before/SV067.jpg) · [Sau](../previews/SV067.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Cụm 12 mm có sợi mờ và mảnh dẹt. Chân chèo khoảng 2 mm, tách khỏi đám chìm. Thấy nhịp chân và râu, đôi râu chồng nhau theo phối cảnh ở cuối. Bóng nhẹ ở hạt lớn, không lóa hoặc đổ bóng đặc trên sợi mỏng. Chưa đo tốc độ sinh học. Vây cá và bóng nền N/A vì mẫu trôi giữa cột nước. 3.857 s. [Nguồn](assets/SV067.md). |
 | SV068 | Hải cẩu (con mồi cá mập trắng) | Sinh vật | [JSON](../engine/assets/SV068.json) | [PASS kỹ thuật](../previews/SV068.json) | [Trước](https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV068.jpg) · [Sau](../previews/SV068.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mõm ngắn, hai khe mũi, râu, đốm từ màu đỉnh lưới và hai chân sau có màng. Bóng dưới cổ và chi trước có chuyển sắc, không mất chân sau vào nền. Góc ngang hai chi sau che nhau theo hướng nhìn. Chưa mô phỏng từng sợi lông, chỉ dùng cỡ vừa và xa. Đáy và kiến trúc N/A vì mẫu hải cẩu 1,5 m giữa nước. 7.268 s. [Nguồn](assets/SV068.md). |
 | SV069 | Cá voi con mồi (Megalodon, Livyatan) | Sinh vật | [JSON](../engine/assets/SV069.json) | [PASS kỹ thuật](../previews/SV069.json) | [Trước](https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV069.jpg) · [Sau](../previews/SV069.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Cá voi tấm sừng 2,5 m minh họa, lưng thuôn, cằm liền thân, thùy đuôi ngang quạt lên xuống. Viền sáng lưng và bóng dưới gốc vây còn chi tiết. Không thấy xuyên hình. Chỉ gợi hàng tấm sừng, chưa thể đếm từ cảnh rộng. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 2.786 s. [Nguồn](assets/SV069.md). |
@@ -918,5 +918,55 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV061 --out out/fifteen1
 node engine/cine3d/tools/test-assets.mjs SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV062
+
+5,955 s dựng dáng cá voi ngửa đầu giữ miệng mở, đuôi quạt dọc · 10,037 s giảm tốc khép hàm. 96 tư thế mở hàm 0,026–1,186 rad, khe dọc trục nửa trước nhỏ nhất 0,102. P1/50/99 độ chói 28/103/213 trên vùng khác nền của 24 khung. 56912 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV062.json) cho độ chói trung bình trên chủ thể 91.92–140.31, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.884 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV062 --out out/sixteen2
+node engine/cine3d/tools/test-assets.mjs SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV063
+
+8,975 s dựng vòi cuộn, tai vây, khoen má và vảy nổi, nới khung · 8,846 s thu đuôi, sửa vòi, phát hiện khe răng âm −0,0075 · 20,94 s rút ngắn răng, mở hàm. 96 tư thế, khe răng tối thiểu 0,0264. Mẫu đuôi dao động ngang −0,476 đến 0,476. P1/50/99 độ chói 52/119/187. 113464 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV063.json) cho độ chói trung bình trên chủ thể 114.75–119.70, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.782 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV063 --out out/sixteen3
+node engine/cine3d/tools/test-assets.mjs SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV064
+
+8,236 s tạo thân dài liền, sừng phân nhánh, râu và vảy nổi, chỉnh máy · 19,212 s tăng khoảng hở hai hàm. 96 tư thế, khe răng từ 0,0009 lên tối thiểu 0,0211. Đuôi quét ngang −0,870 đến 0,869. P1/50/99 độ chói 40/98/200. 110960 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV064.json) cho độ chói trung bình trên chủ thể 98.79–103.10, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.729 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV064 --out out/sixteen2
+node engine/cine3d/tools/test-assets.mjs SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV065
+
+6,182 s dựng lại áo, tóc, cánh tay có khớp, đầu xoay, đuôi vảy chẻ hai thùy uốn dọc. 96 tư thế, biên độ mẫu đuôi theo chiều đứng −0,274 đến 0,413. Khe nhỏ nhất giữa bàn tay và áo 0,639. P1/50/99 độ chói 16/87/191. 57956 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV065.json) cho độ chói trung bình trên chủ thể 81.45–101.67, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.819 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV065 --out out/sixteen1
+node engine/cine3d/tools/test-assets.mjs SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV066
+
+14,095 s uốn đuôi lệch pha cho 22 con, chỉnh máy và ánh sáng · 9,388 s thêm cận một cá thể · 14,331 s sửa mõm nhô, mắt, họng, vảy và nắp mang. 96 tư thế × 231 cặp, khoảng cách nhỏ nhất giữa hộp bao trong hệ đàn 0,0964. Góc đổi hướng −0,211 đến 0,290 rad. P1/50/99 độ chói 52/122/201. 125136 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV066.json) cho độ chói trung bình trên chủ thể 113.75–125.55, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.854 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV066 --out out/sixteen3
+node engine/cine3d/tools/test-assets.mjs SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080
 node engine/cine3d/ocean/test-ocean.mjs
 ```

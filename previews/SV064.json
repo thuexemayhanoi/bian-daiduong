@@ -3,34 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.145,
+  "elapsed_sec": 19.212,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    15516,
-    15516,
-    15516,
-    15516,
-    15516,
-    15516
+    110960,
+    110960,
+    110960,
+    110960,
+    110960,
+    110960
   ],
-  "visual_review": "Chưa đạt",
-  "visual_scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4669158797335881,
+      0.5511837663375451
+    ],
+    "area": [
+      2171,
+      4499
+    ],
+    "meanEncodedLuma": [
+      98.78864019381666,
+      103.10247828321752
+    ],
+    "maxFrameLumaStep": 0.7337982030613972,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "review_limits": "Thân uốn liền thay cho chuỗi khối, có râu, mào, vây và sắc da khác Makara. Mấu lưng còn đều và mặt hiền; văn bản không đủ để xác nhận hình thái cố định. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7294536527342614
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Thân uốn liền thay cho chuỗi khối, có râu, mào, vây và sắc da khác Makara. Mấu lưng còn đều và mặt hiền; văn bản không đủ để xác nhận hình thái cố định. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
-  "continuous_motion": "PENDING"
+  "notes": "Sừng ngà bắt sáng, các lớp vảy xanh có bóng mềm. Đầu, đuôi đều lọt khung khi uốn chữ S. Râu có lúc chiếu ngang răng.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV064.jpg",
+  "rounds": [
+    "8,236 s tạo thân dài liền, sừng phân nhánh, râu và vảy nổi, chỉnh máy",
+    "19,212 s tăng khoảng hở hai hàm"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "73fcc42a3d874699de72b62fabe3fb9395261d9499bc7843ddfe191c4baac047",
+    "mean_luma_0_12_23": [
+      60.886,
+      61.624,
+      61.691
+    ],
+    "max_mean_luma_step": 0.1069,
+    "pixels_luma_lt_3": 13,
+    "pixels_any_channel_ge_250": 0
+  }
 }

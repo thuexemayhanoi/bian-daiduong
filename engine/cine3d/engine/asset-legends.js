@@ -426,8 +426,172 @@ function island(g,updates){
  updates.push(t=>{g.rotation.x=.056*sin(t*1.57);g.rotation.z=.051*sin(t*1.67);});
 }
 
+// The mouth of the stationary whale points upwards, opening into the presumed surface.
+// The bait aggregation belongs to the scene so it is not baked into this asset.
+function hafgufa(root,updates){
+ const g=joint(root,'feeding',[0,0,0]);
+ const spec={skin:'#44657a',back:'#263647',belly:'#c7bda8',hinge:.521,eye:[.793,.112,.069],
+  stations:[[-2.04,0,0,0],[-1.813,.139,-.123,.152],[-1.24,.294,-.218,.327],
+   [-.52,.531,-.437,.538],[.081,.689,-.554,.648],[.477,.702,-.403,.631],
+   [.752,.672,-.03,.53],[1.109,.61,.005,.427],[1.742,.46,.011,.284],
+   [2.117,.238,.03,.242],[2.219,0,.121,.121]],
+  chin:[[.274,0,-.24,-.24],[.507,.604,-.525,-.056],[.874,.663,-.503,-.064],
+   [1.448,.564,-.362,-.076],[1.97,.356,-.259,-.081],[2.151,.167,-.19,-.069],[2.218,0,-.128,-.128]],
+  gape:[.04,.96],rate:1.66,flippers:[[.115,.51,-.184,1.049,.237,.773,-.39,.174]]};
+ const parts=[body(g,spec)];
+ face(g,spec,[]);paired(g,spec,updates);
+ const jaw=g.getObjectByName('jaw');
+ // A long open hold followed by a short closure. Keep the chin clear of the palate.
+ updates.push((t,q)=>{
+  g.rotation.x=-1.035-.026*sin(2.35*t);
+  jaw.rotation.x=.026+(1.05+.11*q)*(1-Math.exp(-4.8*(1+cos(2.76*t+1.52))));
+ });
+ for(const s of [-1,1])parts.push(foil(g,'fluke',s,[[0,.145,-1.923,.063],[.32,.237,-2.006,.072],
+   [.629,.184,-2.169,.047],[1.009,0,-2.482,0]],spec));
+ const chin=jaw.getObjectByName('chin');
+ const {position,color:pigment}=chin.geometry.attributes;
+ for(let j=0;j<position.count;j++){
+  const a=tau*(j%80)/80,c=color('#875050');
+  const stripe=.5+.5*cos(a*34);
+  if(cos(a)>.61)c.lerp(color('#be7d73'),stripe*.48);
+  else c.set('#d7ceb3').lerp(color('#796e62'),.56*stripe);
+  pigment.setXYZ(j,c.r,c.g,c.b);
+ }
+ updates.push(swim(parts,-1.04,.365,1.832,2.02,true));
+}
+
+function riverMonster(g,updates,makara){
+ const head=joint(g,'head',[0,.171,1.413]);
+ const spec={skin:makara?'#bc7440':'#31786e',back:makara?'#6e362b':'#173942',
+  belly:makara?'#f3c781':'#c4c991',hinge:.103,eye:[.357,.182,.074],
+  gape:makara?[.371,.144]:[.263,.265],teeth:makara?[8,7,.345,.859,.101]:[12,11,.327,.906,.074],
+  stations:[[-.314,0,.022,.022],[-.158,.311,-.283,.319],[.062,.368,-.171,.384],
+   [.291,.352,.012,.342],[.56,.273,.021,.217],[.839,.21,.024,.182],[.931,.167,.025,.206],[1.005,0,.092,.092]],
+  chin:[[-.117,0,-.179,-.179],[.107,.327,-.276,-.014],[.464,.283,-.19,-.026],
+   [.849,.186,-.146,-.042],[.942,.119,-.132,-.037],[.988,0,-.082,-.082]]};
+ body(head,spec);face(head,spec,updates);
+ if(makara){
+  const trunk=skin(head,'trunk',72,28,(u,a)=>{
+   const r=(.157-.063*sin(u*PI*.84)+.026*clamp(9*u-8))*(1+.032*sin(122*u));
+   const c=color(spec.skin).lerp(color('#d49957'),.43+.27*cos(a)).multiplyScalar(.91+.087*cos(122*u));
+   return [r,r,c];
+  });
+  // Curl the upper lip back on itself. The tip stays open around a flared rim.
+  trunk(u=>new V(0,.134+.724*u+.097*sin(PI*u),.732+.433*sin(3.43*u)),new V(1,0,0));
+  for(const s of [-1,1]){
+   const fan=foil(head,'ear',s,[[0,.108,.004,.047],[.202,.272,-.126,.074],[.541,0,-.404,0]],spec);
+   fan.position.set(.233*s,.111,.042);fan.rotation.z=s*.68;
+   const ring=attach(head,new T.Mesh(new T.TorusGeometry(.118,.019,9,36),mat('#d3a254')),'cheek');
+   ring.rotation.y=s*PI/2;ring.position.set(.357*s,.099,.06);
+  }
+ }else{
+  for(const s of [-1,1]){
+   for(const branch of [false,true]){
+    const horn=skin(head,branch?'branch':'horn',34,14,u=>{
+     const r=(branch?.045:.079)*(1-u)**.62;
+     return [r,r,color('#857457').lerp(color('#efdba3'),u)];
+    });
+    horn(u=>{
+     const w=branch?.39+.36*u:u;
+     return new V(s*(.18+.198*w),.239+.302*w+.098*sin(PI*w)+(branch?.205*u:0),.142-.691*w);
+    },new V(1,0,0));
+   }
+   const barb=skin(head,'barbel',48,14,u=>[.025*(1-u),.022*(1-u),color('#dec08b')]);
+   updates.push(t=>barb(u=>new V(s*(.137+.427*u),.082-.412*u+.088*u*sin(7*u+4*t),.932-.772*u)));
+  }
+ }
+ const bend=skin(g,'river',310,88,(u,a)=>{
+  const f=cos(a),r=pow(u,.73)*(.332+(makara?.327:.092)*sin(PI*u));
+  const scute=(.5+.5*cos(14*a))*(.5+.5*cos(34*tau*u+2.4*cos(7*a)));
+  const spine=clamp((f-.96)*26)**3*(.48+.47*sin(15*tau*u));
+  const fin=clamp(1-u*(makara?4:7))**2.36*pow(abs(f),5);
+  const d=r*(1+.084*scute),w=d*(makara?.8:.91);
+  const c=color(spec.skin).lerp(color(spec.back),clamp(f))
+   .lerp(color(spec.belly),clamp(-f*1.4-.31)).lerp(color(makara?'#ffb644':'#79a381'),.28*scute+.6*spine)
+   .lerp(color(makara?'#c34829':'#236156'),clamp(fin*7)).multiplyScalar(.73+.269*scute+.072*sin(37*u+2*a));
+  const leaf=(makara?.369:.29)*sin(PI*clamp(u*(makara?4:7)))**.69;
+  return [w,d*(1+.63*spine)+leaf*pow(abs(f),7),c];
+ });
+ updates.push((t,q)=>{
+  head.rotation.x=-.11-.087*sin(2.04*t);
+  bend(u=>{
+   const h=1-u;
+   const y=.171-.483*h+(makara?1.02*h**3:.283*h*sin(2.46*t-7*u));
+   const wave=(makara?.43:.785)*h**1.48*(.69+.42*q)*sin(3.6*t-(makara?5:9)*u);
+   return new V(wave,y,1.437-h*(makara?3.63:4.17));
+  });
+ });
+}
+
+// Original adult sea guardian, clothed in a woven, high-necked swimming tunic.
+function merfolk(g,updates){
+ const spec={skin:'#248581',back:'#133f57',belly:'#adcda5'};
+ const tail=grid(g,'tail',149,62,(u,a)=>{
+  const z=-1.853+2.144*u,f=cos(a);
+  const r=.066+.33*u**1.2+.048*sin(PI*u);
+  const scale=(.5+.5*cos(16*a))*(.5+.5*sin(23*tau*u+1.53*cos(8*a)));
+  const c=color(spec.skin).lerp(color(spec.back),.56*clamp(f))
+    .lerp(color(spec.belly),clamp(.38-.56*f)).lerp(color('#d0cf7a'),.31*scale)
+    .multiplyScalar(.72+.34*scale);
+  return [-r*sin(a),(.79*r+.018)*(1+.076*scale)*f,z,c];
+ });
+ const fins=[tail];
+ for(const s of [-1,1]){
+  fins.push(foil(g,'fluke',s,[[0,.129,-1.941,.047],[.27,.245,-2.033,.052],
+   [.461,.207,-2.121,.032],[.73,.087,-2.309,.019],[.856,0,-2.51,0]],spec));
+ }
+ updates.push(swim(fins,.06,1.026,3.61,4.13,true));
+ const bronze=mat('#dea657',.37),cloth=mat('#22456b'),hair=mat('#291d28'),skinMat=mat('#b66e48');
+ grid(g,'tunic',69,48,(u,a)=>{
+  const z=.047+1.26*u;
+  const [w,h]=section([[.047,.392,.314],[.178,.405,.334],[.484,.334,.271],[.974,.443,.315],[1.148,.472,.299],[1.307,.171,.158]],z);
+  const band=u<.132||u>.931||abs(u-.193)<.012;
+  const c=color(band?'#cc853a':'#214467').lerp(color('#277a81'),clamp(.56+.57*cos(a*8+z))*(band?.12:.49))
+   .multiplyScalar(.883+.087*sin(a*18+u*11)+.061*sin(z*71));
+  return [-w*sin(a),h*cos(a),z,c];
+ });
+ oval(g,'collar',bronze,[0,.024,1.286],[.241,.214,.085]);
+ oval(g,'neck',skinMat,[0,.093,1.439],[.165,.167,.282]);
+ const faceRoot=joint(g,'face',[0,.17,1.765]);
+ oval(faceRoot,'skull',skinMat,[0,.042,0],[.287,.363,.297]);
+ oval(faceRoot,'chin',skinMat,[0,-.108,.091],[.226,.21,.217]);
+ oval(faceRoot,'nose',skinMat,[0,-.034,.289],[.05,.092,.063]);
+ oval(faceRoot,'lip',mat('#703545'),[0,-.161,.287],[.096,.021,.022]);
+ const ink=mat('#1e1421'),white=mat('#e7dcc5');
+ for(const s of [-1,1]){
+  oval(faceRoot,'ear',skinMat,[.267*s,-.013,.024],[.056,.098,.052]);
+  oval(faceRoot,'earring',bronze,[.288*s,-.098,.034],[.028,.056,.028]);
+  oval(faceRoot,'eye',white,[.114*s,.043,.265],[.076,.044,.033]).rotation.y=.336*s;
+  oval(faceRoot,'iris',ink,[.109*s,.044,.289],[.035,.041,.021]);
+  oval(faceRoot,'catchlight',white,[.107*s,.058,.307],[.009,.009,.009]);
+  oval(faceRoot,'brow',hair,[.115*s,.126,.253],[.085,.021,.027]).rotation.z=-s*.118;
+  const arm=joint(g,'sleeve',[s*.395,.029,1.08]);
+  oval(arm,'upper',cloth,[s*.307,0,0],[.448,.131,.137]);
+  const elbow=joint(arm,'elbow',[s*.671,0,0]);
+  oval(elbow,'forearm',cloth,[s*.249,0,0],[.339,.105,.108]);
+  oval(elbow,'cuff',bronze,[s*.49,0,0],[.076,.078,.088]);
+  oval(elbow,'hand',skinMat,[s*.666,0,0],[.217,.052,.101]);
+  oval(elbow,'thumb',skinMat,[s*.614,0,.077],[.095,.044,.048]).rotation.y=-s*.45;
+  updates.push((t,q)=>{
+   const p=t*2.94+.079*s;
+   arm.rotation.set(.23*sin(p),s*(.319+.207*q*sin(p)),s*(-.176+.226*cos(p)),'YZX');
+   elbow.rotation.y=s*(.288+.23*sin(p-.877));
+   elbow.rotation.z=-s*(.235+.198*cos(p-.877));
+  });
+ }
+ oval(faceRoot,'hair',hair,[0,.144,-.099],[.312,.344,.337]);
+ for(let j=-4;j<=4;j++){
+  const a=j*.216;
+  oval(faceRoot,'braid',hair,[.272*sin(a),.124+.222*cos(a),-.047],[.071,.118,.324]).rotation.x=.372;
+ }
+ oval(faceRoot,'bun',hair,[0,.48,-.288],[.187,.212,.19]);
+ oval(faceRoot,'band',bronze,[0,.398,-.189],[.18,.068,.173]).rotation.x=-.67;
+ updates.push(t=>{faceRoot.rotation.y=.174*sin(2.58*t);faceRoot.rotation.x=.056*cos(2.81*t);});
+}
+
 const draw={SV052:(g,u)=>serpent(g,u,false),SV053:cliff,SV054:whirlpool,
- SV055:(g,u)=>serpent(g,u,true),SV056:ningen,SV057:monk,SV058:octopus,SV059:dragon,SV060:lusca,SV061:island};
+ SV055:(g,u)=>serpent(g,u,true),SV056:ningen,SV057:monk,SV058:octopus,SV059:dragon,SV060:lusca,SV061:island,
+ SV062:hafgufa,SV063:(g,u)=>riverMonster(g,u,true),SV064:(g,u)=>riverMonster(g,u,false),SV065:merfolk};
 export function legend(d){
  if(!draw[d.id])return;
  const group=new T.Group(),updates=[];

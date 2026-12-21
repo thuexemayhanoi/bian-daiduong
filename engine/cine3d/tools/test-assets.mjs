@@ -808,6 +808,71 @@ for(const id of ids){
    console.log(id,'range',low,high,'clearance',gap);
    assert(gap>0&&Number.isFinite(gap)&&high-low>.075);
  }
+ if(/^SV06[2-6]$/.test(id)){
+   const get=n=>g.getObjectsByProperty('name',n);
+   const V=THREE.Vector3;
+   assert(!d.length_m);
+   if(id==='SV066'){
+    assert.equal(d.species_reference,'Engraulis mordax');
+    for(const n of ['anchovy','dorsal','anal','jaw'])assert.equal(get(n).length,22);
+    for(const n of ['fork','pectoral'])assert.equal(get(n).length,44);
+   }else assert(d.label.includes('Truyền thuyết'));
+   if(id==='SV063')assert.equal(get('trunk').length,1);
+   if(id==='SV064')for(const n of ['barbel','branch','horn'])assert.equal(get(n).length,2);
+   if(id==='SV065')for(const n of ['hand','eye','cuff','fluke'])assert.equal(get(n).length,2);
+   let low=Infinity,high=-Infinity,gap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let frame=0;frame<48;frame++){
+    tick(frame/24,action);g.updateMatrixWorld(true);
+    let value;
+    if(id==='SV062'){
+     const feeding=get('feeding')[0],jaw=get('jaw')[0];
+     const top=get('body')[0].geometry.attributes.position,chin=get('chin')[0].geometry.attributes.position;
+     value=jaw.rotation.x;
+     // Along the forward half of the jaws, compare the upper and lower midlines.
+     for(let i=24;i<46;i++){
+      const v=feeding.worldToLocal(jaw.localToWorld(new V().fromBufferAttribute(chin,i*80)));
+      for(let j=0;j<=224;j++){
+       const k=80*j+40;
+       if(Math.abs(top.getZ(k)-v.z)<.019)gap=Math.min(gap,top.getY(k)-v.y);
+      }
+     }
+    }else if(id==='SV063'||id==='SV064'){
+     const head=get('head')[0];
+     const end=o=>head.worldToLocal(o.localToWorld(new V(0,o.geometry.parameters.height,0)));
+     const bottom=get('lower-tooth').map(end);
+     for(const a of get('upper-tooth').map(end))for(const b of bottom)
+      if(Math.abs(a.z-b.z)<.085)gap=Math.min(gap,a.y-b.y);
+     value=get('river')[0].geometry.attributes.position.getX(0);
+    }else if(id==='SV065'){
+     value=get('tail')[0].geometry.attributes.position.getY(0);
+     const body=new THREE.Box3().setFromObject(get('tunic')[0],true);
+     for(const hand of get('hand')){
+      const box=new THREE.Box3().setFromObject(hand,true);
+      gap=Math.min(gap,Math.max(box.min.x-body.max.x,body.min.x-box.max.x));
+     }
+    }else{
+     const inverse=get('school')[0].matrixWorld.clone().invert(),boxes=[];
+     // Compute bounds in the turning school's coordinate system.
+     for(const fish of get('anchovy')){
+      const box=new THREE.Box3(),v=new V();
+      fish.traverse(o=>{
+       if(!o.isMesh)return;
+       const p=o.geometry.attributes.position,m=inverse.clone().multiply(o.matrixWorld);
+       for(let i=0;i<p.count;i++)box.expandByPoint(v.fromBufferAttribute(p,i).applyMatrix4(m));
+      });
+      for(const b of boxes){
+       const a=box.min.clone().sub(b.max).max(b.min.clone().sub(box.max));
+       gap=Math.min(gap,Math.max(a.x,a.y,a.z));
+      }
+      boxes.push(box);
+     }
+     value=get('school')[0].rotation.y;
+    }
+    low=Math.min(low,value);high=Math.max(high,value);
+   }
+   console.log(id,'range',low,high,'clearance',gap);
+   assert(gap>0&&Number.isFinite(gap)&&high-low>.1);
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));
