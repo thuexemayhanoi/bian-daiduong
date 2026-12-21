@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.119,
+  "elapsed_sec": 8.25,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    41064,
-    41064,
-    41064,
-    41064,
-    41064,
-    41064
+    93776,
+    93776,
+    93776,
+    93776,
+    93776,
+    93776
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.37690376978295836,
+      0.5672120929250596
+    ],
+    "area": [
+      1933,
+      3531
+    ],
+    "meanEncodedLuma": [
+      108.60177173252295,
+      121.62799119170994
+    ],
+    "maxFrameLumaStep": 0.9286185086651955,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7026208172594586
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Đầu thuôn và lưng có nhiều hàng phiến giáp liên tục, dấu hiệu văn bản Job đọc rõ hơn. Chưa đủ khắc họa chất giáp, khớp thân vẫn rời ở góc sau; tỉ lệ không phải dữ kiện. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      0.992,
-      0.957,
-      6.503
+  "notes": "Bóng các phiến chuyển liên tục khi đuôi quét ngang. Răng sáng tách nền miệng tối, không cắt đuôi. Đầu che một phần thân khi nhìn dọc.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV052.jpg",
+  "rounds": [
+    "8,592 s dựng da và giáp liền dọc trục uốn, mở hàm riêng, bỏ bóng nền giả",
+    "8,25 s thu thân, thay nhịp giáp xen kẽ, giảm phản sáng trên vảy"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "9abb2c0e5e4d467605a6d282685d4b8cb3c321f04cb98efaecb6f2f994eb61cd",
+    "mean_luma_0_12_23": [
+      60.617,
+      62.015,
+      62.242
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      5.72,
-      6.031
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.1863,
+    "pixels_luma_lt_3": 12,
+    "pixels_any_channel_ge_250": 0
+  }
 }

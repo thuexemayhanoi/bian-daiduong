@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.699,
+  "elapsed_sec": 3.058,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    6984,
-    6984,
-    6984,
-    6984,
-    6984,
-    6984
+    26912,
+    26912,
+    26912,
+    26912,
+    26912,
+    26912
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5953009656575468,
+      0.6469711792427788
+    ],
+    "area": [
+      1988,
+      3157
+    ],
+    "meanEncodedLuma": [
+      153.57147921052683,
+      171.89959765600238
+    ],
+    "maxFrameLumaStep": 0.7886275673248804,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8193164328669751
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Thân và đầu mềm liền hơn, giữ màu trắng và nét mặt mơ hồ, tay còn hình vây gắn đơn giản, khung đầu sát mép trên ở một số góc. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      2.009,
-      3.152,
-      0.648
+  "notes": "Đã có khoảng trống trên đầu. Mặt trắng giữ sắc lam trong bóng, đọc được hai mắt và miệng. Tay quạt nhẹ, đuôi gập theo thân. Nét mặt nhỏ khi nhìn nghiêng.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV056.jpg",
+  "rounds": [
+    "2,904 s dựng thân liền và hai tay bơi, dùng biến thể đuôi chẻ, lùi máy",
+    "3,058 s bo đỉnh đầu, hạ đèn bù và đổi cung máy qua chính diện"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "a96e847ffacabc62862af5f424d8582dd58fc318b2c72fc163b81bb9352dd485",
+    "mean_luma_0_12_23": [
+      64.364,
+      65.902,
+      64.674
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      0.648,
-      1.271
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.2008,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

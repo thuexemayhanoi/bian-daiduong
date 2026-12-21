@@ -11,7 +11,15 @@ const cat=read('catalog.json');
 const sizes={SV:80,PT:26,BC:31,NG:10,DH:8,AT:6};
 const expected=Object.entries(sizes).flatMap(([p,c])=>Array.from({length:c},(_,i)=>p+String(i+1).padStart(3,'0'))).sort();
 assert.deepEqual(cat.map(x=>x.id).sort(),expected);
-const snap=g=>{g.updateMatrixWorld(true);const o=[];g.traverse(n=>o.push(...n.matrixWorld.elements));return o;};
+const snap=g=>{g.updateMatrixWorld(true);const o=[];
+ g.traverse(n=>{
+   o.push(...n.matrixWorld.elements);
+   // Charybdis animates vertices in place, with a fixed world matrix.
+   if(g.userData.id==='SV054'&&n.name==='water'){
+     for(const vertex of n.geometry.attributes.position.array)o.push(vertex);
+   }
+ });
+ return o;};
 const tris=g=>{let n=0;g.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3*(o.isInstancedMesh?o.count:1);});return n;};
 const ids=process.argv.slice(2);
 const extras=ids.some(id=>id.startsWith('XP'))?read('supplements.json'):[];
@@ -651,6 +659,78 @@ for(const id of ids){
        assert(ray.intersectObject(lower?chin:trunk)[0]?.distance<2,'detached '+o.name+' '+o.position.toArray());
      }
    }
+ }
+ if(['SV052','SV053','SV054','SV055','SV056'].includes(id)){
+   const named=n=>g.getObjectsByProperty('name',n);
+   assert(d.label.includes('Truyền thuyết')&&!d.length_m);
+   if(id==='SV053'){
+     for(const [name,count] of Object.entries({foot:12,head:6,neck:6,row:18,tooth:234}))assert.equal(named(name).length,count);
+   }
+   if(id==='SV056')for(const n of ['eye','arm','fluke'])assert.equal(named(n).length,2);
+   const names={SV052:'coils',SV053:'head',SV054:'water',SV055:'coils',SV056:'fluke'};
+   const obj=named(names[id])[0];
+   let min=Infinity,max=-Infinity,clear=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     const p=obj.geometry?.attributes.position,v=new THREE.Vector3();
+     let delta;
+     if(id==='SV053'){
+       const heads=named('head'),necks=named('neck');
+       for(const [k,h] of heads.entries()){
+         const a=necks[k].geometry.attributes.position;
+         const center=new THREE.Vector3();
+         for(let j=a.count-20;j<a.count;j++)center.add(v.fromBufferAttribute(a,j));
+         assert(center.divideScalar(20).distanceTo(h.position)<1e-5);
+         for(const other of heads.slice(k+1)){
+           const snout=o=>o.getObjectByName('snout').getWorldPosition(new THREE.Vector3());
+           clear=Math.min(clear,snout(h).distanceTo(snout(other))-.508,h.position.distanceTo(other.position)-.492);
+         }
+       }
+       delta=heads[0].position.z;
+     }else if(id==='SV054'){
+       delta=p.getY(0);
+       assert.equal(named('spray')[0].count,387);
+       const rgba=obj.geometry.attributes.color;
+       for(let j=0;j<186;j++)assert.equal(rgba.getW(p.count-1-j),0);
+       for(let j=186;j<p.count;j+=29){
+         const r=k=>Math.hypot(p.getX(k),p.getZ(k));
+         assert(r(j)>r(j-186));
+         assert(Number.isFinite(p.getY(j)));
+       }
+     }else if(id==='SV056'){
+       delta=p.getZ(p.count-1);
+       const arms=named('arm').map(a=>new THREE.Box3().setFromObject(a,true));
+       clear=Math.min(clear,arms[1].min.x-arms[0].max.x);
+     }else{
+       delta=id==='SV052'?p.getX(0):p.getY(80*165);
+       if(id==='SV055'){
+         // Tip must sit in open space between the upper and lower jaws.
+         const origin=obj.localToWorld(new THREE.Vector3().fromBufferAttribute(p,0));
+         for(const s of [-1,1]){
+           const ray=new THREE.Raycaster(origin,new THREE.Vector3(0,s,0));
+           const hit=ray.intersectObject(named(s>0?'body':'chin')[0])[0];
+           assert(hit&&hit.distance<.16);
+           clear=Math.min(clear,hit.distance);
+           // Also check the moving tail section inside the gape.
+           for(let k=80;k<80*9;k+=40){
+             const point=obj.localToWorld(v.fromBufferAttribute(p,k));
+             const probe=new THREE.Raycaster(point,ray.ray.direction);
+             const wall=probe.intersectObject(named(s>0?'body':'chin')[0])[0];
+             if(wall)clear=Math.min(clear,wall.distance);
+           }
+         }
+       }else{
+         const tip=o=>o.localToWorld(new THREE.Vector3(0,o.geometry.parameters.height,0));
+         const lower=named('lower-tooth').map(tip);
+         for(const a of named('upper-tooth').map(tip))for(const b of lower)
+           if(Math.abs(a.z-b.z)<.075)clear=Math.min(clear,a.y-b.y);
+       }
+     }
+     min=Math.min(min,delta);max=Math.max(max,delta);
+   }
+   console.log(id,'range',min,max,'clearance',Number.isFinite(clear)?clear:'N/A');
+   assert(max-min>.05&&clear>0);
+   if(id==='SV054')assert(max-min>.84);
  }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);

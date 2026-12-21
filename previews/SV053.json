@@ -3,44 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.355,
+  "elapsed_sec": 13.513,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    40232,
-    40232,
-    40232,
-    40232,
-    40232,
-    40232
+    111296,
+    111296,
+    111296,
+    111296,
+    111296,
+    111296
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.6686490366111028,
+      0.7983006348252905
+    ],
+    "area": [
+      7856,
+      9752
+    ],
+    "meanEncodedLuma": [
+      81.15900255065311,
+      90.28929235628499
+    ],
+    "maxFrameLumaStep": 0.7074613325397507,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7698582670382285
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Sáu đầu/mõm riêng và vách đá thay hòn cầu; chân và ba tầng răng của văn bản chưa thể hiện đầy đủ, đá còn cạnh gắt. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      2.634,
-      2.559,
-      3.484
+  "notes": "Góc chính diện đọc đủ sáu đầu, bóng cổ di chuyển trên thân, chân còn tách khỏi đá. Hướng chéo có che khuất tự nhiên. Cần cận cảnh để đếm hàng răng.",
+  "not_applicable": "Kích thước sinh học N/A vì là truyền thuyết. Chấm tỉ lệ nội tại. Đá tự nhiên tại cửa hang, kiến trúc nhân tạo và đáy biển N/A.",
+  "before": "../docs/qa/before/SV053.jpg",
+  "rounds": [
+    "9,5 s dựng sáu cổ uốn, 12 chân, 3 cung răng mỗi đầu",
+    "10,945 s tạo lớp đá xói, vân thân và chỉnh đèn bù",
+    "13,513 s chỉnh gờ mắt và chiều dài răng để đọc được viền hàm"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "54b37196a0fe6567e9e588ea584c5512cc63fae225c1068cd13056d92ab42c0d",
+    "mean_luma_0_12_23": [
+      61.588,
+      61.777,
+      61.728
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      3.503,
-      3.565
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.0794,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

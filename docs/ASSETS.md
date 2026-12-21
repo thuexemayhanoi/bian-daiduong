@@ -61,11 +61,11 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV049 | Archelon | Sinh vật | [JSON](../engine/assets/SV049.json) | [PASS kỹ thuật](../previews/SV049.json) | [Trước](qa/before/SV049.jpg) · [Sau](../previews/SV049.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Viền mỏ sáng tách khỏi họng, mai có gờ thấp bắt sáng, bóng chi trước đổi dần trên bụng. Lúc nhìn đúng ngang chi gần trùng đường mai rồi quạt xuống. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 6.177 s. [Nguồn](assets/SV049.md). |
 | SV050 | Thalassotitan | Sinh vật | [JSON](../engine/assets/SV050.json) | [PASS kỹ thuật](../previews/SV050.json) | [Trước](qa/before/SV050.jpg) · [Sau](../previews/SV050.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mõm rộng và ngắn, răng nổi trên miệng tối, bụng sáng hơn vây. Viền lưng ổn định tới khi đuôi đảo chiều, không mất đầu hoặc đuôi. Vết mòn chỉ đọc rõ ở cỡ gần. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 5.95 s. [Nguồn](assets/SV050.md). |
 | SV051 | Kraken | Sinh vật | [JSON](../engine/assets/SV051.json) | [PASS kỹ thuật](../previews/SV051.json) | [Trước](https://github.com/thuexemayhanoi/bian-daiduong/blob/92cbbf6bc760e8767291bfa510602fa3d92ac38e/previews/SV051.jpg) · [Sau](../previews/SV051.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Lưng gồ dạng đảo, tám tay tỏa quanh thân và bọt lượn ở chân tay. Mắt hổ phách tách nền suốt đường máy. Sáng rõ gờ lưng và giác bám, vùng bóng dưới mắt và tay vẫn còn sắc độ. Đầu tay sau mảnh. Bọt chỉ minh họa, chưa thử ghép với mặt nước BC031. Kích thước sinh học và giải phẫu loài N/A vì là truyền thuyết. Kiến trúc và nền đáy N/A vì chỉ thử riêng thủy quái. 6.835 s. [Nguồn](assets/SV051.md). |
-| SV052 | Leviathan | Sinh vật | [JSON](../engine/assets/SV052.json) | [PASS kỹ thuật](../previews/SV052.json) | [Biên bản ảnh](../previews/SV052.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đầu thuôn và lưng có nhiều hàng phiến giáp liên tục, dấu hiệu văn bản Job đọc rõ hơn. Chưa đủ khắc họa chất giáp, khớp thân vẫn rời ở góc sau; tỉ lệ không phải dữ kiện. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV052.md). |
-| SV053 | Scylla | Sinh vật | [JSON](../engine/assets/SV053.json) | [PASS kỹ thuật](../previews/SV053.json) | [Biên bản ảnh](../previews/SV053.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Sáu đầu/mõm riêng và vách đá thay hòn cầu; chân và ba tầng răng của văn bản chưa thể hiện đầy đủ, đá còn cạnh gắt. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV053.md). |
-| SV054 | Charybdis | Sinh vật | [JSON](../engine/assets/SV054.json) | [PASS kỹ thuật](../previews/SV054.json) | [Biên bản ảnh](../previews/SV054.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 6; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Thay lò xo lơ lửng bằng bề mặt phễu có dòng bọt, nhưng vẫn là lớp nước đĩa mỏng, mép cắt và vân bọt giản lược; cần môi trường mặt biển. Là hiện tượng truyền thuyết, không chấm giải phẫu sinh vật. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV054.md). |
-| SV055 | Jormungandr | Sinh vật | [JSON](../engine/assets/SV055.json) | [PASS kỹ thuật](../previews/SV055.json) | [Biên bản ảnh](../previews/SV055.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Vòng thân cong không xuyên nền ở các tư thế đã xem, bớt đầu/đuôi kiểu cá. Phiến vảy và nối đốt vẫn lặp đều; tỷ lệ không phải phép đo của sinh vật. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV055.md). |
-| SV056 | Ningen | Sinh vật | [JSON](../engine/assets/SV056.json) | [PASS kỹ thuật](../previews/SV056.json) | [Biên bản ảnh](../previews/SV056.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 6; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Thân và đầu mềm liền hơn, giữ màu trắng và nét mặt mơ hồ, tay còn hình vây gắn đơn giản, khung đầu sát mép trên ở một số góc. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV056.md). |
+| SV052 | Leviathan | Sinh vật | [JSON](../engine/assets/SV052.json) | [PASS kỹ thuật](../previews/SV052.json) | [Trước](qa/before/SV052.jpg) · [Sau](../previews/SV052.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bóng các phiến chuyển liên tục khi đuôi quét ngang. Răng sáng tách nền miệng tối, không cắt đuôi. Đầu che một phần thân khi nhìn dọc. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 8.25 s. [Nguồn](assets/SV052.md). |
+| SV053 | Scylla | Sinh vật | [JSON](../engine/assets/SV053.json) | [PASS kỹ thuật](../previews/SV053.json) | [Trước](qa/before/SV053.jpg) · [Sau](../previews/SV053.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Góc chính diện đọc đủ sáu đầu, bóng cổ di chuyển trên thân, chân còn tách khỏi đá. Hướng chéo có che khuất tự nhiên. Cần cận cảnh để đếm hàng răng. Kích thước sinh học N/A vì là truyền thuyết. Chấm tỉ lệ nội tại. Đá tự nhiên tại cửa hang, kiến trúc nhân tạo và đáy biển N/A. 13.513 s. [Nguồn](assets/SV053.md). |
+| SV054 | Charybdis | Sinh vật | [JSON](../engine/assets/SV054.json) | [PASS kỹ thuật](../previews/SV054.json) | [Trước](qa/before/SV054.jpg) · [Sau](../previews/SV054.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Đỉnh sóng và bọt sáng quanh lõi sẫm, mép chuyển mềm. Nhìn từ cao không lộ mặt dưới. Chu kỳ trào rồi hút đọc được, vẫn còn tính lặp. Minh họa xoáy mặt biển, chấm hình phễu và tỉ lệ lõi so với vùng bọt. Giải phẫu, kích thước sinh học, bóng vật rắn và kiến trúc N/A. 7.492 s. [Nguồn](assets/SV054.md). |
+| SV055 | Jormungandr | Sinh vật | [JSON](../engine/assets/SV055.json) | [PASS kỹ thuật](../previews/SV055.json) | [Trước](qa/before/SV055.jpg) · [Sau](../previews/SV055.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Lớp giáp bắt sáng dọc vòng uốn, mặt bụng chuyển bóng. Miệng giữ đuôi khi thân nhấp nhô, góc cao thấy trọn vòng. Đuôi mảnh ở sát miệng. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 11.034 s. [Nguồn](assets/SV055.md). |
+| SV056 | Ningen | Sinh vật | [JSON](../engine/assets/SV056.json) | [PASS kỹ thuật](../previews/SV056.json) | [Trước](qa/before/SV056.jpg) · [Sau](../previews/SV056.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Đã có khoảng trống trên đầu. Mặt trắng giữ sắc lam trong bóng, đọc được hai mắt và miệng. Tay quạt nhẹ, đuôi gập theo thân. Nét mặt nhỏ khi nhìn nghiêng. Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước. 3.058 s. [Nguồn](assets/SV056.md). |
 | SV057 | Umibozu | Sinh vật | [JSON](../engine/assets/SV057.json) | [PASS kỹ thuật](../previews/SV057.json) | [Biên bản ảnh](../previews/SV057.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 6; Chuyển động chưa chấm; Ánh sáng 6 | Chưa đạt | Đầu vai tối đọc được và có gợn chân hình, nhưng gợn còn đều như vòng trang trí; bóng quá đen làm mất khối ở hông và chưa có mặt biển thực. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV057.md). |
 | SV058 | Akkorokamui | Sinh vật | [JSON](../engine/assets/SV058.json) | [PASS kỹ thuật](../previews/SV058.json) | [Biên bản ảnh](../previews/SV058.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Thay hai khối cầu rời bằng áo liền, màu đỏ nhiều sắc độ, chân có hai hàng giác hút; một số vết nổi và khớp gốc xúc tu còn kiểu đồ chơi. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV058.md). |
 | SV059 | Bakunawa | Sinh vật | [JSON](../engine/assets/SV059.json) | [PASS kỹ thuật](../previews/SV059.json) | [Biên bản ảnh](../previews/SV059.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đầu rắn có nét riêng, râu rõ hơn và thân nổi trọn trong các pose; sống lưng còn lặp hình tam giác, các dị bản không thống nhất dáng sừng. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV059.md). |
@@ -818,5 +818,55 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV050 --out out/thirteen1
 node engine/cine3d/tools/test-assets.mjs SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV052
+
+8,592 s dựng da và giáp liền dọc trục uốn, mở hàm riêng, bỏ bóng nền giả · 8,25 s thu thân, thay nhịp giáp xen kẽ, giảm phản sáng trên vảy. Leviathan theo Job 41, hàm có răng và các hàng vảy áp sát. Biên độ và màu minh họa. 96 tư thế cho hành trình ngang chóp đuôi 1,91879 đơn vị, khe chóp răng từ 0,03152. Độ chói P1–P99 trong khoảng 29,4–177,2. 93776 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV052.json) cho độ chói trung bình trên chủ thể 108.60–121.63, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.703 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV052 --out out/fourteen2
+node engine/cine3d/tools/test-assets.mjs SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV053
+
+9,5 s dựng sáu cổ uốn, 12 chân, 3 cung răng mỗi đầu · 10,945 s tạo lớp đá xói, vân thân và chỉnh đèn bù · 13,513 s chỉnh gờ mắt và chiều dài răng để đọc được viền hàm. Scylla theo Odyssey XII. 18 cung với 234 răng minh họa. Qua 96 tư thế, tâm vòng cuối mỗi cổ khớp đầu trong sai số 0,00001. Khoảng cách các tâm đầu và mõm sau khi trừ đường kính bao riêng còn ít nhất 0,10013 đơn vị. Đầu thứ nhất rướn 0,33190. Độ chói P1–P99 từ 27,3 đến 178,4. 111296 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV053.json) cho độ chói trung bình trên chủ thể 81.16–90.29, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.770 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV053 --out out/fourteen3
+node engine/cine3d/tools/test-assets.mjs SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV054
+
+4,546 s tạo mặt nước có độ sâu và biên mờ, đo vị trí đỉnh lưới thay cho ma trận tĩnh · 4,629 s giảm ánh gương và nhiễu dọc vách xoáy · 7,492 s phá nhịp dải bọt, thêm 387 giọt theo pha trào. Charybdis theo Odyssey XII, nén thời gian để thử hình. Qua 96 tư thế, y ở tâm đổi từ −1,27120 tới −0,24006 đơn vị. Kiểm bán kính tăng trên các tia lấy mẫu và độ trong suốt toàn mép. Độ chói P1–P99 từ 60,9 đến 215,7. 53868 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV054.json) cho độ chói trung bình trên chủ thể 91.56–110.87, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.856 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV054 --out out/fourteen3
+node engine/cine3d/tools/test-assets.mjs SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV055
+
+10,118 s khép vòng rắn với đầu mút ở giữa hai hàm · 9,331 s đưa trục đuôi về giữa mõm · 11,034 s làm trơn đoạn chuyển hướng sau miệng và đo thêm tám tiết diện. Jörmungandr cuộn vòng theo Gylfaginning. Qua 96 tư thế, điểm lưng mẫu thay đổi độ cao 0,77428 đơn vị. Tia dọc từ mút đuôi chạm hai hàm ở mọi tư thế. Khe hẹp nhất kể cả mẫu quanh đầu đuôi 0,03149. Độ chói P1–P99 từ 75,8 đến 178,7. 112592 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV055.json) cho độ chói trung bình trên chủ thể 131.01–134.16, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.830 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV055 --out out/fourteen3
+node engine/cine3d/tools/test-assets.mjs SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV056
+
+2,904 s dựng thân liền và hai tay bơi, dùng biến thể đuôi chẻ, lùi máy · 3,058 s bo đỉnh đầu, hạ đèn bù và đổi cung máy qua chính diện. Ningen, truyền thuyết mạng. Chọn biến thể vây đuôi theo ghi chép trên web. Qua 96 tư thế, đầu vây đuôi dịch 0,45551 đơn vị theo trục z, khoảng cách hộp bao hai tay từ 0,48089. Độ chói P1–P99 từ 82,2 đến 205,3. 26912 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 256 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV056.json) cho độ chói trung bình trên chủ thể 153.57–171.90, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.819 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV056 --out out/fourteen2
+node engine/cine3d/tools/test-assets.mjs SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040
 node engine/cine3d/ocean/test-ocean.mjs
 ```

@@ -1,5 +1,6 @@
 // Local +Z is rostral. Dimensions are illustrative ratios, never specimen measurements.
 import * as T from 'three';
+export {attach,joint,mat,oval,grid,section,body,face};
 const tau=2*Math.PI, {sin,cos}=Math, mix=T.MathUtils.lerp, clamp=x=>T.MathUtils.clamp(x,0,1);
 const color=c=>new T.Color(c);
 const mat=(color,roughness=.52)=>new T.MeshStandardMaterial({color,roughness});
