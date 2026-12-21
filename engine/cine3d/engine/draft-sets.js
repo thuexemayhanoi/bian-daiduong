@@ -548,12 +548,49 @@ export function buildSetDraft(def) {
       });
       if(mode===1){
         for(let i=0;i<8;i++)ell(['#5c6671','#464f60','#515969'][i%3],-22+i*6.7,8.1+jitter(1.3),-25+jitter(9),5.2+R()*4, .64+R()*.48,3.1+R()*4.2);
-        const shaft=group();
-        for(let i=0;i<125;i++){
-          const x=jitter(40),z=-20+jitter(13),y=2.5+R()*5;
-          line('#7893aa',[[x,y,z],[x-.25,y-.63,z+.08]],.012,shaft,true,.20);
+        if(d.rainStyle==='descending-shafts'){
+          // Three uneven precipitation cores. An illustrative downdraft, not a vortex
+          // or a reconstruction of a real Bermuda storm.
+          const count=2200,pa=new Float32Array(count*6),ca=new Float32Array(count*8),drops=[];
+          const base=new T.Color('#a2b0bf');
+          for(let i=0;i<count;i++){
+            const band=i%3,dx=(R()+R()+R()-1.5)*[7.8,5.8,9.0][band];
+            drops.push([[-12,-1,9][band]+dx,[-23,-19,-26][band]+jitter(5.4),
+              7.2+R()*.8,R(),.41+R()*.36,.48+R()*.49,.16+.22*R(),dx]);
+            for(let end=0;end<2;end++)base.toArray(ca,8*i+4*end);
+          }
+          const geo=new T.BufferGeometry();
+          geo.setAttribute('position',new T.BufferAttribute(pa,3).setUsage(T.DynamicDrawUsage));
+          geo.setAttribute('color',new T.BufferAttribute(ca,4).setUsage(T.DynamicDrawUsage));
+          const rain=new T.LineSegments(geo,new T.LineBasicMaterial({vertexColors:true,transparent:true,depthWrite:false}));
+          rain.name='BC021 descending rain';rain.frustumCulled=false;root.add(rain);
+          updates.push(t=>{
+            for(let i=0;i<count;i++){
+              const [x,z,top,phase,speed,len,opacity,dx]=drops[i];
+              const f=T.MathUtils.euclideanModulo(phase+t*speed,1),fall=top*f;
+              const px=x+.22*fall,pz=z+.07*fall,y=top-fall;
+              const ex=px+.22*len,ez=pz+.07*len,sy=y-len;
+              const floor=waveSurface(ex,ez);
+              const gain=T.MathUtils.smoothstep(f,.066,.20)*(1-T.MathUtils.smoothstep(f,.76,.934))*
+                         T.MathUtils.smoothstep(sy-floor,.05,.80);
+              const clip=Math.min(len,Math.max(0,y-floor-.025));
+              const j=i*6,k=i*8;
+              pa[j]=px;pa[j+1]=y;pa[j+2]=pz;
+              pa[j+3]=px+.22*clip;pa[j+4]=y-clip;pa[j+5]=pz+.07*clip;
+              const alpha=gain*opacity*Math.exp(-.022*dx*dx);
+              ca[k+3]=alpha*.42;ca[k+7]=alpha;
+            }
+            geo.attributes.position.needsUpdate=true;
+            geo.attributes.color.needsUpdate=true;
+          });
+        }else{
+          const shaft=group();
+          for(let i=0;i<125;i++){
+            const x=jitter(40),z=-20+jitter(13),y=2.5+R()*5;
+            line('#7893aa',[[x,y,z],[x-.25,y-.63,z+.08]],.012,shaft,true,.20);
+          }
+          updates.push(t=>{shaft.position.x=.41*Math.sin(t*.45);shaft.position.y=.65*Math.sin(t*.67);});
         }
-        updates.push(t=>{shaft.position.x=.41*Math.sin(t*.45);shaft.position.y=.65*Math.sin(t*.67);});
       }
       if(mode===3){
         // A low, distant coast silhouette; no modern structure or stand-in historic vessel.

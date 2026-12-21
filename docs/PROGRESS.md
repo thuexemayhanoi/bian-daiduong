@@ -231,3 +231,6 @@
 
 ### Dot 22/12, lượt 03:30 · BC019 mảng băng
 - Đặt 47 mảng băng theo mặt lưới nước thực; bỏ 13 vệt bọt dạng dây. Tia tâm ngoài mặt nước 3.510 → 0/4.512, 73.966 → 68.246 tam giác/góc. Xem ba góc và 24 khung mỗi bản; QA vật liệu, độ dày và lịch sử chưa đạt. [Bằng chứng](assets/BC019.md). API trả phí 0.
+
+### Dot 22/12, lượt 04:30 · BC021 màn mưa
+- Thay 125 vệt lắc đồng loạt bằng 2.200 vệt rơi dưới mây; 3.908 lần vòng lặp đều alpha 0 tại nhịp kiểm 12 Hz, 1.232 tia mẫu đầu đoạn nhìn thấy không chìm. 30.350 → 22.850 tam giác/góc. Xem ba góc và hai dãy 24 khung. Mây, góc cao và ghép phim chưa đạt. [Bằng chứng](assets/BC021.md). API trả phí 0.

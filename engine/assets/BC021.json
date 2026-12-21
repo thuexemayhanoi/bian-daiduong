@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "BÃO GIẢ LẬP · không gán nguyên nhân cho Bermuda",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "qa-dot-rain-shafts",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "bermuda-storm",
+    "rainStyle": "descending-shafts",
     "seed": 71209,
     "background": "#303c4b",
     "colors": [
