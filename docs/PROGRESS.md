@@ -571,3 +571,10 @@ Các phân vị trên dùng Y′ Rec.709 thang 0–255, tổng chênh RGB với 
 - Các ID BD-L001, BD-L021, BD-L036, BD-L051, BD-L086. Chỉ phim dài, giữ ID và Matrix; không đăng YouTube.
 - BD-L001: 3 đoạn hình 1080p/30fps đã kiểm và 57 câu giọng Thiện Minh đã tổng hợp. Run 50731266343 thất bại tại cú pháp fade=d=.5; sửa 0.5, thử filtergraph cục bộ thành công, chạy lại. Chưa có MP4 cuối/QA.
 - Cập nhật Matrix sau khi có kết quả lô. Không lưu liên kết hoặc nội dung Drive riêng tư trong repo công khai.
+
+
+## 2026-12-21 — Long pilot lot 01, BD-L021 render checkpoint
+- BD-L001 master rendered and technically verified; editorial review pending (see docs/qa/BD-L001.md).
+- BD-L021 measured narration: 130 lines, 603.52 s natural-speed, exact VieNeu v3 Turbo Thiện Minh. Run 50732169379 succeeded.
+- CPU plate render adapter built for SV036 / SV069 / XP001 / BC030, with camera movement and rig animation. Input plate resolution 960×540 at 15 fps; intended output 1920×1080 at 30 fps with scaling. CGI draft review pending. No claim of photorealism. Will edit against actual voice timing and check final loudness, cues, and duration.
+- Matrix unchanged until 5 master films delivered. No YouTube publication.
