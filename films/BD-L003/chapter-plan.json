@@ -1,0 +1,120 @@
+{
+  "id": "BD-L003",
+  "title": "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt",
+  "target_seconds": 780,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Đôi mắt không ở nơi ta tưởng",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một sinh vật nhỏ ở Bắc Thái Bình Dương",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Ánh sáng yếu của tầng chạng vạng",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Bên trong vòm đầu trong suốt",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Đôi mắt có thể đổi hướng",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Màu xanh và cuộc tìm kiếm thức ăn",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Nghệ thuật đứng yên giữa nước",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Từ mẫu vật đến bằng chứng sống",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Điều chưa biết sau lớp vòm",
+      "asset_ids": [
+        "SV003",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa; phân biệt nares/mắt, vòm, đường nhìn; không giả định góc và tốc độ thật.",
+      "voice": "Thiện Minh"
+    }
+  ]
+}

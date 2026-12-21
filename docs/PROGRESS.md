@@ -674,3 +674,6 @@ Thứ tự 06, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## 21/12/2026 — BD-L003, phim 07 / lô 02 bắt đầu
 - Chủ dự án yêu cầu tiếp; giữ phim dài theo Matrix, chính xác 13:00, "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt". Nghiên cứu MBARI, Monterey Bay Aquarium, Robison & Reisenbichler (2008), NOAA; 129 câu 9 chương; workflow TTS Thiện Minh CPU. Chưa master, chưa giao. CGI tham chiếu SV003, phân biệt mắt và nares, không mô phỏng thị trường đo được. Không sửa Excel trước đủ 5 phim lô 02, không đăng.
+
+## 21/12/2026 — BD-L003 phim 07, cảnh và giọng đang sản xuất
+- Giọng run 50771720360. Render run 50771892964: đủ 29 plate CPU đã tải và xem ảnh đại diện, tất cả dùng cho draft (góc cận cắt thân có chủ đích; vật liệu CGI cách điệu, thấu kính sáng dưới đèn, không mô phỏng khúc xạ). 14 thẻ thông tin đã dựng và kiểm bố cục. Artifact BD-L003-plates-eyemotion:17425665605, BD-L003-plates-barrel-b:17425630659, BD-L003-plates-context:17424839832, BD-L003-plates-barrel-a:17424044509, BD-L003-plates-macro:17423614696; hết hạn theo Actions, kiểm trước khi tải. Script khôi phục `films/BD-L003/REPRODUCE.md` và helper/mix/edit/metadata đã bổ sung, kiểm cú pháp; đang phối và dựng, chưa master, chưa giao. Excel chưa sửa, không công bố.
