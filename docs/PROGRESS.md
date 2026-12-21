@@ -583,3 +583,14 @@ Mốc gốc main: `b586f2c0` (PR #29). Đã đếm lại 161 dòng: 88 Đạt, 6
 - Môi trường local: Node 24, Three.js r170, Playwright-core 1.62.1. Chromium wrapper tồn tại nhưng executable không có (exit 127). Thử cài Chrome headless shell qua Playwright gặp HTTP 403 từ CDN. Không có still/clip render mới tại local; không sửa biên bản `previews/*.json` hoặc điểm trong ASSETS.md.
 - Runner QA riêng, chi phí API 0: workflow `asset-qa-remaining.yml` trên nhánh `qa/remaining68-lot17`, standard CPU runner, chỉ cấp contents: read, không đăng video hay ghi vào main. Phân 68 mã thành 7 nhóm, xuất JPG/JSON cho 68; thêm 24 PNG/clip chẩn đoán 12 fps và motion diagnostic cho 5 mã sửa. Đây là thu thập bằng chứng, không phải phê duyệt chất lượng.
 - Bước tiếp: xem artifact lô SV072–076, đối chiếu các tiêu chí và nguồn, tối đa 3 vòng/mã; chỉ khi đủ bằng chứng mới cập nhật sổ tài sản. 63 mã còn lại tiếp tục từng lô từ SV077–080, PT, BC, NG, AT006; giữ 5 mã nghe ngoài phạm vi.
+
+## Checkpoint lô 18 · 21/12/2026 — sàng lọc 68/68 và sửa tiếp 4 mã
+
+- CI [50728122835](https://github.com/thuexemayhanoi/bian-daiduong/actions/runs/50728122835), head `e23244fd`: 7/7 nhóm render thật; 68/68 JPG/JSON đã xác minh trong 7 ZIP; 6 job hoàn tất, 1 job render thành công nhưng encoder runner thất bại vì ffmpeg không có trên PATH. 5 × 24 PNG có đủ, đã mã hóa cục bộ H.264 480×270 12fps. Không ghi clip vào repo.
+- Xem ảnh và chuỗi lấy mẫu của SV072–076; xem contact sheet thu nhỏ của 63 mã còn lại. [Sổ sàng lọc 68 lỗi/hướng sửa](qa/REMAINING68-2026-12-21.md). Không thay điểm, không duyệt chuyển động liên tục từ ảnh tĩnh, không coi sàng lọc là QA cuối.
+- SV077: sửa cùng trường biến dạng thân và vây đuôi, sai lệch tâm vòng nội suy 0,0017164 đơn vị qua 96 mẫu, chuyển vị y −0,23264 đến 0,12596; bổ sung khối nối cuống, giảm sáng mặt trên vây.
+- SV078: bo mép và thêm 80 chân ống proxy (không phải số thật), camera/sàn trung tính hạ sát hộp bao; tỉ lệ ngang sao biển trong pose 0,96280–1,03718.
+- SV079: 28 nhánh cong thuôn từ đường cong Catmull–Rom, giảm vẻ trụ thẳng và sửa đế hải quỳ; chưa duyệt vị trí gốc/cận vật liệu.
+- SV080: giảm đầu và mắt phồng, bổ sung lớp nối vai/cánh, tách nền bầu trời trung tính; biên hộp bao ngang 1,89454–2,78479 đơn vị mô hình trong mẫu. Không diễn giải là sải cánh thực.
+- `test-lot18.mjs` PASS 96 tư thế mỗi mã; `test-lot17.mjs` tiếp tục PASS. Cập nhật workflow để cài ffmpeg nếu thiếu và render chuyển động cho cả 9 SV. Kết quả ảnh mới SV077–080 chưa có tại checkpoint.
+- 9/68 mã đã chỉnh mã nguồn; 59/68 mới sàng lọc, chưa sửa. Main không đổi, 88 Đạt / 68 Chưa đạt / 5 Chờ duyệt nghe. Bước tiếp: xem render lô 18, hoàn thiện 9 SV và đi từng lô PT, BC, NG, AT006 theo sổ sàng lọc.

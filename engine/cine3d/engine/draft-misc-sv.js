@@ -811,8 +811,8 @@ function refinedHumpback(p){
  }
  for(let i=0;i<st.length-1;i++)for(let j=0;j<n;j++){const a=i*n+j,b=i*n+(j+1)%n;idx.push(a,b,a+n,b,b+n,a+n);}
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(cv,3));geo.setIndex(idx);geo.computeVertexNormals();
- mesh(p,geo,mat('#ffffff',{vertexColors:true,roughness:.49}));
- const darkSkin=mat('#43535e',{roughness:.52}),finTop=mat('#a3adb1',{roughness:.52}),finPale=mat('#d7dace',{roughness:.56}),lineM=mat('#747e7e',{roughness:.60}),ink=mat('#29373e',{roughness:.46});
+ const whaleBody=mesh(p,geo,mat('#ffffff',{vertexColors:true,roughness:.49}));whaleBody.name='humpback-body';
+ const darkSkin=mat('#43535e',{roughness:.52}),finTop=mat('#697a81',{roughness:.58}),finPale=mat('#bac2be',{roughness:.57}),lineM=mat('#747e7e',{roughness:.60}),ink=mat('#29373e',{roughness:.46});
  for(let j=-6;j<=6;j++){
    const q=j/6,x=q*.304,y=.11*Math.abs(q)**1.76;
    line(p,lineM,[[x*.67,-.19+y,.03],[x,-.295+y,.50],[x*.91,-.176+y*.64,.83],[x*.62,-.079+y*.56,1.14],[x*.31,-.046+y*.4,1.323]],.0065,13);
@@ -834,42 +834,46 @@ function refinedHumpback(p){
    wings.push([q,s]);
  }
  const d=refinedMembrane(obj(p,0,.258,-.718),darkSkin,[.35,0],[[.208,.042,.111,.214,-.038,.224],[-.109,.245,-.148,.243,-.173,.229],[-.15,.16,-.182,.117,-.331,.023],[-.221,.002,-.065,-.011,.35,0]],1,[0,-Math.PI/2,0]);
- const tail=obj(p,0,-.056,-1.970);
+ const tail=obj(p,0,-.053,-1.970);tail.name='humpback-fluke-joint';
+ egg(tail,darkSkin,[0,0,.029],[.061,.051,.094]);
  for(const s of [-1,1])refinedMembrane(tail,finTop,[0,.012],[[.258,.093,.571,.052,.872,-.057],[.780,-.155,.573,-.206,.351,-.228],[.190,-.271,.076,-.215,.015,-.148],[-.022,-.114,-.005,-.051,0,.012]],s,[-Math.PI/2,0,0]);
  const arr=geo.getAttribute('position');
  return(t,q)=>{
   const f=q==='attack_surge'?1.19:q==='idle_swim'?.55:.91,omega=q==='attack_surge'?3.6:2.8;
-  for(let i=0;i<pos.length/3;i++){
-   const z=pos[i*3+2],a=Math.pow(Math.max(0,Math.min(1,(-z-.80)/1.19)),2);
-   arr.setY(i,pos[i*3+1]+.167*f*a*bent(t*omega-a*.38));
-  }
+  const displacement=z=>{const a=Math.pow(Math.max(0,Math.min(1,(-z-.80)/1.23)),2);return .167*f*a*bent(t*omega-a*.38);};
+  for(let i=0;i<pos.length/3;i++)arr.setY(i,pos[i*3+1]+displacement(pos[i*3+2]));
   arr.needsUpdate=true;geo.computeVertexNormals();
-  tail.position.y=-.056+.161*f*bent(t*omega-.39);tail.rotation.x=.31*f*bent(t*omega-.66);
+  tail.position.y=-.053+displacement(tail.position.z);
+  const dz=.0005;tail.rotation.x=-Math.atan((displacement(tail.position.z+dz)-displacement(tail.position.z-dz))/(2*dz));
   p.rotation.x=.064*f*bent(t*omega-1.07);p.rotation.z=.046*bent(t*1.71);
   for(const [q,s] of wings){q.rotation.z=s*(.13+.209*f*bent(t*omega+.63));q.rotation.y=s*.093*f*bent(t*omega-.35);}
  };
 }
 function refinedBottomPair(p){
  const mm=mat('#ffffff',{vertexColors:true,roughness:.57});
- const star=obj(p,-.47,.014,.206),sC=new THREE.Color('#be7757'),sD=new THREE.Color('#784241');
+ const star=obj(p,-.47,.014,.206);star.name='benthic-star';const sC=new THREE.Color('#be7757'),sD=new THREE.Color('#784241');
  const ctx=obj(p,.55,.014,-.177),cMat=mat('#615048',{roughness:.78});
  const pts=[],tri=[],colors=[],rings=14,M=90;
  for(let k=0;k<=rings;k++)for(let j=0;j<M;j++){
    const a=TAU*j/M,u=k/rings,fn=.60+.40*(.5+.5*Math.cos(5*a))**2,rr=.604*fn*u;
-   const x=rr*Math.cos(a),z=rr*Math.sin(a),h=.082*(1-u*u)+.013+.008*Math.cos(5*a)*u;
+   const x=rr*Math.cos(a),z=rr*Math.sin(a),h=.100*Math.pow(1-u, .62)+.009+.006*Math.cos(5*a)*u;
    pts.push(x,h,z);const c=sC.clone().lerp(sD,.14*u+.19*(.5+.5*Math.sin(33*a+u*26))**2);colors.push(c.r,c.g,c.b);
  }
  for(let k=0;k<rings;k++)for(let j=0;j<M;j++){const a=k*M+j,b=k*M+(j+1)%M;tri.push(a,a+M,b,b,a+M,b+M);}
  const tile=[...pts],tileColors=[...colors];
- for(let i=0;i<pts.length/3;i++){tile.push(pts[i*3]*.978,-.026-.31*pts[i*3+1],pts[i*3+2]*.978);const c=sD.clone().lerp(sC,.55);tileColors.push(c.r,c.g,c.b);}
+ for(let i=0;i<pts.length/3;i++){tile.push(pts[i*3]*.994,-.008-.27*pts[i*3+1],pts[i*3+2]*.994);const c=sD.clone().lerp(sC,.55);tileColors.push(c.r,c.g,c.b);}
  const frontPts=pts.length/3,ig=[...tri];
  for(let i=0;i<tri.length;i+=3)ig.push(tri[i]+frontPts,tri[i+2]+frontPts,tri[i+1]+frontPts);
  for(let i=0;i<M;i++){const a=rings*M+i,b=rings*M+(i+1)%M;ig.push(a,b,a+frontPts,b,b+frontPts,a+frontPts);}
  const dome=new THREE.BufferGeometry();dome.setAttribute('position',new THREE.Float32BufferAttribute(tile,3));dome.setAttribute('color',new THREE.Float32BufferAttribute(tileColors,3));dome.setIndex(ig);dome.computeVertexNormals();mesh(star,dome,mm);
- const sT=mat('#d29b70',{roughness:.72});
+ const sT=mat('#d29b70',{roughness:.72}),tubeMat=mat('#9a6852',{roughness:.78});
+ for(let k=0;k<5;k++)for(let j=0;j<8;j++)for(const side of [-1,1]){
+   const a=k*TAU/5+side*.047,r=.12+j*.053,y=-.025-.007*Math.sin(j*.56);
+   const ft=egg(star,tubeMat,[r*Math.cos(a),y,r*Math.sin(a)],[.008,.019,.008]);ft.name='star-tube-foot-proxy';
+ }
  for(let j=0;j<100;j++){
    const a=j*2.39996323,r=.13+.46*((j*53)%101)/100,u=r/(.60+.40*(.5+.5*Math.cos(5*a))**2)/.604;
-   if(u>.96)continue;const h=.082*(1-u*u)+.017+.009*Math.cos(5*a)*u;
+   if(u>.96)continue;const h=.100*Math.pow(1-u,.62)+.013+.006*Math.cos(5*a)*u;
    egg(star,sT,[r*Math.cos(a),h,r*Math.sin(a)],[.011,.008,.010]);
  }
  loft(ctx,cMat,[[-.55,.019,.031,-.009],[-.48,.098,.064,.019],[-.37,.141,.097,.037],[-.21,.173,.125,.056],[0,.181,.130,.045],[.19,.169,.126,.027],[.35,.143,.088,.007],[.47,.104,.069,-.008],[.55,.036,.031,-.017],[.563,.000,.001,-.016]]);
@@ -889,6 +893,15 @@ function refinedCoralAnemone(p){
  const plate=mat('#9c8770',{roughness:.91}),r0=mat('#7b6d5f',{roughness:.82});
  const reef=obj(p,-.32,-.043,-.13),an=obj(p,.51,-.048,.34);
  const stalk=mat('#987856',{roughness:.71}),light=mat('#b79670',{roughness:.67}),buds=mat('#c5a27f',{roughness:.71}),mouth=mat('#9a6d6b',{roughness:.5}),disc=mat('#b8918f',{roughness:.53});
+ const branch=(parent,m,a,b,c,r0,r1,seed)=>{
+   const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(...a),new THREE.Vector3(...b),new THREE.Vector3(...c)]);
+   const tube=new THREE.TubeGeometry(curve,12,1,8,false),attr=tube.attributes.position;
+   for(let i=0;i<=12;i++){
+     const u=i/12,center=curve.getPointAt(u),r=THREE.MathUtils.lerp(r0,r1,u)*(1+.065*Math.sin(u*23+seed));
+     for(let j=0;j<=8;j++){const n=i*9+j,v=new THREE.Vector3().fromBufferAttribute(attr,n).sub(center).multiplyScalar(r).add(center);attr.setXYZ(n,v.x,v.y,v.z);}
+   }
+   attr.needsUpdate=true;tube.computeVertexNormals();const o=mesh(parent,tube,m);o.name='coral-organic-branch';return o;
+ };
  const sand=new THREE.SphereGeometry(1,24,13),raw=sand.getAttribute('position');
  for(let i=0;i<raw.count;i++){const x=raw.getX(i),y=raw.getY(i),z=raw.getZ(i),r=1+.060*Math.sin(x*12+z*7)+.035*Math.sin(y*14-z*10);raw.setXYZ(i,x*r,y*r,z*r);}sand.computeVertexNormals();
  const terrain=mesh(p,sand,plate,0,-.134,0);terrain.scale.set(1.11,.135,.83);
@@ -896,16 +909,16 @@ function refinedCoralAnemone(p){
  for(let i=0;i<7;i++){
    const a=i*2.39996,x=Math.cos(a)*.31,z=Math.sin(a)*.31,H=.55+(i%4)*.12;
    const axes=[[x,-.014,z],[x*1.13,.31,z*1.11],[x*1.28+.079*Math.sin(i),H,z*1.38]];
-   refinedJoint(reef,stalk,axes[0],axes[1],.087,.059);refinedJoint(reef,light,axes[1],axes[2],.062,.034);egg(reef,buds,axes[2],[.040,.053,.040]);
+   branch(reef,stalk,axes[0],[axes[1][0]+.042*Math.sin(i*1.3),axes[1][1],axes[1][2]+.025*Math.cos(i)],axes[2],.087,.027,i);egg(reef,buds,axes[2],[.040,.053,.040]);
    for(let k=0;k<3;k++){
     const turn=a+(k-1)*1.25, y=.17+k*.13,w=.28-.036*k;
     const x0=x*(1.09+k*.061),z0=z*(1.07+k*.072),b=[x0+.53*Math.sin(turn)*w,y+.16,z0+.51*Math.cos(turn)*w],c=[x0+Math.sin(turn)*w,y+.25,z0+Math.cos(turn)*w];
-    refinedJoint(reef,stalk,[x0,y,z0],b,.044,.035);refinedJoint(reef,light,b,c,.039,.024);egg(reef,buds,c,[.031,.041,.030]);
+    branch(reef,light,[x0,y,z0],[b[0]+.017*Math.sin(k+i),b[1],b[2]],c,.044,.024,i+k);egg(reef,buds,c,[.031,.041,.030]);
     if(k<2){const c2=[b[0]+.157*Math.sin(turn+1.33),b[1]+.128,b[2]+.157*Math.cos(turn+1.33)];refinedJoint(reef,light,b,c2,.028,.018);egg(reef,buds,c2,[.022,.028,.022]);}
    }
    for(let j=0;j<12;j++){const u=j/12,a=j*2.4;egg(reef,buds,[x*(1+.21*u)+.057*Math.sin(a),.14+u*(H-.17),z*(1+.22*u)+.047*Math.cos(a)],[.013,.018,.013]);}
  }
- egg(an,mouth,[0,.115,0],[.14,.132,.126]);egg(an,disc,[0,.231,0],[.175,.044,.159]);egg(an,mouth,[0,.267,.006],[.047,.011,.026]);
+ egg(an,mouth,[0,.084,0],[.161,.101,.146]);egg(an,mouth,[0,.151,0],[.141,.087,.135]);egg(an,disc,[0,.219,0],[.175,.044,.159]);egg(an,mouth,[0,.267,.006],[.047,.011,.026]);
  const arms=[];
  for(let i=0;i<28;i++){
    const a=TAU*i/28,r=i%3===0?.103:.143,x=Math.cos(a),z=Math.sin(a),b=obj(an,x*r,.258,z*r);
@@ -923,10 +936,10 @@ function refinedGull(p){
  loft(p,white,[[-.75,.03,.027,-.03],[-.51,.103,.097,-.021],[-.34,.176,.137,-.005],[-.125,.231,.213,.02],[.149,.217,.193,.047],[.366,.145,.147,.083],[.449,.105,.107,.121],[.50,.042,.062,.13]]);
  egg(p,mantle,[0,.117,-.12],[.175,.101,.43]);
  const head=obj(p,0,.127,.402);
- egg(head,white,[0,.046,.032],[.141,.154,.168]);egg(head,white,[0,.029,-.071],[.151,.154,.145]);
+ egg(head,white,[0,.042,.032],[.128,.141,.163]);egg(head,white,[0,.016,-.072],[.135,.149,.167]);
  loft(head,bill,[[.135,.070,.057,-.009],[.178,.066,.043,-.017],[.276,.038,.022,-.027],[.339,.015,.023,-.044],[.353,.001,.009,-.046]]);
  for(const s of [-1,1]){
-   eye(head,s*.108,.086,.118,.024);egg(head,re,[s*.039,-.041,.25],[.013,.011,.026]);
+   eye(head,s*.102,.080,.117,.017);egg(head,re,[s*.039,-.041,.25],[.013,.011,.026]);
  }
  const ankles=[],wing=[];
  for(const s of [-1,1]){
@@ -936,6 +949,7 @@ function refinedGull(p){
    refinedMembrane(foot,feet,[0,-.003],[[s*.045,-.016,s*.086,-.022,s*.088,-.065],[s*.053,-.082,s*.012,-.110,-s*.027,-.099],[-s*.042,-.075,-s*.017,-.025,0,-.003]],1,[Math.PI/2,0,0]);
    for(let j=0;j<3;j++)line(foot,feet,[[0,0,0],[s*(.007+j*.028),-.004,-.052],[s*(-.026+j*.056),-.007,-.101]],.009,6);
    ankles.push([k,s]);const a=obj(p,s*.161,.109,.006),b=obj(a,s*.55,-.025,-.091);
+   egg(a,mantle,[s*.10,.001,-.012],[.195,.065,.129]);egg(a,mantle,[s*.40,-.012,-.104],[.247,.034,.123]);
    refinedMembrane(a,mantle,[0,.081],[[.194,.073,.391,.070,.594,.009],[.668,-.053,.661,-.191,.598,-.262],[.421,-.282,.192,-.240,.029,-.243],[.003,-.226,-.014,-.023,0,.081]],s,[-Math.PI/2,0,0]);
    for(let j=0;j<7;j++){
     const f=obj(a,s*(.095+j*.066),-.001,-.035-.010*j);f.rotation.y=-s*.079*j;

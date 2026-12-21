@@ -50,7 +50,7 @@ try{
   const extinct=['SV037','SV038','SV039','SV040','SV041','SV042','SV043','SV044','SV045','SV046','SV047','SV048','SV049','SV050'].includes(a.id);
   const abyssFish=extinct||a.id==='SV035'||['SV002','SV003','SV004','SV005','SV006','SV007','SV008','SV009','SV010','SV011','SV012','SV013','SV014','SV015','SV016','SV017','SV018','SV022','SV023','SV026','SV027','SV028','SV029','SV030','SV031','SV032','SV033','SV034'].includes(a.id);
   const upright=a.id==='SV056'||['SV013','SV015','SV016','SV033'].includes(a.id);
-  const lot17=['SV072','SV073','SV074','SV075','SV076'].includes(a.id);
+  const lot17=['SV072','SV073','SV074','SV075','SV076','SV077','SV078','SV079','SV080'].includes(a.id);
   const macro=lot17||abyssFish||large||a.id==='SV071'||a.id==='SV070'||a.id==='SV001'||a.id==='SV020'||a.id==='SV019'||a.id==='SV067';
   const stage=a.id==='SV001'&&new URL(location.href).searchParams.has('stage');
   // Legends have no biological scale. Use stage units for its lights only, without a ruler.
@@ -119,7 +119,7 @@ try{
     if(env.fog?.isFog||env.fog?.isFogExp2)scene.fog=env.fog;
     else if(a.options?.abyssSediment)scene.fog=new THREE.Fog(env.fog.color,env.fog.near,env.fog.far);
   } else {
-    if(macro)scene.background=new THREE.Color(lot17?'#173a52':pelagic?'#112f43':large?'#19415b':'#25495d');else scene.add(ground);
+    if(macro)scene.background=new THREE.Color(lot17?(a.id==='SV080'?'#415967':'#173a52'):pelagic?'#112f43':large?'#19415b':'#25495d');else scene.add(ground);
     if(a.builder==='engine-kind'){model=makeCharacter(LOOKS.photoreal,{...a.spec});tick=(t,act)=>pose(model,{T:t,u:.63,action:act});}
     else{const o=buildPreviewAsset(a);model=o.group;tick=o.update;}
     const box=new THREE.Box3().setFromObject(model);
@@ -138,6 +138,8 @@ try{
       key.shadow.normalBias=span*.0008;key.shadow.bias=-.00015;
       key.intensity=2.75;amb.intensity=1.75;rim.intensity=3.15;
       if(a.id==='SV075'){key.intensity=2.6;rim.intensity=3.7;amb.intensity=1.4;}
+      if(a.id==='SV080'){key.color.set('#fff1db');key.intensity=2.35;rim.color.set('#aacfea');rim.intensity=2.25;}
+      if(['SV078','SV079'].includes(a.id)){ground.position.y=frame.min.y-.002;ground.material.color.set('#5b6a65');scene.add(ground);}
     }
   }
   scene.add(model);
@@ -177,7 +179,7 @@ try{
      const floor=canvas.height-(macro?13:20);
      if(macro){
        // Calibrated at the focal plane, independent of the animal's angle and distance.
-       const mm=lot17?(a.length_m>=2?500:200):extinct?(a.length_m>=10?2000:500):['SV030','SV035'].includes(a.id)?200:['SV033','SV034'].includes(a.id)?50:pelagic?500:['SV022','SV023'].includes(a.id)?1000:['SV011','SV012','SV013'].includes(a.id)?200:a.id==='SV014'?50:a.id==='PT018'?5000:large?(a.length_m>6?2000:500):a.length_m>=.08?10:a.length_m>=.025?5:2;
+       const mm=lot17?(a.length_m>=10?2000:a.length_m>=2?500:200):extinct?(a.length_m>=10?2000:500):['SV030','SV035'].includes(a.id)?200:['SV033','SV034'].includes(a.id)?50:pelagic?500:['SV022','SV023'].includes(a.id)?1000:['SV011','SV012','SV013'].includes(a.id)?200:a.id==='SV014'?50:a.id==='PT018'?5000:large?(a.length_m>6?2000:500):a.length_m>=.08?10:a.length_m>=.025?5:2;
        const center=new THREE.Box3().setFromObject(model).getCenter(new THREE.Vector3());
        const len=mm*.001*(stage?10:1)*canvas.height/(2*Math.tan(camera.fov*Math.PI/360)*center.distanceTo(camera.position));
        ctx.strokeStyle='#f8deaf';ctx.lineWidth=2;ctx.beginPath();

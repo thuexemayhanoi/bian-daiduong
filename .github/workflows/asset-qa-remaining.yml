@@ -21,7 +21,7 @@ jobs:
             mode: motion
             ids: 'SV072 SV073 SV074 SV075 SV076'
           - group: SV077-080
-            mode: still
+            mode: motion
             ids: 'SV077 SV078 SV079 SV080'
           - group: PT001-014
             mode: still
@@ -66,6 +66,7 @@ jobs:
           node engine/cine3d/tools/test-assets.mjs "${ids[@]}" | tee out/asset-qa/unit.log
           if [ "$QA_MODE" = motion ]; then
             node engine/cine3d/tools/test-lot17.mjs | tee out/asset-qa/engineering.log
+            node engine/cine3d/tools/test-lot18.mjs | tee out/asset-qa/engineering-lot18.log
             node engine/cine3d/tools/asset_preview.mjs "${ids[@]}" --out out/asset-qa --motion --clip 2>&1 | tee out/asset-qa/render.log
           else
             node engine/cine3d/tools/asset_preview.mjs "${ids[@]}" --out out/asset-qa 2>&1 | tee out/asset-qa/render.log
@@ -81,6 +82,10 @@ jobs:
           ASSET_IDS: ${{ matrix.ids }}
         run: |
           set -euo pipefail
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
           command -v ffmpeg
           for id in $ASSET_IDS; do
             [ -f "out/asset-qa/$id-023.png" ] || continue
