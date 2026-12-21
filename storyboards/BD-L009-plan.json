@@ -1,0 +1,98 @@
+{
+  "id": "BD-L009",
+  "title": "Cá giọt nước trông ra sao trong môi trường tự nhiên?",
+  "duration": 600,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Hình ảnh khiến cả thế giới hiểu lầm",
+      "planned_seconds": 60,
+      "mode": "hero",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c01",
+      "title": "Hồ sơ của Mr Blobby",
+      "planned_seconds": 60,
+      "mode": "macro",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c02",
+      "title": "Nhận diện một con cá dưới đáy",
+      "planned_seconds": 60,
+      "mode": "side",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c03",
+      "title": "Áp suất nước thực sự thay đổi ra sao",
+      "planned_seconds": 60,
+      "mode": "deep",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c04",
+      "title": "Vì sao thân mềm có lợi",
+      "planned_seconds": 60,
+      "mode": "swim",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c05",
+      "title": "Bức ảnh trên cạn đã làm biến dạng điều gì",
+      "planned_seconds": 60,
+      "mode": "side",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c06",
+      "title": "Thế giới gần nền đáy",
+      "planned_seconds": 60,
+      "mode": "bottom",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c07",
+      "title": "Nó kiếm thức ăn như thế nào",
+      "planned_seconds": 60,
+      "mode": "feed",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c08",
+      "title": "Một họ hàng chăm sóc trứng",
+      "planned_seconds": 60,
+      "mode": "brood",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    },
+    {
+      "id": "c09",
+      "title": "Nhìn lại bằng đôi mắt khác",
+      "planned_seconds": 60,
+      "mode": "hero",
+      "visual": "SV009 original CGI, seafloor artificial light, camera drift/orbit, info card",
+      "audio": "Thiện Minh + original harmonic bed with ducking and ocean_audio SFX",
+      "label": "CGI minh họa; uncertainty labeled; brooding relative P. phrictus only"
+    }
+  ],
+  "notes": "Exact shot and timecode after voice conforming; no third-party media; 960x540/15fps source → 1080p30 upscale/frame repeat."
+}

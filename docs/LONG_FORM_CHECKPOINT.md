@@ -201,3 +201,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Preflight HEAD 12be194bc8afd588c8c760824ae1cd77fe9478a8, checkpoint 12/100, lô 03 2/5; các run phim 12 kết thúc SUCCESS, Library đủ hai bản theo tên/size, Drive phim 12 đủ 5. Matrix đúng SHA, BD-L009 10:00. Chưa có phim 13 trong repo/Library. Bắt đầu đúng ID, khóa một phim tại films/BD-L009/WORK_STATE.md. Chưa render/giao, không MP4 lên GitHub/Drive, không sửa Excel/Shorts.
 
 - Nghiên cứu Australian Museum, Te Ara, NOAA, MBARI, Drazen et al. 2003; 78 đoạn lời dẫn tiếng Việt/10 chương. TTS CPU Thiện Minh workflow pilot-voice-13.yml, chạy theo push; sẽ ghi run và artifact khi có. Chưa master, HOLD biên tập.
+
+- Storyboard 10 chương, dùng rig SV009 engine hiện có; cảnh cá họ hàng canh trứng chỉ minh họa. Workflow pilot-render-13.yml 8 job/32 plate MKV 960×540 15fps, không MP4. Chưa QA; render và TTS trong cùng ID, không chạy phim khác.

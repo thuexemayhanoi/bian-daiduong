@@ -1,0 +1,58 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#05121c;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV009.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.82,...opt});
+const sphere=(p,c,pos,sc,detail=16)=>{const m=new T.Mesh(new T.SphereGeometry(1,detail,Math.max(8,detail/2)),mat(c));m.position.set(...pos);m.scale.set(...sc);p.add(m);return m};
+const modes={
+ hero:{a:.80,d:3.7,e:.16,focus:[0,-.03,.12]},side:{a:1.50,d:3.8,e:.16,focus:[0,-.02,0]},macro:{a:.58,d:2.35,e:.1,focus:[0,.01,.50]},
+ deep:{a:1.13,d:7.0,e:.19,focus:[0,-.20,0]},swim:{a:1.8,d:4.2,e:.12,focus:[0,-.05,0]},bottom:{a:2.52,d:4.5,e:.28,focus:[0,-.24,0]},feed:{a:.91,d:3.6,e:.22,focus:[0,-.24,.35]},brood:{a:.94,d:4.1,e:.43,focus:[0,-.30,.42]}
+};
+let scene,cam,rig,pivot,particles,mode,variant,prey;
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;prey=null;scene=new T.Scene();scene.background=new T.Color('#06141d');scene.fog=new T.FogExp2('#071923',m==='deep'?.17:.079);cam=new T.PerspectiveCamera(36,960/540,.03,65);
+ const r=rng(512+v+Object.keys(modes).indexOf(m)*113);
+ scene.add(new T.HemisphereLight(0xb7c9cb,0x494448,1.32));
+ const key=new T.DirectionalLight(0xffe1c7,3.4);key.position.set(-3,4,5);scene.add(key);
+ const fill=new T.DirectionalLight(0x93bfd9,.85);fill.position.set(4,1,2);scene.add(fill);
+ const rim=new T.DirectionalLight(0x75c3cc,2.25);rim.position.set(1,2,-4);scene.add(rim);
+ const spot=new T.SpotLight(0xe3eee9,13,16,Math.PI/5,.75,1.5);spot.position.set(-3,4,4);spot.target.position.set(0,-.30,0);scene.add(spot,spot.target);
+ pivot=new T.Group();scene.add(pivot);rig=buildLivingDraft(def);pivot.add(rig.group);
+ // Generic Psychrolutes rig, body +Z toward head. Model units are illustrative, not a specimen measurement.
+ rig.group.rotation.set(0,0,0);
+ if(m==='brood'){rig.group.scale.set(1.03,1.0,1.13);rig.group.traverse(o=>{if(o.isMesh&&o.material?.color&&o.geometry?.attributes?.color)o.material.color.set('#76655c')})}
+ const floorGeo=new T.PlaneGeometry(35,35,98,98),fa=floorGeo.attributes.position,cols=[];
+ for(let i=0;i<fa.count;i++){const x=fa.getX(i),y=fa.getY(i);fa.setZ(i,(r()-.5)*.055+.045*Math.sin(x*2.6)*Math.cos(y*2.1));const h=.60+.27*r();cols.push(h,h*.96,h*.84)}
+ floorGeo.setAttribute('color',new T.Float32BufferAttribute(cols,3));floorGeo.computeVertexNormals();
+ const floor=new T.Mesh(floorGeo,mat('#656159',{vertexColors:true}));floor.rotation.x=-Math.PI/2;floor.position.y=-.70;scene.add(floor);
+ const rocks=new T.Group();scene.add(rocks);
+ for(let i=0;i<95;i++){let x=(r()-.5)*14,z=(r()-.5)*14;if(Math.hypot(x,z)<1.7)continue;let s=.045+r()*.23;let a=sphere(rocks,['#515451','#5e5d53','#393e40','#66635b'][i%4],[x,-.68,z],[s,s*.55,s*.87],9);a.rotation.set(r(),r()*3,r())}
+ const n=1100,buf=new Float32Array(n*3);for(let i=0;i<n;i++){buf[i*3]=(r()-.5)*18;buf[i*3+1]=r()*8-.4;buf[i*3+2]=(r()-.5)*18}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));particles=new T.Points(g,new T.PointsMaterial({color:0xc4d9d7,size:.018,transparent:true,opacity:.39,depthWrite:false}));scene.add(particles);
+ if(m==='feed'){prey=new T.Group();scene.add(prey);for(let j=0;j<5;j++){let x=-.42+r()*.75,z=.85+r()*.65;const a=sphere(prey,'#987a60',[x,-.645,z],[.032,.021,.05]);a.rotation.y=r()*Math.PI;sphere(prey,'#c3ae91',[x,-.625,z],[.028,.035,.026]);}}
+ if(m==='brood'){
+  sphere(scene,'#5c5750',[.62,-.64,.60],[.47,.16,.55],12);
+  for(let i=0;i<102;i++){const a=i*2.39996,rr=.36*Math.sqrt(i/102),x=.62+rr*Math.cos(a),z=.60+rr*Math.sin(a)*1.18,y=-.49-.07*(rr/.36)**2;const rad=.021+.007*r();sphere(scene,['#d7ac9a','#b98d87','#e2b5a5'][i%3],[x,y,z],[rad,rad*.82,rad],10)}
+ }
+}
+function frame(t){
+ const u=t/8,v=variant,c=modes[mode],ang=c.a+(v-1.5)*.30+.28*Math.sin(u*Math.PI*1.05),d=c.d*(1+(v%2)*.14-.065*u),e=c.e+(v-1.5)*.09;
+ const swim=mode==='swim',near=mode==='feed'||mode==='brood'||mode==='bottom';
+ rig.update(t*(swim?.82:near?.42:.59)+v*.71,near?'idle_swim':'cruise');
+ pivot.rotation.y=.11*Math.sin(t*.60+v)+(swim?.22*u:0);
+ pivot.rotation.x=.04*Math.sin(t*.75+v);
+ let y=near?-.32:mode==='deep'?-.19:swim?-.10: -.14;
+ pivot.position.set((swim?.42:near?.045:.16)*Math.sin(t*.56+v),y+(near?.025:.075)*Math.sin(t*.61+v),swim?.22*(u-.5):mode==='brood'?-.30:0);
+ if(mode==='brood')pivot.position.x=-.43;
+ if(prey)prey.position.x=.045*Math.sin(t*.45);
+ particles.position.set(-.045*t,.008*t,.018*t);
+ cam.position.set(Math.sin(ang)*d,e*d,Math.cos(ang)*d);
+ cam.lookAt(c.focus[0]+pivot.position.x*.26,c.focus[1],c.focus[2]);R.render(scene,cam);
+ return R.domElement.toDataURL('image/jpeg',.88).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
