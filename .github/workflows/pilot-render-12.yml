@@ -1,0 +1,56 @@
+name: BD-L008 Dumbo octopus CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-12.yml','films/BD-L008/stage.html','films/BD-L008/render-plates.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L008-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: hero, shots: 'hero0 hero1 hero2'}
+          - {part: fin, shots: 'fin0 fin1 fin2'}
+          - {part: web, shots: 'web0 web1 web2'}
+          - {part: deep, shots: 'deep0 deep1 deep2'}
+          - {part: feed, shots: 'feed0 feed1 feed2'}
+          - {part: young, shots: 'young0 young1 young2'}
+          - {part: side, shots: 'side0 side1 side2'}
+          - {part: drift, shots: 'drift0 drift1 drift2'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV008 rig, camera, web and fins to MKV intermediates
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L008/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L008-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/plates/*.mkv
+            ${{ runner.temp }}/plates/*.jpg
+            ${{ runner.temp }}/plates/render.log
+          retention-days: 7
+          if-no-files-found: warn
