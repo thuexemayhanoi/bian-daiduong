@@ -1,0 +1,68 @@
+{
+  "id": "BD-L010",
+  "title": "Cá ốc biển sâu: Cuộc sống dưới áp suất cực lớn",
+  "target_seconds": 720,
+  "source": "SV010 / living-draft / CGI illustration 960x540 15fps",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Dưới tám nghìn mét",
+      "mode": "hero"
+    },
+    {
+      "id": "c01",
+      "title": "Tên gọi và hình dáng",
+      "mode": "side"
+    },
+    {
+      "id": "c02",
+      "title": "Đại dương theo chiều thẳng đứng",
+      "mode": "deep"
+    },
+    {
+      "id": "c03",
+      "title": "Sức ép từ mọi hướng",
+      "mode": "bottom"
+    },
+    {
+      "id": "c04",
+      "title": "Bí mật cấp phân tử",
+      "mode": "macro"
+    },
+    {
+      "id": "c05",
+      "title": "Cái giá của sự thích nghi",
+      "mode": "macro"
+    },
+    {
+      "id": "c06",
+      "title": "Họ hàng trong rãnh Mariana",
+      "mode": "side"
+    },
+    {
+      "id": "c07",
+      "title": "Bữa ăn dưới đáy rãnh",
+      "mode": "feed"
+    },
+    {
+      "id": "c08",
+      "title": "Kỷ lục quanh Nhật Bản",
+      "mode": "deep"
+    },
+    {
+      "id": "c09",
+      "title": "Công nghệ tìm kiếm sự sống",
+      "mode": "bait"
+    },
+    {
+      "id": "c10",
+      "title": "Giới hạn chưa đóng",
+      "mode": "swim"
+    },
+    {
+      "id": "c11",
+      "title": "Điều đại dương dạy chúng ta",
+      "mode": "hero"
+    }
+  ]
+}

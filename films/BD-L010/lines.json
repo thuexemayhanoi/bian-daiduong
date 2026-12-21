@@ -1,0 +1,598 @@
+{
+  "id": "BD-L010",
+  "title": "Cá ốc biển sâu: Cuộc sống dưới áp suất cực lớn",
+  "voice": "Thiện Minh",
+  "status": "DRAFT / EDITORIAL HOLD",
+  "chapters": {
+    "c00": "Dưới tám nghìn mét",
+    "c01": "Tên gọi và hình dáng",
+    "c02": "Đại dương theo chiều thẳng đứng",
+    "c03": "Sức ép từ mọi hướng",
+    "c04": "Bí mật cấp phân tử",
+    "c05": "Cái giá của sự thích nghi",
+    "c06": "Họ hàng trong rãnh Mariana",
+    "c07": "Bữa ăn dưới đáy rãnh",
+    "c08": "Kỷ lục quanh Nhật Bản",
+    "c09": "Công nghệ tìm kiếm sự sống",
+    "c10": "Giới hạn chưa đóng",
+    "c11": "Điều đại dương dạy chúng ta"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Một đốm sáng lướt qua nền bùn đen thẫm. Trong chùm sáng tưởng chừng trống rỗng, một con cá nhỏ xoay mình, vẫy vây rồi khuất vào bóng tối.",
+      "sub": "Một đốm sáng lướt qua nền bùn đen thẫm. Trong chùm sáng tưởng chừng trống rỗng, một con cá nhỏ xoay mình, vẫy vây rồi khuất vào bóng tối."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Đó không phải quái vật bí ẩn, cũng không phải sinh vật ngoài hành tinh. Nó thuộc họ cá ốc, một nhóm cá xương với những thành viên kỳ lạ.",
+      "sub": "Đó không phải quái vật bí ẩn, cũng không phải sinh vật ngoài hành tinh. Nó thuộc họ cá ốc, một nhóm cá xương với những thành viên kỳ lạ."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Ở biển sâu đến hơn tám nghìn mét, ánh sáng mặt trời đã biến mất từ rất lâu. Nước lạnh, sức ép khổng lồ, và mỗi mẩu thức ăn đều đáng giá.",
+      "sub": "Ở biển sâu đến hơn tám nghìn mét, ánh sáng mặt trời đã biến mất từ rất lâu. Nước lạnh, sức ép khổng lồ, và mỗi mẩu thức ăn đều đáng giá."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Hình ảnh bạn đang xem là tái dựng bằng đồ họa ba chiều, minh họa môi trường và hình dáng chung, không phải đoạn phim quay trực tiếp dưới rãnh biển.",
+      "sub": "Hình ảnh bạn đang xem là tái dựng bằng đồ họa ba chiều, minh họa môi trường và hình dáng chung, không phải đoạn phim quay trực tiếp dưới rãnh biển."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Điều thú vị nhất không phải con cá trông khác lạ thế nào. Đó là tại sao các tế bào của nó vẫn vận hành ở một nơi khắc nghiệt như vậy.",
+      "sub": "Điều thú vị nhất không phải con cá trông khác lạ thế nào. Đó là tại sao các tế bào của nó vẫn vận hành ở một nơi khắc nghiệt như vậy."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Nếu tưởng tượng sức ép ở đây như một chiếc máy ép, ta dễ hình dung sai. Nước bao quanh sinh vật từ mọi phía, không chỉ đè lên lưng.",
+      "sub": "Nếu tưởng tượng sức ép ở đây như một chiếc máy ép, ta dễ hình dung sai. Nước bao quanh sinh vật từ mọi phía, không chỉ đè lên lưng."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Hành trình hôm nay sẽ đưa chúng ta qua những rãnh sâu quanh Nhật Bản, đến Mariana, rồi thu nhỏ xuống kích thước phân tử trong cơ thể cá.",
+      "sub": "Hành trình hôm nay sẽ đưa chúng ta qua những rãnh sâu quanh Nhật Bản, đến Mariana, rồi thu nhỏ xuống kích thước phân tử trong cơ thể cá."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Và cuối cùng, một giới hạn đầy bất ngờ sẽ xuất hiện: có thể bí mật về nơi cá không còn sống được nằm trong chính hóa học của chúng.",
+      "sub": "Và cuối cùng, một giới hạn đầy bất ngờ sẽ xuất hiện: có thể bí mật về nơi cá không còn sống được nằm trong chính hóa học của chúng."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Tên cá ốc nghe rất giống một loài thân mềm có vỏ. Nhưng những sinh vật này thật sự là cá có xương sống, thuộc họ cá ốc Liparidae.",
+      "sub": "Tên cá ốc nghe rất giống một loài thân mềm có vỏ. Nhưng những sinh vật này thật sự là cá có xương sống, thuộc họ cá ốc Liparidae."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Trong họ ấy có nhiều loài sống ở độ sâu rất khác nhau. Không phải bất cứ cá ốc nào cũng là cư dân của những rãnh sâu nhất đại dương.",
+      "sub": "Trong họ ấy có nhiều loài sống ở độ sâu rất khác nhau. Không phải bất cứ cá ốc nào cũng là cư dân của những rãnh sâu nhất đại dương."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Những cá thể thích nghi với rãnh biển thường có hình dáng mềm mại, đầu tương đối rộng, thân thuôn nhỏ dần về đuôi và vây khá mảnh.",
+      "sub": "Những cá thể thích nghi với rãnh biển thường có hình dáng mềm mại, đầu tương đối rộng, thân thuôn nhỏ dần về đuôi và vây khá mảnh."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Thân có vẻ mờ hoặc nhạt màu ở một số loài. Điều đó không có nghĩa các mô của chúng được làm hoàn toàn từ một thứ thạch trong suốt.",
+      "sub": "Thân có vẻ mờ hoặc nhạt màu ở một số loài. Điều đó không có nghĩa các mô của chúng được làm hoàn toàn từ một thứ thạch trong suốt."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Mắt có thể nhỏ, nhưng không nên kết luận mọi cá thể đều mù. Khả năng cảm nhận môi trường của cá phụ thuộc nhiều yếu tố khác ngoài thị giác.",
+      "sub": "Mắt có thể nhỏ, nhưng không nên kết luận mọi cá thể đều mù. Khả năng cảm nhận môi trường của cá phụ thuộc nhiều yếu tố khác ngoài thị giác."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Vây ngực giúp điều khiển tư thế, còn chuyển động của thân và đuôi tạo lực bơi. Những chi tiết vây khác nhau giữa các loài cá ốc.",
+      "sub": "Vây ngực giúp điều khiển tư thế, còn chuyển động của thân và đuôi tạo lực bơi. Những chi tiết vây khác nhau giữa các loài cá ốc."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Ở đây mô hình chỉ đại diện cho hình thái tổng quát, không phải bản sao giải phẫu của một cá thể đã được đo đạc ngoài thực địa.",
+      "sub": "Ở đây mô hình chỉ đại diện cho hình thái tổng quát, không phải bản sao giải phẫu của một cá thể đã được đo đạc ngoài thực địa."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Điều tưởng chừng mong manh này đặt ra một câu hỏi: vì sao sinh vật không cần mang một bộ giáp dày để chống lại toàn bộ cột nước?",
+      "sub": "Điều tưởng chừng mong manh này đặt ra một câu hỏi: vì sao sinh vật không cần mang một bộ giáp dày để chống lại toàn bộ cột nước?"
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Hãy đặt mặt biển ở điểm không trên một thước đo. Cứ xuống sâu thêm khoảng mười mét nước biển, áp suất tăng xấp xỉ một khí quyển.",
+      "sub": "Hãy đặt mặt biển ở điểm không trên một thước đo. Cứ xuống sâu thêm khoảng mười mét nước biển, áp suất tăng xấp xỉ một khí quyển."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Khi vượt qua những vùng nước có ánh sáng, đại dương dần trở thành một không gian tối hoàn toàn. Sự thay đổi không chỉ nằm ở màu sắc.",
+      "sub": "Khi vượt qua những vùng nước có ánh sáng, đại dương dần trở thành một không gian tối hoàn toàn. Sự thay đổi không chỉ nằm ở màu sắc."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Từ khoảng sáu nghìn mét trở xuống, các nhà hải dương học thường gọi đó là vùng hadal, nơi có những rãnh biển sâu nằm giữa các mảng kiến tạo.",
+      "sub": "Từ khoảng sáu nghìn mét trở xuống, các nhà hải dương học thường gọi đó là vùng hadal, nơi có những rãnh biển sâu nằm giữa các mảng kiến tạo."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Đây không phải một lớp phẳng, liên tục phủ đáy biển. Các rãnh có địa hình, trầm tích, dòng chảy, nhiệt độ và lịch sử địa chất khác nhau.",
+      "sub": "Đây không phải một lớp phẳng, liên tục phủ đáy biển. Các rãnh có địa hình, trầm tích, dòng chảy, nhiệt độ và lịch sử địa chất khác nhau."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Ở độ sâu tám nghìn mét, áp suất nước vào khoảng tám chục megapascal, lớn gấp khoảng tám trăm lần áp suất khí quyển tại mặt biển.",
+      "sub": "Ở độ sâu tám nghìn mét, áp suất nước vào khoảng tám chục megapascal, lớn gấp khoảng tám trăm lần áp suất khí quyển tại mặt biển."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Đó là một phép tính gần đúng, vì mật độ nước và nhiệt độ thay đổi. Nhưng con số đủ để cho thấy sự khác biệt giữa hai môi trường.",
+      "sub": "Đó là một phép tính gần đúng, vì mật độ nước và nhiệt độ thay đổi. Nhưng con số đủ để cho thấy sự khác biệt giữa hai môi trường."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Ánh sáng trên phim chỉ là nguồn sáng minh họa giống đèn khảo sát. Trong thực tế, nếu không có nguồn sáng sinh học hoặc nhân tạo, khung cảnh ấy tối đen.",
+      "sub": "Ánh sáng trên phim chỉ là nguồn sáng minh họa giống đèn khảo sát. Trong thực tế, nếu không có nguồn sáng sinh học hoặc nhân tạo, khung cảnh ấy tối đen."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Đáy rãnh không phải khoảng trống tuyệt đối. Những sinh vật nhỏ vẫn hiện diện, và cá ốc là một phần của hệ sinh thái đã thích nghi đặc biệt.",
+      "sub": "Đáy rãnh không phải khoảng trống tuyệt đối. Những sinh vật nhỏ vẫn hiện diện, và cá ốc là một phần của hệ sinh thái đã thích nghi đặc biệt."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Thử tưởng tượng một chiếc chai kín có đầy không khí và một chiếc túi mềm chứa đầy nước. Khi được đưa sâu xuống biển, chúng sẽ phản ứng khác nhau.",
+      "sub": "Thử tưởng tượng một chiếc chai kín có đầy không khí và một chiếc túi mềm chứa đầy nước. Khi được đưa sâu xuống biển, chúng sẽ phản ứng khác nhau."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Không khí dễ bị nén hơn nước rất nhiều. Vì thế, khoang chứa khí kín có thể là một thách thức lớn ở những độ sâu cực kỳ lớn.",
+      "sub": "Không khí dễ bị nén hơn nước rất nhiều. Vì thế, khoang chứa khí kín có thể là một thách thức lớn ở những độ sâu cực kỳ lớn."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Nhiều cá xương có bóng hơi để điều chỉnh sức nổi. Cá ốc rãnh sâu không dựa vào một bóng hơi chứa khí như vậy để tồn tại.",
+      "sub": "Nhiều cá xương có bóng hơi để điều chỉnh sức nổi. Cá ốc rãnh sâu không dựa vào một bóng hơi chứa khí như vậy để tồn tại."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Cơ thể của cá chứa phần lớn là nước, và áp suất trong mô gần cân bằng với môi trường bên ngoài. Nó không chịu một chiều ép đơn giản.",
+      "sub": "Cơ thể của cá chứa phần lớn là nước, và áp suất trong mô gần cân bằng với môi trường bên ngoài. Nó không chịu một chiều ép đơn giản."
+    },
+    {
+      "id": "l028",
+      "ch": "c03",
+      "vo": "Điều đó không đồng nghĩa áp suất vô hại với mô. Cấu trúc màng tế bào, phản ứng hóa học và hình dạng protein đều có thể bị ảnh hưởng.",
+      "sub": "Điều đó không đồng nghĩa áp suất vô hại với mô. Cấu trúc màng tế bào, phản ứng hóa học và hình dạng protein đều có thể bị ảnh hưởng."
+    },
+    {
+      "id": "l029",
+      "ch": "c03",
+      "vo": "Một thiết bị có khoang không khí cần vỏ chịu sức ép lớn. Cơ thể sinh vật sống lại cần giải quyết những vấn đề khác ở cấp độ tế bào.",
+      "sub": "Một thiết bị có khoang không khí cần vỏ chịu sức ép lớn. Cơ thể sinh vật sống lại cần giải quyết những vấn đề khác ở cấp độ tế bào."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Vì vậy, chỉ quan sát hình dạng mềm của cá không đủ để giải thích khả năng sống sâu. Chúng ta phải xem những cấu trúc vô cùng nhỏ bên trong.",
+      "sub": "Vì vậy, chỉ quan sát hình dạng mềm của cá không đủ để giải thích khả năng sống sâu. Chúng ta phải xem những cấu trúc vô cùng nhỏ bên trong."
+    },
+    {
+      "id": "l031",
+      "ch": "c03",
+      "vo": "Tại đó, những phân tử thực hiện công việc thiết yếu mỗi giây, từ chuyển hóa chất dinh dưỡng đến giữ tín hiệu và cấu trúc trong từng tế bào.",
+      "sub": "Tại đó, những phân tử thực hiện công việc thiết yếu mỗi giây, từ chuyển hóa chất dinh dưỡng đến giữ tín hiệu và cấu trúc trong từng tế bào."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Protein có hình dạng ba chiều rất cụ thể. Hình dạng ấy liên quan trực tiếp đến khả năng liên kết, xúc tác phản ứng và vận hành tế bào.",
+      "sub": "Protein có hình dạng ba chiều rất cụ thể. Hình dạng ấy liên quan trực tiếp đến khả năng liên kết, xúc tác phản ứng và vận hành tế bào."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Áp suất lớn có thể làm thay đổi sự ổn định của một số cấu trúc protein. Không phải tất cả phân tử đều phản ứng theo cùng một cách.",
+      "sub": "Áp suất lớn có thể làm thay đổi sự ổn định của một số cấu trúc protein. Không phải tất cả phân tử đều phản ứng theo cùng một cách."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Một hướng thích nghi được nghiên cứu là sự thay đổi của chính protein qua tiến hóa. Một hướng khác là dùng những chất hòa tan giúp protein ổn định hơn.",
+      "sub": "Một hướng thích nghi được nghiên cứu là sự thay đổi của chính protein qua tiến hóa. Một hướng khác là dùng những chất hòa tan giúp protein ổn định hơn."
+    },
+    {
+      "id": "l035",
+      "ch": "c04",
+      "vo": "Trong nhiều cá biển sâu, các nhà nghiên cứu chú ý tới trimethylamine N oxide, thường được viết tắt bằng bốn chữ cái T M A O.",
+      "sub": "Trong nhiều cá biển sâu, các nhà nghiên cứu chú ý tới trimethylamine N oxide, thường được viết tắt bằng bốn chữ cái T M A O."
+    },
+    {
+      "id": "l036",
+      "ch": "c04",
+      "vo": "Ta có thể hình dung chất này như một môi trường hóa học giúp một số protein duy trì cấu trúc dưới sức ép, chứ không phải chiếc áo giáp vật lý.",
+      "sub": "Ta có thể hình dung chất này như một môi trường hóa học giúp một số protein duy trì cấu trúc dưới sức ép, chứ không phải chiếc áo giáp vật lý."
+    },
+    {
+      "id": "l037",
+      "ch": "c04",
+      "vo": "Nghiên cứu của Yancey và cộng sự năm hai nghìn không trăm mười bốn đo hàm lượng chất ấy ở cá sống tại nhiều độ sâu khác nhau.",
+      "sub": "Nghiên cứu của Yancey và cộng sự năm hai nghìn không trăm mười bốn đo hàm lượng chất ấy ở cá sống tại nhiều độ sâu khác nhau."
+    },
+    {
+      "id": "l038",
+      "ch": "c04",
+      "vo": "Kết quả trên các cá được khảo sát cho thấy xu hướng tăng hàm lượng theo độ sâu. Những cá ốc tại rãnh Kermadec là ví dụ đặc biệt.",
+      "sub": "Kết quả trên các cá được khảo sát cho thấy xu hướng tăng hàm lượng theo độ sâu. Những cá ốc tại rãnh Kermadec là ví dụ đặc biệt."
+    },
+    {
+      "id": "l039",
+      "ch": "c04",
+      "vo": "Các nhà khoa học vẫn cần nghiên cứu rất nhiều yếu tố đi kèm. Không thể lấy riêng một phân tử làm lời giải hoàn chỉnh cho mọi sinh vật biển sâu.",
+      "sub": "Các nhà khoa học vẫn cần nghiên cứu rất nhiều yếu tố đi kèm. Không thể lấy riêng một phân tử làm lời giải hoàn chỉnh cho mọi sinh vật biển sâu."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Càng thêm các chất hòa tan vào dịch mô, cân bằng nước và muối trong cơ thể càng thay đổi. Đây là một bài toán sinh lý không hề đơn giản.",
+      "sub": "Càng thêm các chất hòa tan vào dịch mô, cân bằng nước và muối trong cơ thể càng thay đổi. Đây là một bài toán sinh lý không hề đơn giản."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Nhiều cá xương biển giữ độ thẩm thấu bên trong thấp hơn nước biển. Việc duy trì trạng thái này đòi hỏi các cơ chế điều hòa rất tinh tế.",
+      "sub": "Nhiều cá xương biển giữ độ thẩm thấu bên trong thấp hơn nước biển. Việc duy trì trạng thái này đòi hỏi các cơ chế điều hòa rất tinh tế."
+    },
+    {
+      "id": "l042",
+      "ch": "c05",
+      "vo": "Nếu chất giúp ổn định protein tăng quá cao, cơ thể có thể tiến gần mức cân bằng thẩm thấu với nước biển, tạo ra những thách thức mới.",
+      "sub": "Nếu chất giúp ổn định protein tăng quá cao, cơ thể có thể tiến gần mức cân bằng thẩm thấu với nước biển, tạo ra những thách thức mới."
+    },
+    {
+      "id": "l043",
+      "ch": "c05",
+      "vo": "Từ dữ liệu đã đo được, nhóm nghiên cứu năm hai nghìn không trăm mười bốn ngoại suy một giới hạn tiềm năng gần tám nghìn hai trăm mét.",
+      "sub": "Từ dữ liệu đã đo được, nhóm nghiên cứu năm hai nghìn không trăm mười bốn ngoại suy một giới hạn tiềm năng gần tám nghìn hai trăm mét."
+    },
+    {
+      "id": "l044",
+      "ch": "c05",
+      "vo": "Con số đó là kết quả của mô hình và giả thuyết sinh lý, không phải một bức tường tuyệt đối mà mọi loài cá đều phải dừng lại.",
+      "sub": "Con số đó là kết quả của mô hình và giả thuyết sinh lý, không phải một bức tường tuyệt đối mà mọi loài cá đều phải dừng lại."
+    },
+    {
+      "id": "l045",
+      "ch": "c05",
+      "vo": "Chúng ta biết điều này nhờ những quan sát thực tế về sau, khi thiết bị khảo sát tìm thấy cá ở độ sâu vượt qua mức dự đoán.",
+      "sub": "Chúng ta biết điều này nhờ những quan sát thực tế về sau, khi thiết bị khảo sát tìm thấy cá ở độ sâu vượt qua mức dự đoán."
+    },
+    {
+      "id": "l046",
+      "ch": "c05",
+      "vo": "Một phát hiện mới không nhất thiết bác bỏ toàn bộ nghiên cứu cũ. Nó thường cho phép đặt câu hỏi tốt hơn và kiểm tra phạm vi một giả thuyết.",
+      "sub": "Một phát hiện mới không nhất thiết bác bỏ toàn bộ nghiên cứu cũ. Nó thường cho phép đặt câu hỏi tốt hơn và kiểm tra phạm vi một giả thuyết."
+    },
+    {
+      "id": "l047",
+      "ch": "c05",
+      "vo": "Để hiểu giới hạn sống thực sự, cần kết hợp hóa học của mô, di truyền, môi trường và các quan sát đã được xác nhận tại từng rãnh biển.",
+      "sub": "Để hiểu giới hạn sống thực sự, cần kết hợp hóa học của mô, di truyền, môi trường và các quan sát đã được xác nhận tại từng rãnh biển."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Một trong những cá ốc nổi tiếng nhất sống ở rãnh Mariana là loài Pseudoliparis swirei. Các nhà nghiên cứu đã công bố mô tả khoa học năm hai nghìn mười bảy.",
+      "sub": "Một trong những cá ốc nổi tiếng nhất sống ở rãnh Mariana là loài Pseudoliparis swirei. Các nhà nghiên cứu đã công bố mô tả khoa học năm hai nghìn mười bảy."
+    },
+    {
+      "id": "l049",
+      "ch": "c06",
+      "vo": "Công trình ấy dựa vào ba mươi bảy mẫu cá thu được trong khoảng sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm sáu mươi sáu mét.",
+      "sub": "Công trình ấy dựa vào ba mươi bảy mẫu cá thu được trong khoảng sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm sáu mươi sáu mét."
+    },
+    {
+      "id": "l050",
+      "ch": "c06",
+      "vo": "Mỗi mẫu thu được giúp giới nghiên cứu kiểm tra đặc điểm hình thái, đối chiếu các đặc điểm phân loại và nghiên cứu mối quan hệ với loài khác.",
+      "sub": "Mỗi mẫu thu được giúp giới nghiên cứu kiểm tra đặc điểm hình thái, đối chiếu các đặc điểm phân loại và nghiên cứu mối quan hệ với loài khác."
+    },
+    {
+      "id": "l051",
+      "ch": "c06",
+      "vo": "Năm hai nghìn không trăm mười chín, một nghiên cứu đăng trên tạp chí Nature Ecology and Evolution đã khảo sát hình thái và hệ gen của loài này.",
+      "sub": "Năm hai nghìn không trăm mười chín, một nghiên cứu đăng trên tạp chí Nature Ecology and Evolution đã khảo sát hình thái và hệ gen của loài này."
+    },
+    {
+      "id": "l052",
+      "ch": "c06",
+      "vo": "Những đặc điểm như thân mềm, mức khoáng hóa xương thấp và các khác biệt trong hệ gen đem lại manh mối về quá trình thích nghi với biển sâu.",
+      "sub": "Những đặc điểm như thân mềm, mức khoáng hóa xương thấp và các khác biệt trong hệ gen đem lại manh mối về quá trình thích nghi với biển sâu."
+    },
+    {
+      "id": "l053",
+      "ch": "c06",
+      "vo": "Tuy nhiên, sự hiện diện của một biến thể gen chưa tự động chứng minh nó là nguyên nhân duy nhất khiến sinh vật tồn tại trong một môi trường.",
+      "sub": "Tuy nhiên, sự hiện diện của một biến thể gen chưa tự động chứng minh nó là nguyên nhân duy nhất khiến sinh vật tồn tại trong một môi trường."
+    },
+    {
+      "id": "l054",
+      "ch": "c06",
+      "vo": "Hình dạng cơ thể, hóa học mô và điều kiện sống là những phần của cùng một câu chuyện tiến hóa, được kiểm tra bằng nhiều phương pháp độc lập.",
+      "sub": "Hình dạng cơ thể, hóa học mô và điều kiện sống là những phần của cùng một câu chuyện tiến hóa, được kiểm tra bằng nhiều phương pháp độc lập."
+    },
+    {
+      "id": "l055",
+      "ch": "c06",
+      "vo": "Và loài ở Mariana không nên bị nhầm lẫn với mọi cá ốc khác quay được quanh Nhật Bản. Mỗi rãnh biển có thể chứa các dòng dõi khác nhau.",
+      "sub": "Và loài ở Mariana không nên bị nhầm lẫn với mọi cá ốc khác quay được quanh Nhật Bản. Mỗi rãnh biển có thể chứa các dòng dõi khác nhau."
+    },
+    {
+      "id": "l056",
+      "ch": "c07",
+      "vo": "Sống được dưới áp suất cực lớn chỉ là một nửa thử thách. Cá còn phải tìm đủ năng lượng trong môi trường không có thực vật quang hợp ở đáy.",
+      "sub": "Sống được dưới áp suất cực lớn chỉ là một nửa thử thách. Cá còn phải tìm đủ năng lượng trong môi trường không có thực vật quang hợp ở đáy."
+    },
+    {
+      "id": "l057",
+      "ch": "c07",
+      "vo": "Các mẩu chất hữu cơ từ những tầng nước phía trên có thể chìm xuống, bổ sung dinh dưỡng cho nhiều mắt xích nhỏ của chuỗi thức ăn biển sâu.",
+      "sub": "Các mẩu chất hữu cơ từ những tầng nước phía trên có thể chìm xuống, bổ sung dinh dưỡng cho nhiều mắt xích nhỏ của chuỗi thức ăn biển sâu."
+    },
+    {
+      "id": "l058",
+      "ch": "c07",
+      "vo": "Địa hình dốc của rãnh biển cũng có thể tập trung vật chất hữu cơ ở nhiều vị trí, tạo ra những khu vực có nguồn thức ăn tương đối khác biệt.",
+      "sub": "Địa hình dốc của rãnh biển cũng có thể tập trung vật chất hữu cơ ở nhiều vị trí, tạo ra những khu vực có nguồn thức ăn tương đối khác biệt."
+    },
+    {
+      "id": "l059",
+      "ch": "c07",
+      "vo": "Một con cá ốc rãnh sâu có thể kiếm ăn bằng cách bắt những động vật giáp xác nhỏ, chẳng hạn các loài giáp xác chân khác, gọi là amphipod.",
+      "sub": "Một con cá ốc rãnh sâu có thể kiếm ăn bằng cách bắt những động vật giáp xác nhỏ, chẳng hạn các loài giáp xác chân khác, gọi là amphipod."
+    },
+    {
+      "id": "l060",
+      "ch": "c07",
+      "vo": "Đây không phải bữa tiệc diễn ra đều đặn ở mọi nơi. Nguồn mồi, số lượng cá và các yếu tố môi trường biến động theo rãnh và thời gian.",
+      "sub": "Đây không phải bữa tiệc diễn ra đều đặn ở mọi nơi. Nguồn mồi, số lượng cá và các yếu tố môi trường biến động theo rãnh và thời gian."
+    },
+    {
+      "id": "l061",
+      "ch": "c07",
+      "vo": "Đoạn CGI đang minh họa một tình huống kiếm ăn có thể xảy ra, không tái hiện nguyên văn một hành vi của cá thể đã được quay phim thực tế.",
+      "sub": "Đoạn CGI đang minh họa một tình huống kiếm ăn có thể xảy ra, không tái hiện nguyên văn một hành vi của cá thể đã được quay phim thực tế."
+    },
+    {
+      "id": "l062",
+      "ch": "c07",
+      "vo": "Các thiết bị có mồi nhử giúp ghi nhận sinh vật đến gần, nhưng mồi nhử cũng thay đổi hành vi và thành phần sinh vật được quan sát.",
+      "sub": "Các thiết bị có mồi nhử giúp ghi nhận sinh vật đến gần, nhưng mồi nhử cũng thay đổi hành vi và thành phần sinh vật được quan sát."
+    },
+    {
+      "id": "l063",
+      "ch": "c07",
+      "vo": "Vì thế, các nhà khoa học cần kết hợp nhiều cách lấy mẫu để hiểu vai trò của cá trong lưới thức ăn, thay vì chỉ dựa vào một đoạn video.",
+      "sub": "Vì thế, các nhà khoa học cần kết hợp nhiều cách lấy mẫu để hiểu vai trò của cá trong lưới thức ăn, thay vì chỉ dựa vào một đoạn video."
+    },
+    {
+      "id": "l064",
+      "ch": "c08",
+      "vo": "Trong một chuyến khảo sát các rãnh sâu phía tây Thái Bình Dương năm hai nghìn không trăm hai mươi hai, các nhà nghiên cứu ghi lại hình ảnh đáng chú ý.",
+      "sub": "Trong một chuyến khảo sát các rãnh sâu phía tây Thái Bình Dương năm hai nghìn không trăm hai mươi hai, các nhà nghiên cứu ghi lại hình ảnh đáng chú ý."
+    },
+    {
+      "id": "l065",
+      "ch": "c08",
+      "vo": "Tại rãnh Izu Ogasawara, phía nam Nhật Bản, một cá ốc được ghi hình ở độ sâu tám nghìn ba trăm ba mươi sáu mét, được công bố năm sau.",
+      "sub": "Tại rãnh Izu Ogasawara, phía nam Nhật Bản, một cá ốc được ghi hình ở độ sâu tám nghìn ba trăm ba mươi sáu mét, được công bố năm sau."
+    },
+    {
+      "id": "l066",
+      "ch": "c08",
+      "vo": "Đây là mốc độ sâu quan sát được bằng thiết bị khảo sát, một cá thể nhỏ thuộc chi Pseudoliparis. Ghi nhận bằng ảnh không giống việc thu mẫu.",
+      "sub": "Đây là mốc độ sâu quan sát được bằng thiết bị khảo sát, một cá thể nhỏ thuộc chi Pseudoliparis. Ghi nhận bằng ảnh không giống việc thu mẫu."
+    },
+    {
+      "id": "l067",
+      "ch": "c08",
+      "vo": "Ở rãnh Nhật Bản, nhóm khảo sát cũng thu được hai cá thể ở độ sâu tám nghìn không trăm hai mươi hai mét, thuộc loài Pseudoliparis belyaevi.",
+      "sub": "Ở rãnh Nhật Bản, nhóm khảo sát cũng thu được hai cá thể ở độ sâu tám nghìn không trăm hai mươi hai mét, thuộc loài Pseudoliparis belyaevi."
+    },
+    {
+      "id": "l068",
+      "ch": "c08",
+      "vo": "Hai mốc này cần phân biệt rõ: tám nghìn ba trăm ba mươi sáu mét là quan sát, còn tám nghìn không trăm hai mươi hai mét là thu mẫu.",
+      "sub": "Hai mốc này cần phân biệt rõ: tám nghìn ba trăm ba mươi sáu mét là quan sát, còn tám nghìn không trăm hai mươi hai mét là thu mẫu."
+    },
+    {
+      "id": "l069",
+      "ch": "c08",
+      "vo": "Chúng ta cũng không nên gọi cả hai là loài swirei của rãnh Mariana. Xác định chính xác loài từ hình ảnh có thể gặp những giới hạn nhất định.",
+      "sub": "Chúng ta cũng không nên gọi cả hai là loài swirei của rãnh Mariana. Xác định chính xác loài từ hình ảnh có thể gặp những giới hạn nhất định."
+    },
+    {
+      "id": "l070",
+      "ch": "c08",
+      "vo": "Kỷ lục ấy rất có ý nghĩa vì nó cung cấp dữ kiện thực nghiệm về khoảng độ sâu mà cá xương có thể hoạt động trong môi trường tự nhiên.",
+      "sub": "Kỷ lục ấy rất có ý nghĩa vì nó cung cấp dữ kiện thực nghiệm về khoảng độ sâu mà cá xương có thể hoạt động trong môi trường tự nhiên."
+    },
+    {
+      "id": "l071",
+      "ch": "c08",
+      "vo": "Nhưng một cá thể không đủ để kết luận toàn bộ rãnh đều có cá, hay bất kỳ loài cá nào cũng sống được ở độ sâu tương tự.",
+      "sub": "Nhưng một cá thể không đủ để kết luận toàn bộ rãnh đều có cá, hay bất kỳ loài cá nào cũng sống được ở độ sâu tương tự."
+    },
+    {
+      "id": "l072",
+      "ch": "c09",
+      "vo": "Để khảo sát đáy sâu, các nhà nghiên cứu có thể đưa một thiết bị tự hành xuống nước, với đèn, camera và bộ ghi độ sâu được kiểm tra.",
+      "sub": "Để khảo sát đáy sâu, các nhà nghiên cứu có thể đưa một thiết bị tự hành xuống nước, với đèn, camera và bộ ghi độ sâu được kiểm tra."
+    },
+    {
+      "id": "l073",
+      "ch": "c09",
+      "vo": "Một thiết bị hạ đáy có thể mang vật nặng, thiết bị lấy mẫu hay mồi nhử tùy thiết kế. Các cảm biến ghi lại điều kiện tại chỗ.",
+      "sub": "Một thiết bị hạ đáy có thể mang vật nặng, thiết bị lấy mẫu hay mồi nhử tùy thiết kế. Các cảm biến ghi lại điều kiện tại chỗ."
+    },
+    {
+      "id": "l074",
+      "ch": "c09",
+      "vo": "Khi đèn bật lên, camera ghi một vùng rất nhỏ giữa không gian tối. Mỗi khung hình cung cấp một cửa sổ quý giá nhưng có phạm vi hữu hạn.",
+      "sub": "Khi đèn bật lên, camera ghi một vùng rất nhỏ giữa không gian tối. Mỗi khung hình cung cấp một cửa sổ quý giá nhưng có phạm vi hữu hạn."
+    },
+    {
+      "id": "l075",
+      "ch": "c09",
+      "vo": "Mô hình thiết bị trong phim này là minh họa khái niệm. Nó không phải bản sao của thiết bị thật đã xác lập kỷ lục ở quanh Nhật Bản.",
+      "sub": "Mô hình thiết bị trong phim này là minh họa khái niệm. Nó không phải bản sao của thiết bị thật đã xác lập kỷ lục ở quanh Nhật Bản."
+    },
+    {
+      "id": "l076",
+      "ch": "c09",
+      "vo": "Các nhà khoa học phải biết độ sâu nào được đo, ảnh nào tương ứng với phép đo đó, và làm thế nào loại bỏ các sai khác về thiết bị.",
+      "sub": "Các nhà khoa học phải biết độ sâu nào được đo, ảnh nào tương ứng với phép đo đó, và làm thế nào loại bỏ các sai khác về thiết bị."
+    },
+    {
+      "id": "l077",
+      "ch": "c09",
+      "vo": "Một mẫu thu được còn đem lại thông tin khác ảnh chụp, từ hình thái chi tiết đến trình tự di truyền. Mỗi loại bằng chứng có những ưu điểm riêng.",
+      "sub": "Một mẫu thu được còn đem lại thông tin khác ảnh chụp, từ hình thái chi tiết đến trình tự di truyền. Mỗi loại bằng chứng có những ưu điểm riêng."
+    },
+    {
+      "id": "l078",
+      "ch": "c09",
+      "vo": "Việc đưa sinh vật từ đáy lên mặt nước có thể làm thay đổi trạng thái mô và hành vi. Cần hết sức cẩn trọng khi so sánh hình ảnh.",
+      "sub": "Việc đưa sinh vật từ đáy lên mặt nước có thể làm thay đổi trạng thái mô và hành vi. Cần hết sức cẩn trọng khi so sánh hình ảnh."
+    },
+    {
+      "id": "l079",
+      "ch": "c09",
+      "vo": "Chính kết hợp quan sát tại chỗ, mẫu vật và dữ liệu hóa học mới làm cho bức tranh về cá ốc trở nên gần với thực tế hơn.",
+      "sub": "Chính kết hợp quan sát tại chỗ, mẫu vật và dữ liệu hóa học mới làm cho bức tranh về cá ốc trở nên gần với thực tế hơn."
+    },
+    {
+      "id": "l080",
+      "ch": "c10",
+      "vo": "Đại dương còn có những vị trí sâu hơn tám nghìn ba trăm mét. Vậy tại sao chúng ta không thường xuyên nhìn thấy cá xương ở những nơi ấy?",
+      "sub": "Đại dương còn có những vị trí sâu hơn tám nghìn ba trăm mét. Vậy tại sao chúng ta không thường xuyên nhìn thấy cá xương ở những nơi ấy?"
+    },
+    {
+      "id": "l081",
+      "ch": "c10",
+      "vo": "Giả thuyết về giới hạn hóa sinh là một lời giải đáng chú ý, nhưng nó không loại trừ ảnh hưởng của nhiệt độ, thức ăn hay các điều kiện khác.",
+      "sub": "Giả thuyết về giới hạn hóa sinh là một lời giải đáng chú ý, nhưng nó không loại trừ ảnh hưởng của nhiệt độ, thức ăn hay các điều kiện khác."
+    },
+    {
+      "id": "l082",
+      "ch": "c10",
+      "vo": "Các rãnh sâu có điều kiện khác nhau, và mỗi loài trải qua lịch sử tiến hóa riêng. Không nên biến một phép đo tại một rãnh thành quy luật phổ quát.",
+      "sub": "Các rãnh sâu có điều kiện khác nhau, và mỗi loài trải qua lịch sử tiến hóa riêng. Không nên biến một phép đo tại một rãnh thành quy luật phổ quát."
+    },
+    {
+      "id": "l083",
+      "ch": "c10",
+      "vo": "Cá còn phải sinh trưởng, sinh sản, tìm mồi và duy trì cân bằng bên trong suốt vòng đời. Khả năng tồn tại không chỉ là bơi qua một vùng nước.",
+      "sub": "Cá còn phải sinh trưởng, sinh sản, tìm mồi và duy trì cân bằng bên trong suốt vòng đời. Khả năng tồn tại không chỉ là bơi qua một vùng nước."
+    },
+    {
+      "id": "l084",
+      "ch": "c10",
+      "vo": "Ranh giới sinh học cũng khác với giới hạn mà thiết bị quan sát được. Không phát hiện ra cá ở một khu vực chưa đồng nghĩa ở đó chắc chắn không có.",
+      "sub": "Ranh giới sinh học cũng khác với giới hạn mà thiết bị quan sát được. Không phát hiện ra cá ở một khu vực chưa đồng nghĩa ở đó chắc chắn không có."
+    },
+    {
+      "id": "l085",
+      "ch": "c10",
+      "vo": "Muốn trả lời chắc hơn cần lặp lại khảo sát và phân tích thêm các mẫu. Một giả thuyết khoa học mạnh luôn phải để ngỏ khả năng được sửa đổi.",
+      "sub": "Muốn trả lời chắc hơn cần lặp lại khảo sát và phân tích thêm các mẫu. Một giả thuyết khoa học mạnh luôn phải để ngỏ khả năng được sửa đổi."
+    },
+    {
+      "id": "l086",
+      "ch": "c10",
+      "vo": "Những kết quả mới có thể thu hẹp khoảng trống hiểu biết, hoặc phát hiện cơ chế thích nghi mà chúng ta chưa tính đến trong mô hình ban đầu.",
+      "sub": "Những kết quả mới có thể thu hẹp khoảng trống hiểu biết, hoặc phát hiện cơ chế thích nghi mà chúng ta chưa tính đến trong mô hình ban đầu."
+    },
+    {
+      "id": "l087",
+      "ch": "c10",
+      "vo": "Ở đây, câu hỏi quan trọng không chỉ là con cá sâu nhất ở đâu, mà là bằng cách nào một sự sống có xương sống lại duy trì được cơ thể.",
+      "sub": "Ở đây, câu hỏi quan trọng không chỉ là con cá sâu nhất ở đâu, mà là bằng cách nào một sự sống có xương sống lại duy trì được cơ thể."
+    },
+    {
+      "id": "l088",
+      "ch": "c11",
+      "vo": "Cá ốc rãnh sâu không sở hữu phép màu. Chúng là kết quả của lịch sử tiến hóa dài, từng bước phù hợp với môi trường mà tổ tiên chúng sống.",
+      "sub": "Cá ốc rãnh sâu không sở hữu phép màu. Chúng là kết quả của lịch sử tiến hóa dài, từng bước phù hợp với môi trường mà tổ tiên chúng sống."
+    },
+    {
+      "id": "l089",
+      "ch": "c11",
+      "vo": "Một con cá có vẻ nhỏ bé và mềm mại có thể là minh chứng sinh động cho sự đa dạng của những cách sinh vật tồn tại trên hành tinh.",
+      "sub": "Một con cá có vẻ nhỏ bé và mềm mại có thể là minh chứng sinh động cho sự đa dạng của những cách sinh vật tồn tại trên hành tinh."
+    },
+    {
+      "id": "l090",
+      "ch": "c11",
+      "vo": "Từ hình dáng ngoài đến protein và cân bằng nước, tất cả tạo thành một bài toán mà giới khoa học đang dần giải bằng bằng chứng thực nghiệm.",
+      "sub": "Từ hình dáng ngoài đến protein và cân bằng nước, tất cả tạo thành một bài toán mà giới khoa học đang dần giải bằng bằng chứng thực nghiệm."
+    },
+    {
+      "id": "l091",
+      "ch": "c11",
+      "vo": "Các mốc kỷ lục và những giả thuyết được trình bày trong phim dựa trên công trình khoa học và thông tin công bố của nhóm khảo sát.",
+      "sub": "Các mốc kỷ lục và những giả thuyết được trình bày trong phim dựa trên công trình khoa học và thông tin công bố của nhóm khảo sát."
+    },
+    {
+      "id": "l092",
+      "ch": "c11",
+      "vo": "Những cảnh cá bơi, môi trường, phân tử và thiết bị đều là minh họa bằng đồ họa, không phải cảnh quay thực địa hay mô phỏng vật lý chính xác.",
+      "sub": "Những cảnh cá bơi, môi trường, phân tử và thiết bị đều là minh họa bằng đồ họa, không phải cảnh quay thực địa hay mô phỏng vật lý chính xác."
+    },
+    {
+      "id": "l093",
+      "ch": "c11",
+      "vo": "Giữa những vùng nước tối sâu thẳm, còn vô số sinh vật và mối quan hệ sinh thái chưa được nghiên cứu đầy đủ. Mỗi chuyến khảo sát lại mở ra câu hỏi mới.",
+      "sub": "Giữa những vùng nước tối sâu thẳm, còn vô số sinh vật và mối quan hệ sinh thái chưa được nghiên cứu đầy đủ. Mỗi chuyến khảo sát lại mở ra câu hỏi mới."
+    },
+    {
+      "id": "l094",
+      "ch": "c11",
+      "vo": "Lần tới khi nghe đến sức ép của hàng nghìn mét nước, hãy nhớ rằng đối với cá ốc, đó có thể là môi trường sống quen thuộc của cả một dòng dõi.",
+      "sub": "Lần tới khi nghe đến sức ép của hàng nghìn mét nước, hãy nhớ rằng đối với cá ốc, đó có thể là môi trường sống quen thuộc của cả một dòng dõi."
+    },
+    {
+      "id": "l095",
+      "ch": "c11",
+      "vo": "Bí Ẩn Đại Dương sẽ tiếp tục theo dấu những bằng chứng đó. Không chỉ để ngạc nhiên trước sự sống, mà còn để hiểu vì sao sự sống lại kỳ diệu.",
+      "sub": "Bí Ẩn Đại Dương sẽ tiếp tục theo dấu những bằng chứng đó. Không chỉ để ngạc nhiên trước sự sống, mà còn để hiểu vì sao sự sống lại kỳ diệu."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+name: BD-L010 narration film 14
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-voice-14.yml','films/BD-L010/lines.json']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L010-voice
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Measured CPU voice segments
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/voice"
+          python -m pip install --disable-pip-version-check "vieneu==3.9.0" "tokenizers==0.22.2" "huggingface_hub==0.36.0"
+          python -c 'import json,os,pathlib; p=int(os.environ["PART"]); x=json.load(open("films/BD-L010/lines.json")); n=len(x["lines"]); x["lines"]=x["lines"][n*p//4:n*(p+1)//4]; pathlib.Path(os.environ["RUNNER_TEMP"],"lines.json").write_text(json.dumps(x,ensure_ascii=False))'
+          python films/BD-L021/narrate.py "$RUNNER_TEMP/lines.json" "$RUNNER_TEMP/voice" 2>&1 | tee "$RUNNER_TEMP/voice/narration.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L010-voice-${{ matrix.part }}
+          path: ${{ runner.temp }}/voice
+          retention-days: 7
+          if-no-files-found: warn
+
