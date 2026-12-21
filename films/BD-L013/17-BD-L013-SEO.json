@@ -1,0 +1,106 @@
+{
+  "id": "BD-L013",
+  "sequence": 17,
+  "delivery_batch": 4,
+  "title": "Giun ống khổng lồ sống quanh miệng phun thủy nhiệt",
+  "duration_seconds": 840,
+  "description": "Giun ống khổng lồ Riftia pachyptila sống quanh miệng phun thủy nhiệt, khi trưởng thành không có miệng và hệ tiêu hóa. Tìm hiểu tán đỏ, ống bảo vệ, cộng sinh vi khuẩn trong trophosome, hóa tổng hợp, quá trình định cư và hệ sinh thái biển sâu. CGI minh họa, không phải tư liệu thực địa. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "giun ống khổng lồ",
+    "Riftia pachyptila",
+    "giant tubeworm",
+    "miệng phun thủy nhiệt",
+    "hóa tổng hợp",
+    "vi khuẩn cộng sinh",
+    "sinh vật biển sâu",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#GiunOngKhongLo",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Rừng đỏ trong bóng tối"
+    },
+    {
+      "timestamp": "00:58",
+      "title": "Bản đồ của những suối nóng"
+    },
+    {
+      "timestamp": "01:56",
+      "title": "Ống khói đen không phải khói cháy"
+    },
+    {
+      "timestamp": "02:53",
+      "title": "Một con giun trong căn nhà trắng"
+    },
+    {
+      "timestamp": "03:50",
+      "title": "Tán đỏ và hệ vận chuyển"
+    },
+    {
+      "timestamp": "04:49",
+      "title": "Nhà máy vi khuẩn bên trong"
+    },
+    {
+      "timestamp": "05:47",
+      "title": "Hóa tổng hợp thay ánh sáng"
+    },
+    {
+      "timestamp": "06:48",
+      "title": "Sống cùng nhau qua từng thế hệ"
+    },
+    {
+      "timestamp": "07:48",
+      "title": "Khi dòng nóng thay đổi"
+    },
+    {
+      "timestamp": "08:49",
+      "title": "Một khu rừng có hàng xóm"
+    },
+    {
+      "timestamp": "09:49",
+      "title": "Phát hiện làm thay đổi đại dương học"
+    },
+    {
+      "timestamp": "10:49",
+      "title": "Quan sát và những điều chưa thể đoán"
+    },
+    {
+      "timestamp": "11:51",
+      "title": "Môi trường mong manh, sự sống bền bỉ"
+    },
+    {
+      "timestamp": "12:52",
+      "title": "Bí mật nằm trong mối cộng sinh"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cavanaugh et al. (1981), Science 213:340–342",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17819907/"
+    },
+    {
+      "name": "Nussbaumer, Fisher & Bright (2006), Nature 441:345–348",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16710420/"
+    },
+    {
+      "name": "NOAA Ocean Service, Hydrothermal vents",
+      "url": "https://oceanservice.noaa.gov/facts/vents.html"
+    },
+    {
+      "name": "NOAA Ocean Exploration, Vent food web (p.10)",
+      "url": "https://origin.oceanexplorer.noaa.gov/wp-content/uploads/2025/04/vent-food-web.pdf"
+    },
+    {
+      "name": "MBARI, Giant tubeworms (2020)",
+      "url": "https://www.youtube.com/watch?v=7j_RfzhddBM"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

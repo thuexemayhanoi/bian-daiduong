@@ -1,0 +1,1787 @@
+{
+  "id": "BD-L013",
+  "title": "Giun ống khổng lồ sống quanh miệng phun thủy nhiệt",
+  "duration": 840,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.2237001209189842,
+  "srt_cues": 261,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Rừng đỏ trong bóng tối",
+      "start": 0.0,
+      "end": 58.4,
+      "start_frame": 0,
+      "end_frame": 1752
+    },
+    {
+      "id": "c01",
+      "title": "Bản đồ của những suối nóng",
+      "start": 58.4,
+      "end": 116.1,
+      "start_frame": 1752,
+      "end_frame": 3483
+    },
+    {
+      "id": "c02",
+      "title": "Ống khói đen không phải khói cháy",
+      "start": 116.1,
+      "end": 173.1,
+      "start_frame": 3483,
+      "end_frame": 5193
+    },
+    {
+      "id": "c03",
+      "title": "Một con giun trong căn nhà trắng",
+      "start": 173.1,
+      "end": 230.26666666666668,
+      "start_frame": 5193,
+      "end_frame": 6908
+    },
+    {
+      "id": "c04",
+      "title": "Tán đỏ và hệ vận chuyển",
+      "start": 230.26666666666668,
+      "end": 289.2,
+      "start_frame": 6908,
+      "end_frame": 8676
+    },
+    {
+      "id": "c05",
+      "title": "Nhà máy vi khuẩn bên trong",
+      "start": 289.2,
+      "end": 347.2,
+      "start_frame": 8676,
+      "end_frame": 10416
+    },
+    {
+      "id": "c06",
+      "title": "Hóa tổng hợp thay ánh sáng",
+      "start": 347.2,
+      "end": 408.43333333333334,
+      "start_frame": 10416,
+      "end_frame": 12253
+    },
+    {
+      "id": "c07",
+      "title": "Sống cùng nhau qua từng thế hệ",
+      "start": 408.43333333333334,
+      "end": 468.8666666666667,
+      "start_frame": 12253,
+      "end_frame": 14066
+    },
+    {
+      "id": "c08",
+      "title": "Khi dòng nóng thay đổi",
+      "start": 468.8666666666667,
+      "end": 529.6666666666666,
+      "start_frame": 14066,
+      "end_frame": 15890
+    },
+    {
+      "id": "c09",
+      "title": "Một khu rừng có hàng xóm",
+      "start": 529.6666666666666,
+      "end": 589.8,
+      "start_frame": 15890,
+      "end_frame": 17694
+    },
+    {
+      "id": "c10",
+      "title": "Phát hiện làm thay đổi đại dương học",
+      "start": 589.8,
+      "end": 649.9666666666667,
+      "start_frame": 17694,
+      "end_frame": 19499
+    },
+    {
+      "id": "c11",
+      "title": "Quan sát và những điều chưa thể đoán",
+      "start": 649.9666666666667,
+      "end": 711.7,
+      "start_frame": 19499,
+      "end_frame": 21351
+    },
+    {
+      "id": "c12",
+      "title": "Môi trường mong manh, sự sống bền bỉ",
+      "start": 711.7,
+      "end": 772.4333333333333,
+      "start_frame": 21351,
+      "end_frame": 23173
+    },
+    {
+      "id": "c13",
+      "title": "Bí mật nằm trong mối cộng sinh",
+      "start": 772.4333333333333,
+      "end": 840.0,
+      "start_frame": 23173,
+      "end_frame": 25200
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 10.548666666666668,
+      "text": "Ở đáy Thái Bình Dương, một cảnh tượng dường như không thuộc về thế giới này xuất hiện trong ánh đèn của tàu lặn: hàng trăm chiếc ống trắng vươn lên giữa đá tối."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 10.961291666666666,
+      "end": 16.653958333333332,
+      "text": "Trên đầu mỗi chiếc ống là một tán đỏ thẫm, mềm mại như một bông hoa dưới nước. Nhưng đây không phải thực vật, cũng không phải san hô đang bắt mồi."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 17.066583333333334,
+      "end": 24.261,
+      "text": "Chủ nhân của những chiếc ống ấy là giun ống khổng lồ, tên khoa học Riftia pachyptila. Chúng thuộc nhóm giun đốt, có họ hàng xa với những con giun quen thuộc."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 24.673625,
+      "end": 30.960833333333333,
+      "text": "Điều đáng ngạc nhiên không chỉ là kích thước. Khi trưởng thành, con vật không có miệng, không có ruột và không ăn theo cách mà chúng ta thường hình dung ở động vật."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 31.373458333333332,
+      "end": 37.45075,
+      "text": "Thế nhưng nó có thể sinh trưởng giữa một cộng đồng đông đúc, ngay bên nơi nước nóng chứa các chất hòa tan trào ra từ những khe nứt của đáy biển."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 37.863375,
+      "end": 44.14683333333333,
+      "text": "Câu chuyện hôm nay sẽ đi từ cảnh quan ấy, tới cấu tạo của con vật, rồi tới thế giới vô hình của những vi khuẩn mà nó nuôi dưỡng bên trong cơ thể."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 44.55945833333333,
+      "end": 51.040729166666665,
+      "text": "Các cảnh chuyển động là minh họa ba chiều, được xây dựng từ đặc điểm sinh học của loài. Chúng không phải hình ảnh ghi lại một cá thể hay một chuyến lặn có thật."
+    },
+    {
+      "id": "l007",
+      "chapter": "c00",
+      "start": 51.453354166666664,
+      "end": 57.40827083333333,
+      "text": "Hãy bắt đầu bằng câu hỏi quan trọng nhất: nếu một con vật không có đường tiêu hóa, điều gì cung cấp vật chất và năng lượng để nuôi cả cơ thể của nó?"
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 59.40827083333333,
+      "end": 65.68541666666667,
+      "text": "Ở những vùng hai mảng kiến tạo tách nhau, nước biển có thể len vào các khe của lớp vỏ đại dương, đi xuống những vùng đá được nung nóng từ sâu bên dưới."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 66.09804166666666,
+      "end": 72.50704166666667,
+      "text": "Trên đường di chuyển, nước nóng phản ứng với khoáng vật trong đá. Thành phần hóa học của nó thay đổi, và khi gặp đường thoát, chất lưu trồi lên trở lại đáy biển."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 72.91966666666667,
+      "end": 79.79377083333334,
+      "text": "Các hệ thống thủy nhiệt tập trung ở nhiều khu vực khác nhau, không chỉ tại một đại dương. Tuy nhiên, không phải mọi khu vực đó đều có giun ống Riftia khổng lồ."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 80.20639583333333,
+      "end": 87.20902083333333,
+      "text": "Loài trong tập phim này đặc biệt gắn với các hệ sinh thái thủy nhiệt ở phía đông Thái Bình Dương, trong đó có vùng sống núi Đông Thái Bình Dương và vùng Galápagos."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 87.62164583333333,
+      "end": 93.77485416666667,
+      "text": "Ở độ sâu ấy, ánh sáng hữu ích cho quang hợp đã biến mất từ rất lâu. Nước quanh đáy thường lạnh, còn chất lưu mới thoát ra có thể nóng hơn rất nhiều."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 94.18747916666666,
+      "end": 100.73608333333334,
+      "text": "Sự chênh lệch giữa nước xung quanh và chất lưu thủy nhiệt không đồng đều. Một đường nứt nhỏ đôi khi cung cấp một dòng nước chỉ ấm lên vừa phải quanh các sinh vật."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 101.14870833333333,
+      "end": 107.88835416666667,
+      "text": "Chính các vùng chuyển tiếp đó mới là trọng tâm của câu chuyện. Giun ống không chọn phần nóng nhất của một vòi phun để sinh sống, như một số hình dung phổ biến."
+    },
+    {
+      "id": "l015",
+      "chapter": "c01",
+      "start": 108.30097916666666,
+      "end": 115.1078125,
+      "text": "Một cụm giun bám trên đá cần nguồn hóa chất được bổ sung, đồng thời cần nước biển xung quanh. Nếu các yếu tố này tách rời, hệ cộng sinh khó hoạt động lâu dài."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 117.1078125,
+      "end": 123.32572916666666,
+      "text": "Khi nhìn một miệng phun có màu đen, chúng ta dễ liên tưởng tới khói bốc lên từ một ngọn lửa. Dưới biển sâu, hình ảnh tương tự có nguồn gốc hoàn toàn khác."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 123.73835416666667,
+      "end": 130.54591666666667,
+      "text": "Chất lưu thủy nhiệt nóng mang theo các chất hòa tan. Khi nó tiếp xúc với nước biển lạnh, khoáng vật kết tủa thành những hạt rất nhỏ mà ánh đèn có thể chiếu thấy."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 130.95854166666666,
+      "end": 137.44208333333333,
+      "text": "Những hạt khoáng lơ lửng tạo ra cột chất lưu tối màu của nhiều ống khói đen; các chất khoáng cũng có thể tích tụ quanh lỗ thoát, dần xây dựng những vách đá."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 137.85470833333332,
+      "end": 144.46358333333333,
+      "text": "Không có một ngọn lửa nào cần cháy tại đó. Dòng vật chất đi lên, hòa với nước xung quanh, có thể bị đẩy lệch bởi dòng chảy và tạo thành những cấu trúc lớn."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 144.87620833333332,
+      "end": 151.81941666666665,
+      "text": "Nhiệt độ chất lưu ở một số miệng phun vượt ba trăm độ C, nhưng con số này không mô tả nhiệt độ cơ thể giun, cũng không phải nhiệt độ của toàn bộ sinh cảnh."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 152.23204166666667,
+      "end": 158.5793125,
+      "text": "Áp lực lớn ở biển sâu góp phần làm nước nóng tồn tại dưới dạng chất lưu mà không sôi giống như nước trong nồi trên mặt đất, trong những điều kiện nhất định."
+    },
+    {
+      "id": "l022",
+      "chapter": "c02",
+      "start": 158.9919375,
+      "end": 165.20560416666666,
+      "text": "Trong minh họa bên cạnh, cột tối chỉ đại diện cho các hạt khoáng. Màu sắc, tốc độ hay kích thước của nó không phải kết quả đo từ một địa điểm cụ thể."
+    },
+    {
+      "id": "l023",
+      "chapter": "c02",
+      "start": 165.61822916666668,
+      "end": 172.09195833333334,
+      "text": "Điều cần ghi nhớ là sự khác biệt giữa nơi chất lưu thoát mạnh, và nơi nó đã hòa trộn với nước biển. Những sinh vật lớn thường khai thác môi trường đã hòa trộn."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 174.09195833333334,
+      "end": 180.63791666666665,
+      "text": "Mỗi chiếc ống dài màu trắng trong cụm giun là một cấu trúc bảo vệ do con vật tạo ra. Khi quan sát từ ngoài, phần lớn cơ thể bị che khuất bên trong."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 181.05054166666667,
+      "end": 187.59541666666667,
+      "text": "Ống không phải bộ xương hóa thạch của một sinh vật đã chết, nếu còn chủ nhân đang sống trong đó. Nó là nơi giun cư trú, giúp chống lại tác động cơ học."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 188.00804166666666,
+      "end": 194.81764583333333,
+      "text": "Những cá thể trưởng thành có thể có ống dài hơn một mét. Kích cỡ quan sát được khác nhau tùy cá thể và điều kiện sống, vì vậy một hình dựng không đại diện tất cả."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 195.23027083333332,
+      "end": 201.64666666666668,
+      "text": "Bên trên là tán có nhiều cấu trúc nhỏ như lông, tạo một diện tích tiếp xúc rộng với nước. Phần đỏ đặc trưng là bộ phận của động vật, không phải cánh hoa."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 202.05929166666667,
+      "end": 208.606125,
+      "text": "Khi bị quấy nhiễu, giun có thể thu phần tán vào trong ống. Nó không bơi ra khỏi ống để tìm nơi khác; cá thể trưởng thành sống bám, khác nhiều giun sống tự do."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 209.01875,
+      "end": 215.56266666666667,
+      "text": "Nhìn cả cụm, các tán đỏ có thể nghiêng theo những hướng khác nhau, cao thấp khác nhau. Những chiếc ống chen nhau quanh đá tạo ra một dạng kiến trúc sinh học."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 215.97529166666666,
+      "end": 222.51191666666668,
+      "text": "Nằm trong ống, giun có các vùng cơ thể chuyên hóa. Phần cơ thể dài chứa cơ quan cho vi khuẩn cộng sinh trú ngụ; đó là bộ phận có vai trò đặc biệt quan trọng."
+    },
+    {
+      "id": "l031",
+      "chapter": "c03",
+      "start": 222.92454166666667,
+      "end": 229.25927083333335,
+      "text": "Vẻ ngoài chỉ cho thấy một phần câu chuyện. Để hiểu sự sống của giun, chúng ta phải nhìn từ tán đỏ, đi theo những chất mà nó lấy từ nước vào cơ thể."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 231.25927083333335,
+      "end": 238.06445833333333,
+      "text": "Tán đỏ của Riftia không chỉ giúp phân biệt con vật trong một thước phim biển sâu. Đây là bề mặt trao đổi với môi trường, nơi các chất cần thiết có thể đi vào."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 238.47708333333333,
+      "end": 245.939625,
+      "text": "Máu lưu thông trong tán mang lại màu đỏ nổi bật. Các phân tử hemoglobin trong hệ tuần hoàn của giun có khả năng liên quan đến vận chuyển ôxy và lưu huỳnh dạng sulfide."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 246.35225,
+      "end": 253.28127083333334,
+      "text": "Đối với đa số động vật, sulfide gây trở ngại cho hoạt động tế bào. Tuy vậy, trong mối cộng sinh của Riftia, nó lại là một nguyên liệu quan trọng của vi khuẩn."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 253.69389583333333,
+      "end": 259.92035416666664,
+      "text": "Vấn đề không phải là để mọi tế bào tiếp xúc với sulfide tùy ý. Giun cần vận chuyển các chất tới nơi sử dụng bằng những cơ chế sinh lý chuyên biệt."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 260.3329791666667,
+      "end": 266.9458333333333,
+      "text": "Ôxy thường được bổ sung từ nước biển xung quanh, còn các chất khử có nguồn từ dòng thủy nhiệt. Hai nguồn này có thể gặp nhau trong môi trường nơi giun cư trú."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 267.3584583333333,
+      "end": 274.09560416666665,
+      "text": "Tán tiếp xúc với nước, rồi hệ tuần hoàn đưa các chất tới cơ quan bên trong. Nhìn trên sơ đồ, đây là một con đường cung ứng chứ không phải cách giun nuốt thức ăn."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 274.5082291666667,
+      "end": 281.63366666666667,
+      "text": "Thành công của cơ chế đó còn phụ thuộc tốc độ chất lưu, nhiệt độ, hàm lượng chất hòa tan và hoạt động của chính sinh vật. Không thể suy ra chỉ bằng độ đỏ của tán."
+    },
+    {
+      "id": "l039",
+      "chapter": "c04",
+      "start": 282.04629166666666,
+      "end": 288.1956666666667,
+      "text": "Trong cảnh tái dựng, động tác của các tán được giản lược để minh họa sự dao động và khả năng thu lại. Chúng không phải dữ liệu đo vận động tại hiện trường."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 290.1956666666667,
+      "end": 297.26658333333336,
+      "text": "Nếu có thể quan sát cơ thể một con Riftia từ bên trong, chúng ta sẽ gặp một cơ quan thường được gọi là trophosome, chứa những tế bào mang vi khuẩn cộng sinh."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 297.67920833333335,
+      "end": 303.89079166666664,
+      "text": "Đây không phải dạ dày chứa thức ăn đang tiêu hóa. Đây là nơi diễn ra một sự hợp tác hóa học giữa hai dạng sống khác nhau, một động vật và các vi khuẩn."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 304.3034166666667,
+      "end": 311.1095625,
+      "text": "Các nhà khoa học từ lâu đã biết những động vật có cơ thể phức tạp cần các chất hữu cơ. Câu hỏi là những chất ấy được tạo ra và chuyển tới bằng cách nào."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 311.5221875,
+      "end": 318.0637708333333,
+      "text": "Năm một nghìn chín trăm tám mươi mốt, Cavanaugh và các cộng sự công bố bằng chứng mô học và enzyme gợi ý mối cộng sinh với vi sinh vật oxy hóa lưu huỳnh."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 318.47639583333336,
+      "end": 324.88345833333335,
+      "text": "Phát hiện ấy giúp giải thích điều tưởng như nghịch lý: một động vật trưởng thành không còn hệ tiêu hóa vẫn có nguồn vật chất hữu cơ ngay bên trong cơ thể mình."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 325.29608333333334,
+      "end": 332.1650625,
+      "text": "Vi khuẩn sử dụng năng lượng thu được từ các phản ứng hóa học để hỗ trợ quá trình cố định carbon vô cơ thành chất hữu cơ. Giun phụ thuộc vào sản phẩm của chúng."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 332.5776875,
+      "end": 339.0587708333333,
+      "text": "Đổi lại, cơ thể giun cung cấp nơi ở và vận chuyển nguồn nguyên liệu cho vi khuẩn. Mối quan hệ đó không phải hai sinh vật chỉ tình cờ sống cạnh nhau trên đá."
+    },
+    {
+      "id": "l047",
+      "chapter": "c05",
+      "start": 339.47139583333336,
+      "end": 346.20325,
+      "text": "Sơ đồ minh họa các vùng cơ thể chỉ trình bày nguyên lý này, không thể hiện đầy đủ kích thước cơ quan, cấu trúc tế bào hay các con đường trao đổi chất chi tiết."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 348.20325,
+      "end": 355.0752708333333,
+      "text": "Trên mặt đất, cây xanh dùng năng lượng ánh sáng để tạo chất hữu cơ từ carbon dioxide và nước. Đó là một cơ chế rất quen thuộc trong chuỗi thức ăn của chúng ta."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 355.4878958333333,
+      "end": 362.2289375,
+      "text": "Tại nhiều cộng đồng thủy nhiệt, vi sinh vật thực hiện một vai trò tương tự về mặt cung cấp chất hữu cơ, nhưng nguồn năng lượng mà chúng sử dụng là các phản ứng hóa học."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 362.6415625,
+      "end": 369.5108125,
+      "text": "Chúng ta gọi một hình thức của quá trình này là hóa tổng hợp. Nói đơn giản, vi khuẩn khai thác năng lượng từ việc biến đổi chất hóa học, thay vì thu năng lượng mặt trời."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 369.9234375,
+      "end": 377.9664583333333,
+      "text": "Ở hệ cộng sinh Riftia, vi khuẩn oxy hóa sulfide sử dụng nguồn năng lượng này cho quá trình cố định carbon. Chất hữu cơ được tạo thành có thể đóng góp vào sinh trưởng của vật chủ."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 378.3790833333333,
+      "end": 384.86195833333335,
+      "text": "Điều đó không có nghĩa là giun ăn đá, uống khói, hay sống chỉ nhờ nước nóng. Phản ứng cần những chất thích hợp, và hệ trao đổi của động vật vẫn phải hoạt động."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 385.27458333333334,
+      "end": 392.73766666666666,
+      "text": "Carbon dioxide là nguồn carbon vô cơ, sulfide là một nguồn năng lượng hóa học, còn ôxy có thể đóng vai trò trong chuỗi phản ứng. Ba yếu tố không đồng nghĩa với nhau."
+    },
+    {
+      "id": "l054",
+      "chapter": "c06",
+      "start": 393.15029166666665,
+      "end": 399.8955625,
+      "text": "Hệ sinh thái này cũng không hoàn toàn tách khỏi mọi tác động của mặt biển: ôxy trong nước đại dương chịu ảnh hưởng của các quá trình ở vùng có ánh sáng và sự lưu thông."
+    },
+    {
+      "id": "l055",
+      "chapter": "c06",
+      "start": 400.3081875,
+      "end": 407.44385416666665,
+      "text": "Điểm khác biệt quan trọng là nguồn sản xuất chất hữu cơ tại chính nơi này. Sức sống của rừng giun được nâng đỡ bởi hoạt động vi sinh vật trong môi trường không có ánh sáng."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 409.44385416666665,
+      "end": 415.9904583333333,
+      "text": "Một mối cộng sinh bắt buộc đặt ra câu hỏi nữa: nếu giun con sinh ra mà chưa có vi khuẩn thích hợp, nó lấy đối tác của mình từ đâu để trưởng thành?"
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 416.4030833333333,
+      "end": 423.8545625,
+      "text": "Nghiên cứu đăng trên Nature năm hai nghìn không trăm lẻ sáu của Nussbaumer, Fisher và Bright đã cung cấp dữ liệu về quá trình truyền vi khuẩn cộng sinh ở giun ống thủy nhiệt."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 424.2671875,
+      "end": 431.13941666666665,
+      "text": "Ở những giun ống được nghiên cứu, ấu trùng ban đầu không mang vi khuẩn cộng sinh. Chúng có hệ tiêu hóa tạm thời, khác rõ rệt với cơ thể khi đã phát triển trưởng thành."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 431.55204166666664,
+      "end": 438.5535625,
+      "text": "Sau khi ấu trùng định cư, các vi khuẩn đặc hiệu có thể xâm nhập qua vùng da. Qua các giai đoạn phát triển, cơ quan mang vi khuẩn được thiết lập bên trong vật chủ."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 438.9661875,
+      "end": 445.63604166666664,
+      "text": "Nghiên cứu cũng mô tả sự thay đổi của các mô trong quá trình này. Một phần cơ thể từng có nhiệm vụ ban đầu không còn giữ vai trò cũ khi con giun lớn lên."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 446.0486666666667,
+      "end": 453.1781041666667,
+      "text": "Vì thế, hình ảnh giun trưởng thành không có ruột không nên được dùng để tuyên bố mọi giai đoạn sống của giun đều giống như nhau. Sự thay đổi phát triển chính là điểm đáng chú ý."
+    },
+    {
+      "id": "l062",
+      "chapter": "c07",
+      "start": 453.5907291666667,
+      "end": 460.858125,
+      "text": "Để duy trì một quần thể, thế hệ mới phải gặp được một nơi định cư phù hợp cùng các vi khuẩn cần thiết. Việc đó phụ thuộc vào quá trình phát tán và sinh thái của từng nơi."
+    },
+    {
+      "id": "l063",
+      "chapter": "c07",
+      "start": 461.27075,
+      "end": 467.88135416666665,
+      "text": "Sơ đồ trên màn hình mô tả các bước khái quát từ ấu trùng đến cộng sinh. Đây là giải thích dựa trên nghiên cứu, không phải ảnh hiển vi của một cá thể được theo dõi."
+    },
+    {
+      "id": "l064",
+      "chapter": "c08",
+      "start": 469.88135416666665,
+      "end": 476.428625,
+      "text": "Miệng phun thủy nhiệt không phải một nguồn nước có cường độ cố định qua hàng thế kỷ. Dòng chất lưu có thể biến đổi theo hoạt động địa chất và đường đi trong đá."
+    },
+    {
+      "id": "l065",
+      "chapter": "c08",
+      "start": 476.84125,
+      "end": 483.77539583333333,
+      "text": "Một số khe thoát suy yếu; những khe khác có thể xuất hiện. Nhiệt độ và thành phần hóa học quanh một cụm động vật vì vậy có thể thay đổi ngay cả khi các ống vẫn còn."
+    },
+    {
+      "id": "l066",
+      "chapter": "c08",
+      "start": 484.1880208333333,
+      "end": 491.5790625,
+      "text": "Nếu dòng cung cấp sulfide bị giảm mạnh và kéo dài, vi khuẩn cần nguồn năng lượng đó sẽ gặp khó khăn. Giun trưởng thành không thể đơn giản rời ống để đi tìm bữa ăn mới."
+    },
+    {
+      "id": "l067",
+      "chapter": "c08",
+      "start": 491.9916875,
+      "end": 498.7325625,
+      "text": "Tuy nhiên, một khu vực mới có dòng thủy nhiệt thuận lợi có thể được định cư bởi ấu trùng phát tán trong nước. Những cộng đồng mới dần hình thành trên nền đá còn trống."
+    },
+    {
+      "id": "l068",
+      "chapter": "c08",
+      "start": 499.1451875,
+      "end": 506.1497083333333,
+      "text": "Tốc độ sinh trưởng của giun ống trong điều kiện thuận lợi có thể rất nhanh, điều được các nhà khoa học ghi nhận ở những vùng thủy nhiệt mới. Không nên dùng một tốc độ cho mọi nơi."
+    },
+    {
+      "id": "l069",
+      "chapter": "c08",
+      "start": 506.56233333333336,
+      "end": 513.961125,
+      "text": "Những quan sát theo thời gian giúp phân biệt giữa một cụm chỉ tăng trưởng và cả hệ sinh thái đang chuyển đổi. Số lượng, kích thước, loài xuất hiện và dòng chất lưu đều cần được theo dõi."
+    },
+    {
+      "id": "l070",
+      "chapter": "c08",
+      "start": 514.37375,
+      "end": 521.2506041666667,
+      "text": "Trong minh họa này, các cụm có độ cao khác nhau cho thấy ý tưởng về sự định cư và phát triển. Chúng không phải chuỗi thời gian đã đo của một đợt phun trào cụ thể."
+    },
+    {
+      "id": "l071",
+      "chapter": "c08",
+      "start": 521.6632291666666,
+      "end": 528.6695625,
+      "text": "Đáy đại dương có thể thay đổi chậm với mắt người, nhưng đối với cộng đồng sống phụ thuộc suối nóng, sự dịch chuyển của các dòng chất lưu có thể quyết định toàn bộ tương lai."
+    },
+    {
+      "id": "l072",
+      "chapter": "c09",
+      "start": 530.6695625,
+      "end": 536.9572916666667,
+      "text": "Giun ống là một trong các biểu tượng dễ nhận thấy nhất của miệng phun phía đông Thái Bình Dương, nhưng nó chỉ là một phần của mạng lưới sinh vật phức tạp tại đó."
+    },
+    {
+      "id": "l073",
+      "chapter": "c09",
+      "start": 537.3699166666667,
+      "end": 544.4382916666667,
+      "text": "Có những loài hai mảnh vỏ, động vật chân bụng, giáp xác và các nhóm giun khác. Thành phần cộng đồng phụ thuộc vùng địa lý, độ sâu, chất lưu và lịch sử của miệng phun."
+    },
+    {
+      "id": "l074",
+      "chapter": "c09",
+      "start": 544.8509166666666,
+      "end": 551.5877083333334,
+      "text": "Một số loài có mối quan hệ với vi khuẩn cộng sinh theo cách riêng. Những loài khác kiếm ăn bằng cách thu thập vi sinh vật, ăn chất hữu cơ, săn mồi hoặc ăn xác."
+    },
+    {
+      "id": "l075",
+      "chapter": "c09",
+      "start": 552.0003333333333,
+      "end": 559.2017291666667,
+      "text": "Vì thế, không nên áp dụng cơ chế sinh sống của Riftia cho mọi động vật tại miệng phun. Vi khuẩn có thể nuôi một vật chủ, hoặc trở thành nguồn thức ăn của sinh vật khác."
+    },
+    {
+      "id": "l076",
+      "chapter": "c09",
+      "start": 559.6143541666667,
+      "end": 566.6795625,
+      "text": "Các ống giun tạo thêm bề mặt và những khoảng trống, làm cho cảnh quan quanh đá trở nên phức tạp. Một nơi có nhiều ống chưa chắc có cùng thành phần loài ở mọi độ cao."
+    },
+    {
+      "id": "l077",
+      "chapter": "c09",
+      "start": 567.0921875,
+      "end": 574.2967083333333,
+      "text": "Chất lưu, vi sinh vật và các loài động vật liên kết với nhau thành một mạng trao đổi vật chất. Những loài săn mồi vẫn phụ thuộc gián tiếp vào nguồn sản xuất chất hữu cơ ở đáy."
+    },
+    {
+      "id": "l078",
+      "chapter": "c09",
+      "start": 574.7093333333333,
+      "end": 581.3865833333333,
+      "text": "Giữa các địa điểm khác nhau, mô hình cộng đồng cũng có thể khác biệt rõ rệt. Mỗi miệng phun giống một hòn đảo sinh thái nhỏ, nhưng không nhất thiết tách biệt hoàn toàn."
+    },
+    {
+      "id": "l079",
+      "chapter": "c09",
+      "start": 581.7992083333334,
+      "end": 588.8107083333333,
+      "text": "Muốn hiểu một mạng lưới như vậy, nhà khoa học không chỉ đếm sinh vật. Họ còn khảo sát môi trường, phân tích mẫu vật và tìm hiểu nguồn carbon của các thành viên trong cộng đồng."
+    },
+    {
+      "id": "l080",
+      "chapter": "c10",
+      "start": 590.8107083333333,
+      "end": 597.6697291666667,
+      "text": "Năm một nghìn chín trăm bảy mươi bảy, những chuyến thám hiểm ở vùng nứt Galápagos phát hiện các miệng phun thủy nhiệt cùng cộng đồng động vật đông đúc ở biển sâu."
+    },
+    {
+      "id": "l081",
+      "chapter": "c10",
+      "start": 598.0823541666666,
+      "end": 604.6276041666666,
+      "text": "Các nhà nghiên cứu từng kỳ vọng đáy biển xa ánh sáng và xa bờ có lượng thức ăn hạn chế. Sự tồn tại của những cộng đồng này đã mở ra một hướng nghiên cứu lớn."
+    },
+    {
+      "id": "l082",
+      "chapter": "c10",
+      "start": 605.0402291666667,
+      "end": 611.8438958333334,
+      "text": "Điều mới mẻ không phải sự tồn tại của động vật dưới biển sâu, vốn đã được biết tới, mà là một hệ thống sản xuất chất hữu cơ liên quan trực tiếp tới các nguồn hóa học."
+    },
+    {
+      "id": "l083",
+      "chapter": "c10",
+      "start": 612.2565208333333,
+      "end": 619.5797083333333,
+      "text": "Để giải thích nó, quan sát hình ảnh thôi không đủ. Các nhà địa chất, sinh vật học và hóa sinh phải liên kết dữ liệu về cấu trúc đá, chất lưu, cơ thể và vi sinh vật."
+    },
+    {
+      "id": "l084",
+      "chapter": "c10",
+      "start": 619.9923333333334,
+      "end": 626.8026041666667,
+      "text": "Bài báo của Cavanaugh và đồng nghiệp năm một nghìn chín trăm tám mươi mốt là một bước quan trọng, từ quan sát những tế bào bất thường tới giả thuyết cộng sinh hóa tự dưỡng."
+    },
+    {
+      "id": "l085",
+      "chapter": "c10",
+      "start": 627.2152291666666,
+      "end": 633.8202916666667,
+      "text": "Những nghiên cứu tiếp theo mới giúp hiểu cụ thể hơn về quá trình trao đổi các chất và cơ chế hình thành mối liên kết giữa giun với vi khuẩn ở từng giai đoạn sống."
+    },
+    {
+      "id": "l086",
+      "chapter": "c10",
+      "start": 634.2329166666667,
+      "end": 641.88075,
+      "text": "Cũng nên phân biệt thời điểm phát hiện một hệ sinh thái với thời điểm hình thành hiểu biết khoa học về nó. Kiến thức hiện tại là kết quả của nhiều công trình, không phải một sự kiện duy nhất."
+    },
+    {
+      "id": "l087",
+      "chapter": "c10",
+      "start": 642.293375,
+      "end": 648.9596041666666,
+      "text": "Chính vì vậy, vùng thủy nhiệt vẫn hấp dẫn. Nó nối địa chất của hành tinh với sự sống theo một cách trực quan mà trước đó khó có thể quan sát bằng mắt thường."
+    },
+    {
+      "id": "l088",
+      "chapter": "c11",
+      "start": 650.9596041666666,
+      "end": 658.024,
+      "text": "Để ghi nhận đời sống ở đáy biển, robot lặn hoặc tàu lặn nghiên cứu có thể mang camera, thiết bị chiếu sáng và dụng cụ lấy mẫu trở lại nơi con người không thể trực tiếp sống."
+    },
+    {
+      "id": "l089",
+      "chapter": "c11",
+      "start": 658.436625,
+      "end": 665.2447291666666,
+      "text": "Hình ảnh cho biết ống giun ở đâu, tán mở hay thu lại, và các cụm nằm gần vùng chất lưu như thế nào. Một lát cắt thời gian không cho biết toàn bộ tuổi đời."
+    },
+    {
+      "id": "l090",
+      "chapter": "c11",
+      "start": 665.6573541666667,
+      "end": 673.4464375,
+      "text": "Thiết bị đo nhiệt độ và hóa học có thể cho biết điều kiện quanh sinh vật tại các vị trí cụ thể. Điều kiện chỉ cách đó vài centimet có thể khác, nên cách lấy mẫu rất quan trọng."
+    },
+    {
+      "id": "l091",
+      "chapter": "c11",
+      "start": 673.8590625,
+      "end": 680.8533333333334,
+      "text": "Mẫu mô giúp kiểm tra cấu trúc tế bào, thành phần vi khuẩn và hoạt động trao đổi chất. Các phương pháp khác nhau kiểm chứng hoặc bổ sung những điều đã suy ra từ hình ảnh."
+    },
+    {
+      "id": "l092",
+      "chapter": "c11",
+      "start": 681.2659583333333,
+      "end": 688.0046458333334,
+      "text": "Một ống dài nhìn thấy trên màn hình không cho biết chính xác kích cỡ nếu chưa có thang đo đáng tin cậy. Tương tự, màu đỏ không trực tiếp cho biết nồng độ các chất hòa tan."
+    },
+    {
+      "id": "l093",
+      "chapter": "c11",
+      "start": 688.4172708333333,
+      "end": 696.3394166666667,
+      "text": "Cảnh quay trong tập phim thể hiện tán, ống và dòng hạt dựa trên nguồn tham khảo. Không có số đo hiện trường nào về tốc độ dao động, độ dày khoáng hay vị trí của từng giun được tái hiện."
+    },
+    {
+      "id": "l094",
+      "chapter": "c11",
+      "start": 696.7520416666666,
+      "end": 703.8165208333334,
+      "text": "Khi còn thiếu chứng cứ về biến số cụ thể, điều tốt nhất là ghi rõ giới hạn. Một mô hình đẹp không thay thế được dữ liệu, dù nó có thể giúp hình dung nguyên lý."
+    },
+    {
+      "id": "l095",
+      "chapter": "c11",
+      "start": 704.2291458333333,
+      "end": 710.6917291666666,
+      "text": "Trong khoa học biển sâu, nhận ra điều chưa biết cũng quan trọng như tìm ra một lời giải. Đó là cách các chuyến khảo sát tiếp theo được đặt câu hỏi rõ ràng hơn."
+    },
+    {
+      "id": "l096",
+      "chapter": "c12",
+      "start": 712.6917291666666,
+      "end": 719.2974375,
+      "text": "Những gì xảy ra tại miệng phun nhắc chúng ta rằng sinh vật có thể thích nghi với một phạm vi điều kiện rất khác so với nơi con người sinh sống trên mặt đất."
+    },
+    {
+      "id": "l097",
+      "chapter": "c12",
+      "start": 719.7100625,
+      "end": 726.5196458333334,
+      "text": "Tuy vậy, thích nghi không đồng nghĩa chịu đựng được mọi nhiệt độ hoặc mọi chất hóa học. Giun ống vẫn có những giới hạn sinh lý, cần cân bằng nước biển và nguồn nguyên liệu."
+    },
+    {
+      "id": "l098",
+      "chapter": "c12",
+      "start": 726.9322708333333,
+      "end": 734.0568333333333,
+      "text": "Một cụm nhìn khỏe mạnh lúc này có thể suy giảm khi vị trí dòng phun thay đổi. Những giun đã định cư khó dịch chuyển, nên sự tồn tại của quần thể còn dựa vào thế hệ mới."
+    },
+    {
+      "id": "l099",
+      "chapter": "c12",
+      "start": 734.4694583333334,
+      "end": 741.4769166666666,
+      "text": "Sự phân tán của ấu trùng, những nơi có thể định cư và sự hiện diện của vi khuẩn phù hợp liên quan tới khả năng tái lập cộng đồng. Không phải mọi nơi mới đều được định cư."
+    },
+    {
+      "id": "l100",
+      "chapter": "c12",
+      "start": 741.8895416666667,
+      "end": 749.0971458333333,
+      "text": "Các nhà khoa học quan tâm tới việc quan sát lâu dài, bởi các miệng phun là nơi kiểm tra mối liên hệ giữa biến đổi địa chất, hoạt động vi sinh vật và đáp ứng của động vật."
+    },
+    {
+      "id": "l101",
+      "chapter": "c12",
+      "start": 749.5097708333333,
+      "end": 756.8439583333334,
+      "text": "Khảo sát thận trọng giúp hạn chế tác động trực tiếp tới các cộng đồng nhỏ. Việc đo và ghi lại điều kiện trước khi môi trường thay đổi là một phần quan trọng của việc tìm hiểu chúng."
+    },
+    {
+      "id": "l102",
+      "chapter": "c12",
+      "start": 757.2565833333333,
+      "end": 763.8035,
+      "text": "Hình dung một rừng giun như một hệ thống sống thay vì tập hợp vật trang trí kỳ lạ, ta thấy mỗi phần đều phụ thuộc vào những quá trình đang diễn ra ở phía dưới."
+    },
+    {
+      "id": "l103",
+      "chapter": "c12",
+      "start": 764.216125,
+      "end": 771.4190833333333,
+      "text": "Sự bền bỉ của những sinh vật này nằm ở cách chúng tận dụng được nguồn năng lượng phù hợp và hợp tác với đối tác vi sinh vật, chứ không phải ở năng lực chống lại mọi biến động."
+    },
+    {
+      "id": "l104",
+      "chapter": "c13",
+      "start": 773.4190833333333,
+      "end": 779.7002291666666,
+      "text": "Chúng ta quay trở lại nơi bắt đầu, với những ống trắng và tán đỏ vươn khỏi nền đá. Hình ảnh đó giờ đây không còn giống một khu rừng kỳ lạ thiếu lời giải."
+    },
+    {
+      "id": "l105",
+      "chapter": "c13",
+      "start": 780.1128541666667,
+      "end": 787.1203541666666,
+      "text": "Riftia là một động vật sống bám. Cơ thể trưởng thành không có hệ tiêu hóa, nhưng có một hệ tuần hoàn vận chuyển nguyên liệu và cơ quan chứa những vi khuẩn cộng sinh chuyên biệt."
+    },
+    {
+      "id": "l106",
+      "chapter": "c13",
+      "start": 787.5329791666667,
+      "end": 794.2072083333334,
+      "text": "Năng lượng của những phản ứng hóa học hỗ trợ vi khuẩn tạo chất hữu cơ. Những chất đó nuôi vật chủ, trong khi vật chủ cung cấp một môi trường và nguồn nguyên liệu cho chúng."
+    },
+    {
+      "id": "l107",
+      "chapter": "c13",
+      "start": 794.6198333333333,
+      "end": 801.8794583333333,
+      "text": "Mỗi chiếc ống cho thấy kết quả của sự kết hợp giữa sinh lý động vật, hoạt động vi khuẩn và dòng chất lưu của đáy biển. Nếu thiếu một mắt xích, sự sống trở nên khó duy trì."
+    },
+    {
+      "id": "l108",
+      "chapter": "c13",
+      "start": 802.2920833333334,
+      "end": 810.60375,
+      "text": "Các nghiên cứu của Cavanaugh và cộng sự, của Nussbaumer, Fisher và Bright, cùng tài liệu của NOAA giúp chúng ta phân biệt dữ kiện có cơ sở với những hình ảnh chỉ mang tính minh họa."
+    },
+    {
+      "id": "l109",
+      "chapter": "c13",
+      "start": 811.016375,
+      "end": 818.2132083333333,
+      "text": "Kích thước cá thể, sự dịch chuyển tán và cấu trúc miệng phun trên màn hình vẫn là tái dựng giản lược. Chúng không chứng minh các tốc độ sinh trưởng, vận động hoặc hóa học cụ thể."
+    },
+    {
+      "id": "l110",
+      "chapter": "c13",
+      "start": 818.6258333333334,
+      "end": 825.3005208333333,
+      "text": "Điều kỳ diệu nhất không nằm ở sức nóng dữ dội của vòi phun, mà ở phần nước trộn nơi các sinh vật lớn và vi sinh vật có thể khai thác nguồn năng lượng hóa học."
+    },
+    {
+      "id": "l111",
+      "chapter": "c13",
+      "start": 825.7131458333333,
+      "end": 832.0008333333334,
+      "text": "Trong bóng tối của đại dương, sự sống không cần đi theo những hình thức quen thuộc của chúng ta. Giun ống khổng lồ là một lời nhắc sống động về khả năng đó."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.9,
+  "audio_seconds": 57.532421054,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "colony1",
+      "source": "colony1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "plume1",
+      "source": "plume1",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1752
+    },
+    {
+      "name": "chapter1",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 1752,
+      "end_frame": 1872
+    },
+    {
+      "name": "mix1",
+      "source": "mix1",
+      "chapter": "c01",
+      "start_frame": 1872,
+      "end_frame": 2112
+    },
+    {
+      "name": "ridge",
+      "source": "ridge",
+      "chapter": "c01",
+      "start_frame": 2112,
+      "end_frame": 2352
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c01",
+      "start_frame": 2352,
+      "end_frame": 2592
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c01",
+      "start_frame": 2592,
+      "end_frame": 2832
+    },
+    {
+      "name": "colony2",
+      "source": "colony2",
+      "chapter": "c01",
+      "start_frame": 2832,
+      "end_frame": 3072
+    },
+    {
+      "name": "mix0",
+      "source": "mix0",
+      "chapter": "c01",
+      "start_frame": 3072,
+      "end_frame": 3312
+    },
+    {
+      "name": "ridge",
+      "source": "ridge",
+      "chapter": "c01",
+      "start_frame": 3312,
+      "end_frame": 3483
+    },
+    {
+      "name": "chapter2",
+      "source": "vent0",
+      "chapter": "c02",
+      "start_frame": 3483,
+      "end_frame": 3603
+    },
+    {
+      "name": "vent1",
+      "source": "vent1",
+      "chapter": "c02",
+      "start_frame": 3603,
+      "end_frame": 3843
+    },
+    {
+      "name": "chimney",
+      "source": "chimney",
+      "chapter": "c02",
+      "start_frame": 3843,
+      "end_frame": 4083
+    },
+    {
+      "name": "mix0",
+      "source": "mix0",
+      "chapter": "c02",
+      "start_frame": 4083,
+      "end_frame": 4323
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c02",
+      "start_frame": 4323,
+      "end_frame": 4563
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c02",
+      "start_frame": 4563,
+      "end_frame": 4803
+    },
+    {
+      "name": "chimney",
+      "source": "chimney",
+      "chapter": "c02",
+      "start_frame": 4803,
+      "end_frame": 5043
+    },
+    {
+      "name": "vent3",
+      "source": "vent3",
+      "chapter": "c02",
+      "start_frame": 5043,
+      "end_frame": 5193
+    },
+    {
+      "name": "chapter3",
+      "source": "colony0",
+      "chapter": "c03",
+      "start_frame": 5193,
+      "end_frame": 5313
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c03",
+      "start_frame": 5313,
+      "end_frame": 5553
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c03",
+      "start_frame": 5553,
+      "end_frame": 5793
+    },
+    {
+      "name": "plume1",
+      "source": "plume1",
+      "chapter": "c03",
+      "start_frame": 5793,
+      "end_frame": 6033
+    },
+    {
+      "name": "colony2",
+      "source": "colony2",
+      "chapter": "c03",
+      "start_frame": 6033,
+      "end_frame": 6273
+    },
+    {
+      "name": "retract0",
+      "source": "retract0",
+      "chapter": "c03",
+      "start_frame": 6273,
+      "end_frame": 6513
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c03",
+      "start_frame": 6513,
+      "end_frame": 6753
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c03",
+      "start_frame": 6753,
+      "end_frame": 6908
+    },
+    {
+      "name": "chapter4",
+      "source": "plume0",
+      "chapter": "c04",
+      "start_frame": 6908,
+      "end_frame": 7028
+    },
+    {
+      "name": "plume1",
+      "source": "plume1",
+      "chapter": "c04",
+      "start_frame": 7028,
+      "end_frame": 7268
+    },
+    {
+      "name": "plumecard",
+      "source": "plumecard",
+      "chapter": "c04",
+      "start_frame": 7268,
+      "end_frame": 7508
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 7508,
+      "end_frame": 7748
+    },
+    {
+      "name": "plume2",
+      "source": "plume2",
+      "chapter": "c04",
+      "start_frame": 7748,
+      "end_frame": 7988
+    },
+    {
+      "name": "retract1",
+      "source": "retract1",
+      "chapter": "c04",
+      "start_frame": 7988,
+      "end_frame": 8228
+    },
+    {
+      "name": "plumecard",
+      "source": "plumecard",
+      "chapter": "c04",
+      "start_frame": 8228,
+      "end_frame": 8468
+    },
+    {
+      "name": "plume3",
+      "source": "plume3",
+      "chapter": "c04",
+      "start_frame": 8468,
+      "end_frame": 8676
+    },
+    {
+      "name": "chapter5",
+      "source": "macro0",
+      "chapter": "c05",
+      "start_frame": 8676,
+      "end_frame": 8796
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c05",
+      "start_frame": 8796,
+      "end_frame": 9036
+    },
+    {
+      "name": "organs",
+      "source": "organs",
+      "chapter": "c05",
+      "start_frame": 9036,
+      "end_frame": 9276
+    },
+    {
+      "name": "plume0",
+      "source": "plume0",
+      "chapter": "c05",
+      "start_frame": 9276,
+      "end_frame": 9516
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c05",
+      "start_frame": 9516,
+      "end_frame": 9756
+    },
+    {
+      "name": "colony3",
+      "source": "colony3",
+      "chapter": "c05",
+      "start_frame": 9756,
+      "end_frame": 9996
+    },
+    {
+      "name": "organs",
+      "source": "organs",
+      "chapter": "c05",
+      "start_frame": 9996,
+      "end_frame": 10236
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c05",
+      "start_frame": 10236,
+      "end_frame": 10416
+    },
+    {
+      "name": "chapter6",
+      "source": "mix0",
+      "chapter": "c06",
+      "start_frame": 10416,
+      "end_frame": 10536
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c06",
+      "start_frame": 10536,
+      "end_frame": 10776
+    },
+    {
+      "name": "chemical",
+      "source": "chemical",
+      "chapter": "c06",
+      "start_frame": 10776,
+      "end_frame": 11016
+    },
+    {
+      "name": "plume2",
+      "source": "plume2",
+      "chapter": "c06",
+      "start_frame": 11016,
+      "end_frame": 11256
+    },
+    {
+      "name": "mix3",
+      "source": "mix3",
+      "chapter": "c06",
+      "start_frame": 11256,
+      "end_frame": 11496
+    },
+    {
+      "name": "colony0",
+      "source": "colony0",
+      "chapter": "c06",
+      "start_frame": 11496,
+      "end_frame": 11736
+    },
+    {
+      "name": "chemical",
+      "source": "chemical",
+      "chapter": "c06",
+      "start_frame": 11736,
+      "end_frame": 11976
+    },
+    {
+      "name": "mix1",
+      "source": "mix1",
+      "chapter": "c06",
+      "start_frame": 11976,
+      "end_frame": 12193
+    },
+    {
+      "name": "mix0",
+      "source": "mix0",
+      "chapter": "c06",
+      "start_frame": 12193,
+      "end_frame": 12253
+    },
+    {
+      "name": "chapter7",
+      "source": "retract0",
+      "chapter": "c07",
+      "start_frame": 12253,
+      "end_frame": 12373
+    },
+    {
+      "name": "colony0",
+      "source": "colony0",
+      "chapter": "c07",
+      "start_frame": 12373,
+      "end_frame": 12613
+    },
+    {
+      "name": "larva",
+      "source": "larva",
+      "chapter": "c07",
+      "start_frame": 12613,
+      "end_frame": 12853
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 12853,
+      "end_frame": 13093
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c07",
+      "start_frame": 13093,
+      "end_frame": 13333
+    },
+    {
+      "name": "retract3",
+      "source": "retract3",
+      "chapter": "c07",
+      "start_frame": 13333,
+      "end_frame": 13573
+    },
+    {
+      "name": "larva",
+      "source": "larva",
+      "chapter": "c07",
+      "start_frame": 13573,
+      "end_frame": 13813
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c07",
+      "start_frame": 13813,
+      "end_frame": 14006
+    },
+    {
+      "name": "retract0",
+      "source": "retract0",
+      "chapter": "c07",
+      "start_frame": 14006,
+      "end_frame": 14066
+    },
+    {
+      "name": "chapter8",
+      "source": "colony1",
+      "chapter": "c08",
+      "start_frame": 14066,
+      "end_frame": 14186
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c08",
+      "start_frame": 14186,
+      "end_frame": 14426
+    },
+    {
+      "name": "time",
+      "source": "time",
+      "chapter": "c08",
+      "start_frame": 14426,
+      "end_frame": 14666
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c08",
+      "start_frame": 14666,
+      "end_frame": 14906
+    },
+    {
+      "name": "colony3",
+      "source": "colony3",
+      "chapter": "c08",
+      "start_frame": 14906,
+      "end_frame": 15146
+    },
+    {
+      "name": "mix3",
+      "source": "mix3",
+      "chapter": "c08",
+      "start_frame": 15146,
+      "end_frame": 15386
+    },
+    {
+      "name": "time",
+      "source": "time",
+      "chapter": "c08",
+      "start_frame": 15386,
+      "end_frame": 15626
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c08",
+      "start_frame": 15626,
+      "end_frame": 15830
+    },
+    {
+      "name": "colony1",
+      "source": "colony1",
+      "chapter": "c08",
+      "start_frame": 15830,
+      "end_frame": 15890
+    },
+    {
+      "name": "chapter9",
+      "source": "deep1",
+      "chapter": "c09",
+      "start_frame": 15890,
+      "end_frame": 16010
+    },
+    {
+      "name": "colony3",
+      "source": "colony3",
+      "chapter": "c09",
+      "start_frame": 16010,
+      "end_frame": 16250
+    },
+    {
+      "name": "web",
+      "source": "web",
+      "chapter": "c09",
+      "start_frame": 16250,
+      "end_frame": 16490
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c09",
+      "start_frame": 16490,
+      "end_frame": 16730
+    },
+    {
+      "name": "vent1",
+      "source": "vent1",
+      "chapter": "c09",
+      "start_frame": 16730,
+      "end_frame": 16970
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c09",
+      "start_frame": 16970,
+      "end_frame": 17210
+    },
+    {
+      "name": "web",
+      "source": "web",
+      "chapter": "c09",
+      "start_frame": 17210,
+      "end_frame": 17450
+    },
+    {
+      "name": "colony2",
+      "source": "colony2",
+      "chapter": "c09",
+      "start_frame": 17450,
+      "end_frame": 17634
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c09",
+      "start_frame": 17634,
+      "end_frame": 17694
+    },
+    {
+      "name": "chapter10",
+      "source": "vent1",
+      "chapter": "c10",
+      "start_frame": 17694,
+      "end_frame": 17814
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c10",
+      "start_frame": 17814,
+      "end_frame": 18054
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c10",
+      "start_frame": 18054,
+      "end_frame": 18294
+    },
+    {
+      "name": "mix1",
+      "source": "mix1",
+      "chapter": "c10",
+      "start_frame": 18294,
+      "end_frame": 18534
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c10",
+      "start_frame": 18534,
+      "end_frame": 18774
+    },
+    {
+      "name": "vent3",
+      "source": "vent3",
+      "chapter": "c10",
+      "start_frame": 18774,
+      "end_frame": 19014
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c10",
+      "start_frame": 19014,
+      "end_frame": 19254
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c10",
+      "start_frame": 19254,
+      "end_frame": 19439
+    },
+    {
+      "name": "vent1",
+      "source": "vent1",
+      "chapter": "c10",
+      "start_frame": 19439,
+      "end_frame": 19499
+    },
+    {
+      "name": "chapter11",
+      "source": "macro1",
+      "chapter": "c11",
+      "start_frame": 19499,
+      "end_frame": 19619
+    },
+    {
+      "name": "plume1",
+      "source": "plume1",
+      "chapter": "c11",
+      "start_frame": 19619,
+      "end_frame": 19859
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c11",
+      "start_frame": 19859,
+      "end_frame": 20099
+    },
+    {
+      "name": "retract2",
+      "source": "retract2",
+      "chapter": "c11",
+      "start_frame": 20099,
+      "end_frame": 20339
+    },
+    {
+      "name": "mix0",
+      "source": "mix0",
+      "chapter": "c11",
+      "start_frame": 20339,
+      "end_frame": 20579
+    },
+    {
+      "name": "colony2",
+      "source": "colony2",
+      "chapter": "c11",
+      "start_frame": 20579,
+      "end_frame": 20819
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c11",
+      "start_frame": 20819,
+      "end_frame": 21059
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c11",
+      "start_frame": 21059,
+      "end_frame": 21291
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c11",
+      "start_frame": 21291,
+      "end_frame": 21351
+    },
+    {
+      "name": "chapter12",
+      "source": "mix1",
+      "chapter": "c12",
+      "start_frame": 21351,
+      "end_frame": 21471
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c12",
+      "start_frame": 21471,
+      "end_frame": 21711
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c12",
+      "start_frame": 21711,
+      "end_frame": 21951
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c12",
+      "start_frame": 21951,
+      "end_frame": 22191
+    },
+    {
+      "name": "colony1",
+      "source": "colony1",
+      "chapter": "c12",
+      "start_frame": 22191,
+      "end_frame": 22431
+    },
+    {
+      "name": "plume3",
+      "source": "plume3",
+      "chapter": "c12",
+      "start_frame": 22431,
+      "end_frame": 22671
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c12",
+      "start_frame": 22671,
+      "end_frame": 22911
+    },
+    {
+      "name": "mix3",
+      "source": "mix3",
+      "chapter": "c12",
+      "start_frame": 22911,
+      "end_frame": 23113
+    },
+    {
+      "name": "mix1",
+      "source": "mix1",
+      "chapter": "c12",
+      "start_frame": 23113,
+      "end_frame": 23173
+    },
+    {
+      "name": "chapter13",
+      "source": "hero2",
+      "chapter": "c13",
+      "start_frame": 23173,
+      "end_frame": 23293
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c13",
+      "start_frame": 23293,
+      "end_frame": 23533
+    },
+    {
+      "name": "colony3",
+      "source": "colony3",
+      "chapter": "c13",
+      "start_frame": 23533,
+      "end_frame": 23773
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c13",
+      "start_frame": 23773,
+      "end_frame": 24013
+    },
+    {
+      "name": "plume2",
+      "source": "plume2",
+      "chapter": "c13",
+      "start_frame": 24013,
+      "end_frame": 24253
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c13",
+      "start_frame": 24253,
+      "end_frame": 24493
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c13",
+      "start_frame": 24493,
+      "end_frame": 24733
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c13",
+      "start_frame": 24733,
+      "end_frame": 24973
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c13",
+      "start_frame": 24973,
+      "end_frame": 25200
+    }
+  ],
+  "source_plates": [
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "colony0",
+    "colony1",
+    "colony2",
+    "colony3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "deep0",
+    "deep1",
+    "deep2",
+    "vent0",
+    "vent1",
+    "vent2",
+    "vent3",
+    "plume0",
+    "plume1",
+    "plume2",
+    "plume3",
+    "mix0",
+    "mix1",
+    "mix3",
+    "retract0",
+    "retract1",
+    "retract2",
+    "retract3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
