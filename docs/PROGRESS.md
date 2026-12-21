@@ -757,3 +757,7 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - BD-L002/L003/L004/L005/L006: 12:00 + 13:00 + 11:00 + 14:00 + 9:00 = 59:00 / 59:00 kế hoạch. Đã list kiểm 25 tệp SEO/QA trong 5 thư mục từng phim, video gửi riêng chat. Tổng thời lượng 10 phim thực tế 114:28,3 / kế hoạch 116:00. Tổng 10/100 phim dài có master kỹ thuật; tất cả HOLD nghiệm thu biên tập. Chưa có số liệu D7/D14 do chưa công bố.
 - Đã chốt matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx: cập nhật M:N:O:P,V:W:X của 5 phim lô 02; QA và checkpoint thêm 4 dòng, giữ nguyên 150 Shorts, các sheet khác, format, validation, comment, bảng. Cột V tổng thời gian render CPU đo được lô 02 30,93 phút gồm lần sửa, không phải thời gian chờ. API ghi nhận 0 USD.
 - Checkpoint kế tiếp khi có lệnh tiếp: lô 03, phim 11, BD-L007 — Mực kính và chiến thuật biến mất trong làn nước (15:00). Chỉ làm phim dài; không Shorts, không tự đăng; mỗi lần giao một phim, SEO/thumbnail/SRT/JSON vào Drive, MP4 vào chat; cập nhật Excel sau 5 phim.
+
+
+## Phim 11 — BD-L007 bắt đầu lô 03
+- Theo Matrix và lệnh tiếp: 15:00, 12 chương, 122 câu lời dẫn, nguồn MBARI, WHOI, Holt & Sweeney 2016, Johnsen 2013, Shashar et al. 1998. Nguồn tại research/BD-L007.md; CGI theo SV007, không định danh loài. TTS CPU Thiện Minh, chia 4 phần trong cùng phim. Chưa master/giao, HOLD biên tập, không đăng; Excel chỉ chốt sau đủ 5 phim.

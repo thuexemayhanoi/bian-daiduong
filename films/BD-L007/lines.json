@@ -1,0 +1,754 @@
+{
+  "id": "BD-L007",
+  "title": "Mực kính và chiến thuật biến mất trong làn nước",
+  "voice": "Thiện Minh",
+  "status": "DRAFT / EDITORIAL REVIEW REQUIRED",
+  "chapters": {
+    "c00": "Bóng ma giữa cột nước",
+    "c01": "Một thế giới không có chỗ trú",
+    "c02": "Họ mực kính, không chỉ một loài",
+    "c03": "Cơ thể trong suốt hoạt động ra sao",
+    "c04": "Đôi mắt là điểm dễ bị lộ",
+    "c05": "Phát sáng để che giấu bóng",
+    "c06": "Một thí nghiệm về những sợi dẫn sáng",
+    "c07": "Giữ mình lơ lửng mà không tốn sức liên tục",
+    "c08": "Bữa ăn và khoảnh khắc ngụy trang thất bại",
+    "c09": "Khi cần chuyển từ ẩn mình sang chạy trốn",
+    "c10": "Từ mực non đến cơ thể trưởng thành",
+    "c11": "Điều còn lại sau ánh sáng"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Hãy nhìn thật kỹ vào khoảng nước xanh thẫm trước mắt. Hai đốm đen đang lơ lửng, nhưng cơ thể mang chúng gần như tan vào nước.",
+      "sub": "Hãy nhìn thật kỹ vào khoảng nước xanh thẫm trước mắt. Hai đốm đen đang lơ lửng, nhưng cơ thể mang chúng gần như tan vào nước."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Ở vùng biển không có tảng đá, thân cây hay rạn san hô để nấp, cách trốn tốt nhất đôi khi là trở nên khó nhìn thấy.",
+      "sub": "Ở vùng biển không có tảng đá, thân cây hay rạn san hô để nấp, cách trốn tốt nhất đôi khi là trở nên khó nhìn thấy."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Đó là mực kính, tên gọi chung của một họ mực thực sự sống ngoài đại dương, chứ không phải vật thể bằng thủy tinh.",
+      "sub": "Đó là mực kính, tên gọi chung của một họ mực thực sự sống ngoài đại dương, chứ không phải vật thể bằng thủy tinh."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Chúng không biến mất theo nghĩa thần kỳ. Ánh sáng đi qua mô cơ thể có thể khiến sự khác biệt giữa con vật và nền nước giảm đi.",
+      "sub": "Chúng không biến mất theo nghĩa thần kỳ. Ánh sáng đi qua mô cơ thể có thể khiến sự khác biệt giữa con vật và nền nước giảm đi."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Nhưng nếu toàn thân đều trong suốt, tại sao những đôi mắt lại vẫn nổi bật? Và mực phải xử lý điểm yếu ấy bằng cách nào?",
+      "sub": "Nhưng nếu toàn thân đều trong suốt, tại sao những đôi mắt lại vẫn nổi bật? Và mực phải xử lý điểm yếu ấy bằng cách nào?"
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Hành trình này sẽ đưa chúng ta xuống tầng chạng vạng, nơi ánh sáng thường quá yếu để hỗ trợ quang hợp đáng kể.",
+      "sub": "Hành trình này sẽ đưa chúng ta xuống tầng chạng vạng, nơi ánh sáng thường quá yếu để hỗ trợ quang hợp đáng kể."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Ta sẽ gặp những cơ thể với các hình dạng khác nhau, khám phá cách chúng giữ mình lơ lửng và cách ánh sáng giúp che giấu ánh sáng.",
+      "sub": "Ta sẽ gặp những cơ thể với các hình dạng khác nhau, khám phá cách chúng giữ mình lơ lửng và cách ánh sáng giúp che giấu ánh sáng."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Những thí nghiệm quang học được trình bày theo nguyên lý, không phải một phép đo trực tiếp của màu sắc hay cường độ sáng trong thiên nhiên.",
+      "sub": "Những thí nghiệm quang học được trình bày theo nguyên lý, không phải một phép đo trực tiếp của màu sắc hay cường độ sáng trong thiên nhiên."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Bí mật thú vị nhất nằm ở một điều tưởng như mâu thuẫn. Có những sinh vật cần phát ra ánh sáng để bớt bị phát hiện.",
+      "sub": "Bí mật thú vị nhất nằm ở một điều tưởng như mâu thuẫn. Có những sinh vật cần phát ra ánh sáng để bớt bị phát hiện."
+    },
+    {
+      "id": "l009",
+      "ch": "c00",
+      "vo": "Trước khi tìm hiểu cơ chế ấy, hãy bắt đầu từ chính nơi chúng sống, giữa khoảng không rộng lớn và sâu thẳm của đại dương.",
+      "sub": "Trước khi tìm hiểu cơ chế ấy, hãy bắt đầu từ chính nơi chúng sống, giữa khoảng không rộng lớn và sâu thẳm của đại dương."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Hãy tưởng tượng đại dương như một khối nước ba chiều khổng lồ, không chỉ là một mặt phẳng và một đáy biển ở phía dưới.",
+      "sub": "Hãy tưởng tượng đại dương như một khối nước ba chiều khổng lồ, không chỉ là một mặt phẳng và một đáy biển ở phía dưới."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Tầng chạng vạng thường được mô tả ở khoảng hai trăm đến một nghìn mét, nhưng ranh giới ánh sáng thực tế khác nhau theo vùng biển.",
+      "sub": "Tầng chạng vạng thường được mô tả ở khoảng hai trăm đến một nghìn mét, nhưng ranh giới ánh sáng thực tế khác nhau theo vùng biển."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Ngay cả vào ban ngày, độ sáng ở dưới đó cũng rất thấp nếu so với mặt nước sáng rực mà chúng ta quen nhìn.",
+      "sub": "Ngay cả vào ban ngày, độ sáng ở dưới đó cũng rất thấp nếu so với mặt nước sáng rực mà chúng ta quen nhìn."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Ánh sáng đỏ suy giảm nhanh trong nước, còn vùng ánh sáng xanh có thể truyền đi xa hơn trong nhiều điều kiện của biển khơi.",
+      "sub": "Ánh sáng đỏ suy giảm nhanh trong nước, còn vùng ánh sáng xanh có thể truyền đi xa hơn trong nhiều điều kiện của biển khơi."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Bởi vậy, một vật thể tối có thể hiện lên thành cái bóng rất rõ nếu được quan sát từ phía dưới nhìn lên.",
+      "sub": "Bởi vậy, một vật thể tối có thể hiện lên thành cái bóng rất rõ nếu được quan sát từ phía dưới nhìn lên."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Không có nơi bám để náu mình, sinh vật giữa cột nước phải thích nghi với cả hướng nhìn và độ sáng thay đổi xung quanh.",
+      "sub": "Không có nơi bám để náu mình, sinh vật giữa cột nước phải thích nghi với cả hướng nhìn và độ sáng thay đổi xung quanh."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Một màu phù hợp khi nhìn ngang có thể không còn phù hợp nếu cùng con vật ấy bị nhìn từ phía trên hay bên dưới.",
+      "sub": "Một màu phù hợp khi nhìn ngang có thể không còn phù hợp nếu cùng con vật ấy bị nhìn từ phía trên hay bên dưới."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Mực kính giải quyết một phần khó khăn ấy bằng cách để nhiều ánh sáng đi qua cơ thể, thay vì biến thân mình thành một vật cản lớn.",
+      "sub": "Mực kính giải quyết một phần khó khăn ấy bằng cách để nhiều ánh sáng đi qua cơ thể, thay vì biến thân mình thành một vật cản lớn."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Chúng thuộc các hệ sinh thái giữa cột nước, khác với các sinh vật chủ yếu đi lại trên nền đáy bằng đôi chân.",
+      "sub": "Chúng thuộc các hệ sinh thái giữa cột nước, khác với các sinh vật chủ yếu đi lại trên nền đáy bằng đôi chân."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Không phải mọi mực kính sống ở đúng một độ sâu, và điều kiện gặp một cá thể còn phụ thuộc loài, thời điểm và giai đoạn phát triển.",
+      "sub": "Không phải mọi mực kính sống ở đúng một độ sâu, và điều kiện gặp một cá thể còn phụ thuộc loài, thời điểm và giai đoạn phát triển."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Tên mực kính dùng để chỉ một họ mực có tên khoa học là Cran ki i đê, với nhiều loài phân bố ở các đại dương trên thế giới.",
+      "sub": "Tên mực kính dùng để chỉ một họ mực có tên khoa học là Cranchiidae, với nhiều loài phân bố ở các đại dương trên thế giới."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Điều này có nghĩa là ảnh của hai cá thể đều được gọi là mực kính có thể trông rất khác nhau về thân, mắt và vây.",
+      "sub": "Điều này có nghĩa là ảnh của hai cá thể đều được gọi là mực kính có thể trông rất khác nhau về thân, mắt và vây."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Dù mềm mại, mực vẫn mang cấu trúc điển hình của họ hàng mực ống, với áo bao quanh nội tạng, phần đầu và các phần phụ.",
+      "sub": "Dù mềm mại, mực vẫn mang cấu trúc điển hình của họ hàng mực ống, với áo bao quanh nội tạng, phần đầu và các phần phụ."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Ở phía trước đầu là tám tay và hai xúc tu dài hơn, có vai trò khác nhau trong việc giữ và bắt thức ăn ở mực ống.",
+      "sub": "Ở phía trước đầu là tám tay và hai xúc tu dài hơn, có vai trò khác nhau trong việc giữ và bắt thức ăn ở mực ống."
+    },
+    {
+      "id": "l024",
+      "ch": "c02",
+      "vo": "Vây ở cuối thân có thể tạo những chuyển động nhẹ, giúp con vật điều chỉnh hướng, giữ tư thế hoặc chậm rãi tiến qua nước.",
+      "sub": "Vây ở cuối thân có thể tạo những chuyển động nhẹ, giúp con vật điều chỉnh hướng, giữ tư thế hoặc chậm rãi tiến qua nước."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Hai mắt thường nổi bật hơn phần áo bởi cấu trúc tiếp nhận hình ảnh cần những thành phần không thể đơn giản cho ánh sáng xuyên qua.",
+      "sub": "Hai mắt thường nổi bật hơn phần áo bởi cấu trúc tiếp nhận hình ảnh cần những thành phần không thể đơn giản cho ánh sáng xuyên qua."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Những cấu trúc bên trong cũng không biến mất hoàn toàn. Một đường nhỏ, một vùng mô sẫm hay thức ăn trong hệ tiêu hóa có thể còn hiện rõ.",
+      "sub": "Những cấu trúc bên trong cũng không biến mất hoàn toàn. Một đường nhỏ, một vùng mô sẫm hay thức ăn trong hệ tiêu hóa có thể còn hiện rõ."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Đừng nhầm sinh vật này với cá mắt thùng. Cá mắt thùng có bộ xương và cấu trúc cá, còn mực kính thuộc lớp động vật chân đầu.",
+      "sub": "Đừng nhầm sinh vật này với cá mắt thùng. Cá mắt thùng có bộ xương và cấu trúc cá, còn mực kính thuộc lớp động vật chân đầu."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Mẫu ba chiều của chúng ta minh họa dạng mực kính thon dài với mắt lớn. Nó không đại diện chính xác cho mọi thành viên trong họ.",
+      "sub": "Mẫu ba chiều của chúng ta minh họa dạng mực kính thon dài với mắt lớn. Nó không đại diện chính xác cho mọi thành viên trong họ."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Việc gọi tên đến cấp loài đòi hỏi những đặc điểm nhận dạng cụ thể, đôi khi cần nhìn mẫu vật thật chứ không chỉ một bóng mờ.",
+      "sub": "Việc gọi tên đến cấp loài đòi hỏi những đặc điểm nhận dạng cụ thể, đôi khi cần nhìn mẫu vật thật chứ không chỉ một bóng mờ."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Đặt một vật màu đen vào trước nền trời sáng. Bạn sẽ thấy rìa vật đó ngay, vì nó chặn lượng ánh sáng từ sau lưng.",
+      "sub": "Đặt một vật màu đen vào trước nền trời sáng. Bạn sẽ thấy rìa vật đó ngay, vì nó chặn lượng ánh sáng từ sau lưng."
+    },
+    {
+      "id": "l031",
+      "ch": "c03",
+      "vo": "Cơ thể sống trong suốt cũng gặp một trở ngại tương tự. Nơi ánh sáng đổi hướng, phản xạ hoặc bị hấp thụ, cơ thể vẫn có thể lộ ra.",
+      "sub": "Cơ thể sống trong suốt cũng gặp một trở ngại tương tự. Nơi ánh sáng đổi hướng, phản xạ hoặc bị hấp thụ, cơ thể vẫn có thể lộ ra."
+    },
+    {
+      "id": "l032",
+      "ch": "c03",
+      "vo": "Tính trong suốt của mô là một dạng ngụy trang quang học, nghĩa là cách giảm dấu hiệu mà mắt của sinh vật khác có thể nhận ra.",
+      "sub": "Tính trong suốt của mô là một dạng ngụy trang quang học, nghĩa là cách giảm dấu hiệu mà mắt của sinh vật khác có thể nhận ra."
+    },
+    {
+      "id": "l033",
+      "ch": "c03",
+      "vo": "Ở mực, các túi sắc tố nhỏ trong da có thể giãn ra hoặc thu lại, làm thay đổi mức độ đậm của màu trên bề mặt.",
+      "sub": "Ở mực, các túi sắc tố nhỏ trong da có thể giãn ra hoặc thu lại, làm thay đổi mức độ đậm của màu trên bề mặt."
+    },
+    {
+      "id": "l034",
+      "ch": "c03",
+      "vo": "Trong trạng thái mà nhiều túi sắc tố thu gọn, phần thân mực kính có thể rất nhạt màu và gần như nhìn xuyên qua được.",
+      "sub": "Trong trạng thái mà nhiều túi sắc tố thu gọn, phần thân mực kính có thể rất nhạt màu và gần như nhìn xuyên qua được."
+    },
+    {
+      "id": "l035",
+      "ch": "c03",
+      "vo": "Một tấm áo quá nhiều sắc tố sẽ hấp thụ ánh sáng và trở thành dấu hiệu nổi bật hơn trong một số điều kiện nhìn ngược sáng.",
+      "sub": "Một tấm áo quá nhiều sắc tố sẽ hấp thụ ánh sáng và trở thành dấu hiệu nổi bật hơn trong một số điều kiện nhìn ngược sáng."
+    },
+    {
+      "id": "l036",
+      "ch": "c03",
+      "vo": "Nếu chiếu đèn trực tiếp vào con vật, một số mép trong suốt có thể trông lóe sáng hơn nhiều so với khi chỉ có ánh sáng nền.",
+      "sub": "Nếu chiếu đèn trực tiếp vào con vật, một số mép trong suốt có thể trông lóe sáng hơn nhiều so với khi chỉ có ánh sáng nền."
+    },
+    {
+      "id": "l037",
+      "ch": "c03",
+      "vo": "Vì thế, hình ảnh từ robot nghiên cứu có đèn chiếu không nhất thiết giống hình ảnh mà một con cá nhìn thấy trong tự nhiên.",
+      "sub": "Vì thế, hình ảnh từ robot nghiên cứu có đèn chiếu không nhất thiết giống hình ảnh mà một con cá nhìn thấy trong tự nhiên."
+    },
+    {
+      "id": "l038",
+      "ch": "c03",
+      "vo": "Các cảnh mô phỏng sẽ lần lượt thay đổi góc quan sát, để thấy thân và viền mắt lúc nổi lên, lúc chìm xuống giữa nền nước.",
+      "sub": "Các cảnh mô phỏng sẽ lần lượt thay đổi góc quan sát, để thấy thân và viền mắt lúc nổi lên, lúc chìm xuống giữa nền nước."
+    },
+    {
+      "id": "l039",
+      "ch": "c03",
+      "vo": "Câu chuyện của mực kính không chỉ là màu da. Nó còn là sự tương tác giữa cấu trúc của cả cơ thể và môi trường ánh sáng.",
+      "sub": "Câu chuyện của mực kính không chỉ là màu da. Nó còn là sự tương tác giữa cấu trúc của cả cơ thể và môi trường ánh sáng."
+    },
+    {
+      "id": "l040",
+      "ch": "c04",
+      "vo": "Hai mắt giúp mực nhận biết những vật thể ở gần, con mồi, bóng của kẻ săn mồi và các tín hiệu trong vùng nước ánh sáng yếu.",
+      "sub": "Hai mắt giúp mực nhận biết những vật thể ở gần, con mồi, bóng của kẻ săn mồi và các tín hiệu trong vùng nước ánh sáng yếu."
+    },
+    {
+      "id": "l041",
+      "ch": "c04",
+      "vo": "Thế nhưng đôi mắt thường cần hấp thụ ánh sáng vào bộ phận cảm nhận. Nếu ánh sáng cứ đi xuyên qua tất cả, hình ảnh khó được hình thành.",
+      "sub": "Thế nhưng đôi mắt thường cần hấp thụ ánh sáng vào bộ phận cảm nhận. Nếu ánh sáng cứ đi xuyên qua tất cả, hình ảnh khó được hình thành."
+    },
+    {
+      "id": "l042",
+      "ch": "c04",
+      "vo": "Do đó, một vùng mắt sẫm màu có thể làm lộ vị trí của con vật ngay cả khi phần áo trước mặt gần như không có màu.",
+      "sub": "Do đó, một vùng mắt sẫm màu có thể làm lộ vị trí của con vật ngay cả khi phần áo trước mặt gần như không có màu."
+    },
+    {
+      "id": "l043",
+      "ch": "c04",
+      "vo": "Hãy hình dung một sinh vật ở thấp hơn, ngẩng lên và nhìn thấy nền nước mờ sáng xuyên qua những phần mô trong suốt.",
+      "sub": "Hãy hình dung một sinh vật ở thấp hơn, ngẩng lên và nhìn thấy nền nước mờ sáng xuyên qua những phần mô trong suốt."
+    },
+    {
+      "id": "l044",
+      "ch": "c04",
+      "vo": "Ngay tại nơi đôi mắt hấp thụ ánh sáng, nền sáng đột ngột tối đi. Chỉ một khác biệt nhỏ ấy cũng có thể hữu ích cho kẻ săn mồi.",
+      "sub": "Ngay tại nơi đôi mắt hấp thụ ánh sáng, nền sáng đột ngột tối đi. Chỉ một khác biệt nhỏ ấy cũng có thể hữu ích cho kẻ săn mồi."
+    },
+    {
+      "id": "l045",
+      "ch": "c04",
+      "vo": "Thay vì xóa bỏ đôi mắt, điều không thể đối với một con vật cần thị giác, mực kính có một giải pháp khác ở bên dưới mắt.",
+      "sub": "Thay vì xóa bỏ đôi mắt, điều không thể đối với một con vật cần thị giác, mực kính có một giải pháp khác ở bên dưới mắt."
+    },
+    {
+      "id": "l046",
+      "ch": "c04",
+      "vo": "Nhiều dạng mực kính trưởng thành có cơ quan phát quang liên quan đến mắt. Những cơ quan này cung cấp ánh sáng vào hướng phù hợp.",
+      "sub": "Nhiều dạng mực kính trưởng thành có cơ quan phát quang liên quan đến mắt. Những cơ quan này cung cấp ánh sáng vào hướng phù hợp."
+    },
+    {
+      "id": "l047",
+      "ch": "c04",
+      "vo": "Ở phần tiếp theo, ta sẽ dùng sơ đồ đơn giản để hiểu vì sao ánh sáng phát ra có thể làm một vùng tối bớt nổi bật.",
+      "sub": "Ở phần tiếp theo, ta sẽ dùng sơ đồ đơn giản để hiểu vì sao ánh sáng phát ra có thể làm một vùng tối bớt nổi bật."
+    },
+    {
+      "id": "l048",
+      "ch": "c04",
+      "vo": "Không phải mọi cơ quan phát quang của sinh vật biển đều dùng để ngụy trang. Cùng một hiện tượng có thể có vai trò rất khác nhau.",
+      "sub": "Không phải mọi cơ quan phát quang của sinh vật biển đều dùng để ngụy trang. Cùng một hiện tượng có thể có vai trò rất khác nhau."
+    },
+    {
+      "id": "l049",
+      "ch": "c04",
+      "vo": "Bài toán ấy càng thú vị khi ta nhận ra rằng dưới nước, ánh sáng từ các hướng không hề có độ sáng giống nhau.",
+      "sub": "Bài toán ấy càng thú vị khi ta nhận ra rằng dưới nước, ánh sáng từ các hướng không hề có độ sáng giống nhau."
+    },
+    {
+      "id": "l050",
+      "ch": "c05",
+      "vo": "Trong một phòng tối, bật một bóng đèn thường khiến vị trí của bạn dễ bị phát hiện hơn. Ngoài đại dương, hoàn cảnh có thể ngược lại.",
+      "sub": "Trong một phòng tối, bật một bóng đèn thường khiến vị trí của bạn dễ bị phát hiện hơn. Ngoài đại dương, hoàn cảnh có thể ngược lại."
+    },
+    {
+      "id": "l051",
+      "ch": "c05",
+      "vo": "Nếu nền phía trên vốn đã sáng hơn, một vùng đen che mất nền có thể được bù bằng một lượng ánh sáng đi xuống.",
+      "sub": "Nếu nền phía trên vốn đã sáng hơn, một vùng đen che mất nền có thể được bù bằng một lượng ánh sáng đi xuống."
+    },
+    {
+      "id": "l052",
+      "ch": "c05",
+      "vo": "Hãy quan sát sơ đồ. Bên trái là con mực có mắt tối, nhìn từ dưới lên thấy hai điểm đen trên nền xanh nhạt.",
+      "sub": "Hãy quan sát sơ đồ. Bên trái là con mực có mắt tối, nhìn từ dưới lên thấy hai điểm đen trên nền xanh nhạt."
+    },
+    {
+      "id": "l053",
+      "ch": "c05",
+      "vo": "Bên phải, cơ quan dưới mắt phát ra ánh sáng. Khi mức sáng và hướng sáng phù hợp, hai điểm tối ít tương phản với nền hơn.",
+      "sub": "Bên phải, cơ quan dưới mắt phát ra ánh sáng. Khi mức sáng và hướng sáng phù hợp, hai điểm tối ít tương phản với nền hơn."
+    },
+    {
+      "id": "l054",
+      "ch": "c05",
+      "vo": "Nếu ánh sáng quá mạnh hoặc chiếu sai hướng, kết quả có thể không còn là ngụy trang. Điều quan trọng không phải càng sáng càng tốt.",
+      "sub": "Nếu ánh sáng quá mạnh hoặc chiếu sai hướng, kết quả có thể không còn là ngụy trang. Điều quan trọng không phải càng sáng càng tốt."
+    },
+    {
+      "id": "l055",
+      "ch": "c05",
+      "vo": "Một con vật di chuyển trong cột nước vì vậy phải đối mặt với một bài toán quang học thay đổi theo nhiều điều kiện.",
+      "sub": "Một con vật di chuyển trong cột nước vì vậy phải đối mặt với một bài toán quang học thay đổi theo nhiều điều kiện."
+    },
+    {
+      "id": "l056",
+      "ch": "c05",
+      "vo": "Các nhà nghiên cứu mô tả cơ quan phát quang ở dưới mắt của một chi mực kính có tên Ga li têu this.",
+      "sub": "Các nhà nghiên cứu mô tả cơ quan phát quang ở dưới mắt của một chi mực kính có tên Galiteuthis."
+    },
+    {
+      "id": "l057",
+      "ch": "c05",
+      "vo": "Mô ở cơ quan này chứa những cấu trúc giống sợi rất nhỏ, có thể làm thay đổi cách ánh sáng sinh học được phân bố.",
+      "sub": "Mô ở cơ quan này chứa những cấu trúc giống sợi rất nhỏ, có thể làm thay đổi cách ánh sáng sinh học được phân bố."
+    },
+    {
+      "id": "l058",
+      "ch": "c05",
+      "vo": "Đây là một ví dụ đẹp về sự phối hợp giữa vật liệu sinh học và hình học. Phát sáng thôi chưa đủ, ánh sáng phải đi đúng hướng.",
+      "sub": "Đây là một ví dụ đẹp về sự phối hợp giữa vật liệu sinh học và hình học. Phát sáng thôi chưa đủ, ánh sáng phải đi đúng hướng."
+    },
+    {
+      "id": "l059",
+      "ch": "c05",
+      "vo": "Trong phần dựng tiếp theo, các tia xanh được vẽ để minh họa nguyên lý, không phải những chùm sáng quan sát được bằng mắt thường dưới biển.",
+      "sub": "Trong phần dựng tiếp theo, các tia xanh được vẽ để minh họa nguyên lý, không phải những chùm sáng quan sát được bằng mắt thường dưới biển."
+    },
+    {
+      "id": "l060",
+      "ch": "c06",
+      "vo": "Năm hai nghìn không trăm mười sáu, A man đa Hôn và A li sơn Suy ni công bố một nghiên cứu quang học về cơ quan dưới mắt của mực thuộc chi Ga li têu this.",
+      "sub": "Năm hai nghìn không trăm mười sáu, Amanda Holt và Alison Sweeney công bố một nghiên cứu quang học về cơ quan dưới mắt của mực thuộc chi Galiteuthis."
+    },
+    {
+      "id": "l061",
+      "ch": "c06",
+      "vo": "Họ phân tích cấu trúc tế bào dạng sợi và sử dụng các mô hình vật lý để xem ánh sáng có thể truyền trong những cấu trúc ấy như thế nào.",
+      "sub": "Họ phân tích cấu trúc tế bào dạng sợi và sử dụng các mô hình vật lý để xem ánh sáng có thể truyền trong những cấu trúc ấy như thế nào."
+    },
+    {
+      "id": "l062",
+      "ch": "c06",
+      "vo": "Điều thú vị là các dạng sợi không giống nhau hoàn toàn. Có dạng giữ ánh sáng tốt hơn, có dạng làm ánh sáng thoát ra theo những cách khác.",
+      "sub": "Điều thú vị là các dạng sợi không giống nhau hoàn toàn. Có dạng giữ ánh sáng tốt hơn, có dạng làm ánh sáng thoát ra theo những cách khác."
+    },
+    {
+      "id": "l063",
+      "ch": "c06",
+      "vo": "Trong một dây dẫn sáng do con người chế tạo, ánh sáng thoát sang bên thường được coi là sự hao hụt mà kỹ sư muốn giảm.",
+      "sub": "Trong một dây dẫn sáng do con người chế tạo, ánh sáng thoát sang bên thường được coi là sự hao hụt mà kỹ sư muốn giảm."
+    },
+    {
+      "id": "l064",
+      "ch": "c06",
+      "vo": "Nghiên cứu so sánh các kết quả mô phỏng với trường ánh sáng dự kiến ở môi trường sống của con vật trong đại dương.",
+      "sub": "Nghiên cứu so sánh các kết quả mô phỏng với trường ánh sáng dự kiến ở môi trường sống của con vật trong đại dương."
+    },
+    {
+      "id": "l065",
+      "ch": "c06",
+      "vo": "Kết quả gợi ý rằng sự đa dạng của hình dạng vi mô có thể giúp hệ phát sáng phù hợp với những điều kiện ánh sáng khác nhau.",
+      "sub": "Kết quả gợi ý rằng sự đa dạng của hình dạng vi mô có thể giúp hệ phát sáng phù hợp với những điều kiện ánh sáng khác nhau."
+    },
+    {
+      "id": "l066",
+      "ch": "c06",
+      "vo": "Tuy nhiên, đó là cách giải thích đề xuất từ mô hình. Không nên biến nó thành khẳng định rằng đã đo mọi thao tác điều khiển trong mực sống.",
+      "sub": "Tuy nhiên, đó là cách giải thích đề xuất từ mô hình. Không nên biến nó thành khẳng định rằng đã đo mọi thao tác điều khiển trong mực sống."
+    },
+    {
+      "id": "l067",
+      "ch": "c06",
+      "vo": "Sơ đồ mô phỏng của phim chỉ có vài sợi đơn giản để giải thích ý tưởng, không sao chép ảnh hiển vi hay mô hình nghiên cứu gốc.",
+      "sub": "Sơ đồ mô phỏng của phim chỉ có vài sợi đơn giản để giải thích ý tưởng, không sao chép ảnh hiển vi hay mô hình nghiên cứu gốc."
+    },
+    {
+      "id": "l068",
+      "ch": "c06",
+      "vo": "Nghiên cứu này cho thấy tại sao việc hiểu môi trường là quan trọng. Một cấu trúc trông không tối ưu trong phòng thí nghiệm có thể hữu ích dưới biển.",
+      "sub": "Nghiên cứu này cho thấy tại sao việc hiểu môi trường là quan trọng. Một cấu trúc trông không tối ưu trong phòng thí nghiệm có thể hữu ích dưới biển."
+    },
+    {
+      "id": "l069",
+      "ch": "c06",
+      "vo": "Đó cũng là một câu hỏi dành cho kỹ thuật quang học, nơi các vật liệu tự nhiên gợi mở cách điều khiển ánh sáng không cần cơ cấu lớn.",
+      "sub": "Đó cũng là một câu hỏi dành cho kỹ thuật quang học, nơi các vật liệu tự nhiên gợi mở cách điều khiển ánh sáng không cần cơ cấu lớn."
+    },
+    {
+      "id": "l070",
+      "ch": "c07",
+      "vo": "Thân mực kính có một đặc điểm khác không thể nhận ra chỉ bằng màu sắc. Nhiều loài sử dụng chất dịch giúp cơ thể có sức nổi.",
+      "sub": "Thân mực kính có một đặc điểm khác không thể nhận ra chỉ bằng màu sắc. Nhiều loài sử dụng chất dịch giúp cơ thể có sức nổi."
+    },
+    {
+      "id": "l071",
+      "ch": "c07",
+      "vo": "Nước biển tạo ra lực đẩy lên trên đối với một cơ thể đang chìm vào nó; trọng lượng thì kéo cơ thể về phía dưới.",
+      "sub": "Nước biển tạo ra lực đẩy lên trên đối với một cơ thể đang chìm vào nó; trọng lượng thì kéo cơ thể về phía dưới."
+    },
+    {
+      "id": "l072",
+      "ch": "c07",
+      "vo": "Khi hai lực ấy gần cân bằng, con vật không cần liên tục tạo lực mạnh chỉ để giữ một vị trí trong chiều sâu của nước.",
+      "sub": "Khi hai lực ấy gần cân bằng, con vật không cần liên tục tạo lực mạnh chỉ để giữ một vị trí trong chiều sâu của nước."
+    },
+    {
+      "id": "l073",
+      "ch": "c07",
+      "vo": "Đừng hiểu đơn giản rằng con vật chứa một bong bóng khí giống áo phao. Cơ chế sức nổi này liên quan đến thành phần của dịch trong cơ thể.",
+      "sub": "Đừng hiểu đơn giản rằng con vật chứa một bong bóng khí giống áo phao. Cơ chế sức nổi này liên quan đến thành phần của dịch trong cơ thể."
+    },
+    {
+      "id": "l074",
+      "ch": "c07",
+      "vo": "Nhờ một cơ thể có sức nổi phù hợp, những cú đập vây nhỏ có thể đủ để điều chỉnh tư thế trong khoảng nước tương đối yên.",
+      "sub": "Nhờ một cơ thể có sức nổi phù hợp, những cú đập vây nhỏ có thể đủ để điều chỉnh tư thế trong khoảng nước tương đối yên."
+    },
+    {
+      "id": "l075",
+      "ch": "c07",
+      "vo": "Vây dao động ở phần cuối áo, trong khi các phần phụ phía trước có thể đổi tư thế, tạo dáng thon để hướng mình qua nước.",
+      "sub": "Vây dao động ở phần cuối áo, trong khi các phần phụ phía trước có thể đổi tư thế, tạo dáng thon để hướng mình qua nước."
+    },
+    {
+      "id": "l076",
+      "ch": "c07",
+      "vo": "Khi cần di chuyển nhanh hơn, mực ống còn có thể sử dụng nước bị đẩy qua phễu, tạo chuyển động phản lực theo hướng đối diện.",
+      "sub": "Khi cần di chuyển nhanh hơn, mực ống còn có thể sử dụng nước bị đẩy qua phễu, tạo chuyển động phản lực theo hướng đối diện."
+    },
+    {
+      "id": "l077",
+      "ch": "c07",
+      "vo": "Tuy nhiên, cú bơi nhanh và nhu cầu giữ mình nổi là hai vấn đề khác nhau. Không thể xem mỗi lần mực đứng yên là một hành vi săn.",
+      "sub": "Tuy nhiên, cú bơi nhanh và nhu cầu giữ mình nổi là hai vấn đề khác nhau. Không thể xem mỗi lần mực đứng yên là một hành vi săn."
+    },
+    {
+      "id": "l078",
+      "ch": "c07",
+      "vo": "Những cảnh trong đoạn phim này diễn tả chậm rãi sự chuyển hướng và giữ tư thế; chúng không đo năng lượng hay tốc độ bơi ngoài tự nhiên.",
+      "sub": "Những cảnh trong đoạn phim này diễn tả chậm rãi sự chuyển hướng và giữ tư thế; chúng không đo năng lượng hay tốc độ bơi ngoài tự nhiên."
+    },
+    {
+      "id": "l079",
+      "ch": "c07",
+      "vo": "Ở vùng biển rộng mà thức ăn phân bố thưa thớt, chiến lược tránh tiêu hao cho những chuyển động không cần thiết có ý nghĩa sinh thái rõ ràng.",
+      "sub": "Ở vùng biển rộng mà thức ăn phân bố thưa thớt, chiến lược tránh tiêu hao cho những chuyển động không cần thiết có ý nghĩa sinh thái rõ ràng."
+    },
+    {
+      "id": "l080",
+      "ch": "c07",
+      "vo": "Cơ thể trong suốt, cơ quan phát sáng và khả năng điều chỉnh sức nổi cùng góp phần giúp một sinh vật nhỏ tồn tại giữa vùng nước bao la.",
+      "sub": "Cơ thể trong suốt, cơ quan phát sáng và khả năng điều chỉnh sức nổi cùng góp phần giúp một sinh vật nhỏ tồn tại giữa vùng nước bao la."
+    },
+    {
+      "id": "l081",
+      "ch": "c08",
+      "vo": "Những nhóm thức ăn được ghi nhận trong họ này bao gồm giáp xác, cá và các động vật chân đầu khác, tùy loài và kích thước.",
+      "sub": "Những nhóm thức ăn được ghi nhận trong họ này bao gồm giáp xác, cá và các động vật chân đầu khác, tùy loài và kích thước."
+    },
+    {
+      "id": "l082",
+      "ch": "c08",
+      "vo": "Trong vùng nước giữa đại dương, một con mồi nhỏ cũng có thể tìm cách tránh mắt của những kẻ săn mồi lớn hơn.",
+      "sub": "Trong vùng nước giữa đại dương, một con mồi nhỏ cũng có thể tìm cách tránh mắt của những kẻ săn mồi lớn hơn."
+    },
+    {
+      "id": "l083",
+      "ch": "c08",
+      "vo": "Các phần phụ ở đầu mực cho phép con vật thu thức ăn về gần miệng. Chi tiết cách bắt có thể khác nhau giữa các loài.",
+      "sub": "Các phần phụ ở đầu mực cho phép con vật thu thức ăn về gần miệng. Chi tiết cách bắt có thể khác nhau giữa các loài."
+    },
+    {
+      "id": "l084",
+      "ch": "c08",
+      "vo": "Tuy nhiên, không nên hình dung rằng con mực luôn rượt đuổi dữ dội hoặc có duy nhất một phương pháp bắt mồi.",
+      "sub": "Tuy nhiên, không nên hình dung rằng con mực luôn rượt đuổi dữ dội hoặc có duy nhất một phương pháp bắt mồi."
+    },
+    {
+      "id": "l085",
+      "ch": "c08",
+      "vo": "Các cảnh giáp xác nhỏ và mực tiến lại gần trong phim là tái dựng minh họa, không khẳng định một cuộc săn được ghi nhận thực tế.",
+      "sub": "Các cảnh giáp xác nhỏ và mực tiến lại gần trong phim là tái dựng minh họa, không khẳng định một cuộc săn được ghi nhận thực tế."
+    },
+    {
+      "id": "l086",
+      "ch": "c08",
+      "vo": "Mực kính cũng có thể trở thành thức ăn cho động vật lớn hơn. Sinh vật trông như bóng ma vẫn là một mắt xích trong mạng lưới thức ăn.",
+      "sub": "Mực kính cũng có thể trở thành thức ăn cho động vật lớn hơn. Sinh vật trông như bóng ma vẫn là một mắt xích trong mạng lưới thức ăn."
+    },
+    {
+      "id": "l087",
+      "ch": "c08",
+      "vo": "Các đối thủ có thể dựa vào nhiều tín hiệu ngoài màu sắc, chẳng hạn sự thay đổi chuyển động trong nước hoặc những tín hiệu quang học khác.",
+      "sub": "Các đối thủ có thể dựa vào nhiều tín hiệu ngoài màu sắc, chẳng hạn sự thay đổi chuyển động trong nước hoặc những tín hiệu quang học khác."
+    },
+    {
+      "id": "l088",
+      "ch": "c08",
+      "vo": "Trong một nghiên cứu về mực khác, khả năng nhận tín hiệu phân cực ánh sáng đã cho thấy giới hạn của việc chỉ dựa vào sự trong suốt.",
+      "sub": "Trong một nghiên cứu về mực khác, khả năng nhận tín hiệu phân cực ánh sáng đã cho thấy giới hạn của việc chỉ dựa vào sự trong suốt."
+    },
+    {
+      "id": "l089",
+      "ch": "c08",
+      "vo": "Điều đó không chứng minh mọi kẻ săn mực kính đều dùng cùng một giác quan, nhưng nhắc chúng ta rằng ngụy trang luôn có giới hạn.",
+      "sub": "Điều đó không chứng minh mọi kẻ săn mực kính đều dùng cùng một giác quan, nhưng nhắc chúng ta rằng ngụy trang luôn có giới hạn."
+    },
+    {
+      "id": "l090",
+      "ch": "c08",
+      "vo": "Khi khoảng cách quá gần và con vật bị phát hiện, sự trong suốt không còn là một chiếc áo phòng thủ hoàn hảo nữa.",
+      "sub": "Khi khoảng cách quá gần và con vật bị phát hiện, sự trong suốt không còn là một chiếc áo phòng thủ hoàn hảo nữa."
+    },
+    {
+      "id": "l091",
+      "ch": "c09",
+      "vo": "Một số mực kính có thể đổi màu rất nhanh khi gặp nguy hiểm, thông qua việc làm những túi sắc tố trên da giãn ra.",
+      "sub": "Một số mực kính có thể đổi màu rất nhanh khi gặp nguy hiểm, thông qua việc làm những túi sắc tố trên da giãn ra."
+    },
+    {
+      "id": "l092",
+      "ch": "c09",
+      "vo": "Trong điều kiện ánh sáng của biển sâu, màu tối có thể mang lại lợi thế ở một số hướng nhìn hay giai đoạn của tình huống.",
+      "sub": "Trong điều kiện ánh sáng của biển sâu, màu tối có thể mang lại lợi thế ở một số hướng nhìn hay giai đoạn của tình huống."
+    },
+    {
+      "id": "l093",
+      "ch": "c09",
+      "vo": "Nhưng sự đổi màu không phải phản ứng duy nhất. Một số loài có thể làm mực lan vào khoang áo để thay đổi diện mạo.",
+      "sub": "Nhưng sự đổi màu không phải phản ứng duy nhất. Một số loài có thể làm mực lan vào khoang áo để thay đổi diện mạo."
+    },
+    {
+      "id": "l094",
+      "ch": "c09",
+      "vo": "Mực cũng có thể phun chất mực ra xung quanh khi bị đe dọa, tạo một đám vật chất làm xáo trộn hình ảnh trong nước.",
+      "sub": "Mực cũng có thể phun chất mực ra xung quanh khi bị đe dọa, tạo một đám vật chất làm xáo trộn hình ảnh trong nước."
+    },
+    {
+      "id": "l095",
+      "ch": "c09",
+      "vo": "Kết hợp với một cú di chuyển phản lực, chất mực có thể giúp con vật tạo khoảng cách với nơi nguy hiểm vừa xuất hiện.",
+      "sub": "Kết hợp với một cú di chuyển phản lực, chất mực có thể giúp con vật tạo khoảng cách với nơi nguy hiểm vừa xuất hiện."
+    },
+    {
+      "id": "l096",
+      "ch": "c09",
+      "vo": "Hãy quan sát cảnh minh họa: đầu tiên là thân gần như trong suốt, sau đó sắc tố đậm dần và một đám mực xuất hiện phía sau.",
+      "sub": "Hãy quan sát cảnh minh họa: đầu tiên là thân gần như trong suốt, sau đó sắc tố đậm dần và một đám mực xuất hiện phía sau."
+    },
+    {
+      "id": "l097",
+      "ch": "c09",
+      "vo": "Đám mây trong phim chỉ là hiệu ứng mô phỏng; kích thước, mật độ và thời gian lan tỏa không phải số liệu được đo ngoài đại dương.",
+      "sub": "Đám mây trong phim chỉ là hiệu ứng mô phỏng; kích thước, mật độ và thời gian lan tỏa không phải số liệu được đo ngoài đại dương."
+    },
+    {
+      "id": "l098",
+      "ch": "c09",
+      "vo": "Không thể nói rằng phản ứng tối màu luôn bảo vệ được mực, bởi hiệu quả còn phụ thuộc môi trường và đặc điểm kẻ săn mồi.",
+      "sub": "Không thể nói rằng phản ứng tối màu luôn bảo vệ được mực, bởi hiệu quả còn phụ thuộc môi trường và đặc điểm kẻ săn mồi."
+    },
+    {
+      "id": "l099",
+      "ch": "c09",
+      "vo": "Điều hấp dẫn nằm ở sự linh hoạt. Con vật không chỉ dựa vào một kiểu ngụy trang cố định mà có thể thay đổi diện mạo và hành vi.",
+      "sub": "Điều hấp dẫn nằm ở sự linh hoạt. Con vật không chỉ dựa vào một kiểu ngụy trang cố định mà có thể thay đổi diện mạo và hành vi."
+    },
+    {
+      "id": "l100",
+      "ch": "c09",
+      "vo": "Các nhà khoa học vẫn cần quan sát nhiều loài hơn trong điều kiện tự nhiên để phân biệt phản ứng phổ biến và phản ứng đặc trưng của từng loài.",
+      "sub": "Các nhà khoa học vẫn cần quan sát nhiều loài hơn trong điều kiện tự nhiên để phân biệt phản ứng phổ biến và phản ứng đặc trưng của từng loài."
+    },
+    {
+      "id": "l101",
+      "ch": "c10",
+      "vo": "Hình dạng của mực kính không cố định suốt cuộc đời. Một cá thể nhỏ mới phát triển có thể trông khác rõ rệt khi so với cá thể trưởng thành.",
+      "sub": "Hình dạng của mực kính không cố định suốt cuộc đời. Một cá thể nhỏ mới phát triển có thể trông khác rõ rệt khi so với cá thể trưởng thành."
+    },
+    {
+      "id": "l102",
+      "ch": "c10",
+      "vo": "Mực non của nhiều loài sống ở lớp nước phía trên, nơi điều kiện ánh sáng và mạng lưới sinh vật khác với những vùng sâu hơn.",
+      "sub": "Mực non của nhiều loài sống ở lớp nước phía trên, nơi điều kiện ánh sáng và mạng lưới sinh vật khác với những vùng sâu hơn."
+    },
+    {
+      "id": "l103",
+      "ch": "c10",
+      "vo": "Trong giai đoạn còn non, một số có đôi mắt mọc trên cuống dài, tạo dáng vẻ lạ lẫm khác hẳn các mắt lớn của mực trưởng thành.",
+      "sub": "Trong giai đoạn còn non, một số có đôi mắt mọc trên cuống dài, tạo dáng vẻ lạ lẫm khác hẳn các mắt lớn của mực trưởng thành."
+    },
+    {
+      "id": "l104",
+      "ch": "c10",
+      "vo": "Các chuyên gia nghi ngờ đó là mực thuộc dạng cóc ca tu, nhưng không thể khẳng định loài chỉ từ những hình ảnh có được.",
+      "sub": "Các chuyên gia nghi ngờ đó là mực thuộc dạng cockatoo, nhưng không thể khẳng định loài chỉ từ những hình ảnh có được."
+    },
+    {
+      "id": "l105",
+      "ch": "c10",
+      "vo": "Sự dè dặt đó rất quan trọng trong sinh học biển. Một đặc điểm nhận dạng quá nhỏ có thể không hiện rõ ngay cả trong video độ phân giải cao.",
+      "sub": "Sự dè dặt đó rất quan trọng trong sinh học biển. Một đặc điểm nhận dạng quá nhỏ có thể không hiện rõ ngay cả trong video độ phân giải cao."
+    },
+    {
+      "id": "l106",
+      "ch": "c10",
+      "vo": "Khi con vật lớn lên, tỷ lệ của thân, các vây, mắt và tay có thể thay đổi, cùng với sự di chuyển đến những tầng nước khác.",
+      "sub": "Khi con vật lớn lên, tỷ lệ của thân, các vây, mắt và tay có thể thay đổi, cùng với sự di chuyển đến những tầng nước khác."
+    },
+    {
+      "id": "l107",
+      "ch": "c10",
+      "vo": "Ở các đại dương khác nhau, nhiều loài có lịch sử phát triển và phân bố khác nhau, nên một sơ đồ chung không thể thay thế dữ liệu từng loài.",
+      "sub": "Ở các đại dương khác nhau, nhiều loài có lịch sử phát triển và phân bố khác nhau, nên một sơ đồ chung không thể thay thế dữ liệu từng loài."
+    },
+    {
+      "id": "l108",
+      "ch": "c10",
+      "vo": "Điều này cũng giải thích vì sao chúng ta không gắn tên khoa học cấp loài cho mẫu trưởng thành dùng xuyên suốt phim.",
+      "sub": "Điều này cũng giải thích vì sao chúng ta không gắn tên khoa học cấp loài cho mẫu trưởng thành dùng xuyên suốt phim."
+    },
+    {
+      "id": "l109",
+      "ch": "c10",
+      "vo": "Đối với cơ thể đang phát triển, sự ngụy trang hữu hiệu ở vùng gần mặt nước có thể cần điều chỉnh khi môi trường trở nên tối hơn.",
+      "sub": "Đối với cơ thể đang phát triển, sự ngụy trang hữu hiệu ở vùng gần mặt nước có thể cần điều chỉnh khi môi trường trở nên tối hơn."
+    },
+    {
+      "id": "l110",
+      "ch": "c10",
+      "vo": "Một phim tài liệu về biển sâu chỉ có thể nêu điều đã được ghi nhận, đồng thời chừa chỗ cho những câu hỏi mà khoa học chưa trả lời.",
+      "sub": "Một phim tài liệu về biển sâu chỉ có thể nêu điều đã được ghi nhận, đồng thời chừa chỗ cho những câu hỏi mà khoa học chưa trả lời."
+    },
+    {
+      "id": "l111",
+      "ch": "c10",
+      "vo": "Từ một mẫu vật chưa chắc chắn đến cả họ mực phân bố trên thế giới, đại dương còn rất nhiều lớp thông tin cần được nghiên cứu.",
+      "sub": "Từ một mẫu vật chưa chắc chắn đến cả họ mực phân bố trên thế giới, đại dương còn rất nhiều lớp thông tin cần được nghiên cứu."
+    },
+    {
+      "id": "l112",
+      "ch": "c11",
+      "vo": "Giờ đây ta biết rằng vẻ ngoài ấy không phải một phép màu, mà được hình thành từ nhiều cấu trúc và nhiều cơ chế khác nhau.",
+      "sub": "Giờ đây ta biết rằng vẻ ngoài ấy không phải một phép màu, mà được hình thành từ nhiều cấu trúc và nhiều cơ chế khác nhau."
+    },
+    {
+      "id": "l113",
+      "ch": "c11",
+      "vo": "Phần áo trong suốt có thể giảm tương phản, các sắc tố cho phép đổi màu, và cơ quan phát sáng có thể bù vào bóng của mắt.",
+      "sub": "Phần áo trong suốt có thể giảm tương phản, các sắc tố cho phép đổi màu, và cơ quan phát sáng có thể bù vào bóng của mắt."
+    },
+    {
+      "id": "l114",
+      "ch": "c11",
+      "vo": "Dịch giúp sức nổi hỗ trợ sự lơ lửng, còn vây và hệ thống phản lực giúp mực thay đổi vị trí theo những nhu cầu khác nhau.",
+      "sub": "Dịch giúp sức nổi hỗ trợ sự lơ lửng, còn vây và hệ thống phản lực giúp mực thay đổi vị trí theo những nhu cầu khác nhau."
+    },
+    {
+      "id": "l115",
+      "ch": "c11",
+      "vo": "Tất cả hoạt động trong một môi trường mà ánh sáng yếu, không có nơi trú cố định và từng tín hiệu nhỏ đều có thể mang ý nghĩa.",
+      "sub": "Tất cả hoạt động trong một môi trường mà ánh sáng yếu, không có nơi trú cố định và từng tín hiệu nhỏ đều có thể mang ý nghĩa."
+    },
+    {
+      "id": "l116",
+      "ch": "c11",
+      "vo": "Mực kính không thực sự biến mất, nhưng sự tồn tại của chúng cho thấy cách các sinh vật thích nghi với những bài toán mà mắt người ít khi gặp.",
+      "sub": "Mực kính không thực sự biến mất, nhưng sự tồn tại của chúng cho thấy cách các sinh vật thích nghi với những bài toán mà mắt người ít khi gặp."
+    },
+    {
+      "id": "l117",
+      "ch": "c11",
+      "vo": "Mạng lưới giữa cột nước cũng dễ bị bỏ sót trong tưởng tượng về biển sâu, bởi chúng ta thường nghĩ đến các sinh vật lớn hoặc đáy biển.",
+      "sub": "Mạng lưới giữa cột nước cũng dễ bị bỏ sót trong tưởng tượng về biển sâu, bởi chúng ta thường nghĩ đến các sinh vật lớn hoặc đáy biển."
+    },
+    {
+      "id": "l118",
+      "ch": "c11",
+      "vo": "Các robot nghiên cứu và công trình quang học đem lại hai cách quan sát bổ sung nhau, từ ghi hình ngoài tự nhiên đến xem cấu trúc rất nhỏ.",
+      "sub": "Các robot nghiên cứu và công trình quang học đem lại hai cách quan sát bổ sung nhau, từ ghi hình ngoài tự nhiên đến xem cấu trúc rất nhỏ."
+    },
+    {
+      "id": "l119",
+      "ch": "c11",
+      "vo": "Những hình ảnh ba chiều và âm thanh của bộ phim là tái dựng nhằm giải thích, không được lấy làm bằng chứng về màu sắc hay âm thanh thực tế của mực.",
+      "sub": "Những hình ảnh ba chiều và âm thanh của bộ phim là tái dựng nhằm giải thích, không được lấy làm bằng chứng về màu sắc hay âm thanh thực tế của mực."
+    },
+    {
+      "id": "l120",
+      "ch": "c11",
+      "vo": "Nguồn chính của hành trình này đến từ viện nghiên cứu biển Mon tơ rây Bây, viện hải dương học Út Hôn, và nghiên cứu của Hôn cùng Suy ni.",
+      "sub": "Nguồn chính của hành trình này đến từ viện nghiên cứu biển Monterey Bay, viện hải dương học Woods Hole, và nghiên cứu của Holt cùng Sweeney."
+    },
+    {
+      "id": "l121",
+      "ch": "c11",
+      "vo": "Khi nhìn mặt biển xanh từ trên bờ, hãy nhớ rằng bên dưới mặt phẳng ấy, có những sinh vật đang lặng lẽ dùng chính ánh sáng để hòa mình vào đại dương.",
+      "sub": "Khi nhìn mặt biển xanh từ trên bờ, hãy nhớ rằng bên dưới mặt phẳng ấy, có những sinh vật đang lặng lẽ dùng chính ánh sáng để hòa mình vào đại dương."
+    }
+  ]
+}
