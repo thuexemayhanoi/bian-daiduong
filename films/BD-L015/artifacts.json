@@ -115,6 +115,31 @@
       "digest": "sha256:24997b3492af6cbcd6c983fb73180449ddd892fe68258724e830a65c00892bc9",
       "expired": false,
       "run": 50923399544
+    },
+    {
+      "id": 17491715749,
+      "name": "BD-L015-fix-flash",
+      "size": 6222145,
+      "digest": "sha256:275d22e44f11a9692031c8c21395fb8cdbee5baaca01e101af16613f123d0866",
+      "expired": false,
+      "run": 50924556777
+    },
+    {
+      "id": 17491326721,
+      "name": "BD-L015-fix-spark",
+      "size": 5530914,
+      "digest": "sha256:a2db5239fd7efc08c77a19fe3f2d3903486c1009c757cdaa418c25e32123af42",
+      "expired": false,
+      "run": 50924556777
+    },
+    {
+      "id": 17489874992,
+      "name": "BD-L015-fix-wave",
+      "size": 6195777,
+      "digest": "sha256:3669ee73773b8ec506289d8201b34fcef30fde14c02db2c96d7670abea9a1433",
+      "expired": false,
+      "run": 50924556777
     }
-  ]
+  ],
+  "disposition": "28 original plates retained, 12 original signal plates excluded; 12 repaired signal plates used. 4 WAV ZIPs used. Artifacts contain only intermediate MKV/JPG/WAV/JSON/log."
 }
