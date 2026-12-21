@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "NÚI NGẦM · địa hình minh họa, không phải bản đồ",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "dot-draft-exposed-spurs",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "seamount",
+    "seamountStyle": "exposed-spurs",
     "seed": 71597,
     "background": "#27546c",
     "colors": [

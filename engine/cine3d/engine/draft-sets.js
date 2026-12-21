@@ -914,16 +914,29 @@ export function buildSetDraft(def) {
       dust(155,13,.35,.063);
     }
     if(p==='seamount'){
+      const exposed=d.seamountStyle==='exposed-spurs';
+      const clamp01=v=>Math.max(0,Math.min(1,v));
       const H=(x,z)=>{
         const a=Math.atan2(z+6,x),r=Math.hypot(x*.91,(z+6)*1.1);
         const base=8.3*Math.exp(-(((r+.64*Math.sin(5*a)+.38*Math.cos(9*a))/9)**2));
-        return -.56+base+.54*Math.sin(.57*x+z*.3)*Math.sin(z*.73)+.47*Math.sin(7*a)*Math.min(.7,base*.19)+.18*Math.sin(1.7*x+.3*z)*Math.cos(1.5*z);
+        const spur=exposed?clamp01(r/2.6)*Math.exp(-(((r-6.6)/4.9)**2))*(.53*Math.sin(a*7+r*.29)+.31*Math.cos(a*11-r*.47)):0;
+        return -.56+base+spur+.54*Math.sin(.57*x+z*.3)*Math.sin(z*.73)+.47*Math.sin(7*a)*Math.min(.7,base*.19)+.18*Math.sin(1.7*x+.3*z)*Math.cos(1.5*z);
       };
-      const g=new T.PlaneGeometry(57,57,69,69);g.rotateX(-Math.PI/2);const a=g.attributes.position, colors=new Float32Array(a.count*3), c=new T.Color(),c0=new T.Color(tone(0)),c1=new T.Color(tone(2));
+      const rockLight=new T.Color('#889788'),sand=new T.Color('#a6a18a');
+      const sediment=(x,z,y)=>{
+        const steep=Math.hypot(H(x+.24,z)-H(x-.24,z),H(x,z+.24)-H(x,z-.24))/.48;
+        return clamp01((3.65-y)*.24+(1-steep)*.39+.2*Math.sin(x*.63-z*.45));
+      };
+      const g=new T.PlaneGeometry(57,57,exposed?109:69,exposed?109:69);g.rotateX(-Math.PI/2);const a=g.attributes.position, colors=new Float32Array(a.count*3), c=new T.Color(),c0=new T.Color(tone(0)),c1=new T.Color(tone(2));
       for(let i=0;i<a.count;i++){
         const x=a.getX(i),z=a.getZ(i),y=H(x,z);a.setY(i,y);
         const band=.29+.25*Math.sin(y*1.35+.21*x+z*.18)+.11*Math.sin(x+z*1.6);
-        c.copy(c0).lerp(c1,band).toArray(colors,3*i);
+        c.copy(c0).lerp(c1,band);
+        if(exposed){
+          const grain=.5+.28*Math.sin(2.07*x+1.73*z)*Math.cos(2.37*z-.78*x)+.22*Math.sin(2.93*x-.43*z);
+          c.lerp(rockLight,.13+.33*grain).lerp(sand,.58*sediment(x,z,y));
+        }
+        c.toArray(colors,3*i);
       }g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
       const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
       for(let i=0;i<52;i++){
@@ -931,8 +944,9 @@ export function buildSetDraft(def) {
       }
       for(let k=0;k<8;k++){
         const x=jitter(18),z=jitter(18)-4;
-        const q=group(x,H(x,z),z);
-        const h=.37+R()*.83;
+        const y=H(x,z),h=.37+R()*.83;
+        if(exposed&&sediment(x,z,y)>.58)continue;
+        const q=group(x,y,z);
         for(let j=0;j<5;j++)line(tone(2),[[0,0,0],[jitter(.32),h*.51,jitter(.27)],[jitter(.74),h*(.85+R()*.25),jitter(.59)]],.034,q);
       }dust(185,13,.36,.075);
     }

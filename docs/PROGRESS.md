@@ -186,3 +186,6 @@
 
 ### Dot 21/12, lượt 12:30 · BC027 tuyết biển tầng sâu
 - Mặt nạ hạt mềm và vùng đèn suy giảm theo khoảng cách; giữ cấu hình minh họa, không thay storyboard hoặc đường máy sản xuất. Ba góc trước/sau và 24 khung chẩn đoán FAST CPU trên bản main ghép patch cục bộ. Test-assets BC027/BC006 trên nhánh Dot, BC027/BC002 trên main thử nghiệm, test-ocean 27 cấu hình đều PASS kỹ thuật; bằng chứng tại [BC027](assets/BC027.md). Nền và hình cụm vẫn cần chỉnh, không đổi điểm hoặc trạng thái QA. API 0.
+
+### Dot 21/12, lượt 13:30 · BC025 núi ngầm
+- Bổ sung gờ địa hình, phân biệt mặt đá và chân dốc lắng đọng. Đã mở ba góc trước/sau và chuỗi kiểm 24 khung trên main 0a1803b ghép bản sửa cục bộ. Test-assets BC025/BC027 (nhánh Dot), BC025/BC018 (main thử nghiệm), test-ocean 27 preset PASS kỹ thuật. Lưới 16.882 → 30.322 tam giác/góc. Tỷ lệ, chất đá cận cảnh và tích hợp chưa đạt; không đổi trạng thái QA. [Bằng chứng](assets/BC025.md). API 0.
