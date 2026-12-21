@@ -557,10 +557,11 @@ for(const id of ids){
      }
    }
  }
- if(['SV035','SV037','SV038','SV039','SV040'].includes(id)){
+ if(['SV035','SV037','SV038','SV039','SV040','SV041','SV042','SV043','SV044','SV045'].includes(id)){
    const find=n=>g.getObjectsByProperty('name',n);
    const [top,bottom,pairs]={
-    SV035:[30,20,0],SV037:[44,30,2],SV038:[18,22,1],SV039:[0,0,2],SV040:[42,40,2]
+    SV035:[30,20,0],SV037:[44,30,2],SV038:[18,22,1],SV039:[0,0,2],SV040:[42,40,2],
+    SV041:[36,34,2],SV042:[22,20,2],SV043:[42,42,2],SV044:[60,58,2],SV045:[22,22,1]
    }[id];
    assert.equal(find('upper-tooth').length,top);
    assert.equal(find('lower-tooth').length,bottom);
@@ -569,16 +570,26 @@ for(const id of ids){
    if(id==='SV035')for(const name of ['dorsal','anal'])assert.equal(find(name).length,1);
    else assert.match(d.label,/tái dựng/);
    if(id==='SV039')assert.equal(find('blade').length,4);
-   if(id==='SV038')assert.equal(find('fluke').length,2);
-   if(['SV037','SV039'].includes(id))assert.equal(find('caudal').length,2);
+   if(id==='SV045'){
+     assert.equal(find('toe').length,6);assert.equal(find('cusp').length,48);
+   }
+   if(['SV038','SV045'].includes(id))assert.equal(find('fluke').length,2);
+   if(['SV037','SV039','SV043','SV044'].includes(id))assert.equal(find('caudal').length,2);
    const instance=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
    assert(Math.abs(new THREE.Box3().setFromObject(instance).getSize(new THREE.Vector3()).z-d.length_m)<1e-6);
    const trunk=find('body')[0],chin=find('chin')[0];
    const row=lower=>find(lower?'lower-tooth':'upper-tooth');
-   const axis=id==='SV038'?'y':'x',v=new THREE.Vector3();
+   const axis=['SV038','SV045'].includes(id)?'y':'x',v=new THREE.Vector3();
    let lo=Infinity,hi=-Infinity,gap=Infinity,finGap=Infinity;
    for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
      tick(i/24,action);g.updateMatrixWorld(true);
+     if(id==='SV042'){
+       const skull=find('skull')[0];
+       assert(Math.abs(skull.rotation.y)<=.149);
+       const tip=skull.localToWorld(new THREE.Vector3(0,.108,2.5));
+       const p=trunk.geometry.attributes.position;
+       assert(trunk.localToWorld(v.fromBufferAttribute(p,p.count-1)).distanceTo(tip)<1e-5);
+     }
      const tail=trunk.geometry.attributes.position;
      const x=v.fromBufferAttribute(tail,0)[axis];
      lo=Math.min(lo,x);hi=Math.max(hi,x);

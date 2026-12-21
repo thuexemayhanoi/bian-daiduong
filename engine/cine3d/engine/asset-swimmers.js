@@ -142,6 +142,7 @@ function face(g,spec,updates){
    for(let i=0;i<n;i++){
     const f=i/(n-1),z=mix(from,to,f)-(lower?.009:0);
     const [w,lo,hi]=section(row,z);
+    const cheek=spec.archaeocete&&i<6;
     const length=len*((spec.naris?.26:.46)*(1-f)+f)*(.94+.06*cos(i*2.1));
     const radius=Math.min((to-from)/n*.41,length*.22);
     const y=mix(lo,hi,lower?.81:.19),x=w*(.74-.30*f**9);
@@ -149,11 +150,23 @@ function face(g,spec,updates){
     const o=attach(lower?jaw:g,new T.Mesh(new T.ConeGeometry(radius,h,12),dentine),
        lower?'lower-tooth':'upper-tooth',[side*x,y,z-(lower?hinge:0)]);
     o.geometry.translate(0,h/2,0);o.rotation.x=lower?-.13:Math.PI-.13;
+    if(cheek){
+     // Flattened cheek teeth with accessory cusps either side of the main point.
+     o.scale.set(.76,1,1.5);
+     for(const side of [-1,1]){
+      const tip=attach(o,new T.Mesh(o.geometry,dentine),'cusp',[0,.08*h,side*radius*.82]);
+      tip.scale.set(.53,.59,.51);
+     }
+    }
     if(!lower&&(spec.eel&&f>.64||spec.pterygoid&&i<6)){
      const inner=o.clone();inner.position.x*=.47;inner.scale.set(.76,.91,.76);g.add(inner);
     }
    }
   }
+ }
+ if(spec.longNeck){
+  jaw.position.y=.088;
+  for(const child of jaw.children)child.position.y-=jaw.position.y;
  }
  const [open,swing]=spec.gape;
  updates.push((t,q)=>{jaw.rotation.x=open+swing*(.5+.5*sin(t*2.66))+(q===1?.105:0);});
@@ -188,6 +201,11 @@ function foil(g,name,s,rows,spec,vertical=false){
   const f=s*sin(a),x=h*cos(a)*(1+.24*f);
   const c=color(spec.skin).lerp(color(spec.back),clamp(.6*u+.2*cos(a)))
    .lerp(color(spec.belly),vertical?.10:clamp(-.46*cos(a))).multiplyScalar(.95+.049*sin(92*u));
+  if(spec.winglet&&name==='front'){
+   const lift=.058*clamp((u-.74)/.26)**2;
+   const edge=.004*sin(72*u)*clamp(-f)**6*sin(Math.PI*u);
+   return [s*l,x+lift,sweep+chord*f+edge,c];
+  }
   return vertical?[x,s*l,sweep-chord*f,c]:[s*l,x,sweep+chord*f,c];
  });
 }
@@ -203,7 +221,119 @@ function paired(g,spec,updates){
   });
  }
 }
+// Integrate a shallow circular arc from the shoulders, continuing rigidly at the skull.
+function neck(trunk,head){
+ const geo=trunk.geometry,p=geo.attributes.position,rest=p.array.slice();
+ const start=-.64,end=2.15,length=end-start;
+ return t=>{
+  const angle=.148*sin(2.15*t),k=angle/length;
+  const offset=a=>Math.abs(k)<1e-8?[0,length]:[(1-cos(a))/k,sin(a)/k];
+  const [x,z]=offset(angle);
+  head.rotation.y=angle;
+  head.position.set(x-end*sin(angle),0,start+z-end*cos(angle));
+  for(let i=0;i<rest.length;i+=3){
+   const d=rest[i+2]-start;
+   if(d<=0)continue;
+   const a=k*Math.min(d,length),extra=Math.max(0,d-length);
+   const [px,pz]=Math.abs(k)<1e-8?[0,Math.min(d,length)]:offset(a);
+   p.array[i]=px+rest[i]*cos(a)+extra*sin(a);
+   p.array[i+2]=start+pz-rest[i]*sin(a)+extra*cos(a);
+  }
+  p.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingBox();geo.computeBoundingSphere();
+ };
+}
+// Small articulated hind limbs are passengers of the spinal wave.
+function vestiges(g,parts,spec){
+ const skin=mat(spec.skin);
+ for(const side of [-1,1]){
+  function bone(name,p,q,r){
+   const a=new T.Vector3(...p),b=new T.Vector3(...q);
+   a.x*=side;b.x*=side;
+   const mesh=attach(g,new T.Mesh(globe.clone(),skin),name);
+   mesh.geometry.scale(r,r,a.distanceTo(b)*.5+r*.54);
+   mesh.geometry.applyQuaternion(new T.Quaternion().setFromUnitVectors(new T.Vector3(0,0,1),b.clone().sub(a).normalize()));
+   mesh.geometry.translate(...a.lerp(b,.5).toArray());parts.push(mesh);
+  }
+  const knee=[.143,-.115,-.776],ankle=[.154,-.138,-.839];
+  bone('thigh',[.077,-.067,-.84],knee,.026);
+  bone('shin',knee,ankle,.017);
+  for(const j of [-1,0,1])bone('toe',ankle,[.159+j*.017,-.177,-.875+.008*j*j],.008);
+ }
+}
 const fossils={
+ SV041:{
+  skin:'#62776a',back:'#2d3e37',belly:'#c4c4a5',hinge:1.376,eye:[1.65,.154,.052],
+  teeth:[18,17,1.638,2.437,.125],naris:[2.012,.115],gape:[.337,.13],rate:2.5,
+  stations:[[-2.5,0,.014,.014],[-2.287,.073,-.059,.088],[-1.86,.188,-.159,.17],
+   [-1.445,.328,-.256,.278],[-.94,.604,-.421,.451],[-.27,.678,-.538,.57],
+   [.352,.554,-.424,.478],[.886,.323,-.261,.294],[1.085,.304,-.227,.287],
+   [1.379,.385,-.156,.351],[1.513,.356,-.012,.319],[1.742,.287,.012,.247],
+   [2.062,.216,.013,.168],[2.344,.187,.013,.144],[2.471,.104,.022,.113],[2.5,0,.057,.057]],
+  chin:[[1.241,0,-.114,-.114],[1.371,.32,-.231,.028],[1.58,.281,-.185,-.017],
+   [2.07,.198,-.129,-.021],[2.36,.162,-.107,-.018],[2.441,.097,-.083,-.017],[2.478,0,-.051,-.051]],
+  flippers:[[.337,.382,-.217,1.19,.27,.692,-.17,.57],[-1.041,.34,-.193,1.33,.312,.818,-.18,.57]],
+  wave:[-1.754,.257,2.49,2.71]
+ },
+ SV042:{
+  longNeck:true,skin:'#527c71',back:'#24453f',belly:'#b7c3aa',hinge:2.222,eye:[2.285,.134,.024],
+  teeth:[11,10,2.314,2.475,.026],gape:[.342,.074],rate:2.32,
+  stations:[[-2.5,0,0,0],[-2.356,.045,-.041,.042],[-2.018,.14,-.101,.123],
+   [-1.719,.319,-.211,.227],[-1.42,.387,-.262,.302],[-1.08,.337,-.23,.27],
+   [-.8,.216,-.178,.193],[-.533,.138,-.12,.152],[.025,.107,-.063,.149],
+   [.86,.082,-.012,.155],[1.732,.064,.009,.142],[2.096,.058,.016,.133],
+   [2.218,.109,.042,.18],[2.277,.099,.085,.177],[2.38,.063,.091,.144],
+   [2.469,.04,.093,.13],[2.5,0,.108,.108]],
+  chin:[[2.166,0,.057,.057],[2.223,.086,.023,.106],[2.302,.084,.037,.085],
+   [2.431,.048,.053,.085],[2.477,.028,.062,.086],[2.495,0,.078,.078]],
+  flippers:[[-.929,.186,-.11,.865,.163,.438,-.18,.61],[-1.817,.16,-.085,.76,.141,.406,-.20,.59]],
+  wave:[-2.073,.398,2.32,2.72]
+ },
+ SV043:{
+  skin:'#667e90',back:'#303d53',belly:'#c3cbc9',hinge:1.557,eye:[1.708,.121,.069],
+  teeth:[21,21,1.804,2.459,.057],naris:[1.899,.073],gape:[.174,.085],rate:1.85,
+  stations:[[-2.239,0,-.242,-.242],[-2.034,.056,-.169,-.018],[-1.795,.091,-.084,.123],
+   [-1.261,.196,-.156,.225],[-.877,.302,-.295,.365],[-.182,.492,-.474,.589],
+   [.481,.49,-.458,.543],[.995,.413,-.343,.417],[1.331,.314,-.213,.33],
+   [1.56,.238,-.141,.267],[1.697,.181,-.018,.22],[1.88,.114,.007,.127],
+   [2.131,.069,.006,.087],[2.453,.036,.014,.065],[2.5,0,.036,.036]],
+  chin:[[1.461,0,-.136,-.136],[1.56,.192,-.192,.025],[1.752,.15,-.136,-.01],
+   [2.18,.063,-.069,-.012],[2.461,.031,-.052,-.007],[2.483,0,-.023,-.023]],
+  flippers:[[1.042,.295,-.129,.916,.147,.507,-.59,.19],[-1.025,.16,-.122,.68,.117,.386,-.56,.16]],
+  dorsal:[[0,.29,-.376,.139],[.49,.248,-.371,.073],[.624,.136,-.401,.047],[.765,0,-.532,0]],
+  tail:[[-1,[[0,.161,-1.902,.078],[.219,.133,-2.097,.048],[.478,.075,-2.279,.026],[.791,0,-2.5,0]]],
+        [1,[[0,.161,-1.902,.078],[.231,.114,-1.979,.047],[.443,.075,-2.106,.024],[.589,0,-2.253,0]]]],
+  wave:[-1.217,.608,2.785,3.66]
+ },
+ SV044:{
+  winglet:true,skin:'#537081',back:'#243645',belly:'#b8c8c4',hinge:1.271,eye:[1.497,.112,.081],
+  teeth:[30,29,1.558,2.475,.073],naris:[1.762,.067],gape:[.181,.086],rate:2.64,
+  stations:[[-2.235,0,-.329,-.329],[-2.011,.062,-.177,-.022],[-1.809,.077,-.074,.101],
+   [-1.264,.126,-.135,.177],[-.871,.218,-.232,.255],[-.184,.396,-.378,.456],
+   [.522,.412,-.381,.47],[.962,.353,-.29,.365],[1.289,.29,-.103,.304],
+   [1.431,.237,-.013,.25],[1.658,.146,.004,.178],[1.916,.09,.006,.118],
+   [2.379,.044,.008,.078],[2.479,.024,.014,.055],[2.5,0,.029,.029]],
+  chin:[[1.142,0,-.138,-.138],[1.288,.221,-.223,.016],[1.464,.207,-.147,-.013],
+   [1.864,.097,-.091,-.011],[2.384,.042,-.062,-.009],[2.462,.025,-.05,-.01],[2.49,0,-.025,-.025]],
+  flippers:[[.917,.252,-.148,.754,.16,.338,-.576,.22],[-.906,.122,-.082,.294,.084,.179,-.58,.18]],
+  dorsal:[[0,.293,-.341,.126],[.372,.26,-.383,.087],[.632,.123,-.457,.043],[.813,0,-.641,0]],
+  tail:[[-1,[[0,.142,-1.903,.069],[.205,.121,-2.07,.044],[.45,.071,-2.276,.026],[.667,0,-2.5,0]]],
+        [1,[[0,.142,-1.903,.069],[.204,.107,-1.962,.043],[.481,.067,-2.134,.023],[.67,0,-2.328,0]]]],
+  wave:[-1.065,.667,3.94,4.12]
+ },
+ SV045:{
+  archaeocete:true,skin:'#586e79',back:'#303f4b',belly:'#b4bfb5',hinge:2.009,eye:[2.087,.085,.024],
+  teeth:[11,11,2.113,2.475,.059],naris:[2.344,.029],gape:[.351,.088],rate:2.12,
+  stations:[[-2.382,0,0,0],[-2.18,.052,-.045,.054],[-1.781,.084,-.086,.104],
+   [-1.23,.111,-.11,.139],[-.78,.14,-.141,.161],[-.21,.172,-.166,.178],
+   [.459,.202,-.205,.201],[1.063,.231,-.216,.226],[1.404,.218,-.211,.225],
+   [1.822,.156,-.144,.162],[1.994,.163,-.064,.163],[2.086,.144,-.002,.145],
+   [2.218,.095,.006,.102],[2.38,.062,.008,.076],[2.479,.042,.014,.057],[2.5,0,.03,.03]],
+  chin:[[1.921,0,-.071,-.071],[2.002,.126,-.14,.019],[2.084,.119,-.099,-.004],
+   [2.293,.073,-.077,-.009],[2.467,.036,-.058,-.007],[2.487,0,-.026,-.026]],
+  flippers:[[1.47,.139,-.094,.317,.099,.188,-.651,.219]],
+  fluke:[[0,.069,-2.277,.051],[.09,.102,-2.288,.04],[.216,.088,-2.342,.022],[.367,0,-2.5,0]],
+  wave:[1.176,.603,3.24,7.84,true]
+ },
  SV037:{
   skin:'#4f7065',back:'#28393b',belly:'#b1b899',hinge:1.77,eye:[1.93,.145,.043],
   pterygoid:true,teeth:[16,15,1.946,2.46,.070],naris:[2.166,.086],gape:[.314,.11],rate:2.86,
@@ -265,7 +395,10 @@ export function ancientSwimmer(d){
  const spec=fossils[d.id];
  if(!spec)return;
  const g=new T.Group(),updates=[],parts=[body(g,spec)];
- face(g,spec,updates);
+ const head=spec.longNeck?joint(g,"skull"):g;
+ face(head,spec,updates);
+ if(spec.longNeck)updates.push(neck(parts[0],head));
+ if(spec.archaeocete)vestiges(g,parts,spec);
  paired(g,spec,updates);
  if(spec.dorsal)parts.push(foil(g,'dorsal',1,spec.dorsal,spec,true));
  if(spec.tail)for(const [s,rows] of spec.tail)parts.push(foil(g,'caudal',s,rows,spec,true));
