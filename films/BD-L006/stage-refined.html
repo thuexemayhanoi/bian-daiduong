@@ -1,0 +1,105 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#04101b;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildPreviewAsset} from '/engine/cine3d/engine/asset-builders.js';
+const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),W=960,H=540;
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:'low-power'});R.setSize(W,H);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=.93;document.body.append(R.domElement);
+const defs={};for(const id of ['SV006','SV067','PT012'])defs[id]=await fetch('/engine/assets/'+id+'.json').then(r=>r.json());
+let scene,cam,mode,variant,group,arms=[],webs=[],filaments=[],fins=[],glows=[],dots=[],context,light,points,cloud;
+let skin,web,inner,tipMat;
+const mat=(color,roughness=.65,extras={})=>new T.MeshStandardMaterial({color,roughness,metalness:.03,...extras});
+function ell(parent,geo,m,p,s){let a=new T.Mesh(geo,m);a.position.set(...p);a.scale.set(...s);parent.add(a);return a;}
+const sph=new T.SphereGeometry(1,32,24),smooth=(a,b,t)=>a+(b-a)*t;
+function meshGrid(parent,n,m,material){let g=new T.BufferGeometry(),pos=new Float32Array((n+1)*(m+1)*3),index=[];for(let i=0;i<n;i++)for(let j=0;j<m;j++){let k=i*(m+1)+j;index.push(k,k+1,k+m+1,k+1,k+m+2,k+m+1);}g.setAttribute('position',new T.BufferAttribute(pos,3));g.setIndex(index);let a=new T.Mesh(g,material);a.frustumCulled=false;parent.add(a);return {a,g,n,m};}
+function updateGrid(q,func){const p=q.g.attributes.position;for(let i=0;i<=q.n;i++)for(let j=0;j<=q.m;j++){let v=func(i/q.n,j/q.m);p.setXYZ(i*(q.m+1)+j,v.x,v.y,v.z);}p.needsUpdate=true;q.g.computeVertexNormals();}
+const ang=i=>Math.PI*2*i/8+Math.PI/8;
+function center(i,u,t,curl){let a=ang(i)+.045*Math.sin(t*.7+i*.7)*u,rad=.34+.88*Math.sin(u*Math.PI*.75)+.18*u;
+ // Eversion places the extended arm tips up beside the mantle, not through the body.
+ let normY=.24-1.95*u+.17*Math.sin(u*Math.PI)*Math.sin(t*.6+i*.48);
+ let foldY=.24+1.91*u,foldR=.34+1.01*Math.sin(u*Math.PI*.72)+.1*u;
+ let r=smooth(rad,foldR,curl),y=smooth(normY,foldY,curl);
+ r+=.065*Math.sin(t*.8+u*5+i*.66)*u;
+ return V(Math.cos(a)*r,y,Math.sin(a)*r);
+}
+function tube(q,func,rad){updateGrid(q,(u,v)=>{let p=func(u),dv=func(Math.min(1,u+.003)).sub(func(Math.max(0,u-.003))).normalize(),n=V(0,1,0).cross(dv);if(n.length()<.05)n=V(1,0,0).cross(dv);n.normalize();let b=dv.clone().cross(n).normalize(),a=v*Math.PI*2;return p.addScaledVector(n,rad(u)*Math.cos(a)).addScaledVector(b,rad(u)*Math.sin(a));});}
+function addAnimal(){
+ group=new T.Group();scene.add(group);
+ const color=new T.Color('#351a21');
+ skin=mat(color,.84);web=mat('#31151e',.86,{side:T.DoubleSide});inner=mat('#74414b',.82);tipMat=mat('#37202a',.79);
+ const tex=document.createElement('canvas');tex.width=512;tex.height=256;const cx=tex.getContext('2d');cx.fillStyle='#b29898';cx.fillRect(0,0,512,256);let seed=12973;function rnd(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};for(let n=0;n<13000;n++){const x=rnd()*512,y=rnd()*256,r=.5+rnd()*2.8;cx.fillStyle=rnd()>.45?'rgba(52,25,29,.12)':'rgba(230,158,146,.12)';cx.beginPath();cx.ellipse(x,y,r,r*.53,0,0,Math.PI*2);cx.fill()}const map=new T.CanvasTexture(tex);map.colorSpace=T.SRGBColorSpace;skin.map=map;
+ ell(group,sph,skin,[0,1.13,0],[.76,1.0,.63]);
+ ell(group,sph,skin,[0,.38,.02],[.63,.51,.58]);
+ // Rounded mantle joins the head; eyes reflect the lamp, with no emission.
+ for(const side of [-1,1]){
+  const eye=new T.Group();eye.position.set(side*.46,.45,.43);eye.rotation.y=side*.43;group.add(eye);
+  ell(eye,sph,mat('#211721',.60),[0,0,0],[.295,.31,.19]);
+  ell(eye,sph,mat('#36536a',.32),[0,.01,.13],[.247,.245,.10]);
+  ell(eye,sph,mat('#09131a',.24),[.005,-.006,.19],[.201,.202,.049]);
+  
+  let fin=meshGrid(group,18,12,mat('#3c1c27',.82,{side:T.DoubleSide}));fins.push({q:fin,side});
+ }
+ for(let i=0;i<8;i++){
+  let q=meshGrid(group,30,12,mat(color,.84)),g=ell(group,sph,tipMat,[0,0,0],[.051,.063,.051]);arms.push(q);glows.push(g);
+  webs.push(meshGrid(group,24,9,web));let list=[];
+  for(let j=0;j<9;j++){
+   const pair=[];
+   for(let s of [-1,1]){
+    let c=ell(group,new T.ConeGeometry(.034,.19,8),inner,[0,0,0],[1,1,1]);pair.push(c);
+   }
+   let su=ell(group,sph,mat('#4a2835',.61),[0,0,0],[.040,.038,.017]);list.push({pair,su});
+  }
+  dots.push(list);
+ }
+ for(let i=0;i<2;i++)filaments.push(meshGrid(group,42,7,mat('#99616a',.63)));
+}
+function updateAnimal(t){
+ let u=t/8,k=.5-.5*Math.cos(Math.PI*u),fold=mode==='cloak'?variant%2===0?.05+.94*Math.sin(Math.PI*u)**2: .95-.85*Math.sin(Math.PI*u)**2:mode==='glow'?.72+.14*Math.sin(t*.53):.04;
+ group.position.set(.12*Math.sin(t*.43+variant),.065*Math.sin(t*.52),.06*Math.sin(t*.39));group.rotation.set(.035*Math.sin(t*.47),.08*Math.sin(t*.38+variant),.07*Math.sin(t*.45));
+ for(let {q,side} of fins)updateGrid(q,(u,v)=>{let a=Math.PI*u,flap=Math.sin(t*1.5+side*.5);return V(side*(.40+.74*Math.sin(a)*v),1.1+.67*Math.cos(a),(.04+.38*Math.sin(a)*v)*Math.sin(a)+flap*.26*Math.sin(a)*v);});
+ for(let i=0;i<8;i++){
+  const path=u=>center(i,u,t,fold);
+  tube(arms[i],path,u=>.13*(1-u)**.67+.014);
+  let a=ang(i),radial=V(Math.cos(a),0,Math.sin(a)),tangent=V(-Math.sin(a),0,Math.cos(a));
+  updateGrid(webs[i],(u,v)=>{let limit=.77-.19*Math.sin(Math.PI*v);let p=center(i,u*limit,t,fold),q=center((i+1)%8,u*limit,t,fold);return p.lerp(q,v).addScaledVector(V(0,1,0),.11*Math.sin(Math.PI*v)*Math.sin(Math.PI*u)*(1-2*fold));});
+  for(let j=0;j<dots[i].length;j++){
+   let u=.24+j*.070,base=path(u),size=1-.43*u,inside=radial.clone().multiplyScalar(fold>.5?1:-1);
+   for(let h=0;h<2;h++){let q=dots[i][j].pair[h],s=h?1:-1,dir=inside.clone().addScaledVector(tangent,s*.62).add(V(0,-.12,0)).normalize();q.position.copy(base).addScaledVector(tangent,s*.043).addScaledVector(dir,.095*size);q.quaternion.setFromUnitVectors(V(0,1,0),dir);q.scale.setScalar(size);}
+   let su=dots[i][j].su;su.position.copy(base).addScaledVector(inside,.09*size);su.quaternion.setFromUnitVectors(V(0,0,1),inside);su.scale.set(.037*size,.035*size,.02);
+  }
+  let g=glows[i];g.position.copy(path(1));let on=mode==='glow'? .4+1.4*(.5+.5*Math.sin(t*3+i*.8)) :0;g.material=on? (g.userData.glow??=mat('#87d9eb',.38,{emissive:'#3a9ed5',emissiveIntensity:on})):tipMat;if(on)g.material.emissiveIntensity=on;
+ }
+ for(let i=0;i<2;i++){let s=i?1:-1,extension=mode==='feed'?(variant%2===0?.22+.78*k:1-.75*k):0,active=mode==='feed'&&(i===0||variant%3===2);filaments[i].a.visible=active;
+  if(active)tube(filaments[i],u=>V(s*(.38+u*2.60*extension),.13-u*2.12*extension+.18*Math.sin(u*7+t*.65)*u,.22+.4*Math.sin(u*4+t*.4)*u),u=>.019*(1-u*.45));
+ }
+}
+function ocean(){
+ scene.background=new T.Color(mode==='glow'?'#040d16':'#081b29');scene.fog=new T.FogExp2(scene.background,.055);let arr=[],r=93014+variant*21;const rnd=()=>{r=(Math.imul(r,1664525)+1013904223)>>>0;return r/4294967296};
+ for(let i=0;i<(mode==='snow'?1500:550);i++)arr.push((rnd()-.5)*17,(rnd()-.5)*12,(rnd()-.5)*20);
+ const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(arr,3));points=new T.Points(geo,new T.PointsMaterial({color:'#a6c5cb',size:mode==='snow'?.037:.02,transparent:true,opacity:mode==='snow'?.54:.32,depthWrite:false}));scene.add(points);
+ if(mode==='glow'){let p=[];for(let i=0;i<120;i++)p.push((rnd()-.5)*1.8,-rnd()*1.8,(rnd()-.5)*1.8);let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));cloud=new T.Points(g,new T.PointsMaterial({color:'#79cfff',size:.035,transparent:true,opacity:.6,depthWrite:false}));scene.add(cloud);}
+ light=new T.SpotLight('#e7e9ed',mode==='glow'?12:42,28,Math.PI*.38,.55,1.4);scene.add(light,light.target);
+ const rim=new T.PointLight('#4ea6bc',mode==='glow'?4:17,16,1.4);rim.position.set(-3,-1,-4);scene.add(rim);let f=new T.PointLight('#c0b1ac',5,13,1.35);f.position.set(3,2,3);scene.add(f);scene.add(new T.HemisphereLight('#afc8d4','#211420',mode==='glow'?.055:.18));
+}
+window.init=(m,v)=>{
+ if(scene)scene.traverse(o=>{if(o.geometry&&o.geometry!==sph)o.geometry.dispose();for(let a of (Array.isArray(o.material)?o.material:[o.material]))a?.dispose();});
+ mode=m;variant=v;group=null;context=null;cloud=null;arms=[];webs=[];filaments=[];fins=[];glows=[];dots=[];scene=new T.Scene();cam=new T.PerspectiveCamera(40,W/H,.03,150);ocean();
+ if(m==='rov'){context=buildPreviewAsset(defs.PT012);scene.add(context.group);let box=new T.Box3().setFromObject(context.group);context.group.scale.setScalar(3.5/box.getSize(V()).length());context.group.position.sub(box.getCenter(V()).multiplyScalar(context.group.scale.x));}
+ else if(m!=='snow')addAnimal();
+ window.frame(0);return true;
+};
+window.frame=t=>{
+ let u=t/8,k=Math.sin(Math.PI*u),v=variant;points.position.set(.035*t,-.12*t,.06*t);
+ if(group)updateAnimal(t);
+ if(cloud){cloud.position.set(.85*(u-.3),-1.25-.4*u,.27);cloud.scale.setScalar(.3+1.1*u);cloud.material.opacity=.50*Math.sin(Math.PI*u);}
+ if(context){context.update?.(t*.6,'cruise');context.group.rotation.y=.4+.12*Math.sin(t*.3);context.group.position.x=.18*Math.sin(t*.35);}
+ let target=V(0,.22,0),d=5.7,a=[.12,.7,-.64,1.37,-1.18,2.52,.4,-.30][v%8]+.20*(u-.5),y=[.30,.9,.1,.7,1.45,.2,-.7,-.3][v%8];
+ if(mode==='macro'){d=3.1;target.set(0,.53,.25);a=[.05,.65,-.55,.45][v%4]+.13*(u-.5);y=.70;}
+ if(mode==='feed'){d=7.3;target.set(-.35,-.35,0);a=[.10,.56,-.37,.22][v%4]+.1*(u-.5);y=.25;}
+ if(mode==='cloak'){d=5.2;target.set(0,.66,0);a=[.12,.8,-.7,1.45][v%4]+.18*(u-.5);y=[.45,.85,.26,1.4][v%4];}
+ if(mode==='glow'){d=5.2;target.set(0,.8,0);a=[.15,.75,-.6][v%3]+.1*(u-.5);y=.60;}
+ if(mode==='snow'){d=4.9;target.set(.14,-.3,0);a=.45*v+.19*(u-.5);y=.35;}
+ if(mode==='rov'){d=5.6;a=.50+v*.50+.15*(u-.5);y=1.15;}
+ cam.position.set(target.x+d*Math.sin(a),target.y+y+.12*k,target.z+d*Math.cos(a));cam.lookAt(target);light.position.copy(cam.position).add(V(-.7,1.2,.2));light.target.position.copy(target);R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.92).split(',')[1];
+};
+window.ready=true;
+</script>
