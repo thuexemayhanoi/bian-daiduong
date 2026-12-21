@@ -1,0 +1,111 @@
+{
+  "id": "BD-L008",
+  "duration": 480,
+  "format": "1920×1080/30 H264/AAC; 960×540/15 CGI plates upscaled",
+  "chapters": [
+    {
+      "title": "Đôi tai không dùng để nghe",
+      "visuals": [
+        "hero0",
+        "hero1",
+        "fin1",
+        "identity",
+        "side0"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Thế giới của bạch tuộc có vây",
+      "visuals": [
+        "hero2",
+        "web0",
+        "side1",
+        "anatomy",
+        "fin0"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Nơi ánh sáng mặt trời không đến",
+      "visuals": [
+        "deep0",
+        "deep1",
+        "depth",
+        "drift0",
+        "deep2"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Bơi bằng hai vây mềm",
+      "visuals": [
+        "fin0",
+        "fin1",
+        "motion",
+        "fin2",
+        "drift1"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Chiếc ô tám tay",
+      "visuals": [
+        "web0",
+        "web1",
+        "anatomy",
+        "web2",
+        "cirri"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Một bữa ăn trong bóng tối",
+      "visuals": [
+        "feed0",
+        "feed1",
+        "food",
+        "feed2",
+        "deep2"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Một con non đã biết bơi",
+      "visuals": [
+        "young0",
+        "young1",
+        "hatch",
+        "young2",
+        "hero1"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    },
+    {
+      "title": "Điều còn lại ngoài vùng sáng",
+      "visuals": [
+        "drift0",
+        "side2",
+        "summary",
+        "hero2",
+        "sources"
+      ],
+      "camera": "Dolly/orbit in 3D, SV008",
+      "audio": "Thiện Minh / original ocean ambience and music",
+      "label": "CGI minh họa; HOLD editorial"
+    }
+  ]
+}
