@@ -179,3 +179,7 @@
 ### 21/12 — Lô nhánh Dot, khung 08:30 ICT: BC001
 - **BC001**: đổi riêng camera và khoảng sương trong JSON xem trước. Góc toàn cảnh chuyển từ nhìn gần thẳng xuống sang nhìn chéo qua nhiều cụm rạn, không còn trùng góc cao; góc sát đáy giảm vật tiền cảnh che hình. Không đổi hình học, vật liệu hay chiếu sáng.
 - Mở ba ảnh trước/sau; test-assets BC001/BC002/BC003 và test-ocean 27 cấu hình PASS. FAST/CPU 1,537 s, 69.322 tam giác/góc; áp riêng JSON cho bản main cục bộ e4a264a, test BC001 và render lại cho cùng hình. [Ảnh và JSON](../previews/dot-20261221-0830). Cụm vẫn rời, san hô còn cách điệu, chưa duyệt động; **chưa đạt**, không sửa phim hay main.
+
+### 21/12 — Lô nhánh Dot, khung 11:30 ICT: BC006
+- **BC006**: làm mềm mép hạt phun và giảm lệch của gốc dòng theo thời gian. Chỉ bật trên JSON của BC006, không đổi địa hình, số hạt hay mô tả hóa học. Ba ảnh trước/sau và 24 khung FAST/CPU (12 fps, 480×270, máy lia nhẹ riêng ở máy cục bộ) đã mở. Hạt không còn vuông rõ ở gần, vẫn hơi rời; miệng ống và bóng nền còn cách điệu. Không chấm đạt ánh sáng hoặc cảnh động.
+- Test BC006/BC005/BC018 và 27 cấu hình PASS. Bản vá chỉ áp thử trên checkout main b586f2c ở máy cục bộ: test BC006/BC018 PASS, ảnh tĩnh khớp theo pixel với nhánh. 17.088 tam giác/góc, 0,671 s. [Ảnh và 24 khung](../previews/dot-20261221-1130). Không đẩy công cụ chẩn đoán, workflow, phim hay main.

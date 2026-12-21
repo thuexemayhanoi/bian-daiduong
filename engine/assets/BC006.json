@@ -10,6 +10,7 @@
   "scene": {
     "profile": "vent",
     "seed": 69754,
+    "plumeStyle": "soft-grains",
     "background": "#1e3138",
     "colors": [
       "#4e5a60",

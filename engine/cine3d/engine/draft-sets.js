@@ -676,6 +676,21 @@ export function buildSetDraft(def) {
       }
       const spots=[[-4,-3,3.4],[.7,-3.7,4.5],[2.8,-3.3,2.9],[-2.2,.6,2.0],[4,-.7,2.2],[-5,3,1.45],[.5,2.3,2.35]];
       const sulf=['#53524a','#756c58','#454440','#806f5b','#6b6255'];
+      const softPlume=d.plumeStyle==='soft-grains';
+      let plumeSprite=null;
+      if(softPlume){
+        // A diffuse CGI diagnostic, not a model of chemistry or fluid speed.
+        const size=32, pixels=new Uint8Array(size*size*4);
+        for(let y=0;y<size;y++)for(let x=0;x<size;x++){
+          const dx=(x+.5-size/2)/(size/2),dy=(y+.5-size/2)/(size/2);
+          const alpha=Math.max(0,1-dx*dx-dy*dy)**2;
+          const i=4*(y*size+x);pixels[i]=pixels[i+1]=pixels[i+2]=255;
+          pixels[i+3]=Math.round(alpha*255);
+        }
+        plumeSprite=new T.DataTexture(pixels,size,size,T.RGBAFormat);
+        plumeSprite.magFilter=T.LinearFilter;plumeSprite.minFilter=T.LinearFilter;
+        plumeSprite.needsUpdate=true;
+      }
       for(let j=0;j<spots.length;j++){
         const [x,z,h]=spots[j],g=group(x,floor(x,z),z),rad=.28+R()*.22, bend=jitter(.58);
         const wall=new T.BufferGeometry(),v=[],tri=[],hue=[],ns=16,ny=17;
@@ -703,12 +718,16 @@ export function buildSetDraft(def) {
         const pn=j<4?480:210, rgb=[], bases=[], po=new Float32Array(pn*3);
         for(let k=0;k<pn;k++){bases.push(R(),R()*6.28,R(),R()*.8+.2);const c=new T.Color(k%4===0?'#56605d':'#343c3c');rgb.push(c.r,c.g,c.b);}
         const bg=new T.BufferGeometry();bg.setAttribute('position',new T.BufferAttribute(po,3));bg.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
-        const plume=new T.Points(bg,new T.PointsMaterial({vertexColors:true,size:.128+.026*(j%2),transparent:true,opacity:.67,depthWrite:false}));
+        const plume=new T.Points(bg,new T.PointsMaterial({
+          vertexColors:true,size:softPlume ? .31+.035*(j%2) : .128+.026*(j%2),transparent:true,
+          opacity:softPlume ? .53 : .67,depthWrite:false,map:plumeSprite
+        }));
         plume.frustumCulled=false;g.add(plume);
         updates.push(t=>{
           for(let k=0;k<pn;k++){
             const [u,a,s,w]=bases.slice(4*k,4*k+4),y=((u+t*.10*w)%1+1)%1 * 4.65,r=(.045+y*.145)*s;
-            po[3*k]=bend+y*.16+.19*Math.sin(y*.93+t*.21)+Math.cos(a+t*.12)*r;
+            const drift=.19*Math.sin(y*.93+t*.21)-(softPlume ? .19*Math.sin(t*.21) : 0);
+            po[3*k]=bend+y*.16+drift+Math.cos(a+t*.12)*r;
             po[3*k+1]=h+.085+y;po[3*k+2]=.15*y-.19*Math.sin(y*.37)+Math.sin(a+t*.12)*r;
           }
           bg.attributes.position.needsUpdate=true;
