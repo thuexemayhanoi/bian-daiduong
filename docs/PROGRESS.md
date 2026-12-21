@@ -383,3 +383,28 @@
 
 - 4,876 s dựng mỏ tròn, hai vây bụng và vây cờ · 5,128 s giảm gợn trên màng và đổi nền · 6,828 s đổi độ sáng mỏ, gốc vây và góc trên. Tỉ lệ ngang trên cao của mỏ ở z≈1,14 là 0,997. Hai vây bụng dài. Chiều cao vây cờ trong mẫu từ 0,115 khi cụp tới 0,606 khi mở, vượt chiều cao thân 0,336. Đo mở và khép ở 0, 1 và 1,96 giây trong cả hai động tác. Dịch ngang chóp đuôi 0,778 đơn vị. FAST CPU 6.828 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv029). Vây xanh mở rõ trên nền tối, mép lưng có bóng và phản sáng nhẹ, mỏ luôn trong khung. Thấy cả chu kỳ cụp, mở và cụp lại. Tia mảnh còn nhiễu nhẹ khi xoay, vây cụp chưa ép sát hẳn.
 - Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 53 đạt, 103 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV030–034. Chi phí API 0.
+
+### Lô 10 · SV030
+
+- 5,012 s thay thân, vây và hàm, kiểm thấy hai hàng răng chạm nhau · 5,026 s sửa độ mở, chiều cao và điểm đặt răng. Cá 1,25 m, thân dài mảnh, đốm tối và chóp đuôi nhạt. Chiếu tia hai phía xác nhận 40 chân răng nằm trong hàm tương ứng. Khoảng hở dọc giữa các chóp đối ứng ít nhất 0,00978 đơn vị qua 96 tư thế. Biên độ ngang từ cực trị tới cực trị ở gốc đuôi 0,4425. FAST CPU 5.026 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv030). Hai vây lưng tách, hàm dưới nhô, vệt tối bên sườn còn rõ khi thân bạc hắt sáng. Bóng dưới hàm có chi tiết. Răng mảnh dễ mất nét ở cỡ nhỏ, nên dùng góc ba phần tư.
+- Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Lô 9 vào main ở 3372714 qua [#22](https://github.com/thuexemayhanoi/bian-daiduong/pull/22). API 0.
+
+### Lô 10 · SV031
+
+- 20,728 s gắn vòng lên lưới, vượt ngân sách FAST ở 229.504 tam giác · 15,599 s giảm đa giác từng giác hút, thưa vòng theo nghiên cứu. Chọn H. lunulata, mẫu 11 cm theo trục áo tới tay, khác sải tối đa. Khoảng 60 vòng phản xạ xanh, tám tay quanh miệng. Đo 116 tiết diện tương ứng ngoài gốc chung trong 96 tư thế, khe nhỏ nhất giữa các tay kề nhau 0,01826 đơn vị. Phép đo không bao gồm giác hút. FAST CPU 15.599 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv031). Vòng xanh viền nâu bám theo da khi tay cuộn. Tách được hai hàng giác sáng cả trong bóng. Một số tay chồng hình chiếu ở góc ngang. Chỉ dựng trạng thái cảnh báo, chưa mô phỏng đổi sắc.
+- Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Chi phí API 0.
+
+### Lô 10 · SV032
+
+- 6,557 s dựng giáp, mắt, càng gập, chân, quạt đuôi và chỉnh cỡ khung. Chọn tôm bọ ngựa công O. scyllarus cỡ 18 cm theo trục mẫu, hai mắt trên cuống có đai giữa, hai chùy, ba đôi chân bò, sáu đốt bụng. Qua 96 tư thế, khe dọc nhỏ nhất giữa hộp bao chùy và chân bò 0,2641 đơn vị, độ dịch chùy trái theo trục thân 0,1388. FAST CPU 6.557 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv032). Hắt sáng trên đốt giáp và mắt, vẫn phân biệt các chi đỏ dưới bụng. Cử động mắt lệch pha. Râu mảnh và chân phía xa có lúc khuất. Không dùng để định thời cú đánh.
+- Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Chi phí API 0.
+
+### Lô 10 · SV033
+
+- 8,279 s sửa mũ, bốn góc, tua và chiều cao khung · 8,355 s giảm sáng đường viền và tăng độ liền của tua. Mẫu nhỏ 28 cm tính cả tua đang thu. Bốn cụm có chín tua mỗi góc, khoảng cách hai gốc kề khoảng 8 cm, phù hợp xu hướng hình 3. Bốn nhóm sáu mắt cách các góc. Đo 31 độ sâu đầu mỗi bó ở 96 tư thế, khoảng hở ngang bảo thủ giữa các sợi kề nhau từ 0,00291 đơn vị. Không suy ra tuổi hay chiều dài khi duỗi. FAST CPU 8.355 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv033). Chuông trong, dịu sáng ở nếp gấp, đọc được cấu trúc bên trong khi co. Các bó tua tách rõ ở góc chéo, có chồng hình chiếu và răng cưa ở sợi mảnh. Không đổ bóng đặc qua mô trong.
+- Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Chi phí API 0.
+
+### Lô 10 · SV034
+
+- 10,841 s thay da và dựng gai, môi chưa nối cằm · 12,666 s nối cằm, chỉnh màu màng vây và nắp mang · 14,892 s làm dày gốc vây, hạ độ sáng đốm và hòa sắc hốc mắt. Chọn S. verrucosa, 32 cm, miệng lớn chếch lên, 13 gai trong màng lưng. Nhịp mang và vây nhỏ khi nghỉ. Qua 96 tư thế, khe ngang hai hộp bao vây ngực từ 0,5005 đơn vị, góc xoay vây trái thay đổi 0,2536 rad. FAST CPU 14.892 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv034). Rãnh mắt và bóng dưới môi giữ được độ nổi khi quay. Da sần nâu xám có vệt đỏ, gốc vây dày. Các đốm quanh vây còn đều, có đường nối mảnh ở chính giữa môi. Chỉ dùng cho góc toàn thân.
+- Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 58 đạt, 98 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV035 SV037 SV038 SV039 SV040. Chi phí API 0.

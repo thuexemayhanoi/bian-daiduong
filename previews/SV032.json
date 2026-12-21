@@ -3,27 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.663,
+  "elapsed_sec": 6.557,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    11360,
-    11360,
-    11360,
-    11360,
-    11360,
-    11360
+    63472,
+    63472,
+    63472,
+    63472,
+    63472,
+    63472
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5075082937145657,
+      0.5527239734745555
+    ],
+    "area": [
+      3345,
+      5955
+    ],
+    "meanEncodedLuma": [
+      104.03963915673692,
+      111.59815910313881
+    ],
+    "maxFrameLumaStep": 0.8925159224880872,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Mắt có cuống/bậc màu, giáp phân đốt, khớp chi trước gập và đuôi quạt rõ. Tay trước còn quá tròn và chưa chốt một loài Stomatopoda để đối chiếu tỉ lệ.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7984955192475778
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Hắt sáng trên đốt giáp và mắt, vẫn phân biệt các chi đỏ dưới bụng. Cử động mắt lệch pha. Râu mảnh và chân phía xa có lúc khuất. Không dùng để định thời cú đánh.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc nền N/A vì thử riêng khớp và bước chân trong nước, chưa đặt lên đáy.",
+  "before": "../docs/qa/before/SV032.jpg",
+  "rounds": [
+    "6,557 s dựng giáp, mắt, càng gập, chân, quạt đuôi và chỉnh cỡ khung"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "0f6e1278a366ba2eed5473891dd71a412c045191f6f5ca0abcf1c3d8330b7ccc",
+    "mean_luma_0_12_23": [
+      69.929,
+      69.94,
+      69.81
+    ],
+    "max_mean_luma_step": 0.0227,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

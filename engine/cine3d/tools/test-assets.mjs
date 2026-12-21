@@ -472,6 +472,91 @@ for(const id of ids){
    console.log(id,'lateral tip travel',high-low);assert(high-low>.55);
    if(sail){console.log(id,'sail folded and raised',closed,open);assert(open>.58&&closed<.13);}
  }
+ if(['SV030','SV031','SV032','SV033','SV034'].includes(id)){
+   const find=n=>g.getObjectsByProperty('name',n);
+   const counts={
+     SV030:{dorsal:2,'upper-tooth':20,'lower-tooth':20},
+     SV031:{'ring-arm':8},
+     SV032:{'walking-leg':6,'compound-eye':2,club:2,abdomen:6},
+     SV033:{'rhopalial-eye':24,pedalium:4,'box-thread':36},
+     SV034:{'rock-fin':2,'dorsal-spine':13}
+   };
+   for(const [name,count] of Object.entries(counts[id]))assert.equal(find(name).length,count,name);
+   const instance=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
+   const size=new THREE.Box3().setFromObject(instance).getSize(new THREE.Vector3());
+   assert(Math.abs(size[d.measure_axis]-d.length_m)<1e-6);
+   let gap=Infinity,lo=Infinity,hi=-Infinity;
+   const v=new THREE.Vector3();
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     let x;
+     if(id==='SV030'){
+       const tip=m=>m.localToWorld(new THREE.Vector3(0,.5,0)).y;
+       const top=find('upper-tooth').map(tip),bottom=find('lower-tooth').map(tip);
+       gap=Math.min(gap,...top.map((y,j)=>y-bottom[j]));
+       x=find('barracuda')[0].geometry.attributes.position.getX(0);
+     }
+     if(id==='SV031'){
+       const arms=find('ring-arm');
+       for(let j=15;j<=130;j++){
+         const sections=arms.map(o=>{
+           const p=o.geometry.attributes.position,a=v.fromBufferAttribute(p,32*j);
+           const pos=new THREE.Vector3().fromBufferAttribute(p,32*j+16).lerp(a,.5);
+           return {pos,r:pos.distanceTo(a)};
+         });
+         sections.forEach(({pos,r},k)=>{
+           const b=sections[(k+1)%8];
+           gap=Math.min(gap,pos.distanceTo(b.pos)-r-b.r);
+         });
+       }
+       x=arms[0].geometry.attributes.position.getZ(130*32);
+     }
+     if(id==='SV032'){
+       const clubs=find('club'),legs=find('walking-leg');
+       const front=Math.min(...clubs.map(o=>new THREE.Box3().setFromObject(o,true).min.z));
+       gap=Math.min(gap,front-Math.max(...legs.map(o=>new THREE.Box3().setFromObject(o,true).max.z)));
+       x=clubs[0].getWorldPosition(v).z;
+     }
+     if(id==='SV033'){
+       for(const pad of find('pedalium')){
+         const threads=pad.getObjectsByProperty('name','box-thread');
+         assert.equal(threads.length,9);
+         for(let k=0;k<=30;k++){
+           let prev=-Infinity;
+           for(const o of threads){
+             const p=o.geometry.attributes.position;
+             const idx=.018*k*38/(-p.getY(p.count-1)-.162);
+             const a=Math.floor(idx)*7;
+             const right=THREE.MathUtils.lerp(p.getX(a),p.getX(a+7),idx%1);
+             gap=Math.min(gap,right-.01808-prev);
+             prev=right;
+           }
+         }
+       }
+       x=find('box-bell')[0].parent.scale.x;
+     }
+     if(id==='SV034'){
+       const fin=find('rock-fin');
+       const boxes=fin.map(o=>new THREE.Box3().setFromObject(o,true));
+       gap=Math.min(gap,boxes[1].min.x-boxes[0].max.x);
+       x=fin[0].rotation.z;
+     }
+     lo=Math.min(lo,x);hi=Math.max(hi,x);
+   }
+   console.log(id,'sampled clearance and motion range',gap,hi-lo);
+   assert(gap>0 && hi-lo>.05);
+   if(id==='SV030'){
+     for(const m of [...find('upper-tooth'),...find('lower-tooth')]){
+       const root=m.localToWorld(new THREE.Vector3(0,-.5,0));
+       const bed=m.name==='upper-tooth'?find('barracuda')[0]:m.parent.children[0];
+       for(const sign of [1,-1]){
+         const dir=new THREE.Vector3(0,sign,0);
+         const ray=new THREE.Raycaster(root.clone().add(dir),dir.negate());
+         assert(ray.intersectObject(bed)[0]?.distance<1,'detached '+m.name+' '+m.position.toArray());
+       }
+     }
+   }
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));
