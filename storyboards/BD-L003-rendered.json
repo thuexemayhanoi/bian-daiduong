@@ -1,0 +1,869 @@
+{
+  "id": "BD-L003",
+  "title": "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt",
+  "duration": 780,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.9854047890535917,
+  "srt_cues": 257,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Đôi mắt không ở nơi ta tưởng",
+      "start": 0.0,
+      "end": 76.53333333333333,
+      "start_frame": 0,
+      "end_frame": 2296
+    },
+    {
+      "id": "c01",
+      "title": "Một sinh vật nhỏ ở Bắc Thái Bình Dương",
+      "start": 76.53333333333333,
+      "end": 156.23333333333332,
+      "start_frame": 2296,
+      "end_frame": 4687
+    },
+    {
+      "id": "c02",
+      "title": "Ánh sáng yếu của tầng chạng vạng",
+      "start": 156.23333333333332,
+      "end": 242.3,
+      "start_frame": 4687,
+      "end_frame": 7269
+    },
+    {
+      "id": "c03",
+      "title": "Bên trong vòm đầu trong suốt",
+      "start": 242.3,
+      "end": 323.96666666666664,
+      "start_frame": 7269,
+      "end_frame": 9719
+    },
+    {
+      "id": "c04",
+      "title": "Đôi mắt có thể đổi hướng",
+      "start": 323.96666666666664,
+      "end": 411.9,
+      "start_frame": 9719,
+      "end_frame": 12357
+    },
+    {
+      "id": "c05",
+      "title": "Màu xanh và cuộc tìm kiếm thức ăn",
+      "start": 411.9,
+      "end": 504.26666666666665,
+      "start_frame": 12357,
+      "end_frame": 15128
+    },
+    {
+      "id": "c06",
+      "title": "Nghệ thuật đứng yên giữa nước",
+      "start": 504.26666666666665,
+      "end": 590.1,
+      "start_frame": 15128,
+      "end_frame": 17703
+    },
+    {
+      "id": "c07",
+      "title": "Từ mẫu vật đến bằng chứng sống",
+      "start": 590.1,
+      "end": 681.9,
+      "start_frame": 17703,
+      "end_frame": 20457
+    },
+    {
+      "id": "c08",
+      "title": "Điều chưa biết sau lớp vòm",
+      "start": 681.9,
+      "end": 780.0,
+      "start_frame": 20457,
+      "end_frame": 23400
+    }
+  ],
+  "lufs": -14.2,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 99.76802448699982,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "barrel0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "barrel3",
+      "source": "barrel3",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "barrel8",
+      "source": "barrel8",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "barrel1",
+      "source": "barrel1",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "barrel5",
+      "source": "barrel5",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2236
+    },
+    {
+      "name": "barrel0",
+      "source": "barrel0",
+      "chapter": "c00",
+      "start_frame": 2236,
+      "end_frame": 2296
+    },
+    {
+      "name": "chapter1",
+      "source": "barrel1",
+      "chapter": "c01",
+      "start_frame": 2296,
+      "end_frame": 2416
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 2416,
+      "end_frame": 2656
+    },
+    {
+      "name": "barrel2",
+      "source": "barrel2",
+      "chapter": "c01",
+      "start_frame": 2656,
+      "end_frame": 2896
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 2896,
+      "end_frame": 3136
+    },
+    {
+      "name": "barrel4",
+      "source": "barrel4",
+      "chapter": "c01",
+      "start_frame": 3136,
+      "end_frame": 3376
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 3376,
+      "end_frame": 3616
+    },
+    {
+      "name": "barrel6",
+      "source": "barrel6",
+      "chapter": "c01",
+      "start_frame": 3616,
+      "end_frame": 3856
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 3856,
+      "end_frame": 4096
+    },
+    {
+      "name": "barrel10",
+      "source": "barrel10",
+      "chapter": "c01",
+      "start_frame": 4096,
+      "end_frame": 4336
+    },
+    {
+      "name": "barrel7",
+      "source": "barrel7",
+      "chapter": "c01",
+      "start_frame": 4336,
+      "end_frame": 4576
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 4576,
+      "end_frame": 4687
+    },
+    {
+      "name": "chapter2",
+      "source": "barrel2",
+      "chapter": "c02",
+      "start_frame": 4687,
+      "end_frame": 4807
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4807,
+      "end_frame": 5047
+    },
+    {
+      "name": "barrel1",
+      "source": "barrel1",
+      "chapter": "c02",
+      "start_frame": 5047,
+      "end_frame": 5287
+    },
+    {
+      "name": "silhouette",
+      "source": "silhouette",
+      "chapter": "c02",
+      "start_frame": 5287,
+      "end_frame": 5527
+    },
+    {
+      "name": "barrel2",
+      "source": "barrel2",
+      "chapter": "c02",
+      "start_frame": 5527,
+      "end_frame": 5767
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5767,
+      "end_frame": 6007
+    },
+    {
+      "name": "barrel5",
+      "source": "barrel5",
+      "chapter": "c02",
+      "start_frame": 6007,
+      "end_frame": 6247
+    },
+    {
+      "name": "silhouette",
+      "source": "silhouette",
+      "chapter": "c02",
+      "start_frame": 6247,
+      "end_frame": 6487
+    },
+    {
+      "name": "barrel8",
+      "source": "barrel8",
+      "chapter": "c02",
+      "start_frame": 6487,
+      "end_frame": 6727
+    },
+    {
+      "name": "macro5",
+      "source": "macro5",
+      "chapter": "c02",
+      "start_frame": 6727,
+      "end_frame": 6967
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 6967,
+      "end_frame": 7207
+    },
+    {
+      "name": "barrel6",
+      "source": "barrel6",
+      "chapter": "c02",
+      "start_frame": 7207,
+      "end_frame": 7269
+    },
+    {
+      "name": "chapter3",
+      "source": "macro1",
+      "chapter": "c03",
+      "start_frame": 7269,
+      "end_frame": 7389
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 7389,
+      "end_frame": 7629
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c03",
+      "start_frame": 7629,
+      "end_frame": 7869
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 7869,
+      "end_frame": 8109
+    },
+    {
+      "name": "shield",
+      "source": "shield",
+      "chapter": "c03",
+      "start_frame": 8109,
+      "end_frame": 8349
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c03",
+      "start_frame": 8349,
+      "end_frame": 8589
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 8589,
+      "end_frame": 8829
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c03",
+      "start_frame": 8829,
+      "end_frame": 9069
+    },
+    {
+      "name": "macro5",
+      "source": "macro5",
+      "chapter": "c03",
+      "start_frame": 9069,
+      "end_frame": 9309
+    },
+    {
+      "name": "shield",
+      "source": "shield",
+      "chapter": "c03",
+      "start_frame": 9309,
+      "end_frame": 9549
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c03",
+      "start_frame": 9549,
+      "end_frame": 9719
+    },
+    {
+      "name": "chapter4",
+      "source": "eyes0",
+      "chapter": "c04",
+      "start_frame": 9719,
+      "end_frame": 9839
+    },
+    {
+      "name": "rotation",
+      "source": "rotation",
+      "chapter": "c04",
+      "start_frame": 9839,
+      "end_frame": 10079
+    },
+    {
+      "name": "eyes0",
+      "source": "eyes0",
+      "chapter": "c04",
+      "start_frame": 10079,
+      "end_frame": 10319
+    },
+    {
+      "name": "eyes1",
+      "source": "eyes1",
+      "chapter": "c04",
+      "start_frame": 10319,
+      "end_frame": 10559
+    },
+    {
+      "name": "rotation",
+      "source": "rotation",
+      "chapter": "c04",
+      "start_frame": 10559,
+      "end_frame": 10799
+    },
+    {
+      "name": "eyes2",
+      "source": "eyes2",
+      "chapter": "c04",
+      "start_frame": 10799,
+      "end_frame": 11039
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c04",
+      "start_frame": 11039,
+      "end_frame": 11279
+    },
+    {
+      "name": "eyes3",
+      "source": "eyes3",
+      "chapter": "c04",
+      "start_frame": 11279,
+      "end_frame": 11519
+    },
+    {
+      "name": "rotation",
+      "source": "rotation",
+      "chapter": "c04",
+      "start_frame": 11519,
+      "end_frame": 11759
+    },
+    {
+      "name": "barrel4",
+      "source": "barrel4",
+      "chapter": "c04",
+      "start_frame": 11759,
+      "end_frame": 11999
+    },
+    {
+      "name": "eyes0",
+      "source": "eyes0",
+      "chapter": "c04",
+      "start_frame": 11999,
+      "end_frame": 12239
+    },
+    {
+      "name": "eyes2",
+      "source": "eyes2",
+      "chapter": "c04",
+      "start_frame": 12239,
+      "end_frame": 12357
+    },
+    {
+      "name": "chapter5",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 12357,
+      "end_frame": 12477
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c05",
+      "start_frame": 12477,
+      "end_frame": 12717
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 12717,
+      "end_frame": 12957
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c05",
+      "start_frame": 12957,
+      "end_frame": 13197
+    },
+    {
+      "name": "silhouette",
+      "source": "silhouette",
+      "chapter": "c05",
+      "start_frame": 13197,
+      "end_frame": 13437
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c05",
+      "start_frame": 13437,
+      "end_frame": 13677
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 13677,
+      "end_frame": 13917
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c05",
+      "start_frame": 13917,
+      "end_frame": 14157
+    },
+    {
+      "name": "barrel5",
+      "source": "barrel5",
+      "chapter": "c05",
+      "start_frame": 14157,
+      "end_frame": 14397
+    },
+    {
+      "name": "prey3",
+      "source": "prey3",
+      "chapter": "c05",
+      "start_frame": 14397,
+      "end_frame": 14637
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 14637,
+      "end_frame": 14877
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c05",
+      "start_frame": 14877,
+      "end_frame": 15068
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c05",
+      "start_frame": 15068,
+      "end_frame": 15128
+    },
+    {
+      "name": "chapter6",
+      "source": "barrel7",
+      "chapter": "c06",
+      "start_frame": 15128,
+      "end_frame": 15248
+    },
+    {
+      "name": "fins",
+      "source": "fins",
+      "chapter": "c06",
+      "start_frame": 15248,
+      "end_frame": 15488
+    },
+    {
+      "name": "barrel7",
+      "source": "barrel7",
+      "chapter": "c06",
+      "start_frame": 15488,
+      "end_frame": 15728
+    },
+    {
+      "name": "barrel3",
+      "source": "barrel3",
+      "chapter": "c06",
+      "start_frame": 15728,
+      "end_frame": 15968
+    },
+    {
+      "name": "barrel4",
+      "source": "barrel4",
+      "chapter": "c06",
+      "start_frame": 15968,
+      "end_frame": 16208
+    },
+    {
+      "name": "fins",
+      "source": "fins",
+      "chapter": "c06",
+      "start_frame": 16208,
+      "end_frame": 16448
+    },
+    {
+      "name": "barrel6",
+      "source": "barrel6",
+      "chapter": "c06",
+      "start_frame": 16448,
+      "end_frame": 16688
+    },
+    {
+      "name": "barrel10",
+      "source": "barrel10",
+      "chapter": "c06",
+      "start_frame": 16688,
+      "end_frame": 16928
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c06",
+      "start_frame": 16928,
+      "end_frame": 17168
+    },
+    {
+      "name": "barrel2",
+      "source": "barrel2",
+      "chapter": "c06",
+      "start_frame": 17168,
+      "end_frame": 17408
+    },
+    {
+      "name": "fins",
+      "source": "fins",
+      "chapter": "c06",
+      "start_frame": 17408,
+      "end_frame": 17643
+    },
+    {
+      "name": "barrel5",
+      "source": "barrel5",
+      "chapter": "c06",
+      "start_frame": 17643,
+      "end_frame": 17703
+    },
+    {
+      "name": "chapter7",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 17703,
+      "end_frame": 17823
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c07",
+      "start_frame": 17823,
+      "end_frame": 18063
+    },
+    {
+      "name": "rov1",
+      "source": "rov1",
+      "chapter": "c07",
+      "start_frame": 18063,
+      "end_frame": 18303
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 18303,
+      "end_frame": 18543
+    },
+    {
+      "name": "rov2",
+      "source": "rov2",
+      "chapter": "c07",
+      "start_frame": 18543,
+      "end_frame": 18783
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 18783,
+      "end_frame": 19023
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 19023,
+      "end_frame": 19263
+    },
+    {
+      "name": "barrel4",
+      "source": "barrel4",
+      "chapter": "c07",
+      "start_frame": 19263,
+      "end_frame": 19503
+    },
+    {
+      "name": "rov0",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 19503,
+      "end_frame": 19743
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c07",
+      "start_frame": 19743,
+      "end_frame": 19983
+    },
+    {
+      "name": "barrel5",
+      "source": "barrel5",
+      "chapter": "c07",
+      "start_frame": 19983,
+      "end_frame": 20223
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 20223,
+      "end_frame": 20457
+    },
+    {
+      "name": "chapter8",
+      "source": "barrel9",
+      "chapter": "c08",
+      "start_frame": 20457,
+      "end_frame": 20577
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c08",
+      "start_frame": 20577,
+      "end_frame": 20817
+    },
+    {
+      "name": "barrel2",
+      "source": "barrel2",
+      "chapter": "c08",
+      "start_frame": 20817,
+      "end_frame": 21057
+    },
+    {
+      "name": "rotation",
+      "source": "rotation",
+      "chapter": "c08",
+      "start_frame": 21057,
+      "end_frame": 21297
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c08",
+      "start_frame": 21297,
+      "end_frame": 21537
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c08",
+      "start_frame": 21537,
+      "end_frame": 21777
+    },
+    {
+      "name": "barrel9",
+      "source": "barrel9",
+      "chapter": "c08",
+      "start_frame": 21777,
+      "end_frame": 22017
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 22017,
+      "end_frame": 22257
+    },
+    {
+      "name": "barrel1",
+      "source": "barrel1",
+      "chapter": "c08",
+      "start_frame": 22257,
+      "end_frame": 22497
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 22497,
+      "end_frame": 22737
+    },
+    {
+      "name": "barrel7",
+      "source": "barrel7",
+      "chapter": "c08",
+      "start_frame": 22737,
+      "end_frame": 22977
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c08",
+      "start_frame": 22977,
+      "end_frame": 23217
+    },
+    {
+      "name": "barrel3",
+      "source": "barrel3",
+      "chapter": "c08",
+      "start_frame": 23217,
+      "end_frame": 23400
+    }
+  ],
+  "source_plates": [
+    "barrel0",
+    "barrel1",
+    "barrel2",
+    "barrel3",
+    "barrel4",
+    "barrel5",
+    "barrel6",
+    "barrel7",
+    "barrel8",
+    "barrel9",
+    "barrel10",
+    "barrel11",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "macro4",
+    "macro5",
+    "eyes0",
+    "eyes1",
+    "eyes2",
+    "eyes3",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "rov0",
+    "rov1",
+    "rov2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
