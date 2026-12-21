@@ -823,3 +823,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ### 22/12/2026 — Autopilot lượt 03: BD-L010 (14/100), IN PROGRESS
 - Đã khóa đúng phim 14; kịch bản tiếng Việt 96 câu/12 chương, storyboard và CGI dùng SV010, workflow voice 4 phần và render 8 phần chạy CPU. Chưa giao, chưa tính tiến độ; không sửa Matrix giữa lô. Khôi phục: xem run theo commit này, tải ZIP trung gian WAV/MKV/JPG, không render lại nếu thành công.
+
+- 01:15 ICT: voice workflow run 50866962606; CGI run 50866961607, HEAD 81c8b790ee7d957f7f24fda3307c1055b498fc26; cả hai in_progress. Nghiên cứu 5 nguồn (4 bài báo/1 thông báo UWA), mixer, edit/QA/SEO/recovery đã có. Chưa có MP4 cuối, không thay đổi số giao. Nếu phiên ngắt, tiếp tục từ hai run này, không tạo run trùng; kiểm artifact, QA và Library/Drive trước khi bàn giao.

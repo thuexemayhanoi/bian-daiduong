@@ -1,2 +1,2 @@
 # BD-L010 IN PROGRESS
-Autopilot run 03; lock held since 22/12/2026 01:10 ICT. Voice and render workflows started by this commit; verify actual runs before recovery. No MP4 persisted to GitHub or Drive. 13/100 delivered; batch 03 3/5 until verified delivery.
+Run 03, lock 22/12/2026 01:10 ICT. Source commit 81c8b790ee7d957f7f24fda3307c1055b498fc26. Actual voice run 50866962606, render run 50866961607, in_progress at 01:15 ICT. Research, offline voice/render, local mix/editor/QA scripts prepared. Resume ZIP download and local edit per REPRODUCE.md after jobs success. 13/100 delivered, batch 03 3/5; no MP4 final yet. No MP4 uploaded to GitHub or Drive.
