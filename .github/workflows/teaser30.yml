@@ -1,0 +1,78 @@
+name: BD-L001 private 30s preview
+on:
+  push:
+    branches: ['qa/teaser30-bd-l001']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: teaser30-preview
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        f0: [0,120,240,360,480,600]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: CPU render toolchain
+        run: |
+          set -euo pipefail
+          runtime="$RUNNER_TEMP/teaser"
+          npm install --prefix "$runtime" --no-save --ignore-scripts --no-audit --no-fund three@0.170.0 playwright-core@1.62.1
+          "$runtime/node_modules/.bin/playwright-core" install --with-deps chromium --only-shell
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          mkdir -p "$runtime/core/fonts"
+          printf 'body {font-family: "DejaVu Serif",serif;}\n' > "$runtime/core/fonts/fonts.css"
+          echo "LEMO_ROOT=$runtime" >> "$GITHUB_ENV"
+          echo "PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright" >> "$GITHUB_ENV"
+      - name: Render 120 distinct frames
+        env:
+          F0: "${{ matrix.f0 }}"
+        run: |
+          set -euo pipefail
+          cd engine/cine3d
+          mkdir -p "$RUNNER_TEMP/review"
+          node tools/render_v2.mjs ocean/BD-L001-TEASER-QA/film.json --f0 "$F0" --f1 "$((F0+120))" --w 960 --h 540 --fps 24 --profile FAST --hold 0 --part 120 --dir "$RUNNER_TEMP/review" 2>&1 | tee "$RUNNER_TEMP/review/render.log"
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,avg_frame_rate -of json "$RUNNER_TEMP/review/part_$(printf '%07d' "$F0").mp4" > "$RUNNER_TEMP/review/probe.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teaser-chunk-${{ matrix.f0 }}
+          path: ${{ runner.temp }}/review
+          retention-days: 7
+          if-no-files-found: warn
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Exact Vietnamese narrator on CPU
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/narration"
+          timeout 320s bash -c 'python -m pip install --disable-pip-version-check "vieneu==3.9.0" && python engine/cine3d/ocean/BD-L001-TEASER-QA/narrate.py "$RUNNER_TEMP/narration"' 2>&1 | tee "$RUNNER_TEMP/narration/voice.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teaser-thien-minh
+          path: ${{ runner.temp }}/narration
+          retention-days: 7
+          if-no-files-found: warn

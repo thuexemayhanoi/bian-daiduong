@@ -1,0 +1,3 @@
+# Bản xem thử BD-L001 · 30 giây
+
+Bản riêng theo yêu cầu chủ dự án, không phải tập chính thức hoặc Short có ID trong Matrix. Bốn chuyển động máy, anglerfish SV001 và tuyết biển SV067; scene lấy từ BD-L001. 960×540, 24 fps FAST CPU để xem thử; không hạ tiêu chuẩn phim phát hành 1080p30. Sử dụng nguồn nghiên cứu của BD-L001. Cảnh CGI minh họa kỹ thuật, không phải phim quay thật. Giọng nếu tạo được là preset Thiện Minh VieNeu-TTS v3 Turbo, không thay giọng. Nhạc và SFX sẽ phối bằng bộ sinh âm thanh gốc. Không đăng YouTube, không commit video. Không thay Matrix, điểm QA hay main. Chờ runner, xem và kiểm MP4 trước khi giao.
