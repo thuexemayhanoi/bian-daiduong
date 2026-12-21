@@ -914,12 +914,47 @@ export function buildSetDraft(def) {
     if(p==='wreck'){
       // BC007: cracked wooden wreck section: bilateral taper of the keel and irregular surviving ribs.
       const y0=(x,z)=>-.39+.095*Math.sin(.3*x+.32*z)+.17*Math.cos(z*.27);
-      plane(tone(0),0,root,y0);
-      for(let i=0;i<26;i++){const x=jitter(29),z=jitter(29),r=.19+R()*.79;rock(i%3?'#52625c':'#67716a',x,y0(x,z),z,r,r*.47,r);}
+      const drift=d.sedimentStyle==='asymmetric-burial';
       const g=group(0,-.27,-1.62);g.rotation.set(.011,-.36,-.13);
+      g.name='BC007 hull';
+      let ground=y0;
+      if(drift){
+        // Local deposit around one quarter of an anonymous timber wreck.
+        // Geometry is visually illustrative, not a site model or scour prediction.
+        const bed=new T.PlaneGeometry(68,68,72,72);bed.rotateX(-Math.PI/2);
+        const attr=bed.attributes.position,rgb=new Float32Array(attr.count*3);
+        const c=new T.Color(),base=new T.Color(tone(0)),bank=new T.Color('#958875');
+        for(let i=0;i<attr.count;i++){
+          const x=attr.getX(i),z=attr.getZ(i),dz=z-g.position.z;
+          const u=.9359*x+.3523*dz,v=-.3523*x+.9359*dz;
+          const seam=(u-.82+.39*Math.sin(.46*v));
+          const burial=.59*Math.exp(-(seam*seam/3.8+(v+1.75)**2/17.5));
+          const toe=.14*Math.exp(-((u-2.7)**2/6+(v-1.9)**2/24));
+          const ripple=.042*Math.sin(4.1*u+.62*v)*Math.exp(-(u*u/50+v*v/120));
+          const grain=Math.sin(1.66*x+.93*z)*Math.cos(2.28*z-.44*x);
+          attr.setY(i,y0(x,z)+burial+toe+ripple);
+          c.copy(base).lerp(bank,.12+.72*burial+.33*toe)
+            .multiplyScalar(1+.079*grain+.039*Math.sin(.76*u-.24*v)).toArray(rgb,3*i);
+        }
+        bed.setAttribute('color',new T.BufferAttribute(rgb,3));bed.computeVertexNormals();
+        const m=mesh(bed,tone(0),0,0,0);
+        m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
+        m.name='BC007 depositional bed';m.updateMatrixWorld(true);
+        const ray=new T.Raycaster(),from=new T.Vector3(),down=new T.Vector3(0,-1,0);
+        ground=(x,z)=>{
+          ray.set(from.set(x,3,z),down);
+          return ray.intersectObject(m,false)[0]?.point.y??y0(x,z);
+        };
+      }else{
+        // Keep placement and render order of the original scene.
+        const bed=plane(tone(0),0,root,y0);bed.name='BC007 depositional bed';
+      }
+      root.remove(g);
+      for(let i=0;i<26;i++){const x=jitter(29),z=jitter(29),r=.19+R()*.79;rock(i%3?'#52625c':'#67716a',x,ground(x,z),z,r,r*.47,r);}
+      root.add(g);
       const timber=['#5f5446','#776554','#685546','#4e5147','#746252','#534b40'];
       const uWidth=z=>(.51+1.57*Math.pow(Math.max(0,1-(z/8.4)**2),.79));
-      line('#5e5447',[[0,.08,-8],[0,.075,-3],[0,.08,3],[0,.38,7.9]],.21,g);
+      line('#5e5447',[[0,.08,-8],[0,.075,-3],[0,.08,3],[0,.38,7.9]],.21,g).name='BC007 keel';
       for(let j=0;j<20;j++){
         const z=-7.8+j*.78, w=uWidth(z);
         for(const sign of [-1,1]){
@@ -947,7 +982,8 @@ export function buildSetDraft(def) {
       for(let j=0;j<23;j++){
         const s=.22+R()*.89,x=jitter(10.7),z=jitter(19);
         if(Math.abs(x)<uWidth(z)+.4&&Math.abs(z)<8)continue;
-        const b=box(timber[j%6],x,y0(x,z)+.1,z,.17+s*.09,.10,s*2.1);b.rotation.y=R()*6.3;
+        const b=box(timber[j%6],x,ground(x,z)+(drift?.018:.1),z,.17+s*.09,.10,s*2.1);
+        b.name='BC007 debris timber';b.rotation.y=R()*6.3;
       }
       dust(188,14,.40,.074);
     }

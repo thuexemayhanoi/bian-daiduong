@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "CGI MINH HỌA · đã có ba góc FAST để duyệt",
   "classification": "CGI MINH HỌA",
-  "version": "qa-3",
+  "version": "qa-dot-burial",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "wreck",
+    "sedimentStyle": "asymmetric-burial",
     "seed": 69851,
     "background": "#233b43",
     "colors": [

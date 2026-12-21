@@ -237,3 +237,6 @@
 
 ### Dot 22/12, lượt 05:30 · BC020 mặt trước sóng
 - Làm mặt trước dốc hơn và neo 2.150 hạt bọt theo lưới; 38 → 0/1.667 mẫu chìm, vẫn 22.050 tam giác/góc. Xem ba góc và hai dãy 24 khung. Chưa có cuộn/vỡ sóng hoặc quy mô phim được xác minh. [Bằng chứng](assets/BC020.md). API trả phí 0.
+
+### Dot 22/12, lượt 06:30 · BC007 xác tàu vô danh
+- Thêm gò trầm tích phủ lệch thân; điểm sống dọc bị vùi tăng 9 → 39/78, hở tại tâm mảnh rời giảm 15 → 0/15. 12.952 → 20.120 tam giác/góc. Xem ba góc và hai dãy 24 khung; ván, bóng sát đáy và ghép phim chưa đạt. [Bằng chứng](assets/BC007.md). API trả phí 0.
