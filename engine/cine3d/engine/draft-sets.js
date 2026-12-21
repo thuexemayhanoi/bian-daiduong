@@ -902,7 +902,7 @@ export function buildSetDraft(def) {
       const soft=d.brineStyle==='soft-interface';
       const edge=a=>1+.034*Math.sin(a*4)+.076*Math.cos(a*3+.6)+.016*Math.sin(11*a);
       const rr=(x,z)=>Math.hypot(x*.87,z*1.27),a0=(x,z)=>Math.atan2(z*1.27,x*.87);
-      plane(tone(0),0,root,(x,z)=>-.36+.13*Math.exp(-((rr(x,z)-6.1*edge(a0(x,z)))**2)/.68)+.09*Math.sin(.81*x)*Math.cos(.69*z));
+      const bed=plane(tone(0),0,root,(x,z)=>-.36+.13*Math.exp(-((rr(x,z)-6.1*edge(a0(x,z)))**2)/.68)+.09*Math.sin(.81*x)*Math.cos(.69*z));
       if(soft){
         // CGI tonal boundary, not physical refraction or a salinity measurement.
         const ns=96,nr=24,pos=[],rgb=[],tri=[],rim=new T.Color('#667a71'),deep=new T.Color('#344e55'),c=new T.Color();
@@ -948,14 +948,25 @@ export function buildSetDraft(def) {
         }
         line('#7b938b',prof,.020,root,true,.48);
       }
+      // The visible, triangulated bed is authoritative for pebble contact.
+      const bedRay=soft?new T.Raycaster():null, down=new T.Vector3(0,-1,0), start=new T.Vector3();
+      bed.updateWorldMatrix(true,false);
+      function bedContact(x,z,height){
+        bedRay.set(start.set(x,3,z),down);
+        const y=bedRay.intersectObject(bed,false)[0]?.point.y;
+        if(!Number.isFinite(y))throw new Error('BC024 pebble outside seabed');
+        return y+height*.28;
+      }
       for(let i=0;i<69;i++){
         const a=R()*6.283,r=6.13*edge(a)+R()*.33,x=Math.cos(a)*r/.87,z=Math.sin(a)*r/1.27,s=.057+R()*.166;
-        const v=ell(i%3===0?'#7f8b77':'#939288',x,-.145+R()*.05,z,s,.026+R()*.046,s*.49);v.rotation.y=-a;
+        const originalY=-.145+R()*.05, height=.026+R()*.046;
+        const v=ell(i%3===0?'#7f8b77':'#939288',x,soft?bedContact(x,z,height):originalY,z,s,height,s*.49);v.rotation.y=-a;
       }
       for(let i=0;i<24;i++){
         const x=jitter(27),z=jitter(24);
         if(rr(x,z)<7.2)continue;
-        const s=.17+R()*.51;rock(tone(i%3),x,-.28,z,s,.07+R()*.12,s*.72);
+        const s=.17+R()*.51,height=.07+R()*.12;
+        rock(tone(i%3),x,soft?bedContact(x,z,height):-.28,z,s,height,s*.72);
       }
       dust(155,13,.35,.063);
     }

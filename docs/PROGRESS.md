@@ -195,3 +195,6 @@
 
 ### Dot 21/12, lượt 15:30 · BC023 hố xanh
 - Tạo gờ karst nhẹ, tách tông miệng hố và thành sâu. 3 góc so sánh WebGL; 24 khung chẩn đoán 480×270, 12 fps trên main 0a1803b ghép bản sửa cục bộ. Lưới 16.498 → 38.098 tam giác/góc, chưa đo hiệu năng phim. Test-assets BC023/BC024 trên Dot, BC023/BC018 trên main thử nghiệm, test-ocean 27 cấu hình PASS kỹ thuật. Chưa đạt chất liệu và tỷ lệ; không đổi QA. [Bằng chứng](assets/BC023.md). API 0.
+
+### Dot 21/12, lượt 16:30 · BC024 vòng tiếp
+- Tách lỗi sỏi nổi khỏi bài toán quang học. Tia trung tâm/hộp bao: 70/85 → 0/85 khe vượt 0,004 đơn vị; 0 mẫu chìm hẳn theo phép gần đúng. Đã mở ba ảnh trước/sau và 24 khung chẩn đoán; không đổi 15.988 tam giác/góc. BC024/BC023 trên Dot, BC024/BC018 trên main 0a1803b áp hai patch cục bộ, test-ocean 27 preset PASS kỹ thuật. Đây là lần sửa thứ hai của BC024, không tính mã mới hoặc đổi Chưa đạt. [Bằng chứng](assets/BC024.md). API 0.

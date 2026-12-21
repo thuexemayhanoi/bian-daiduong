@@ -1,0 +1,40 @@
+{
+  "id": "BC024",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.723,
+  "category": "B\u1ed1i c\u1ea3nh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    15988,
+    15988,
+    15988
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
+  },
+  "visual_review": "PENDING",
+  "pebble_ground_proxy": {
+    "method": "World-space AABB height versus triangle ray at each pebble's X/Z center; model units; floating threshold > 0.004, buried top < 0. Not full mesh contact.",
+    "before": {
+      "total": 85,
+      "floating": 70,
+      "buried": 0,
+      "maximumGap": 0.25691384154185143,
+      "minimumTop": 0.10797566297859687
+    },
+    "after": {
+      "total": 85,
+      "floating": 0,
+      "buried": 0,
+      "maximumGap": -0.019156823916099963,
+      "minimumTop": 0.03405657585084443
+    }
+  }
+}
