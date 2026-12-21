@@ -1,0 +1,655 @@
+{
+  "id": "BD-L006",
+  "title": "Mực ma cà rồng: Sinh vật sống giữa vùng nước ít oxy",
+  "duration": 540,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.9758578993453696,
+  "srt_cues": 171,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Áo choàng trong bóng tối",
+      "start": 0.0,
+      "end": 58.03333333333333,
+      "start_frame": 0,
+      "end_frame": 1741
+    },
+    {
+      "id": "c01",
+      "title": "Một nhánh riêng của họ hàng bạch tuộc",
+      "start": 58.03333333333333,
+      "end": 119.66666666666667,
+      "start_frame": 1741,
+      "end_frame": 3590
+    },
+    {
+      "id": "c02",
+      "title": "Nơi ôxy trở nên khan hiếm",
+      "start": 119.66666666666667,
+      "end": 181.16666666666666,
+      "start_frame": 3590,
+      "end_frame": 5435
+    },
+    {
+      "id": "c03",
+      "title": "Tiết kiệm năng lượng để tồn tại",
+      "start": 181.16666666666666,
+      "end": 242.8,
+      "start_frame": 5435,
+      "end_frame": 7284
+    },
+    {
+      "id": "c04",
+      "title": "Tuyết biển là nguồn thức ăn",
+      "start": 242.8,
+      "end": 306.26666666666665,
+      "start_frame": 7284,
+      "end_frame": 9188
+    },
+    {
+      "id": "c05",
+      "title": "Hai sợi mảnh và tám cánh tay",
+      "start": 306.26666666666665,
+      "end": 365.56666666666666,
+      "start_frame": 9188,
+      "end_frame": 10967
+    },
+    {
+      "id": "c06",
+      "title": "Phòng thủ bằng áo choàng và ánh sáng",
+      "start": 365.56666666666666,
+      "end": 427.76666666666665,
+      "start_frame": 10967,
+      "end_frame": 12833
+    },
+    {
+      "id": "c07",
+      "title": "Một mắt xích từ mặt biển xuống sâu",
+      "start": 427.76666666666665,
+      "end": 483.73333333333335,
+      "start_frame": 12833,
+      "end_frame": 14512
+    },
+    {
+      "id": "c08",
+      "title": "Điều đáng nhớ sau hành trình",
+      "start": 483.73333333333335,
+      "end": 540.0,
+      "start_frame": 14512,
+      "end_frame": 16200
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.1,
+  "audio_seconds": 41.60195347000001,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "squid0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "cloak0",
+      "source": "cloak0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "glow0",
+      "source": "glow0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1741
+    },
+    {
+      "name": "chapter1",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 1741,
+      "end_frame": 1861
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 1861,
+      "end_frame": 2101
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c01",
+      "start_frame": 2101,
+      "end_frame": 2341
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c01",
+      "start_frame": 2341,
+      "end_frame": 2581
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c01",
+      "start_frame": 2581,
+      "end_frame": 2821
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c01",
+      "start_frame": 2821,
+      "end_frame": 3061
+    },
+    {
+      "name": "filaments",
+      "source": "filaments",
+      "chapter": "c01",
+      "start_frame": 3061,
+      "end_frame": 3301
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c01",
+      "start_frame": 3301,
+      "end_frame": 3530
+    },
+    {
+      "name": "squid6",
+      "source": "squid6",
+      "chapter": "c01",
+      "start_frame": 3530,
+      "end_frame": 3590
+    },
+    {
+      "name": "chapter2",
+      "source": "squid1",
+      "chapter": "c02",
+      "start_frame": 3590,
+      "end_frame": 3710
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 3710,
+      "end_frame": 3950
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c02",
+      "start_frame": 3950,
+      "end_frame": 4190
+    },
+    {
+      "name": "omz",
+      "source": "omz",
+      "chapter": "c02",
+      "start_frame": 4190,
+      "end_frame": 4430
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c02",
+      "start_frame": 4430,
+      "end_frame": 4670
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c02",
+      "start_frame": 4670,
+      "end_frame": 4910
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4910,
+      "end_frame": 5150
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c02",
+      "start_frame": 5150,
+      "end_frame": 5375
+    },
+    {
+      "name": "squid7",
+      "source": "squid7",
+      "chapter": "c02",
+      "start_frame": 5375,
+      "end_frame": 5435
+    },
+    {
+      "name": "chapter3",
+      "source": "squid2",
+      "chapter": "c03",
+      "start_frame": 5435,
+      "end_frame": 5555
+    },
+    {
+      "name": "energy",
+      "source": "energy",
+      "chapter": "c03",
+      "start_frame": 5555,
+      "end_frame": 5795
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c03",
+      "start_frame": 5795,
+      "end_frame": 6035
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c03",
+      "start_frame": 6035,
+      "end_frame": 6275
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c03",
+      "start_frame": 6275,
+      "end_frame": 6515
+    },
+    {
+      "name": "energy",
+      "source": "energy",
+      "chapter": "c03",
+      "start_frame": 6515,
+      "end_frame": 6755
+    },
+    {
+      "name": "squid6",
+      "source": "squid6",
+      "chapter": "c03",
+      "start_frame": 6755,
+      "end_frame": 6995
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c03",
+      "start_frame": 6995,
+      "end_frame": 7224
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c03",
+      "start_frame": 7224,
+      "end_frame": 7284
+    },
+    {
+      "name": "chapter4",
+      "source": "snow0",
+      "chapter": "c04",
+      "start_frame": 7284,
+      "end_frame": 7404
+    },
+    {
+      "name": "snow",
+      "source": "snow",
+      "chapter": "c04",
+      "start_frame": 7404,
+      "end_frame": 7644
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c04",
+      "start_frame": 7644,
+      "end_frame": 7884
+    },
+    {
+      "name": "carbon",
+      "source": "carbon",
+      "chapter": "c04",
+      "start_frame": 7884,
+      "end_frame": 8124
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c04",
+      "start_frame": 8124,
+      "end_frame": 8364
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c04",
+      "start_frame": 8364,
+      "end_frame": 8604
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c04",
+      "start_frame": 8604,
+      "end_frame": 8844
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c04",
+      "start_frame": 8844,
+      "end_frame": 9084
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c04",
+      "start_frame": 9084,
+      "end_frame": 9188
+    },
+    {
+      "name": "chapter5",
+      "source": "feed0",
+      "chapter": "c05",
+      "start_frame": 9188,
+      "end_frame": 9308
+    },
+    {
+      "name": "filaments",
+      "source": "filaments",
+      "chapter": "c05",
+      "start_frame": 9308,
+      "end_frame": 9548
+    },
+    {
+      "name": "feed0",
+      "source": "feed0",
+      "chapter": "c05",
+      "start_frame": 9548,
+      "end_frame": 9788
+    },
+    {
+      "name": "collect",
+      "source": "collect",
+      "chapter": "c05",
+      "start_frame": 9788,
+      "end_frame": 10028
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c05",
+      "start_frame": 10028,
+      "end_frame": 10268
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c05",
+      "start_frame": 10268,
+      "end_frame": 10508
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c05",
+      "start_frame": 10508,
+      "end_frame": 10748
+    },
+    {
+      "name": "collect",
+      "source": "collect",
+      "chapter": "c05",
+      "start_frame": 10748,
+      "end_frame": 10967
+    },
+    {
+      "name": "chapter6",
+      "source": "cloak0",
+      "chapter": "c06",
+      "start_frame": 10967,
+      "end_frame": 11087
+    },
+    {
+      "name": "cloak",
+      "source": "cloak",
+      "chapter": "c06",
+      "start_frame": 11087,
+      "end_frame": 11327
+    },
+    {
+      "name": "cloak1",
+      "source": "cloak1",
+      "chapter": "c06",
+      "start_frame": 11327,
+      "end_frame": 11567
+    },
+    {
+      "name": "cloak2",
+      "source": "cloak2",
+      "chapter": "c06",
+      "start_frame": 11567,
+      "end_frame": 11807
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c06",
+      "start_frame": 11807,
+      "end_frame": 12047
+    },
+    {
+      "name": "glow0",
+      "source": "glow0",
+      "chapter": "c06",
+      "start_frame": 12047,
+      "end_frame": 12287
+    },
+    {
+      "name": "glow1",
+      "source": "glow1",
+      "chapter": "c06",
+      "start_frame": 12287,
+      "end_frame": 12527
+    },
+    {
+      "name": "cloak3",
+      "source": "cloak3",
+      "chapter": "c06",
+      "start_frame": 12527,
+      "end_frame": 12767
+    },
+    {
+      "name": "glow2",
+      "source": "glow2",
+      "chapter": "c06",
+      "start_frame": 12767,
+      "end_frame": 12833
+    },
+    {
+      "name": "chapter7",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 12833,
+      "end_frame": 12953
+    },
+    {
+      "name": "carbon",
+      "source": "carbon",
+      "chapter": "c07",
+      "start_frame": 12953,
+      "end_frame": 13193
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c07",
+      "start_frame": 13193,
+      "end_frame": 13433
+    },
+    {
+      "name": "rov1",
+      "source": "rov1",
+      "chapter": "c07",
+      "start_frame": 13433,
+      "end_frame": 13673
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 13673,
+      "end_frame": 13913
+    },
+    {
+      "name": "rov0",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 13913,
+      "end_frame": 14153
+    },
+    {
+      "name": "squid6",
+      "source": "squid6",
+      "chapter": "c07",
+      "start_frame": 14153,
+      "end_frame": 14393
+    },
+    {
+      "name": "snow0",
+      "source": "snow0",
+      "chapter": "c07",
+      "start_frame": 14393,
+      "end_frame": 14512
+    },
+    {
+      "name": "chapter8",
+      "source": "squid3",
+      "chapter": "c08",
+      "start_frame": 14512,
+      "end_frame": 14632
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c08",
+      "start_frame": 14632,
+      "end_frame": 14872
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c08",
+      "start_frame": 14872,
+      "end_frame": 15112
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c08",
+      "start_frame": 15112,
+      "end_frame": 15352
+    },
+    {
+      "name": "cloak0",
+      "source": "cloak0",
+      "chapter": "c08",
+      "start_frame": 15352,
+      "end_frame": 15592
+    },
+    {
+      "name": "glow1",
+      "source": "glow1",
+      "chapter": "c08",
+      "start_frame": 15592,
+      "end_frame": 15832
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 15832,
+      "end_frame": 16072
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c08",
+      "start_frame": 16072,
+      "end_frame": 16200
+    }
+  ],
+  "source_plates": [
+    "squid0",
+    "squid1",
+    "squid2",
+    "squid3",
+    "squid4",
+    "squid6",
+    "squid7",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "cloak0",
+    "cloak1",
+    "cloak2",
+    "cloak3",
+    "glow0",
+    "glow1",
+    "glow2",
+    "snow0",
+    "rov0",
+    "rov1"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
