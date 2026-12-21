@@ -1,0 +1,534 @@
+{
+  "id": "BD-L086",
+  "title": "Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương?",
+  "voice": "Thiện Minh",
+  "status": "DRAFT NARRATION - timing from measured TTS; editorial and phonetics review required",
+  "chapters": {
+    "c00": "1. Đi xuống từ mặt biển",
+    "c01": "2. Định vị một nơi rất sâu",
+    "c02": "3. Điều kiện môi trường ở độ sâu lớn",
+    "c03": "4. Những thiết bị đi xuống",
+    "c04": "5. Cá ốc biển sâu và bằng chứng về sự sống",
+    "c05": "6. Những động vật nhỏ trong vùng rất sâu",
+    "c06": "7. Phần đại dương chưa được nhìn thấy",
+    "c07": "8. Kết"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Nếu chúng ta bắt đầu từ mặt biển và đi thẳng xuống, ánh sáng dần suy yếu.",
+      "sub": "Nếu chúng ta bắt đầu từ mặt biển và đi thẳng xuống, ánh sáng dần suy yếu."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Nước vẫn tiếp tục bao quanh ở mọi phía.",
+      "sub": "Nước vẫn tiếp tục bao quanh ở mọi phía."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Khi đạt những vùng rất sâu, ánh sáng mặt trời không còn soi tới môi trường dưới đáy.",
+      "sub": "Khi đạt những vùng rất sâu, ánh sáng mặt trời không còn soi tới môi trường dưới đáy."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Vùng biển sâu nhất được biết đến nằm trong một rãnh ở phía tây Thái Bình Dương.",
+      "sub": "Vùng biển sâu nhất được biết đến nằm trong một rãnh ở phía tây Thái Bình Dương."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Tên của nó là Cha-len-giơ Đi-p, thuộc rãnh Ma-ri-a-na.",
+      "sub": "Tên của nó là Challenger Deep, thuộc rãnh Mariana."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Nhưng hãy bắt đầu bằng một câu hỏi chính xác.",
+      "sub": "Nhưng hãy bắt đầu bằng một câu hỏi chính xác."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Khi nói về sinh vật sống ở rãnh Ma-ri-a-na, ta có đang nói về sinh vật tại đáy sâu nhất hay ở những độ sâu khác nhau trong rãnh?",
+      "sub": "Khi nói về sinh vật sống ở rãnh Mariana, ta có đang nói về sinh vật tại đáy sâu nhất hay ở những độ sâu khác nhau trong rãnh?"
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Đây là sự khác biệt quan trọng.",
+      "sub": "Đây là sự khác biệt quan trọng."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Trong tập phim hôm nay, chúng ta sẽ nhìn vị trí, cách đo độ sâu, các chuyến thăm dò và những bằng chứng về sự sống ở một số phần của rãnh.",
+      "sub": "Trong tập phim hôm nay, chúng ta sẽ nhìn vị trí, cách đo độ sâu, các chuyến thăm dò và những bằng chứng về sự sống ở một số phần của rãnh."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Rãnh Ma-ri-a-na nằm ở phía tây Thái Bình Dương.",
+      "sub": "Rãnh Mariana nằm ở phía tây Thái Bình Dương."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Nô-a xác định Cha-len-giơ Đi-p ở đầu phía nam của rãnh, cách Guam về phía tây nam.",
+      "sub": "NOAA xác định Challenger Deep ở đầu phía nam của rãnh, cách Guam về phía tây nam."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Theo Nô-a Ocean Service, độ sâu tại Cha-len-giơ Đi-p khoảng mười nghìn chín trăm ba mươi lăm mét.",
+      "sub": "Theo NOAA Ocean Service, độ sâu tại Challenger Deep khoảng mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Đó là gần mười một kilômét nước tính từ mặt biển xuống.",
+      "sub": "Đó là gần mười một kilômét nước tính từ mặt biển xuống."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Tuy nhiên, một rãnh biển không giống một đường ống mà mọi nơi đều có đáy cao bằng nhau.",
+      "sub": "Tuy nhiên, một rãnh biển không giống một đường ống mà mọi nơi đều có đáy cao bằng nhau."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Địa hình đáy biển gồm các phần dốc, đồng bằng, núi và những chỗ trũng.",
+      "sub": "Địa hình đáy biển gồm các phần dốc, đồng bằng, núi và những chỗ trũng."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Ngay trong rãnh, có nhiều vị trí và độ sâu khác nhau.",
+      "sub": "Ngay trong rãnh, có nhiều vị trí và độ sâu khác nhau."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Vì vậy, câu nói một sinh vật được tìm thấy trong rãnh không tự động có nghĩa nó được tìm thấy tại điểm sâu nhất.",
+      "sub": "Vì vậy, câu nói một sinh vật được tìm thấy trong rãnh không tự động có nghĩa nó được tìm thấy tại điểm sâu nhất."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Độ sâu được xác định bằng các phép đo.",
+      "sub": "Độ sâu được xác định bằng các phép đo."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Một phương pháp dùng âm thanh truyền qua nước rồi phản hồi từ đáy.",
+      "sub": "Một phương pháp dùng âm thanh truyền qua nước rồi phản hồi từ đáy."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Thiết bị dưới biển có thể đo áp suất để suy ra độ sâu, nhưng các phép tính cần xem xét điều kiện nước và những yếu tố khác.",
+      "sub": "Thiết bị dưới biển có thể đo áp suất để suy ra độ sâu, nhưng các phép tính cần xem xét điều kiện nước và những yếu tố khác."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Vị trí của điểm đo và độ chính xác thiết bị cũng ảnh hưởng kết quả.",
+      "sub": "Vị trí của điểm đo và độ chính xác thiết bị cũng ảnh hưởng kết quả."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Các nghiên cứu về Cha-len-giơ Đi-p đã đưa ra những kết quả có sai khác nhất định.",
+      "sub": "Các nghiên cứu về Challenger Deep đã đưa ra những kết quả có sai khác nhất định."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Khi đưa số đo lên màn hình, chúng ta ghi rõ nguồn và từ khoảng.",
+      "sub": "Khi đưa số đo lên màn hình, chúng ta ghi rõ nguồn và từ khoảng."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Đây không phải sự mâu thuẫn nhất thiết, vì cách khảo sát và nơi đo không hoàn toàn giống nhau.",
+      "sub": "Đây không phải sự mâu thuẫn nhất thiết, vì cách khảo sát và nơi đo không hoàn toàn giống nhau."
+    },
+    {
+      "id": "l024",
+      "ch": "c02",
+      "vo": "Càng đi xuống, cột nước phía trên càng lớn.",
+      "sub": "Càng đi xuống, cột nước phía trên càng lớn."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Trọng lượng nước tạo áp suất lên mọi vật trong môi trường.",
+      "sub": "Trọng lượng nước tạo áp suất lên mọi vật trong môi trường."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Thiết bị xuống sâu phải được thiết kế để chịu điều kiện này.",
+      "sub": "Thiết bị xuống sâu phải được thiết kế để chịu điều kiện này."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Cơ thể sinh vật sống ở đó cũng phải hoạt động trong một môi trường không giống điều kiện gần mặt biển.",
+      "sub": "Cơ thể sinh vật sống ở đó cũng phải hoạt động trong một môi trường không giống điều kiện gần mặt biển."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Ngoài áp suất, ánh sáng và nguồn thức ăn là những đặc điểm quan trọng.",
+      "sub": "Ngoài áp suất, ánh sáng và nguồn thức ăn là những đặc điểm quan trọng."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Khi ánh sáng mặt trời không còn tới được, không thể dựa vào quang hợp tại chỗ như trong các lớp nước sáng.",
+      "sub": "Khi ánh sáng mặt trời không còn tới được, không thể dựa vào quang hợp tại chỗ như trong các lớp nước sáng."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Vật chất hữu cơ từ các tầng nước phía trên có thể chìm xuống, trở thành một nguồn thức ăn cho sinh vật ở sâu.",
+      "sub": "Vật chất hữu cơ từ các tầng nước phía trên có thể chìm xuống, trở thành một nguồn thức ăn cho sinh vật ở sâu."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Môi trường không phải lúc nào cũng giống nhau ở mọi phần đáy.",
+      "sub": "Môi trường không phải lúc nào cũng giống nhau ở mọi phần đáy."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Vì vậy, khi thấy một vùng đáy trong cảnh tái dựng, đừng nghĩ màn hình đang cho ta một bản đồ chính xác của toàn bộ Cha-len-giơ Đi-p.",
+      "sub": "Vì vậy, khi thấy một vùng đáy trong cảnh tái dựng, đừng nghĩ màn hình đang cho ta một bản đồ chính xác của toàn bộ Challenger Deep."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Ánh sáng ở đây là ánh sáng minh họa của thiết bị, không phải do mặt trời chiếu đến.",
+      "sub": "Ánh sáng ở đây là ánh sáng minh họa của thiết bị, không phải do mặt trời chiếu đến."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Hạt lơ lửng và địa hình giúp hình dung môi trường, không nói rằng máy quay từng quan sát đúng từng chi tiết đó.",
+      "sub": "Hạt lơ lửng và địa hình giúp hình dung môi trường, không nói rằng máy quay từng quan sát đúng từng chi tiết đó."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Cách tiếp cận khoa học là phải biết mẫu được lấy ở đâu, độ sâu nào, bằng phương tiện gì và có điều kiện môi trường nào đi kèm.",
+      "sub": "Cách tiếp cận khoa học là phải biết mẫu được lấy ở đâu, độ sâu nào, bằng phương tiện gì và có điều kiện môi trường nào đi kèm."
+    },
+    {
+      "id": "l036",
+      "ch": "c03",
+      "vo": "Năm một nghìn chín trăm sáu mươi, tàu lặn Tri-ét-tê đưa Jacques Piccard và Don Walsh xuống vùng Cha-len-giơ Đi-p.",
+      "sub": "Năm một nghìn chín trăm sáu mươi, tàu lặn Trieste đưa Jacques Piccard và Don Walsh xuống vùng Challenger Deep."
+    },
+    {
+      "id": "l037",
+      "ch": "c03",
+      "vo": "Nô-a ghi nhận đây là một dấu mốc đầu tiên của con người khi trực tiếp tới khu vực sâu nhất đại dương.",
+      "sub": "NOAA ghi nhận đây là một dấu mốc đầu tiên của con người khi trực tiếp tới khu vực sâu nhất đại dương."
+    },
+    {
+      "id": "l038",
+      "ch": "c03",
+      "vo": "Thiết bị nghiên cứu dùng trong một chuyến đi như vậy phải bảo vệ người bên trong trước áp suất nước và cho phép thu thập những quan sát giới hạn.",
+      "sub": "Thiết bị nghiên cứu dùng trong một chuyến đi như vậy phải bảo vệ người bên trong trước áp suất nước và cho phép thu thập những quan sát giới hạn."
+    },
+    {
+      "id": "l039",
+      "ch": "c03",
+      "vo": "Không thể so sánh chuyến lặn lịch sử với một chuyến thăm dò hiện đại chỉ bằng một con số.",
+      "sub": "Không thể so sánh chuyến lặn lịch sử với một chuyến thăm dò hiện đại chỉ bằng một con số."
+    },
+    {
+      "id": "l040",
+      "ch": "c03",
+      "vo": "Các công cụ khác nhau tạo ra loại dữ liệu khác nhau.",
+      "sub": "Các công cụ khác nhau tạo ra loại dữ liệu khác nhau."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Những phương tiện có người lái cho phép quan sát trực tiếp từ bên trong, còn phương tiện hoặc thiết bị tự động hiện đại có thể mang máy quay, bộ cảm biến hoặc dụng cụ lấy mẫu.",
+      "sub": "Những phương tiện có người lái cho phép quan sát trực tiếp từ bên trong, còn phương tiện hoặc thiết bị tự động hiện đại có thể mang máy quay, bộ cảm biến hoặc dụng cụ lấy mẫu."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Một phần nhiệm vụ nghiên cứu là đo chính xác vị trí và độ sâu.",
+      "sub": "Một phần nhiệm vụ nghiên cứu là đo chính xác vị trí và độ sâu."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Khi đọc các kết quả của những chuyến thăm dò, phải xem phương pháp và điều kiện của mỗi phép đo.",
+      "sub": "Khi đọc các kết quả của những chuyến thăm dò, phải xem phương pháp và điều kiện của mỗi phép đo."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Chính vì thế, chúng ta không dùng một con số xuất phát từ thiết bị năm một nghìn chín trăm sáu mươi để tuyên bố đó là độ sâu tuyệt đối của mọi vị trí trong Cha-len-giơ Đi-p.",
+      "sub": "Chính vì thế, chúng ta không dùng một con số xuất phát từ thiết bị năm một nghìn chín trăm sáu mươi để tuyên bố đó là độ sâu tuyệt đối của mọi vị trí trong Challenger Deep."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Trong mô phỏng, Tri-ét-tê xuất hiện như một tàu lặn lịch sử.",
+      "sub": "Trong mô phỏng, Trieste xuất hiện như một tàu lặn lịch sử."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Không có cảnh phim thật hay đối thoại được tái tạo từ lời của những người tham gia.",
+      "sub": "Không có cảnh phim thật hay đối thoại được tái tạo từ lời của những người tham gia."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Các chi tiết là minh họa khái quát cho hành trình khám phá.",
+      "sub": "Các chi tiết là minh họa khái quát cho hành trình khám phá."
+    },
+    {
+      "id": "l048",
+      "ch": "c04",
+      "vo": "Giờ hãy chuyển từ thiết bị thăm dò sang các sinh vật được nghiên cứu.",
+      "sub": "Giờ hãy chuyển từ thiết bị thăm dò sang các sinh vật được nghiên cứu."
+    },
+    {
+      "id": "l049",
+      "ch": "c04",
+      "vo": "Một báo cáo chuyến khảo sát rãnh Ma-ri-a-na do Woods Hole Oceanographic Institution lưu trữ trình bày những mẫu cá thu được từ các thiết bị đặt sâu.",
+      "sub": "Một báo cáo chuyến khảo sát rãnh Mariana do Woods Hole Oceanographic Institution lưu trữ trình bày những mẫu cá thu được từ các thiết bị đặt sâu."
+    },
+    {
+      "id": "l050",
+      "ch": "c04",
+      "vo": "Trong báo cáo, các mẫu cá thuộc họ Liparidae, còn gọi là cá ốc, được ghi nhận ở nhiều độ sâu, trong đó có khoảng từ sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm bảy mươi tư mét.",
+      "sub": "Trong báo cáo, các mẫu cá thuộc họ Liparidae, còn gọi là cá ốc, được ghi nhận ở nhiều độ sâu, trong đó có khoảng từ sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm bảy mươi tư mét."
+    },
+    {
+      "id": "l051",
+      "ch": "c04",
+      "vo": "Đây là một phát hiện rất quan trọng để hiểu sự sống vùng hadal, tức những vùng biển có độ sâu rất lớn.",
+      "sub": "Đây là một phát hiện rất quan trọng để hiểu sự sống vùng hadal, tức những vùng biển có độ sâu rất lớn."
+    },
+    {
+      "id": "l052",
+      "ch": "c04",
+      "vo": "Cá ốc biển sâu thường có hình thể khác những loài cá thân cứng nổi bật ở các rạn san hô.",
+      "sub": "Cá ốc biển sâu thường có hình thể khác những loài cá thân cứng nổi bật ở các rạn san hô."
+    },
+    {
+      "id": "l053",
+      "ch": "c04",
+      "vo": "Nhưng nếu ta chỉ nhìn mô hình mà không đọc thước độ sâu bên cạnh, có thể vô tình tạo ra một khẳng định sai.",
+      "sub": "Nhưng nếu ta chỉ nhìn mô hình mà không đọc thước độ sâu bên cạnh, có thể vô tình tạo ra một khẳng định sai."
+    },
+    {
+      "id": "l054",
+      "ch": "c04",
+      "vo": "Một mẫu cá ở bảy nghìn mét không phải bằng chứng cá đó được tìm thấy ở mười một nghìn mét.",
+      "sub": "Một mẫu cá ở bảy nghìn mét không phải bằng chứng cá đó được tìm thấy ở mười một nghìn mét."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Trong cảnh này, khoảng độ sâu hiện rõ trên màn hình.",
+      "sub": "Trong cảnh này, khoảng độ sâu hiện rõ trên màn hình."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Hình mẫu cá ốc minh họa không được đặt dưới nhãn Cha-len-giơ Đi-p sâu mười nghìn chín trăm ba mươi lăm mét.",
+      "sub": "Hình mẫu cá ốc minh họa không được đặt dưới nhãn Challenger Deep sâu mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Khi thu được mẫu, nhà nghiên cứu có thể đo, mô tả cấu tạo hoặc phân tích các dữ liệu khác.",
+      "sub": "Khi thu được mẫu, nhà nghiên cứu có thể đo, mô tả cấu tạo hoặc phân tích các dữ liệu khác."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Những thông tin ấy giúp hiểu sinh vật và sự phân bố của nó.",
+      "sub": "Những thông tin ấy giúp hiểu sinh vật và sự phân bố của nó."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Chúng không tự động cho thấy loài ấy có thể tồn tại ở tất cả các mức áp suất.",
+      "sub": "Chúng không tự động cho thấy loài ấy có thể tồn tại ở tất cả các mức áp suất."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Đây là một bài học lớn trong khám phá biển sâu: mỗi bằng chứng gắn với địa điểm, phương pháp và giới hạn.",
+      "sub": "Đây là một bài học lớn trong khám phá biển sâu: mỗi bằng chứng gắn với địa điểm, phương pháp và giới hạn."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Giữ rõ chúng giúp ta phân biệt điều đã được quan sát với điều đang được nghiên cứu.",
+      "sub": "Giữ rõ chúng giúp ta phân biệt điều đã được quan sát với điều đang được nghiên cứu."
+    },
+    {
+      "id": "l062",
+      "ch": "c05",
+      "vo": "Không phải mọi sinh vật đáng chú ý ở biển rất sâu đều là cá lớn.",
+      "sub": "Không phải mọi sinh vật đáng chú ý ở biển rất sâu đều là cá lớn."
+    },
+    {
+      "id": "l063",
+      "ch": "c05",
+      "vo": "Một số nhóm giáp xác nhỏ như amphipod cũng được phát hiện qua các chuyến khảo sát.",
+      "sub": "Một số nhóm giáp xác nhỏ như amphipod cũng được phát hiện qua các chuyến khảo sát."
+    },
+    {
+      "id": "l064",
+      "ch": "c05",
+      "vo": "Schmidt Ocean Institute đã giới thiệu một mẫu amphipod thu được ở độ sâu mười nghìn năm trăm mét tại Sirena Deep trong chuyến khám phá Ma-ri-a-na năm hai nghìn không trăm mười bốn.",
+      "sub": "Schmidt Ocean Institute đã giới thiệu một mẫu amphipod thu được ở độ sâu mười nghìn năm trăm mét tại Sirena Deep trong chuyến khám phá Mariana năm hai nghìn không trăm mười bốn."
+    },
+    {
+      "id": "l065",
+      "ch": "c05",
+      "vo": "Chú thích vị trí này quan trọng: Sirena Deep thuộc hệ thống rãnh Ma-ri-a-na, không phải chính điểm sâu nhất Cha-len-giơ Đi-p.",
+      "sub": "Chú thích vị trí này quan trọng: Sirena Deep thuộc hệ thống rãnh Mariana, không phải chính điểm sâu nhất Challenger Deep."
+    },
+    {
+      "id": "l066",
+      "ch": "c05",
+      "vo": "Chúng ta không thể bỏ tên vị trí rồi sử dụng lại độ sâu để minh họa một cá thể ở nơi khác như một dữ kiện.",
+      "sub": "Chúng ta không thể bỏ tên vị trí rồi sử dụng lại độ sâu để minh họa một cá thể ở nơi khác như một dữ kiện."
+    },
+    {
+      "id": "l067",
+      "ch": "c05",
+      "vo": "Các động vật thuộc những nhóm khác nhau có những đặc điểm thích nghi riêng.",
+      "sub": "Các động vật thuộc những nhóm khác nhau có những đặc điểm thích nghi riêng."
+    },
+    {
+      "id": "l068",
+      "ch": "c05",
+      "vo": "Nguồn thức ăn, cấu tạo tế bào và các điều kiện môi trường có thể ảnh hưởng tới khả năng sống.",
+      "sub": "Nguồn thức ăn, cấu tạo tế bào và các điều kiện môi trường có thể ảnh hưởng tới khả năng sống."
+    },
+    {
+      "id": "l069",
+      "ch": "c05",
+      "vo": "Nhiều quá trình vẫn đang được khảo sát.",
+      "sub": "Nhiều quá trình vẫn đang được khảo sát."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Khi xem một giáp xác xi gi ai đang di chuyển gần đáy, chúng ta không thể từ đó khẳng định chính xác kiểu vận động, kích thước hay tên loài của mẫu một chuyến nghiên cứu nếu chưa có nguồn.",
+      "sub": "Khi xem một giáp xác CGI đang di chuyển gần đáy, chúng ta không thể từ đó khẳng định chính xác kiểu vận động, kích thước hay tên loài của mẫu một chuyến nghiên cứu nếu chưa có nguồn."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Những mẫu vật từ vùng rất sâu cho thấy bóng tối và áp suất không đồng nghĩa với một nơi hoàn toàn không có sự sống.",
+      "sub": "Những mẫu vật từ vùng rất sâu cho thấy bóng tối và áp suất không đồng nghĩa với một nơi hoàn toàn không có sự sống."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Nhưng để trả lời chính xác sinh vật nào tồn tại ở đâu, cần những phép đo cụ thể.",
+      "sub": "Nhưng để trả lời chính xác sinh vật nào tồn tại ở đâu, cần những phép đo cụ thể."
+    },
+    {
+      "id": "l073",
+      "ch": "c06",
+      "vo": "Chúng ta đã đi một chặng dài từ mặt biển, qua câu chuyện đo độ sâu, tàu lặn và những mẫu vật.",
+      "sub": "Chúng ta đã đi một chặng dài từ mặt biển, qua câu chuyện đo độ sâu, tàu lặn và những mẫu vật."
+    },
+    {
+      "id": "l074",
+      "ch": "c06",
+      "vo": "Nhưng đại dương không thể được quan sát toàn bộ chỉ bằng một cuộc lặn.",
+      "sub": "Nhưng đại dương không thể được quan sát toàn bộ chỉ bằng một cuộc lặn."
+    },
+    {
+      "id": "l075",
+      "ch": "c06",
+      "vo": "Một máy quay chiếu sáng một vùng nhỏ, một mẫu vật đại diện cho nơi và lúc lấy mẫu, còn bản đồ có độ phân giải riêng.",
+      "sub": "Một máy quay chiếu sáng một vùng nhỏ, một mẫu vật đại diện cho nơi và lúc lấy mẫu, còn bản đồ có độ phân giải riêng."
+    },
+    {
+      "id": "l076",
+      "ch": "c06",
+      "vo": "Mỗi thiết bị mới có thể mở ra những cơ hội khảo sát khác nhau.",
+      "sub": "Mỗi thiết bị mới có thể mở ra những cơ hội khảo sát khác nhau."
+    },
+    {
+      "id": "l077",
+      "ch": "c06",
+      "vo": "Việc so sánh nhiều chuyến thăm dò giúp hiểu địa hình, môi trường sống và sự phân bố của sinh vật.",
+      "sub": "Việc so sánh nhiều chuyến thăm dò giúp hiểu địa hình, môi trường sống và sự phân bố của sinh vật."
+    },
+    {
+      "id": "l078",
+      "ch": "c06",
+      "vo": "Nhưng khoảng trống dữ liệu không phải là bằng chứng cho những lời khẳng định kỳ lạ.",
+      "sub": "Nhưng khoảng trống dữ liệu không phải là bằng chứng cho những lời khẳng định kỳ lạ."
+    },
+    {
+      "id": "l079",
+      "ch": "c06",
+      "vo": "Nếu không có quan sát hỗ trợ, hãy giữ câu hỏi ở trạng thái chưa biết.",
+      "sub": "Nếu không có quan sát hỗ trợ, hãy giữ câu hỏi ở trạng thái chưa biết."
+    },
+    {
+      "id": "l080",
+      "ch": "c06",
+      "vo": "Điều hấp dẫn nhất của Ma-ri-a-na chính là cả những gì đã biết và giới hạn hiện tại của hiểu biết.",
+      "sub": "Điều hấp dẫn nhất của Mariana chính là cả những gì đã biết và giới hạn hiện tại của hiểu biết."
+    },
+    {
+      "id": "l081",
+      "ch": "c06",
+      "vo": "Các nhà nghiên cứu tiếp tục tìm cách đặt câu hỏi chính xác hơn.",
+      "sub": "Các nhà nghiên cứu tiếp tục tìm cách đặt câu hỏi chính xác hơn."
+    },
+    {
+      "id": "l082",
+      "ch": "c07",
+      "vo": "Cha-len-giơ Đi-p sâu khoảng mười nghìn chín trăm ba mươi lăm mét.",
+      "sub": "Challenger Deep sâu khoảng mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l083",
+      "ch": "c07",
+      "vo": "Những mẫu cá ốc và giáp xác ở các vị trí khác của rãnh Ma-ri-a-na cho thấy vùng biển rất sâu có sự sống, nhưng phải giữ rõ độ sâu và địa điểm của mỗi chứng cứ.",
+      "sub": "Những mẫu cá ốc và giáp xác ở các vị trí khác của rãnh Mariana cho thấy vùng biển rất sâu có sự sống, nhưng phải giữ rõ độ sâu và địa điểm của mỗi chứng cứ."
+    },
+    {
+      "id": "l084",
+      "ch": "c07",
+      "vo": "Các hình ảnh trong phim là xi gi ai minh họa.",
+      "sub": "Các hình ảnh trong phim là CGI minh họa."
+    },
+    {
+      "id": "l085",
+      "ch": "c07",
+      "vo": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá một phần của thế giới dưới đáy biển.",
+      "sub": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá một phần của thế giới dưới đáy biển."
+    }
+  ]
+}

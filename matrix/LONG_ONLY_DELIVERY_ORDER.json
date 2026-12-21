@@ -1,0 +1,808 @@
+{
+  "channel": "Bí Ẩn Đại Dương",
+  "mode": "Long videos only",
+  "batch_size": 5,
+  "status": "Pilot first; subsequent batch subject to completed QA and release approval/checkpoint; no automatic YouTube upload.",
+  "batches": [
+    {
+      "delivery_batch": 1,
+      "films": [
+        {
+          "sequence": 1,
+          "matrix_id": "BD-L001",
+          "matrix_original_lot": "Pilot",
+          "title": "Vì sao cá cần câu phát sáng giữa bóng tối biển sâu?",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 2,
+          "matrix_id": "BD-L021",
+          "matrix_original_lot": "Pilot",
+          "title": "Megalodon: Điều hóa thạch kể về cá mập khổng lồ",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 3,
+          "matrix_id": "BD-L036",
+          "matrix_original_lot": "Pilot",
+          "title": "Kraken: Từ truyền thuyết thủy thủ đến mực khổng lồ",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 4,
+          "matrix_id": "BD-L051",
+          "matrix_original_lot": "Pilot",
+          "title": "Cá mập trắng và chiến thuật phục kích ngoài khơi",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 5,
+          "matrix_id": "BD-L086",
+          "matrix_original_lot": "Pilot",
+          "title": "Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương?",
+          "target_minutes": 9
+        }
+      ]
+    },
+    {
+      "delivery_batch": 2,
+      "films": [
+        {
+          "sequence": 6,
+          "matrix_id": "BD-L002",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá răng nanh: Bộ hàm đáng sợ của vùng biển tối",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 7,
+          "matrix_id": "BD-L003",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 8,
+          "matrix_id": "BD-L004",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào?",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 9,
+          "matrix_id": "BD-L005",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá lươn bồ nông và chiếc miệng như túi khổng lồ",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 10,
+          "matrix_id": "BD-L006",
+          "matrix_original_lot": "Lô 01",
+          "title": "Mực ma cà rồng: Sinh vật sống giữa vùng nước ít oxy",
+          "target_minutes": 9
+        }
+      ]
+    },
+    {
+      "delivery_batch": 3,
+      "films": [
+        {
+          "sequence": 11,
+          "matrix_id": "BD-L007",
+          "matrix_original_lot": "Lô 01",
+          "title": "Mực kính và chiến thuật biến mất trong làn nước",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 12,
+          "matrix_id": "BD-L008",
+          "matrix_original_lot": "Lô 01",
+          "title": "Bạch tuộc Dumbo bay bằng đôi vây giữa vực thẳm",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 13,
+          "matrix_id": "BD-L009",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá giọt nước trông ra sao trong môi trường tự nhiên?",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 14,
+          "matrix_id": "BD-L010",
+          "matrix_original_lot": "Lô 01",
+          "title": "Cá ốc biển sâu: Cuộc sống dưới áp suất cực lớn",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 15,
+          "matrix_id": "BD-L011",
+          "matrix_original_lot": "Lô 02",
+          "title": "Cá mập yêu tinh và bộ hàm phóng về phía trước",
+          "target_minutes": 13
+        }
+      ]
+    },
+    {
+      "delivery_batch": 4,
+      "films": [
+        {
+          "sequence": 16,
+          "matrix_id": "BD-L012",
+          "matrix_original_lot": "Lô 02",
+          "title": "Cá mập mang xếp: Dáng vẻ như sinh vật thời cổ đại",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 17,
+          "matrix_id": "BD-L013",
+          "matrix_original_lot": "Lô 02",
+          "title": "Giun ống khổng lồ sống quanh miệng phun thủy nhiệt",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 18,
+          "matrix_id": "BD-L014",
+          "matrix_original_lot": "Lô 02",
+          "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 19,
+          "matrix_id": "BD-L015",
+          "matrix_original_lot": "Lô 02",
+          "title": "Sứa vương miện và những tín hiệu ánh sáng trong đêm",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 20,
+          "matrix_id": "BD-L016",
+          "matrix_original_lot": "Lô 02",
+          "title": "Sứa Atolla: Tín hiệu báo động giữa biển sâu",
+          "target_minutes": 8
+        }
+      ]
+    },
+    {
+      "delivery_batch": 5,
+      "films": [
+        {
+          "sequence": 21,
+          "matrix_id": "BD-L017",
+          "matrix_original_lot": "Lô 02",
+          "title": "Cua Yeti và hệ sinh thái quanh miệng phun đáy biển",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 22,
+          "matrix_id": "BD-L018",
+          "matrix_original_lot": "Lô 02",
+          "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 23,
+          "matrix_id": "BD-L019",
+          "matrix_original_lot": "Lô 02",
+          "title": "Cá đèn lồng và cuộc di cư thẳng đứng mỗi đêm",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 24,
+          "matrix_id": "BD-L020",
+          "matrix_original_lot": "Lô 02",
+          "title": "Cá quỷ đen: Bí mật sinh sản dưới biển sâu",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 25,
+          "matrix_id": "BD-L022",
+          "matrix_original_lot": "Lô 03",
+          "title": "Mosasaurus: Kẻ săn mồi của đại dương cuối kỷ Phấn Trắng",
+          "target_minutes": 9
+        }
+      ]
+    },
+    {
+      "delivery_batch": 6,
+      "films": [
+        {
+          "sequence": 26,
+          "matrix_id": "BD-L023",
+          "matrix_original_lot": "Lô 03",
+          "title": "Livyatan: Cá voi săn mồi của biển thời Miocen",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 27,
+          "matrix_id": "BD-L024",
+          "matrix_original_lot": "Lô 03",
+          "title": "Dunkleosteus: Cá bọc giáp của thời Devon",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 28,
+          "matrix_id": "BD-L025",
+          "matrix_original_lot": "Lô 03",
+          "title": "Liopleurodon: Thực hư kích thước bò sát biển cổ",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 29,
+          "matrix_id": "BD-L026",
+          "matrix_original_lot": "Lô 03",
+          "title": "Kronosaurus và chiếc đầu của một pliosaur",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 30,
+          "matrix_id": "BD-L027",
+          "matrix_original_lot": "Lô 03",
+          "title": "Elasmosaurus: Chiếc cổ dài trong biển cổ đại",
+          "target_minutes": 13
+        }
+      ]
+    },
+    {
+      "delivery_batch": 7,
+      "films": [
+        {
+          "sequence": 31,
+          "matrix_id": "BD-L028",
+          "matrix_original_lot": "Lô 03",
+          "title": "Shonisaurus: Thằn lằn cá khổng lồ kỷ Tam Điệp",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 32,
+          "matrix_id": "BD-L029",
+          "matrix_original_lot": "Lô 03",
+          "title": "Temnodontosaurus và đôi mắt của thợ săn biển cổ",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 33,
+          "matrix_id": "BD-L030",
+          "matrix_original_lot": "Lô 03",
+          "title": "Basilosaurus: Cá voi cổ đại có cơ thể như rắn",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 34,
+          "matrix_id": "BD-L031",
+          "matrix_original_lot": "Lô 04",
+          "title": "Pliosaurus: Bí ẩn của những hộp sọ khổng lồ",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 35,
+          "matrix_id": "BD-L032",
+          "matrix_original_lot": "Lô 04",
+          "title": "Helicoprion và bộ răng xoắn như lưỡi cưa",
+          "target_minutes": 8
+        }
+      ]
+    },
+    {
+      "delivery_batch": 8,
+      "films": [
+        {
+          "sequence": 36,
+          "matrix_id": "BD-L033",
+          "matrix_original_lot": "Lô 04",
+          "title": "Xiphactinus và hóa thạch bữa ăn cuối cùng",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 37,
+          "matrix_id": "BD-L034",
+          "matrix_original_lot": "Lô 04",
+          "title": "Archelon: Rùa biển khổng lồ thời khủng long",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 38,
+          "matrix_id": "BD-L035",
+          "matrix_original_lot": "Lô 04",
+          "title": "Thalassotitan và chuỗi thức ăn biển cổ Morocco",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 39,
+          "matrix_id": "BD-L037",
+          "matrix_original_lot": "Lô 04",
+          "title": "Leviathan: Biểu tượng thủy quái trong văn bản cổ",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 40,
+          "matrix_id": "BD-L038",
+          "matrix_original_lot": "Lô 04",
+          "title": "Scylla: Thủy quái trong hành trình Odyssey",
+          "target_minutes": 9
+        }
+      ]
+    },
+    {
+      "delivery_batch": 9,
+      "films": [
+        {
+          "sequence": 41,
+          "matrix_id": "BD-L039",
+          "matrix_original_lot": "Lô 04",
+          "title": "Charybdis: Truyền thuyết xoáy nước nuốt tàu",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 42,
+          "matrix_id": "BD-L040",
+          "matrix_original_lot": "Lô 04",
+          "title": "Jormungandr: Con rắn bao quanh thế giới Bắc Âu",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 43,
+          "matrix_id": "BD-L041",
+          "matrix_original_lot": "Lô 05",
+          "title": "Ningen: Lời đồn sinh vật hình người ở Nam Cực",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 44,
+          "matrix_id": "BD-L042",
+          "matrix_original_lot": "Lô 05",
+          "title": "Umibozu: Bóng đen trên biển trong folklore Nhật Bản",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 45,
+          "matrix_id": "BD-L043",
+          "matrix_original_lot": "Lô 05",
+          "title": "Akkorokamui: Bạch tuộc khổng lồ trong văn hóa Ainu",
+          "target_minutes": 13
+        }
+      ]
+    },
+    {
+      "delivery_batch": 10,
+      "films": [
+        {
+          "sequence": 46,
+          "matrix_id": "BD-L044",
+          "matrix_original_lot": "Lô 05",
+          "title": "Bakunawa: Rồng biển và câu chuyện nuốt mặt trăng",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 47,
+          "matrix_id": "BD-L045",
+          "matrix_original_lot": "Lô 05",
+          "title": "Lusca: Thủy quái trong truyền thuyết Bahamas",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 48,
+          "matrix_id": "BD-L046",
+          "matrix_original_lot": "Lô 05",
+          "title": "Aspidochelone: Hòn đảo sống trong truyện cổ",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 49,
+          "matrix_id": "BD-L047",
+          "matrix_original_lot": "Lô 05",
+          "title": "Hafgufa: Thủy quái trong văn bản Bắc Âu trung đại",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 50,
+          "matrix_id": "BD-L048",
+          "matrix_original_lot": "Lô 05",
+          "title": "Makara: Linh vật dưới nước trong nghệ thuật Nam Á",
+          "target_minutes": 8
+        }
+      ]
+    },
+    {
+      "delivery_batch": 11,
+      "films": [
+        {
+          "sequence": 51,
+          "matrix_id": "BD-L049",
+          "matrix_original_lot": "Lô 05",
+          "title": "Thuồng luồng trong truyện dân gian Việt Nam",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 52,
+          "matrix_id": "BD-L050",
+          "matrix_original_lot": "Lô 05",
+          "title": "Người cá: Khi truyền thuyết gặp động vật biển",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 53,
+          "matrix_id": "BD-L052",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá voi sát thủ: Sức mạnh của chiến thuật bầy đàn",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 54,
+          "matrix_id": "BD-L053",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá nhà táng và cuộc săn trong bóng tối biển sâu",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 55,
+          "matrix_id": "BD-L054",
+          "matrix_original_lot": "Lô 06",
+          "title": "Mực khổng lồ: Cuộc sống của một thợ săn khó quan sát",
+          "target_minutes": 9
+        }
+      ]
+    },
+    {
+      "delivery_batch": 12,
+      "films": [
+        {
+          "sequence": 56,
+          "matrix_id": "BD-L055",
+          "matrix_original_lot": "Lô 06",
+          "title": "Mực ống khổng lồ Nam Cực và những chiếc móc xúc tu",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 57,
+          "matrix_id": "BD-L056",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá mập hổ: Kẻ kiếm ăn cơ hội của vùng biển ấm",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 58,
+          "matrix_id": "BD-L057",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá mập đầu búa và lợi thế của chiếc đầu kỳ dị",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 59,
+          "matrix_id": "BD-L058",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá kiếm: Chiếc mũi dài có thực sự là vũ khí?",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 60,
+          "matrix_id": "BD-L059",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá cờ và cuộc săn giữa đàn cá nhỏ",
+          "target_minutes": 13
+        }
+      ]
+    },
+    {
+      "delivery_batch": 13,
+      "films": [
+        {
+          "sequence": 61,
+          "matrix_id": "BD-L060",
+          "matrix_original_lot": "Lô 06",
+          "title": "Cá barracuda: Kẻ phục kích trong vùng nước sáng",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 62,
+          "matrix_id": "BD-L061",
+          "matrix_original_lot": "Lô 07",
+          "title": "Bạch tuộc vòng xanh: Tín hiệu cảnh báo trong tự nhiên",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 63,
+          "matrix_id": "BD-L062",
+          "matrix_original_lot": "Lô 07",
+          "title": "Tôm bọ ngựa và cú đánh dưới nước",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 64,
+          "matrix_id": "BD-L063",
+          "matrix_original_lot": "Lô 07",
+          "title": "Sứa hộp: Cách một loài sứa chủ động tìm mồi",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 65,
+          "matrix_id": "BD-L064",
+          "matrix_original_lot": "Lô 07",
+          "title": "Cá mặt quỷ: Bậc thầy ngụy trang dưới đáy biển",
+          "target_minutes": 8
+        }
+      ]
+    },
+    {
+      "delivery_batch": 14,
+      "films": [
+        {
+          "sequence": 66,
+          "matrix_id": "BD-L065",
+          "matrix_original_lot": "Lô 07",
+          "title": "Lươn moray và bí mật bộ hàm thứ hai",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 67,
+          "matrix_id": "BD-L066",
+          "matrix_original_lot": "Lô 07",
+          "title": "Thonis-Heracleion: Thành phố cảng Ai Cập dưới biển",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 68,
+          "matrix_id": "BD-L067",
+          "matrix_original_lot": "Lô 07",
+          "title": "Pavlopetri: Dấu tích phố cổ dưới nước Hy Lạp",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 69,
+          "matrix_id": "BD-L068",
+          "matrix_original_lot": "Lô 07",
+          "title": "Baiae: Khu nghỉ dưỡng La Mã nằm dưới làn nước",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 70,
+          "matrix_id": "BD-L069",
+          "matrix_original_lot": "Lô 07",
+          "title": "Port Royal: Thành phố Jamaica sau trận động đất 1692",
+          "target_minutes": 14
+        }
+      ]
+    },
+    {
+      "delivery_batch": 15,
+      "films": [
+        {
+          "sequence": 71,
+          "matrix_id": "BD-L070",
+          "matrix_original_lot": "Lô 07",
+          "title": "Dwarka: Khảo cổ dưới biển và ranh giới truyền thuyết",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 72,
+          "matrix_id": "BD-L071",
+          "matrix_original_lot": "Lô 08",
+          "title": "Atlit Yam: Ngôi làng thời đồ đá dưới Địa Trung Hải",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 73,
+          "matrix_id": "BD-L072",
+          "matrix_original_lot": "Lô 08",
+          "title": "Kekova: Những dấu tích kiến trúc chìm ven biển Thổ Nhĩ Kỳ",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 74,
+          "matrix_id": "BD-L073",
+          "matrix_original_lot": "Lô 08",
+          "title": "Yonaguni: Bậc đá dưới biển là tự nhiên hay nhân tạo?",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 75,
+          "matrix_id": "BD-L074",
+          "matrix_original_lot": "Lô 08",
+          "title": "Doggerland: Vùng đất tiền sử bị biển Bắc nhấn chìm",
+          "target_minutes": 12
+        }
+      ]
+    },
+    {
+      "delivery_batch": 16,
+      "films": [
+        {
+          "sequence": 76,
+          "matrix_id": "BD-L075",
+          "matrix_original_lot": "Lô 08",
+          "title": "Atlantis: Từ câu chuyện Plato đến các giả thuyết hiện đại",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 77,
+          "matrix_id": "BD-L076",
+          "matrix_original_lot": "Lô 08",
+          "title": "Titanic dưới đáy biển: Những gì xác tàu còn tiết lộ",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 78,
+          "matrix_id": "BD-L077",
+          "matrix_original_lot": "Lô 08",
+          "title": "Endurance: Hành trình tìm xác tàu của Shackleton",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 79,
+          "matrix_id": "BD-L078",
+          "matrix_original_lot": "Lô 08",
+          "title": "USS Johnston: Khám phá một xác tàu ở độ sâu cực lớn",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 80,
+          "matrix_id": "BD-L079",
+          "matrix_original_lot": "Lô 08",
+          "title": "Vasa: Con tàu thế kỷ XVII được trục vớt từ đáy biển",
+          "target_minutes": 15
+        }
+      ]
+    },
+    {
+      "delivery_batch": 17,
+      "films": [
+        {
+          "sequence": 81,
+          "matrix_id": "BD-L080",
+          "matrix_original_lot": "Lô 08",
+          "title": "Mary Celeste: Con tàu bỏ trống và các giả thuyết",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 82,
+          "matrix_id": "BD-L081",
+          "matrix_original_lot": "Lô 09",
+          "title": "Xác tàu Antikythera và cỗ máy cơ khí cổ đại",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 83,
+          "matrix_id": "BD-L082",
+          "matrix_original_lot": "Lô 09",
+          "title": "SS Central America: Kho báu và lịch sử một con tàu",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 84,
+          "matrix_id": "BD-L083",
+          "matrix_original_lot": "Lô 09",
+          "title": "MS Estonia: Điều tra một thảm họa hàng hải",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 85,
+          "matrix_id": "BD-L084",
+          "matrix_original_lot": "Lô 09",
+          "title": "Hai con tàu Franklin được tìm lại sau hơn một thế kỷ",
+          "target_minutes": 11
+        }
+      ]
+    },
+    {
+      "delivery_batch": 18,
+      "films": [
+        {
+          "sequence": 86,
+          "matrix_id": "BD-L085",
+          "matrix_original_lot": "Lô 09",
+          "title": "MV Derbyshire: Những câu hỏi an toàn từ một vụ chìm tàu",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 87,
+          "matrix_id": "BD-L087",
+          "matrix_original_lot": "Lô 09",
+          "title": "Bloop: Âm thanh bí ẩn từng vang khắp Nam Thái Bình Dương",
+          "target_minutes": 15
+        },
+        {
+          "sequence": 88,
+          "matrix_id": "BD-L088",
+          "matrix_original_lot": "Lô 09",
+          "title": "Tam giác Bermuda: Huyền thoại và dữ liệu hàng hải",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 89,
+          "matrix_id": "BD-L089",
+          "matrix_original_lot": "Lô 09",
+          "title": "Biển Sargasso: Vùng biển không có bờ đất bao quanh",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 90,
+          "matrix_id": "BD-L090",
+          "matrix_original_lot": "Lô 09",
+          "title": "Hố xanh đại dương: Điều gì nằm trong các tầng nước?",
+          "target_minutes": 12
+        }
+      ]
+    },
+    {
+      "delivery_batch": 19,
+      "films": [
+        {
+          "sequence": 91,
+          "matrix_id": "BD-L091",
+          "matrix_original_lot": "Lô 10",
+          "title": "Hồ nước mặn dưới đáy đại dương có bờ riêng ra sao?",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 92,
+          "matrix_id": "BD-L092",
+          "matrix_original_lot": "Lô 10",
+          "title": "Núi ngầm chưa được lập bản đồ và sự sống quanh chúng",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 93,
+          "matrix_id": "BD-L093",
+          "matrix_original_lot": "Lô 10",
+          "title": "Cá voi 52 Hz: Tiếng gọi lạ và điều chưa biết",
+          "target_minutes": 14
+        },
+        {
+          "sequence": 94,
+          "matrix_id": "BD-L094",
+          "matrix_original_lot": "Lô 10",
+          "title": "Vòng tròn trên cát đáy biển: Nghệ thuật của cá nóc",
+          "target_minutes": 9
+        },
+        {
+          "sequence": 95,
+          "matrix_id": "BD-L095",
+          "matrix_original_lot": "Lô 10",
+          "title": "Vì sao bản đồ đáy đại dương vẫn còn những khoảng trống?",
+          "target_minutes": 15
+        }
+      ]
+    },
+    {
+      "delivery_batch": 20,
+      "films": [
+        {
+          "sequence": 96,
+          "matrix_id": "BD-L096",
+          "matrix_original_lot": "Lô 10",
+          "title": "Biển phát sáng: Khi sinh vật nhỏ biến sóng thành ánh đèn",
+          "target_minutes": 8
+        },
+        {
+          "sequence": 97,
+          "matrix_id": "BD-L097",
+          "matrix_original_lot": "Lô 10",
+          "title": "Miệng phun thủy nhiệt: Hệ sinh thái không cần ánh mặt trời",
+          "target_minutes": 10
+        },
+        {
+          "sequence": 98,
+          "matrix_id": "BD-L098",
+          "matrix_original_lot": "Lô 10",
+          "title": "Sóng độc: Những con sóng vượt xa điều người ta dự đoán",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 99,
+          "matrix_id": "BD-L099",
+          "matrix_original_lot": "Lô 10",
+          "title": "Tuyết biển: Những hạt thức ăn rơi xuống vực thẳm",
+          "target_minutes": 13
+        },
+        {
+          "sequence": 100,
+          "matrix_id": "BD-L100",
+          "matrix_original_lot": "Lô 10",
+          "title": "Thác nước dưới biển: Dòng nước lạnh trượt xuống vực",
+          "target_minutes": 11
+        }
+      ]
+    }
+  ]
+}

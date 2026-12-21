@@ -1,0 +1,618 @@
+{
+  "id": "BD-L036",
+  "title": "Kraken: Từ truyền thuyết thủy thủ đến mực khổng lồ",
+  "voice": "Thiện Minh",
+  "status": "DRAFT NARRATION - timing from measured TTS; editorial and phonetics review required",
+  "chapters": {
+    "c00": "1. Bóng dưới con thuyền",
+    "c01": "2. Kraken trong ký ức của người đi biển",
+    "c02": "3. Một huyền thoại thay đổi hình dạng",
+    "c03": "4. Mực khổng lồ ngoài đời thật",
+    "c04": "5. Một mẫu vật không chỉ để trưng bày",
+    "c05": "6. Có phải mực khổng lồ sinh ra Kraken?",
+    "c06": "7. Bản thân mực khổng lồ vẫn rất bí ẩn",
+    "c07": "8. Kết"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Một con thuyền buồm nhỏ đi qua vùng biển xám.",
+      "sub": "Một con thuyền buồm nhỏ đi qua vùng biển xám."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Bên dưới mặt nước, một khối bóng mờ rộng dần.",
+      "sub": "Bên dưới mặt nước, một khối bóng mờ rộng dần."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Theo trí tưởng tượng của những người kể chuyện, đó có thể là Kra-ken, thủy quái khổng lồ của vùng Scandinavia.",
+      "sub": "Theo trí tưởng tượng của những người kể chuyện, đó có thể là Kraken, thủy quái khổng lồ của vùng Scandinavia."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Nhưng cảnh chúng ta đang xem chỉ là một hình ảnh truyền thuyết.",
+      "sub": "Nhưng cảnh chúng ta đang xem chỉ là một hình ảnh truyền thuyết."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Không có camera nào từng ghi hình Kra-ken như sinh vật ấy được miêu tả.",
+      "sub": "Không có camera nào từng ghi hình Kraken như sinh vật ấy được miêu tả."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Điều thú vị nằm ở một câu hỏi khác.",
+      "sub": "Điều thú vị nằm ở một câu hỏi khác."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Vì sao một câu chuyện về biển lại biến đổi từ thế hệ này sang thế hệ khác, cho đến khi nó mang hình dạng một quái vật nhiều xúc tu?",
+      "sub": "Vì sao một câu chuyện về biển lại biến đổi từ thế hệ này sang thế hệ khác, cho đến khi nó mang hình dạng một quái vật nhiều xúc tu?"
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Và ngoài thiên nhiên, những sinh vật nào có thể khiến người ta hình dung về nó?",
+      "sub": "Và ngoài thiên nhiên, những sinh vật nào có thể khiến người ta hình dung về nó?"
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Khi nói đến Kra-ken ngày nay, nhiều người nghĩ ngay tới một sinh vật dữ tợn có thể quấn xúc tu quanh một con tàu.",
+      "sub": "Khi nói đến Kraken ngày nay, nhiều người nghĩ ngay tới một sinh vật dữ tợn có thể quấn xúc tu quanh một con tàu."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Nhưng trong văn hóa dân gian Na Uy, hình ảnh đó không phải lúc nào cũng giống như vậy.",
+      "sub": "Nhưng trong văn hóa dân gian Na Uy, hình ảnh đó không phải lúc nào cũng giống như vậy."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Viện Nghiên cứu Hải dương Na Uy đã giới thiệu một cách diễn giải về Kra-ken dựa trên các ghi chép xưa.",
+      "sub": "Viện Nghiên cứu Hải dương Na Uy đã giới thiệu một cách diễn giải về Kraken dựa trên các ghi chép xưa."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Vào thế kỷ mười tám, giám mục Erik Pontoppidan ở Bergen đã mô tả sinh vật này theo những lời kể phổ biến thời ấy.",
+      "sub": "Vào thế kỷ mười tám, giám mục Erik Pontoppidan ở Bergen đã mô tả sinh vật này theo những lời kể phổ biến thời ấy."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Điều đáng chú ý là trong một số lời kể của ngư dân, dấu hiệu có Kra-ken ở gần còn được liên hệ với cơ hội đánh được nhiều cá.",
+      "sub": "Điều đáng chú ý là trong một số lời kể của ngư dân, dấu hiệu có Kraken ở gần còn được liên hệ với cơ hội đánh được nhiều cá."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Một quái vật có kích thước rất lớn có thể đáng sợ, nhưng không nhất thiết chỉ mang ý nghĩa hiểm họa.",
+      "sub": "Một quái vật có kích thước rất lớn có thể đáng sợ, nhưng không nhất thiết chỉ mang ý nghĩa hiểm họa."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Trong môi trường nơi việc kiếm thức ăn phụ thuộc biển cả, một câu chuyện cũng có thể là cách ghi nhớ những dấu hiệu bất thường của tự nhiên.",
+      "sub": "Trong môi trường nơi việc kiếm thức ăn phụ thuộc biển cả, một câu chuyện cũng có thể là cách ghi nhớ những dấu hiệu bất thường của tự nhiên."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Viện nghiên cứu đưa ra những khả năng giải thích các hiện tượng từng được kể lại, chẳng hạn đàn cá tập trung dày ở cột nước hoặc sự thay đổi màu nước khi sinh vật phù du phát triển.",
+      "sub": "Viện nghiên cứu đưa ra những khả năng giải thích các hiện tượng từng được kể lại, chẳng hạn đàn cá tập trung dày ở cột nước hoặc sự thay đổi màu nước khi sinh vật phù du phát triển."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Điều này không có nghĩa các nhà nghiên cứu đã giải mã được mọi phiên bản Kra-ken.",
+      "sub": "Điều này không có nghĩa các nhà nghiên cứu đã giải mã được mọi phiên bản Kraken."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Nó cho thấy cách hiện tượng có thật có thể được diễn giải thành câu chuyện trong một bối cảnh văn hóa.",
+      "sub": "Nó cho thấy cách hiện tượng có thật có thể được diễn giải thành câu chuyện trong một bối cảnh văn hóa."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Hãy phân biệt hai điều.",
+      "sub": "Hãy phân biệt hai điều."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Lời kể của ngư dân là một phần của lịch sử văn hóa; còn cơ chế hải dương học là đề xuất giải thích, cần kiểm chứng riêng.",
+      "sub": "Lời kể của ngư dân là một phần của lịch sử văn hóa; còn cơ chế hải dương học là đề xuất giải thích, cần kiểm chứng riêng."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Chúng không phải bằng chứng về một thủy quái như trong hình xi gi ai.",
+      "sub": "Chúng không phải bằng chứng về một thủy quái như trong hình CGI."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Trong những thế kỷ tiếp theo, hình ảnh Kra-ken được kể lại qua nhiều hình thức khác nhau.",
+      "sub": "Trong những thế kỷ tiếp theo, hình ảnh Kraken được kể lại qua nhiều hình thức khác nhau."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Trong văn học và các bản minh họa, nó thường được biến thành sinh vật có tay hoặc xúc tu lớn, đủ để đe dọa những con tàu.",
+      "sub": "Trong văn học và các bản minh họa, nó thường được biến thành sinh vật có tay hoặc xúc tu lớn, đủ để đe dọa những con tàu."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Những dạng miêu tả này không luôn giống nhau.",
+      "sub": "Những dạng miêu tả này không luôn giống nhau."
+    },
+    {
+      "id": "l024",
+      "ch": "c02",
+      "vo": "Các câu chuyện được thêm thắt, hòa trộn cùng các biểu tượng biển và phản ánh sự tò mò của từng thời đại.",
+      "sub": "Các câu chuyện được thêm thắt, hòa trộn cùng các biểu tượng biển và phản ánh sự tò mò của từng thời đại."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Viện Nghiên cứu Hải dương Na Uy lưu ý rằng hình ảnh Kra-ken nguy hiểm phát triển mạnh trong truyền thống văn học Anh, rồi liên hệ ngày càng rõ với mực lớn.",
+      "sub": "Viện Nghiên cứu Hải dương Na Uy lưu ý rằng hình ảnh Kraken nguy hiểm phát triển mạnh trong truyền thống văn học Anh, rồi liên hệ ngày càng rõ với mực lớn."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Bảo tàng Lịch sử Tự nhiên ở London cũng xem Kra-ken là một ví dụ nổi bật của những truyền thuyết về sinh vật nhiều xúc tu trong các nền văn hóa đi biển.",
+      "sub": "Bảo tàng Lịch sử Tự nhiên ở London cũng xem Kraken là một ví dụ nổi bật của những truyền thuyết về sinh vật nhiều xúc tu trong các nền văn hóa đi biển."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Chúng ta không thể dùng những bản minh họa khác nhau để đo kích thước hay hình thái chính xác của Kra-ken.",
+      "sub": "Chúng ta không thể dùng những bản minh họa khác nhau để đo kích thước hay hình thái chính xác của Kraken."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Không có một mẫu vật Kra-ken được mô tả và phân loại bằng sinh học.",
+      "sub": "Không có một mẫu vật Kraken được mô tả và phân loại bằng sinh học."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Khi một nhà làm phim vẽ hình sinh vật này, lựa chọn số tay, màu sắc, cấu trúc thân hay kích thước là quyết định sáng tạo, không phải số đo từ thiên nhiên.",
+      "sub": "Khi một nhà làm phim vẽ hình sinh vật này, lựa chọn số tay, màu sắc, cấu trúc thân hay kích thước là quyết định sáng tạo, không phải số đo từ thiên nhiên."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Cũng không hợp lý khi lấy một hình ảnh ở thời kỳ sau rồi cho rằng mọi người kể chuyện trước đó đều hình dung như vậy.",
+      "sub": "Cũng không hợp lý khi lấy một hình ảnh ở thời kỳ sau rồi cho rằng mọi người kể chuyện trước đó đều hình dung như vậy."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Huyền thoại có đời sống riêng.",
+      "sub": "Huyền thoại có đời sống riêng."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Mỗi lần được kể, nó có thể nhận thêm một lớp ý nghĩa.",
+      "sub": "Mỗi lần được kể, nó có thể nhận thêm một lớp ý nghĩa."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Chính vì vậy, mô hình Kra-ken của Bí Ẩn Đại Dương được dành cho phần truyền thuyết.",
+      "sub": "Chính vì vậy, mô hình Kraken của Bí Ẩn Đại Dương được dành cho phần truyền thuyết."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Khi chuyển sang những gì các nhà sinh học quan sát được, chúng ta sẽ dùng một mô hình hoàn toàn khác.",
+      "sub": "Khi chuyển sang những gì các nhà sinh học quan sát được, chúng ta sẽ dùng một mô hình hoàn toàn khác."
+    },
+    {
+      "id": "l035",
+      "ch": "c03",
+      "vo": "Biển thật có một sinh vật mà ngoại hình của nó đủ khiến người vừa gặp lần đầu phải ngạc nhiên.",
+      "sub": "Biển thật có một sinh vật mà ngoại hình của nó đủ khiến người vừa gặp lần đầu phải ngạc nhiên."
+    },
+    {
+      "id": "l036",
+      "ch": "c03",
+      "vo": "Đó là mực khổng lồ, được gọi bằng tên khoa học Ác-ki-têu-tis đúc.",
+      "sub": "Đó là mực khổng lồ, được gọi bằng tên khoa học Architeuthis dux."
+    },
+    {
+      "id": "l037",
+      "ch": "c03",
+      "vo": "Không giống Kra-ken, mực khổng lồ có mẫu vật, đặc điểm giải phẫu và dữ liệu nghiên cứu.",
+      "sub": "Không giống Kraken, mực khổng lồ có mẫu vật, đặc điểm giải phẫu và dữ liệu nghiên cứu."
+    },
+    {
+      "id": "l038",
+      "ch": "c03",
+      "vo": "Nhìn vào một con mực, ta thấy áo thân dài, vùng đầu có mắt lớn, tám tay và hai xúc tu bắt mồi dài hơn.",
+      "sub": "Nhìn vào một con mực, ta thấy áo thân dài, vùng đầu có mắt lớn, tám tay và hai xúc tu bắt mồi dài hơn."
+    },
+    {
+      "id": "l039",
+      "ch": "c03",
+      "vo": "Những phần phụ này không phải các cánh tay giống hệt nhau.",
+      "sub": "Những phần phụ này không phải các cánh tay giống hệt nhau."
+    },
+    {
+      "id": "l040",
+      "ch": "c03",
+      "vo": "Cấu tạo của chúng phục vụ cho việc di chuyển, tiếp xúc và bắt con mồi trong môi trường nước.",
+      "sub": "Cấu tạo của chúng phục vụ cho việc di chuyển, tiếp xúc và bắt con mồi trong môi trường nước."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Chính cách cơ thể và các tay chuyển động khiến mực khác với nhiều loài động vật mà người sống trên đất liền thường gặp.",
+      "sub": "Chính cách cơ thể và các tay chuyển động khiến mực khác với nhiều loài động vật mà người sống trên đất liền thường gặp."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Năm hai nghìn không trăm linh bốn, Bảo tàng Lịch sử Tự nhiên ở London tiếp nhận một mẫu mực khổng lồ gần như nguyên vẹn được đánh bắt tình cờ ở độ sâu khoảng hai trăm hai mươi mét.",
+      "sub": "Năm hai nghìn không trăm linh bốn, Bảo tàng Lịch sử Tự nhiên ở London tiếp nhận một mẫu mực khổng lồ gần như nguyên vẹn được đánh bắt tình cờ ở độ sâu khoảng hai trăm hai mươi mét."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Theo bảo tàng, mẫu ấy dài tám phẩy sáu hai mét.",
+      "sub": "Theo bảo tàng, mẫu ấy dài tám phẩy sáu hai mét."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Con số này mô tả một mẫu vật cụ thể.",
+      "sub": "Con số này mô tả một mẫu vật cụ thể."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Không phải mọi con mực khổng lồ đều có chiều dài bằng như vậy.",
+      "sub": "Không phải mọi con mực khổng lồ đều có chiều dài bằng như vậy."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Những cá thể sống trong cột nước sâu khó gặp hơn nhiều loài sống gần bờ.",
+      "sub": "Những cá thể sống trong cột nước sâu khó gặp hơn nhiều loài sống gần bờ."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Mẫu vật nguyên vẹn còn khó thu thập và bảo quản.",
+      "sub": "Mẫu vật nguyên vẹn còn khó thu thập và bảo quản."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Một số dấu tích khoa học đến từ các phần còn sót lại hoặc thức ăn tìm thấy trong cơ thể cá nhà táng.",
+      "sub": "Một số dấu tích khoa học đến từ các phần còn sót lại hoặc thức ăn tìm thấy trong cơ thể cá nhà táng."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Bởi vậy, ngay cả khi đã biết loài vật thực sự tồn tại, còn rất nhiều câu hỏi về đại dương nơi nó sống.",
+      "sub": "Bởi vậy, ngay cả khi đã biết loài vật thực sự tồn tại, còn rất nhiều câu hỏi về đại dương nơi nó sống."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Mực khổng lồ có thể khiến chúng ta liên tưởng đến một phần hình ảnh Kra-ken, nhưng hai khái niệm không được đánh đồng.",
+      "sub": "Mực khổng lồ có thể khiến chúng ta liên tưởng đến một phần hình ảnh Kraken, nhưng hai khái niệm không được đánh đồng."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "Một bên là động vật được xác định bằng bằng chứng.",
+      "sub": "Một bên là động vật được xác định bằng bằng chứng."
+    },
+    {
+      "id": "l052",
+      "ch": "c03",
+      "vo": "Một bên là truyền thuyết có nhiều phiên bản.",
+      "sub": "Một bên là truyền thuyết có nhiều phiên bản."
+    },
+    {
+      "id": "l053",
+      "ch": "c04",
+      "vo": "Hãy thử hình dung công việc khi một bảo tàng nhận được một mẫu sinh vật mềm lớn như vậy.",
+      "sub": "Hãy thử hình dung công việc khi một bảo tàng nhận được một mẫu sinh vật mềm lớn như vậy."
+    },
+    {
+      "id": "l054",
+      "ch": "c04",
+      "vo": "Mẫu cần được giữ ở điều kiện phù hợp để không phân hủy.",
+      "sub": "Mẫu cần được giữ ở điều kiện phù hợp để không phân hủy."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Người nghiên cứu cần ghi lại hình thái, đo kích thước, xác nhận đặc điểm phân loại và thu mẫu cho các phân tích khác.",
+      "sub": "Người nghiên cứu cần ghi lại hình thái, đo kích thước, xác nhận đặc điểm phân loại và thu mẫu cho các phân tích khác."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Giá trị của một mẫu nguyên vẹn nằm ở khả năng so sánh.",
+      "sub": "Giá trị của một mẫu nguyên vẹn nằm ở khả năng so sánh."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Nếu chỉ tìm thấy một đoạn xúc tu hoặc một mảnh cơ thể, việc hiểu tỷ lệ và cấu trúc tổng thể khó khăn hơn.",
+      "sub": "Nếu chỉ tìm thấy một đoạn xúc tu hoặc một mảnh cơ thể, việc hiểu tỷ lệ và cấu trúc tổng thể khó khăn hơn."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Với một mẫu có nhiều bộ phận còn giữ được, các nhà khoa học có thể đặt những câu hỏi chính xác hơn về hình thể của động vật.",
+      "sub": "Với một mẫu có nhiều bộ phận còn giữ được, các nhà khoa học có thể đặt những câu hỏi chính xác hơn về hình thể của động vật."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Bảo tàng Lịch sử Tự nhiên cho biết dữ liệu DNA từ mẫu được bảo quản đã đóng góp vào nghiên cứu giúp làm rõ việc những mẫu mực khổng lồ khác nhau thuộc cùng một loài.",
+      "sub": "Bảo tàng Lịch sử Tự nhiên cho biết dữ liệu DNA từ mẫu được bảo quản đã đóng góp vào nghiên cứu giúp làm rõ việc những mẫu mực khổng lồ khác nhau thuộc cùng một loài."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Khoa học phân loại không chỉ dựa vào việc hai con vật có vẻ giống nhau.",
+      "sub": "Khoa học phân loại không chỉ dựa vào việc hai con vật có vẻ giống nhau."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Nó kết hợp hình thái, dữ liệu di truyền và mẫu vật có hồ sơ rõ ràng.",
+      "sub": "Nó kết hợp hình thái, dữ liệu di truyền và mẫu vật có hồ sơ rõ ràng."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Đây là một đối chiếu thú vị với truyền thuyết Kra-ken.",
+      "sub": "Đây là một đối chiếu thú vị với truyền thuyết Kraken."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Truyền thuyết có thể lan truyền từ một lời kể đến hàng nghìn người kể.",
+      "sub": "Truyền thuyết có thể lan truyền từ một lời kể đến hàng nghìn người kể."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Một kết luận sinh học lại cần có vật mẫu hoặc quan sát mà người khác có thể kiểm tra, rồi phải được đối chiếu với các giả thuyết khác.",
+      "sub": "Một kết luận sinh học lại cần có vật mẫu hoặc quan sát mà người khác có thể kiểm tra, rồi phải được đối chiếu với các giả thuyết khác."
+    },
+    {
+      "id": "l065",
+      "ch": "c04",
+      "vo": "Vì vậy, chúng ta có thể thưởng thức cả hai, nhưng cần nhận ra cách mỗi loại thông tin được kiểm chứng khác nhau.",
+      "sub": "Vì vậy, chúng ta có thể thưởng thức cả hai, nhưng cần nhận ra cách mỗi loại thông tin được kiểm chứng khác nhau."
+    },
+    {
+      "id": "l066",
+      "ch": "c05",
+      "vo": "Một câu hỏi thường xuất hiện là liệu loài mực khổng lồ có phải chính là nguồn gốc của Kra-ken hay không.",
+      "sub": "Một câu hỏi thường xuất hiện là liệu loài mực khổng lồ có phải chính là nguồn gốc của Kraken hay không."
+    },
+    {
+      "id": "l067",
+      "ch": "c05",
+      "vo": "Chúng ta biết rằng các sinh vật biển lớn đôi khi xuất hiện trong tình trạng không nguyên vẹn hoặc rất hiếm khi được nhìn thấy.",
+      "sub": "Chúng ta biết rằng các sinh vật biển lớn đôi khi xuất hiện trong tình trạng không nguyên vẹn hoặc rất hiếm khi được nhìn thấy."
+    },
+    {
+      "id": "l068",
+      "ch": "c05",
+      "vo": "Một cá thể có những xúc tu dài khác thường có thể gợi nhiều tưởng tượng cho người chưa biết sinh học về nó.",
+      "sub": "Một cá thể có những xúc tu dài khác thường có thể gợi nhiều tưởng tượng cho người chưa biết sinh học về nó."
+    },
+    {
+      "id": "l069",
+      "ch": "c05",
+      "vo": "Các chuyên gia của Bảo tàng Lịch sử Tự nhiên cho rằng những sinh vật như mực lớn hoặc bạch tuộc có thể là nguồn cảm hứng cho nhiều câu chuyện về thủy quái.",
+      "sub": "Các chuyên gia của Bảo tàng Lịch sử Tự nhiên cho rằng những sinh vật như mực lớn hoặc bạch tuộc có thể là nguồn cảm hứng cho nhiều câu chuyện về thủy quái."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Đây là một khả năng hợp lý, không phải bằng chứng cho thấy tất cả các dị bản Kra-ken bắt đầu từ một lần gặp mực cụ thể.",
+      "sub": "Đây là một khả năng hợp lý, không phải bằng chứng cho thấy tất cả các dị bản Kraken bắt đầu từ một lần gặp mực cụ thể."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Những hiện tượng khác cũng có thể góp phần hình thành truyền thuyết.",
+      "sub": "Những hiện tượng khác cũng có thể góp phần hình thành truyền thuyết."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Biển đổi màu, đàn cá tập trung, chỉ dấu của thời tiết, những sinh vật hiếm gặp và những câu chuyện được thuật lại qua nhiều thế hệ có thể cùng tạo thành một mạng lưới ý nghĩa.",
+      "sub": "Biển đổi màu, đàn cá tập trung, chỉ dấu của thời tiết, những sinh vật hiếm gặp và những câu chuyện được thuật lại qua nhiều thế hệ có thể cùng tạo thành một mạng lưới ý nghĩa."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Không nhất thiết chỉ có một nguyên nhân.",
+      "sub": "Không nhất thiết chỉ có một nguyên nhân."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "Giờ hãy nhìn sang hai hình mô phỏng.",
+      "sub": "Giờ hãy nhìn sang hai hình mô phỏng."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Một bên là Kra-ken được tạo hình dựa trên trí tưởng tượng về thủy quái.",
+      "sub": "Một bên là Kraken được tạo hình dựa trên trí tưởng tượng về thủy quái."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Một bên là mực khổng lồ, dựa theo giải phẫu sinh vật có thật.",
+      "sub": "Một bên là mực khổng lồ, dựa theo giải phẫu sinh vật có thật."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Hình ảnh hai bên có một vài đặc điểm gợi liên tưởng, nhưng không phải cùng một loài.",
+      "sub": "Hình ảnh hai bên có một vài đặc điểm gợi liên tưởng, nhưng không phải cùng một loài."
+    },
+    {
+      "id": "l078",
+      "ch": "c05",
+      "vo": "Kích thước, hành vi với tàu và vai trò trong những câu chuyện của Kra-ken không trở thành dữ kiện về mực.",
+      "sub": "Kích thước, hành vi với tàu và vai trò trong những câu chuyện của Kraken không trở thành dữ kiện về mực."
+    },
+    {
+      "id": "l079",
+      "ch": "c05",
+      "vo": "Việc phân biệt đó không làm câu chuyện nhạt đi.",
+      "sub": "Việc phân biệt đó không làm câu chuyện nhạt đi."
+    },
+    {
+      "id": "l080",
+      "ch": "c05",
+      "vo": "Ngược lại, nó giúp chúng ta hiểu vì sao biển từng là một nơi màu nhiệm trong trí tưởng tượng, và tại sao những khám phá khoa học có thể mở thêm cách nhìn về những câu chuyện xưa.",
+      "sub": "Ngược lại, nó giúp chúng ta hiểu vì sao biển từng là một nơi màu nhiệm trong trí tưởng tượng, và tại sao những khám phá khoa học có thể mở thêm cách nhìn về những câu chuyện xưa."
+    },
+    {
+      "id": "l081",
+      "ch": "c06",
+      "vo": "Dù Kra-ken thuộc truyền thuyết, đại dương không hề trở nên kém hấp dẫn khi chúng ta gạt bỏ những khẳng định không có căn cứ.",
+      "sub": "Dù Kraken thuộc truyền thuyết, đại dương không hề trở nên kém hấp dẫn khi chúng ta gạt bỏ những khẳng định không có căn cứ."
+    },
+    {
+      "id": "l082",
+      "ch": "c06",
+      "vo": "Mực khổng lồ vẫn là một ví dụ cho thấy khó khăn của việc quan sát động vật sống dưới biển sâu.",
+      "sub": "Mực khổng lồ vẫn là một ví dụ cho thấy khó khăn của việc quan sát động vật sống dưới biển sâu."
+    },
+    {
+      "id": "l083",
+      "ch": "c06",
+      "vo": "Ở một môi trường mà ánh sáng mặt trời suy yếu, động vật gặp những thách thức khác với nơi gần mặt nước.",
+      "sub": "Ở một môi trường mà ánh sáng mặt trời suy yếu, động vật gặp những thách thức khác với nơi gần mặt nước."
+    },
+    {
+      "id": "l084",
+      "ch": "c06",
+      "vo": "Mắt lớn của mực khổng lồ là một trong những đặc điểm đáng chú ý.",
+      "sub": "Mắt lớn của mực khổng lồ là một trong những đặc điểm đáng chú ý."
+    },
+    {
+      "id": "l085",
+      "ch": "c06",
+      "vo": "Bảo tàng Lịch sử Tự nhiên mô tả chúng có những mắt rất lớn, hữu ích trong việc phát hiện các sinh vật quanh mình, bao gồm cá nhà táng.",
+      "sub": "Bảo tàng Lịch sử Tự nhiên mô tả chúng có những mắt rất lớn, hữu ích trong việc phát hiện các sinh vật quanh mình, bao gồm cá nhà táng."
+    },
+    {
+      "id": "l086",
+      "ch": "c06",
+      "vo": "Mực thật có thức ăn và kẻ săn mồi của nó trong một hệ sinh thái phức tạp.",
+      "sub": "Mực thật có thức ăn và kẻ săn mồi của nó trong một hệ sinh thái phức tạp."
+    },
+    {
+      "id": "l087",
+      "ch": "c06",
+      "vo": "Không có bằng chứng đáng tin cậy cho thấy mực khổng lồ săn các con tàu như Kra-ken được miêu tả.",
+      "sub": "Không có bằng chứng đáng tin cậy cho thấy mực khổng lồ săn các con tàu như Kraken được miêu tả."
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Điều chúng ta chưa biết về một loài động vật không phải giấy phép để khẳng định bất cứ chuyện gì.",
+      "sub": "Điều chúng ta chưa biết về một loài động vật không phải giấy phép để khẳng định bất cứ chuyện gì."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Ngược lại, những khoảng trống thông tin là lý do các nhà hải dương học sử dụng máy quay dưới nước, phương tiện nghiên cứu và phương pháp lấy mẫu tốt hơn.",
+      "sub": "Ngược lại, những khoảng trống thông tin là lý do các nhà hải dương học sử dụng máy quay dưới nước, phương tiện nghiên cứu và phương pháp lấy mẫu tốt hơn."
+    },
+    {
+      "id": "l090",
+      "ch": "c06",
+      "vo": "Cảnh xi gi ai giúp nhìn gần các cấu trúc mà người xem khó quan sát ngoài tự nhiên; nó không thế chỗ của video khoa học.",
+      "sub": "Cảnh CGI giúp nhìn gần các cấu trúc mà người xem khó quan sát ngoài tự nhiên; nó không thế chỗ của video khoa học."
+    },
+    {
+      "id": "l091",
+      "ch": "c06",
+      "vo": "Mỗi lần một quan sát đáng tin xuất hiện, hiểu biết về loài lại có cơ hội thay đổi.",
+      "sub": "Mỗi lần một quan sát đáng tin xuất hiện, hiểu biết về loài lại có cơ hội thay đổi."
+    },
+    {
+      "id": "l092",
+      "ch": "c07",
+      "vo": "Từ một truyền thuyết của người đi biển, Kra-ken dần trở thành biểu tượng của nỗi tò mò trước đại dương.",
+      "sub": "Từ một truyền thuyết của người đi biển, Kraken dần trở thành biểu tượng của nỗi tò mò trước đại dương."
+    },
+    {
+      "id": "l093",
+      "ch": "c07",
+      "vo": "Mực khổng lồ là sinh vật có thật, còn Kra-ken là hình tượng văn hóa.",
+      "sub": "Mực khổng lồ là sinh vật có thật, còn Kraken là hình tượng văn hóa."
+    },
+    {
+      "id": "l094",
+      "ch": "c07",
+      "vo": "Có thể những hiện tượng tự nhiên hoặc những cuộc gặp với sinh vật hiếm đã cung cấp chất liệu cho câu chuyện.",
+      "sub": "Có thể những hiện tượng tự nhiên hoặc những cuộc gặp với sinh vật hiếm đã cung cấp chất liệu cho câu chuyện."
+    },
+    {
+      "id": "l095",
+      "ch": "c07",
+      "vo": "Nhưng chúng ta không có một bằng chứng duy nhất giải thích hết mọi phiên bản.",
+      "sub": "Nhưng chúng ta không có một bằng chứng duy nhất giải thích hết mọi phiên bản."
+    },
+    {
+      "id": "l096",
+      "ch": "c07",
+      "vo": "Biển cả vẫn còn những sinh vật chưa được mô tả và câu hỏi chưa có lời giải.",
+      "sub": "Biển cả vẫn còn những sinh vật chưa được mô tả và câu hỏi chưa có lời giải."
+    },
+    {
+      "id": "l097",
+      "ch": "c07",
+      "vo": "Chúng ta không cần biến truyền thuyết thành sự thật để cảm thấy kinh ngạc.",
+      "sub": "Chúng ta không cần biến truyền thuyết thành sự thật để cảm thấy kinh ngạc."
+    },
+    {
+      "id": "l098",
+      "ch": "c07",
+      "vo": "Hãy tìm hiểu bảo tàng và các nghiên cứu hải dương được dẫn ở phần nguồn.",
+      "sub": "Hãy tìm hiểu bảo tàng và các nghiên cứu hải dương được dẫn ở phần nguồn."
+    },
+    {
+      "id": "l099",
+      "ch": "c07",
+      "vo": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương đi từ chuyện kể của thủy thủ tới những sinh vật thật dưới mặt nước.",
+      "sub": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương đi từ chuyện kể của thủy thủ tới những sinh vật thật dưới mặt nước."
+    }
+  ]
+}

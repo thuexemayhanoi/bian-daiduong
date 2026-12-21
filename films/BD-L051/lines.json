@@ -1,0 +1,679 @@
+{
+  "id": "BD-L051",
+  "title": "Cá mập trắng và chiến thuật phục kích ngoài khơi",
+  "voice": "Thiện Minh",
+  "status": "DRAFT NARRATION - timing from measured TTS; editorial and phonetics review required",
+  "chapters": {
+    "c00": "1. Một hình bóng đến từ phía dưới",
+    "c01": "2. Cơ thể của một động vật săn mồi",
+    "c02": "3. Một thế giới của ánh sáng và tương phản",
+    "c03": "4. Những điều các nhà khoa học quan sát tại Seal Island",
+    "c04": "5. Một cuộc gặp trong một hệ sinh thái",
+    "c05": "6. Thức ăn không giống nhau suốt cuộc đời",
+    "c06": "7. Tại sao kẻ săn mồi đầu bảng quan trọng?",
+    "c07": "8. Một loài dễ tổn thương",
+    "c08": "9. Kết"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Một con hải cẩu đang bơi, bên trên là vùng nước có ánh sáng của bầu trời.",
+      "sub": "Một con hải cẩu đang bơi, bên trên là vùng nước có ánh sáng của bầu trời."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Từ dưới sâu nhìn lên, đường viền cơ thể nó nổi bật trên nền sáng.",
+      "sub": "Từ dưới sâu nhìn lên, đường viền cơ thể nó nổi bật trên nền sáng."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Ở một khoảng cách khác trong cột nước, cá mập trắng đang di chuyển.",
+      "sub": "Ở một khoảng cách khác trong cột nước, cá mập trắng đang di chuyển."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Đây là cảnh mô phỏng một tình huống có thể xảy ra trong hệ sinh thái biển, không phải một cuộc săn cụ thể đã được ghi hình.",
+      "sub": "Đây là cảnh mô phỏng một tình huống có thể xảy ra trong hệ sinh thái biển, không phải một cuộc săn cụ thể đã được ghi hình."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Điều gì khiến việc tiếp cận từ dưới có thể hữu ích cho một kẻ săn mồi?",
+      "sub": "Điều gì khiến việc tiếp cận từ dưới có thể hữu ích cho một kẻ săn mồi?"
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Có phải cá mập trắng lúc nào cũng hành động giống nhau?",
+      "sub": "Có phải cá mập trắng lúc nào cũng hành động giống nhau?"
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Và con mồi có những cách nào để đối phó?",
+      "sub": "Và con mồi có những cách nào để đối phó?"
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Trong tập phim hôm nay, chúng ta sẽ tìm lời giải từ giải phẫu, môi trường và những nghiên cứu đã trực tiếp quan sát hành vi của cá mập trắng.",
+      "sub": "Trong tập phim hôm nay, chúng ta sẽ tìm lời giải từ giải phẫu, môi trường và những nghiên cứu đã trực tiếp quan sát hành vi của cá mập trắng."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Cá mập trắng có tên khoa học Carcharodon carcharias.",
+      "sub": "Cá mập trắng có tên khoa học Carcharodon carcharias."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Loài này phân bố rộng ở nhiều vùng biển ôn đới và cận nhiệt đới.",
+      "sub": "Loài này phân bố rộng ở nhiều vùng biển ôn đới và cận nhiệt đới."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Nô-a, cơ quan quản lý và nghiên cứu đại dương của Hoa Kỳ, mô tả đây là một trong những cá mập lớn nhất trong nhóm cá mập thu.",
+      "sub": "NOAA, cơ quan quản lý và nghiên cứu đại dương của Hoa Kỳ, mô tả đây là một trong những cá mập lớn nhất trong nhóm cá mập thu."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Chúng không sở hữu bộ xương bằng xương đặc như nhiều loài cá khác, mà thuộc nhóm cá có bộ xương sụn.",
+      "sub": "Chúng không sở hữu bộ xương bằng xương đặc như nhiều loài cá khác, mà thuộc nhóm cá có bộ xương sụn."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Hãy nhìn vào thân cá đang bơi.",
+      "sub": "Hãy nhìn vào thân cá đang bơi."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Đầu cá thuôn, thân nối với phần cuống đuôi, vây lưng nằm phía trên và hai vây ngực giúp ổn định cơ thể khi chuyển động.",
+      "sub": "Đầu cá thuôn, thân nối với phần cuống đuôi, vây lưng nằm phía trên và hai vây ngực giúp ổn định cơ thể khi chuyển động."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Đuôi tạo lực đẩy.",
+      "sub": "Đuôi tạo lực đẩy."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Các khe mang ở hai bên đầu là một đặc điểm của cá mập; nước đi qua hệ hô hấp để trao đổi khí.",
+      "sub": "Các khe mang ở hai bên đầu là một đặc điểm của cá mập; nước đi qua hệ hô hấp để trao đổi khí."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Dọc theo hàm là nhiều chiếc răng hình tam giác có cạnh răng cưa.",
+      "sub": "Dọc theo hàm là nhiều chiếc răng hình tam giác có cạnh răng cưa."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Một số răng ở hàm trên và hàm dưới có tỷ lệ khác nhau.",
+      "sub": "Một số răng ở hàm trên và hàm dưới có tỷ lệ khác nhau."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Tất cả những đặc điểm ấy cần được xem trong tổng thể.",
+      "sub": "Tất cả những đặc điểm ấy cần được xem trong tổng thể."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Không một bộ phận nào giải thích toàn bộ khả năng săn mồi của cá.",
+      "sub": "Không một bộ phận nào giải thích toàn bộ khả năng săn mồi của cá."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Sức đẩy, khả năng điều chỉnh tư thế và cách tiếp cận môi trường đều góp phần tạo nên hành vi.",
+      "sub": "Sức đẩy, khả năng điều chỉnh tư thế và cách tiếp cận môi trường đều góp phần tạo nên hành vi."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Mô hình xi gi ai ở đây dài bốn phẩy hai lăm mét; không phải mọi cá mập trắng đều có chiều dài đó.",
+      "sub": "Mô hình CGI ở đây dài bốn phẩy hai lăm mét; không phải mọi cá mập trắng đều có chiều dài đó."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Nô-a lưu ý cá mập trắng có thể duy trì một phần nhiệt độ cơ thể cao hơn nước quanh mình.",
+      "sub": "NOAA lưu ý cá mập trắng có thể duy trì một phần nhiệt độ cơ thể cao hơn nước quanh mình."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Đây là một đặc điểm sinh lý khác với nhiều loài cá.",
+      "sub": "Đây là một đặc điểm sinh lý khác với nhiều loài cá."
+    },
+    {
+      "id": "l024",
+      "ch": "c01",
+      "vo": "Điều đó không có nghĩa nó không bị ảnh hưởng bởi môi trường.",
+      "sub": "Điều đó không có nghĩa nó không bị ảnh hưởng bởi môi trường."
+    },
+    {
+      "id": "l025",
+      "ch": "c01",
+      "vo": "Nhiệt độ, nơi sống và khả năng tiếp cận nguồn thức ăn vẫn liên hệ với hành trình của một cá thể.",
+      "sub": "Nhiệt độ, nơi sống và khả năng tiếp cận nguồn thức ăn vẫn liên hệ với hành trình của một cá thể."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Ánh sáng trong nước thay đổi theo độ sâu, độ trong, điều kiện mặt biển và thời điểm.",
+      "sub": "Ánh sáng trong nước thay đổi theo độ sâu, độ trong, điều kiện mặt biển và thời điểm."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Nếu một động vật bơi ở gần mặt nước, nó có thể tạo đường viền trên một nền sáng khi nhìn từ phía dưới.",
+      "sub": "Nếu một động vật bơi ở gần mặt nước, nó có thể tạo đường viền trên một nền sáng khi nhìn từ phía dưới."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Nhưng nếu nhìn ngược lại từ phía trên, nền phía dưới có thể tối hơn.",
+      "sub": "Nhưng nếu nhìn ngược lại từ phía trên, nền phía dưới có thể tối hơn."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Sự khác biệt này là một phần trong môi trường quan sát của cả kẻ săn mồi và con mồi.",
+      "sub": "Sự khác biệt này là một phần trong môi trường quan sát của cả kẻ săn mồi và con mồi."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Cá mập trắng có vùng lưng tối hơn và phần bụng nhạt màu.",
+      "sub": "Cá mập trắng có vùng lưng tối hơn và phần bụng nhạt màu."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Cách phân bố màu như vậy được thấy ở nhiều động vật bơi trong cột nước.",
+      "sub": "Cách phân bố màu như vậy được thấy ở nhiều động vật bơi trong cột nước."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Nó có thể làm giảm sự nổi bật của cơ thể khi được quan sát từ những hướng khác nhau trong một số điều kiện.",
+      "sub": "Nó có thể làm giảm sự nổi bật của cơ thể khi được quan sát từ những hướng khác nhau trong một số điều kiện."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Không nên biến cơ chế đó thành sự tàng hình tuyệt đối.",
+      "sub": "Không nên biến cơ chế đó thành sự tàng hình tuyệt đối."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Hai cá thể vẫn có thể phát hiện nhau nhờ chuyển động, ánh sáng, các giác quan và nhiều tín hiệu khác.",
+      "sub": "Hai cá thể vẫn có thể phát hiện nhau nhờ chuyển động, ánh sáng, các giác quan và nhiều tín hiệu khác."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Chúng ta đang minh họa sự thay đổi tương phản bằng cách di chuyển camera thật trong cảnh ba chiều, một lần nhìn từ dưới lên và một lần nhìn ngang.",
+      "sub": "Chúng ta đang minh họa sự thay đổi tương phản bằng cách di chuyển camera thật trong cảnh ba chiều, một lần nhìn từ dưới lên và một lần nhìn ngang."
+    },
+    {
+      "id": "l036",
+      "ch": "c02",
+      "vo": "Hình ảnh người xem nhận được không phải bản sao của thị giác cá mập hay hải cẩu.",
+      "sub": "Hình ảnh người xem nhận được không phải bản sao của thị giác cá mập hay hải cẩu."
+    },
+    {
+      "id": "l037",
+      "ch": "c02",
+      "vo": "Các loài có hệ giác quan khác nhau và việc nhìn thấy một vật còn phụ thuộc nhiều điều kiện.",
+      "sub": "Các loài có hệ giác quan khác nhau và việc nhìn thấy một vật còn phụ thuộc nhiều điều kiện."
+    },
+    {
+      "id": "l038",
+      "ch": "c02",
+      "vo": "Vì thế chiến thuật phục kích không phải một công thức đơn giản.",
+      "sub": "Vì thế chiến thuật phục kích không phải một công thức đơn giản."
+    },
+    {
+      "id": "l039",
+      "ch": "c02",
+      "vo": "Nếu kẻ săn mồi có lợi thế ở một góc tiếp cận, lợi thế có thể thay đổi khi môi trường sáng hơn, con mồi di chuyển vào vùng nước nông hoặc một tín hiệu khác xuất hiện.",
+      "sub": "Nếu kẻ săn mồi có lợi thế ở một góc tiếp cận, lợi thế có thể thay đổi khi môi trường sáng hơn, con mồi di chuyển vào vùng nước nông hoặc một tín hiệu khác xuất hiện."
+    },
+    {
+      "id": "l040",
+      "ch": "c02",
+      "vo": "Hành vi sẽ được hiểu tốt hơn khi xem cả khung cảnh xung quanh.",
+      "sub": "Hành vi sẽ được hiểu tốt hơn khi xem cả khung cảnh xung quanh."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Tại Siêu Ai-lần, ngoài khơi Nam Phi, các nhà nghiên cứu đã theo dõi sự tương tác giữa cá mập trắng và hải cẩu lông mao Cape.",
+      "sub": "Tại Seal Island, ngoài khơi Nam Phi, các nhà nghiên cứu đã theo dõi sự tương tác giữa cá mập trắng và hải cẩu lông mao Cape."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Một bài báo của Martin và các cộng sự công bố năm hai nghìn không trăm linh năm trình bày các quan sát trên nhiều năm, trong đó những nhà nghiên cứu phân loại các kiểu vận động và phản ứng của cá mập trong lúc săn mồi.",
+      "sub": "Một bài báo của Martin và các cộng sự công bố năm hai nghìn không trăm linh năm trình bày các quan sát trên nhiều năm, trong đó những nhà nghiên cứu phân loại các kiểu vận động và phản ứng của cá mập trong lúc săn mồi."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Một điều thú vị là họ không chỉ hỏi liệu một cuộc săn có thành công hay không.",
+      "sub": "Một điều thú vị là họ không chỉ hỏi liệu một cuộc săn có thành công hay không."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Họ còn quan sát hoàn cảnh xảy ra cuộc săn, kiểu con mồi được lựa chọn, dạng chuyển động của cá mập, và các thay đổi liên hệ với môi trường.",
+      "sub": "Họ còn quan sát hoàn cảnh xảy ra cuộc săn, kiểu con mồi được lựa chọn, dạng chuyển động của cá mập, và các thay đổi liên hệ với môi trường."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Cách làm này biến những cảnh quan sát rời rạc thành một hồ sơ có thể so sánh.",
+      "sub": "Cách làm này biến những cảnh quan sát rời rạc thành một hồ sơ có thể so sánh."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Trong điều kiện nghiên cứu đó, các tác giả ghi nhận sự khác biệt về thành công săn mồi theo điều kiện ánh sáng.",
+      "sub": "Trong điều kiện nghiên cứu đó, các tác giả ghi nhận sự khác biệt về thành công săn mồi theo điều kiện ánh sáng."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Hành vi phục kích, đôi khi với cú vọt lên khỏi mặt nước, là một trong những dạng hành vi được mô tả.",
+      "sub": "Hành vi phục kích, đôi khi với cú vọt lên khỏi mặt nước, là một trong những dạng hành vi được mô tả."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Nhưng điều này không chứng minh mọi cá mập trắng ở khắp thế giới đều săn theo cùng một cách.",
+      "sub": "Nhưng điều này không chứng minh mọi cá mập trắng ở khắp thế giới đều săn theo cùng một cách."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Một cá thể có thể gặp nhiều loại con mồi, tại nhiều nơi có điều kiện ánh sáng và độ sâu khác nhau.",
+      "sub": "Một cá thể có thể gặp nhiều loại con mồi, tại nhiều nơi có điều kiện ánh sáng và độ sâu khác nhau."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Nghiên cứu tại Siêu Ai-lần có giá trị vì nó mô tả một hệ thống cụ thể với dữ liệu quan sát.",
+      "sub": "Nghiên cứu tại Seal Island có giá trị vì nó mô tả một hệ thống cụ thể với dữ liệu quan sát."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "Để so sánh vùng khác, cần có bằng chứng phù hợp vùng đó.",
+      "sub": "Để so sánh vùng khác, cần có bằng chứng phù hợp vùng đó."
+    },
+    {
+      "id": "l052",
+      "ch": "c03",
+      "vo": "Khi dựng một cảnh mô phỏng cá mập ở phía dưới con mồi, chúng ta đang biểu diễn khái niệm về hướng tiếp cận.",
+      "sub": "Khi dựng một cảnh mô phỏng cá mập ở phía dưới con mồi, chúng ta đang biểu diễn khái niệm về hướng tiếp cận."
+    },
+    {
+      "id": "l053",
+      "ch": "c03",
+      "vo": "Không có hình ảnh cận vết thương, không xác nhận một cuộc săn thật, và cũng không gán mục đích hay cảm xúc của con người cho cá thể động vật.",
+      "sub": "Không có hình ảnh cận vết thương, không xác nhận một cuộc săn thật, và cũng không gán mục đích hay cảm xúc của con người cho cá thể động vật."
+    },
+    {
+      "id": "l054",
+      "ch": "c04",
+      "vo": "Hãy theo dõi phần mô phỏng này với góc nhìn mở rộng.",
+      "sub": "Hãy theo dõi phần mô phỏng này với góc nhìn mở rộng."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Hải cẩu di chuyển ở vùng gần mặt nước.",
+      "sub": "Hải cẩu di chuyển ở vùng gần mặt nước."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Cá mập di chuyển ở một vùng sâu hơn.",
+      "sub": "Cá mập di chuyển ở một vùng sâu hơn."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Cả hai đều đang bơi trong môi trường nước có lực cản.",
+      "sub": "Cả hai đều đang bơi trong môi trường nước có lực cản."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Thay vì dựng một con mồi đứng yên chờ bị bắt, cảnh minh họa cho thấy nó có khả năng đổi hướng và điều chỉnh tư thế.",
+      "sub": "Thay vì dựng một con mồi đứng yên chờ bị bắt, cảnh minh họa cho thấy nó có khả năng đổi hướng và điều chỉnh tư thế."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Kẻ săn mồi và con mồi không tồn tại độc lập.",
+      "sub": "Kẻ săn mồi và con mồi không tồn tại độc lập."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Khả năng nhanh chóng phát hiện, tránh né, thay đổi lộ trình, hoặc lựa chọn vùng nước phù hợp đều có thể tạo ra sự khác biệt trong một cuộc gặp.",
+      "sub": "Khả năng nhanh chóng phát hiện, tránh né, thay đổi lộ trình, hoặc lựa chọn vùng nước phù hợp đều có thể tạo ra sự khác biệt trong một cuộc gặp."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Với cá mập cũng vậy, việc tiến lại gần có lợi hay không phụ thuộc vào vị trí, điều kiện và cơ hội.",
+      "sub": "Với cá mập cũng vậy, việc tiến lại gần có lợi hay không phụ thuộc vào vị trí, điều kiện và cơ hội."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Một bài nghiên cứu liên quan đến hải cẩu ở Siêu Ai-lần đã quan sát mối liên hệ giữa nguy cơ bị săn mồi và hành vi của hải cẩu.",
+      "sub": "Một bài nghiên cứu liên quan đến hải cẩu ở Seal Island đã quan sát mối liên hệ giữa nguy cơ bị săn mồi và hành vi của hải cẩu."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Điều này nhấn mạnh rằng con mồi không chỉ là một phần của câu chuyện cá mập.",
+      "sub": "Điều này nhấn mạnh rằng con mồi không chỉ là một phần của câu chuyện cá mập."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Những thay đổi trong sự hiện diện của kẻ săn mồi có thể liên hệ với cách con mồi sử dụng môi trường.",
+      "sub": "Những thay đổi trong sự hiện diện của kẻ săn mồi có thể liên hệ với cách con mồi sử dụng môi trường."
+    },
+    {
+      "id": "l065",
+      "ch": "c04",
+      "vo": "Nếu chỉ chiếu những cảnh cá mập lao lên mà bỏ qua con mồi và điều kiện xung quanh, người xem có thể hiểu nhầm rằng mọi cuộc săn đều diễn ra giống nhau và kẻ săn mồi luôn thành công.",
+      "sub": "Nếu chỉ chiếu những cảnh cá mập lao lên mà bỏ qua con mồi và điều kiện xung quanh, người xem có thể hiểu nhầm rằng mọi cuộc săn đều diễn ra giống nhau và kẻ săn mồi luôn thành công."
+    },
+    {
+      "id": "l066",
+      "ch": "c04",
+      "vo": "Thực tế nghiên cứu cho thấy hành vi đa dạng, tùy hoàn cảnh.",
+      "sub": "Thực tế nghiên cứu cho thấy hành vi đa dạng, tùy hoàn cảnh."
+    },
+    {
+      "id": "l067",
+      "ch": "c04",
+      "vo": "Cảnh xi gi ai dừng trước khi tiếp xúc để tập trung vào sự tương tác trong không gian chứ không minh họa thương tích.",
+      "sub": "Cảnh CGI dừng trước khi tiếp xúc để tập trung vào sự tương tác trong không gian chứ không minh họa thương tích."
+    },
+    {
+      "id": "l068",
+      "ch": "c05",
+      "vo": "Cá mập trắng không chỉ săn thú biển.",
+      "sub": "Cá mập trắng không chỉ săn thú biển."
+    },
+    {
+      "id": "l069",
+      "ch": "c05",
+      "vo": "Theo Nô-a Fisheries, thức ăn của chúng khá đa dạng và có thể thay đổi theo tuổi, kích thước và nơi sống.",
+      "sub": "Theo NOAA Fisheries, thức ăn của chúng khá đa dạng và có thể thay đổi theo tuổi, kích thước và nơi sống."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Những cá thể còn non thường ăn nhiều cá, các loài cá mập và cá đuối nhỏ, cùng một số động vật khác.",
+      "sub": "Những cá thể còn non thường ăn nhiều cá, các loài cá mập và cá đuối nhỏ, cùng một số động vật khác."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Những cá thể lớn có thể tụ tập ở vùng có hải cẩu hoặc sư tử biển để kiếm thức ăn.",
+      "sub": "Những cá thể lớn có thể tụ tập ở vùng có hải cẩu hoặc sư tử biển để kiếm thức ăn."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Chúng cũng có thể ăn xác động vật biển.",
+      "sub": "Chúng cũng có thể ăn xác động vật biển."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Điều này cho thấy một loài có tên gọi chung nhưng không nhất thiết có một thực đơn cố định.",
+      "sub": "Điều này cho thấy một loài có tên gọi chung nhưng không nhất thiết có một thực đơn cố định."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "Nhu cầu và khả năng của một con còn non khác với cá thể trưởng thành.",
+      "sub": "Nhu cầu và khả năng của một con còn non khác với cá thể trưởng thành."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Các điều kiện môi trường, khu vực và nguồn thức ăn ảnh hưởng tới nơi chúng xuất hiện.",
+      "sub": "Các điều kiện môi trường, khu vực và nguồn thức ăn ảnh hưởng tới nơi chúng xuất hiện."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Nếu chúng ta nhìn một cảnh cá mập trắng gần rạn ven biển, không thể chỉ từ cảnh đó mà kết luận con cá đang ở một địa điểm nổi tiếng hoặc đang chuẩn bị săn một nhóm con mồi.",
+      "sub": "Nếu chúng ta nhìn một cảnh cá mập trắng gần rạn ven biển, không thể chỉ từ cảnh đó mà kết luận con cá đang ở một địa điểm nổi tiếng hoặc đang chuẩn bị săn một nhóm con mồi."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Muốn mô tả hành vi thật, phải có quan sát hoặc dữ liệu hỗ trợ.",
+      "sub": "Muốn mô tả hành vi thật, phải có quan sát hoặc dữ liệu hỗ trợ."
+    },
+    {
+      "id": "l078",
+      "ch": "c05",
+      "vo": "Cách xây dựng một phim khoa học là chọn cảnh phù hợp với thông tin đang nói.",
+      "sub": "Cách xây dựng một phim khoa học là chọn cảnh phù hợp với thông tin đang nói."
+    },
+    {
+      "id": "l079",
+      "ch": "c05",
+      "vo": "Cảnh cá bơi qua đại dương thể hiện hình thể và vận động.",
+      "sub": "Cảnh cá bơi qua đại dương thể hiện hình thể và vận động."
+    },
+    {
+      "id": "l080",
+      "ch": "c05",
+      "vo": "Một sơ đồ khác minh họa sự thay đổi tương phản.",
+      "sub": "Một sơ đồ khác minh họa sự thay đổi tương phản."
+    },
+    {
+      "id": "l081",
+      "ch": "c05",
+      "vo": "Một cảnh tương tác minh họa khái niệm phục kích ở môi trường phù hợp.",
+      "sub": "Một cảnh tương tác minh họa khái niệm phục kích ở môi trường phù hợp."
+    },
+    {
+      "id": "l082",
+      "ch": "c05",
+      "vo": "Mỗi cảnh trả lời một câu hỏi khác nhau, không phải bằng chứng cho những sự kiện chưa được nhìn thấy.",
+      "sub": "Mỗi cảnh trả lời một câu hỏi khác nhau, không phải bằng chứng cho những sự kiện chưa được nhìn thấy."
+    },
+    {
+      "id": "l083",
+      "ch": "c06",
+      "vo": "Nô-a mô tả cá mập trắng là động vật săn mồi ở vị trí cao trong chuỗi thức ăn, có vai trò sinh thái đáng kể.",
+      "sub": "NOAA mô tả cá mập trắng là động vật săn mồi ở vị trí cao trong chuỗi thức ăn, có vai trò sinh thái đáng kể."
+    },
+    {
+      "id": "l084",
+      "ch": "c06",
+      "vo": "Khi nghiên cứu một hệ sinh thái, chúng ta không thể chỉ đếm số sinh vật rồi xem chúng là những phần tử riêng lẻ.",
+      "sub": "Khi nghiên cứu một hệ sinh thái, chúng ta không thể chỉ đếm số sinh vật rồi xem chúng là những phần tử riêng lẻ."
+    },
+    {
+      "id": "l085",
+      "ch": "c06",
+      "vo": "Mỗi loài tham gia những mối quan hệ, trong đó có quan hệ giữa con mồi và kẻ săn mồi, sự cạnh tranh, và việc sử dụng nguồn thức ăn.",
+      "sub": "Mỗi loài tham gia những mối quan hệ, trong đó có quan hệ giữa con mồi và kẻ săn mồi, sự cạnh tranh, và việc sử dụng nguồn thức ăn."
+    },
+    {
+      "id": "l086",
+      "ch": "c06",
+      "vo": "Một kẻ săn mồi lớn có thể tác động đến các mối quan hệ này theo nhiều cách.",
+      "sub": "Một kẻ săn mồi lớn có thể tác động đến các mối quan hệ này theo nhiều cách."
+    },
+    {
+      "id": "l087",
+      "ch": "c06",
+      "vo": "Sự hiện diện của nó có thể liên hệ với hành vi con mồi, kể cả những trường hợp không xảy ra một cuộc săn.",
+      "sub": "Sự hiện diện của nó có thể liên hệ với hành vi con mồi, kể cả những trường hợp không xảy ra một cuộc săn."
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Một ví dụ là các nghiên cứu về hải cẩu ở Siêu Ai-lần trước và sau biến đổi số lượng cá mập trắng.",
+      "sub": "Một ví dụ là các nghiên cứu về hải cẩu ở Seal Island trước và sau biến đổi số lượng cá mập trắng."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Các nhà khoa học xem xét dữ liệu quan sát để đánh giá thay đổi trong hệ thống.",
+      "sub": "Các nhà khoa học xem xét dữ liệu quan sát để đánh giá thay đổi trong hệ thống."
+    },
+    {
+      "id": "l090",
+      "ch": "c06",
+      "vo": "Tuy nhiên, đại dương phức tạp hơn một sơ đồ gồm ba mũi tên.",
+      "sub": "Tuy nhiên, đại dương phức tạp hơn một sơ đồ gồm ba mũi tên."
+    },
+    {
+      "id": "l091",
+      "ch": "c06",
+      "vo": "Nhiệt độ, nguồn thức ăn, sự hiện diện của những loài săn mồi khác và hoạt động của con người đều có thể ảnh hưởng kết quả.",
+      "sub": "Nhiệt độ, nguồn thức ăn, sự hiện diện của những loài săn mồi khác và hoạt động của con người đều có thể ảnh hưởng kết quả."
+    },
+    {
+      "id": "l092",
+      "ch": "c06",
+      "vo": "Không thể dùng một ví dụ để khẳng định mọi hệ sinh thái sẽ thay đổi theo cùng một hướng.",
+      "sub": "Không thể dùng một ví dụ để khẳng định mọi hệ sinh thái sẽ thay đổi theo cùng một hướng."
+    },
+    {
+      "id": "l093",
+      "ch": "c06",
+      "vo": "Việc nghiên cứu các mối quan hệ này cũng giúp chúng ta nhìn cá mập trắng khác đi.",
+      "sub": "Việc nghiên cứu các mối quan hệ này cũng giúp chúng ta nhìn cá mập trắng khác đi."
+    },
+    {
+      "id": "l094",
+      "ch": "c06",
+      "vo": "Thay vì chỉ coi đó là một hình ảnh gây sợ hãi, có thể hiểu nó như một thành phần của hệ sinh thái thật, với vòng đời, môi trường và những giới hạn sinh học riêng.",
+      "sub": "Thay vì chỉ coi đó là một hình ảnh gây sợ hãi, có thể hiểu nó như một thành phần của hệ sinh thái thật, với vòng đời, môi trường và những giới hạn sinh học riêng."
+    },
+    {
+      "id": "l095",
+      "ch": "c07",
+      "vo": "Cá mập trắng có tốc độ sinh trưởng và trưởng thành tương đối chậm.",
+      "sub": "Cá mập trắng có tốc độ sinh trưởng và trưởng thành tương đối chậm."
+    },
+    {
+      "id": "l096",
+      "ch": "c07",
+      "vo": "Nô-a lưu ý năng suất sinh sản thấp là một trong những lý do khiến quần thể loài dễ bị ảnh hưởng bởi tác động của con người.",
+      "sub": "NOAA lưu ý năng suất sinh sản thấp là một trong những lý do khiến quần thể loài dễ bị ảnh hưởng bởi tác động của con người."
+    },
+    {
+      "id": "l097",
+      "ch": "c07",
+      "vo": "Điều này quan trọng khi đánh giá khả năng hồi phục của một quần thể.",
+      "sub": "Điều này quan trọng khi đánh giá khả năng hồi phục của một quần thể."
+    },
+    {
+      "id": "l098",
+      "ch": "c07",
+      "vo": "Những nghiên cứu về đường di chuyển, nơi tập trung kiếm ăn, số lượng và sinh học giúp các cơ quan quản lý hiểu rõ hơn về loài.",
+      "sub": "Những nghiên cứu về đường di chuyển, nơi tập trung kiếm ăn, số lượng và sinh học giúp các cơ quan quản lý hiểu rõ hơn về loài."
+    },
+    {
+      "id": "l099",
+      "ch": "c07",
+      "vo": "Không có một cách bảo tồn duy nhất phù hợp mọi vùng biển.",
+      "sub": "Không có một cách bảo tồn duy nhất phù hợp mọi vùng biển."
+    },
+    {
+      "id": "l100",
+      "ch": "c07",
+      "vo": "Việc quản lý cần dựa vào dữ liệu, bối cảnh sinh thái và quy định ở từng khu vực.",
+      "sub": "Việc quản lý cần dựa vào dữ liệu, bối cảnh sinh thái và quy định ở từng khu vực."
+    },
+    {
+      "id": "l101",
+      "ch": "c07",
+      "vo": "Một video về cá mập trắng có thể hấp dẫn mà không cần mô tả động vật như một nhân vật độc ác.",
+      "sub": "Một video về cá mập trắng có thể hấp dẫn mà không cần mô tả động vật như một nhân vật độc ác."
+    },
+    {
+      "id": "l102",
+      "ch": "c07",
+      "vo": "Người xem có quyền biết những điều khoa học đã quan sát, những giả thuyết đang nghiên cứu và những đặc điểm thật của sinh vật.",
+      "sub": "Người xem có quyền biết những điều khoa học đã quan sát, những giả thuyết đang nghiên cứu và những đặc điểm thật của sinh vật."
+    },
+    {
+      "id": "l103",
+      "ch": "c07",
+      "vo": "Tôn trọng động vật biển cũng là cách kể chuyện chính xác hơn.",
+      "sub": "Tôn trọng động vật biển cũng là cách kể chuyện chính xác hơn."
+    },
+    {
+      "id": "l104",
+      "ch": "c08",
+      "vo": "Tại Siêu Ai-lần, dữ liệu quan sát cho thấy vì sao góc tiếp cận, ánh sáng, vị trí con mồi và hoàn cảnh có thể ảnh hưởng tới hành vi săn mồi.",
+      "sub": "Tại Seal Island, dữ liệu quan sát cho thấy vì sao góc tiếp cận, ánh sáng, vị trí con mồi và hoàn cảnh có thể ảnh hưởng tới hành vi săn mồi."
+    },
+    {
+      "id": "l105",
+      "ch": "c08",
+      "vo": "Nhưng cá mập trắng không chỉ có một chiến thuật, cũng không chỉ có một loại thức ăn.",
+      "sub": "Nhưng cá mập trắng không chỉ có một chiến thuật, cũng không chỉ có một loại thức ăn."
+    },
+    {
+      "id": "l106",
+      "ch": "c08",
+      "vo": "Nó là một phần của lưới thức ăn biển.",
+      "sub": "Nó là một phần của lưới thức ăn biển."
+    },
+    {
+      "id": "l107",
+      "ch": "c08",
+      "vo": "Các cảnh động vật trong tập phim là xi gi ai minh họa.",
+      "sub": "Các cảnh động vật trong tập phim là CGI minh họa."
+    },
+    {
+      "id": "l108",
+      "ch": "c08",
+      "vo": "Những nguồn Nô-a Fisheries và các nghiên cứu hành vi được ghi ở phần cuối và mô tả.",
+      "sub": "Những nguồn NOAA Fisheries và các nghiên cứu hành vi được ghi ở phần cuối và mô tả."
+    },
+    {
+      "id": "l109",
+      "ch": "c08",
+      "vo": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá câu chuyện phía sau một hình bóng dưới mặt biển.",
+      "sub": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá câu chuyện phía sau một hình bóng dưới mặt biển."
+    }
+  ]
+}
