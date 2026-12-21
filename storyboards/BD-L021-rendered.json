@@ -1,0 +1,915 @@
+{
+  "id": "BD-L021",
+  "title": "Megalodon: Điều hóa thạch kể về cá mập khổng lồ",
+  "duration": 840,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.81,
+  "srt_cues": 207,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Mở: chiếc răng hóa thạch",
+      "start": 0.0,
+      "end": 45.3,
+      "start_frame": 0,
+      "end_frame": 1359
+    },
+    {
+      "id": "c01",
+      "title": "Dấu vết được bảo tồn",
+      "start": 45.3,
+      "end": 150.23333333333332,
+      "start_frame": 1359,
+      "end_frame": 4507
+    },
+    {
+      "id": "c02",
+      "title": "Ước lượng kích thước",
+      "start": 150.23333333333332,
+      "end": 255.26666666666668,
+      "start_frame": 4507,
+      "end_frame": 7658
+    },
+    {
+      "id": "c03",
+      "title": "Giải phẫu có thể phục dựng",
+      "start": 255.26666666666668,
+      "end": 348.26666666666665,
+      "start_frame": 7658,
+      "end_frame": 10448
+    },
+    {
+      "id": "c04",
+      "title": "Đại dương Neogen",
+      "start": 348.26666666666665,
+      "end": 447.43333333333334,
+      "start_frame": 10448,
+      "end_frame": 13423
+    },
+    {
+      "id": "c05",
+      "title": "Một kẻ săn mồi lớn",
+      "start": 447.43333333333334,
+      "end": 541.2666666666667,
+      "start_frame": 13423,
+      "end_frame": 16238
+    },
+    {
+      "id": "c06",
+      "title": "Tuyệt chủng và bằng chứng âm",
+      "start": 541.2666666666667,
+      "end": 638.7,
+      "start_frame": 16238,
+      "end_frame": 19161
+    },
+    {
+      "id": "c07",
+      "title": "Vì sao huyền thoại vẫn hấp dẫn?",
+      "start": 638.7,
+      "end": 759.7333333333333,
+      "start_frame": 19161,
+      "end_frame": 22792
+    },
+    {
+      "id": "c08",
+      "title": "Kết và nguồn",
+      "start": 759.7333333333333,
+      "end": 840.0,
+      "start_frame": 22792,
+      "end_frame": 25200
+    }
+  ],
+  "lufs": -14.5,
+  "true_peak_dbtp": -2.7,
+  "audio_seconds": 52.782797629000015,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "tooth0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "tooth0",
+      "source": "tooth0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "tooth3",
+      "source": "tooth3",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "mega0",
+      "source": "mega0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1299
+    },
+    {
+      "name": "mega1",
+      "source": "mega1",
+      "chapter": "c00",
+      "start_frame": 1299,
+      "end_frame": 1359
+    },
+    {
+      "name": "chapter1",
+      "source": "tooth1",
+      "chapter": "c01",
+      "start_frame": 1359,
+      "end_frame": 1479
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c01",
+      "start_frame": 1479,
+      "end_frame": 1719
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c01",
+      "start_frame": 1719,
+      "end_frame": 1959
+    },
+    {
+      "name": "tooth0",
+      "source": "tooth0",
+      "chapter": "c01",
+      "start_frame": 1959,
+      "end_frame": 2199
+    },
+    {
+      "name": "tooth3",
+      "source": "tooth3",
+      "chapter": "c01",
+      "start_frame": 2199,
+      "end_frame": 2439
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c01",
+      "start_frame": 2439,
+      "end_frame": 2679
+    },
+    {
+      "name": "mega2",
+      "source": "mega2",
+      "chapter": "c01",
+      "start_frame": 2679,
+      "end_frame": 2919
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c01",
+      "start_frame": 2919,
+      "end_frame": 3159
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c01",
+      "start_frame": 3159,
+      "end_frame": 3399
+    },
+    {
+      "name": "tooth3",
+      "source": "tooth3",
+      "chapter": "c01",
+      "start_frame": 3399,
+      "end_frame": 3639
+    },
+    {
+      "name": "method",
+      "source": "method",
+      "chapter": "c01",
+      "start_frame": 3639,
+      "end_frame": 3879
+    },
+    {
+      "name": "tooth0",
+      "source": "tooth0",
+      "chapter": "c01",
+      "start_frame": 3879,
+      "end_frame": 4119
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c01",
+      "start_frame": 4119,
+      "end_frame": 4359
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c01",
+      "start_frame": 4359,
+      "end_frame": 4507
+    },
+    {
+      "name": "chapter2",
+      "source": "mega0",
+      "chapter": "c02",
+      "start_frame": 4507,
+      "end_frame": 4627
+    },
+    {
+      "name": "mega0",
+      "source": "mega0",
+      "chapter": "c02",
+      "start_frame": 4627,
+      "end_frame": 4867
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c02",
+      "start_frame": 4867,
+      "end_frame": 5107
+    },
+    {
+      "name": "mega1",
+      "source": "mega1",
+      "chapter": "c02",
+      "start_frame": 5107,
+      "end_frame": 5347
+    },
+    {
+      "name": "shelfmega0",
+      "source": "shelfmega0",
+      "chapter": "c02",
+      "start_frame": 5347,
+      "end_frame": 5587
+    },
+    {
+      "name": "method",
+      "source": "method",
+      "chapter": "c02",
+      "start_frame": 5587,
+      "end_frame": 5827
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c02",
+      "start_frame": 5827,
+      "end_frame": 6067
+    },
+    {
+      "name": "mega7",
+      "source": "mega7",
+      "chapter": "c02",
+      "start_frame": 6067,
+      "end_frame": 6307
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c02",
+      "start_frame": 6307,
+      "end_frame": 6547
+    },
+    {
+      "name": "mega5",
+      "source": "mega5",
+      "chapter": "c02",
+      "start_frame": 6547,
+      "end_frame": 6787
+    },
+    {
+      "name": "mega2",
+      "source": "mega2",
+      "chapter": "c02",
+      "start_frame": 6787,
+      "end_frame": 7027
+    },
+    {
+      "name": "mega6",
+      "source": "mega6",
+      "chapter": "c02",
+      "start_frame": 7027,
+      "end_frame": 7267
+    },
+    {
+      "name": "mega0",
+      "source": "mega0",
+      "chapter": "c02",
+      "start_frame": 7267,
+      "end_frame": 7507
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c02",
+      "start_frame": 7507,
+      "end_frame": 7658
+    },
+    {
+      "name": "chapter3",
+      "source": "mega3",
+      "chapter": "c03",
+      "start_frame": 7658,
+      "end_frame": 7778
+    },
+    {
+      "name": "mega1",
+      "source": "mega1",
+      "chapter": "c03",
+      "start_frame": 7778,
+      "end_frame": 8018
+    },
+    {
+      "name": "mega3",
+      "source": "mega3",
+      "chapter": "c03",
+      "start_frame": 8018,
+      "end_frame": 8258
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 8258,
+      "end_frame": 8498
+    },
+    {
+      "name": "shelfmega1",
+      "source": "shelfmega1",
+      "chapter": "c03",
+      "start_frame": 8498,
+      "end_frame": 8738
+    },
+    {
+      "name": "mega4",
+      "source": "mega4",
+      "chapter": "c03",
+      "start_frame": 8738,
+      "end_frame": 8978
+    },
+    {
+      "name": "mega6",
+      "source": "mega6",
+      "chapter": "c03",
+      "start_frame": 8978,
+      "end_frame": 9218
+    },
+    {
+      "name": "tooth3",
+      "source": "tooth3",
+      "chapter": "c03",
+      "start_frame": 9218,
+      "end_frame": 9458
+    },
+    {
+      "name": "mega2",
+      "source": "mega2",
+      "chapter": "c03",
+      "start_frame": 9458,
+      "end_frame": 9698
+    },
+    {
+      "name": "mega7",
+      "source": "mega7",
+      "chapter": "c03",
+      "start_frame": 9698,
+      "end_frame": 9938
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 9938,
+      "end_frame": 10178
+    },
+    {
+      "name": "mega1",
+      "source": "mega1",
+      "chapter": "c03",
+      "start_frame": 10178,
+      "end_frame": 10388
+    },
+    {
+      "name": "mega3",
+      "source": "mega3",
+      "chapter": "c03",
+      "start_frame": 10388,
+      "end_frame": 10448
+    },
+    {
+      "name": "chapter4",
+      "source": "shelfmega0",
+      "chapter": "c04",
+      "start_frame": 10448,
+      "end_frame": 10568
+    },
+    {
+      "name": "shelf0",
+      "source": "shelf0",
+      "chapter": "c04",
+      "start_frame": 10568,
+      "end_frame": 10808
+    },
+    {
+      "name": "time",
+      "source": "time",
+      "chapter": "c04",
+      "start_frame": 10808,
+      "end_frame": 11048
+    },
+    {
+      "name": "shelfmega0",
+      "source": "shelfmega0",
+      "chapter": "c04",
+      "start_frame": 11048,
+      "end_frame": 11288
+    },
+    {
+      "name": "whale0",
+      "source": "whale0",
+      "chapter": "c04",
+      "start_frame": 11288,
+      "end_frame": 11528
+    },
+    {
+      "name": "shelfduo0",
+      "source": "shelfduo0",
+      "chapter": "c04",
+      "start_frame": 11528,
+      "end_frame": 11768
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c04",
+      "start_frame": 11768,
+      "end_frame": 12008
+    },
+    {
+      "name": "shelfmega2",
+      "source": "shelfmega2",
+      "chapter": "c04",
+      "start_frame": 12008,
+      "end_frame": 12248
+    },
+    {
+      "name": "mega2",
+      "source": "mega2",
+      "chapter": "c04",
+      "start_frame": 12248,
+      "end_frame": 12488
+    },
+    {
+      "name": "whale1",
+      "source": "whale1",
+      "chapter": "c04",
+      "start_frame": 12488,
+      "end_frame": 12728
+    },
+    {
+      "name": "shelfduo1",
+      "source": "shelfduo1",
+      "chapter": "c04",
+      "start_frame": 12728,
+      "end_frame": 12968
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c04",
+      "start_frame": 12968,
+      "end_frame": 13208
+    },
+    {
+      "name": "shelf0",
+      "source": "shelf0",
+      "chapter": "c04",
+      "start_frame": 13208,
+      "end_frame": 13423
+    },
+    {
+      "name": "chapter5",
+      "source": "shelfduo0",
+      "chapter": "c05",
+      "start_frame": 13423,
+      "end_frame": 13543
+    },
+    {
+      "name": "shelfduo1",
+      "source": "shelfduo1",
+      "chapter": "c05",
+      "start_frame": 13543,
+      "end_frame": 13783
+    },
+    {
+      "name": "whale0",
+      "source": "whale0",
+      "chapter": "c05",
+      "start_frame": 13783,
+      "end_frame": 14023
+    },
+    {
+      "name": "ecology",
+      "source": "ecology",
+      "chapter": "c05",
+      "start_frame": 14023,
+      "end_frame": 14263
+    },
+    {
+      "name": "shelfmega1",
+      "source": "shelfmega1",
+      "chapter": "c05",
+      "start_frame": 14263,
+      "end_frame": 14503
+    },
+    {
+      "name": "shelfduo2",
+      "source": "shelfduo2",
+      "chapter": "c05",
+      "start_frame": 14503,
+      "end_frame": 14743
+    },
+    {
+      "name": "whale1",
+      "source": "whale1",
+      "chapter": "c05",
+      "start_frame": 14743,
+      "end_frame": 14983
+    },
+    {
+      "name": "duo0",
+      "source": "duo0",
+      "chapter": "c05",
+      "start_frame": 14983,
+      "end_frame": 15223
+    },
+    {
+      "name": "shelfmega2",
+      "source": "shelfmega2",
+      "chapter": "c05",
+      "start_frame": 15223,
+      "end_frame": 15463
+    },
+    {
+      "name": "ecology",
+      "source": "ecology",
+      "chapter": "c05",
+      "start_frame": 15463,
+      "end_frame": 15703
+    },
+    {
+      "name": "whale0",
+      "source": "whale0",
+      "chapter": "c05",
+      "start_frame": 15703,
+      "end_frame": 15943
+    },
+    {
+      "name": "shelfduo0",
+      "source": "shelfduo0",
+      "chapter": "c05",
+      "start_frame": 15943,
+      "end_frame": 16178
+    },
+    {
+      "name": "shelfduo1",
+      "source": "shelfduo1",
+      "chapter": "c05",
+      "start_frame": 16178,
+      "end_frame": 16238
+    },
+    {
+      "name": "chapter6",
+      "source": "shelf1",
+      "chapter": "c06",
+      "start_frame": 16238,
+      "end_frame": 16358
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c06",
+      "start_frame": 16358,
+      "end_frame": 16598
+    },
+    {
+      "name": "extinct",
+      "source": "extinct",
+      "chapter": "c06",
+      "start_frame": 16598,
+      "end_frame": 16838
+    },
+    {
+      "name": "time",
+      "source": "time",
+      "chapter": "c06",
+      "start_frame": 16838,
+      "end_frame": 17078
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c06",
+      "start_frame": 17078,
+      "end_frame": 17318
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c06",
+      "start_frame": 17318,
+      "end_frame": 17558
+    },
+    {
+      "name": "shelfmega2",
+      "source": "shelfmega2",
+      "chapter": "c06",
+      "start_frame": 17558,
+      "end_frame": 17798
+    },
+    {
+      "name": "extinct",
+      "source": "extinct",
+      "chapter": "c06",
+      "start_frame": 17798,
+      "end_frame": 18038
+    },
+    {
+      "name": "shelf0",
+      "source": "shelf0",
+      "chapter": "c06",
+      "start_frame": 18038,
+      "end_frame": 18278
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c06",
+      "start_frame": 18278,
+      "end_frame": 18518
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c06",
+      "start_frame": 18518,
+      "end_frame": 18758
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c06",
+      "start_frame": 18758,
+      "end_frame": 18998
+    },
+    {
+      "name": "extinct",
+      "source": "extinct",
+      "chapter": "c06",
+      "start_frame": 18998,
+      "end_frame": 19161
+    },
+    {
+      "name": "chapter7",
+      "source": "mega7",
+      "chapter": "c07",
+      "start_frame": 19161,
+      "end_frame": 19281
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c07",
+      "start_frame": 19281,
+      "end_frame": 19521
+    },
+    {
+      "name": "tooth0",
+      "source": "tooth0",
+      "chapter": "c07",
+      "start_frame": 19521,
+      "end_frame": 19761
+    },
+    {
+      "name": "mega7",
+      "source": "mega7",
+      "chapter": "c07",
+      "start_frame": 19761,
+      "end_frame": 20001
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c07",
+      "start_frame": 20001,
+      "end_frame": 20241
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c07",
+      "start_frame": 20241,
+      "end_frame": 20481
+    },
+    {
+      "name": "shelfmega0",
+      "source": "shelfmega0",
+      "chapter": "c07",
+      "start_frame": 20481,
+      "end_frame": 20721
+    },
+    {
+      "name": "mega4",
+      "source": "mega4",
+      "chapter": "c07",
+      "start_frame": 20721,
+      "end_frame": 20961
+    },
+    {
+      "name": "ecology",
+      "source": "ecology",
+      "chapter": "c07",
+      "start_frame": 20961,
+      "end_frame": 21201
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c07",
+      "start_frame": 21201,
+      "end_frame": 21441
+    },
+    {
+      "name": "tooth3",
+      "source": "tooth3",
+      "chapter": "c07",
+      "start_frame": 21441,
+      "end_frame": 21681
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c07",
+      "start_frame": 21681,
+      "end_frame": 21921
+    },
+    {
+      "name": "mega2",
+      "source": "mega2",
+      "chapter": "c07",
+      "start_frame": 21921,
+      "end_frame": 22161
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c07",
+      "start_frame": 22161,
+      "end_frame": 22401
+    },
+    {
+      "name": "tooth0",
+      "source": "tooth0",
+      "chapter": "c07",
+      "start_frame": 22401,
+      "end_frame": 22641
+    },
+    {
+      "name": "mega7",
+      "source": "mega7",
+      "chapter": "c07",
+      "start_frame": 22641,
+      "end_frame": 22792
+    },
+    {
+      "name": "chapter8",
+      "source": "shelf2",
+      "chapter": "c08",
+      "start_frame": 22792,
+      "end_frame": 22912
+    },
+    {
+      "name": "mega0",
+      "source": "mega0",
+      "chapter": "c08",
+      "start_frame": 22912,
+      "end_frame": 23152
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c08",
+      "start_frame": 23152,
+      "end_frame": 23392
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 23392,
+      "end_frame": 23632
+    },
+    {
+      "name": "shelf0",
+      "source": "shelf0",
+      "chapter": "c08",
+      "start_frame": 23632,
+      "end_frame": 23872
+    },
+    {
+      "name": "shelfmega1",
+      "source": "shelfmega1",
+      "chapter": "c08",
+      "start_frame": 23872,
+      "end_frame": 24112
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 24112,
+      "end_frame": 24352
+    },
+    {
+      "name": "tooth2",
+      "source": "tooth2",
+      "chapter": "c08",
+      "start_frame": 24352,
+      "end_frame": 24592
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c08",
+      "start_frame": 24592,
+      "end_frame": 24832
+    },
+    {
+      "name": "mega0",
+      "source": "mega0",
+      "chapter": "c08",
+      "start_frame": 24832,
+      "end_frame": 25072
+    },
+    {
+      "name": "tooth1",
+      "source": "tooth1",
+      "chapter": "c08",
+      "start_frame": 25072,
+      "end_frame": 25200
+    }
+  ],
+  "source_plates": [
+    "tooth0",
+    "tooth1",
+    "tooth2",
+    "tooth3",
+    "mega0",
+    "mega1",
+    "mega2",
+    "mega3",
+    "mega4",
+    "mega5",
+    "mega6",
+    "mega7",
+    "duo0",
+    "duo1",
+    "duo2",
+    "whale0",
+    "whale1",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelfmega0",
+    "shelfmega1",
+    "shelfmega2",
+    "shelfduo0",
+    "shelfduo1",
+    "shelfduo2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — motion plate repetition, visual/voice editorial review required"
+}
