@@ -1,0 +1,161 @@
+{
+  "id": "BD-L021",
+  "title": "Megalodon: Điều hóa thạch kể về cá mập khổng lồ",
+  "state": "PREPRODUCTION; chapter time budgets only, not final storyboard",
+  "target_seconds": 840,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Mở: chiếc răng hóa thạch",
+      "t0_plan": 0,
+      "t1_plan": 45,
+      "asset_ids": [
+        "XP001"
+      ],
+      "camera_notes": "Cận từ mặt răng đến cạnh răng cưa; răng là mô hình, không gán mẫu bảo tàng",
+      "narrative_brief": "Răng lớn được tìm thấy, nhưng chúng ta không có thân cá nguyên vẹn để đo. Mở bằng câu hỏi: một chiếc răng có thể cho biết bao nhiêu và còn giấu đi điều gì? Giới thiệu Otodus megalodon là loài cá mập tuyệt chủng.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Dấu vết được bảo tồn",
+      "t0_plan": 45,
+      "t1_plan": 145,
+      "asset_ids": [
+        "XP001",
+        "DH004"
+      ],
+      "camera_notes": "Thước minh họa và lát cắt; hiện vật nguyên bản chỉ được dùng khi quyền rõ ràng",
+      "narrative_brief": "Bộ xương sụn khó bảo tồn, răng và đốt sống có thể hóa thạch. Răng thay thế liên tục khiến dấu vết phổ biến hơn thân. Giải thích tại sao mẫu lớn không đồng nghĩa cá thể nào cũng lớn.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Ước lượng kích thước",
+      "t0_plan": 145,
+      "t1_plan": 245,
+      "asset_ids": [
+        "SV036",
+        "DH003"
+      ],
+      "camera_notes": "So sánh tỷ lệ với thước mét và hình người; nhãn phục dựng, các mô hình khác nhau",
+      "narrative_brief": "Dựa vào tương quan kích thước răng và chiều dài, các mô hình cho ước tính khác nhau. Không biến một con số thành giới hạn chắc chắn. Nêu mẫu 15 m của engine chỉ đại diện cho một phương án CGI.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Giải phẫu có thể phục dựng",
+      "t0_plan": 245,
+      "t1_plan": 340,
+      "asset_ids": [
+        "SV036"
+      ],
+      "camera_notes": "Quay ngang và cận vây, không nhân cách hóa",
+      "narrative_brief": "Từ răng có cạnh răng cưa và giải phẫu cá mập hiện sinh, suy luận về chức năng, nhưng đường viền thân, sắc da và tỷ lệ vây không trực tiếp lưu trong hóa thạch.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Đại dương Neogen",
+      "t0_plan": 340,
+      "t1_plan": 440,
+      "asset_ids": [
+        "BC030",
+        "SV036",
+        "SV069"
+      ],
+      "camera_notes": "Wide biển cổ; hình các sinh vật có tỷ lệ minh họa",
+      "narrative_brief": "Giới thiệu biển cổ đại và bằng chứng về con mồi động vật biển. Không tái dựng con cá hay con mồi cụ thể như đã xảy ra. Tách thức ăn suy ra từ bằng chứng răng khỏi hành vi chưa quan sát được.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Một kẻ săn mồi lớn",
+      "t0_plan": 440,
+      "t1_plan": 540,
+      "asset_ids": [
+        "SV036",
+        "SV069"
+      ],
+      "camera_notes": "Theo đuôi hai cá thể, khoảng cách rõ; tránh cảnh máu me",
+      "narrative_brief": "Giải thích nhu cầu thức ăn theo kích thước và vai trò của con mồi. Dấu răng có thể do săn hoặc ăn xác; không dùng để khẳng định cách tấn công.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Tuyệt chủng và bằng chứng âm",
+      "t0_plan": 540,
+      "t1_plan": 640,
+      "asset_ids": [
+        "DH004",
+        "BC030",
+        "SV036"
+      ],
+      "camera_notes": "Timeline và khung biển trống; không mô tả giả thuyết còn sống như dữ kiện",
+      "narrative_brief": "Giải thích vì sao thiếu răng trẻ và các dấu vết mới phù hợp bằng chứng tuyệt chủng. Những thay đổi môi trường và con mồi là hướng nghiên cứu, không tuyên bố một nguyên nhân duy nhất.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Vì sao huyền thoại vẫn hấp dẫn?",
+      "t0_plan": 640,
+      "t1_plan": 760,
+      "asset_ids": [
+        "SV036",
+        "XP001",
+        "DH006"
+      ],
+      "camera_notes": "Đối chiếu răng và hình CGI, nhãn ước tính",
+      "narrative_brief": "Tóm tắt ba cấp độ: hiện vật, phép suy luận, và hình minh họa. Không sử dụng câu hỏi còn sống làm clickbait. Về lại chiếc răng và khuyến khích nhận biết nguồn đáng tin.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Kết và nguồn",
+      "t0_plan": 760,
+      "t1_plan": 840,
+      "asset_ids": [
+        "DH007",
+        "BC030"
+      ],
+      "camera_notes": "Endcard nguồn và cảnh biển cổ",
+      "narrative_brief": "Tóm lược điều đã biết, điều chưa biết; nguồn Smithsonian/NHM. Nhắc mọi hình là CGI tái dựng.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/ocean-life/sharks-rays/megalodon",
+      "use": "Bộ xương sụn khó hóa thạch; chiều dài ước tính từ tương quan răng và cơ thể."
+    },
+    {
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html",
+      "use": "Răng có cạnh răng cưa, bằng chứng tuyệt chủng; không có bằng chứng Megalodon sống hiện nay."
+    }
+  ]
+}

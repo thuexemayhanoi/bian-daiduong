@@ -1,0 +1,147 @@
+{
+  "id": "BD-L086",
+  "title": "Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương?",
+  "state": "PREPRODUCTION; chapter time budgets only, not final storyboard",
+  "target_seconds": 540,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Mở: đáy đại dương",
+      "t0_plan": 0,
+      "t1_plan": 45,
+      "asset_ids": [
+        "BC018",
+        "DH002"
+      ],
+      "camera_notes": "Thước độ sâu và cảnh đáy tối không ánh mặt trời",
+      "narrative_brief": "Challenger Deep tại phía nam Mariana, tây Thái Bình Dương. Đặt câu hỏi sự sống tồn tại ở các độ sâu nào, không đồng nhất toàn bộ rãnh với đáy sâu nhất.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Định vị và độ sâu",
+      "t0_plan": 45,
+      "t1_plan": 125,
+      "asset_ids": [
+        "DH001",
+        "DH002",
+        "BC018"
+      ],
+      "camera_notes": "Bản đồ và lát cắt, tỷ lệ thẳng; ghi số gần 11 km",
+      "narrative_brief": "Tách rãnh dài, các vùng độ sâu và Challenger Deep. Đo độ sâu bằng phương pháp khảo sát; mốc khác nhau theo địa điểm và phép đo.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Áp lực, lạnh và bóng tối",
+      "t0_plan": 125,
+      "t1_plan": 200,
+      "asset_ids": [
+        "BC018",
+        "DH002"
+      ],
+      "camera_notes": "Đáy tối, ánh đèn thiết bị, thước không gian",
+      "narrative_brief": "Giải thích nước phía trên tạo áp suất lớn dần theo độ sâu, ánh mặt trời không tới đáy. Tránh gán số cụ thể thiếu nguồn.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Hành trình thăm dò",
+      "t0_plan": 200,
+      "t1_plan": 280,
+      "asset_ids": [
+        "PT011",
+        "BC018",
+        "DH006"
+      ],
+      "camera_notes": "Trieste tái dựng xa, không dùng thiết bị hiện đại gắn vào tàu lịch sử",
+      "narrative_brief": "Giới thiệu tàu lặn và vai trò thiết bị nghiên cứu; các hoạt động phải khớp nguồn. Không tự tạo lời nói hoặc mặt của người thật.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Cá ốc ở vùng hadal",
+      "t0_plan": 280,
+      "t1_plan": 380,
+      "asset_ids": [
+        "SV070",
+        "BC018",
+        "DH002"
+      ],
+      "camera_notes": "Khung tầng 6.898–7.974 m; không đặt cá ốc như sinh vật đáy Challenger Deep",
+      "narrative_brief": "Báo cáo chuyến FK141109 thu mẫu cá ốc trong khoảng độ sâu trên; điều này là bằng chứng sự sống vùng hadal, không có nghĩa cá sống tại đáy sâu nhất.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Giáp xác và chất hữu cơ",
+      "t0_plan": 380,
+      "t1_plan": 460,
+      "asset_ids": [
+        "SV071",
+        "BC018"
+      ],
+      "camera_notes": "Cận đáy và amphipod theo môi trường minh họa; nhãn không định loài",
+      "narrative_brief": "Nêu giới hạn dữ kiện cụ thể, nguồn thức ăn chìm và sinh vật thích nghi; không gán cá thể hoặc độ sâu khi thiếu bằng chứng.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Những điều cần nghiên cứu",
+      "t0_plan": 460,
+      "t1_plan": 515,
+      "asset_ids": [
+        "BC018",
+        "DH006"
+      ],
+      "camera_notes": "Đèn lặn quét nền và chuyển tiếp thước độ sâu",
+      "narrative_brief": "Điều kiện khó tiếp cận và lấy mẫu làm việc khảo sát thách thức. Phân biệt sự sống được phát hiện và khoảng trống hiểu biết.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Kết và nguồn",
+      "t0_plan": 515,
+      "t1_plan": 540,
+      "asset_ids": [
+        "DH007"
+      ],
+      "camera_notes": "Endcard NOAA, WHOI, nhãn CGI",
+      "narrative_brief": "Tóm tắt ý nghĩa phân biệt độ sâu và bằng chứng. Không khẳng định đã biết toàn bộ sinh vật ở Mariana.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "use": "Challenger Deep nằm ở phía nam rãnh Mariana, tây Thái Bình Dương."
+    },
+    {
+      "publisher": "WHOI, báo cáo chuyến FK141109 (2015)",
+      "url": "https://dmoserv3.whoi.edu/data_docs/Mariana_Perspectives/FK141109_Cruise_Report_JDC_2015-01-12.pdf#page=37",
+      "use": "Mẫu cá ốc từ khoảng 6.898–7.974 m; không có bằng chứng loài này tại đáy gần 11 km."
+    }
+  ]
+}

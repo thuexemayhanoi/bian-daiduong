@@ -1,0 +1,149 @@
+{
+  "id": "BD-L036",
+  "title": "Kraken: Từ truyền thuyết thủy thủ đến mực khổng lồ",
+  "state": "PREPRODUCTION; chapter time budgets only, not final storyboard",
+  "target_seconds": 660,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Mở: chuyện kể ngoài biển",
+      "t0_plan": 0,
+      "t1_plan": 50,
+      "asset_ids": [
+        "BC031",
+        "PT018",
+        "SV051"
+      ],
+      "camera_notes": "Thuyền buồm trong biển mờ, bóng Kraken gắn nhãn TRUYỀN THUYẾT",
+      "narrative_brief": "Khởi đầu bằng hình ảnh truyền thuyết Scandinavia chứ không phải sự kiện được chứng minh. Đặt câu hỏi tại sao thủy thủ lại kể chuyện quái vật dưới mặt nước.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Kraken trong văn hóa dân gian",
+      "t0_plan": 50,
+      "t1_plan": 135,
+      "asset_ids": [
+        "PT018",
+        "NG003",
+        "BC031"
+      ],
+      "camera_notes": "Thủy thủ vô danh nhìn biển; có nhãn truyền thuyết",
+      "narrative_brief": "Khái quát bối cảnh hàng hải Na Uy và ghi chép thế kỷ mười tám của Pontoppidan. Dị bản không phải hồ sơ sinh vật học.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Dị bản và biểu tượng",
+      "t0_plan": 135,
+      "t1_plan": 225,
+      "asset_ids": [
+        "SV051",
+        "BC031",
+        "DH006"
+      ],
+      "camera_notes": "Khối bóng dưới nước và hình ghép minh họa; không đặt số đo tuyệt đối",
+      "narrative_brief": "Hình Kraken thay đổi theo kể chuyện; kích thước và năng lực phá tàu thuộc truyền thuyết. Nêu rõ không có nguyên mẫu duy nhất được chứng minh.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Mực khổng lồ ngoài đời",
+      "t0_plan": 225,
+      "t1_plan": 325,
+      "asset_ids": [
+        "SV024",
+        "BC003"
+      ],
+      "camera_notes": "Render mực trong cột nước; tách khỏi Kraken",
+      "narrative_brief": "Architeuthis dux là loài có mẫu vật. Khám phá các đặc điểm như áo, tay, xúc tu, mắt lớn; mẫu NHM có chiều dài đo được 8,62 m, không tự gán cho mọi con.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Bằng chứng và hồ sơ mẫu",
+      "t0_plan": 325,
+      "t1_plan": 410,
+      "asset_ids": [
+        "SV024",
+        "DH003"
+      ],
+      "camera_notes": "Thước đo, hình phân tích không theo tỷ lệ khi chưa xác minh",
+      "narrative_brief": "Giải thích vì sao mẫu vật, DNA và ghi chép khoa học khác với lời kể. Không khẳng định mực khổng lồ là nguyên nhân duy nhất của Kraken.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Từ quan sát tới câu chuyện",
+      "t0_plan": 410,
+      "t1_plan": 510,
+      "asset_ids": [
+        "SV024",
+        "PT018",
+        "BC031"
+      ],
+      "camera_notes": "Đối sánh cảnh thiên nhiên với silhouette huyền thoại, nhãn rõ",
+      "narrative_brief": "Miền biển và động vật lớn có thể gợi ý tưởng; sự thiếu quan sát trước thời kỳ công nghệ hiện đại tạo không gian cho truyền thuyết. Không kể một sự kiện hư cấu như thật.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Đại dương còn nhiều điều chưa biết",
+      "t0_plan": 510,
+      "t1_plan": 610,
+      "asset_ids": [
+        "SV024",
+        "BC003"
+      ],
+      "camera_notes": "Mực xa dần trong cột nước; ánh sáng hợp mức sâu",
+      "narrative_brief": "Mực khổng lồ là sinh vật có thật nhưng tập tính còn khó nghiên cứu. Nhắc không có bằng chứng động vật săn tàu như Kraken.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Kết và nguồn",
+      "t0_plan": 610,
+      "t1_plan": 660,
+      "asset_ids": [
+        "DH007",
+        "DH006"
+      ],
+      "camera_notes": "Thẻ nguồn Na Uy/NHM",
+      "narrative_brief": "Tôn trọng câu chuyện văn hóa mà không đánh đồng truyền thuyết với sinh học. Kết luận phân loại rõ.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Institute of Marine Research, Norway (2021)",
+      "url": "https://www.hi.no/en/hi/news/2021/april/sea-monsters-and-the-natural-explanations-for-them",
+      "use": "Ghi chép thế kỷ 18 của Pontoppidan và cách hiểu truyền thuyết ở Na Uy."
+    },
+    {
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/sea-monsters-inspiration-serpents-mermaids-the-kraken.html",
+      "use": "Kraken thuộc văn hóa dân gian; mực khổng lồ thực sự tồn tại nhưng không có bằng chứng săn tàu."
+    }
+  ]
+}

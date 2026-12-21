@@ -1,0 +1,167 @@
+{
+  "id": "BD-L051",
+  "title": "Cá mập trắng và chiến thuật phục kích ngoài khơi",
+  "state": "PREPRODUCTION; chapter time budgets only, not final storyboard",
+  "target_seconds": 780,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Mở: hình bóng bên dưới",
+      "t0_plan": 0,
+      "t1_plan": 50,
+      "asset_ids": [
+        "BC003",
+        "SV021",
+        "SV068"
+      ],
+      "camera_notes": "Quan sát từ dưới và hải cẩu trên mặt; không máu me",
+      "narrative_brief": "Đặt câu hỏi vì sao phục kích từ phía dưới có lợi trong một số môi trường. Không gán ý định xấu cho cá mập.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Một cơ thể thích nghi",
+      "t0_plan": 50,
+      "t1_plan": 150,
+      "asset_ids": [
+        "SV021",
+        "DH003"
+      ],
+      "camera_notes": "Quay bên, cận khe mang, vây và lưng/bụng",
+      "narrative_brief": "Giới thiệu cá mập trắng Carcharodon carcharias, hình thể, răng và bơi. Kích thước biến thiên theo cá thể; mô hình 4,25 m chỉ đại diện.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Ánh sáng và vị trí",
+      "t0_plan": 150,
+      "t1_plan": 250,
+      "asset_ids": [
+        "SV021",
+        "SV068",
+        "BC003"
+      ],
+      "camera_notes": "Cảnh sáng phía trên, bóng phía dưới; sơ đồ hướng trông",
+      "narrative_brief": "Giải thích nền nhìn sáng/tối, sự tương phản và lợi thế vị trí trong điều kiện nghiên cứu. Không nói chiến thuật luôn giống nhau.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Quan sát tại Seal Island",
+      "t0_plan": 250,
+      "t1_plan": 360,
+      "asset_ids": [
+        "SV021",
+        "SV068",
+        "BC003",
+        "DH006"
+      ],
+      "camera_notes": "Cảnh tái dựng hành vi, nhãn minh họa nghiên cứu địa điểm",
+      "narrative_brief": "Nghiên cứu Martin và cộng sự ghi nhận săn hải cẩu và thay đổi theo điều kiện ánh sáng. Phân biệt quan sát tại một điểm với mọi quần thể.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Phục kích và con mồi",
+      "t0_plan": 360,
+      "t1_plan": 460,
+      "asset_ids": [
+        "SV021",
+        "SV068",
+        "BC003"
+      ],
+      "camera_notes": "Theo song song hai bên, chuyển hướng, né; kết thúc trước tiếp xúc",
+      "narrative_brief": "Mô tả hành vi săn và né tránh của con mồi, quyết định phụ thuộc cơ hội, không kể cảnh giao đấu bịa đặt.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Thức ăn theo tuổi và nơi sống",
+      "t0_plan": 460,
+      "t1_plan": 560,
+      "asset_ids": [
+        "SV021",
+        "SV068",
+        "BC001"
+      ],
+      "camera_notes": "Cá mập ở biển khơi và ven bờ; cảnh không khẳng định địa danh",
+      "narrative_brief": "NOAA mô tả thức ăn đa dạng; con non và trưởng thành dùng nguồn thức ăn khác nhau. Giải thích không phải cá mập nào cũng săn hải cẩu.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Vai trò sinh thái",
+      "t0_plan": 560,
+      "t1_plan": 670,
+      "asset_ids": [
+        "SV021",
+        "BC003",
+        "DH006"
+      ],
+      "camera_notes": "Toàn cảnh hệ sinh thái, sơ đồ quan hệ",
+      "narrative_brief": "Kẻ săn mồi đầu bảng tác động lên tương tác sinh thái; hệ thống thay đổi còn phụ thuộc nhiều yếu tố. Tốc độ trưởng thành chậm khiến loài dễ bị ảnh hưởng.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Bảo tồn và kết luận",
+      "t0_plan": 670,
+      "t1_plan": 745,
+      "asset_ids": [
+        "SV021",
+        "BC003",
+        "DH007"
+      ],
+      "camera_notes": "Cá mập rời khung và endcard nguồn",
+      "narrative_brief": "Tóm tắt phục kích là kết quả tương tác giữa môi trường, hình thể và con mồi. Không thổi phồng nguy hiểm; nguồn NOAA/JMBA.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    },
+    {
+      "title": "Nguồn và credits",
+      "t0_plan": 745,
+      "t1_plan": 780,
+      "asset_ids": [
+        "DH007"
+      ],
+      "camera_notes": "Nền dưới nước chuyển động nhẹ",
+      "narrative_brief": "Liệt kê nguồn, CGI/giọng AI; không dùng clip bên thứ ba thiếu phép.",
+      "voice": "Thiện Minh",
+      "sfx": "Môi trường tổng hợp phù hợp cảnh, không át lời",
+      "bgm": "Nhạc nền gốc tiết chế",
+      "qc": "Bắt buộc kiểm hình, giải phẫu/tỷ lệ, nguồn trong mỗi shot"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "NOAA Fisheries",
+      "url": "https://www.fisheries.noaa.gov/species/white-shark",
+      "use": "Đặc điểm, con mồi và vai trò sinh thái của cá mập trắng."
+    },
+    {
+      "publisher": "Martin và cộng sự, JMBA (2005)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/predatory-behaviour-of-white-sharks-carcharodon-carcharias-at-seal-island-south-africa/0B567A5205A431DC464BAF1686065371",
+      "use": "Nghiên cứu hành vi săn hải cẩu tại Seal Island; không suy rộng mọi cá thể."
+    }
+  ]
+}
