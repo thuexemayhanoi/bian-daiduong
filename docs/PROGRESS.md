@@ -598,3 +598,18 @@ Technical PASS / editorial review HOLD.
 - Áp dụng AGENTS.md mới: chỉ phim dài, từng phim, MP4 riêng trong chat; Drive chỉ SEO/SRT/thumbnail/JSON, không MP4. Bản mobile 01 (17,14 MB) và 02 (18,09 MB) đã render/full decode và gửi lại trong chat, lưu riêng Library. Bản master 1080p vẫn giữ; chưa xác minh phản hồi người xem/QA biên tập.
 - BD-L036: 4 job render plate run 50734124795 success, voice và audio 11:00 đã tạo; chưa master. Đọc docs/LONG_FORM_CHECKPOINT.md để bắt đầu đúng checkpoint. Đợi lệnh tiếp theo, không tạo phim đồng thời.
 - Lô 01: 2/5 master đã giao, Excel chưa đánh dấu hoàn thành. Không đăng YouTube.
+
+
+## 2026-12-21 — lô 01, phim 03 đã render và giao bản xem
+# BD-L036 — phim dài 03, Kraken
+TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026).
+
+- Matrix 11:00; thực tế 11:00, 19.800 frame 1920×1080/30 fps H.264/AAC; nguồn plate 960×540/15 fps upscale/duplication, không phải native 1080p60/30.
+- 92 shot, 15 plate động CGI trong 20 plate đã render; loại kraken2, legend1–3, ship2 vì mép biển hoặc lỗi khung. Đồ họa 7 loại; cảnh Kraken gắn nhãn TRUYỀN THUYẾT · CGI, cảnh mực thật và bối cảnh được ghi CGI MINH HỌA. 8 still chương và 2 mẫu mobile đã xem; không phải duyệt toàn bộ khung/hình thái/lời thoại.
+- Voice VieNeu-TTS v3 Turbo Thiện Minh, 100 dòng, tempo 0.81; 161 cue SRT theo thứ tự, không chồng; −14.5 LUFS, −2.8 dBTP, nhạc nền gốc tổng hợp, SFX underwater_rumble, suspense_drone, bubble_drift, metal_creak, sonar_ping, reveal_sting và ducking. Full decode master và mobile PASS.
+- Render 50734124795 SUCCESS, tổng thời gian 20 plate 575,4 s CPU (tổng job, không phải wall time), voice 50732589634 SUCCESS (174,5 s), phối âm 48,24 s, dựng + encode + kiểm tra 122,22 s. API USD 0.
+- Master 204136809 bytes, SHA256 21ded1638e0eae2ec2b9a906cecd9e6765deac0bebef03654c3d359fa64b8df1. Mobile 20960887 bytes, 960×540, 660,01 s, SHA256 a85a9f764463f18582aad43d346678813d0da9586fa606f21f05c8e01728cbc2. Master lưu riêng; mobile đã gửi trong chat.
+- 5 tệp hồ sơ SEO/TXT/JSON, SRT, thumbnail, QA JSON đã xác minh trong thư mục riêng; không MP4 trên Drive/GitHub. Chưa xuất bản và chưa có phản hồi xác nhận xem/tải của chủ dự án.
+- Hạn chế: CGI cách điệu, lặp lại những đoạn motion ngắn, chưa chân thực; vẫn HOLD nghiệm thu biên tập/nghe toàn bộ, QA hình thái và cổng xuất bản.
+
+- Lô 01: 3/5 master đã render/giao bản xem; chưa sửa Excel cho tới khi đủ 5. Bước kế tiếp BD-L051 (chỉ khi có lệnh tiếp).

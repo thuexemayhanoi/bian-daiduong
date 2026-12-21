@@ -1,0 +1,736 @@
+{
+  "id": "BD-L036",
+  "title": "Kraken: Từ truyền thuyết thủy thủ đến mực khổng lồ",
+  "duration": 660,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Mở: chuyện kể ngoài biển",
+      "start": 0,
+      "end": 45.9,
+      "start_frame": 0,
+      "end_frame": 1377
+    },
+    {
+      "id": "c01",
+      "title": "Kraken trong văn hóa dân gian",
+      "start": 45.9,
+      "end": 139.2,
+      "start_frame": 1377,
+      "end_frame": 4176
+    },
+    {
+      "id": "c02",
+      "title": "Dị bản và biểu tượng",
+      "start": 139.2,
+      "end": 236.2,
+      "start_frame": 4176,
+      "end_frame": 7086
+    },
+    {
+      "id": "c03",
+      "title": "Mực khổng lồ ngoài đời",
+      "start": 236.2,
+      "end": 338.93333333333334,
+      "start_frame": 7086,
+      "end_frame": 10168
+    },
+    {
+      "id": "c04",
+      "title": "Bằng chứng và hồ sơ mẫu",
+      "start": 338.93333333333334,
+      "end": 423.93333333333334,
+      "start_frame": 10168,
+      "end_frame": 12718
+    },
+    {
+      "id": "c05",
+      "title": "Từ quan sát tới câu chuyện",
+      "start": 423.93333333333334,
+      "end": 524.4333333333333,
+      "start_frame": 12718,
+      "end_frame": 15733
+    },
+    {
+      "id": "c06",
+      "title": "Đại dương còn nhiều điều chưa biết",
+      "start": 524.4333333333333,
+      "end": 603.1666666666666,
+      "start_frame": 15733,
+      "end_frame": 18095
+    },
+    {
+      "id": "c07",
+      "title": "Kết và nguồn",
+      "start": 603.1666666666666,
+      "end": 660,
+      "start_frame": 18095,
+      "end_frame": 19800
+    }
+  ],
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "legend0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "ship0",
+      "source": "ship0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "kraken0",
+      "source": "kraken0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "kraken1",
+      "source": "kraken1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1317
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c00",
+      "start_frame": 1317,
+      "end_frame": 1377
+    },
+    {
+      "name": "chapter1",
+      "source": "ship0",
+      "chapter": "c01",
+      "start_frame": 1377,
+      "end_frame": 1497
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c01",
+      "start_frame": 1497,
+      "end_frame": 1737
+    },
+    {
+      "name": "folklore",
+      "source": "folklore",
+      "chapter": "c01",
+      "start_frame": 1737,
+      "end_frame": 1977
+    },
+    {
+      "name": "ship3",
+      "source": "ship3",
+      "chapter": "c01",
+      "start_frame": 1977,
+      "end_frame": 2217
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c01",
+      "start_frame": 2217,
+      "end_frame": 2457
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c01",
+      "start_frame": 2457,
+      "end_frame": 2697
+    },
+    {
+      "name": "kraken3",
+      "source": "kraken3",
+      "chapter": "c01",
+      "start_frame": 2697,
+      "end_frame": 2937
+    },
+    {
+      "name": "ship0",
+      "source": "ship0",
+      "chapter": "c01",
+      "start_frame": 2937,
+      "end_frame": 3177
+    },
+    {
+      "name": "surface1",
+      "source": "surface1",
+      "chapter": "c01",
+      "start_frame": 3177,
+      "end_frame": 3417
+    },
+    {
+      "name": "folklore",
+      "source": "folklore",
+      "chapter": "c01",
+      "start_frame": 3417,
+      "end_frame": 3657
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c01",
+      "start_frame": 3657,
+      "end_frame": 3897
+    },
+    {
+      "name": "levels",
+      "source": "levels",
+      "chapter": "c01",
+      "start_frame": 3897,
+      "end_frame": 4116
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c01",
+      "start_frame": 4116,
+      "end_frame": 4176
+    },
+    {
+      "name": "chapter2",
+      "source": "kraken0",
+      "chapter": "c02",
+      "start_frame": 4176,
+      "end_frame": 4296
+    },
+    {
+      "name": "kraken1",
+      "source": "kraken1",
+      "chapter": "c02",
+      "start_frame": 4296,
+      "end_frame": 4536
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c02",
+      "start_frame": 4536,
+      "end_frame": 4776
+    },
+    {
+      "name": "ship3",
+      "source": "ship3",
+      "chapter": "c02",
+      "start_frame": 4776,
+      "end_frame": 5016
+    },
+    {
+      "name": "levels",
+      "source": "levels",
+      "chapter": "c02",
+      "start_frame": 5016,
+      "end_frame": 5256
+    },
+    {
+      "name": "surface1",
+      "source": "surface1",
+      "chapter": "c02",
+      "start_frame": 5256,
+      "end_frame": 5496
+    },
+    {
+      "name": "kraken3",
+      "source": "kraken3",
+      "chapter": "c02",
+      "start_frame": 5496,
+      "end_frame": 5736
+    },
+    {
+      "name": "ship0",
+      "source": "ship0",
+      "chapter": "c02",
+      "start_frame": 5736,
+      "end_frame": 5976
+    },
+    {
+      "name": "kraken0",
+      "source": "kraken0",
+      "chapter": "c02",
+      "start_frame": 5976,
+      "end_frame": 6216
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c02",
+      "start_frame": 6216,
+      "end_frame": 6456
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c02",
+      "start_frame": 6456,
+      "end_frame": 6696
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c02",
+      "start_frame": 6696,
+      "end_frame": 6936
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c02",
+      "start_frame": 6936,
+      "end_frame": 7086
+    },
+    {
+      "name": "chapter3",
+      "source": "squid3",
+      "chapter": "c03",
+      "start_frame": 7086,
+      "end_frame": 7206
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c03",
+      "start_frame": 7206,
+      "end_frame": 7446
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c03",
+      "start_frame": 7446,
+      "end_frame": 7686
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 7686,
+      "end_frame": 7926
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c03",
+      "start_frame": 7926,
+      "end_frame": 8166
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c03",
+      "start_frame": 8166,
+      "end_frame": 8406
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c03",
+      "start_frame": 8406,
+      "end_frame": 8646
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c03",
+      "start_frame": 8646,
+      "end_frame": 8886
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c03",
+      "start_frame": 8886,
+      "end_frame": 9126
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c03",
+      "start_frame": 9126,
+      "end_frame": 9366
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c03",
+      "start_frame": 9366,
+      "end_frame": 9606
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c03",
+      "start_frame": 9606,
+      "end_frame": 9846
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c03",
+      "start_frame": 9846,
+      "end_frame": 10086
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c03",
+      "start_frame": 10086,
+      "end_frame": 10168
+    },
+    {
+      "name": "chapter4",
+      "source": "squid1",
+      "chapter": "c04",
+      "start_frame": 10168,
+      "end_frame": 10288
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c04",
+      "start_frame": 10288,
+      "end_frame": 10528
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c04",
+      "start_frame": 10528,
+      "end_frame": 10768
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c04",
+      "start_frame": 10768,
+      "end_frame": 11008
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c04",
+      "start_frame": 11008,
+      "end_frame": 11248
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c04",
+      "start_frame": 11248,
+      "end_frame": 11488
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c04",
+      "start_frame": 11488,
+      "end_frame": 11728
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c04",
+      "start_frame": 11728,
+      "end_frame": 11968
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c04",
+      "start_frame": 11968,
+      "end_frame": 12208
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c04",
+      "start_frame": 12208,
+      "end_frame": 12448
+    },
+    {
+      "name": "levels",
+      "source": "levels",
+      "chapter": "c04",
+      "start_frame": 12448,
+      "end_frame": 12658
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c04",
+      "start_frame": 12658,
+      "end_frame": 12718
+    },
+    {
+      "name": "chapter5",
+      "source": "kraken3",
+      "chapter": "c05",
+      "start_frame": 12718,
+      "end_frame": 12838
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c05",
+      "start_frame": 12838,
+      "end_frame": 13078
+    },
+    {
+      "name": "kraken0",
+      "source": "kraken0",
+      "chapter": "c05",
+      "start_frame": 13078,
+      "end_frame": 13318
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c05",
+      "start_frame": 13318,
+      "end_frame": 13558
+    },
+    {
+      "name": "ship1",
+      "source": "ship1",
+      "chapter": "c05",
+      "start_frame": 13558,
+      "end_frame": 13798
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c05",
+      "start_frame": 13798,
+      "end_frame": 14038
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c05",
+      "start_frame": 14038,
+      "end_frame": 14278
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c05",
+      "start_frame": 14278,
+      "end_frame": 14518
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c05",
+      "start_frame": 14518,
+      "end_frame": 14758
+    },
+    {
+      "name": "kraken1",
+      "source": "kraken1",
+      "chapter": "c05",
+      "start_frame": 14758,
+      "end_frame": 14998
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c05",
+      "start_frame": 14998,
+      "end_frame": 15238
+    },
+    {
+      "name": "ship3",
+      "source": "ship3",
+      "chapter": "c05",
+      "start_frame": 15238,
+      "end_frame": 15478
+    },
+    {
+      "name": "surface1",
+      "source": "surface1",
+      "chapter": "c05",
+      "start_frame": 15478,
+      "end_frame": 15673
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c05",
+      "start_frame": 15673,
+      "end_frame": 15733
+    },
+    {
+      "name": "chapter6",
+      "source": "squid5",
+      "chapter": "c06",
+      "start_frame": 15733,
+      "end_frame": 15853
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c06",
+      "start_frame": 15853,
+      "end_frame": 16093
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c06",
+      "start_frame": 16093,
+      "end_frame": 16333
+    },
+    {
+      "name": "unknown",
+      "source": "unknown",
+      "chapter": "c06",
+      "start_frame": 16333,
+      "end_frame": 16573
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c06",
+      "start_frame": 16573,
+      "end_frame": 16813
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c06",
+      "start_frame": 16813,
+      "end_frame": 17053
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c06",
+      "start_frame": 17053,
+      "end_frame": 17293
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c06",
+      "start_frame": 17293,
+      "end_frame": 17533
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c06",
+      "start_frame": 17533,
+      "end_frame": 17773
+    },
+    {
+      "name": "unknown",
+      "source": "unknown",
+      "chapter": "c06",
+      "start_frame": 17773,
+      "end_frame": 18013
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c06",
+      "start_frame": 18013,
+      "end_frame": 18095
+    },
+    {
+      "name": "chapter7",
+      "source": "surface1",
+      "chapter": "c07",
+      "start_frame": 18095,
+      "end_frame": 18215
+    },
+    {
+      "name": "legend0",
+      "source": "legend0",
+      "chapter": "c07",
+      "start_frame": 18215,
+      "end_frame": 18455
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c07",
+      "start_frame": 18455,
+      "end_frame": 18695
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c07",
+      "start_frame": 18695,
+      "end_frame": 18935
+    },
+    {
+      "name": "comparison",
+      "source": "comparison",
+      "chapter": "c07",
+      "start_frame": 18935,
+      "end_frame": 19175
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 19175,
+      "end_frame": 19415
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c07",
+      "start_frame": 19415,
+      "end_frame": 19655
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 19655,
+      "end_frame": 19800
+    }
+  ],
+  "source_plates": [
+    "kraken0",
+    "kraken1",
+    "kraken3",
+    "legend0",
+    "squid0",
+    "squid1",
+    "squid2",
+    "squid3",
+    "squid4",
+    "squid5",
+    "ship0",
+    "ship1",
+    "ship3",
+    "surface0",
+    "surface1"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
