@@ -761,3 +761,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 11 — BD-L007 bắt đầu lô 03
 - Theo Matrix và lệnh tiếp: 15:00, 12 chương, 122 câu lời dẫn, nguồn MBARI, WHOI, Holt & Sweeney 2016, Johnsen 2013, Shashar et al. 1998. Nguồn tại research/BD-L007.md; CGI theo SV007, không định danh loài. TTS CPU Thiện Minh, chia 4 phần trong cùng phim. Chưa master/giao, HOLD biên tập, không đăng; Excel chỉ chốt sau đủ 5 phim.
+
+- Voice run 50824159533 đã khởi chạy, chia 4 phần trong cùng phim. Stage SV007 minh họa họ Cranchiidae, 8 tay + 2 xúc tu, thân trong mờ (Fresnel giả lập không khúc xạ vật lý), cơ quan sáng dưới mắt, pigment, vây, mực non có cuống mắt, prey và đám mực phòng thủ. Render CPU 960×540 15fps, 8 job/44 plate dự kiến; cần kiểm từng plate. Chưa QA, chưa giao.

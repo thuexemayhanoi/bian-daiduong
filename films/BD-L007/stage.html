@@ -1,0 +1,93 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#071b27;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),W=960,H=540,R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:'low-power'});
+R.setSize(W,H);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1;document.body.append(R.domElement);
+const sph=new T.SphereGeometry(1,32,24),low=new T.SphereGeometry(1,16,12);
+let scene,cam,mode,variant,animal,arms=[],fins=[],skins=[],phot=[],spots=[],prey,cloud,light,particles,bg,young;
+const rng=(seed)=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+function mat(color,extra={}){return new T.MeshStandardMaterial({color,roughness:.55,metalness:.05,...extra})}
+function ell(p,geo,m,pos,sc){const a=new T.Mesh(geo,m);a.position.set(...pos);a.scale.set(...sc);p.add(a);return a}
+function grid(p,n,m,material){let g=new T.BufferGeometry(),pos=new Float32Array((n+1)*(m+1)*3),ind=[];for(let i=0;i<n;i++)for(let j=0;j<m;j++){let k=i*(m+1)+j;ind.push(k,k+m+1,k+1,k+1,k+m+1,k+m+2)}g.setAttribute('position',new T.BufferAttribute(pos,3));g.setIndex(ind);let a=new T.Mesh(g,material);a.frustumCulled=false;p.add(a);return {a,g,n,m}}
+function setGrid(q,fun){let p=q.g.attributes.position;for(let i=0;i<=q.n;i++)for(let j=0;j<=q.m;j++){let v=fun(i/q.n,j/q.m);p.setXYZ(i*(q.m+1)+j,v.x,v.y,v.z)}p.needsUpdate=true;q.g.computeVertexNormals()}
+function tube(q,fn,rad){setGrid(q,(u,v)=>{let p=fn(u),d=fn(Math.min(1,u+.002)).sub(fn(Math.max(0,u-.002))).normalize(),n=V(0,1,0).cross(d);if(n.length()<.05)n=V(1,0,0).cross(d);n.normalize();let b=d.clone().cross(n);return p.addScaledVector(n,rad(u)*Math.cos(v*6.283185)).addScaledVector(b,rad(u)*Math.sin(v*6.283185))})}
+// A translucent tissue surface: thin-shell Fresnel reflection approximates glass-squid transparency,
+// with muted warm/cyan tissue and pigment control. No physically accurate refraction or optics.
+function tissue(color,opacity=.11){const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,uniforms:{base:{value:new T.Color(color)},opa:{value:opacity},pig:{value:0},lamp:{value:new T.Vector3(-.4,.8,.7).normalize()}},vertexShader:`
+varying vec3 n;varying vec3 viewP;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);viewP=-p.xyz;gl_Position=projectionMatrix*p;}`,fragmentShader:`
+uniform vec3 base;uniform float opa,pig;uniform vec3 lamp;varying vec3 n;varying vec3 viewP;
+void main(){vec3 N=normalize(n);vec3 E=normalize(viewP);float f=pow(1.-abs(dot(N,E)),2.3);float l=abs(dot(N,lamp));vec3 c=base*(.52+.48*l)+vec3(.14,.28,.34)*f; c=mix(c,vec3(.16,.065,.049)+vec3(.10,.14,.17)*f,pig*.9);float a=clamp(opa+f*.36+pig*.67,0.,.95);gl_FragColor=vec4(c,a);}`});skins.push({m,opa});return m}
+function body(){
+ animal=new T.Group();scene.add(animal);
+ const broad=mode==='types'&&variant%2===1?.93:.64;
+ const bodyMat=tissue('#82adb1',.085),headMat=tissue('#b9b0ac',.16),finMat=tissue('#76a6b6',.13),armMat=tissue('#99b7b7',.21);
+ let mantle=ell(animal,sph,bodyMat,[0,1.0,0],[broad,1.45,broad*.83]);mantle.renderOrder=3;
+ // Thin muscular collar and visibly denser axial digestive tissue.
+ ell(animal,sph,tissue('#6aa3ad',.11),[0,-.26,0],[.42,.35,.39]).renderOrder=4;
+ ell(animal,sph,mat('#b0a18d',{transparent:true,opacity:.56,depthWrite:false}),[.06,.72,-.02],[.12,.63,.11]);
+ ell(animal,sph,mat('#7e4f3f',{transparent:true,opacity:.62,depthWrite:false}),[.045,.20,-.07],[.16,.37,.12]);
+ ell(animal,sph,headMat,[0,-.43,0],[.43,.36,.39]).renderOrder=4;
+ ell(animal,sph,tissue('#adc8c9',.20),[0,-.43,.19],[.16,.34,.15]).renderOrder=4;
+ const rnd=rng(503+variant*23);
+ const positions=[],sizes=[]; // Sparse pigment cells embedded just outside mantle.
+ const pigmentGeo=new T.SphereGeometry(1,8,6),pigMat=mat('#573a30',{transparent:true,opacity:.28,depthWrite:false});
+ const inst=new T.InstancedMesh(pigmentGeo,pigMat,340);inst.renderOrder=5;animal.add(inst);
+ for(let j=0;j<340;j++){let z=2*rnd()-1,a=rnd()*Math.PI*2,rr=Math.sqrt(1-z*z),x=broad*rr*Math.cos(a),y=1+1.45*z,w=broad*.83*rr*Math.sin(a);positions.push(V(x,y,w));sizes.push(.008+.012*rnd())}spots.push({inst,positions,sizes,pigMat});
+ for(const s of [-1,1]){
+  const eye=new T.Group();eye.position.set(s*(young?.65:.37),young?-.39:-.44,.02);eye.rotation.y=s*.69;animal.add(eye);
+  if(young){let stalk=ell(animal,sph,tissue('#a4bdbe',.20),[s*.40,-.42,0],[.30,.07,.065]);}
+  ell(eye,sph,mat('#2c3c3d'),[0,0,0],[.235,.265,.225]);
+  ell(eye,sph,mat('#162326',{roughness:.27}),[0,.006,.145],[.177,.20,.10]);
+  ell(eye,sph,mat('#071419',{roughness:.25}),[0,.003,.211],[.142,.16,.046]);
+  // The light organ occupies the lower eye, not the pupil. Low light only in specific plates.
+  let pmat=mat('#b1c8be',{roughness:.40,emissive:'#77c9cd',emissiveIntensity:0});
+  phot.push(ell(eye,sph,pmat,[0,-.19,.04],[.174,.067,.163]));
+  fins.push({q:grid(animal,18,12,finMat),s});
+ }
+ for(let i=0;i<10;i++)arms.push(grid(animal,30,10,armMat));
+}
+function armPath(i,u,t){
+ const isLong=i>=8,a=i<8?i*Math.PI/4:(i===8?.75:3.89),feed=mode==='feed'?(.2+.8*Math.sin(Math.PI*t/8)**2):.30;
+ let len=isLong?1.35+feed*.9:.94+.11*Math.cos(i*2+variant);
+ let rad=.18+(.17+.2*feed)*u+.1*Math.sin(Math.PI*u);
+ let sway=.13*Math.sin(t*.9+u*5+i*.70)*u;
+ if(mode==='escape')len*=.85+.13*Math.sin(t*.7);
+ return V(Math.cos(a)*rad+sway,-.64-len*u+.11*Math.sin(u*Math.PI)*Math.sin(t*.7+i),Math.sin(a)*rad+.065*Math.sin(t*.85+u*5+i)*u)
+}
+function animate(t){
+ let u=t/8,phase=Math.sin(Math.PI*u),pig=mode==='defense'?Math.min(1,Math.max(0,(u-.15)*3.6)):mode==='escape'?.65*(1-phase):0;
+ const horizontal=(mode==='drift'||mode==='escape'||mode==='feed')?(variant%2===0?.77:-.79):variant%3===1?.30:-.12;
+ animal.position.set(.16*Math.sin(t*.44+variant)+(mode==='escape'?1.5*(u-.5):0),.12*Math.sin(t*.6),.09*Math.cos(t*.35));
+ animal.rotation.set(.06*Math.sin(t*.5),.15*Math.sin(t*.41+variant),horizontal+.09*Math.sin(t*.74));
+ animal.scale.set(1+.018*Math.sin(t*1.52),1-.027*Math.sin(t*1.52),1+.014*Math.sin(t*1.52));
+ for(let {m,opa} of skins){m.uniforms.pig.value=pig; m.uniforms.opa.value=opa;}
+ const dummy=new T.Object3D();
+ for(const {inst,positions,sizes,pigMat} of spots){pigMat.opacity=.18+.62*pig;for(let j=0;j<positions.length;j++){dummy.position.copy(positions[j]);dummy.scale.setScalar(sizes[j]*(.5+pig*2.2));dummy.updateMatrix();inst.setMatrixAt(j,dummy.matrix)}inst.instanceMatrix.needsUpdate=true}
+ for(const {q,s} of fins)setGrid(q,(u,v)=>{let a=Math.PI*u,x=.13+.55*Math.sin(a)*v,y=2.05+.49*Math.cos(a),z=.035+(.06+.26*Math.sin(t*2.1+s*.4))*Math.sin(a)*v;return V(s*x,y,z)});
+ for(let i=0;i<10;i++)tube(arms[i],u=>armPath(i,u,t),u=>(i>=8?.047:.070)*(1-u)**.8+.009+(i>=8?.020*Math.exp(-Math.pow((u-.91)*10,2)):0));
+ for(let p of phot)p.material.emissiveIntensity=mode==='light'?.47+.31*Math.sin(t*.55+variant):.016;
+}
+function ocean(){
+ const canvas=document.createElement('canvas');canvas.width=256;canvas.height=256;let c=canvas.getContext('2d'),g=c.createLinearGradient(0,0,0,256);let hi=mode==='light'?'#315b68':mode==='deep'?'#0b263a':'#184456',lo=mode==='light'?'#071921':'#030f1a';g.addColorStop(0,hi);g.addColorStop(.47,'#0b2838');g.addColorStop(1,lo);c.fillStyle=g;c.fillRect(0,0,256,256);bg=new T.CanvasTexture(canvas);bg.colorSpace=T.SRGBColorSpace;scene.background=bg;scene.fog=new T.FogExp2(new T.Color('#092332'),.042);
+ const rnd=rng(9001+variant*570),a=[];for(let i=0;i<700;i++)a.push((rnd()-.5)*18,(rnd()-.5)*13,(rnd()-.5)*19);
+ let gg=new T.BufferGeometry();gg.setAttribute('position',new T.Float32BufferAttribute(a,3));
+ particles=new T.Points(gg,new T.PointsMaterial({color:'#aac2cf',size:.021,opacity:.30,transparent:true,depthWrite:false}));scene.add(particles);
+ scene.add(new T.HemisphereLight('#bddef1','#151d27',.7));light=new T.SpotLight('#e0f4fc',27,23,Math.PI*.40,.7,1.7);scene.add(light,light.target);
+ let rim=new T.PointLight('#8fc6df',18,14,1.9);rim.position.set(-2,2,-4);scene.add(rim)
+}
+function addPrey(){prey=new T.Group();scene.add(prey);let pm=tissue('#b4ada0',.34);for(let i=0;i<7;i++)ell(prey,low,pm,[0,i*.12,0],[.10-i*.007,.12,.09]);for(const s of [-1,1]){ell(prey,low,mat('#27353d'),[s*.08,-.06,.04],[.035,.035,.035]);for(let i=0;i<6;i++)ell(prey,low,pm,[s*.14,i*.09,0],[.13,.018,.025]).rotation.z=s*.55;}prey.scale.setScalar(.55)}
+function ink(){const rnd=rng(1339+variant);let a=[],size=256,cv=document.createElement('canvas');cv.width=cv.height=size;let ctx=cv.getContext('2d'),g=ctx.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'rgba(27,14,19,0.43)');g.addColorStop(.43,'rgba(25,13,21,0.18)');g.addColorStop(1,'rgba(25,13,21,0)');ctx.fillStyle=g;ctx.fillRect(0,0,256,256);let tex=new T.CanvasTexture(cv);for(let i=0;i<140;i++)a.push((rnd()-.5)*1.9,(rnd()-.5)*1.2,(rnd()-.5)*1.5);let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(a,3));cloud=new T.Points(geo,new T.PointsMaterial({map:tex,color:'#523c49',size:.42,transparent:true,depthWrite:false,opacity:.0}));scene.add(cloud)}
+window.init=(m,v)=>{if(scene)scene.traverse(o=>{if(o.geometry&&o.geometry!==sph&&o.geometry!==low)o.geometry.dispose();for(let a of Array.isArray(o.material)?o.material:[o.material])a?.dispose()});mode=m;variant=v;scene=new T.Scene();cam=new T.PerspectiveCamera(39,W/H,.03,100);animal=null;prey=null;cloud=null;arms=[];fins=[];skins=[];phot=[];spots=[];young=m==='young';ocean();if(m!=='deep'){body();if(young)animal.scale.setScalar(.6)}if(m==='feed')addPrey();if(m==='defense'||m==='escape')ink();window.frame(0);return true};
+window.frame=t=>{let u=t/8,a=[.13,.72,-.8,1.45,-1.1,2.1][variant%6]+.18*(u-.5),y=[.2,.8,-.5,1.0,-1.2,.3][variant%6],d=6.4,target=V(0,.25,0);particles.position.set(.07*t,-.09*t,.045*t);
+ if(animal)animate(t);
+ if(mode==='macro'){d=3.0;target.set(0,-.38,.02);y=.25; a=[.3,-.62,.92,-1.1][variant%4]+.16*(u-.5)}
+ if(mode==='shell'){d=3.7;target.set(0,.95,0);y=.25;a=.4+variant*.55+.11*(u-.5)}
+ if(mode==='light'){d=4.65;target.set(0,-.22,0);y=-1.35+variant*.12;a=.12+(variant%2===0?-1:1)*.53+.09*(u-.5)}
+ if(mode==='feed'){d=7.1;target.set(.28,-.22,0);y=.25;a=.34+variant*.32;prey.position.set(1.62-1.25*u,-1.4+.05*Math.sin(t*2),.2+.07*Math.sin(t));prey.rotation.z=.7+.4*Math.sin(t*.6)}
+ if(mode==='drift'){d=8;target.set(0,.25,0);a=.18+variant*.44+.26*u;y=.5}
+ if(mode==='young'){animal.scale.setScalar(.65);d=4.8;a=.12+variant*.62+.2*u;y=.12;}
+ if(mode==='escape'||mode==='defense'){d=7.2;target.set(.1,.15,0);a=.12+variant*.47;y=.2;cloud.position.set(-.55-1.3*u,-.3+.5*u,-.12);cloud.scale.setScalar(.15+1.15*u);cloud.material.opacity=Math.max(0,Math.sin(Math.PI*Math.max(0,u-.26)))*.8}
+ if(mode==='deep')d=5.8;
+ cam.position.set(target.x+d*Math.sin(a),target.y+y+.12*Math.sin(Math.PI*u),target.z+d*Math.cos(a));cam.lookAt(target);light.position.copy(cam.position).add(V(-.6,1.1,.2));light.target.position.copy(target);R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.94).split(',')[1]};
+window.ready=true;
+</script>
