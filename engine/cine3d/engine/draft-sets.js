@@ -745,6 +745,7 @@ export function buildSetDraft(def) {
       }
       const spots=[[-4,-3,3.4],[.7,-3.7,4.5],[2.8,-3.3,2.9],[-2.2,.6,2.0],[4,-.7,2.2],[-5,3,1.45],[.5,2.3,2.35]];
       const sulf=['#53524a','#756c58','#454440','#806f5b','#6b6255'];
+      const collar=d.ventMouth==='continuous-collar';
       const softPlume=d.plumeStyle==='soft-grains';
       let plumeSprite=null;
       if(softPlume){
@@ -773,6 +774,23 @@ export function buildSetDraft(def) {
             if(n<ny){const i=n*ns+k,b=n*ns+(k+1)%ns;tri.push(i,i+ns,b,b,i+ns,b+ns);}
           }
         }
+        if(collar){
+          // The mineral lip shares the outer wall's last vertices. The inner throat is recessed and uncapped.
+          const outer=ny*ns, inner=new T.Color('#23292a'), edge=new T.Color(sulf[(j+1)%5]);
+          for(let stage=0;stage<3;stage++){
+            const scale=[.88,.61,.58][stage], toneMix=[.13,.48,.94][stage];
+            for(let k=0;k<ns;k++){
+              const s=3*(outer+k), lip=Math.sin(k*2.39996+j);
+              const taper=scale+(stage===0?.045:.033)*lip;
+              v.push(bend+(v[s]-bend)*taper,
+                v[s+1]+[.056+.033*lip,.022+.019*lip,-(.34+rad*.72)][stage],
+                v[s+2]*taper);
+              c.copy(edge).lerp(inner,toneMix).multiplyScalar(.87+.13*lip).toArray(hue,hue.length);
+              const r=outer+stage*ns,i=r+k,b=r+(k+1)%ns;
+              tri.push(i,i+ns,b,b,i+ns,b+ns);
+            }
+          }
+        }
         wall.setAttribute('position',new T.Float32BufferAttribute(v,3));wall.setAttribute('color',new T.Float32BufferAttribute(hue,3));
         wall.setIndex(tri);wall.computeVertexNormals();
         const column=new T.Mesh(wall,new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.94,side:T.DoubleSide}));
@@ -782,8 +800,12 @@ export function buildSetDraft(def) {
           rock(sulf[k%sulf.length],bend*u+Math.cos(a)*r0*.79,u*h,Math.sin(a)*r0*.82,.10+R()*.14,.07+R()*.27,.12+R()*.07,g);
         }
         // An earthen aperture and mineral rim, not a yellow painted cap.
-        const rim=mesh(new T.TorusGeometry(rad*.65,.042+rad*.065,6,10),sulf[(j+1)%5],bend,h+.11,0,1,1,1,g);rim.rotation.x=-Math.PI/2;rim.rotation.z=jitter(.12);
-        cyl('#262f2e',bend,h+.09,0,.054,rad*.52,rad*.54,10,g);
+        const rimTilt=jitter(.12);
+        if(!collar){
+          const rim=mesh(new T.TorusGeometry(rad*.65,.042+rad*.065,6,10),sulf[(j+1)%5],bend,h+.11,0,1,1,1,g);
+          rim.rotation.x=-Math.PI/2;rim.rotation.z=rimTilt;
+          cyl('#262f2e',bend,h+.09,0,.054,rad*.52,rad*.54,10,g);
+        }
         const pn=j<4?480:210, rgb=[], bases=[], po=new Float32Array(pn*3);
         for(let k=0;k<pn;k++){bases.push(R(),R()*6.28,R(),R()*.8+.2);const c=new T.Color(k%4===0?'#56605d':'#343c3c');rgb.push(c.r,c.g,c.b);}
         const bg=new T.BufferGeometry();bg.setAttribute('position',new T.BufferAttribute(po,3));bg.setAttribute('color',new T.Float32BufferAttribute(rgb,3));

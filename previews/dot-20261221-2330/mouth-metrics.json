@@ -1,0 +1,44 @@
+{
+  "vents": 7,
+  "blockedBefore": 7,
+  "blockedAfter": 0,
+  "closedLipEdges": 112,
+  "lowerOpeningEdges": 112,
+  "details": [
+    {
+      "vent": 1,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": 0.7206887372266624
+    },
+    {
+      "vent": 2,
+      "firstSolidBelowOldLip": -0.007000000700354114,
+      "firstSolidBelowNewLip": null
+    },
+    {
+      "vent": 3,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": null
+    },
+    {
+      "vent": 4,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": null
+    },
+    {
+      "vent": 5,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": 0.8993418625191663
+    },
+    {
+      "vent": 6,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": 0.5020257054396119
+    },
+    {
+      "vent": 7,
+      "firstSolidBelowOldLip": -0.007000000700354558,
+      "firstSolidBelowNewLip": null
+    }
+  ]
+}

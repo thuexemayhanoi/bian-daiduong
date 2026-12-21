@@ -4,13 +4,14 @@
   "builder": "set-draft",
   "label": "CGI MINH HỌA · đã có ba góc FAST để duyệt",
   "classification": "CGI MINH HỌA",
-  "version": "qa-3",
+  "version": "dot-draft-continuous-collar",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "vent",
     "seed": 69754,
     "plumeStyle": "soft-grains",
+    "ventMouth": "continuous-collar",
     "background": "#1e3138",
     "colors": [
       "#4e5a60",

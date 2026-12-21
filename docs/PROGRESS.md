@@ -216,3 +216,6 @@
 
 ### Dot 21/12, lượt 22:30 · BC002 vòng tiếp
 - Neo chân tảo khi thân uốn và giữ lá/phao bám thân. 10.272 → 0/10.296 mẫu cuống cách trục thân quá 0,04. Giữ 81.192 tam giác/góc; xem ba góc và 24 khung. Test-assets BC002/BC001 trên Dot, BC002/BC018 trên main thử nghiệm, 27 preset Ocean PASS kỹ thuật. Bóng, độ lặp tán và tích hợp vẫn chưa đạt; không tính mã mới. [Bằng chứng](assets/BC002.md). API 0.
+
+### Dot 21/12, lượt 23:30 · BC006 vòng tiếp
+- Nối gờ khoáng vào vách, bỏ đĩa chắn gần miệng. Tia qua tâm: 7/7 → 0/7 bị chắn trong 0,15 đơn vị; 17.088 → 16.640 tam giác/góc. Đã xem ba góc và 24 khung FAST CPU; test-assets BC006/BC002 Dot, BC006/BC018 main thử nghiệm, Ocean 27 preset PASS kỹ thuật. Dòng hạt, ánh đáy và ghép phim chưa đạt; không tính mã mới. [Bằng chứng](assets/BC006.md). API 0.
