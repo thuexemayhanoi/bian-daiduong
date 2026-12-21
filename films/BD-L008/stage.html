@@ -1,0 +1,59 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#05121c;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV008.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;document.body.append(R.domElement);
+const V=(x,y,z)=>new T.Vector3(x,y,z);
+let scene,cam,rig,pivot,particles,mode,variant,rocks,prey,egg,spot;
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.8,...opt});
+const sphere=(p,c,pos,sc)=>{const m=new T.Mesh(new T.SphereGeometry(1,22,16),mat(c));m.position.set(...pos);m.scale.set(...sc);p.add(m);return m};
+const modes={
+ hero:{a:.98,d:3.6,e:.05},fin:{a:1.46,d:2.50,e:.45},web:{a:.35,d:3.12,e:-.55},deep:{a:1.43,d:5.0,e:.15},feed:{a:1.22,d:3.6,e:.38},young:{a:.85,d:2.3,e:.06},side:{a:2.6,d:3.45,e:.25},drift:{a:-1.10,d:4.1,e:-.15}
+};
+function init(m,v){
+ if(scene){scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){for(const a of (Array.isArray(o.material)?o.material:[o.material]))a.dispose()}})}
+ prey=null;egg=null;rocks=null;mode=m;variant=v;scene=new T.Scene();scene.background=new T.Color('#071722');scene.fog=new T.FogExp2('#071722',m==='deep'?.105:.059);cam=new T.PerspectiveCamera(36,960/540,.025,70);
+ const r=rng(120+v+Object.keys(modes).indexOf(m)*133);
+ scene.add(new T.HemisphereLight(0xadc9dd,0x27333b,1.65));
+ const key=new T.DirectionalLight(0xffe3d4,2.9);key.position.set(-3,5,4);scene.add(key);
+ const fill=new T.DirectionalLight(0x8bc5e5,1.1);fill.position.set(3,-1,2);scene.add(fill);
+ const rim=new T.DirectionalLight(0x56bedd,3.1);rim.position.set(2,3,-4);scene.add(rim);
+ spot=new T.SpotLight(0xe1efff,9,15,Math.PI/5,.8,1.7);spot.position.set(-3,3,4);spot.target.position.set(0,0,0);scene.add(spot,spot.target);
+ pivot=new T.Group();scene.add(pivot);rig=buildLivingDraft(def);pivot.add(rig.group);rig.update(0,'cruise');
+ // The original asset is axial +Z towards arms; tilt the whole animal, preserving the measured rig proportions.
+ rig.group.rotation.x=.87;rig.group.rotation.y=0;rig.group.position.set(0,0,0);
+ if(m==='young')pivot.scale.setScalar(.58);if(m==='deep')pivot.scale.setScalar(.85);
+ const n=850,buf=new Float32Array(n*3);for(let i=0;i<n;i++){buf[i*3]=(r()-.5)*17;buf[i*3+1]=(r()-.5)*10;buf[i*3+2]=(r()-.5)*16;}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));
+ particles=new T.Points(g,new T.PointsMaterial({color:0xa0c6d3,size:.014,transparent:true,opacity:.36,depthWrite:false}));scene.add(particles);
+ if(['deep','feed','young'].includes(m)){
+  const geo=new T.PlaneGeometry(40,40,75,75),a=geo.attributes.position;for(let i=0;i<a.count;i++)a.setZ(i,(r()-.5)*.13+Math.sin(a.getX(i)*1.6)*Math.cos(a.getY(i)*1.2)*.07);geo.computeVertexNormals();
+  const floor=new T.Mesh(geo,mat('#3c4441'));floor.rotation.x=-Math.PI/2;floor.position.y=-1.4;scene.add(floor);rocks=new T.Group();scene.add(rocks);
+  for(let i=0;i<55;i++){let x=(r()-.5)*14,z=(r()-.5)*14,scale=.04+r()*.18;sphere(rocks,['#4c504a','#5e6058','#333d3b'][i%3],[x,-1.36,z],[scale,scale*.48,scale*.76]);}
+ }
+ if(m==='feed'){prey=new T.Group();scene.add(prey);for(let i=0;i<9;i++){let x=(r()-.5)*.9,z=.55+r()*.9;
+ const b=sphere(prey,'#ac8a63',[x,-1.28,z],[.034,.013,.015]);b.rotation.y=r()*Math.PI;
+ for(let k=0;k<4;k++){const p=sphere(prey,'#c3a486',[x+(k-1.5)*.011,-1.291,z+.012],[.004,.008,.018]);p.rotation.x=.5;}
+ }}
+ if(m==='young'){egg=sphere(scene,'#af9e72',[-.8,-1.15,.25],[.13,.23,.105]);egg.rotation.z=.45;}
+}
+function frame(t){
+ const cfg=modes[mode],u=t/8,v=variant,ang=cfg.a+(v-1.5)*.20+.22*Math.sin(u*Math.PI*1.18),d=cfg.d*(1+(.15*(v%2))-.08*u),e=cfg.e+(v-1.5)*.12;
+ let rt=t*(mode==='drift'?.48:mode==='feed'?.76:.79)+(v*.61);
+ rig.update(rt,mode==='drift'?'idle_swim':'cruise');
+ rig.group.rotation.x=(mode==='web'?1.08:mode==='feed'?1.06:.76)+.09*Math.sin(t*.8);
+ if(mode==='fin')rig.group.rotation.x=.44+.09*Math.sin(t*.7);
+ pivot.rotation.y=.15*Math.sin(t*.66+v)+(.12*(v%2));pivot.rotation.z=.05*Math.sin(t*.73+v);
+ pivot.position.set(.20*Math.sin(t*.50+v),.16*Math.sin(t*.72+v)+(mode==='feed'?-.39:mode==='young'?-.25:mode==='deep'?-.13:.02),.08*Math.sin(.6*t));
+ if(mode==='deep')pivot.position.x+=.42*Math.sin(u*Math.PI*2);
+ if(mode==='young')pivot.position.y+=.1*u;
+ if(prey&&mode==='feed')prey.position.x=.035*Math.sin(t);
+ particles.position.set(-.04*t,.018*t,.009*t);
+ cam.position.set(Math.sin(ang)*d,e*d*.60,Math.cos(ang)*d);
+ const target=V(pivot.position.x*.45,mode==='fin'?.30:mode==='feed'?-.57:mode==='young'?-.30:-.05,pivot.position.z);
+ cam.lookAt(target);R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.88).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
