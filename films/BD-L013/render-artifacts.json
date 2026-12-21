@@ -1,0 +1,80 @@
+{
+  "id": "BD-L013",
+  "source_commit": "e5945c1969604e3110f4edba1217fd917ec344b9",
+  "render_run": 50901289754,
+  "voice_run": 50901290148,
+  "artifacts": [
+    {
+      "id": 17479958971,
+      "name": "BD-L013-colony",
+      "bytes": 24023814,
+      "digest": "sha256:b89ce49091163c129a60f979518be772805762a5a810741029dbf2182bf3290d"
+    },
+    {
+      "id": 17481642516,
+      "name": "BD-L013-deep",
+      "bytes": 11752816,
+      "digest": "sha256:21470eca4973bfded60c2b917a79bc7f7de7aa039677e94b32665babb0cd4f66"
+    },
+    {
+      "id": 17480572861,
+      "name": "BD-L013-hero",
+      "bytes": 22790988,
+      "digest": "sha256:6b38d8301d4e042963818f54d2fd6c957b7e8c734f11352124ca61f83a9183e8"
+    },
+    {
+      "id": 17481866908,
+      "name": "BD-L013-macro",
+      "bytes": 23872786,
+      "digest": "sha256:6711642de692c707e1e7f1ab3d98ca584e8808e0e9da0378a63f37c6ad018add"
+    },
+    {
+      "id": 17481602332,
+      "name": "BD-L013-mix",
+      "bytes": 18105474,
+      "digest": "sha256:14b96024d4228e3c4d8865ee4b467d020974410244181a08f45fe265762add22"
+    },
+    {
+      "id": 17481431777,
+      "name": "BD-L013-plume",
+      "bytes": 25049423,
+      "digest": "sha256:e683bbd32b02abc835fbb67830bb25e10bd8db3c13bd369e5c462f4bdcf3ed3a"
+    },
+    {
+      "id": 17480497966,
+      "name": "BD-L013-retract",
+      "bytes": 22866359,
+      "digest": "sha256:694d00059ad51c78e93acadccd94982111a359fd792698cc84a6a7eb87d53d11"
+    },
+    {
+      "id": 17481361920,
+      "name": "BD-L013-vent",
+      "bytes": 14098163,
+      "digest": "sha256:11f674701083c8ae4d89cd7a2f032bc7ae5fd2e226d11c56a397b2d66e61ae5a"
+    },
+    {
+      "id": 17481456285,
+      "name": "BD-L013-voice-0",
+      "bytes": 17338639,
+      "digest": "sha256:d79fe7c2d092dc110959b9cc7bc38cb3600c831291e64c380003700ff7d26ea5"
+    },
+    {
+      "id": 17481886804,
+      "name": "BD-L013-voice-1",
+      "bytes": 18139302,
+      "digest": "sha256:eee50f1f9ae2ca66f897d57f034c5e7a0266eec6e13f2b30698176c4db805762"
+    },
+    {
+      "id": 17480914540,
+      "name": "BD-L013-voice-2",
+      "bytes": 18612768,
+      "digest": "sha256:dbc9486ce4dfd0e3f10b2a3fdf8bd2ec9387dbe1205e5ae68bd2c16a91c0927c"
+    },
+    {
+      "id": 17482520267,
+      "name": "BD-L013-voice-3",
+      "bytes": 18860797,
+      "digest": "sha256:5f38cb43985f5dcc1fbe858849ec0c0722a17f2dbc5853d486de2e4213d77f16"
+    }
+  ]
+}
