@@ -1,0 +1,1648 @@
+{
+  "id": "BD-L011",
+  "title": "Cá mập yêu tinh và bộ hàm phóng về phía trước",
+  "duration": 780,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0463317180991245,
+  "srt_cues": 208,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bộ hàm có thể lao về trước",
+      "start": 0.0,
+      "end": 62.666666666666664,
+      "start_frame": 0,
+      "end_frame": 1880
+    },
+    {
+      "id": "c01",
+      "title": "Nhận diện một loài cá mập lạ",
+      "start": 62.666666666666664,
+      "end": 121.36666666666666,
+      "start_frame": 1880,
+      "end_frame": 3641
+    },
+    {
+      "id": "c02",
+      "title": "Nơi chiếc mõm biến mất trong bóng tối",
+      "start": 121.36666666666666,
+      "end": 177.66666666666666,
+      "start_frame": 3641,
+      "end_frame": 5330
+    },
+    {
+      "id": "c03",
+      "title": "Một chiếc mõm giàu cảm giác",
+      "start": 177.66666666666666,
+      "end": 236.66666666666666,
+      "start_frame": 5330,
+      "end_frame": 7100
+    },
+    {
+      "id": "c04",
+      "title": "Răng, sụn và chiếc miệng chuyển động",
+      "start": 236.66666666666666,
+      "end": 294.6666666666667,
+      "start_frame": 7100,
+      "end_frame": 8840
+    },
+    {
+      "id": "c05",
+      "title": "Những thước phim tốc độ cao",
+      "start": 294.6666666666667,
+      "end": 353.26666666666665,
+      "start_frame": 8840,
+      "end_frame": 10598
+    },
+    {
+      "id": "c06",
+      "title": "Diễn biến của cú đớp",
+      "start": 353.26666666666665,
+      "end": 410.8,
+      "start_frame": 10598,
+      "end_frame": 12324
+    },
+    {
+      "id": "c07",
+      "title": "Tốc độ và khoảng nhô hàm",
+      "start": 410.8,
+      "end": 469.03333333333336,
+      "start_frame": 12324,
+      "end_frame": 14071
+    },
+    {
+      "id": "c08",
+      "title": "Một cơ thể không cần đua tốc độ",
+      "start": 469.03333333333336,
+      "end": 528.6333333333333,
+      "start_frame": 14071,
+      "end_frame": 15859
+    },
+    {
+      "id": "c09",
+      "title": "Thực đơn nơi sườn dốc",
+      "start": 528.6333333333333,
+      "end": 588.0333333333333,
+      "start_frame": 15859,
+      "end_frame": 17641
+    },
+    {
+      "id": "c10",
+      "title": "Lịch sử của một dòng dõi",
+      "start": 588.0333333333333,
+      "end": 649.5333333333333,
+      "start_frame": 17641,
+      "end_frame": 19486
+    },
+    {
+      "id": "c11",
+      "title": "Những câu hỏi chưa được giải đáp",
+      "start": 649.5333333333333,
+      "end": 711.7666666666667,
+      "start_frame": 19486,
+      "end_frame": 21353
+    },
+    {
+      "id": "c12",
+      "title": "Bộ hàm và bài học từ đại dương",
+      "start": 711.7666666666667,
+      "end": 780.0,
+      "start_frame": 21353,
+      "end_frame": 23400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 10.267270833333333,
+      "text": "Giữa làn nước tối, một con cá mập bơi chậm rãi tới gần. Chiếc mõm dẹt nhô xa phía trước, còn miệng nằm lùi vào bên dưới."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 10.682375,
+      "end": 17.567020833333334,
+      "text": "Bỗng nhiên, chỉ trong một phần nhỏ của giây, hai hàm của nó lao về phía trước. Con mồi có thể bị chộp khi cơ thể cá chưa kịp tiến xa."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 17.982125,
+      "end": 25.245145833333332,
+      "text": "Đó là cá mập yêu tinh, một sinh vật có thật với tên khoa học Mitsukurina owstoni, sống chủ yếu trong những vùng nước sâu của đại dương."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 25.66025,
+      "end": 32.54295833333333,
+      "text": "Các hình ảnh ba chiều trong phim là tái dựng minh họa, không phải cảnh quay thực địa. Một số chuyển động hàm được trình bày chậm để dễ quan sát."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 32.9580625,
+      "end": 39.768125,
+      "text": "Điều khiến cá mập yêu tinh đặc biệt không chỉ là chiếc mõm có hình dạng lạ mắt, mà còn là sự phối hợp giữa các cấu trúc bên trong đầu."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 40.18322916666666,
+      "end": 46.68627083333333,
+      "text": "Những chiếc răng nhọn giữ mồi, các khớp và mô mềm chuyển động, trong khi cả cơ thể không nhất thiết phải lao tới với tốc độ tương đương."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 47.101375,
+      "end": 54.14129166666667,
+      "text": "Nhờ các thước phim tốc độ cao, giới sinh học đã đo được từng giai đoạn của cú đớp. Kết quả cho thấy một chiến thuật săn mồi rất khác biệt."
+    },
+    {
+      "id": "l007",
+      "chapter": "c00",
+      "start": 54.55639583333333,
+      "end": 61.665333333333336,
+      "text": "Trong mười ba phút tới, chúng ta sẽ khám phá bằng chứng về chiếc hàm này, môi trường sống, cảm giác điện và những bí mật sinh học chưa được giải đáp."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 63.665333333333336,
+      "end": 70.0899375,
+      "text": "Cá mập yêu tinh thuộc bộ cá mập thu, có họ hàng xa với những loài như cá mập trắng, nhưng ngoại hình và lối sống khác nhau rất rõ."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 70.50504166666667,
+      "end": 76.76945833333333,
+      "text": "Đầu của cá có một phần mõm dài, dẹt, hơi thuôn nhọn ra phía trước. Hai mắt nhỏ nằm lùi về phía sau gốc của phần mõm ấy."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 77.1845625,
+      "end": 83.68202083333334,
+      "text": "Khi hàm ở trạng thái thu lại, miệng nằm dưới phần đầu. Trong lúc bắt mồi, vị trí của miệng có thể thay đổi rất rõ so với đầu."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 84.097125,
+      "end": 90.98252083333334,
+      "text": "Thân cá thon dài, các vây lưng tương đối nhỏ, còn thùy trên của vây đuôi dài hơn nhiều so với phần dưới, tạo một hình dáng bất đối xứng."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 91.397625,
+      "end": 97.82847916666667,
+      "text": "Mỗi bên đầu có năm khe mang. Như những cá mập khác, bộ xương chủ yếu cấu tạo từ sụn, chứ không phải một bộ xương hóa khoáng như người."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 98.24358333333333,
+      "end": 105.671,
+      "text": "Bảo tàng Australia mô tả thân cá khá mềm và đuôi có thùy dưới kém phát triển. Những đặc điểm đó giúp nhận diện loài ngay cả khi hàm thu lại."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 106.08610416666667,
+      "end": 112.73954166666667,
+      "text": "Màu hồng nhạt hay xám nhạt thường xuất hiện trong các hình chụp loài này. Màu quan sát được cũng phụ thuộc ánh sáng, tình trạng mẫu và góc nhìn."
+    },
+    {
+      "id": "l015",
+      "chapter": "c01",
+      "start": 113.15464583333333,
+      "end": 120.35202083333333,
+      "text": "Mô hình trong phim sử dụng tỉ lệ minh họa, không đại diện chính xác cho một mẫu đã đo. Những đặc điểm chính được đối chiếu với tài liệu hình thái."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 122.35202083333333,
+      "end": 128.09495833333332,
+      "text": "Cá mập yêu tinh thường được ghi nhận ở vùng nước sâu bên ngoài thềm lục địa, quanh sườn dốc và những hẻm núi ngầm dưới biển."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 128.5100625,
+      "end": 135.0918125,
+      "text": "Không phải toàn bộ đại dương sâu đều tối đến mức giống nhau. Ánh sáng giảm dần theo độ sâu, và điều kiện tại mỗi địa điểm cũng thay đổi."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 135.50691666666665,
+      "end": 142.69914583333335,
+      "text": "Hẻm núi ngầm Tokyo là một trong những khu vực cung cấp nhiều mẫu cá mập yêu tinh cho nghiên cứu khoa học, đặc biệt là những cá thể còn tương đối nhỏ."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 143.11425,
+      "end": 149.699125,
+      "text": "Trong nghiên cứu công bố năm hai nghìn lẻ bảy, Yano và cộng sự khảo sát tổng cộng một trăm bốn mươi tám mẫu của loài này từ vùng biển Nhật Bản."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 150.11422916666666,
+      "end": 156.15625,
+      "text": "Một phần mẫu được thu bằng lưới đặt đáy trên sườn dốc hẻm núi Tokyo, từ khoảng một trăm đến ba trăm năm mươi mét dưới mặt nước."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 156.57135416666668,
+      "end": 163.07502083333333,
+      "text": "Các con số ấy mô tả phạm vi của cuộc khảo sát cụ thể. Chúng không phải giới hạn độ sâu sống của tất cả cá thể trên thế giới."
+    },
+    {
+      "id": "l022",
+      "chapter": "c02",
+      "start": 163.490125,
+      "end": 169.52845833333333,
+      "text": "Loài này cũng được ghi nhận ngoài vùng biển Nhật Bản, trong nhiều đại dương. Dữ liệu thường đến từ việc thu được cá tình cờ khi đánh bắt."
+    },
+    {
+      "id": "l023",
+      "chapter": "c02",
+      "start": 169.9435625,
+      "end": 176.68008333333333,
+      "text": "Cảnh đáy dốc và các hạt trôi trong phim chỉ minh họa không gian sống có thể gặp. Đèn trong cảnh là nguồn sáng nhân tạo, không phải nắng ở đáy."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 178.68008333333333,
+      "end": 185.64816666666667,
+      "text": "Chiếc mõm dài có vẻ như bộ phận dùng để đâm mồi. Tuy nhiên, cá không cần dùng nó như một lưỡi kiếm trong cú săn được quan sát."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 186.06327083333332,
+      "end": 193.17920833333332,
+      "text": "Giống nhiều loài cá mập, cá mập yêu tinh có các cơ quan cảm nhận điện gọi là bóng Lorenzini, gồm những lỗ nhỏ nối với các cấu trúc cảm giác."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 193.5943125,
+      "end": 199.94077083333335,
+      "text": "Chúng có thể giúp phát hiện những trường điện yếu sinh ra từ hoạt động của sinh vật khác ở khoảng cách gần, ngay cả khi ánh sáng rất ít."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 200.355875,
+      "end": 207.6988125,
+      "text": "Các cơ quan cảm giác trên đầu thường được minh họa bằng các chấm và đường tín hiệu. Những đường ấy không phát sáng thật và không thể thấy bằng mắt thường."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 208.11391666666665,
+      "end": 214.1616875,
+      "text": "Cá mập còn có nhiều hệ cảm giác khác, như khứu giác, đường bên nhận biết chuyển động của nước và khả năng nhìn trong những điều kiện nhất định."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 214.57679166666668,
+      "end": 221.000125,
+      "text": "Không nên giả định nó chỉ dựa vào một cơ quan duy nhất trong mỗi lần đi săn. Vai trò tương đối của từng giác quan còn phụ thuộc hoàn cảnh."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 221.41522916666668,
+      "end": 227.84227083333334,
+      "text": "Mõm kéo dài có thể mở rộng vùng cảm giác phía trước miệng, một cách giải thích hợp lý về khả năng phát hiện mồi trước khi hàm lao tới."
+    },
+    {
+      "id": "l031",
+      "chapter": "c03",
+      "start": 228.257375,
+      "end": 235.67902083333334,
+      "text": "Tuy nhiên, việc đo chính xác độ nhạy và khoảng cách phát hiện ở loài này trong tự nhiên vẫn không dễ, bởi số lượng quan sát trực tiếp còn hạn chế."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 237.67902083333334,
+      "end": 244.03125,
+      "text": "Bên dưới mõm là hai hàm mang nhiều hàng răng. Những răng phía trước thường dài, mảnh và nhọn, thích hợp để chộp giữ cơ thể con mồi."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 244.44635416666668,
+      "end": 250.47989583333333,
+      "text": "Những răng ở các vị trí khác có thể khác hình dạng. Không phải mọi chiếc răng trong hàm đều giống nhau về kích thước và chức năng."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 250.895,
+      "end": 258.23875,
+      "text": "Ở cá mập, bộ hàm không gắn cứng với hộp sọ theo cách giống hàm trên của người. Các cấu trúc sụn, dây chằng và cơ cho phép những chuyển động phức tạp."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 258.6538541666667,
+      "end": 265.0780208333333,
+      "text": "Cơ chế hàm nhô ra không phải riêng cá mập yêu tinh mới có. Điều đặc biệt là biên độ và tốc độ nhô hàm rất lớn ở loài này."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 265.493125,
+      "end": 272.074875,
+      "text": "Trong cú đớp, cả hàm trên lẫn hàm dưới chuyển về phía trước. Đây không đơn thuần là việc hạ hàm dưới xuống rồi khép lại tại chỗ."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 272.48997916666667,
+      "end": 279.45229166666667,
+      "text": "Có thể hình dung một cụm khớp chuyển động phối hợp, trong đó mô mềm vẫn nối bộ hàm với đầu. Không có phần nào tách rời cơ thể như một vật bắn."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 279.8673958333333,
+      "end": 286.68485416666664,
+      "text": "Sơ đồ này giản lược giải phẫu để làm rõ hướng chuyển động. Nó không nhằm vẽ chính xác từng sợi cơ, từng dây chằng hay lực tác động trong mô."
+    },
+    {
+      "id": "l039",
+      "chapter": "c04",
+      "start": 287.09995833333335,
+      "end": 293.67885416666667,
+      "text": "Để hiểu động tác thật, cần phân tích hình ảnh theo thời gian và đặt vị trí của hàm trong tương quan với phần đầu và chiều dài thân cá."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 295.67885416666667,
+      "end": 302.79229166666664,
+      "text": "Một bước tiến quan trọng đến từ công trình của Nakaya và các cộng sự, công bố trên tạp chí Scientific Reports năm hai nghìn không trăm mười sáu."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 303.20739583333335,
+      "end": 309.775,
+      "text": "Nhóm nghiên cứu đã phân tích năm đoạn ghi hình sự kiện chộp mồi, từ hai cá thể dài khoảng một mét ba, thu được tại vùng biển Tokyo."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 310.1901041666667,
+      "end": 316.4619583333333,
+      "text": "Cá được ghi hình trong các điều kiện quan sát sau khi thu bắt. Ít nhất một cá thể được thả và quay tại vùng nước nông gần cảng."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 316.8770625,
+      "end": 323.4562291666667,
+      "text": "Đó là bằng chứng rất hữu ích về động học hàm, nhưng không nên coi hoàn cảnh quay là bản sao chính xác của mọi cuộc săn diễn ra ngoài biển sâu."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 323.8713333333333,
+      "end": 329.9971458333333,
+      "text": "Một đoạn phim được quay với tốc độ hơn bảy mươi hình mỗi giây, còn các đoạn khác sử dụng camera tốc độ ba trăm hình một giây."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 330.41225,
+      "end": 336.98575,
+      "text": "Nhờ lấy nhiều hình ảnh trong mỗi giây, nhà nghiên cứu có thể đọc từng vị trí hàm và theo dõi những thay đổi mà mắt thường rất khó nhận biết."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 337.40085416666665,
+      "end": 343.9798333333333,
+      "text": "Khi so sánh nhiều đoạn ghi, họ nhận ra một chuỗi giai đoạn tương đối nhất quán, bao gồm mở miệng, phóng hàm, bắt mồi và đưa hàm trở về."
+    },
+    {
+      "id": "l047",
+      "chapter": "c05",
+      "start": 344.3949375,
+      "end": 352.26877083333335,
+      "text": "Họ gọi hành vi này là kiểu bắt mồi giống ná cao su, một cách đặt tên so sánh với chuyển động nhanh và biên độ lớn, không phải một cơ chế giống hệt chiếc ná."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 354.26877083333335,
+      "end": 360.9987291666667,
+      "text": "Ở giai đoạn đầu, miệng mở rộng. Hàm dưới xoay xuống và ra sau, tạo ra một khoảng mở lớn trước khi cả hai hàm chuyển động về phía trước."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 361.41383333333334,
+      "end": 367.76127083333336,
+      "text": "Sau đó, đầu hàm trên và đầu hàm dưới được đưa tới gần con mồi. Hàm dưới vừa tiến vừa xoay lên, làm cho miệng bắt đầu khép."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 368.176375,
+      "end": 374.67952083333336,
+      "text": "Đây là khoảnh khắc nổi bật nhất khi xem chậm: khoảng cách giữa phần miệng đang nhô ra và vị trí nghỉ của nó thay đổi một cách rất nhanh."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 375.094625,
+      "end": 381.5304791666667,
+      "text": "Khi hai hàm khép lại quanh con mồi, những chiếc răng dài có thể giữ chặt mồi. Sau đó, bộ hàm bắt đầu được kéo trở lại gần đầu."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 381.94558333333333,
+      "end": 388.67635416666667,
+      "text": "Trong các đoạn phim được phân tích, còn có một động tác đáng chú ý: miệng mở lại trong giai đoạn hồi phục, trước khi khép về trạng thái nghỉ."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 389.0914583333333,
+      "end": 396.06333333333333,
+      "text": "Nhà nghiên cứu mô tả chuyển động mở lại ấy, đồng thời thảo luận khả năng liên quan tới các cấu trúc sụn hỗ trợ việc đưa hàm về đúng vị trí."
+    },
+    {
+      "id": "l054",
+      "chapter": "c06",
+      "start": 396.4784375,
+      "end": 402.97447916666664,
+      "text": "Mô hình ba chiều ở đây chỉ biểu diễn chuyển động nhô và thu hàm chậm, không đo được lực thực tế, không tái hiện chính xác toàn bộ động tác."
+    },
+    {
+      "id": "l055",
+      "chapter": "c06",
+      "start": 403.38958333333335,
+      "end": 409.81579166666666,
+      "text": "Thẻ đồ họa tách các giai đoạn để bạn thấy rõ điều mà hình ảnh chuyển động nhanh khó bộc lộ: sự phối hợp giữa mở, nhô, khép và thu lại."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 411.81579166666666,
+      "end": 417.40179166666667,
+      "text": "Trong một phân tích chi tiết, nhóm nghiên cứu đo khoảng di chuyển của đầu hàm trên đạt tám phẩy sáu phần trăm tổng chiều dài cá."
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 417.8168958333333,
+      "end": 424.6900625,
+      "text": "Đối với đầu hàm dưới, con số tương ứng là chín phẩy bốn phần trăm. Đây là khoảng di chuyển trực tiếp từ vị trí nghỉ đến điểm nhô xa nhất."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 425.10516666666666,
+      "end": 431.37625,
+      "text": "Ở cá thể dài một mét ba, chín phẩy bốn phần trăm tương đương khoảng mười hai xăng ti mét, một ví dụ gần đúng để hình dung quy mô."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 431.7913541666667,
+      "end": 437.9868333333333,
+      "text": "Tốc độ cực đại của hàm dưới được báo cáo khoảng ba phẩy một mét mỗi giây. Con số này là tốc độ bộ hàm, không phải tốc độ bơi."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 438.4019375,
+      "end": 444.74370833333336,
+      "text": "Các nhà nghiên cứu so sánh vận động hàm với những loài cá mập khác đã có dữ liệu. Khoảng nhô của cá mập yêu tinh lớn hơn rõ rệt."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 445.1588125,
+      "end": 452.20577083333336,
+      "text": "Không nên biến con số cực đại của mẫu quan sát thành tốc độ cố định của toàn bộ loài. Cú đớp khác nhau có thể đạt các giá trị khác nhau."
+    },
+    {
+      "id": "l062",
+      "chapter": "c07",
+      "start": 452.620875,
+      "end": 460.49470833333334,
+      "text": "Các phép đo phụ thuộc hình ảnh, mốc giải phẫu, phép hiệu chỉnh và mẫu nghiên cứu. Đó là lý do tài liệu khoa học ghi rõ cách đo cũng như điều kiện quan sát."
+    },
+    {
+      "id": "l063",
+      "chapter": "c07",
+      "start": 460.9098125,
+      "end": 468.0244583333333,
+      "text": "Khi nói bộ hàm có thể lao tới với tốc độ đáng kinh ngạc, điều ta đang nhấn mạnh là một đặc điểm đã được quan sát, chứ không phải sức mạnh thần thoại."
+    },
+    {
+      "id": "l064",
+      "chapter": "c08",
+      "start": 470.0244583333333,
+      "end": 476.7528125,
+      "text": "Nhiều cá mập săn mồi ở vùng nước mở có thân hình và hệ vây thích hợp cho việc tăng tốc mạnh. Cá mập yêu tinh không có cùng dáng dấp ấy."
+    },
+    {
+      "id": "l065",
+      "chapter": "c08",
+      "start": 477.16791666666666,
+      "end": 483.43170833333335,
+      "text": "Thân mềm, đuôi dài với thùy dưới kém phát triển và các vây tương đối nhỏ gợi ý một kiểu vận động khác với những cá mập chuyên bơi nhanh."
+    },
+    {
+      "id": "l066",
+      "chapter": "c08",
+      "start": 483.8468125,
+      "end": 490.8626875,
+      "text": "Nakaya và cộng sự đề xuất rằng khả năng phóng hàm rất nhanh có thể bù cho hạn chế tăng tốc của cơ thể trong lúc tiến đến gần con mồi."
+    },
+    {
+      "id": "l067",
+      "chapter": "c08",
+      "start": 491.27779166666664,
+      "end": 498.47920833333336,
+      "text": "Nếu cá di chuyển chậm, việc thu hẹp khoảng cách cuối cùng bằng bộ hàm có thể mang lại lợi thế. Lợi thế ấy là một giả thuyết chức năng phù hợp."
+    },
+    {
+      "id": "l068",
+      "chapter": "c08",
+      "start": 498.8943125,
+      "end": 505.551375,
+      "text": "Trong vùng nước ít ánh sáng, một con mồi không nhất thiết nhận ra nguy hiểm từ xa. Dù vậy, mồi vẫn có các giác quan của riêng nó."
+    },
+    {
+      "id": "l069",
+      "chapter": "c08",
+      "start": 505.96647916666666,
+      "end": 513.0161666666667,
+      "text": "Không có nghĩa cá mập yêu tinh luôn bất động chờ đợi, hoặc mọi lần tấn công đều thành công. Tỷ lệ thành công trong tự nhiên chưa được đo đầy đủ."
+    },
+    {
+      "id": "l070",
+      "chapter": "c08",
+      "start": 513.4312708333333,
+      "end": 520.6973541666666,
+      "text": "CGI mô tả một con cá bơi, một mục tiêu nhỏ phía trước và chuyển động của hàm. Chúng là minh họa nguyên lý, không phải tái dựng một sự kiện có thật."
+    },
+    {
+      "id": "l071",
+      "chapter": "c08",
+      "start": 521.1124583333333,
+      "end": 527.6238958333333,
+      "text": "Nghiên cứu vận động liên tục, đo lực và theo dõi cá ở môi trường tự nhiên sẽ giúp kiểm tra thêm những ý tưởng giải thích về chiến thuật này."
+    },
+    {
+      "id": "l072",
+      "chapter": "c09",
+      "start": 529.6238958333333,
+      "end": 536.2837916666666,
+      "text": "Những chiếc răng và chiếc hàm khiến ta nghĩ tới một kẻ săn cá, nhưng để xác định thức ăn cần có bằng chứng từ chính cá thể được khảo sát."
+    },
+    {
+      "id": "l073",
+      "chapter": "c09",
+      "start": 536.6988958333334,
+      "end": 544.3445,
+      "text": "Nghiên cứu Yano và cộng sự phân tích các dạ dày từ cá mập yêu tinh ở hẻm núi Tokyo và cho thấy không phải dạ dày nào cũng chứa thức ăn."
+    },
+    {
+      "id": "l074",
+      "chapter": "c09",
+      "start": 544.7596041666667,
+      "end": 551.409625,
+      "text": "Trong một trăm mười mẫu dạ dày, ba mươi hai mẫu trống. Những mẫu còn lại có các nhóm như cá xương, mực, giáp xác và vật chất đã tiêu hóa."
+    },
+    {
+      "id": "l075",
+      "chapter": "c09",
+      "start": 551.8247291666667,
+      "end": 558.1023333333334,
+      "text": "Trong những con mồi xác định được, cá xương là một nhóm quan trọng. Các nhà nghiên cứu nhận ra cá thuộc những họ sống ở vùng nước sâu."
+    },
+    {
+      "id": "l076",
+      "chapter": "c09",
+      "start": 558.5174375,
+      "end": 564.8000625,
+      "text": "Các mẩu mực và động vật giáp xác cũng được ghi nhận. Điều đó gợi ý rằng nguồn thức ăn có thể đa dạng, không giới hạn vào một loài mồi."
+    },
+    {
+      "id": "l077",
+      "chapter": "c09",
+      "start": 565.2151666666666,
+      "end": 572.4932708333333,
+      "text": "Phân tích dạ dày có hạn chế: những phần mềm dễ tiêu hóa có thể mất dấu, còn răng, vỏ hoặc cấu trúc cứng có thể tồn tại trong thời gian dài hơn."
+    },
+    {
+      "id": "l078",
+      "chapter": "c09",
+      "start": 572.908375,
+      "end": 579.7136458333333,
+      "text": "Một lần bắt được cá với dạ dày trống không chứng minh nó không kiếm ăn trong khu vực. Kết quả cần được nhìn trong bối cảnh số mẫu và thời gian."
+    },
+    {
+      "id": "l079",
+      "chapter": "c09",
+      "start": 580.12875,
+      "end": 587.0211666666667,
+      "text": "Kết hợp dữ liệu thức ăn với nghiên cứu vận động hàm giúp ta có được một hình dung đầy đủ hơn về vai trò của cá mập yêu tinh trong lưới thức ăn."
+    },
+    {
+      "id": "l080",
+      "chapter": "c10",
+      "start": 589.0211666666667,
+      "end": 594.8379375,
+      "text": "Cá mập yêu tinh được mô tả khoa học lần đầu vào năm một nghìn tám trăm chín mươi tám, từ mẫu được thu ở vùng biển Nhật Bản."
+    },
+    {
+      "id": "l081",
+      "chapter": "c10",
+      "start": 595.2530416666667,
+      "end": 602.8950416666667,
+      "text": "Tên loài được đặt để vinh danh Alan Owston, một người sưu tầm sinh vật ở châu Á. Đây là câu chuyện về lịch sử phân loại, không phải một truyền thuyết."
+    },
+    {
+      "id": "l082",
+      "chapter": "c10",
+      "start": 603.3101458333333,
+      "end": 610.7364791666666,
+      "text": "Đến ngày nay, cá mập yêu tinh là thành viên còn sống của họ Mitsukurinidae. Họ này có những đại diện đã tuyệt chủng được biết thông qua hóa thạch."
+    },
+    {
+      "id": "l083",
+      "chapter": "c10",
+      "start": 611.1515833333333,
+      "end": 618.4260625,
+      "text": "Các nhà cổ sinh vật học có thể so sánh răng hóa thạch với các loài hiện đại để tìm hiểu quan hệ họ hàng, nhưng không phải mọi chi tiết đều được bảo tồn."
+    },
+    {
+      "id": "l084",
+      "chapter": "c10",
+      "start": 618.8411666666667,
+      "end": 626.1822083333333,
+      "text": "Tên gọi hóa thạch sống đôi khi được dùng trong truyền thông. Đây là một cách nói gợi sự cổ xưa của dòng dõi, chứ không có nghĩa loài đã ngừng tiến hóa."
+    },
+    {
+      "id": "l085",
+      "chapter": "c10",
+      "start": 626.5973125,
+      "end": 633.0182916666666,
+      "text": "Một sinh vật hiện đại vẫn mang những đặc điểm được chọn lọc và thay đổi qua nhiều thế hệ, trong khi môi trường xung quanh cũng không đứng yên."
+    },
+    {
+      "id": "l086",
+      "chapter": "c10",
+      "start": 633.4333958333333,
+      "end": 640.62225,
+      "text": "Không có bằng chứng để kết luận những cá mập hóa thạch đều có động học hàm giống hệt loài còn sống ngày nay. Hàm mềm hiếm khi được bảo tồn đầy đủ."
+    },
+    {
+      "id": "l087",
+      "chapter": "c10",
+      "start": 641.0373541666667,
+      "end": 648.5431041666667,
+      "text": "Chính việc có một đại diện còn sống cho phép các nhà sinh học kết hợp mô tả răng và sụn, dữ liệu hình ảnh và nghiên cứu tiến hóa theo cách mới."
+    },
+    {
+      "id": "l088",
+      "chapter": "c11",
+      "start": 650.5431041666667,
+      "end": 657.6565625,
+      "text": "Các mẫu thu được ngoài biển thường tập trung vào khu vực có hoạt động đánh bắt hoặc nghiên cứu. Bản đồ ghi nhận vì thế không hoàn toàn là bản đồ mật độ cá."
+    },
+    {
+      "id": "l089",
+      "chapter": "c11",
+      "start": 658.0716666666667,
+      "end": 665.1113333333333,
+      "text": "Những nghiên cứu ở Tokyo cung cấp nhiều hiểu biết, nhưng các mẫu trong công trình năm hai nghìn lẻ bảy chưa cho thấy cá thể đã trưởng thành về sinh dục."
+    },
+    {
+      "id": "l090",
+      "chapter": "c11",
+      "start": 665.5264375,
+      "end": 673.0259166666667,
+      "text": "Điều ấy cho thấy cần có thêm thông tin ở các giai đoạn khác của vòng đời. Chưa thể suy ra toàn bộ sinh học sinh sản chỉ từ những mẫu tương đối nhỏ."
+    },
+    {
+      "id": "l091",
+      "chapter": "c11",
+      "start": 673.4410208333334,
+      "end": 680.945,
+      "text": "Nơi cá sinh con, tốc độ sinh trưởng, thành phần thức ăn theo tuổi và tần suất săn mồi trong môi trường tự nhiên đều là những câu hỏi cần dữ liệu."
+    },
+    {
+      "id": "l092",
+      "chapter": "c11",
+      "start": 681.3601041666667,
+      "end": 688.7115625,
+      "text": "Việc cá mập bị thu tình cờ trong ngư cụ cũng nhắc chúng ta rằng sinh vật biển sâu tương tác với hoạt động của con người, dù hiếm khi gặp trên mặt nước."
+    },
+    {
+      "id": "l093",
+      "chapter": "c11",
+      "start": 689.1266666666667,
+      "end": 696.9346458333333,
+      "text": "Các biện pháp khảo sát có camera, cảm biến và dữ liệu độ sâu có thể giảm dần khoảng trống về hành vi, nếu thiết bị phù hợp và có đủ cơ hội quan sát."
+    },
+    {
+      "id": "l094",
+      "chapter": "c11",
+      "start": 697.34975,
+      "end": 703.550625,
+      "text": "Những nhà nghiên cứu cũng cần phân biệt sự vắng mặt trong một lần khảo sát với bằng chứng tốt về sự vắng mặt của loài ở một vùng biển."
+    },
+    {
+      "id": "l095",
+      "chapter": "c11",
+      "start": 703.9657291666666,
+      "end": 710.776625,
+      "text": "Khoa học tiến bộ bằng cách nêu rõ giới hạn của dữ liệu. Một câu chuyện hấp dẫn không cần phải biến mọi điều chưa biết thành một khẳng định chắc chắn."
+    },
+    {
+      "id": "l096",
+      "chapter": "c12",
+      "start": 712.776625,
+      "end": 719.3509791666667,
+      "text": "Khi nhìn cá mập yêu tinh bơi qua khung hình một lần nữa, hãy chú ý tới chiếc mõm dài, vị trí dưới đầu của miệng và đuôi bất đối xứng."
+    },
+    {
+      "id": "l097",
+      "chapter": "c12",
+      "start": 719.7660833333333,
+      "end": 726.8887708333333,
+      "text": "Những đặc điểm ấy liên kết thành một câu chuyện giữa cảm giác, cơ chế giải phẫu và cách di chuyển, không phải tập hợp của những bộ phận ngẫu nhiên."
+    },
+    {
+      "id": "l098",
+      "chapter": "c12",
+      "start": 727.303875,
+      "end": 734.3482083333333,
+      "text": "Các đoạn phim tốc độ cao cho thấy bộ hàm thực sự nhô nhanh về phía trước. Nghiên cứu hình thái và thức ăn cung cấp những mảnh ghép bổ sung quan trọng."
+    },
+    {
+      "id": "l099",
+      "chapter": "c12",
+      "start": 734.7633125,
+      "end": 742.0315,
+      "text": "Những con số chúng ta vừa xem là phép đo trong các điều kiện cụ thể. Chúng không phải phép đo trực tiếp từ các cảnh đồ họa hoặc từ mọi cá thể."
+    },
+    {
+      "id": "l100",
+      "chapter": "c12",
+      "start": 742.4466041666667,
+      "end": 749.0252916666667,
+      "text": "Mọi cảnh cá bơi và cú nhô hàm trong phim đều là tái dựng minh họa. Đồ họa giản lược, chưa phải mô phỏng cơ sinh học đã kiểm chứng."
+    },
+    {
+      "id": "l101",
+      "chapter": "c12",
+      "start": 749.4403958333334,
+      "end": 756.627,
+      "text": "Trong thế giới đại dương, có những đặc điểm khiến ta kinh ngạc không phải vì chúng vượt khỏi tự nhiên, mà vì tự nhiên có nhiều cách giải cùng một bài toán."
+    },
+    {
+      "id": "l102",
+      "chapter": "c12",
+      "start": 757.0421041666667,
+      "end": 764.4607916666666,
+      "text": "Cá mập yêu tinh là một ví dụ rõ ràng. Thay vì chỉ tăng tốc toàn thân, sự thay đổi vị trí của hàm có thể giúp rút ngắn khoảng cách cuối cùng."
+    },
+    {
+      "id": "l103",
+      "chapter": "c12",
+      "start": 764.8758958333333,
+      "end": 772.0003333333333,
+      "text": "Bí Ẩn Đại Dương tiếp tục khám phá những sinh vật ấy bằng bằng chứng khoa học, tôn trọng điều đã biết và để ngỏ những câu hỏi mà đại dương chưa trả lời."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 50.826870461000055,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "strike0",
+      "source": "strike0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "swim0",
+      "source": "swim0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 1880
+    },
+    {
+      "name": "chapter1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 1880,
+      "end_frame": 2000
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 2000,
+      "end_frame": 2240
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c01",
+      "start_frame": 2240,
+      "end_frame": 2480
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c01",
+      "start_frame": 2480,
+      "end_frame": 2720
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 2720,
+      "end_frame": 2960
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 2960,
+      "end_frame": 3200
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c01",
+      "start_frame": 3200,
+      "end_frame": 3440
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 3440,
+      "end_frame": 3641
+    },
+    {
+      "name": "chapter2",
+      "source": "deep0",
+      "chapter": "c02",
+      "start_frame": 3641,
+      "end_frame": 3761
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 3761,
+      "end_frame": 4001
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4001,
+      "end_frame": 4241
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c02",
+      "start_frame": 4241,
+      "end_frame": 4481
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c02",
+      "start_frame": 4481,
+      "end_frame": 4721
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c02",
+      "start_frame": 4721,
+      "end_frame": 4961
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c02",
+      "start_frame": 4961,
+      "end_frame": 5201
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5201,
+      "end_frame": 5330
+    },
+    {
+      "name": "chapter3",
+      "source": "sense0",
+      "chapter": "c03",
+      "start_frame": 5330,
+      "end_frame": 5450
+    },
+    {
+      "name": "sense1",
+      "source": "sense1",
+      "chapter": "c03",
+      "start_frame": 5450,
+      "end_frame": 5690
+    },
+    {
+      "name": "sense",
+      "source": "sense",
+      "chapter": "c03",
+      "start_frame": 5690,
+      "end_frame": 5930
+    },
+    {
+      "name": "sense2",
+      "source": "sense2",
+      "chapter": "c03",
+      "start_frame": 5930,
+      "end_frame": 6170
+    },
+    {
+      "name": "sense3",
+      "source": "sense3",
+      "chapter": "c03",
+      "start_frame": 6170,
+      "end_frame": 6410
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c03",
+      "start_frame": 6410,
+      "end_frame": 6650
+    },
+    {
+      "name": "sense",
+      "source": "sense",
+      "chapter": "c03",
+      "start_frame": 6650,
+      "end_frame": 6890
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c03",
+      "start_frame": 6890,
+      "end_frame": 7100
+    },
+    {
+      "name": "chapter4",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 7100,
+      "end_frame": 7220
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c04",
+      "start_frame": 7220,
+      "end_frame": 7460
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 7460,
+      "end_frame": 7700
+    },
+    {
+      "name": "jaws",
+      "source": "jaws",
+      "chapter": "c04",
+      "start_frame": 7700,
+      "end_frame": 7940
+    },
+    {
+      "name": "strike0",
+      "source": "strike0",
+      "chapter": "c04",
+      "start_frame": 7940,
+      "end_frame": 8180
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c04",
+      "start_frame": 8180,
+      "end_frame": 8420
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c04",
+      "start_frame": 8420,
+      "end_frame": 8660
+    },
+    {
+      "name": "jaws",
+      "source": "jaws",
+      "chapter": "c04",
+      "start_frame": 8660,
+      "end_frame": 8840
+    },
+    {
+      "name": "chapter5",
+      "source": "macro1",
+      "chapter": "c05",
+      "start_frame": 8840,
+      "end_frame": 8960
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c05",
+      "start_frame": 8960,
+      "end_frame": 9200
+    },
+    {
+      "name": "strike0",
+      "source": "strike0",
+      "chapter": "c05",
+      "start_frame": 9200,
+      "end_frame": 9440
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 9440,
+      "end_frame": 9680
+    },
+    {
+      "name": "strike2",
+      "source": "strike2",
+      "chapter": "c05",
+      "start_frame": 9680,
+      "end_frame": 9920
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c05",
+      "start_frame": 9920,
+      "end_frame": 10160
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c05",
+      "start_frame": 10160,
+      "end_frame": 10400
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c05",
+      "start_frame": 10400,
+      "end_frame": 10598
+    },
+    {
+      "name": "chapter6",
+      "source": "strike0",
+      "chapter": "c06",
+      "start_frame": 10598,
+      "end_frame": 10718
+    },
+    {
+      "name": "phase",
+      "source": "phase",
+      "chapter": "c06",
+      "start_frame": 10718,
+      "end_frame": 10958
+    },
+    {
+      "name": "strike1",
+      "source": "strike1",
+      "chapter": "c06",
+      "start_frame": 10958,
+      "end_frame": 11198
+    },
+    {
+      "name": "strike2",
+      "source": "strike2",
+      "chapter": "c06",
+      "start_frame": 11198,
+      "end_frame": 11438
+    },
+    {
+      "name": "phase",
+      "source": "phase",
+      "chapter": "c06",
+      "start_frame": 11438,
+      "end_frame": 11678
+    },
+    {
+      "name": "strike3",
+      "source": "strike3",
+      "chapter": "c06",
+      "start_frame": 11678,
+      "end_frame": 11918
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c06",
+      "start_frame": 11918,
+      "end_frame": 12158
+    },
+    {
+      "name": "phase",
+      "source": "phase",
+      "chapter": "c06",
+      "start_frame": 12158,
+      "end_frame": 12324
+    },
+    {
+      "name": "chapter7",
+      "source": "strike2",
+      "chapter": "c07",
+      "start_frame": 12324,
+      "end_frame": 12444
+    },
+    {
+      "name": "strike1",
+      "source": "strike1",
+      "chapter": "c07",
+      "start_frame": 12444,
+      "end_frame": 12684
+    },
+    {
+      "name": "measure",
+      "source": "measure",
+      "chapter": "c07",
+      "start_frame": 12684,
+      "end_frame": 12924
+    },
+    {
+      "name": "strike2",
+      "source": "strike2",
+      "chapter": "c07",
+      "start_frame": 12924,
+      "end_frame": 13164
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 13164,
+      "end_frame": 13404
+    },
+    {
+      "name": "measure",
+      "source": "measure",
+      "chapter": "c07",
+      "start_frame": 13404,
+      "end_frame": 13644
+    },
+    {
+      "name": "strike0",
+      "source": "strike0",
+      "chapter": "c07",
+      "start_frame": 13644,
+      "end_frame": 13884
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c07",
+      "start_frame": 13884,
+      "end_frame": 14071
+    },
+    {
+      "name": "chapter8",
+      "source": "swim0",
+      "chapter": "c08",
+      "start_frame": 14071,
+      "end_frame": 14191
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c08",
+      "start_frame": 14191,
+      "end_frame": 14431
+    },
+    {
+      "name": "strategy",
+      "source": "strategy",
+      "chapter": "c08",
+      "start_frame": 14431,
+      "end_frame": 14671
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c08",
+      "start_frame": 14671,
+      "end_frame": 14911
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c08",
+      "start_frame": 14911,
+      "end_frame": 15151
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c08",
+      "start_frame": 15151,
+      "end_frame": 15391
+    },
+    {
+      "name": "strategy",
+      "source": "strategy",
+      "chapter": "c08",
+      "start_frame": 15391,
+      "end_frame": 15631
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c08",
+      "start_frame": 15631,
+      "end_frame": 15859
+    },
+    {
+      "name": "chapter9",
+      "source": "feed0",
+      "chapter": "c09",
+      "start_frame": 15859,
+      "end_frame": 15979
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c09",
+      "start_frame": 15979,
+      "end_frame": 16219
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c09",
+      "start_frame": 16219,
+      "end_frame": 16459
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c09",
+      "start_frame": 16459,
+      "end_frame": 16699
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c09",
+      "start_frame": 16699,
+      "end_frame": 16939
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c09",
+      "start_frame": 16939,
+      "end_frame": 17179
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c09",
+      "start_frame": 17179,
+      "end_frame": 17419
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c09",
+      "start_frame": 17419,
+      "end_frame": 17641
+    },
+    {
+      "name": "chapter10",
+      "source": "side2",
+      "chapter": "c10",
+      "start_frame": 17641,
+      "end_frame": 17761
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c10",
+      "start_frame": 17761,
+      "end_frame": 18001
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c10",
+      "start_frame": 18001,
+      "end_frame": 18241
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c10",
+      "start_frame": 18241,
+      "end_frame": 18481
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c10",
+      "start_frame": 18481,
+      "end_frame": 18721
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c10",
+      "start_frame": 18721,
+      "end_frame": 18961
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c10",
+      "start_frame": 18961,
+      "end_frame": 19201
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c10",
+      "start_frame": 19201,
+      "end_frame": 19426
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c10",
+      "start_frame": 19426,
+      "end_frame": 19486
+    },
+    {
+      "name": "chapter11",
+      "source": "deep1",
+      "chapter": "c11",
+      "start_frame": 19486,
+      "end_frame": 19606
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c11",
+      "start_frame": 19606,
+      "end_frame": 19846
+    },
+    {
+      "name": "unknown",
+      "source": "unknown",
+      "chapter": "c11",
+      "start_frame": 19846,
+      "end_frame": 20086
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c11",
+      "start_frame": 20086,
+      "end_frame": 20326
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c11",
+      "start_frame": 20326,
+      "end_frame": 20566
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c11",
+      "start_frame": 20566,
+      "end_frame": 20806
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c11",
+      "start_frame": 20806,
+      "end_frame": 21046
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c11",
+      "start_frame": 21046,
+      "end_frame": 21286
+    },
+    {
+      "name": "unknown",
+      "source": "unknown",
+      "chapter": "c11",
+      "start_frame": 21286,
+      "end_frame": 21353
+    },
+    {
+      "name": "chapter12",
+      "source": "hero2",
+      "chapter": "c12",
+      "start_frame": 21353,
+      "end_frame": 21473
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c12",
+      "start_frame": 21473,
+      "end_frame": 21713
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c12",
+      "start_frame": 21713,
+      "end_frame": 21953
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c12",
+      "start_frame": 21953,
+      "end_frame": 22193
+    },
+    {
+      "name": "strike1",
+      "source": "strike1",
+      "chapter": "c12",
+      "start_frame": 22193,
+      "end_frame": 22433
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c12",
+      "start_frame": 22433,
+      "end_frame": 22673
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c12",
+      "start_frame": 22673,
+      "end_frame": 22913
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c12",
+      "start_frame": 22913,
+      "end_frame": 23153
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c12",
+      "start_frame": 23153,
+      "end_frame": 23340
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c12",
+      "start_frame": 23340,
+      "end_frame": 23400
+    }
+  ],
+  "source_plates": [
+    "deep0",
+    "deep1",
+    "deep2",
+    "deep3",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "sense0",
+    "sense1",
+    "sense2",
+    "sense3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "strike0",
+    "strike1",
+    "strike2",
+    "strike3",
+    "swim0",
+    "swim1",
+    "swim2",
+    "swim3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

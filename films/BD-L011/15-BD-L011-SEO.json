@@ -1,0 +1,103 @@
+{
+  "id": "BD-L011",
+  "sequence": 15,
+  "delivery_batch": 3,
+  "title": "Cá mập yêu tinh và bộ hàm phóng về phía trước",
+  "duration_seconds": 780,
+  "description": "Cá mập yêu tinh phóng hàm về phía trước bằng cách nào? Khám phá Mitsukurina owstoni, mõm dài, cảm giác điện, các giai đoạn nhô hàm, bằng chứng camera tốc độ cao và thức ăn ở hẻm núi Tokyo. CGI minh họa chậm, không phải tư liệu thực địa hay mô phỏng động học chính xác. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "cá mập yêu tinh",
+    "goblin shark",
+    "Mitsukurina owstoni",
+    "cá mập biển sâu",
+    "hàm cá mập",
+    "slingshot feeding",
+    "cảm giác điện",
+    "sinh vật biển sâu",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#CaMapYeuTinh",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Bộ hàm có thể lao về trước"
+    },
+    {
+      "timestamp": "01:02",
+      "title": "Nhận diện một loài cá mập lạ"
+    },
+    {
+      "timestamp": "02:01",
+      "title": "Nơi chiếc mõm biến mất trong bóng tối"
+    },
+    {
+      "timestamp": "02:57",
+      "title": "Một chiếc mõm giàu cảm giác"
+    },
+    {
+      "timestamp": "03:56",
+      "title": "Răng, sụn và chiếc miệng chuyển động"
+    },
+    {
+      "timestamp": "04:54",
+      "title": "Những thước phim tốc độ cao"
+    },
+    {
+      "timestamp": "05:53",
+      "title": "Diễn biến của cú đớp"
+    },
+    {
+      "timestamp": "06:50",
+      "title": "Tốc độ và khoảng nhô hàm"
+    },
+    {
+      "timestamp": "07:49",
+      "title": "Một cơ thể không cần đua tốc độ"
+    },
+    {
+      "timestamp": "08:48",
+      "title": "Thực đơn nơi sườn dốc"
+    },
+    {
+      "timestamp": "09:48",
+      "title": "Lịch sử của một dòng dõi"
+    },
+    {
+      "timestamp": "10:49",
+      "title": "Những câu hỏi chưa được giải đáp"
+    },
+    {
+      "timestamp": "11:51",
+      "title": "Bộ hàm và bài học từ đại dương"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Nakaya et al. (2016), Scientific Reports 6:27786",
+      "url": "https://doi.org/10.1038/srep27786"
+    },
+    {
+      "name": "Yano et al. (2007), Ichthyological Research 54:388–398",
+      "url": "https://doi.org/10.1007/s10228-007-0414-2"
+    },
+    {
+      "name": "Australian Museum, Goblin Shark (2022)",
+      "url": "https://australian.museum/learn/animals/fishes/goblin-shark-mitsukurina-owstoni/"
+    },
+    {
+      "name": "Florida Museum, Goblin Shark (2019)",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/goblin-shark/"
+    },
+    {
+      "name": "Hokkaido University, Unraveling the jaw-dropping goblin shark (2016)",
+      "url": "https://www.global.hokudai.ac.jp/blog/unraveling-the-jaw-dropping-goblin-shark/index.htm"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}
