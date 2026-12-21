@@ -59,3 +59,19 @@ Thay tên file thật. Kiểm tra ảnh subtitle, thời lượng, âm thanh, du
 ## 21/12/2026 — Chủ dự án yêu cầu tiếp lô 02
 - Đã nhận chỉ thị mở lô 02, chỉ dựng từng bản phim dài để duyệt, vẫn HOLD QA biên tập pilot, chưa có số liệu D7/D14, không công bố hay tự chạy hàng loạt. Lô 02 gồm 06 BD-L002 (12 phút), 07 BD-L003 (13), 08 BD-L004 (11), 09 BD-L005 (14), 10 BD-L006 (9). Giữ nguyên Matrix (lô gốc và lô giao khác nhau).
 - BD-L002: nghiên cứu MBARI/Australian Museum/NOAA/Smithsonian, kịch bản 128 câu, kế hoạch 9 chương, workflow TTS Thiện Minh CPU. Chưa master, chưa giao. Bắt đầu render CGI tham chiếu SV002. Không sửa workbook cho tới khi đủ năm phim của lô.
+
+## Lô 02 — 1/5 phim đã giao bản xem
+# BD-L002 — Cá răng nanh: Bộ hàm đáng sợ của vùng biển tối
+
+Thứ tự 06, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Không duyệt đăng.
+
+- Matrix 12:00; thực tế 12:00, 21.600 frame 1920×1080/30 fps H.264/AAC; nguồn plate 960×540/15 fps upscale và duplication, không phải native 1080p30.
+- 98 shot, 24 plate động CGI trong 26 plate đã render; loại water0 và water1 vì gần như trống. 12 thẻ đồ họa. Mô hình SV002 là cá răng nanh trưởng thành cách điệu; sơ đồ hốc đón nanh không theo tỷ lệ; cá/giáp xác và ROV tham chiếu, không phải cảnh săn hay ROV Ventana thật. Xem research/BD-L002.md. Hình ảnh có nhãn CGI.
+- VieNeu-TTS v3 Turbo Thiện Minh 128 câu, tempo 0,857; 196 cue SRT có thứ tự, không chồng. Nhạc nền tổng hợp gốc và SFX underwater_rumble, suspense_drone, bubble_drift, sonar_ping, reveal_sting; ducking. −14,5 LUFS, −2,7 dBTP. Full decode master và mobile PASS. Kiểm 9 still chương, 6 mẫu mobile, thumbnail; phụ đề burn-in FontSize 17 MarginV 24.
+- Render 50750626383, 26 plate (4 artifact), tổng thời lượng render theo log từng job 206,9 s CPU; voice 50750501605, artifact 17416383975, 349,60 s; phối âm 55,70 s; dựng/encode/QA 138,74 s (không bao gồm các clip encode trước checkpoint). API USD 0.
+- Master 207152110 bytes, SHA256 59095ceeb28c1f44b66917c6dc37fb4224d8c3ea328d0888496b08a5c9adf90a. Mobile 19108704 bytes, 960×540 H.264/AAC, 720,0 s, SHA256 7206a7c1a36fe8672852c38309077361434bd3d4865db23729e9f301070447d0. Hai bản lưu riêng; bản mobile đã giao trong chat. Chưa xác nhận tải/xem từ chủ dự án.
+- 5 tệp SEO TXT/JSON, SRT, thumbnail 1280×720, QA JSON đã xác minh trong thư mục riêng phim. Không MP4 trên Drive hoặc GitHub.
+- Hạn chế: CGI cách điệu, plate lặp, nguồn 540p15; chưa nghe/xem toàn bộ thời gian thực, cần duyệt hình thái, lời dẫn/nguồn, SRT và âm thanh toàn phim. Không gọi đạt 15-gate QA, không công bố.
+- Artifact render: 17416522116 (fang-a), 17416313460 (jaw), 17416117081 (fang-b), 17415259344 (context); kiểm hạn trước khi phục hồi. Workflow `.github/workflows/pilot-render-06.yml`, nguồn `films/BD-L002/stage.html`, `films/BD-L002/render-plates.mjs`; hồ sơ `films/BD-L002/master-qa.json`, `storyboards/BD-L002-rendered.json`. Tìm đúng master/mobile đã lưu theo tên nếu cần; không làm lại khi đổi phiên.
+
+- Tiến độ lô 02: 1/5; tổng cộng 6/100 phim dài đã dựng/giao bản xem. Chưa sửa Excel cho tới khi đủ 5 phim lô 02, không đụng 150 Shorts. Tiếp theo phim 07 BD-L003 (13:00) khi có chỉ thị. Không công bố, không có D7/D14; HOLD biên tập.

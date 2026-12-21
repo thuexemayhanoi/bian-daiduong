@@ -1,0 +1,801 @@
+{
+  "id": "BD-L002",
+  "title": "Cá răng nanh: Bộ hàm đáng sợ của vùng biển tối",
+  "duration": 720,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.8570449518706583,
+  "srt_cues": 196,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Gương mặt trong bóng tối",
+      "start": 0.0,
+      "end": 57.13333333333333,
+      "start_frame": 0,
+      "end_frame": 1714
+    },
+    {
+      "id": "c01",
+      "title": "Nhỏ hơn vẻ ngoài",
+      "start": 57.13333333333333,
+      "end": 136.56666666666666,
+      "start_frame": 1714,
+      "end_frame": 4097
+    },
+    {
+      "id": "c02",
+      "title": "Từ tầng chạng vạng đến tầng đêm",
+      "start": 136.56666666666666,
+      "end": 218.46666666666667,
+      "start_frame": 4097,
+      "end_frame": 6554
+    },
+    {
+      "id": "c03",
+      "title": "Bí mật hai chiếc nanh",
+      "start": 218.46666666666667,
+      "end": 316.8666666666667,
+      "start_frame": 6554,
+      "end_frame": 9506
+    },
+    {
+      "id": "c04",
+      "title": "Cảm nhận khi mắt không nhìn rõ",
+      "start": 316.8666666666667,
+      "end": 400.06666666666666,
+      "start_frame": 9506,
+      "end_frame": 12002
+    },
+    {
+      "id": "c05",
+      "title": "Một cơ hội kiếm ăn",
+      "start": 400.06666666666666,
+      "end": 482.1,
+      "start_frame": 12002,
+      "end_frame": 14463
+    },
+    {
+      "id": "c06",
+      "title": "Một con cá thay đổi khi lớn lên",
+      "start": 482.1,
+      "end": 555.5,
+      "start_frame": 14463,
+      "end_frame": 16665
+    },
+    {
+      "id": "c07",
+      "title": "Bằng chứng từ các chuyến lặn",
+      "start": 555.5,
+      "end": 639.8333333333334,
+      "start_frame": 16665,
+      "end_frame": 19195
+    },
+    {
+      "id": "c08",
+      "title": "Điều bộ hàm kể lại",
+      "start": 639.8333333333334,
+      "end": 720.0,
+      "start_frame": 19195,
+      "end_frame": 21600
+    }
+  ],
+  "lufs": -14.5,
+  "true_peak_dbtp": -2.7,
+  "audio_seconds": 55.696374412000296,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "fang0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "fang3",
+      "source": "fang3",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "fang8",
+      "source": "fang8",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "fang1",
+      "source": "fang1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "fang2",
+      "source": "fang2",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1714
+    },
+    {
+      "name": "chapter1",
+      "source": "fang1",
+      "chapter": "c01",
+      "start_frame": 1714,
+      "end_frame": 1834
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 1834,
+      "end_frame": 2074
+    },
+    {
+      "name": "fang2",
+      "source": "fang2",
+      "chapter": "c01",
+      "start_frame": 2074,
+      "end_frame": 2314
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c01",
+      "start_frame": 2314,
+      "end_frame": 2554
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c01",
+      "start_frame": 2554,
+      "end_frame": 2794
+    },
+    {
+      "name": "fang5",
+      "source": "fang5",
+      "chapter": "c01",
+      "start_frame": 2794,
+      "end_frame": 3034
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c01",
+      "start_frame": 3034,
+      "end_frame": 3274
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 3274,
+      "end_frame": 3514
+    },
+    {
+      "name": "fang6",
+      "source": "fang6",
+      "chapter": "c01",
+      "start_frame": 3514,
+      "end_frame": 3754
+    },
+    {
+      "name": "fang7",
+      "source": "fang7",
+      "chapter": "c01",
+      "start_frame": 3754,
+      "end_frame": 3994
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c01",
+      "start_frame": 3994,
+      "end_frame": 4097
+    },
+    {
+      "name": "chapter2",
+      "source": "fang2",
+      "chapter": "c02",
+      "start_frame": 4097,
+      "end_frame": 4217
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4217,
+      "end_frame": 4457
+    },
+    {
+      "name": "fang1",
+      "source": "fang1",
+      "chapter": "c02",
+      "start_frame": 4457,
+      "end_frame": 4697
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4697,
+      "end_frame": 4937
+    },
+    {
+      "name": "fang2",
+      "source": "fang2",
+      "chapter": "c02",
+      "start_frame": 4937,
+      "end_frame": 5177
+    },
+    {
+      "name": "fang5",
+      "source": "fang5",
+      "chapter": "c02",
+      "start_frame": 5177,
+      "end_frame": 5417
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5417,
+      "end_frame": 5657
+    },
+    {
+      "name": "fang8",
+      "source": "fang8",
+      "chapter": "c02",
+      "start_frame": 5657,
+      "end_frame": 5897
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5897,
+      "end_frame": 6137
+    },
+    {
+      "name": "fang6",
+      "source": "fang6",
+      "chapter": "c02",
+      "start_frame": 6137,
+      "end_frame": 6377
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c02",
+      "start_frame": 6377,
+      "end_frame": 6554
+    },
+    {
+      "name": "chapter3",
+      "source": "jaw0",
+      "chapter": "c03",
+      "start_frame": 6554,
+      "end_frame": 6674
+    },
+    {
+      "name": "jawdiagram",
+      "source": "jawdiagram",
+      "chapter": "c03",
+      "start_frame": 6674,
+      "end_frame": 6914
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c03",
+      "start_frame": 6914,
+      "end_frame": 7154
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c03",
+      "start_frame": 7154,
+      "end_frame": 7394
+    },
+    {
+      "name": "jawfacts",
+      "source": "jawfacts",
+      "chapter": "c03",
+      "start_frame": 7394,
+      "end_frame": 7634
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c03",
+      "start_frame": 7634,
+      "end_frame": 7874
+    },
+    {
+      "name": "jawdiagram",
+      "source": "jawdiagram",
+      "chapter": "c03",
+      "start_frame": 7874,
+      "end_frame": 8114
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c03",
+      "start_frame": 8114,
+      "end_frame": 8354
+    },
+    {
+      "name": "jaw5",
+      "source": "jaw5",
+      "chapter": "c03",
+      "start_frame": 8354,
+      "end_frame": 8594
+    },
+    {
+      "name": "jawfacts",
+      "source": "jawfacts",
+      "chapter": "c03",
+      "start_frame": 8594,
+      "end_frame": 8834
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c03",
+      "start_frame": 8834,
+      "end_frame": 9074
+    },
+    {
+      "name": "fang9",
+      "source": "fang9",
+      "chapter": "c03",
+      "start_frame": 9074,
+      "end_frame": 9314
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c03",
+      "start_frame": 9314,
+      "end_frame": 9506
+    },
+    {
+      "name": "chapter4",
+      "source": "fang3",
+      "chapter": "c04",
+      "start_frame": 9506,
+      "end_frame": 9626
+    },
+    {
+      "name": "senses",
+      "source": "senses",
+      "chapter": "c04",
+      "start_frame": 9626,
+      "end_frame": 9866
+    },
+    {
+      "name": "fang0",
+      "source": "fang0",
+      "chapter": "c04",
+      "start_frame": 9866,
+      "end_frame": 10106
+    },
+    {
+      "name": "fang6",
+      "source": "fang6",
+      "chapter": "c04",
+      "start_frame": 10106,
+      "end_frame": 10346
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c04",
+      "start_frame": 10346,
+      "end_frame": 10586
+    },
+    {
+      "name": "senses",
+      "source": "senses",
+      "chapter": "c04",
+      "start_frame": 10586,
+      "end_frame": 10826
+    },
+    {
+      "name": "fang7",
+      "source": "fang7",
+      "chapter": "c04",
+      "start_frame": 10826,
+      "end_frame": 11066
+    },
+    {
+      "name": "fang5",
+      "source": "fang5",
+      "chapter": "c04",
+      "start_frame": 11066,
+      "end_frame": 11306
+    },
+    {
+      "name": "fang9",
+      "source": "fang9",
+      "chapter": "c04",
+      "start_frame": 11306,
+      "end_frame": 11546
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c04",
+      "start_frame": 11546,
+      "end_frame": 11786
+    },
+    {
+      "name": "senses",
+      "source": "senses",
+      "chapter": "c04",
+      "start_frame": 11786,
+      "end_frame": 12002
+    },
+    {
+      "name": "chapter5",
+      "source": "fang4",
+      "chapter": "c05",
+      "start_frame": 12002,
+      "end_frame": 12122
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 12122,
+      "end_frame": 12362
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c05",
+      "start_frame": 12362,
+      "end_frame": 12602
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c05",
+      "start_frame": 12602,
+      "end_frame": 12842
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c05",
+      "start_frame": 12842,
+      "end_frame": 13082
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c05",
+      "start_frame": 13082,
+      "end_frame": 13322
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 13322,
+      "end_frame": 13562
+    },
+    {
+      "name": "prey3",
+      "source": "prey3",
+      "chapter": "c05",
+      "start_frame": 13562,
+      "end_frame": 13802
+    },
+    {
+      "name": "fang5",
+      "source": "fang5",
+      "chapter": "c05",
+      "start_frame": 13802,
+      "end_frame": 14042
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c05",
+      "start_frame": 14042,
+      "end_frame": 14282
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c05",
+      "start_frame": 14282,
+      "end_frame": 14463
+    },
+    {
+      "name": "chapter6",
+      "source": "fang5",
+      "chapter": "c06",
+      "start_frame": 14463,
+      "end_frame": 14583
+    },
+    {
+      "name": "young",
+      "source": "young",
+      "chapter": "c06",
+      "start_frame": 14583,
+      "end_frame": 14823
+    },
+    {
+      "name": "fang7",
+      "source": "fang7",
+      "chapter": "c06",
+      "start_frame": 14823,
+      "end_frame": 15063
+    },
+    {
+      "name": "young",
+      "source": "young",
+      "chapter": "c06",
+      "start_frame": 15063,
+      "end_frame": 15303
+    },
+    {
+      "name": "fang1",
+      "source": "fang1",
+      "chapter": "c06",
+      "start_frame": 15303,
+      "end_frame": 15543
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c06",
+      "start_frame": 15543,
+      "end_frame": 15783
+    },
+    {
+      "name": "fang3",
+      "source": "fang3",
+      "chapter": "c06",
+      "start_frame": 15783,
+      "end_frame": 16023
+    },
+    {
+      "name": "young",
+      "source": "young",
+      "chapter": "c06",
+      "start_frame": 16023,
+      "end_frame": 16263
+    },
+    {
+      "name": "fang2",
+      "source": "fang2",
+      "chapter": "c06",
+      "start_frame": 16263,
+      "end_frame": 16503
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c06",
+      "start_frame": 16503,
+      "end_frame": 16665
+    },
+    {
+      "name": "chapter7",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 16665,
+      "end_frame": 16785
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 16785,
+      "end_frame": 17025
+    },
+    {
+      "name": "rov1",
+      "source": "rov1",
+      "chapter": "c07",
+      "start_frame": 17025,
+      "end_frame": 17265
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c07",
+      "start_frame": 17265,
+      "end_frame": 17505
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c07",
+      "start_frame": 17505,
+      "end_frame": 17745
+    },
+    {
+      "name": "rov2",
+      "source": "rov2",
+      "chapter": "c07",
+      "start_frame": 17745,
+      "end_frame": 17985
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 17985,
+      "end_frame": 18225
+    },
+    {
+      "name": "fang5",
+      "source": "fang5",
+      "chapter": "c07",
+      "start_frame": 18225,
+      "end_frame": 18465
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c07",
+      "start_frame": 18465,
+      "end_frame": 18705
+    },
+    {
+      "name": "rov0",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 18705,
+      "end_frame": 18945
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c07",
+      "start_frame": 18945,
+      "end_frame": 19135
+    },
+    {
+      "name": "fang6",
+      "source": "fang6",
+      "chapter": "c07",
+      "start_frame": 19135,
+      "end_frame": 19195
+    },
+    {
+      "name": "chapter8",
+      "source": "fang6",
+      "chapter": "c08",
+      "start_frame": 19195,
+      "end_frame": 19315
+    },
+    {
+      "name": "jawfacts",
+      "source": "jawfacts",
+      "chapter": "c08",
+      "start_frame": 19315,
+      "end_frame": 19555
+    },
+    {
+      "name": "fang2",
+      "source": "fang2",
+      "chapter": "c08",
+      "start_frame": 19555,
+      "end_frame": 19795
+    },
+    {
+      "name": "senses",
+      "source": "senses",
+      "chapter": "c08",
+      "start_frame": 19795,
+      "end_frame": 20035
+    },
+    {
+      "name": "fang4",
+      "source": "fang4",
+      "chapter": "c08",
+      "start_frame": 20035,
+      "end_frame": 20275
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c08",
+      "start_frame": 20275,
+      "end_frame": 20515
+    },
+    {
+      "name": "fang9",
+      "source": "fang9",
+      "chapter": "c08",
+      "start_frame": 20515,
+      "end_frame": 20755
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 20755,
+      "end_frame": 20995
+    },
+    {
+      "name": "fang1",
+      "source": "fang1",
+      "chapter": "c08",
+      "start_frame": 20995,
+      "end_frame": 21235
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 21235,
+      "end_frame": 21475
+    },
+    {
+      "name": "fang7",
+      "source": "fang7",
+      "chapter": "c08",
+      "start_frame": 21475,
+      "end_frame": 21600
+    }
+  ],
+  "source_plates": [
+    "fang0",
+    "fang1",
+    "fang2",
+    "fang3",
+    "fang4",
+    "fang5",
+    "fang6",
+    "fang7",
+    "fang8",
+    "fang9",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "jaw5",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "prey4",
+    "rov0",
+    "rov1",
+    "rov2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
