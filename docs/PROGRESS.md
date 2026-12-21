@@ -171,3 +171,7 @@
 ### 21/12 — Lô nhánh Dot, khung 02:30 ICT: BC018 (pilot BD-L086)
 - **BC018**: thêm biến thiên xám be nhẹ ở hai kích cỡ cho mặt trầm tích; rõ nhất ở góc cao. Ba góc ảnh trước/sau đã mở. Giữ nguyên vị trí đèn, đá, lưới đáy và góc máy. Vẫn thiếu chi tiết hạt sát đáy, bóng tiếp xúc, mặt cắt đối chiếu và mẫu động. Không nâng điểm, **0 đạt mới**; không dùng như dữ liệu địa hình.
 - `test-assets.mjs BC018 BC005 BC003`, `test-ocean.mjs` và kiểm riêng màu chạy lặp, hữu hạn, hình học/đèn không đổi đều PASS. FAST/CPU 1,584 s, 23.272 tam giác/góc. [Ảnh và JSON](../previews/dot-20261221-0230). Không sửa phim, Matrix, workflow hay main.
+
+### 21/12 — Lô nhánh Dot, khung 07:30 ICT: BC002
+- **BC002**: chỉ sửa JSON xem trước. Toàn cảnh nhìn vào lối giữa các cụm, máy thấp thấy gốc bám và phao khí, góc cao nhìn rõ cụm lá thay vì khoảng đáy trống. Sương tiệp màu xanh và tách lớp rõ hơn. Không đổi hình học, giống loài, ánh sáng hay chuyển động. Vẫn còn đáy trơn, bóng cứng và tỷ lệ không theo khảo sát; **chưa đạt**, không nâng điểm phim.
+- Mở đủ ba ảnh trước/sau, test-assets BC002/BC001/BC003, test-ocean 27 cấu hình PASS. FAST/CPU 1,178 s, 81.192 tam giác/góc. Kiểm riêng JSON trên bản main e4a264a ở máy cục bộ: PASS, ảnh ra cùng bố cục; không ghi main. [Ảnh/JSON](../previews/dot-20261221-0730). Một cải thiện, 0 mã mới đạt.
