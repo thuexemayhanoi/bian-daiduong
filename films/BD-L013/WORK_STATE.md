@@ -1,3 +1,3 @@
 # BD-L013 — IN_PROGRESS
 
-- Nghiên cứu hoàn tất: Cavanaugh et al. 1981 Science, Nussbaumer et al. 2006 Nature, NOAA, MBARI và tổng quan hóa sinh; không dùng nhiệt độ chất lưu làm nhiệt độ giun. 14 chương/112 đoạn tiếng Việt; storyboard 840s. CGI SV013/BC006, 32 plate 960×540/15fps, 8 nhóm, tán đỏ/ống cố định, plume khoáng, không bơi; giọng Thiện Minh CPU 4 phần. Launch workflow chỉ trung gian MKV/WAV/JPG/log; chưa file cuối. Giữ lock, không lặp run.
+- Voice run 50901290148, render run 50901289754 (source e5945c1969604e3110f4edba1217fd917ec344b9), đều in_progress. Mix/edit/QA/SEO scripts compiled; khôi phục REPRODUCE.md. Chưa có file cuối, chờ artifact, không chạy lại job thành công.
