@@ -117,16 +117,21 @@ for(const id of ids){
    }
    console.log(id,'minimum sampled arm separation',gap);assert(gap>.001);
  }
- if(['SV009','SV010'].includes(id)){
-   const body=g.getObjectByName('demersal-body'),end=g.getObjectByName('caudal');
-   const fins=g.getObjectsByProperty('name','pectoral');
+ if(['SV009','SV010','SV022','SV023'].includes(id)){
+   const whale=id==='SV022'||id==='SV023';
+   const body=g.getObjectByName(whale?'cetacean-body':'demersal-body');
+   const end=g.getObjectByName(whale?'fluke-joint':'caudal');
+   const fins=g.getObjectsByProperty('name',whale?'whale-flipper':'pectoral');
+   if(whale)assert.equal(g.getObjectsByProperty('name','fluke-lobe').length,2);
    assert.equal(fins.length,2);
    const ray=new THREE.Raycaster(),down=new THREE.Vector3(0,-1,0);
    let count=0;
    for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
      tick(i/24,action);g.updateMatrixWorld(true);
      assert(body.geometry.attributes.position.array.every(Number.isFinite));
-     for(const joint of [...fins,end]){
+     const bumps=g.getObjectsByProperty('name','knuckle');
+     assert.equal(bumps.length,id==='SV023'?6:0);
+     for(const joint of [...fins,end,...bumps]){
        const c=joint.getWorldPosition(new THREE.Vector3());
        ray.set(c.clone().addScaledVector(down,-1),down);
        const top=ray.intersectObject(body)[0];
@@ -135,7 +140,7 @@ for(const id of ids){
        if(top && bottom && top.point.y>c.y && bottom.point.y<c.y)count++;
      }
    }
-   console.log(id,'fin roots inside body',count);assert.equal(count,288);
+   console.log(id,'attachment points inside body',count);assert.equal(count,id==='SV023'?864:288);
  }
  if(id==='SV011'||id==='SV012'){
    const find=name=>g.getObjectsByProperty('name',name);
@@ -204,13 +209,19 @@ for(const id of ids){
    console.log(id,'foot box gap, vertical range',gap,lowest,highest);
    assert(gap>0 && highest-lowest>.02);
  }
- if(id==='SV015'){
-   const arms=g.getObjectsByProperty('name','helmet-tentacle');
-   assert.equal(arms.length,12);
+ if(id==='SV015'||id==='SV016'){
+   const atolla=id==='SV016';
+   const arms=g.getObjectsByProperty('name',atolla?'marginal':'helmet-tentacle');
+   assert.equal(arms.length,atolla?20:12);
+   if(atolla){
+     const long=g.getObjectsByProperty('name','trailer');
+     assert.equal(long.length,1);
+     arms.push(long[0]);
+   }
    let gap=Infinity;
    for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
      tick(i/24,action);g.updateMatrixWorld(true);
-     for(let j=0;j<=38;j++){
+     for(let j=0;j<=(atolla?40:38);j++){
        const ring=[];
        for(const arm of arms){
          const pos=arm.geometry.attributes.position;
@@ -222,6 +233,33 @@ for(const id of ids){
      }
    }
    console.log(id,'minimum clearance at matching tentacle stations',gap);assert(gap>.05);
+ }
+ if(id==='SV017'){
+   const find=name=>g.getObjectsByProperty('name',name);
+   for(const [name,n] of [['kiwa-leg',6],['kiwa-arm',2],['pincer',4],['setae',4]])assert.equal(find(name).length,n);
+   let gap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     for(const arm of find('kiwa-arm')){
+       const [a,b]=arm.getObjectsByProperty('name','pincer').map(m=>new THREE.Box3().setFromObject(m,true));
+       gap=Math.min(gap,Math.max(a.min.x-b.max.x,b.min.x-a.max.x));
+     }
+   }
+   console.log(id,'minimum pincer box gap',gap);assert(gap>.002);
+ }
+ if(id==='SV018'){
+   const mantle=g.getObjectByName('mantle'),shell=g.getObjectByName('iron-shell');
+   assert.equal(g.getObjectsByProperty('name','sclerite').length,276);
+   const p=shell.geometry.attributes.position,v=new THREE.Vector3();
+   let minOverlap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     const intoMantle=mantle.matrixWorld.clone().invert().multiply(shell.matrixWorld);
+     let inside=0;
+     for(let j=0;j<p.count;j++)if(v.fromBufferAttribute(p,j).applyMatrix4(intoMantle).lengthSq()<1)inside++;
+     minOverlap=Math.min(minOverlap,inside);
+   }
+   console.log(id,'minimum shell vertices inside mantle',minOverlap);assert(minOverlap>0);
  }
  if(id==='PT011'){
    assert.equal(g.userData.displayOnly,true);

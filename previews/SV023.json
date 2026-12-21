@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.863,
+  "elapsed_sec": 5.144,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    5704,
-    5704,
-    5704,
-    5704,
-    5704,
-    5704
+    42992,
+    42992,
+    42992,
+    42992,
+    42992,
+    42992
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.3951970878250806,
+      0.56214682103203
+    ],
+    "area": [
+      2465,
+      4752
+    ],
+    "meanEncodedLuma": [
+      87.96987643420546,
+      93.18813717065395
+    ],
+    "maxFrameLumaStep": 0.3855272245137513,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đầu hình hộp, miệng mảnh và lỗ thở lệch trái; đuôi ngang và vây nhỏ. Bề mặt còn ít nếp, mắt/hàm thiếu chi tiết và mép fluke mỏng.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7188012258168672
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Trán vuông, hàm dưới hẹp. Ánh lướt trên thân xám làm rõ nếp da, bóng phía dưới còn thấy mắt và mép hàm. Hàng gù đi theo đuôi, nhịp nếp da còn đều.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV023.jpg",
+  "rounds": [
+    "4,897 s dựng lại trán và hàm, thêm nếp da",
+    "5,144 s hạ gù và buộc theo đường cong thân"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "c952061f4b2344b462a717f2d54f7a4758f7b9fc7ebb98b3ac1821dc515dee50",
+    "mean_luma_0_12_23": [
+      68.728,
+      68.63,
+      68.402
+    ],
+    "max_mean_luma_step": 0.0354,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

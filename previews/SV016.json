@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.007,
+  "elapsed_sec": 7.13,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    25488,
-    25488,
-    25488,
-    25488,
-    25488,
-    25488
+    48776,
+    48776,
+    48776,
+    48776,
+    48776,
+    48776
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.54122841458911,
+      0.578738928992085
+    ],
+    "area": [
+      1307,
+      1570
+    ],
+    "meanEncodedLuma": [
+      90.02865281638618,
+      95.00182867132864
+    ],
+    "maxFrameLumaStep": 1.0997568432634068,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Chuông dạng đĩa, nếp xuyên tâm và một xúc tu kéo dài. Chưa đối chiếu loài cụ thể, mẫu xúc tu trông đồng đều; không dựng hoặc tuyên bố kiểu phát quang ngoài bằng chứng.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.776957335962208
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Chuông đỏ dẹt co theo nhịp, viền sáng nổi các gờ, thấy bóng lõi qua lớp ngoài. Xúc tu dài nằm trọn khung, có chồng hình chiếu lúc nghiêng. Chưa mô phỏng phát quang.",
+  "not_applicable": "Kiến trúc và bóng trên đáy N/A vì sứa trôi trong cột nước.",
+  "before": "../docs/qa/before/SV016.jpg",
+  "rounds": [
+    "6,486 s thay đĩa và xúc tu",
+    "14,606 s tăng sáng xúc tu dài"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "fffa25fffcdad3b7a76bbdc351e9c154a2a5ece22686655c9d7e3cec15de6bd7",
+    "mean_luma_0_12_23": [
+      67.397,
+      67.492,
+      67.672
+    ],
+    "max_mean_luma_step": 0.0297,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

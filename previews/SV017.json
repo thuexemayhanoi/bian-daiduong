@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.21,
+  "elapsed_sec": 5.306,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    20200,
-    20200,
-    20200,
-    20200,
-    20200,
-    20200
+    31208,
+    31208,
+    31208,
+    31208,
+    31208,
+    31208
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.46201974511505756,
+      0.561766007153821
+    ],
+    "area": [
+      3296,
+      5646
+    ],
+    "meanEncodedLuma": [
+      139.41465733212897,
+      158.80425798604745
+    ],
+    "maxFrameLumaStep": 1.3961206992573807,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Càng có ngón gập, lông tơ phủ rõ, chân khớp riêng. Thân còn trơn và chiều dài càng/tơ chưa đo theo mẫu Kiwa; cần điều chỉnh ánh sáng ngà.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7873151501548062
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Đèn bù thấp giữ sắc ngà, thấy bóng các chân dưới giáp. Càng và chân lệch pha, hai chùm tơ vẫn tách khi xoay. Tơ mảnh còn lấp lánh ở đầu, bước tại chỗ.",
+  "not_applicable": "Kiến trúc, bơi và bóng trên đáy N/A vì thử sinh vật đáy riêng trên nền màu. Cần kiểm tiếp xúc với đá khi ghép cảnh.",
+  "before": "../docs/qa/before/SV017.jpg",
+  "rounds": [
+    "10,905 s thay càng, tơ và giáp",
+    "6,140 s sửa chân cuối và đèn",
+    "9,126 s nới sợi tơ và phân vùng mai"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "18b4ae7ea415177d26fc40d67478a0619f8c6757656adc60371b60b72855f560",
+    "mean_luma_0_12_23": [
+      72.981,
+      73.321,
+      73.392
+    ],
+    "max_mean_luma_step": 0.0474,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
