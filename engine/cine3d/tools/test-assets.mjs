@@ -404,6 +404,74 @@ for(const id of ids){
      }
    }
  }
+ if(id==='SV025'){
+   const get=n=>g.getObjectsByProperty('name',n);
+   const arms=get('short-arm'),long=get('tentacle'),clubs=get('tentacle-club');
+   assert.equal(arms.length,8);assert.equal(long.length,2);assert.equal(clubs.length,2);
+   assert.equal(get('colossal-fin').length,2);
+   for(const club of clubs)assert.equal(club.getObjectsByProperty('name','swivel').length,24);
+   const zSize=o=>new THREE.Box3().setFromObject(o).getSize(new THREE.Vector3()).z;
+   const ratio=zSize(get('colossal-mantle')[0])/zSize(g);
+   console.log(id,'mantle length / total',ratio);assert(ratio>.43&&ratio<.48);
+   let gap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let f=0;f<48;f++){
+     tick(f/24,action);
+     for(let step=0;step<110;step++){
+       const z=.13+.01*step,prior=[];
+       for(const o of arms.concat(long)){
+         const p=o.geometry.attributes.position,end=p.getZ(p.count-1);
+         if(z>end)continue;
+         const idx=(p.count/14-1)*(z-p.getZ(0))/(end-p.getZ(0));
+         const a=Math.floor(idx)*14,b=Math.min(p.count-14,a+14);
+         const get=i=>new THREE.Vector3().fromBufferAttribute(p,a+i).lerp(new THREE.Vector3().fromBufferAttribute(p,b+i),idx%1);
+         const center=get(0).lerp(get(7),.5),radius=center.distanceTo(get(0));
+         for(const old of prior)gap=Math.min(gap,center.distanceTo(old.center)-radius-old.radius);
+         prior.push({center,radius});
+       }
+     }
+   }
+   console.log(id,'arm gap past crown',gap);assert(gap>0);
+ }
+ if(['SV026','SV027','SV028','SV029'].includes(id)){
+   const find=n=>g.getObjectsByProperty('name',n);
+   const shark=id==='SV026'||id==='SV027',sail=id==='SV029';
+   const body=find('pelagic-skin')[0],fin=find('caudal-lobe');
+   assert.equal(find('pectoral').length,2);assert.equal(fin.length,2);
+   assert.equal(find('operculum-or-slit').length,shark?10:2);
+   assert.equal(find('pelvic').length,id==='SV028'?0:2);
+   const size=m=>new THREE.Box3().setFromObject(m,true).getSize(new THREE.Vector3());
+   if(id==='SV027'){
+     const ratio=size(find('cephalofoil')[0]).x/size(g).z;
+     console.log(id,'head width / total length',ratio);assert(ratio>.23&&ratio<.27);
+   }
+   if(!shark){
+     const p=body.geometry.attributes.position;
+     const box=new THREE.Box3(),v=new THREE.Vector3();
+     for(let i=0;i<p.count;i++)if(Math.abs(p.getZ(i)-1.14)<.014)box.expandByPoint(v.fromBufferAttribute(p,i));
+     const b=box.getSize(v),ratio=b.x/b.y;
+     console.log(id,'bill section width / height',ratio);assert(sail?Math.abs(ratio-1)<.06:ratio>2.6&&ratio<3.4);
+   }
+   let low=Infinity,high=-Infinity,closed=0,open=0;
+   for(const action of ['cruise','attack_surge'])for(let f=0;f<48;f++){
+     tick(f/24,action);g.updateMatrixWorld(true);
+     const x=fin[0].geometry.attributes.position.getX(54*18);
+     low=Math.min(low,x);high=Math.max(high,x);
+     for(const m of [...fin,...find('pectoral'),...find('sail')]){
+       assert(m.geometry.attributes.position.array.every(Number.isFinite));
+       assert(m.geometry.boundingBox.intersectsBox(body.geometry.boundingBox));
+     }
+     if(sail){
+       const cloth=find('sail')[0],p=cloth.geometry.attributes.position;
+       let height=0;
+       for(let j=0;j<p.count;j+=39)height=Math.max(height,p.getY(j+38)-p.getY(j));
+       if(f===0)closed=height;
+       if(f===24)open=height;
+       if(f===47)assert(Math.abs(height-closed)<.01);
+     }
+   }
+   console.log(id,'lateral tip travel',high-low);assert(high-low>.55);
+   if(sail){console.log(id,'sail folded and raised',closed,open);assert(open>.58&&closed<.13);}
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));

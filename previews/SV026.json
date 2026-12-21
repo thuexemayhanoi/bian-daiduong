@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.884,
+  "elapsed_sec": 5.148,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8320,
-    8320,
-    8320,
-    8320,
-    8320,
-    8320
+    34976,
+    34976,
+    34976,
+    34976,
+    34976,
+    34976
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4583609468020359,
+      0.5548511139336219
+    ],
+    "area": [
+      1824,
+      3694
+    ],
+    "meanEncodedLuma": [
+      107.21525469432267,
+      119.39707640029945
+    ],
+    "maxFrameLumaStep": 1.9432512514484301,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đầu tù hơn, sọc tối tích hợp thân và đuôi lệch. Sọc còn nhòe theo sắc độ; cần đối chiếu tuổi/độ nhạt và tiết diện hơn.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7746396137158653
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mõm tù, mang có bóng hẹp, dải sáng lưng và bụng kem giữ được vằn khi đổi góc. Thùy đuôi trên dài có khía. Vằn hơi đều, chỉ minh họa cá còn hiện sọc.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV026.jpg",
+  "rounds": [
+    "5,106 s thay thân, sọc, mang và đuôi",
+    "5,152 s đổi nền, góc máy và thước",
+    "5,148 s sửa gốc vây ngực và đèn viền"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "b8a1b90ab8b172bea9467eaf39e07f6b35d8bff79f80bd0132440536a8351dbc",
+    "mean_luma_0_12_23": [
+      46.603,
+      47.752,
+      47.63
+    ],
+    "max_mean_luma_step": 0.1199,
+    "pixels_luma_lt_3": 9,
+    "pixels_any_channel_ge_250": 0
+  }
 }

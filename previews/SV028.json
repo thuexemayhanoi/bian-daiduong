@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.714,
+  "elapsed_sec": 4.731,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    6584,
-    6584,
-    6584,
-    6584,
-    6584,
-    6584
+    34032,
+    34032,
+    34032,
+    34032,
+    34032,
+    34032
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4823031859641302,
+      0.5569307733367785
+    ],
+    "area": [
+      1068,
+      3286
+    ],
+    "meanEncodedLuma": [
+      99.47572725604209,
+      111.1473857490857
+    ],
+    "maxFrameLumaStep": 1.9937851797647994,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Mỏ dài dẹt, đuôi trăng khuyết, vây ngực lượn. Chuyển nối mỏ-vòm và gốc vây vẫn sắc; thiếu bằng chứng tiết diện mẫu Xiphias.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7782192676578668
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Dải sáng bạc chạy trên mỏ liền thân. Vây và bóng cạnh bụng tách nền khi đuôi đổi hướng. Chóp mỏ rất mảnh khi nhìn chính diện, nên dùng thêm góc chéo.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV028.jpg",
+  "rounds": [
+    "3,965 s dựng mỏ liền, sửa hàm dưới",
+    "3,863 s đổi đuôi và nền tối, vây hậu môn rõ hơn",
+    "4,731 s tăng phản sáng mỏ và đổi gốc vây"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "1213bc0a179fa1182429d4b0617cbda4338879c12b2ee01798ce54684c4edc82",
+    "mean_luma_0_12_23": [
+      44.609,
+      45.948,
+      46.417
+    ],
+    "max_mean_luma_step": 0.1807,
+    "pixels_luma_lt_3": 26,
+    "pixels_any_channel_ge_250": 0
+  }
 }

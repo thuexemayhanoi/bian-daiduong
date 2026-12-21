@@ -358,3 +358,28 @@
 
 - 4,897 s dựng lại trán và hàm, thêm nếp da · 5,144 s hạ gù và buộc theo đường cong thân. Phần đầu tới mắt khoảng 0,80 trên chiều dài 2,93 đơn vị. Lỗ thở phía trước lệch trái. Kiểm 864/864 điểm bám qua 96 tư thế bằng tia hai chiều cho cặp vây, gốc đuôi và sáu gù. FAST CPU 5.144 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv023). Trán vuông, hàm dưới hẹp. Ánh lướt trên thân xám làm rõ nếp da, bóng phía dưới còn thấy mắt và mép hàm. Hàng gù đi theo đuôi, nhịp nếp da còn đều.
 - Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Đã chạy thêm test-assets đủ 161 mã. Tính cả lô này có 48 đạt, 108 cần sửa hoặc kiểm, 5 chờ nghe. Tiếp theo SV025–029. API 0.
+
+### Lô 9 · SV025
+
+- 6,304 s dựng lại thân và vòng tay · 6,41 s nới vây, phát hiện tay giao xúc tu · 6,537 s đưa gốc xúc tu vào trong, giảm độ xoắn. Tham chiếu Te Papa, tám tay dài khác nhau (0,85–1,15 m), hai xúc tu cỡ 2,1 m tính cả chùy, 24 móc xoay trong hai hàng mỗi chùy. Mẫu 4,5 m có áo dọc trục chiếm 47,74%. Kiểm 110 tiết diện ngoài gốc chung qua 96 tư thế, khoảng hở giữa các ống tay tối thiểu 0,00469 đơn vị. Chưa kiểm riêng tiếp xúc giác hút. FAST CPU 6.537 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv025). Mắt tách rõ, nếp sáng trên áo đỏ và bóng giữa các tay, thấy đủ chiều dài khi quạt vây. Hai chùy có lúc chồng hình chiếu. Chuyển động móc chỉ minh họa, không kết luận mực chủ động điều khiển từng móc.
+- Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Lô 8 vào main ở 9c76817 qua [#21](https://github.com/thuexemayhanoi/bian-daiduong/pull/21).
+
+### Lô 9 · SV026
+
+- 5,106 s thay thân, sọc, mang và đuôi · 5,152 s đổi nền, góc máy và thước · 5,148 s sửa gốc vây ngực và đèn viền. So hình FAO, cao thân 0,40 trên chiều dài 3,02 đơn vị, vây lưng đầu ở khoảng một phần ba tính từ mõm. Mười khe mang. 96 tư thế cho khoảng dịch ngang chóp đuôi 1,028 đơn vị. Độ đậm của sọc giảm theo tuổi, không dùng mẫu để xác định tuổi. FAST CPU 5.148 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv026). Mõm tù, mang có bóng hẹp, dải sáng lưng và bụng kem giữ được vằn khi đổi góc. Thùy đuôi trên dài có khía. Vằn hơi đều, chỉ minh họa cá còn hiện sọc.
+- Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 9 · SV027
+
+- 4,93 s dựng lại đầu và mắt · 4,774 s chỉnh độ cong vây và thước · 5,588 s đặt lại gốc vây, tăng tách nền. Chọn dáng trưởng thành, bờ trước gần thẳng, có khía giữa. Bề ngang phần đầu 24,71% chiều dài toàn mẫu, trong khoảng 23–27% tham khảo. Mười khe mang. Chóp đuôi dịch ngang 1,028 đơn vị qua 96 tư thế. FAST CPU 5.588 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv027). Ánh sáng xiên làm rõ sống đầu rộng, bóng dưới mắt bên và khía nông. Vây lưng cao cong, đuôi sau có lúc sẫm khi quay xa đèn. Tư thế bơi ngang, chưa thử bơi nghiêng kéo dài.
+- Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 9 · SV028
+
+- 3,965 s dựng mỏ liền, sửa hàm dưới · 3,863 s đổi đuôi và nền tối, vây hậu môn rõ hơn · 4,731 s tăng phản sáng mỏ và đổi gốc vây. Dáng trưởng thành với mỏ dài dẹt và không có vây bụng, thùy đuôi gần đối xứng. Tỉ lệ ngang trên cao ở tiết diện z≈1,14 là 2,99 trong mẫu. Đây là lựa chọn tạo hình theo dạng bầu dục dẹt. Dịch ngang chóp đuôi 0,778 đơn vị qua 96 tư thế. FAST CPU 4.731 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv028). Dải sáng bạc chạy trên mỏ liền thân. Vây và bóng cạnh bụng tách nền khi đuôi đổi hướng. Chóp mỏ rất mảnh khi nhìn chính diện, nên dùng thêm góc chéo.
+- Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 9 · SV029
+
+- 4,876 s dựng mỏ tròn, hai vây bụng và vây cờ · 5,128 s giảm gợn trên màng và đổi nền · 6,828 s đổi độ sáng mỏ, gốc vây và góc trên. Tỉ lệ ngang trên cao của mỏ ở z≈1,14 là 0,997. Hai vây bụng dài. Chiều cao vây cờ trong mẫu từ 0,115 khi cụp tới 0,606 khi mở, vượt chiều cao thân 0,336. Đo mở và khép ở 0, 1 và 1,96 giây trong cả hai động tác. Dịch ngang chóp đuôi 0,778 đơn vị. FAST CPU 6.828 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv029). Vây xanh mở rõ trên nền tối, mép lưng có bóng và phản sáng nhẹ, mỏ luôn trong khung. Thấy cả chu kỳ cụp, mở và cụp lại. Tia mảnh còn nhiễu nhẹ khi xoay, vây cụp chưa ép sát hẳn.
+- Đã qua test-assets SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 53 đạt, 103 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV030–034. Chi phí API 0.
