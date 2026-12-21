@@ -1,0 +1,32 @@
+name: BD-L002 narration film 06
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-voice-06.yml','films/BD-L002/lines.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Measured CPU voice
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/voice"
+          python -m pip install --disable-pip-version-check "vieneu==3.9.0" "tokenizers==0.22.2" "huggingface_hub==0.36.0"
+          python films/BD-L021/narrate.py films/BD-L002/lines.json "$RUNNER_TEMP/voice" 2>&1 | tee "$RUNNER_TEMP/voice/narration.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L002-narration
+          path: ${{ runner.temp }}/voice
+          retention-days: 7
+          if-no-files-found: warn

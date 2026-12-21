@@ -55,3 +55,7 @@ ffprobe -v error -show_streams -show_format FILM-mobile.mp4
 ffmpeg -v error -i FILM-mobile.mp4 -f null -
 ```
 Thay tên file thật. Kiểm tra ảnh subtitle, thời lượng, âm thanh, dung lượng. Dùng bản 540p như bản xem; không thay master 1080p. Nếu bản mobile/audio chưa đạt, sửa rồi mới giao.
+
+## 21/12/2026 — Chủ dự án yêu cầu tiếp lô 02
+- Đã nhận chỉ thị mở lô 02, chỉ dựng từng bản phim dài để duyệt, vẫn HOLD QA biên tập pilot, chưa có số liệu D7/D14, không công bố hay tự chạy hàng loạt. Lô 02 gồm 06 BD-L002 (12 phút), 07 BD-L003 (13), 08 BD-L004 (11), 09 BD-L005 (14), 10 BD-L006 (9). Giữ nguyên Matrix (lô gốc và lô giao khác nhau).
+- BD-L002: nghiên cứu MBARI/Australian Museum/NOAA/Smithsonian, kịch bản 128 câu, kế hoạch 9 chương, workflow TTS Thiện Minh CPU. Chưa master, chưa giao. Bắt đầu render CGI tham chiếu SV002. Không sửa workbook cho tới khi đủ năm phim của lô.

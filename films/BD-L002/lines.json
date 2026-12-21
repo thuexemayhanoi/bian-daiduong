@@ -1,0 +1,787 @@
+{
+  "id": "BD-L002",
+  "title": "Cá răng nanh: Bộ hàm đáng sợ của vùng biển tối",
+  "voice": "Thiện Minh",
+  "status": "DRAFT; editorial review required",
+  "chapters": {
+    "c00": "01. Gương mặt trong bóng tối",
+    "c01": "02. Nhỏ hơn vẻ ngoài",
+    "c02": "03. Từ tầng chạng vạng đến tầng đêm",
+    "c03": "04. Bí mật hai chiếc nanh",
+    "c04": "05. Cảm nhận khi mắt không nhìn rõ",
+    "c05": "06. Một cơ hội kiếm ăn",
+    "c06": "07. Một con cá thay đổi khi lớn lên",
+    "c07": "08. Bằng chứng từ các chuyến lặn",
+    "c08": "09. Điều bộ hàm kể lại"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Hãy tưởng tượng ánh đèn của một thiết bị dưới biển bất ngờ soi vào một gương mặt.",
+      "sub": "Hãy tưởng tượng ánh đèn của một thiết bị dưới biển bất ngờ soi vào một gương mặt."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Trong ánh sáng hẹp, những chiếc răng dài nổi lên trước một cái đầu to và tối màu.",
+      "sub": "Trong ánh sáng hẹp, những chiếc răng dài nổi lên trước một cái đầu to và tối màu."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Cơ thể phía sau cái đầu lại ngắn đến mức hình ảnh khiến ta khó đoán kích thước thật.",
+      "sub": "Cơ thể phía sau cái đầu lại ngắn đến mức hình ảnh khiến ta khó đoán kích thước thật."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Đây không phải sinh vật trong truyền thuyết, cũng không phải một con quái vật khổng lồ.",
+      "sub": "Đây không phải sinh vật trong truyền thuyết, cũng không phải một con quái vật khổng lồ."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Nó là cá răng nanh, tên khoa học A-nô-pờ-lô-gát-tơ coóc-nu-ta, một loài cá sống giữa cột nước đại dương.",
+      "sub": "Nó là cá răng nanh, tên khoa học Anoplogaster cornuta, một loài cá sống giữa cột nước đại dương."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Những cảnh bạn nhìn thấy được dựng bằng mô hình ba chiều, để giải thích cấu trúc và môi trường sống.",
+      "sub": "Những cảnh bạn nhìn thấy được dựng bằng mô hình ba chiều, để giải thích cấu trúc và môi trường sống."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Điều đáng chú ý nhất là hai chiếc nanh dài ở phía trước hàm dưới.",
+      "sub": "Điều đáng chú ý nhất là hai chiếc nanh dài ở phía trước hàm dưới."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Nếu răng dài như vậy, bằng cách nào con cá có thể khép hàm mà không tự làm tổn thương mình?",
+      "sub": "Nếu răng dài như vậy, bằng cách nào con cá có thể khép hàm mà không tự làm tổn thương mình?"
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Câu trả lời nằm trong một đặc điểm giải phẫu rất đặc biệt.",
+      "sub": "Câu trả lời nằm trong một đặc điểm giải phẫu rất đặc biệt."
+    },
+    {
+      "id": "l009",
+      "ch": "c00",
+      "vo": "Trước khi tìm hiểu bộ hàm, chúng ta hãy đặt sinh vật này vào đúng tỷ lệ.",
+      "sub": "Trước khi tìm hiểu bộ hàm, chúng ta hãy đặt sinh vật này vào đúng tỷ lệ."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Ảnh cận cảnh có thể tạo cảm giác cá răng nanh là một kẻ săn mồi đồ sộ.",
+      "sub": "Ảnh cận cảnh có thể tạo cảm giác cá răng nanh là một kẻ săn mồi đồ sộ."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Nhưng theo Bảo tàng Ô-xtrây-li-a, loài cá này có thể dài khoảng mười bảy xen ti mét.",
+      "sub": "Nhưng theo Bảo tàng Australia, loài cá này có thể dài khoảng mười bảy xen ti mét."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Hồ sơ của Viện nghiên cứu em-ba-ri ghi kích thước tối đa khoảng mười tám xen ti mét.",
+      "sub": "Hồ sơ của Viện nghiên cứu MBARI ghi kích thước tối đa khoảng mười tám xen ti mét."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Hai nguồn cho chúng ta cùng một bức tranh, đó là một con cá khá nhỏ.",
+      "sub": "Hai nguồn cho chúng ta cùng một bức tranh, đó là một con cá khá nhỏ."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Trên thước đo, khoảng chiều dài ấy chỉ lớn hơn đôi chút so với một chiếc bút thông thường.",
+      "sub": "Trên thước đo, khoảng chiều dài ấy chỉ lớn hơn đôi chút so với một chiếc bút thông thường."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Không nên lấy chiều dài của mẫu dựng ba chiều để thay cho kích thước mẫu vật ngoài tự nhiên.",
+      "sub": "Không nên lấy chiều dài của mẫu dựng ba chiều để thay cho kích thước mẫu vật ngoài tự nhiên."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Phần đầu lớn, chiếm một tỷ lệ đáng kể trong toàn bộ đường viền cơ thể.",
+      "sub": "Phần đầu lớn, chiếm một tỷ lệ đáng kể trong toàn bộ đường viền cơ thể."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Thân tương đối ngắn và sâu, thu hẹp dần về phía đuôi.",
+      "sub": "Thân tương đối ngắn và sâu, thu hẹp dần về phía đuôi."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Vây và đuôi vẫn đảm nhiệm việc giúp cá đổi hướng và giữ vị trí trong nước.",
+      "sub": "Vây và đuôi vẫn đảm nhiệm việc giúp cá đổi hướng và giữ vị trí trong nước."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Cá trưởng thành có màu nâu sẫm tới gần như đen, thay vì những màu rực rỡ.",
+      "sub": "Cá trưởng thành có màu nâu sẫm tới gần như đen, thay vì những màu rực rỡ."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Bảo tàng Ô-xtrây-li-a mô tả lớp vảy nhỏ có đặc điểm gai nhám.",
+      "sub": "Bảo tàng Australia mô tả lớp vảy nhỏ có đặc điểm gai nhám."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Những chi tiết nhỏ như vậy khó nhận ra khi chúng ta chỉ nhìn thoáng qua một hình ảnh tối.",
+      "sub": "Những chi tiết nhỏ như vậy khó nhận ra khi chúng ta chỉ nhìn thoáng qua một hình ảnh tối."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Trên mô hình tham chiếu, bề mặt được đơn giản hóa để nhìn rõ đường viền của đầu và thân.",
+      "sub": "Trên mô hình tham chiếu, bề mặt được đơn giản hóa để nhìn rõ đường viền của đầu và thân."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Nó không phải là bản quét của mẫu vật, và các góc cận không thể dùng để đo từng chiếc răng.",
+      "sub": "Nó không phải là bản quét của mẫu vật, và các góc cận không thể dùng để đo từng chiếc răng."
+    },
+    {
+      "id": "l024",
+      "ch": "c01",
+      "vo": "Tên gọi cá răng nanh mô tả đúng đặc điểm nổi bật, nhưng không nói rằng loài cá này săn mọi sinh vật.",
+      "sub": "Tên gọi cá răng nanh mô tả đúng đặc điểm nổi bật, nhưng không nói rằng loài cá này săn mọi sinh vật."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Để hiểu vì sao hình dáng ấy hữu ích, hãy đi xuống theo chiều sâu của đại dương.",
+      "sub": "Để hiểu vì sao hình dáng ấy hữu ích, hãy đi xuống theo chiều sâu của đại dương."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Ánh sáng tự nhiên mạnh nhất ở phần nước phía gần mặt biển.",
+      "sub": "Ánh sáng tự nhiên mạnh nhất ở phần nước phía gần mặt biển."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Theo cách phân tầng của nô-a, hai trăm đến một nghìn mét là vùng chạng vạng.",
+      "sub": "Theo cách phân tầng của NOAA, hai trăm đến một nghìn mét là vùng chạng vạng."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Ở vùng này, ánh sáng từ trên cao yếu dần khi nước hấp thụ và tán xạ nó.",
+      "sub": "Ở vùng này, ánh sáng từ trên cao yếu dần khi nước hấp thụ và tán xạ nó."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Xuống sâu hơn một nghìn mét, ánh sáng mặt trời không còn chiếu tới vùng nước theo cách thông thường.",
+      "sub": "Xuống sâu hơn một nghìn mét, ánh sáng mặt trời không còn chiếu tới vùng nước theo cách thông thường."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Tầng đêm kéo dài từ khoảng một nghìn đến bốn nghìn mét.",
+      "sub": "Tầng đêm kéo dài từ khoảng một nghìn đến bốn nghìn mét."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Mốc phân tầng mang ý nghĩa sinh thái, không phải những hàng rào cứng mà động vật không thể vượt qua.",
+      "sub": "Mốc phân tầng mang ý nghĩa sinh thái, không phải những hàng rào cứng mà động vật không thể vượt qua."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Hồ sơ của Viện nghiên cứu em-ba-ri ghi khoảng độ sâu của cá răng nanh là năm trăm đến hai nghìn một trăm mét.",
+      "sub": "Hồ sơ của Viện nghiên cứu MBARI ghi khoảng độ sâu của cá răng nanh là năm trăm đến hai nghìn một trăm mét."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Khoảng độ sâu đó trải qua một phần vùng chạng vạng và một phần tầng đêm.",
+      "sub": "Khoảng độ sâu đó trải qua một phần vùng chạng vạng và một phần tầng đêm."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Đây là khoảng tham chiếu của nguồn, không phải giới hạn sinh lý tuyệt đối của mọi cá thể.",
+      "sub": "Đây là khoảng tham chiếu của nguồn, không phải giới hạn sinh lý tuyệt đối của mọi cá thể."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Cá răng nanh sống giữa cột nước, không nhất thiết nằm sát đáy để tìm mồi.",
+      "sub": "Cá răng nanh sống giữa cột nước, không nhất thiết nằm sát đáy để tìm mồi."
+    },
+    {
+      "id": "l036",
+      "ch": "c02",
+      "vo": "Xung quanh nó có thể là những khoảng nước tối với các sinh vật nhỏ chuyển động qua lại.",
+      "sub": "Xung quanh nó có thể là những khoảng nước tối với các sinh vật nhỏ chuyển động qua lại."
+    },
+    {
+      "id": "l037",
+      "ch": "c02",
+      "vo": "Khi thiết bị lặn bật đèn, các hạt trong nước và bề mặt cá mới hiện rõ trước camera.",
+      "sub": "Khi thiết bị lặn bật đèn, các hạt trong nước và bề mặt cá mới hiện rõ trước camera."
+    },
+    {
+      "id": "l038",
+      "ch": "c02",
+      "vo": "Việc chúng ta nhìn thấy một con cá dưới ánh đèn không có nghĩa môi trường đó tràn ngập ánh sáng.",
+      "sub": "Việc chúng ta nhìn thấy một con cá dưới ánh đèn không có nghĩa môi trường đó tràn ngập ánh sáng."
+    },
+    {
+      "id": "l039",
+      "ch": "c02",
+      "vo": "Cả nhiệt độ, áp suất và khả năng tiếp cận thức ăn đều là phần quan trọng của bối cảnh biển sâu.",
+      "sub": "Cả nhiệt độ, áp suất và khả năng tiếp cận thức ăn đều là phần quan trọng của bối cảnh biển sâu."
+    },
+    {
+      "id": "l040",
+      "ch": "c03",
+      "vo": "Bây giờ hãy đưa góc quan sát lại gần phần miệng của cá răng nanh.",
+      "sub": "Bây giờ hãy đưa góc quan sát lại gần phần miệng của cá răng nanh."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Hai hàm có nhiều răng nhọn, và các răng phía trước nổi bật hơn những chiếc khác.",
+      "sub": "Hai hàm có nhiều răng nhọn, và các răng phía trước nổi bật hơn những chiếc khác."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Ở cá trưởng thành, hai chiếc nanh dài ở phía trước hàm dưới là chi tiết đáng chú ý.",
+      "sub": "Ở cá trưởng thành, hai chiếc nanh dài ở phía trước hàm dưới là chi tiết đáng chú ý."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Khi hàm dưới chuyển động lên, đầu nhọn của răng cần có khoảng trống tương ứng.",
+      "sub": "Khi hàm dưới chuyển động lên, đầu nhọn của răng cần có khoảng trống tương ứng."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Nếu không có khoảng trống, chiếc răng có thể cản trở chuyển động của hàm.",
+      "sub": "Nếu không có khoảng trống, chiếc răng có thể cản trở chuyển động của hàm."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Bảo tàng Ô-xtrây-li-a mô tả hai hốc đặc biệt nằm trên vòm miệng.",
+      "sub": "Bảo tàng Australia mô tả hai hốc đặc biệt nằm trên vòm miệng."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Khi hàm khép, hai nanh dưới đi vào những hốc này.",
+      "sub": "Khi hàm khép, hai nanh dưới đi vào những hốc này."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Hãy hình dung đó là một cấu trúc ăn khớp, nhưng ở đây đó là giải phẫu của cơ thể sống.",
+      "sub": "Hãy hình dung đó là một cấu trúc ăn khớp, nhưng ở đây đó là giải phẫu của cơ thể sống."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Sơ đồ đang thể hiện nguyên lý của răng và hốc nhận răng, không phải ảnh nội soi từ cá thật.",
+      "sub": "Sơ đồ đang thể hiện nguyên lý của răng và hốc nhận răng, không phải ảnh nội soi từ cá thật."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Hốc nằm ở phía trên đường đi của nanh, thay vì một hàng răng thứ hai nằm chắn phía trước.",
+      "sub": "Hốc nằm ở phía trên đường đi của nanh, thay vì một hàng răng thứ hai nằm chắn phía trước."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Vì vậy, vấn đề không chỉ là răng dài bao nhiêu, mà còn là cách hàm và phần đầu bố trí tương đối với nhau.",
+      "sub": "Vì vậy, vấn đề không chỉ là răng dài bao nhiêu, mà còn là cách hàm và phần đầu bố trí tương đối với nhau."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "nô-a lưu ý rằng ngay cả với các hốc thích nghi, miệng của cá vẫn không thể đóng kín hoàn toàn.",
+      "sub": "NOAA lưu ý rằng ngay cả với các hốc thích nghi, miệng của cá vẫn không thể đóng kín hoàn toàn."
+    },
+    {
+      "id": "l052",
+      "ch": "c03",
+      "vo": "Không nên yêu cầu mô hình há rồi đóng chặt như một chiếc kẹp cơ khí hoàn hảo.",
+      "sub": "Không nên yêu cầu mô hình há rồi đóng chặt như một chiếc kẹp cơ khí hoàn hảo."
+    },
+    {
+      "id": "l053",
+      "ch": "c03",
+      "vo": "Các nanh dài tạo hiệu ứng thị giác mạnh, nhưng điều quan trọng hơn là vai trò khi cá tiếp xúc với thức ăn.",
+      "sub": "Các nanh dài tạo hiệu ứng thị giác mạnh, nhưng điều quan trọng hơn là vai trò khi cá tiếp xúc với thức ăn."
+    },
+    {
+      "id": "l054",
+      "ch": "c03",
+      "vo": "Một chiếc răng nhọn có thể giúp chặn đường trượt của con mồi trong khoang miệng.",
+      "sub": "Một chiếc răng nhọn có thể giúp chặn đường trượt của con mồi trong khoang miệng."
+    },
+    {
+      "id": "l055",
+      "ch": "c03",
+      "vo": "Toàn bộ cấu trúc, gồm cả hàm, khớp và các răng khác, cùng tham gia vào quá trình giữ mồi.",
+      "sub": "Toàn bộ cấu trúc, gồm cả hàm, khớp và các răng khác, cùng tham gia vào quá trình giữ mồi."
+    },
+    {
+      "id": "l056",
+      "ch": "c03",
+      "vo": "Hình minh họa chỉ cho thấy vị trí tương đối và hướng chuyển động, không tái tạo lực cắn thực tế.",
+      "sub": "Hình minh họa chỉ cho thấy vị trí tương đối và hướng chuyển động, không tái tạo lực cắn thực tế."
+    },
+    {
+      "id": "l057",
+      "ch": "c03",
+      "vo": "Không có số đo lực cắn nào được suy ra từ ảnh cận cảnh hay kích thước chiếc răng.",
+      "sub": "Không có số đo lực cắn nào được suy ra từ ảnh cận cảnh hay kích thước chiếc răng."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Trong vùng nước tối, một động vật chỉ dựa vào hình ảnh rõ nét có thể gặp nhiều hạn chế.",
+      "sub": "Trong vùng nước tối, một động vật chỉ dựa vào hình ảnh rõ nét có thể gặp nhiều hạn chế."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Cá răng nanh trưởng thành có đôi mắt tương đối nhỏ so với cái đầu.",
+      "sub": "Cá răng nanh trưởng thành có đôi mắt tương đối nhỏ so với cái đầu."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Nhưng kích thước mắt không phải là phép đo trực tiếp khả năng nhìn của một cá thể.",
+      "sub": "Nhưng kích thước mắt không phải là phép đo trực tiếp khả năng nhìn của một cá thể."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Theo em-ba-ri, các nhà nghiên cứu cho rằng cá có thị giác hạn chế và rất nhạy với tín hiệu cơ học trong nước.",
+      "sub": "Theo MBARI, các nhà nghiên cứu cho rằng cá có thị giác hạn chế và rất nhạy với tín hiệu cơ học trong nước."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Hãy chú ý một đường nổi chạy dọc theo bên thân.",
+      "sub": "Hãy chú ý một đường nổi chạy dọc theo bên thân."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Đây là vùng đường bên, một hệ thống cảm giác đặc trưng ở nhiều loài cá.",
+      "sub": "Đây là vùng đường bên, một hệ thống cảm giác đặc trưng ở nhiều loài cá."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Khi một vật chuyển động trong nước, nó tạo ra những thay đổi nhỏ trong môi trường xung quanh.",
+      "sub": "Khi một vật chuyển động trong nước, nó tạo ra những thay đổi nhỏ trong môi trường xung quanh."
+    },
+    {
+      "id": "l065",
+      "ch": "c04",
+      "vo": "Đường bên có thể giúp cá nhận biết một phần những biến đổi ấy.",
+      "sub": "Đường bên có thể giúp cá nhận biết một phần những biến đổi ấy."
+    },
+    {
+      "id": "l066",
+      "ch": "c04",
+      "vo": "Hình ảnh các đường gợn trên sơ đồ chỉ biểu thị khái niệm, không phải sóng thật ghi được từ cá.",
+      "sub": "Hình ảnh các đường gợn trên sơ đồ chỉ biểu thị khái niệm, không phải sóng thật ghi được từ cá."
+    },
+    {
+      "id": "l067",
+      "ch": "c04",
+      "vo": "Cá không nhất thiết cần nhìn rõ từng chi tiết của một sinh vật để nhận ra có chuyển động gần mình.",
+      "sub": "Cá không nhất thiết cần nhìn rõ từng chi tiết của một sinh vật để nhận ra có chuyển động gần mình."
+    },
+    {
+      "id": "l068",
+      "ch": "c04",
+      "vo": "Hình dáng miệng, vây ngắn và màu loang của cá khiến các nhà nghiên cứu đề xuất khả năng chờ mồi tới gần.",
+      "sub": "Hình dáng miệng, vây ngắn và màu loang của cá khiến các nhà nghiên cứu đề xuất khả năng chờ mồi tới gần."
+    },
+    {
+      "id": "l069",
+      "ch": "c04",
+      "vo": "Đó là diễn giải từ đặc điểm của loài, chứ chưa phải khẳng định về mọi cuộc săn trong tự nhiên.",
+      "sub": "Đó là diễn giải từ đặc điểm của loài, chứ chưa phải khẳng định về mọi cuộc săn trong tự nhiên."
+    },
+    {
+      "id": "l070",
+      "ch": "c04",
+      "vo": "Các chiến lược kiếm ăn có thể khác nhau khi môi trường, kích thước hay trạng thái của cá thay đổi.",
+      "sub": "Các chiến lược kiếm ăn có thể khác nhau khi môi trường, kích thước hay trạng thái của cá thay đổi."
+    },
+    {
+      "id": "l071",
+      "ch": "c04",
+      "vo": "Một góc máy ở ngang thân cho thấy đường bên chạy trên một cơ thể ngắn và thu hẹp về đuôi.",
+      "sub": "Một góc máy ở ngang thân cho thấy đường bên chạy trên một cơ thể ngắn và thu hẹp về đuôi."
+    },
+    {
+      "id": "l072",
+      "ch": "c04",
+      "vo": "Điều thú vị là bộ răng chỉ là một trong nhiều hệ thống giúp con cá tồn tại ở biển sâu.",
+      "sub": "Điều thú vị là bộ răng chỉ là một trong nhiều hệ thống giúp con cá tồn tại ở biển sâu."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Nguồn em-ba-ri ghi thức ăn của cá răng nanh gồm cá khác và giáp xác.",
+      "sub": "Nguồn MBARI ghi thức ăn của cá răng nanh gồm cá khác và giáp xác."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "nô-a cũng mô tả tác dụng của răng dài khi giữ những con mồi trơn, chẳng hạn mực.",
+      "sub": "NOAA cũng mô tả tác dụng của răng dài khi giữ những con mồi trơn, chẳng hạn mực."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Trong môi trường mà nguồn thức ăn có thể phân bố không đều, một cuộc gặp với thức ăn là cơ hội đáng giá.",
+      "sub": "Trong môi trường mà nguồn thức ăn có thể phân bố không đều, một cuộc gặp với thức ăn là cơ hội đáng giá."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Ở đây chúng ta chỉ dùng mô hình cá nhỏ và giáp xác làm đối tượng tham chiếu cho mạch kể.",
+      "sub": "Ở đây chúng ta chỉ dùng mô hình cá nhỏ và giáp xác làm đối tượng tham chiếu cho mạch kể."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Không phải mọi sinh vật nhỏ đi qua đều là thức ăn của cá răng nanh.",
+      "sub": "Không phải mọi sinh vật nhỏ đi qua đều là thức ăn của cá răng nanh."
+    },
+    {
+      "id": "l078",
+      "ch": "c05",
+      "vo": "Một sinh vật khác có thể di chuyển trong những lớp nước gần cá mà không xảy ra tương tác.",
+      "sub": "Một sinh vật khác có thể di chuyển trong những lớp nước gần cá mà không xảy ra tương tác."
+    },
+    {
+      "id": "l079",
+      "ch": "c05",
+      "vo": "Cá răng nanh có thể nhận được tín hiệu khi đối tượng đi đủ gần.",
+      "sub": "Cá răng nanh có thể nhận được tín hiệu khi đối tượng đi đủ gần."
+    },
+    {
+      "id": "l080",
+      "ch": "c05",
+      "vo": "Nếu tiếp cận được, chiếc miệng rộng và các nanh có thể góp phần giữ con mồi không trượt ra ngoài.",
+      "sub": "Nếu tiếp cận được, chiếc miệng rộng và các nanh có thể góp phần giữ con mồi không trượt ra ngoài."
+    },
+    {
+      "id": "l081",
+      "ch": "c05",
+      "vo": "Nhưng việc có bộ răng dài không bảo đảm mọi lần kiếm ăn đều thành công.",
+      "sub": "Nhưng việc có bộ răng dài không bảo đảm mọi lần kiếm ăn đều thành công."
+    },
+    {
+      "id": "l082",
+      "ch": "c05",
+      "vo": "Hàm mở ở một góc cận cảnh không chứng minh được con cá đang chuẩn bị tấn công.",
+      "sub": "Hàm mở ở một góc cận cảnh không chứng minh được con cá đang chuẩn bị tấn công."
+    },
+    {
+      "id": "l083",
+      "ch": "c05",
+      "vo": "Có sự khác biệt giữa quan sát một tư thế và chứng minh ý nghĩa của tư thế đó.",
+      "sub": "Có sự khác biệt giữa quan sát một tư thế và chứng minh ý nghĩa của tư thế đó."
+    },
+    {
+      "id": "l084",
+      "ch": "c05",
+      "vo": "Các nhà khoa học cần kết hợp nhiều quan sát để hiểu hành vi kiếm ăn.",
+      "sub": "Các nhà khoa học cần kết hợp nhiều quan sát để hiểu hành vi kiếm ăn."
+    },
+    {
+      "id": "l085",
+      "ch": "c05",
+      "vo": "Những cảnh chuyển động minh họa không mô phỏng một sự kiện săn mồi cụ thể đã xảy ra.",
+      "sub": "Những cảnh chuyển động minh họa không mô phỏng một sự kiện săn mồi cụ thể đã xảy ra."
+    },
+    {
+      "id": "l086",
+      "ch": "c05",
+      "vo": "Chúng ta tránh dựng cảnh cá nuốt con mồi quá khổ hoặc gán cho nó khả năng chưa được chứng minh.",
+      "sub": "Chúng ta tránh dựng cảnh cá nuốt con mồi quá khổ hoặc gán cho nó khả năng chưa được chứng minh."
+    },
+    {
+      "id": "l087",
+      "ch": "c05",
+      "vo": "Câu hỏi đúng nhất là cấu trúc cơ thể giúp cá tận dụng thức ăn như thế nào, chứ không phải nó đáng sợ đến mức nào.",
+      "sub": "Câu hỏi đúng nhất là cấu trúc cơ thể giúp cá tận dụng thức ăn như thế nào, chứ không phải nó đáng sợ đến mức nào."
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Nếu nhìn một cá thể non và một cá thể trưởng thành, bạn có thể thấy chúng khác nhau bất ngờ.",
+      "sub": "Nếu nhìn một cá thể non và một cá thể trưởng thành, bạn có thể thấy chúng khác nhau bất ngờ."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Bảo tàng Ô-xtrây-li-a mô tả cá non có màu xám nhạt hơn và các gai trên đầu dài.",
+      "sub": "Bảo tàng Australia mô tả cá non có màu xám nhạt hơn và các gai trên đầu dài."
+    },
+    {
+      "id": "l090",
+      "ch": "c06",
+      "vo": "Cá trưởng thành sẫm màu hơn, với bộ răng nổi bật và hình dạng đầu khác.",
+      "sub": "Cá trưởng thành sẫm màu hơn, với bộ răng nổi bật và hình dạng đầu khác."
+    },
+    {
+      "id": "l091",
+      "ch": "c06",
+      "vo": "Hồ sơ bảo tàng cho biết cá non bắt đầu giống cá trưởng thành khi dài khoảng tám xen ti mét.",
+      "sub": "Hồ sơ bảo tàng cho biết cá non bắt đầu giống cá trưởng thành khi dài khoảng tám xen ti mét."
+    },
+    {
+      "id": "l092",
+      "ch": "c06",
+      "vo": "Đây là đặc điểm mô tả sự thay đổi hình thái, không phải ngày sinh hay tuổi chính xác.",
+      "sub": "Đây là đặc điểm mô tả sự thay đổi hình thái, không phải ngày sinh hay tuổi chính xác."
+    },
+    {
+      "id": "l093",
+      "ch": "c06",
+      "vo": "Chế độ ăn cũng thay đổi trong quá trình phát triển.",
+      "sub": "Chế độ ăn cũng thay đổi trong quá trình phát triển."
+    },
+    {
+      "id": "l094",
+      "ch": "c06",
+      "vo": "Theo nguồn bảo tàng, cá non ăn giáp xác, còn cá trưởng thành ăn cá.",
+      "sub": "Theo nguồn bảo tàng, cá non ăn giáp xác, còn cá trưởng thành ăn cá."
+    },
+    {
+      "id": "l095",
+      "ch": "c06",
+      "vo": "Sự khác biệt này có thể giải thích vì sao một hình dạng cơ thể nhất định phù hợp ở một giai đoạn sống.",
+      "sub": "Sự khác biệt này có thể giải thích vì sao một hình dạng cơ thể nhất định phù hợp ở một giai đoạn sống."
+    },
+    {
+      "id": "l096",
+      "ch": "c06",
+      "vo": "Nhưng chúng ta không nên giả định mọi cá non cùng lớn ở một độ sâu hay cùng tốc độ.",
+      "sub": "Nhưng chúng ta không nên giả định mọi cá non cùng lớn ở một độ sâu hay cùng tốc độ."
+    },
+    {
+      "id": "l097",
+      "ch": "c06",
+      "vo": "Sự chênh lệch rõ rệt từng khiến các nhà phân loại ở thế kỷ mười chín mô tả cá non như một loài khác.",
+      "sub": "Sự chênh lệch rõ rệt từng khiến các nhà phân loại ở thế kỷ mười chín mô tả cá non như một loài khác."
+    },
+    {
+      "id": "l098",
+      "ch": "c06",
+      "vo": "Việc đối chiếu các mẫu vật và giai đoạn phát triển giúp hiểu rằng ngoại hình không luôn bất biến suốt đời.",
+      "sub": "Việc đối chiếu các mẫu vật và giai đoạn phát triển giúp hiểu rằng ngoại hình không luôn bất biến suốt đời."
+    },
+    {
+      "id": "l099",
+      "ch": "c06",
+      "vo": "Trong tập này, mô hình trưởng thành không được sử dụng giả làm mô hình cá non.",
+      "sub": "Trong tập này, mô hình trưởng thành không được sử dụng giả làm mô hình cá non."
+    },
+    {
+      "id": "l100",
+      "ch": "c06",
+      "vo": "Sơ đồ chữ sẽ phân biệt hai giai đoạn thay vì dựng những thay đổi giải phẫu chưa được đo trực tiếp.",
+      "sub": "Sơ đồ chữ sẽ phân biệt hai giai đoạn thay vì dựng những thay đổi giải phẫu chưa được đo trực tiếp."
+    },
+    {
+      "id": "l101",
+      "ch": "c07",
+      "vo": "Quan sát một con cá nhỏ di chuyển trong cột nước sâu không phải là việc dễ dàng.",
+      "sub": "Quan sát một con cá nhỏ di chuyển trong cột nước sâu không phải là việc dễ dàng."
+    },
+    {
+      "id": "l102",
+      "ch": "c07",
+      "vo": "Các nhà nghiên cứu có thể dùng thiết bị lặn điều khiển từ xa gắn camera và đèn.",
+      "sub": "Các nhà nghiên cứu có thể dùng thiết bị lặn điều khiển từ xa gắn camera và đèn."
+    },
+    {
+      "id": "l103",
+      "ch": "c07",
+      "vo": "Những thiết bị đó cho phép ghi nhận hình dạng, độ sâu và bối cảnh của một lần gặp.",
+      "sub": "Những thiết bị đó cho phép ghi nhận hình dạng, độ sâu và bối cảnh của một lần gặp."
+    },
+    {
+      "id": "l104",
+      "ch": "c07",
+      "vo": "Trên trang giới thiệu thiết bị Ven-ta-na, em-ba-ri công bố hình ảnh cá răng nanh ở vịnh Mon-tơ-rây.",
+      "sub": "Trên trang giới thiệu thiết bị Ventana, MBARI công bố hình ảnh cá răng nanh ở vịnh Monterey."
+    },
+    {
+      "id": "l105",
+      "ch": "c07",
+      "vo": "Camera ghi nhận con cá ở độ sâu khoảng bảy trăm ba mươi lăm mét dưới mặt biển.",
+      "sub": "Camera ghi nhận con cá ở độ sâu khoảng bảy trăm ba mươi lăm mét dưới mặt biển."
+    },
+    {
+      "id": "l106",
+      "ch": "c07",
+      "vo": "Đó là một điểm quan sát cụ thể, nằm trong vùng chạng vạng.",
+      "sub": "Đó là một điểm quan sát cụ thể, nằm trong vùng chạng vạng."
+    },
+    {
+      "id": "l107",
+      "ch": "c07",
+      "vo": "Nó chứng minh loài cá xuất hiện ở vị trí của lần ghi nhận, chứ không phải loài chỉ sống ở độ sâu đó.",
+      "sub": "Nó chứng minh loài cá xuất hiện ở vị trí của lần ghi nhận, chứ không phải loài chỉ sống ở độ sâu đó."
+    },
+    {
+      "id": "l108",
+      "ch": "c07",
+      "vo": "Một mẫu vật khác tại Bảo tàng Ô-xtrây-li-a dài một trăm linh chín mi li mét theo chiều dài chuẩn.",
+      "sub": "Một mẫu vật khác tại Bảo tàng Australia dài một trăm linh chín mi li mét theo chiều dài chuẩn."
+    },
+    {
+      "id": "l109",
+      "ch": "c07",
+      "vo": "Mẫu được thu trong chuyến Noóc-fan ở vùng biển phía nam đảo Noó-phốc vào tháng năm năm hai nghìn không trăm lẻ ba.",
+      "sub": "Mẫu được thu trong chuyến NORFANZ ở vùng biển phía nam đảo Norfolk vào tháng năm năm hai nghìn không trăm lẻ ba."
+    },
+    {
+      "id": "l110",
+      "ch": "c07",
+      "vo": "Phạm vi kéo lưới được ghi là từ mặt nước đến một nghìn hai trăm bảy mươi lăm mét.",
+      "sub": "Phạm vi kéo lưới được ghi là từ mặt nước đến một nghìn hai trăm bảy mươi lăm mét."
+    },
+    {
+      "id": "l111",
+      "ch": "c07",
+      "vo": "Không thể lấy đáy của khoảng kéo lưới làm độ sâu chính xác của con cá.",
+      "sub": "Không thể lấy đáy của khoảng kéo lưới làm độ sâu chính xác của con cá."
+    },
+    {
+      "id": "l112",
+      "ch": "c07",
+      "vo": "Khi một mẫu vật được giữ trong bộ sưu tập, nhà nghiên cứu có thể xem xét răng và hình dạng với nhiều góc nhìn.",
+      "sub": "Khi một mẫu vật được giữ trong bộ sưu tập, nhà nghiên cứu có thể xem xét răng và hình dạng với nhiều góc nhìn."
+    },
+    {
+      "id": "l113",
+      "ch": "c07",
+      "vo": "Camera dưới nước cho biết thêm về vị trí và môi trường mà một cá thể xuất hiện.",
+      "sub": "Camera dưới nước cho biết thêm về vị trí và môi trường mà một cá thể xuất hiện."
+    },
+    {
+      "id": "l114",
+      "ch": "c07",
+      "vo": "Hai loại thông tin bổ sung cho nhau, nhưng đều có giới hạn riêng.",
+      "sub": "Hai loại thông tin bổ sung cho nhau, nhưng đều có giới hạn riêng."
+    },
+    {
+      "id": "l115",
+      "ch": "c07",
+      "vo": "Những lần quan sát còn ít giúp nhắc chúng ta rằng dữ liệu về hành vi ngoài tự nhiên chưa đầy đủ.",
+      "sub": "Những lần quan sát còn ít giúp nhắc chúng ta rằng dữ liệu về hành vi ngoài tự nhiên chưa đầy đủ."
+    },
+    {
+      "id": "l116",
+      "ch": "c08",
+      "vo": "Cá răng nanh có kích thước nhỏ, dù gương mặt của nó dễ tạo cảm giác khác hẳn.",
+      "sub": "Cá răng nanh có kích thước nhỏ, dù gương mặt của nó dễ tạo cảm giác khác hẳn."
+    },
+    {
+      "id": "l117",
+      "ch": "c08",
+      "vo": "Ở phần sâu của đại dương, cơ thể này kết hợp nhiều đặc điểm thay vì chỉ dựa vào sức mạnh của răng.",
+      "sub": "Ở phần sâu của đại dương, cơ thể này kết hợp nhiều đặc điểm thay vì chỉ dựa vào sức mạnh của răng."
+    },
+    {
+      "id": "l118",
+      "ch": "c08",
+      "vo": "Cặp nanh dưới dài và những hốc tương ứng ở vòm miệng là một ví dụ rõ về cấu trúc giải phẫu thích nghi.",
+      "sub": "Cặp nanh dưới dài và những hốc tương ứng ở vòm miệng là một ví dụ rõ về cấu trúc giải phẫu thích nghi."
+    },
+    {
+      "id": "l119",
+      "ch": "c08",
+      "vo": "Mắt, đường bên và hình dạng cơ thể cũng góp phần vào cách cá tiếp xúc với môi trường.",
+      "sub": "Mắt, đường bên và hình dạng cơ thể cũng góp phần vào cách cá tiếp xúc với môi trường."
+    },
+    {
+      "id": "l120",
+      "ch": "c08",
+      "vo": "Sự thay đổi từ cá non tới cá trưởng thành cho thấy không nên mô tả một loài chỉ bằng một ảnh duy nhất.",
+      "sub": "Sự thay đổi từ cá non tới cá trưởng thành cho thấy không nên mô tả một loài chỉ bằng một ảnh duy nhất."
+    },
+    {
+      "id": "l121",
+      "ch": "c08",
+      "vo": "Những dữ kiện về độ sâu và mẫu vật cần được gắn với nguồn, để phân biệt điều đã biết với điều còn nghiên cứu.",
+      "sub": "Những dữ kiện về độ sâu và mẫu vật cần được gắn với nguồn, để phân biệt điều đã biết với điều còn nghiên cứu."
+    },
+    {
+      "id": "l122",
+      "ch": "c08",
+      "vo": "Cảnh xi-gi-ai giúp chúng ta nhìn các bộ phận trong không gian ba chiều, nhưng không thay thế ảnh mẫu thật.",
+      "sub": "Cảnh CGI giúp chúng ta nhìn các bộ phận trong không gian ba chiều, nhưng không thay thế ảnh mẫu thật."
+    },
+    {
+      "id": "l123",
+      "ch": "c08",
+      "vo": "Tài liệu tham khảo chính của tập đến từ Viện nghiên cứu em-ba-ri, Bảo tàng Ô-xtrây-li-a, nô-a và X-mít-xô-ni-an.",
+      "sub": "Tài liệu tham khảo chính của tập đến từ Viện nghiên cứu MBARI, Bảo tàng Australia, NOAA và Smithsonian."
+    },
+    {
+      "id": "l124",
+      "ch": "c08",
+      "vo": "Những nguồn đó giúp kiểm tra mốc kích thước, đặc điểm hai chiếc nanh, vùng sống và quan sát ngoài tự nhiên.",
+      "sub": "Những nguồn đó giúp kiểm tra mốc kích thước, đặc điểm hai chiếc nanh, vùng sống và quan sát ngoài tự nhiên."
+    },
+    {
+      "id": "l125",
+      "ch": "c08",
+      "vo": "Đại dương sâu không phải nơi chỉ có những sinh vật khổng lồ bí ẩn.",
+      "sub": "Đại dương sâu không phải nơi chỉ có những sinh vật khổng lồ bí ẩn."
+    },
+    {
+      "id": "l126",
+      "ch": "c08",
+      "vo": "Đôi khi điều kỳ lạ nhất được tìm thấy ở một sinh vật chỉ dài vừa hơn một chiếc bút.",
+      "sub": "Đôi khi điều kỳ lạ nhất được tìm thấy ở một sinh vật chỉ dài vừa hơn một chiếc bút."
+    },
+    {
+      "id": "l127",
+      "ch": "c08",
+      "vo": "Cảm ơn bạn đã đồng hành cùng Bí Ẩn Đại Dương trong chuyến khám phá cá răng nanh hôm nay.",
+      "sub": "Cảm ơn bạn đã đồng hành cùng Bí Ẩn Đại Dương trong chuyến khám phá cá răng nanh hôm nay."
+    }
+  ]
+}

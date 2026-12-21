@@ -1,0 +1,111 @@
+{
+  "id": "BD-L002",
+  "title": "Cá răng nanh: Bộ hàm đáng sợ của vùng biển tối",
+  "target_seconds": 720,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Gương mặt trong bóng tối",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Nhỏ hơn vẻ ngoài",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Từ tầng chạng vạng đến tầng đêm",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Bí mật hai chiếc nanh",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Cảm nhận khi mắt không nhìn rõ",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một cơ hội kiếm ăn",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một con cá thay đổi khi lớn lên",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Bằng chứng từ các chuyến lặn",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Điều bộ hàm kể lại",
+      "asset_ids": [
+        "SV002",
+        "BC004",
+        "BC027",
+        "DH005"
+      ],
+      "camera_notes": "Camera chuyển động thật; nhãn CGI; sơ đồ khái niệm; ánh đèn thiết bị ở tầng đêm",
+      "voice": "Thiện Minh"
+    }
+  ]
+}
