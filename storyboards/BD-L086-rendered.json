@@ -1,0 +1,1235 @@
+{
+  "id": "BD-L086",
+  "title": "Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương?",
+  "duration": 540,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.86,
+  "srt_cues": 134,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Mở: đáy đại dương",
+      "start": 0,
+      "end": 51.5,
+      "start_frame": 0,
+      "end_frame": 1545
+    },
+    {
+      "id": "c01",
+      "title": "Định vị và độ sâu",
+      "start": 51.5,
+      "end": 131.9,
+      "start_frame": 1545,
+      "end_frame": 3957
+    },
+    {
+      "id": "c02",
+      "title": "Áp lực, lạnh và bóng tối",
+      "start": 131.9,
+      "end": 202.53333333333333,
+      "start_frame": 3957,
+      "end_frame": 6076
+    },
+    {
+      "id": "c03",
+      "title": "Hành trình thăm dò",
+      "start": 202.53333333333333,
+      "end": 282.8,
+      "start_frame": 6076,
+      "end_frame": 8484
+    },
+    {
+      "id": "c04",
+      "title": "Cá ốc ở vùng hadal",
+      "start": 282.8,
+      "end": 377.3,
+      "start_frame": 8484,
+      "end_frame": 11319
+    },
+    {
+      "id": "c05",
+      "title": "Giáp xác và chất hữu cơ",
+      "start": 377.3,
+      "end": 454.7,
+      "start_frame": 11319,
+      "end_frame": 13641
+    },
+    {
+      "id": "c06",
+      "title": "Những điều cần nghiên cứu",
+      "start": 454.7,
+      "end": 505.43333333333334,
+      "start_frame": 13641,
+      "end_frame": 15163
+    },
+    {
+      "id": "c07",
+      "title": "Kết và nguồn",
+      "start": 505.43333333333334,
+      "end": 540,
+      "start_frame": 15163,
+      "end_frame": 16200
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4,
+      "end": 8.914291666666667,
+      "text": "Nếu chúng ta bắt đầu từ mặt biển và đi thẳng xuống, ánh sáng dần suy yếu."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 9.490041666666666,
+      "end": 11.98475,
+      "text": "Nước vẫn tiếp tục bao quanh ở mọi phía."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 12.5605,
+      "end": 17.5819375,
+      "text": "Khi đạt những vùng rất sâu, ánh sáng mặt trời không còn soi tới môi trường dưới đáy."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 18.1576875,
+      "end": 22.701458333333335,
+      "text": "Vùng biển sâu nhất được biết đến nằm trong một rãnh ở phía tây Thái Bình Dương."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 23.277208333333334,
+      "end": 27.170729166666668,
+      "text": "Tên của nó là Challenger Deep, thuộc rãnh Mariana."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 27.746479166666667,
+      "end": 30.244479166666668,
+      "text": "Nhưng hãy bắt đầu bằng một câu hỏi chính xác."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 30.820229166666667,
+      "end": 38.72564583333333,
+      "text": "Khi nói về sinh vật sống ở rãnh Mariana, ta có đang nói về sinh vật tại đáy sâu nhất hay ở những độ sâu khác nhau trong rãnh?"
+    },
+    {
+      "id": "l007",
+      "chapter": "c00",
+      "start": 39.30139583333333,
+      "end": 40.980354166666665,
+      "text": "Đây là sự khác biệt quan trọng."
+    },
+    {
+      "id": "l008",
+      "chapter": "c00",
+      "start": 41.556104166666664,
+      "end": 50.192479166666665,
+      "text": "Trong tập phim hôm nay, chúng ta sẽ nhìn vị trí, cách đo độ sâu, các chuyến thăm dò và những bằng chứng về sự sống ở một số phần của rãnh."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 52.792479166666666,
+      "end": 56.0328125,
+      "text": "Rãnh Mariana nằm ở phía tây Thái Bình Dương."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 56.6085625,
+      "end": 62.45010416666667,
+      "text": "NOAA xác định Challenger Deep ở đầu phía nam của rãnh, cách Guam về phía tây nam."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 63.02585416666667,
+      "end": 69.2413125,
+      "text": "Theo NOAA Ocean Service, độ sâu tại Challenger Deep khoảng mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 69.8170625,
+      "end": 73.2455625,
+      "text": "Đó là gần mười một kilômét nước tính từ mặt biển xuống."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 73.8213125,
+      "end": 78.7435625,
+      "text": "Tuy nhiên, một rãnh biển không giống một đường ống mà mọi nơi đều có đáy cao bằng nhau."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 79.3193125,
+      "end": 83.3033125,
+      "text": "Địa hình đáy biển gồm các phần dốc, đồng bằng, núi và những chỗ trũng."
+    },
+    {
+      "id": "l015",
+      "chapter": "c01",
+      "start": 83.8790625,
+      "end": 87.39652083333333,
+      "text": "Ngay trong rãnh, có nhiều vị trí và độ sâu khác nhau."
+    },
+    {
+      "id": "l016",
+      "chapter": "c01",
+      "start": 87.97227083333334,
+      "end": 94.56504166666667,
+      "text": "Vì vậy, câu nói một sinh vật được tìm thấy trong rãnh không tự động có nghĩa nó được tìm thấy tại điểm sâu nhất."
+    },
+    {
+      "id": "l017",
+      "chapter": "c01",
+      "start": 95.14079166666667,
+      "end": 97.72970833333333,
+      "text": "Độ sâu được xác định bằng các phép đo."
+    },
+    {
+      "id": "l018",
+      "chapter": "c01",
+      "start": 98.30545833333333,
+      "end": 102.2938125,
+      "text": "Một phương pháp dùng âm thanh truyền qua nước rồi phản hồi từ đáy."
+    },
+    {
+      "id": "l019",
+      "chapter": "c01",
+      "start": 102.8695625,
+      "end": 110.39139583333333,
+      "text": "Thiết bị dưới biển có thể đo áp suất để suy ra độ sâu, nhưng các phép tính cần xem xét điều kiện nước và những yếu tố khác."
+    },
+    {
+      "id": "l020",
+      "chapter": "c01",
+      "start": 110.96714583333333,
+      "end": 114.95254166666666,
+      "text": "Vị trí của điểm đo và độ chính xác thiết bị cũng ảnh hưởng kết quả."
+    },
+    {
+      "id": "l021",
+      "chapter": "c01",
+      "start": 115.52829166666666,
+      "end": 120.35372916666667,
+      "text": "Các nghiên cứu về Challenger Deep đã đưa ra những kết quả có sai khác nhất định."
+    },
+    {
+      "id": "l022",
+      "chapter": "c01",
+      "start": 120.92947916666667,
+      "end": 124.73322916666666,
+      "text": "Khi đưa số đo lên màn hình, chúng ta ghi rõ nguồn và từ khoảng."
+    },
+    {
+      "id": "l023",
+      "chapter": "c01",
+      "start": 125.30897916666666,
+      "end": 130.60272916666668,
+      "text": "Đây không phải sự mâu thuẫn nhất thiết, vì cách khảo sát và nơi đo không hoàn toàn giống nhau."
+    },
+    {
+      "id": "l024",
+      "chapter": "c02",
+      "start": 133.20272916666667,
+      "end": 135.98347916666665,
+      "text": "Càng đi xuống, cột nước phía trên càng lớn."
+    },
+    {
+      "id": "l025",
+      "chapter": "c02",
+      "start": 136.55922916666665,
+      "end": 139.717375,
+      "text": "Trọng lượng nước tạo áp suất lên mọi vật trong môi trường."
+    },
+    {
+      "id": "l026",
+      "chapter": "c02",
+      "start": 140.293125,
+      "end": 143.4484375,
+      "text": "Thiết bị xuống sâu phải được thiết kế để chịu điều kiện này."
+    },
+    {
+      "id": "l027",
+      "chapter": "c02",
+      "start": 144.0241875,
+      "end": 149.50420833333334,
+      "text": "Cơ thể sinh vật sống ở đó cũng phải hoạt động trong một môi trường không giống điều kiện gần mặt biển."
+    },
+    {
+      "id": "l028",
+      "chapter": "c02",
+      "start": 150.07995833333334,
+      "end": 154.34333333333333,
+      "text": "Ngoài áp suất, ánh sáng và nguồn thức ăn là những đặc điểm quan trọng."
+    },
+    {
+      "id": "l029",
+      "chapter": "c02",
+      "start": 154.91908333333333,
+      "end": 160.8555625,
+      "text": "Khi ánh sáng mặt trời không còn tới được, không thể dựa vào quang hợp tại chỗ như trong các lớp nước sáng."
+    },
+    {
+      "id": "l030",
+      "chapter": "c02",
+      "start": 161.4313125,
+      "end": 168.39160416666667,
+      "text": "Vật chất hữu cơ từ các tầng nước phía trên có thể chìm xuống, trở thành một nguồn thức ăn cho sinh vật ở sâu."
+    },
+    {
+      "id": "l031",
+      "chapter": "c02",
+      "start": 168.96735416666667,
+      "end": 172.4001875,
+      "text": "Môi trường không phải lúc nào cũng giống nhau ở mọi phần đáy."
+    },
+    {
+      "id": "l032",
+      "chapter": "c02",
+      "start": 172.9759375,
+      "end": 180.49502083333334,
+      "text": "Vì vậy, khi thấy một vùng đáy trong cảnh tái dựng, đừng nghĩ màn hình đang cho ta một bản đồ chính xác của toàn bộ Challenger Deep."
+    },
+    {
+      "id": "l033",
+      "chapter": "c02",
+      "start": 181.07077083333334,
+      "end": 186.08310416666666,
+      "text": "Ánh sáng ở đây là ánh sáng minh họa của thiết bị, không phải do mặt trời chiếu đến."
+    },
+    {
+      "id": "l034",
+      "chapter": "c02",
+      "start": 186.65885416666666,
+      "end": 192.96191666666667,
+      "text": "Hạt lơ lửng và địa hình giúp hình dung môi trường, không nói rằng máy quay từng quan sát đúng từng chi tiết đó."
+    },
+    {
+      "id": "l035",
+      "chapter": "c02",
+      "start": 193.53766666666667,
+      "end": 201.24429166666667,
+      "text": "Cách tiếp cận khoa học là phải biết mẫu được lấy ở đâu, độ sâu nào, bằng phương tiện gì và có điều kiện môi trường nào đi kèm."
+    },
+    {
+      "id": "l036",
+      "chapter": "c03",
+      "start": 203.84429166666666,
+      "end": 210.71833333333333,
+      "text": "Năm một nghìn chín trăm sáu mươi, tàu lặn Trieste đưa Jacques Piccard và Don Walsh xuống vùng Challenger Deep."
+    },
+    {
+      "id": "l037",
+      "chapter": "c03",
+      "start": 211.29408333333333,
+      "end": 217.51802083333334,
+      "text": "NOAA ghi nhận đây là một dấu mốc đầu tiên của con người khi trực tiếp tới khu vực sâu nhất đại dương."
+    },
+    {
+      "id": "l038",
+      "chapter": "c03",
+      "start": 218.09377083333334,
+      "end": 225.80391666666668,
+      "text": "Thiết bị nghiên cứu dùng trong một chuyến đi như vậy phải bảo vệ người bên trong trước áp suất nước và cho phép thu thập những quan sát giới hạn."
+    },
+    {
+      "id": "l039",
+      "chapter": "c03",
+      "start": 226.37966666666668,
+      "end": 231.57466666666667,
+      "text": "Không thể so sánh chuyến lặn lịch sử với một chuyến thăm dò hiện đại chỉ bằng một con số."
+    },
+    {
+      "id": "l040",
+      "chapter": "c03",
+      "start": 232.15041666666667,
+      "end": 235.3998125,
+      "text": "Các công cụ khác nhau tạo ra loại dữ liệu khác nhau."
+    },
+    {
+      "id": "l041",
+      "chapter": "c03",
+      "start": 235.9755625,
+      "end": 246.4894375,
+      "text": "Những phương tiện có người lái cho phép quan sát trực tiếp từ bên trong, còn phương tiện hoặc thiết bị tự động hiện đại có thể mang máy quay, bộ cảm biến hoặc dụng cụ lấy mẫu."
+    },
+    {
+      "id": "l042",
+      "chapter": "c03",
+      "start": 247.0651875,
+      "end": 251.0591875,
+      "text": "Một phần nhiệm vụ nghiên cứu là đo chính xác vị trí và độ sâu."
+    },
+    {
+      "id": "l043",
+      "chapter": "c03",
+      "start": 251.6349375,
+      "end": 257.30122916666664,
+      "text": "Khi đọc các kết quả của những chuyến thăm dò, phải xem phương pháp và điều kiện của mỗi phép đo."
+    },
+    {
+      "id": "l044",
+      "chapter": "c03",
+      "start": 257.8769791666667,
+      "end": 268.3736875,
+      "text": "Chính vì thế, chúng ta không dùng một con số xuất phát từ thiết bị năm một nghìn chín trăm sáu mươi để tuyên bố đó là độ sâu tuyệt đối của mọi vị trí trong Challenger Deep."
+    },
+    {
+      "id": "l045",
+      "chapter": "c03",
+      "start": 268.9494375,
+      "end": 272.654875,
+      "text": "Trong mô phỏng, Trieste xuất hiện như một tàu lặn lịch sử."
+    },
+    {
+      "id": "l046",
+      "chapter": "c03",
+      "start": 273.230625,
+      "end": 277.58729166666666,
+      "text": "Không có cảnh phim thật hay đối thoại được tái tạo từ lời của những người tham gia."
+    },
+    {
+      "id": "l047",
+      "chapter": "c03",
+      "start": 278.1630416666667,
+      "end": 281.5007083333333,
+      "text": "Các chi tiết là minh họa khái quát cho hành trình khám phá."
+    },
+    {
+      "id": "l048",
+      "chapter": "c04",
+      "start": 284.10070833333333,
+      "end": 288.1835625,
+      "text": "Giờ hãy chuyển từ thiết bị thăm dò sang các sinh vật được nghiên cứu."
+    },
+    {
+      "id": "l049",
+      "chapter": "c04",
+      "start": 288.7593125,
+      "end": 299.1759583333333,
+      "text": "Một báo cáo chuyến khảo sát rãnh Mariana do Woods Hole Oceanographic Institution lưu trữ trình bày những mẫu cá thu được từ các thiết bị đặt sâu."
+    },
+    {
+      "id": "l050",
+      "chapter": "c04",
+      "start": 299.75170833333334,
+      "end": 311.4580625,
+      "text": "Trong báo cáo, các mẫu cá thuộc họ Liparidae, còn gọi là cá ốc, được ghi nhận ở nhiều độ sâu, trong đó có khoảng từ sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm bảy mươi tư mét."
+    },
+    {
+      "id": "l051",
+      "chapter": "c04",
+      "start": 312.0338125,
+      "end": 318.35195833333336,
+      "text": "Đây là một phát hiện rất quan trọng để hiểu sự sống vùng hadal, tức những vùng biển có độ sâu rất lớn."
+    },
+    {
+      "id": "l052",
+      "chapter": "c04",
+      "start": 318.9277083333333,
+      "end": 324.22077083333335,
+      "text": "Cá ốc biển sâu thường có hình thể khác những loài cá thân cứng nổi bật ở các rạn san hô."
+    },
+    {
+      "id": "l053",
+      "chapter": "c04",
+      "start": 324.7965208333333,
+      "end": 331.02202083333333,
+      "text": "Nhưng nếu ta chỉ nhìn mô hình mà không đọc thước độ sâu bên cạnh, có thể vô tình tạo ra một khẳng định sai."
+    },
+    {
+      "id": "l054",
+      "chapter": "c04",
+      "start": 331.59777083333336,
+      "end": 336.9868333333333,
+      "text": "Một mẫu cá ở bảy nghìn mét không phải bằng chứng cá đó được tìm thấy ở mười một nghìn mét."
+    },
+    {
+      "id": "l055",
+      "chapter": "c04",
+      "start": 337.56258333333335,
+      "end": 340.7092916666667,
+      "text": "Trong cảnh này, khoảng độ sâu hiện rõ trên màn hình."
+    },
+    {
+      "id": "l056",
+      "chapter": "c04",
+      "start": 341.28504166666664,
+      "end": 347.59433333333334,
+      "text": "Hình mẫu cá ốc minh họa không được đặt dưới nhãn Challenger Deep sâu mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l057",
+      "chapter": "c04",
+      "start": 348.1700833333333,
+      "end": 353.7367291666667,
+      "text": "Khi thu được mẫu, nhà nghiên cứu có thể đo, mô tả cấu tạo hoặc phân tích các dữ liệu khác."
+    },
+    {
+      "id": "l058",
+      "chapter": "c04",
+      "start": 354.31247916666666,
+      "end": 358.0182291666667,
+      "text": "Những thông tin ấy giúp hiểu sinh vật và sự phân bố của nó."
+    },
+    {
+      "id": "l059",
+      "chapter": "c04",
+      "start": 358.59397916666666,
+      "end": 363.5197708333333,
+      "text": "Chúng không tự động cho thấy loài ấy có thể tồn tại ở tất cả các mức áp suất."
+    },
+    {
+      "id": "l060",
+      "chapter": "c04",
+      "start": 364.09552083333335,
+      "end": 370.50435416666664,
+      "text": "Đây là một bài học lớn trong khám phá biển sâu: mỗi bằng chứng gắn với địa điểm, phương pháp và giới hạn."
+    },
+    {
+      "id": "l061",
+      "chapter": "c04",
+      "start": 371.0801041666667,
+      "end": 375.99625,
+      "text": "Giữ rõ chúng giúp ta phân biệt điều đã được quan sát với điều đang được nghiên cứu."
+    },
+    {
+      "id": "l062",
+      "chapter": "c05",
+      "start": 378.59625,
+      "end": 382.58804166666664,
+      "text": "Không phải mọi sinh vật đáng chú ý ở biển rất sâu đều là cá lớn."
+    },
+    {
+      "id": "l063",
+      "chapter": "c05",
+      "start": 383.16379166666667,
+      "end": 388.0796041666667,
+      "text": "Một số nhóm giáp xác nhỏ như amphipod cũng được phát hiện qua các chuyến khảo sát."
+    },
+    {
+      "id": "l064",
+      "chapter": "c05",
+      "start": 388.65535416666665,
+      "end": 399.98322916666666,
+      "text": "Schmidt Ocean Institute đã giới thiệu một mẫu amphipod thu được ở độ sâu mười nghìn năm trăm mét tại Sirena Deep trong chuyến khám phá Mariana năm hai nghìn không trăm mười bốn."
+    },
+    {
+      "id": "l065",
+      "chapter": "c05",
+      "start": 400.5589791666667,
+      "end": 408.5492291666667,
+      "text": "Chú thích vị trí này quan trọng: Sirena Deep thuộc hệ thống rãnh Mariana, không phải chính điểm sâu nhất Challenger Deep."
+    },
+    {
+      "id": "l066",
+      "chapter": "c05",
+      "start": 409.12497916666666,
+      "end": 416.2811875,
+      "text": "Chúng ta không thể bỏ tên vị trí rồi sử dụng lại độ sâu để minh họa một cá thể ở nơi khác như một dữ kiện."
+    },
+    {
+      "id": "l067",
+      "chapter": "c05",
+      "start": 416.8569375,
+      "end": 420.83983333333333,
+      "text": "Các động vật thuộc những nhóm khác nhau có những đặc điểm thích nghi riêng."
+    },
+    {
+      "id": "l068",
+      "chapter": "c05",
+      "start": 421.41558333333336,
+      "end": 426.79270833333334,
+      "text": "Nguồn thức ăn, cấu tạo tế bào và các điều kiện môi trường có thể ảnh hưởng tới khả năng sống."
+    },
+    {
+      "id": "l069",
+      "chapter": "c05",
+      "start": 427.3684583333333,
+      "end": 429.58570833333334,
+      "text": "Nhiều quá trình vẫn đang được khảo sát."
+    },
+    {
+      "id": "l070",
+      "chapter": "c05",
+      "start": 430.1614583333333,
+      "end": 440.65779166666664,
+      "text": "Khi xem một giáp xác CGI đang di chuyển gần đáy, chúng ta không thể từ đó khẳng định chính xác kiểu vận động, kích thước hay tên loài của mẫu một chuyến nghiên cứu nếu chưa có nguồn."
+    },
+    {
+      "id": "l071",
+      "chapter": "c05",
+      "start": 441.23354166666667,
+      "end": 448.0964583333333,
+      "text": "Những mẫu vật từ vùng rất sâu cho thấy bóng tối và áp suất không đồng nghĩa với một nơi hoàn toàn không có sự sống."
+    },
+    {
+      "id": "l072",
+      "chapter": "c05",
+      "start": 448.67220833333334,
+      "end": 453.3971666666667,
+      "text": "Nhưng để trả lời chính xác sinh vật nào tồn tại ở đâu, cần những phép đo cụ thể."
+    },
+    {
+      "id": "l073",
+      "chapter": "c06",
+      "start": 455.99716666666666,
+      "end": 461.75072916666664,
+      "text": "Chúng ta đã đi một chặng dài từ mặt biển, qua câu chuyện đo độ sâu, tàu lặn và những mẫu vật."
+    },
+    {
+      "id": "l074",
+      "chapter": "c06",
+      "start": 462.3264791666667,
+      "end": 465.9313333333333,
+      "text": "Nhưng đại dương không thể được quan sát toàn bộ chỉ bằng một cuộc lặn."
+    },
+    {
+      "id": "l075",
+      "chapter": "c06",
+      "start": 466.50708333333336,
+      "end": 473.3907708333333,
+      "text": "Một máy quay chiếu sáng một vùng nhỏ, một mẫu vật đại diện cho nơi và lúc lấy mẫu, còn bản đồ có độ phân giải riêng."
+    },
+    {
+      "id": "l076",
+      "chapter": "c06",
+      "start": 473.96652083333333,
+      "end": 477.96175,
+      "text": "Mỗi thiết bị mới có thể mở ra những cơ hội khảo sát khác nhau."
+    },
+    {
+      "id": "l077",
+      "chapter": "c06",
+      "start": 478.5375,
+      "end": 484.1226875,
+      "text": "Việc so sánh nhiều chuyến thăm dò giúp hiểu địa hình, môi trường sống và sự phân bố của sinh vật."
+    },
+    {
+      "id": "l078",
+      "chapter": "c06",
+      "start": 484.6984375,
+      "end": 488.86935416666665,
+      "text": "Nhưng khoảng trống dữ liệu không phải là bằng chứng cho những lời khẳng định kỳ lạ."
+    },
+    {
+      "id": "l079",
+      "chapter": "c06",
+      "start": 489.4451041666667,
+      "end": 493.6156041666667,
+      "text": "Nếu không có quan sát hỗ trợ, hãy giữ câu hỏi ở trạng thái chưa biết."
+    },
+    {
+      "id": "l080",
+      "chapter": "c06",
+      "start": 494.19135416666666,
+      "end": 499.94141666666667,
+      "text": "Điều hấp dẫn nhất của Mariana chính là cả những gì đã biết và giới hạn hiện tại của hiểu biết."
+    },
+    {
+      "id": "l081",
+      "chapter": "c06",
+      "start": 500.51716666666664,
+      "end": 504.13329166666665,
+      "text": "Các nhà nghiên cứu tiếp tục tìm cách đặt câu hỏi chính xác hơn."
+    },
+    {
+      "id": "l082",
+      "chapter": "c07",
+      "start": 506.7332916666667,
+      "end": 510.35745833333334,
+      "text": "Challenger Deep sâu khoảng mười nghìn chín trăm ba mươi lăm mét."
+    },
+    {
+      "id": "l083",
+      "chapter": "c07",
+      "start": 510.9332083333333,
+      "end": 521.3344375,
+      "text": "Những mẫu cá ốc và giáp xác ở các vị trí khác của rãnh Mariana cho thấy vùng biển rất sâu có sự sống, nhưng phải giữ rõ độ sâu và địa điểm của mỗi chứng cứ."
+    },
+    {
+      "id": "l084",
+      "chapter": "c07",
+      "start": 521.9101875,
+      "end": 524.5068958333334,
+      "text": "Các hình ảnh trong phim là CGI minh họa."
+    },
+    {
+      "id": "l085",
+      "chapter": "c07",
+      "start": 525.0826458333333,
+      "end": 530.000625,
+      "text": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá một phần của thế giới dưới đáy biển."
+    }
+  ],
+  "lufs": -14.5,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 47.52171479100002,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "open0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "open1",
+      "source": "open1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "bed2",
+      "source": "bed2",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "location",
+      "source": "location",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1545
+    },
+    {
+      "name": "chapter1",
+      "source": "bed0",
+      "chapter": "c01",
+      "start_frame": 1545,
+      "end_frame": 1665
+    },
+    {
+      "name": "location",
+      "source": "location",
+      "chapter": "c01",
+      "start_frame": 1665,
+      "end_frame": 1905
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 1905,
+      "end_frame": 2145
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c01",
+      "start_frame": 2145,
+      "end_frame": 2385
+    },
+    {
+      "name": "measurement",
+      "source": "measurement",
+      "chapter": "c01",
+      "start_frame": 2385,
+      "end_frame": 2625
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c01",
+      "start_frame": 2625,
+      "end_frame": 2865
+    },
+    {
+      "name": "bed2",
+      "source": "bed2",
+      "chapter": "c01",
+      "start_frame": 2865,
+      "end_frame": 3105
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 3105,
+      "end_frame": 3345
+    },
+    {
+      "name": "measurement",
+      "source": "measurement",
+      "chapter": "c01",
+      "start_frame": 3345,
+      "end_frame": 3585
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c01",
+      "start_frame": 3585,
+      "end_frame": 3825
+    },
+    {
+      "name": "location",
+      "source": "location",
+      "chapter": "c01",
+      "start_frame": 3825,
+      "end_frame": 3957
+    },
+    {
+      "name": "chapter2",
+      "source": "bed1",
+      "chapter": "c02",
+      "start_frame": 3957,
+      "end_frame": 4077
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c02",
+      "start_frame": 4077,
+      "end_frame": 4317
+    },
+    {
+      "name": "bed2",
+      "source": "bed2",
+      "chapter": "c02",
+      "start_frame": 4317,
+      "end_frame": 4557
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c02",
+      "start_frame": 4557,
+      "end_frame": 4797
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c02",
+      "start_frame": 4797,
+      "end_frame": 5037
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c02",
+      "start_frame": 5037,
+      "end_frame": 5277
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c02",
+      "start_frame": 5277,
+      "end_frame": 5517
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c02",
+      "start_frame": 5517,
+      "end_frame": 5757
+    },
+    {
+      "name": "bed2",
+      "source": "bed2",
+      "chapter": "c02",
+      "start_frame": 5757,
+      "end_frame": 5997
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c02",
+      "start_frame": 5997,
+      "end_frame": 6076
+    },
+    {
+      "name": "chapter3",
+      "source": "sub0",
+      "chapter": "c03",
+      "start_frame": 6076,
+      "end_frame": 6196
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c03",
+      "start_frame": 6196,
+      "end_frame": 6436
+    },
+    {
+      "name": "sub0",
+      "source": "sub0",
+      "chapter": "c03",
+      "start_frame": 6436,
+      "end_frame": 6676
+    },
+    {
+      "name": "sub1",
+      "source": "sub1",
+      "chapter": "c03",
+      "start_frame": 6676,
+      "end_frame": 6916
+    },
+    {
+      "name": "sub2",
+      "source": "sub2",
+      "chapter": "c03",
+      "start_frame": 6916,
+      "end_frame": 7156
+    },
+    {
+      "name": "subbed0",
+      "source": "subbed0",
+      "chapter": "c03",
+      "start_frame": 7156,
+      "end_frame": 7396
+    },
+    {
+      "name": "sub3",
+      "source": "sub3",
+      "chapter": "c03",
+      "start_frame": 7396,
+      "end_frame": 7636
+    },
+    {
+      "name": "subbed1",
+      "source": "subbed1",
+      "chapter": "c03",
+      "start_frame": 7636,
+      "end_frame": 7876
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c03",
+      "start_frame": 7876,
+      "end_frame": 8116
+    },
+    {
+      "name": "subbed2",
+      "source": "subbed2",
+      "chapter": "c03",
+      "start_frame": 8116,
+      "end_frame": 8356
+    },
+    {
+      "name": "sub1",
+      "source": "sub1",
+      "chapter": "c03",
+      "start_frame": 8356,
+      "end_frame": 8484
+    },
+    {
+      "name": "chapter4",
+      "source": "snail0",
+      "chapter": "c04",
+      "start_frame": 8484,
+      "end_frame": 8604
+    },
+    {
+      "name": "fishdata",
+      "source": "fishdata",
+      "chapter": "c04",
+      "start_frame": 8604,
+      "end_frame": 8844
+    },
+    {
+      "name": "snail1",
+      "source": "snail1",
+      "chapter": "c04",
+      "start_frame": 8844,
+      "end_frame": 9084
+    },
+    {
+      "name": "snail2",
+      "source": "snail2",
+      "chapter": "c04",
+      "start_frame": 9084,
+      "end_frame": 9324
+    },
+    {
+      "name": "snail3",
+      "source": "snail3",
+      "chapter": "c04",
+      "start_frame": 9324,
+      "end_frame": 9564
+    },
+    {
+      "name": "fishdata",
+      "source": "fishdata",
+      "chapter": "c04",
+      "start_frame": 9564,
+      "end_frame": 9804
+    },
+    {
+      "name": "snail4",
+      "source": "snail4",
+      "chapter": "c04",
+      "start_frame": 9804,
+      "end_frame": 10044
+    },
+    {
+      "name": "snail5",
+      "source": "snail5",
+      "chapter": "c04",
+      "start_frame": 10044,
+      "end_frame": 10284
+    },
+    {
+      "name": "snail0",
+      "source": "snail0",
+      "chapter": "c04",
+      "start_frame": 10284,
+      "end_frame": 10524
+    },
+    {
+      "name": "snail2",
+      "source": "snail2",
+      "chapter": "c04",
+      "start_frame": 10524,
+      "end_frame": 10764
+    },
+    {
+      "name": "fishdata",
+      "source": "fishdata",
+      "chapter": "c04",
+      "start_frame": 10764,
+      "end_frame": 11004
+    },
+    {
+      "name": "snail3",
+      "source": "snail3",
+      "chapter": "c04",
+      "start_frame": 11004,
+      "end_frame": 11244
+    },
+    {
+      "name": "snail4",
+      "source": "snail4",
+      "chapter": "c04",
+      "start_frame": 11244,
+      "end_frame": 11319
+    },
+    {
+      "name": "chapter5",
+      "source": "amph0",
+      "chapter": "c05",
+      "start_frame": 11319,
+      "end_frame": 11439
+    },
+    {
+      "name": "amphdata",
+      "source": "amphdata",
+      "chapter": "c05",
+      "start_frame": 11439,
+      "end_frame": 11679
+    },
+    {
+      "name": "amph1",
+      "source": "amph1",
+      "chapter": "c05",
+      "start_frame": 11679,
+      "end_frame": 11919
+    },
+    {
+      "name": "amph2",
+      "source": "amph2",
+      "chapter": "c05",
+      "start_frame": 11919,
+      "end_frame": 12159
+    },
+    {
+      "name": "amph3",
+      "source": "amph3",
+      "chapter": "c05",
+      "start_frame": 12159,
+      "end_frame": 12399
+    },
+    {
+      "name": "amphdata",
+      "source": "amphdata",
+      "chapter": "c05",
+      "start_frame": 12399,
+      "end_frame": 12639
+    },
+    {
+      "name": "amph4",
+      "source": "amph4",
+      "chapter": "c05",
+      "start_frame": 12639,
+      "end_frame": 12879
+    },
+    {
+      "name": "amph0",
+      "source": "amph0",
+      "chapter": "c05",
+      "start_frame": 12879,
+      "end_frame": 13119
+    },
+    {
+      "name": "amph2",
+      "source": "amph2",
+      "chapter": "c05",
+      "start_frame": 13119,
+      "end_frame": 13359
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c05",
+      "start_frame": 13359,
+      "end_frame": 13581
+    },
+    {
+      "name": "amph3",
+      "source": "amph3",
+      "chapter": "c05",
+      "start_frame": 13581,
+      "end_frame": 13641
+    },
+    {
+      "name": "chapter6",
+      "source": "subbed1",
+      "chapter": "c06",
+      "start_frame": 13641,
+      "end_frame": 13761
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c06",
+      "start_frame": 13761,
+      "end_frame": 14001
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c06",
+      "start_frame": 14001,
+      "end_frame": 14241
+    },
+    {
+      "name": "subbed2",
+      "source": "subbed2",
+      "chapter": "c06",
+      "start_frame": 14241,
+      "end_frame": 14481
+    },
+    {
+      "name": "measurement",
+      "source": "measurement",
+      "chapter": "c06",
+      "start_frame": 14481,
+      "end_frame": 14721
+    },
+    {
+      "name": "bed2",
+      "source": "bed2",
+      "chapter": "c06",
+      "start_frame": 14721,
+      "end_frame": 14961
+    },
+    {
+      "name": "bed0",
+      "source": "bed0",
+      "chapter": "c06",
+      "start_frame": 14961,
+      "end_frame": 15163
+    },
+    {
+      "name": "chapter7",
+      "source": "bed2",
+      "chapter": "c07",
+      "start_frame": 15163,
+      "end_frame": 15283
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 15283,
+      "end_frame": 15523
+    },
+    {
+      "name": "bed1",
+      "source": "bed1",
+      "chapter": "c07",
+      "start_frame": 15523,
+      "end_frame": 15763
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c07",
+      "start_frame": 15763,
+      "end_frame": 16003
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 16003,
+      "end_frame": 16200
+    }
+  ],
+  "source_plates": [
+    "amph0",
+    "amph1",
+    "amph2",
+    "amph3",
+    "amph4",
+    "bed0",
+    "bed1",
+    "bed2",
+    "open0",
+    "open1",
+    "snail0",
+    "snail1",
+    "snail2",
+    "snail3",
+    "snail4",
+    "snail5",
+    "sub0",
+    "sub1",
+    "sub2",
+    "sub3",
+    "subbed0",
+    "subbed1",
+    "subbed2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

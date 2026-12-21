@@ -1,23 +1,24 @@
 # ĐIỂM TIẾP TỤC — LÔ 01 / PHIM DÀI
 Cập nhật 21/12/2026. Repo: https://github.com/thuexemayhanoi/bian-daiduong. Nhánh: `production/pilot-long-01`. Đọc AGENTS.md trước khi tiếp tục. Không tạo phim song song; chỉ mở phim tiếp theo khi có lệnh tiếp tục. Không đưa MP4 lên Drive/GitHub. Không đăng YouTube.
 
-## Lô 01 (pilot) — 4/5 master đã render và giao trong chat
+## Lô 01 (pilot) — 5/5 master đã render và giao bản xem trong chat
 | Số | Matrix | Tiêu đề | Mục tiêu / thực tế | Trạng thái |
 |---:|---|---|---|---|
 | 01 | BD-L001 | Vì sao cá cần câu phát sáng giữa bóng tối biển sâu? | 10:00 / 08:28 | Master TECHNICAL PASS, editorial HOLD; bản mobile đã gửi lại trong chat; chưa có xác nhận chất lượng người xem. |
 | 02 | BD-L021 | Megalodon: Điều hóa thạch kể về cá mập khổng lồ | 14:00 / 14:00 | Master TECHNICAL PASS, editorial HOLD; bản mobile đã gửi lại trong chat; chưa có xác nhận chất lượng người xem. |
 | 03 | BD-L036 | Kraken: Từ truyền thuyết thủy thủ đến mực khổng lồ | 11:00 / 11:00 | Master TECHNICAL PASS, editorial HOLD; bản mobile đã gửi trong chat; chưa xác nhận tải/xem. |
 | 04 | BD-L051 | Cá mập trắng và chiến thuật phục kích ngoài khơi | 13:00 / 13:00 | Master TECHNICAL PASS, editorial HOLD; bản mobile đã gửi trong chat; chưa xác nhận tải/xem. |
-| 05 | BD-L086 | Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương? | 09:00 / chưa có MP4 | Tiền kỳ và giọng đọc đã tạo; chưa render/giao master. |
+| 05 | BD-L086 | Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương? | 09:00 / 09:00 | Master TECHNICAL PASS, editorial HOLD; bản mobile đã gửi trong chat; chưa xác nhận tải/xem. |
 
-Chưa cập nhật Excel hoàn thành lô vì mới 4/5. 5 bộ SEO đã có trong Drive; phim 01–04 đã có đủ SRT, thumbnail, JSON QA và SEO. Không ghi link hoặc ID Drive/Library ở repo công khai. Tìm lại theo tên tập và tên tệp nếu cần.
+Excel đã cập nhật 5 dòng Pilot và checkpoint lô 01. 5 bộ SEO đã có trong Drive; phim 01–05 có đủ SRT, thumbnail, JSON QA và SEO. Không ghi link hoặc ID Drive/Library ở repo công khai. Tìm lại theo tên tập và tên tệp nếu cần.
 
 ## Tệp MP4 đã giao
 - BD-L001 master `01-BD-L001-Ca-can-cau.mp4` — 127769454 bytes, 508,3 giây, SHA256 f79f26d77ab952a7ea4fb5be847e3cfb21332c329150a5d48a44f6f1fc8a5030. Bản xem `01-BD-L001-Ca-can-cau-mobile.mp4` — 17141935 bytes, 540p, 508,309 giây, SHA256 bf0fed9f15f62679488aa810cb7235e335984c9df576ba16bd8b6c0287587e71.
 - BD-L021 master `02-BD-L021-Megalodon.mp4` — 243782952 bytes, 840 giây, SHA256 d955c524a88d28c56485dca29c86ae61198a478c15933f17ecf33c90ad5c2398. Bản xem `02-BD-L021-Megalodon-mobile.mp4` — 18085941 bytes, 540p, 840 giây, SHA256 9c57072e18f1ea780efb254b9650bd753c84b98ac4cfd11a8a76b11b8eefc619.
 - BD-L036 master `03-BD-L036-Kraken.mp4` — 204136809 bytes, 660 giây, SHA256 21ded1638e0eae2ec2b9a906cecd9e6765deac0bebef03654c3d359fa64b8df1. Bản xem `03-BD-L036-Kraken-mobile.mp4` — 20960887 bytes, 540p, 660,01 giây, SHA256 a85a9f764463f18582aad43d346678813d0da9586fa606f21f05c8e01728cbc2.
 - BD-L051 master `04-BD-L051-Ca-map-trang.mp4` — 242039474 bytes, 780 giây, SHA256 31e801cc143730924d186930d09e9b507ecf8b41114eead3526a00d7512aac96. Bản xem `04-BD-L051-Ca-map-trang-mobile.mp4` — 23009361 bytes, 540p, 780,01 giây, SHA256 e868284504b2334d644d9e4347327611b2c98007fbb843aa767403d908b427d5.
-- Bốn bản master và bốn bản xem đã được lưu trong ChatGPT Library, tìm bằng tên nếu phiên mất. Bản mobile đã kiểm ffprobe và full decode; SRT được burn-in. Không commit/upload MP4 lên Drive. Xem `docs/qa/BD-L001.md` ; `docs/qa/BD-L021.md` ; `docs/qa/BD-L036.md` và `docs/qa/BD-L051.md`. Các bản kỹ thuật chưa phải duyệt xuất bản. 
+- BD-L086 master `05-BD-L086-Ranh-Mariana.mp4` — 153870343 bytes, 540 giây, SHA256 43f6c7765d4e1f144020759372082be6fe649e2dc5d62a742189bafa2b8e08d5. Bản xem `05-BD-L086-Ranh-Mariana-mobile.mp4` — 12708223 bytes, 540p, 540,01 giây, SHA256 732b3396c17c0510e23c7afca7f8ed4aa5b02a1ee11c285358f21e8d335e79b5.
+- Năm bản master và năm bản xem đã được lưu trong ChatGPT Library, tìm bằng tên nếu phiên mất. Bản mobile đã kiểm ffprobe và full decode; SRT được burn-in. Không commit/upload MP4 lên Drive. Xem `docs/qa/BD-L001.md` ; `docs/qa/BD-L021.md` ; `docs/qa/BD-L036.md` ; `docs/qa/BD-L051.md` và `docs/qa/BD-L086.md`. Các bản kỹ thuật chưa phải duyệt xuất bản. 
 
 ## Phim 03 — đã giao bản xem
 - 11:00, 92 shot / 15 plate động; 20 plate đã render, loại 5 cảnh lộ mép biển. Cảnh Kraken luôn có nhãn TRUYỀN THUYẾT · CGI; mực khổng lồ khác Kraken. Master 1080p30 upscale từ plate 540p15; bản mobile 540p, phụ đề burn-in. Cả hai full decode PASS; 161 cue SRT có thứ tự, không chồng. −14,5 LUFS, −2,8 dBTP. Hình ảnh CGI cách điệu, lặp plate; HOLD nghe/duyệt toàn bộ/hình thái. Xem docs/qa/BD-L036.md, films/BD-L036/master-qa.json, storyboards/BD-L036-rendered.json.
@@ -29,10 +30,21 @@ Chưa cập nhật Excel hoàn thành lô vì mới 4/5. 5 bộ SEO đã có tro
 - Voice 110 dòng, artifact 17408513912 (run 50732589634); plate run 50742148159 cả 4 job SUCCESS, artifact 17413047358, 17413020920, 17412757990, 17412413709 (hạn khoảng 28/12/2026, kiểm trước khi dùng). Workflow `.github/workflows/pilot-render-04.yml`, source `films/BD-L051/stage.html`. Không dựng lại phim đã giao, tìm Library theo tên nếu cần.
 - 5 tệp SEO/SRT/thumbnail/JSON đã kiểm trong Drive; không công khai liên kết riêng. Không MP4 trong Drive/Git.
 
-## Phim 05 — bước tiếp theo khi chủ dự án nói tiếp
-- BD-L086: **Rãnh Mariana: Điều gì sống ở nơi sâu nhất đại dương?**, 9 phút theo Matrix. Đọc `scripts/BD-L086.md`, `research/BD-L086.md`, `storyboards/BD-L086-chapter-plan.json`, `films/BD-L086/lines.json`. TTS Thiện Minh đã có từ run 50732589634, artifact 17408174596. Chưa master, chưa render; bối cảnh BC018, giáp xác SV071, cá ốc SV070 và Trieste PT011 theo kịch bản; tách rõ mức sâu quan sát thực của từng sinh vật, không gán loài sống đúng điểm sâu nhất khi không có chứng cứ. 
-- Nếu phiên mất workspace, tìm tệp Library đúng tên hoặc tải artifact còn hạn; nếu hết hạn chạy lại đúng phần thiếu, không hardcode scratch/token. Sau phim 05 được giao, cập nhật đúng 5 dòng phim dài và checkpoint lô 01 trong workbook Excel, kiểm lại. Không sửa Shorts. Không xuất bản YouTube. Không tự mở lô 02 khi chưa có lệnh và đánh giá pilot phù hợp.
- 
+## Phim 05 — đã giao bản xem
+- Matrix 9:00; thực tế 9:00, 16.200 frame 1920×1080/30 fps H.264/AAC; nguồn plate 960×540/15 fps upscale và duplication. Không phải native 1080p30.
+- 75 shot, 23 plate CGI cung cấp chuyển động camera/rig trong 24 plate đã render; loại dark0 gần như trống. 9 thẻ thông tin. Các cảnh mô hình tàu Trieste, cá ốc và amphipod chỉ minh họa, không phải hiện vật hay footage thám hiểm thật. Mẫu cá ốc thu 6.898–7.974 m; mẫu amphipod Sirena Deep 10.500 m, không gán cho Challenger Deep. Xem research/BD-L086.md.
+- VieNeu-TTS v3 Turbo Thiện Minh, 86 dòng, tempo 0,86, 134 cue SRT có thứ tự không chồng. Nhạc nền gốc tổng hợp và hiệu ứng underwater_rumble, suspense_drone, bubble_drift, sonar_ping, reveal_sting với ducking. −14,5 LUFS, −2,8 dBTP. Master/mobile full decode PASS. 8 still chương và 6 mẫu mobile kiểm; phụ đề FontSize 17 MarginV 24.
+- Run render 50744658043 SUCCESS; tổng 24 plate 238,3 s CPU (không phải wall time); voice 50732589634 SUCCESS 303,60 s, artifact 17408174596; phối âm 47,52 s, dựng/encode/QA 103,32 s. API USD 0.
+- Master 153870343 bytes, SHA256 43f6c7765d4e1f144020759372082be6fe649e2dc5d62a742189bafa2b8e08d5. Mobile 12708223 bytes, 960×540, 540,01 s, SHA256 732b3396c17c0510e23c7afca7f8ed4aa5b02a1ee11c285358f21e8d335e79b5. Master và mobile lưu riêng; bản mobile giao trong chat. Chưa có xác nhận tải/xem từ chủ dự án.
+- 5 tệp SEO TXT/JSON, SRT, thumbnail 1280×720, JSON QA đã xác minh trong thư mục riêng của phim. Không MP4 trong Drive/GitHub.
+- Hạn chế: CGI cách điệu, sử dụng lại plate ngắn, giọng giảm tốc; nguồn 540p15; cần duyệt hình thái, nguồn/lời dẫn, nghe và xem đầy đủ. Không gọi đạt 15-gate QA, chưa công bố.
+- Artifact render: 17414645031, 17413942376, 17413478763, 17413373786; kiểm hạn trước khi phục hồi. Workflow `.github/workflows/pilot-render-05.yml`, nguồn `films/BD-L086/stage.html`, `films/BD-L086/render-plates.mjs`; hồ sơ `docs/qa/BD-L086.md`, `films/BD-L086/master-qa.json`, `storyboards/BD-L086-rendered.json`.
+
+## Lô 01 — checkpoint bàn giao 5/5, chờ duyệt
+- 5 master và 5 bản mobile đã tạo, lưu riêng trong ChatGPT Library và giao trong chat; chưa có xác nhận nghiệm thu/tải-xem của chủ dự án. Tổng thời lượng thực tế 55:28,3 (57:00 kế hoạch; BD-L001 thiếu 1:31,7, vẫn trong 8–15 phút).
+- Matrix `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` cập nhật chính xác 5 hàng 5/25/40/55/90, ghi M=HOLD (có nguồn cụ thể, chờ rà soát đầy đủ), N=QA, O=HOLD, run/QA, phí API ghi nhận 0 USD, phút render CPU thực đo nếu có, thời lượng thực và ghi chú. BD-L001 thiếu tổng phút render nguồn; giữ trống. Sheet QA và checkpoint thêm checkpoint A21:D25; giữ 100 phim dài, 150 Shorts và các sheet khác không đổi; không có dữ liệu YouTube D7/D14. Kiểm tra ZIP/XLSX mở được, xác minh 34 giá trị cập nhật ở đúng 5 dòng, toàn bộ các tab và validation cũ giữ nguyên, thay đúng 3 thành phần XML (sheet2, sheet6, workbook calc settings).
+- Không mở lô 02/Shorts, không đăng YouTube nếu chưa có chỉ thị và đánh giá pilot. Bước kế tiếp: chủ dự án duyệt/tải xem năm phim; rà soát toàn bộ âm thanh, phụ đề, hình thái/nguồn và phương án chỉnh sửa, sau đó trình duyệt xuất bản và đo D7/D14 nếu được phép. Không dựng lại phim đã giao chỉ vì đổi phiên.
+
 ### Ví dụ tạo bản mobile (giữ file master nguyên)
 ```bash
 ffmpeg -y -i MASTER.mp4 -map 0:v:0 -map 0:a:0 \
