@@ -3,40 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.81,
+  "elapsed_sec": 6.8,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8990,
-    8990,
-    8990,
-    8990,
-    8990,
-    8990
+    60620,
+    60620,
+    60620,
+    60620,
+    60620,
+    60620
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Bỏ đầu dạng hộp bịt mõm; khối trán liền với thân và vây đuôi ngang rõ hơn. Răng/hàm không đọc tốt từ cạnh ở tư thế trung lập; gốc vây và màu phần dưới còn đơn giản. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 14,
-    "measured_reference_m": 14,
-    "reference_x_m": 6.604,
-    "reference_y_m": 2.691,
-    "sampled_length_projection_m": [
-      13.931,
-      14
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.47059691270648907,
+      0.5534608040702681
+    ],
+    "area": [
+      3045,
+      5457
+    ],
+    "meanEncodedLuma": [
+      96.93086305418726,
+      106.46453911571075
+    ],
+    "maxFrameLumaStep": 0.5247621334784753,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7527489975195837
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Sáng dịu trên trán, còn chi tiết ở bụng và gốc vây. Hàm, răng hai bên đọc rõ từ góc ba phần tư. Nhìn thẳng còn một nếp nhỏ trước trán. Đuôi ngang mỏng khi máy ngang tầm.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV038.jpg",
+  "rounds": [
+    "5,586 s dựng trán rộng, hàm răng và đuôi ngang",
+    "6,927 s giảm vằn da và bỏ mảng đỏ ở mõm",
+    "6,8 s bo tròn mặt trước đầu"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "67b0128912400e03d4a2397061f2e420c6ffa57ea59cda7430abd110f2086364",
+    "mean_luma_0_12_23": [
+      69.489,
+      70.602,
+      70.807
+    ],
+    "max_mean_luma_step": 0.132,
+    "pixels_luma_lt_3": 16,
+    "pixels_any_channel_ge_250": 0
+  }
 }

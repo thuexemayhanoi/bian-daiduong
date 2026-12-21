@@ -3,40 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.685,
+  "elapsed_sec": 7.599,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9856,
-    9856,
-    9856,
-    9856,
-    9856,
-    9856
+    63268,
+    63268,
+    63268,
+    63268,
+    63268,
+    63268
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ quy ước": 6,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Bỏ hai tấm chắn rời; thay bằng giáp ôm thân và hai phiến cắt ở hàm. Ranh giới mảng giáp và vùng mắt chưa đủ rõ, đuôi/phần sau là ngoại suy; bóng cứng. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 3.5,
-    "measured_reference_m": 3.5,
-    "reference_x_m": 1.819,
-    "reference_y_m": 0.953,
-    "sampled_length_projection_m": [
-      3.489,
-      3.508
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.503709825677933,
+      0.5584212839399965
+    ],
+    "area": [
+      3475,
+      6390
+    ],
+    "meanEncodedLuma": [
+      94.7599799156115,
+      101.79585414626459
+    ],
+    "maxFrameLumaStep": 0.5362108491073627,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8608481467161481
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Bóng ở rãnh giáp và hốc mắt vừa đủ nổi khối, cạnh cắt sáng tách trên nền miệng. Các đường giáp và lưỡi xương còn giản lược ở góc cận. Đuôi quét đều, thân trước ổn định.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV039.jpg",
+  "rounds": [
+    "5,82 s nối giáp vào thân ngắn cao, thêm hai cặp lưỡi xương và làm lộ mắt",
+    "7,599 s thu mống mắt, sửa phép đo nhận nhầm hàm trên với dưới"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "6b9c87f5ddac6dcee915e5f275ae422300696a2fa56e35a5a10d2309660ddba5",
+    "mean_luma_0_12_23": [
+      69.531,
+      70.763,
+      70.925
+    ],
+    "max_mean_luma_step": 0.1457,
+    "pixels_luma_lt_3": 48,
+    "pixels_any_channel_ge_250": 0
+  }
 }

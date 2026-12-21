@@ -3,40 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.641,
+  "elapsed_sec": 7.376,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9536,
-    9536,
-    9536,
-    9536,
-    9536,
-    9536
+    60320,
+    60320,
+    60320,
+    60320,
+    60320,
+    60320
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Cổ ngắn chuyển tiếp liền, mõm thon và bốn vây hình cánh có độ dày. Chưa định tỉ lệ từ mẫu toàn vẹn; vây vẫn có cảm giác gắn cứng và bóng cứng. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 6,
-    "measured_reference_m": 6,
-    "reference_x_m": 3.425,
-    "reference_y_m": 0.914,
-    "sampled_length_projection_m": [
-      5.997,
-      5.999
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.46883574952239193,
+      0.563344923115
+    ],
+    "area": [
+      1886,
+      4275
+    ],
+    "meanEncodedLuma": [
+      93.4973555754591,
+      101.34114414035072
+    ],
+    "maxFrameLumaStep": 0.8316691220480124,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7849504739901612
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Bụng sáng nâng rõ khối cổ, mặt dưới chân chèo vẫn có sắc xanh. Nhịp hai cặp chân lệch nhau, góc ngang dễ khuất mép chân xa. Hai hàm mảnh còn răng cưa ở cỡ nhỏ.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV040.jpg",
+  "rounds": [
+    "5,194 s thay cổ, mõm, chân chèo và đuôi ngắn, ghi nhận khe răng âm 0,04155",
+    "7,376 s thu mắt, chỉnh chân răng, độ dài răng sau và độ mở miệng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "742c5358895a0a0936d3843d729397da579cd4717592f8d4ca5c482874d3753e",
+    "mean_luma_0_12_23": [
+      68.068,
+      68.584,
+      69.338
+    ],
+    "max_mean_luma_step": 0.1169,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

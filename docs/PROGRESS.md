@@ -408,3 +408,28 @@
 
 - 10,841 s thay da và dựng gai, môi chưa nối cằm · 12,666 s nối cằm, chỉnh màu màng vây và nắp mang · 14,892 s làm dày gốc vây, hạ độ sáng đốm và hòa sắc hốc mắt. Chọn S. verrucosa, 32 cm, miệng lớn chếch lên, 13 gai trong màng lưng. Nhịp mang và vây nhỏ khi nghỉ. Qua 96 tư thế, khe ngang hai hộp bao vây ngực từ 0,5005 đơn vị, góc xoay vây trái thay đổi 0,2536 rad. FAST CPU 14.892 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv034). Rãnh mắt và bóng dưới môi giữ được độ nổi khi quay. Da sần nâu xám có vệt đỏ, gốc vây dày. Các đốm quanh vây còn đều, có đường nối mảnh ở chính giữa môi. Chỉ dùng cho góc toàn thân.
 - Đã qua test-assets SV030 SV031 SV032 SV033 SV034 SV025 SV026 SV027 SV028 SV029 SV016 SV017 SV018 SV021 SV035 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 58 đạt, 98 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV035 SV037 SV038 SV039 SV040. Chi phí API 0.
+
+### Lô 11 · SV035
+
+- 6,35 s bỏ đốm rời, nối vây với thân uốn, thêm hàm thở · 6,43 s bổ sung hàng răng trong và nâng góc máy. Mẫu 0,95 m theo moray xanh G. funebris, màu do lớp nhầy, khe mang nhỏ, không có vây chẵn. Dao động ngang gốc đuôi 0,8015 đơn vị từ cực trị tới cực trị. 50 chân răng minh họa nằm trong hàm, khe dọc giữa các chóp đối ứng từ 0,01581 qua 96 tư thế. FAST CPU 6.43 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv035). Vệt sáng mảnh chạy dọc khúc uốn ô liu, bóng dưới cằm giữ màu, mép lưng liền. Ở góc chéo đọc được chữ S và nhịp thở. Lỗ mũi dạng ống còn nhỏ ở cỡ toàn.
+- Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Lô 10 đã gộp qua [#23](https://github.com/thuexemayhanoi/bian-daiduong/pull/23) tại b7f98cc. API 0.
+
+### Lô 11 · SV037
+
+- 6,554 s dựng thân, đuôi và bốn mái chèo, phát hiện khe răng âm 0,0151 · 6,202 s thêm 12 răng khẩu cái, thu mắt, sửa chân và chiều dài răng sau, độ mở hàm. Mẫu 10 m. Đuôi dọc có thùy dưới dài hơn suy từ Prognathodon. 74 chân răng gắn trong hàm. Qua 96 tư thế, gốc đuôi quét ngang 0,3173 đơn vị, khe dọc giữa các chóp đối ứng từ 0,03049. Khoảng cách dọc thân giữa hộp bao hai cặp chi từ 0,9780. FAST CPU 6.202 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv037). Mép vây tối tách khỏi bụng sáng, thấy rõ hai thùy đuôi, mắt và răng trên nền miệng đỏ sẫm. Khi lia máy, vây xa có lúc khuất. Răng trong chỉ nên minh họa ở góc chéo.
+- Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 11 · SV038
+
+- 5,586 s dựng trán rộng, hàm răng và đuôi ngang · 6,927 s giảm vằn da và bỏ mảng đỏ ở mõm · 6,8 s bo tròn mặt trước đầu. Mẫu Livyatan 14 m. Từ bản lề tới mõm xấp xỉ 21% chiều dài, đối chiếu hộp sọ khoảng 3 m. Mỗi bên 9 răng trên và 11 dưới. Kiểm 40 điểm gắn. Qua 96 tư thế gốc đuôi lên xuống 0,3229 đơn vị, khe dọc chóp răng từ 0,02964. FAST CPU 6.8 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv038). Sáng dịu trên trán, còn chi tiết ở bụng và gốc vây. Hàm, răng hai bên đọc rõ từ góc ba phần tư. Nhìn thẳng còn một nếp nhỏ trước trán. Đuôi ngang mỏng khi máy ngang tầm.
+- Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 11 · SV039
+
+- 5,82 s nối giáp vào thân ngắn cao, thêm hai cặp lưỡi xương và làm lộ mắt · 7,599 s thu mống mắt, sửa phép đo nhận nhầm hàm trên với dưới. Dunkleosteus 3,5 m theo ước tính thân ngắn. Đuôi lệch thùy là giả định. 96 tư thế có khoảng hở dọc giữa hộp bao lưỡi xương từ 0,01528 đơn vị, hai cặp vây cách dọc thân từ 0,1898, gốc đuôi quét ngang 0,3838. FAST CPU 7.599 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv039). Bóng ở rãnh giáp và hốc mắt vừa đủ nổi khối, cạnh cắt sáng tách trên nền miệng. Các đường giáp và lưỡi xương còn giản lược ở góc cận. Đuôi quét đều, thân trước ổn định.
+- Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 11 · SV040
+
+- 5,194 s thay cổ, mõm, chân chèo và đuôi ngắn, ghi nhận khe răng âm 0,04155 · 7,376 s thu mắt, chỉnh chân răng, độ dài răng sau và độ mở miệng. Liopleurodon 6 m. Chuyển động ngoại suy từ nghiên cứu plesiosaur khác chi. 82 chân răng trong hàm. Qua 96 tư thế đuôi dịch ngang 0,0990 đơn vị, khe dọc chóp răng từ 0,03490 và hai cặp chi cách dọc thân từ 0,3872. FAST CPU 7.376 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv040). Bụng sáng nâng rõ khối cổ, mặt dưới chân chèo vẫn có sắc xanh. Nhịp hai cặp chân lệch nhau, góc ngang dễ khuất mép chân xa. Hai hàm mảnh còn răng cưa ở cỡ nhỏ.
+- Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 63 đạt, 93 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV041 SV042 SV043 SV044 SV045. API 0.

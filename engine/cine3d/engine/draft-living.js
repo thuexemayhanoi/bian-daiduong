@@ -1,3 +1,4 @@
+import {greenMoray} from './asset-swimmers.js';
 import {whiteShark} from './asset-neogene.js';
 // First-pass procedural ocean rigs. Normalized geometry; scene preview applies display length.
 import * as T from 'three';
@@ -1873,44 +1874,11 @@ function livingStone(d,g,upd){
   caudal.rotation.y=.239*q*Math.sin(t*3.58);
  });
 }
-function livingMoray(d,g,upd){
- const r=joint(g),skin=mat('#80764e',{side:T.DoubleSide,roughness:.66}), shade=mat('#665b3b',{roughness:.63,side:T.DoubleSide}), patch=mat('#a69564',{roughness:.67}), dark=mat('#4b422e',{roughness:.67}), mouth=joint(r,0,-.046,.171);
- const bend=(u,t,q)=>[u*u*(.185+.31*q)*Math.sin(t*4.7-u*10.9),u*.047*Math.sin(t*2.62-u*6.1)];
- const length=2.12,h=.172,w=.171;
- const curve=taperedSkin(r,skin,(u,a,t,q)=>{
-  const [x,y]=bend(u,t,q),s=.009+.991*(1-u)**.73;
-  return[x+Math.sin(a)*w*s,y+Math.cos(a)*h*s,.173-length*u];
- },56,26);
- const curtain=taperedSkin(r,shade,(u,a,t,q)=>{
-  const x=.054+u*.925, [bx,by]=bend(x,t,q),s=.009+.991*(1-x)**.76, h0=.15+.08*Math.sin(u*Math.PI);
-  return [bx+.010*Math.sin(a)*s,by+(.07+h0*.47+.102*Math.cos(a))*s,.173-length*x];
- },55,12);
- spindle(r,mat('#8b8054',{vertexColors:true,side:T.DoubleSide}),[[-.131,.096,.101],[-.006,.147,.165],[.173,.167,.182],[.332,.142,.141,.031],[.468,.122,.108,.040],[.573,.086,.069,.036],[.614,0,0,.031]],34);
- ell(r,ink,[0,-.027,.430],[.135,.049,.164]);ell(mouth,shade,[0,-.061,.139],[.134,.040,.247]);
- for(const s of [-1,1]){
-  ell(r,eye,[s*.121,.072,.463],[.026,.028,.031]);ell(r,ivory,[s*.14,.083,.469],[.006,.007,.005]);
-  line(r,shade,[[s*.089,.054,.526],[s*.113,.069,.557],[s*.139,.063,.574]],.018,10);
-  ell(r,dark,[s*.153,-.048,.187],[.010,.024,.017]);
-  for(let i=0;i<8;i++){
-   const x=s*(.041+i*.008),z=.380-.029*i;
-   tooth(mouth,x,-.025,z,.029+.041*(1-i/9),false).rotation.x=.17;tooth(r,x,.016,z+.129,.026+.041*(1-i/9),true);
-  }
- }
- const mottles=[];
- for(let i=0;i<66;i++){
-  const a=i*2.399,u=.030+.875*i/67,q=.023+.021*Math.sin(i*11.7);
-  const k=ell(r,i%4===0?dark:patch,[0,0,0],[.013,.018+q*.29,.021+q*.39]);k.rotation.y=.61*Math.sin(i*6.1);mottles.push([k,a,u]);
- }
- upd.push((t,q,act)=>{
-  curve.sample(t,q);curtain.sample(t,q);mouth.rotation.x=-(act==='attack_surge'?.41:.215)+.105*Math.sin(t*2.57);
-  for(const [k,a,u] of mottles){const [x,y]=bend(u,t,q),s=.009+.991*(1-u)**.73;k.position.set(x+Math.sin(a)*w*s*.97,y+Math.cos(a)*h*s*.97,.173-length*u);k.rotation.z=-a;}
- });
-}
 export function buildLivingDraft(d){
  if(d.id==='SV021')return whiteShark();
  const group=new T.Group(),updates=[],skin=mat(d.color),fin=mat(d.accent,{side:T.DoubleSide});
  if(d.qaRevision==='dec20-body-v2'){
- const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:veiledSwimmer,glass:glassSquid,dumbo:veiledSwimmer,blob:demersalFish,tube:livingRiftia,isopod:livingIsopod,snailfish:demersalFish,goblin:deepShark,frilled:deepShark,crown:helmetJelly,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:colossalSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
+ const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:veiledSwimmer,glass:glassSquid,dumbo:veiledSwimmer,blob:demersalFish,tube:livingRiftia,isopod:livingIsopod,snailfish:demersalFish,goblin:deepShark,frilled:deepShark,crown:helmetJelly,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:colossalSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:greenMoray}[d.variant];
  if(!hi)throw Error('Missing QA builder '+d.variant);hi(d,group,updates);
  }else switch(d.family){
  case 'fish':bodyFish(d,group,skin,fin,updates);break;
