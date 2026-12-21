@@ -203,3 +203,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Nghiên cứu Australian Museum, Te Ara, NOAA, MBARI, Drazen et al. 2003; 78 đoạn lời dẫn tiếng Việt/10 chương. TTS CPU Thiện Minh workflow pilot-voice-13.yml, chạy theo push; sẽ ghi run và artifact khi có. Chưa master, HOLD biên tập.
 
 - Storyboard 10 chương, dùng rig SV009 engine hiện có; cảnh cá họ hàng canh trứng chỉ minh họa. Workflow pilot-render-13.yml 8 job/32 plate MKV 960×540 15fps, không MP4. Chưa QA; render và TTS trong cùng ID, không chạy phim khác.
+
+- Thực tế đã khởi chạy TTS run 50855327550, render MKV run 50855511191, cả hai đang active. Chưa đo toàn bộ; các ZIP có sẵn được kiểm CRC trước dùng. Xem films/BD-L009/REPRODUCE.md; chưa có master, không chuyển phim. Giữ khóa và HOLD biên tập.
