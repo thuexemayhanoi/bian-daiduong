@@ -1,3 +1,2 @@
 # BD-L015 — IN_PROGRESS lượt 08/10
-Owner: current autopilot (22/12/2026 ICT). Prior source commit 4b655417bf322ea2581b0ad7c69349abedac8109.
-Render run 50923399492 SUCCESS, voice 50923399544 SUCCESS. 28 accepted plate originals; 12 signal plates rejected for low signal readability; targeted CPU fix now triggered, check actual workflow before retry. 14 verified ZIP artifacts. Raw voice 92 lines 903.6s; local mix underway. MP4 not created/delivered. No next film until release. See REPRODUCE.md and checkpoint.
+Render 50923399492 completed SUCCESS (40 plates, 28 accepted); voice 50923399544 SUCCESS (92 WAV); targeted fix 50924556777 in_progress. Mix complete 900s, 272 SRT cues, AAC -14.4 LUFS/-2.4 dBTP, 61.975s wall. If scratch unavailable rebuild mix from verified WAV artifacts. Verify fix artifacts before final edit; no final MP4, no Library or Drive delivery. Lock remains film 19. See REPRODUCE.md.

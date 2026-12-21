@@ -21,7 +21,8 @@ content={
 'cycle':('Phát triển trực tiếp trong cột nước','hero0',['Trứng → các giai đoạn phát triển → sứa non.','8 giai đoạn được mô tả trong nghiên cứu.','Không polyp bám đáy, thiếu planula/ephyra điển hình.'],'Jarms et al. · Sarsia (1999)'),
 'sources':('Nguồn khoa học và giới hạn','hero2',['Herring & Widder (2004 online); Shimomura et al.','Sørnes et al. (2008); Bozman et al. (2017)','Jarms et al. (1999); NOAA; Naturalis','CGI không thay thế quan sát hoặc số đo ngoài biển.'],'Xem đường dẫn trong hồ sơ nguồn · HOLD biên tập')
 }
-def still(n):return A/(n+'-60.jpg')
+def still(n):
+ return A/(n+('-33.jpg' if n.startswith(('flash','wave','spark')) else '-60.jpg'))
 def overlay(name,source,title=''):
  im=Image.new('RGBA',(W,H),(0,0,0,0));d=ImageDraw.Draw(im)
  label='CGI · SỨA MŨ SẮT (PERIPHYLLA)'
