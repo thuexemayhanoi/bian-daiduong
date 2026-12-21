@@ -183,3 +183,6 @@
 ### 21/12 — Lô nhánh Dot, khung 11:30 ICT: BC006
 - **BC006**: làm mềm mép hạt phun và giảm lệch của gốc dòng theo thời gian. Chỉ bật trên JSON của BC006, không đổi địa hình, số hạt hay mô tả hóa học. Ba ảnh trước/sau và 24 khung FAST/CPU (12 fps, 480×270, máy lia nhẹ riêng ở máy cục bộ) đã mở. Hạt không còn vuông rõ ở gần, vẫn hơi rời; miệng ống và bóng nền còn cách điệu. Không chấm đạt ánh sáng hoặc cảnh động.
 - Test BC006/BC005/BC018 và 27 cấu hình PASS. Bản vá chỉ áp thử trên checkout main b586f2c ở máy cục bộ: test BC006/BC018 PASS, ảnh tĩnh khớp theo pixel với nhánh. 17.088 tam giác/góc, 0,671 s. [Ảnh và 24 khung](../previews/dot-20261221-1130). Không đẩy công cụ chẩn đoán, workflow, phim hay main.
+
+### Dot 21/12, lượt 12:30 · BC027 tuyết biển tầng sâu
+- Mặt nạ hạt mềm và vùng đèn suy giảm theo khoảng cách; giữ cấu hình minh họa, không thay storyboard hoặc đường máy sản xuất. Ba góc trước/sau và 24 khung chẩn đoán FAST CPU trên bản main ghép patch cục bộ. Test-assets BC027/BC006 trên nhánh Dot, BC027/BC002 trên main thử nghiệm, test-ocean 27 cấu hình đều PASS kỹ thuật; bằng chứng tại [BC027](assets/BC027.md). Nền và hình cụm vẫn cần chỉnh, không đổi điểm hoặc trạng thái QA. API 0.

@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TUYẾT BIỂN · hạt hữu cơ minh họa, không phải băng",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "dot-draft-lit-aggregates",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "snow",
+    "snowStyle": "lit-aggregates",
     "seed": 71791,
     "background": "#173247",
     "colors": [

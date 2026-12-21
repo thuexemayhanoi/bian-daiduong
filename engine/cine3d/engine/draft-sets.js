@@ -938,13 +938,34 @@ export function buildSetDraft(def) {
     }
     if(p==='snow'){
       // Depth layers plus soft aggregate flecks, not flakes of actual ice.
+      const lit=d.snowStyle==='lit-aggregates';
+      let sprite=null;
+      if(lit){
+        const side=32,rgba=new Uint8Array(side*side*4);
+        for(let row=0;row<side;row++)for(let col=0;col<side;col++){
+          const x=(col+.5-side/2)/(side/2), y=(row+.5-side/2)/(side/2);
+          const lobe=(cx,cy,sx,sy)=>Math.max(0,1-((x-cx)/sx)**2-((y-cy)/sy)**2)**1.4;
+          const alpha=.78*lobe(-.18,.09,.68,.48)+.43*lobe(.35,-.13,.46,.31);
+          const k=4*(row*side+col);
+          rgba[k]=rgba[k+1]=rgba[k+2]=255;rgba[k+3]=Math.round(255*Math.min(1,alpha));
+        }
+        sprite=new T.DataTexture(rgba,side,side,T.RGBAFormat);
+        sprite.minFilter=sprite.magFilter=T.LinearFilter;sprite.needsUpdate=true;
+      }
       const n=1550,bases=[],pA=new Float32Array(3*n),cA=new Float32Array(3*n),color=new T.Color();
       for(let i=0;i<n;i++){
         bases.push(jitter(36),R()*13,jitter(30),R()*.45+.08);
-        color.set('#c5d4d6').lerp(new T.Color('#527f97'),i%4*.22).toArray(cA,3*i);
+        color.set('#c5d4d6').lerp(new T.Color('#527f97'),i%4*.22);
+        if(lit){
+          const [x,y,z]=bases.slice(i*4,i*4+3);
+          // Illustrative illumination pool in the water column, not photometric calibration.
+          const radial=((x+.5+.12*z)/5)**2+((y-4.4)/3.1)**2+((z-.5)/10)**2;
+          color.multiplyScalar(.21+.79*Math.exp(-radial));
+        }
+        color.toArray(cA,3*i);
       }
       const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,3));
-      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,size:.118,sizeAttenuation:true,transparent:true,opacity:.56,depthWrite:false}));
+      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,map:sprite,size:lit?.22:.118,sizeAttenuation:true,transparent:true,opacity:lit?.70:.56,depthWrite:false}));
       pts.frustumCulled=false;root.add(pts);
       updates.push(t=>{for(let i=0;i<n;i++){
         const [x,y,z,v]=bases.slice(i*4,i*4+4);
