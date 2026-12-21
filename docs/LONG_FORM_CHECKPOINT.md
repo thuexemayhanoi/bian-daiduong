@@ -179,3 +179,9 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Drive riêng phim 11: upload và list xác minh đủ 5 tệp 11-BD-L007-SEO.txt, 11-BD-L007-SEO.json, 11-BD-L007.vi.srt, 11-BD-L007-thumbnail.jpg, 11-BD-L007-QA.json. Không MP4 trên Drive/GitHub; chưa công bố.
 - TECHNICAL PASS / HOLD nghiệm thu biên tập: mô hình SV007 cách điệu, không định danh đến loài, có lặp plate, giải phẫu và quang học xấp xỉ, mô phỏng phát sáng không phải khúc xạ/phổ thực; 540p15 upscale + lặp frame thay vì 1080p native. Kiểm still 44 plate, 12 chương, tiêu đề, mẫu mobile và 6 đồ họa; chưa nghe/xem trọn phim theo thời gian thực, cần duyệt thoại, phát âm, độ rõ và hình thái. Không tuyên bố qua đủ 15 gate. Hồ sơ: films/BD-L007/REPRODUCE.md, films/BD-L007/master-qa.json, storyboards/BD-L007-rendered.json.
 - Lô 03: 1/5 master kỹ thuật, 15:00 thực tế; tổng 11/100 phim dài, tổng thời lượng thực 129:28,3. Excel repo giữ nguyên tới khi đủ 5 phim, 150 Shorts giữ nguyên. Tiếp khi có lệnh: phim 12, BD-L008 — Bạch tuộc Dumbo bay bằng đôi vây giữa vực thẳm (8:00). Chỉ phim dài, không đăng, HOLD biên tập.
+
+
+## Phim 12 — BD-L008 đang sản xuất (21/12/2026)
+- Đã đọc HEAD, Matrix (3 sheet yêu cầu, giữ 150 Shorts), QA và checkpoint: 11/100, lô 03 1/5. Đã khóa BD-L008 trong films/BD-L008/WORK_STATE.md. Tựa đề Bạch tuộc Dumbo bay bằng đôi vây giữa vực thẳm, 8:00. Nghiên cứu NOAA, NHM, UiB và Shea et al. 2018; 64 đoạn lời dẫn tiếng Việt/8 chương. Xem research/BD-L008.md.
+- Voice run 50843471694 SUCCESS, bốn WAV ZIP theo REPRODUCE.md. 64 WAV, raw 439,52 s; CPU 247,3157 s đo theo tổng các part; audio 480 s, tempo 1,021, 128 cue SRT; AAC -14,4 LUFS/-2,8 dBTP trước ghép. Mix 37,1 s.
+- Render CPU 24 MKV plate run 50843927482 SUCCESS. Sau kiểm still, cải thiện vây và màng/tay SV008 ở stage riêng; rerender run 50844492798 đang chạy. Không upload MP4 lên Drive/GitHub. Master và mobile chưa hoàn tất/chưa giao, vẫn HOLD biên tập. Không đụng Matrix trước khi đủ lô.
