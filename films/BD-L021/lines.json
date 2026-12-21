@@ -1,0 +1,799 @@
+{
+  "id": "BD-L021",
+  "title": "Megalodon: Điều hóa thạch kể về cá mập khổng lồ",
+  "voice": "Thiện Minh",
+  "status": "DRAFT NARRATION - timing from measured TTS; editorial and phonetics review required",
+  "chapters": {
+    "c00": "1. Chiếc răng (45 giây)",
+    "c01": "2. Dấu vết của thời gian (100 giây)",
+    "c02": "3. Đo một con cá không còn tồn tại (100 giây)",
+    "c03": "4. Hình dáng còn tranh luận (95 giây)",
+    "c04": "5. Bối cảnh biển Neogen (100 giây)",
+    "c05": "6. Những dấu răng trên con mồi (100 giây)",
+    "c06": "7. Vì sao một loài khổng lồ biến mất? (100 giây)",
+    "c07": "8. Ranh giới giữa bằng chứng và suy tưởng (120 giây)",
+    "c08": "9. Kết và nguồn (80 giây)"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Trên bàn nghiên cứu có một chiếc răng hình tam giác lớn, dọc theo hai cạnh là những răng cưa nhỏ.",
+      "sub": "Trên bàn nghiên cứu có một chiếc răng hình tam giác lớn, dọc theo hai cạnh là những răng cưa nhỏ."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Nó không phải một phần bộ xương khủng long.",
+      "sub": "Nó không phải một phần bộ xương khủng long."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Đây là kiểu răng từng thuộc về một loài cá mập sống trong đại dương cổ đại: Mê-ga-lô-đôn.",
+      "sub": "Đây là kiểu răng từng thuộc về một loài cá mập sống trong đại dương cổ đại: Megalodon."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Chiếc răng gợi lên hình ảnh của một cơ thể đồ sộ đang bơi giữa biển.",
+      "sub": "Chiếc răng gợi lên hình ảnh của một cơ thể đồ sộ đang bơi giữa biển."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Nhưng có một điều thú vị.",
+      "sub": "Nhưng có một điều thú vị."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Cho đến hôm nay, chúng ta vẫn không có một bộ xương hoàn chỉnh của Mê-ga-lô-đôn để đo đạc.",
+      "sub": "Cho đến hôm nay, chúng ta vẫn không có một bộ xương hoàn chỉnh của Megalodon để đo đạc."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Vậy các nhà khoa học biết được gì từ phần di tích còn sót lại?",
+      "sub": "Vậy các nhà khoa học biết được gì từ phần di tích còn sót lại?"
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Những chiếc răng kể cho chúng ta một câu chuyện, nhưng không phải mọi mảnh của câu chuyện ấy đều đã tìm thấy.",
+      "sub": "Những chiếc răng kể cho chúng ta một câu chuyện, nhưng không phải mọi mảnh của câu chuyện ấy đều đã tìm thấy."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Nếu một con vật có xương cứng chết và được chôn vùi trong trầm tích, một phần bộ xương của nó có thể tồn tại rất lâu.",
+      "sub": "Nếu một con vật có xương cứng chết và được chôn vùi trong trầm tích, một phần bộ xương của nó có thể tồn tại rất lâu."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Với cá mập, mọi chuyện khác đi.",
+      "sub": "Với cá mập, mọi chuyện khác đi."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Khung nâng đỡ cơ thể chúng chủ yếu làm từ sụn.",
+      "sub": "Khung nâng đỡ cơ thể chúng chủ yếu làm từ sụn."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Sụn nhẹ hơn xương và trong nhiều trường hợp khó để lại dấu tích hóa thạch nguyên vẹn.",
+      "sub": "Sụn nhẹ hơn xương và trong nhiều trường hợp khó để lại dấu tích hóa thạch nguyên vẹn."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Những phần có khả năng bảo tồn tốt hơn là răng và một số cấu trúc đã khoáng hóa, chẳng hạn phần trung tâm đốt sống.",
+      "sub": "Những phần có khả năng bảo tồn tốt hơn là răng và một số cấu trúc đã khoáng hóa, chẳng hạn phần trung tâm đốt sống."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Đó là lý do các bộ sưu tập Mê-ga-lô-đôn có rất nhiều răng nhưng lại hiếm các chuỗi đốt sống có thể liên hệ với cùng một cá thể.",
+      "sub": "Đó là lý do các bộ sưu tập Megalodon có rất nhiều răng nhưng lại hiếm các chuỗi đốt sống có thể liên hệ với cùng một cá thể."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Hãy nhìn vào một hàm cá mập hiện sinh.",
+      "sub": "Hãy nhìn vào một hàm cá mập hiện sinh."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Sau răng đang làm việc còn có những hàng răng thay thế.",
+      "sub": "Sau răng đang làm việc còn có những hàng răng thay thế."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Khi một chiếc răng bị mất, chiếc khác tiến tới.",
+      "sub": "Khi một chiếc răng bị mất, chiếc khác tiến tới."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Trong suốt vòng đời, cá mập có thể để lại rất nhiều chiếc răng.",
+      "sub": "Trong suốt vòng đời, cá mập có thể để lại rất nhiều chiếc răng."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Nhiều chiếc chìm xuống đáy; một số được phủ trầm tích, tránh bị phá hủy, rồi hóa thạch.",
+      "sub": "Nhiều chiếc chìm xuống đáy; một số được phủ trầm tích, tránh bị phá hủy, rồi hóa thạch."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Hàng triệu năm sau, người ta tìm thấy chúng trong những lớp địa chất hoặc nơi trầm tích cổ đã lộ ra.",
+      "sub": "Hàng triệu năm sau, người ta tìm thấy chúng trong những lớp địa chất hoặc nơi trầm tích cổ đã lộ ra."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Nhưng một chiếc răng riêng lẻ không mang theo toàn bộ thông tin.",
+      "sub": "Nhưng một chiếc răng riêng lẻ không mang theo toàn bộ thông tin."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Răng ở vị trí khác nhau trong hàm không giống nhau.",
+      "sub": "Răng ở vị trí khác nhau trong hàm không giống nhau."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Kích thước còn thay đổi khi con vật trưởng thành.",
+      "sub": "Kích thước còn thay đổi khi con vật trưởng thành."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Vì vậy, nhà nghiên cứu cần biết vật mẫu được tìm thấy ở đâu, thuộc lớp đá nào, hình dáng ra sao và có khả năng nằm tại vị trí nào trong hàm.",
+      "sub": "Vì vậy, nhà nghiên cứu cần biết vật mẫu được tìm thấy ở đâu, thuộc lớp đá nào, hình dáng ra sao và có khả năng nằm tại vị trí nào trong hàm."
+    },
+    {
+      "id": "l024",
+      "ch": "c01",
+      "vo": "Sự phong phú của răng không chỉ cho chúng ta thấy loài cá này từng có mặt.",
+      "sub": "Sự phong phú của răng không chỉ cho chúng ta thấy loài cá này từng có mặt."
+    },
+    {
+      "id": "l025",
+      "ch": "c01",
+      "vo": "Nó còn là một cơ hội: so sánh những dấu vết đến từ nhiều địa điểm, nhiều khoảng thời gian và nhiều cá thể.",
+      "sub": "Nó còn là một cơ hội: so sánh những dấu vết đến từ nhiều địa điểm, nhiều khoảng thời gian và nhiều cá thể."
+    },
+    {
+      "id": "l026",
+      "ch": "c01",
+      "vo": "Mỗi mẫu bổ sung một phần cho việc nhận diện Mê-ga-lô-đôn.",
+      "sub": "Mỗi mẫu bổ sung một phần cho việc nhận diện Megalodon."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Kích thước Mê-ga-lô-đôn là điều khiến người ta dễ ngạc nhiên nhất.",
+      "sub": "Kích thước Megalodon là điều khiến người ta dễ ngạc nhiên nhất."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Một số răng hóa thạch dài tới khoảng mười tám centimet.",
+      "sub": "Một số răng hóa thạch dài tới khoảng mười tám centimet."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Nhưng không thể đơn giản nhân độ dài chiếc răng với một con số tùy ý rồi gọi kết quả là chiều dài thật của cả con.",
+      "sub": "Nhưng không thể đơn giản nhân độ dài chiếc răng với một con số tùy ý rồi gọi kết quả là chiều dài thật của cả con."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Điều người nghiên cứu cần là một mô hình có căn cứ.",
+      "sub": "Điều người nghiên cứu cần là một mô hình có căn cứ."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Một cách làm là đo răng của những loài cá mập có cơ thể còn nguyên vẹn, tìm mối liên hệ giữa kích thước răng và chiều dài toàn thân, sau đó áp dụng có điều chỉnh cho hóa thạch.",
+      "sub": "Một cách làm là đo răng của những loài cá mập có cơ thể còn nguyên vẹn, tìm mối liên hệ giữa kích thước răng và chiều dài toàn thân, sau đó áp dụng có điều chỉnh cho hóa thạch."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Một cách khác khai thác kích thước của những đốt sống đã bảo tồn.",
+      "sub": "Một cách khác khai thác kích thước của những đốt sống đã bảo tồn."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Hai cách đều đòi hỏi giả định về hình thể và mối quan hệ của Mê-ga-lô-đôn với các loài được dùng để so sánh.",
+      "sub": "Hai cách đều đòi hỏi giả định về hình thể và mối quan hệ của Megalodon với các loài được dùng để so sánh."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Những nghiên cứu khác nhau không nhất thiết cho kết quả giống nhau.",
+      "sub": "Những nghiên cứu khác nhau không nhất thiết cho kết quả giống nhau."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "X-mít-sô-ni-ân mô tả những cá thể rất lớn có thể đạt gần mười tám mét.",
+      "sub": "Smithsonian mô tả những cá thể rất lớn có thể đạt gần mười tám mét."
+    },
+    {
+      "id": "l036",
+      "ch": "c02",
+      "vo": "Một nghiên cứu công bố năm hai nghìn không trăm hai mươi lăm đã dùng tập dữ liệu so sánh rộng hơn và đề xuất một khả năng lên tới khoảng hai mươi tư phẩy ba mét, với hình thể thon hơn.",
+      "sub": "Một nghiên cứu công bố năm hai nghìn không trăm hai mươi lăm đã dùng tập dữ liệu so sánh rộng hơn và đề xuất một khả năng lên tới khoảng hai mươi tư phẩy ba mét, với hình thể thon hơn."
+    },
+    {
+      "id": "l037",
+      "ch": "c02",
+      "vo": "Đây là một ước tính dựa trên mô hình, không phải phép đo trực tiếp một bộ xương hoàn chỉnh.",
+      "sub": "Đây là một ước tính dựa trên mô hình, không phải phép đo trực tiếp một bộ xương hoàn chỉnh."
+    },
+    {
+      "id": "l038",
+      "ch": "c02",
+      "vo": "Trong cảnh xi gi ai của chúng ta, con cá dài mười lăm mét.",
+      "sub": "Trong cảnh CGI của chúng ta, con cá dài mười lăm mét."
+    },
+    {
+      "id": "l039",
+      "ch": "c02",
+      "vo": "Đây là một mẫu đại diện được lựa chọn để minh họa tỷ lệ, không phải khẳng định mọi Mê-ga-lô-đôn đều dài mười lăm mét.",
+      "sub": "Đây là một mẫu đại diện được lựa chọn để minh họa tỷ lệ, không phải khẳng định mọi Megalodon đều dài mười lăm mét."
+    },
+    {
+      "id": "l040",
+      "ch": "c02",
+      "vo": "Hãy tưởng tượng thước đo chạy dọc thân nó.",
+      "sub": "Hãy tưởng tượng thước đo chạy dọc thân nó."
+    },
+    {
+      "id": "l041",
+      "ch": "c02",
+      "vo": "Mỗi mét đều được giữ cùng tỷ lệ.",
+      "sub": "Mỗi mét đều được giữ cùng tỷ lệ."
+    },
+    {
+      "id": "l042",
+      "ch": "c02",
+      "vo": "Nếu thay mô hình chiều dài, kết quả so sánh cũng phải thay theo.",
+      "sub": "Nếu thay mô hình chiều dài, kết quả so sánh cũng phải thay theo."
+    },
+    {
+      "id": "l043",
+      "ch": "c02",
+      "vo": "Một câu trả lời khoa học về kích thước nên đi cùng câu hỏi: số đo này dựa trên vật mẫu nào, dùng phương pháp gì, và độ bất định ra sao?",
+      "sub": "Một câu trả lời khoa học về kích thước nên đi cùng câu hỏi: số đo này dựa trên vật mẫu nào, dùng phương pháp gì, và độ bất định ra sao?"
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Mê-ga-lô-đôn thường được vẽ như một con cá mập trắng phóng to.",
+      "sub": "Megalodon thường được vẽ như một con cá mập trắng phóng to."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Hình ảnh ấy dễ hiểu, bởi cả hai đều có răng phù hợp với việc cắt những phần thức ăn lớn.",
+      "sub": "Hình ảnh ấy dễ hiểu, bởi cả hai đều có răng phù hợp với việc cắt những phần thức ăn lớn."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Tuy nhiên, hình dáng bộ răng không đủ để quyết định toàn bộ đường viền cơ thể.",
+      "sub": "Tuy nhiên, hình dáng bộ răng không đủ để quyết định toàn bộ đường viền cơ thể."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Một nghiên cứu năm hai nghìn không trăm hai mươi tư xem xét các đốt sống của một cá thể Mê-ga-lô-đôn từng sống trong vùng biển cổ của Bỉ và đặt lại câu hỏi về mô hình cơ thể quá giống cá mập trắng hiện đại.",
+      "sub": "Một nghiên cứu năm hai nghìn không trăm hai mươi tư xem xét các đốt sống của một cá thể Megalodon từng sống trong vùng biển cổ của Bỉ và đặt lại câu hỏi về mô hình cơ thể quá giống cá mập trắng hiện đại."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Một nghiên cứu tiếp theo đề xuất rằng thân có thể thon dài hơn.",
+      "sub": "Một nghiên cứu tiếp theo đề xuất rằng thân có thể thon dài hơn."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Các kết luận vẫn phụ thuộc vào cách tái dựng những phần không còn bảo tồn.",
+      "sub": "Các kết luận vẫn phụ thuộc vào cách tái dựng những phần không còn bảo tồn."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Nếu nhìn mô hình ba chiều, bạn sẽ thấy đầu, thân, vây lưng, vây ngực và đuôi di chuyển cùng nhau.",
+      "sub": "Nếu nhìn mô hình ba chiều, bạn sẽ thấy đầu, thân, vây lưng, vây ngực và đuôi di chuyển cùng nhau."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "xi gi ai giúp trực quan hóa một khả năng cấu tạo, nhưng không thể biến những phần mềm như da, sắc tố, vị trí chính xác từng vây thành dữ kiện hóa thạch.",
+      "sub": "CGI giúp trực quan hóa một khả năng cấu tạo, nhưng không thể biến những phần mềm như da, sắc tố, vị trí chính xác từng vây thành dữ kiện hóa thạch."
+    },
+    {
+      "id": "l052",
+      "ch": "c03",
+      "vo": "Hơn nữa, khi một cá thể lớn hơn, tỷ lệ cơ thể không nhất thiết chỉ tăng đồng đều.",
+      "sub": "Hơn nữa, khi một cá thể lớn hơn, tỷ lệ cơ thể không nhất thiết chỉ tăng đồng đều."
+    },
+    {
+      "id": "l053",
+      "ch": "c03",
+      "vo": "Lực cản nước, cách bơi và cấu trúc nâng đỡ có thể khiến việc phóng to một loài ngày nay thành bản sao của loài cổ trở nên thiếu chính xác.",
+      "sub": "Lực cản nước, cách bơi và cấu trúc nâng đỡ có thể khiến việc phóng to một loài ngày nay thành bản sao của loài cổ trở nên thiếu chính xác."
+    },
+    {
+      "id": "l054",
+      "ch": "c03",
+      "vo": "Các nhà cổ sinh vật học sử dụng những nguyên tắc ấy để kiểm tra tính hợp lý của giả thuyết.",
+      "sub": "Các nhà cổ sinh vật học sử dụng những nguyên tắc ấy để kiểm tra tính hợp lý của giả thuyết."
+    },
+    {
+      "id": "l055",
+      "ch": "c03",
+      "vo": "Do đó, khi chúng ta nhìn lại một mô hình hoàn chỉnh, hãy coi nó là một cách diễn giải có thể chỉnh sửa nếu các bằng chứng mới xuất hiện.",
+      "sub": "Do đó, khi chúng ta nhìn lại một mô hình hoàn chỉnh, hãy coi nó là một cách diễn giải có thể chỉnh sửa nếu các bằng chứng mới xuất hiện."
+    },
+    {
+      "id": "l056",
+      "ch": "c03",
+      "vo": "Sự thay đổi không làm mất giá trị của khoa học; nó là cách khoa học tiến bộ.",
+      "sub": "Sự thay đổi không làm mất giá trị của khoa học; nó là cách khoa học tiến bộ."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Giờ hãy rời khỏi chiếc răng đơn độc và mở rộng khung hình ra đại dương nơi Mê-ga-lô-đôn từng sống.",
+      "sub": "Giờ hãy rời khỏi chiếc răng đơn độc và mở rộng khung hình ra đại dương nơi Megalodon từng sống."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Các di tích của nó được phát hiện ở nhiều nơi trên thế giới.",
+      "sub": "Các di tích của nó được phát hiện ở nhiều nơi trên thế giới."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Trầm tích biển kể cho chúng ta biết rằng hệ sinh thái thời kỳ ấy có những nhóm động vật khác với ngày nay, dù một số nhóm đã quen thuộc với chúng ta.",
+      "sub": "Trầm tích biển kể cho chúng ta biết rằng hệ sinh thái thời kỳ ấy có những nhóm động vật khác với ngày nay, dù một số nhóm đã quen thuộc với chúng ta."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Cá mập lớn không sống tách biệt khỏi hệ thống thức ăn.",
+      "sub": "Cá mập lớn không sống tách biệt khỏi hệ thống thức ăn."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Ở những vùng biển phù hợp, các động vật khác như cá và thú biển tạo nên một mạng lưới sinh thái.",
+      "sub": "Ở những vùng biển phù hợp, các động vật khác như cá và thú biển tạo nên một mạng lưới sinh thái."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Nguồn thức ăn, địa hình đáy biển và điều kiện môi trường có thể quyết định nơi một kẻ săn mồi hoạt động hiệu quả.",
+      "sub": "Nguồn thức ăn, địa hình đáy biển và điều kiện môi trường có thể quyết định nơi một kẻ săn mồi hoạt động hiệu quả."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Nhưng những yếu tố đó không giống nhau ở mọi đại dương, cũng không giữ nguyên trong hàng triệu năm.",
+      "sub": "Nhưng những yếu tố đó không giống nhau ở mọi đại dương, cũng không giữ nguyên trong hàng triệu năm."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Trong phần tái dựng này, chúng ta thấy một cá thể Mê-ga-lô-đôn bơi qua một cá thể thú biển minh họa.",
+      "sub": "Trong phần tái dựng này, chúng ta thấy một cá thể Megalodon bơi qua một cá thể thú biển minh họa."
+    },
+    {
+      "id": "l065",
+      "ch": "c04",
+      "vo": "Hình ảnh không mô phỏng một cuộc gặp đã được quan sát: không ai từng ghi hình những sinh vật tuyệt chủng này.",
+      "sub": "Hình ảnh không mô phỏng một cuộc gặp đã được quan sát: không ai từng ghi hình những sinh vật tuyệt chủng này."
+    },
+    {
+      "id": "l066",
+      "ch": "c04",
+      "vo": "Mục đích là cho thấy tương quan không gian và một môi trường có con mồi lớn.",
+      "sub": "Mục đích là cho thấy tương quan không gian và một môi trường có con mồi lớn."
+    },
+    {
+      "id": "l067",
+      "ch": "c04",
+      "vo": "Những hóa thạch có cùng nguồn địa tầng mang ý nghĩa đặc biệt vì chúng hỗ trợ tìm hiểu sinh vật cùng thời và môi trường từng tồn tại.",
+      "sub": "Những hóa thạch có cùng nguồn địa tầng mang ý nghĩa đặc biệt vì chúng hỗ trợ tìm hiểu sinh vật cùng thời và môi trường từng tồn tại."
+    },
+    {
+      "id": "l068",
+      "ch": "c04",
+      "vo": "Ngược lại, hai hóa thạch tìm được ở hai thời điểm khác nhau không thể tự động đưa vào cùng một cảnh.",
+      "sub": "Ngược lại, hai hóa thạch tìm được ở hai thời điểm khác nhau không thể tự động đưa vào cùng một cảnh."
+    },
+    {
+      "id": "l069",
+      "ch": "c04",
+      "vo": "Vì vậy, khi dựng đại dương cổ, chúng ta cần giữ cách kể thận trọng, hạn chế các chi tiết chắc chắn nếu bằng chứng chưa đủ.",
+      "sub": "Vì vậy, khi dựng đại dương cổ, chúng ta cần giữ cách kể thận trọng, hạn chế các chi tiết chắc chắn nếu bằng chứng chưa đủ."
+    },
+    {
+      "id": "l070",
+      "ch": "c04",
+      "vo": "Khoa học cổ sinh vật không chỉ có câu hỏi con cá lớn đến đâu.",
+      "sub": "Khoa học cổ sinh vật không chỉ có câu hỏi con cá lớn đến đâu."
+    },
+    {
+      "id": "l071",
+      "ch": "c04",
+      "vo": "Điều không kém phần quan trọng là nó đã sống trong một thế giới như thế nào.",
+      "sub": "Điều không kém phần quan trọng là nó đã sống trong một thế giới như thế nào."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Có những mẫu xương cá voi hóa thạch mang vết lõm hoặc đường cắt.",
+      "sub": "Có những mẫu xương cá voi hóa thạch mang vết lõm hoặc đường cắt."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Một số vết được các nhà nghiên cứu liên hệ với răng Mê-ga-lô-đôn dựa trên đặc điểm hình thái và dấu tích.",
+      "sub": "Một số vết được các nhà nghiên cứu liên hệ với răng Megalodon dựa trên đặc điểm hình thái và dấu tích."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "X-mít-sô-ni-ân từng giới thiệu việc phân loại các dấu vết từ hóa thạch, có mẫu còn giữ lại răng ở vị trí tương ứng.",
+      "sub": "Smithsonian từng giới thiệu việc phân loại các dấu vết từ hóa thạch, có mẫu còn giữ lại răng ở vị trí tương ứng."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Những dấu răng như vậy rất quan trọng.",
+      "sub": "Những dấu răng như vậy rất quan trọng."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Chúng bổ sung bằng chứng về mối tương tác trong đại dương cổ, điều một chiếc răng nằm riêng thường không thể nói cho chúng ta biết.",
+      "sub": "Chúng bổ sung bằng chứng về mối tương tác trong đại dương cổ, điều một chiếc răng nằm riêng thường không thể nói cho chúng ta biết."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Nhưng một vết cắn không phải là một đoạn phim.",
+      "sub": "Nhưng một vết cắn không phải là một đoạn phim."
+    },
+    {
+      "id": "l078",
+      "ch": "c05",
+      "vo": "Nó không tự cho biết sinh vật bị cắn còn sống hay đã chết, cuộc gặp kéo dài bao lâu, hoặc con cá đã tiếp cận từ hướng nào.",
+      "sub": "Nó không tự cho biết sinh vật bị cắn còn sống hay đã chết, cuộc gặp kéo dài bao lâu, hoặc con cá đã tiếp cận từ hướng nào."
+    },
+    {
+      "id": "l079",
+      "ch": "c05",
+      "vo": "Hai cơ chế có thể tạo dấu vết tương tự: săn con mồi sống hoặc ăn xác sau khi con vật chết.",
+      "sub": "Hai cơ chế có thể tạo dấu vết tương tự: săn con mồi sống hoặc ăn xác sau khi con vật chết."
+    },
+    {
+      "id": "l080",
+      "ch": "c05",
+      "vo": "Các nhà nghiên cứu phải sử dụng ngữ cảnh của hóa thạch, vị trí dấu vết và các dữ kiện khác để đánh giá.",
+      "sub": "Các nhà nghiên cứu phải sử dụng ngữ cảnh của hóa thạch, vị trí dấu vết và các dữ kiện khác để đánh giá."
+    },
+    {
+      "id": "l081",
+      "ch": "c05",
+      "vo": "Nếu chưa đủ thông tin, điều hợp lý là để cả hai khả năng tồn tại.",
+      "sub": "Nếu chưa đủ thông tin, điều hợp lý là để cả hai khả năng tồn tại."
+    },
+    {
+      "id": "l082",
+      "ch": "c05",
+      "vo": "Trong xi gi ai, chúng ta chỉ theo dõi chuyển động của hai cá thể ở khoảng cách phù hợp, cùng với sơ đồ giải thích vết răng.",
+      "sub": "Trong CGI, chúng ta chỉ theo dõi chuyển động của hai cá thể ở khoảng cách phù hợp, cùng với sơ đồ giải thích vết răng."
+    },
+    {
+      "id": "l083",
+      "ch": "c05",
+      "vo": "Không có cảnh săn mồi nào được giới thiệu như một việc từng xảy ra.",
+      "sub": "Không có cảnh săn mồi nào được giới thiệu như một việc từng xảy ra."
+    },
+    {
+      "id": "l084",
+      "ch": "c05",
+      "vo": "Có thể chúng ta sẽ muốn xem một cuộc rượt đuổi ngoạn mục, nhưng sức hấp dẫn của một phim khoa học đến từ việc giải thích bằng chứng thật.",
+      "sub": "Có thể chúng ta sẽ muốn xem một cuộc rượt đuổi ngoạn mục, nhưng sức hấp dẫn của một phim khoa học đến từ việc giải thích bằng chứng thật."
+    },
+    {
+      "id": "l085",
+      "ch": "c05",
+      "vo": "Chính từ những mảnh dấu tích không hoàn chỉnh như thế, các nhà nghiên cứu từng bước dựng lại mối quan hệ giữa những loài đã biến mất.",
+      "sub": "Chính từ những mảnh dấu tích không hoàn chỉnh như thế, các nhà nghiên cứu từng bước dựng lại mối quan hệ giữa những loài đã biến mất."
+    },
+    {
+      "id": "l086",
+      "ch": "c06",
+      "vo": "Một loài cá mập từng để lại nhiều răng hóa thạch như Mê-ga-lô-đôn rồi biến mất khỏi hồ sơ địa chất.",
+      "sub": "Một loài cá mập từng để lại nhiều răng hóa thạch như Megalodon rồi biến mất khỏi hồ sơ địa chất."
+    },
+    {
+      "id": "l087",
+      "ch": "c06",
+      "vo": "Bản thân sự biến mất này đặt ra câu hỏi khó: sự sống dưới biển thay đổi thế nào để một sinh vật có thể rất thành công trong một thời kỳ nhưng không còn xuất hiện về sau?",
+      "sub": "Bản thân sự biến mất này đặt ra câu hỏi khó: sự sống dưới biển thay đổi thế nào để một sinh vật có thể rất thành công trong một thời kỳ nhưng không còn xuất hiện về sau?"
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Một dòng nghiên cứu xem xét các thay đổi môi trường, sự phân bố của con mồi và cạnh tranh sinh thái.",
+      "sub": "Một dòng nghiên cứu xem xét các thay đổi môi trường, sự phân bố của con mồi và cạnh tranh sinh thái."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Cơ thể lớn có thể đem đến lợi thế khi nguồn thức ăn thích hợp dồi dào, nhưng điều kiện duy trì cơ thể cũng khó đáp ứng hơn khi hệ thống biến đổi.",
+      "sub": "Cơ thể lớn có thể đem đến lợi thế khi nguồn thức ăn thích hợp dồi dào, nhưng điều kiện duy trì cơ thể cũng khó đáp ứng hơn khi hệ thống biến đổi."
+    },
+    {
+      "id": "l090",
+      "ch": "c06",
+      "vo": "Cần phải nghiên cứu các hóa thạch và điều kiện cổ môi trường trước khi kết luận vai trò của từng yếu tố.",
+      "sub": "Cần phải nghiên cứu các hóa thạch và điều kiện cổ môi trường trước khi kết luận vai trò của từng yếu tố."
+    },
+    {
+      "id": "l091",
+      "ch": "c06",
+      "vo": "Điều đáng chú ý là một loài tuyệt chủng không nhất thiết gặp một thảm họa duy nhất vào một ngày được xác định.",
+      "sub": "Điều đáng chú ý là một loài tuyệt chủng không nhất thiết gặp một thảm họa duy nhất vào một ngày được xác định."
+    },
+    {
+      "id": "l092",
+      "ch": "c06",
+      "vo": "Các quần thể có thể giảm dần qua nhiều thế hệ, mất đi sinh cảnh phù hợp, hoặc trải qua những biến động khác nhau ở các khu vực.",
+      "sub": "Các quần thể có thể giảm dần qua nhiều thế hệ, mất đi sinh cảnh phù hợp, hoặc trải qua những biến động khác nhau ở các khu vực."
+    },
+    {
+      "id": "l093",
+      "ch": "c06",
+      "vo": "Việc xác định thời điểm cuối cùng của một loài còn phụ thuộc chất lượng và độ đầy đủ của hồ sơ hóa thạch.",
+      "sub": "Việc xác định thời điểm cuối cùng của một loài còn phụ thuộc chất lượng và độ đầy đủ của hồ sơ hóa thạch."
+    },
+    {
+      "id": "l094",
+      "ch": "c06",
+      "vo": "Bởi vậy, chúng ta không trình bày bất cứ giả thuyết môi trường hoặc cạnh tranh nào như nguyên nhân duy nhất đã được chứng minh cho Mê-ga-lô-đôn.",
+      "sub": "Bởi vậy, chúng ta không trình bày bất cứ giả thuyết môi trường hoặc cạnh tranh nào như nguyên nhân duy nhất đã được chứng minh cho Megalodon."
+    },
+    {
+      "id": "l095",
+      "ch": "c06",
+      "vo": "Phần chắc chắn hơn là các bằng chứng hiện có phù hợp với kết luận loài đã tuyệt chủng.",
+      "sub": "Phần chắc chắn hơn là các bằng chứng hiện có phù hợp với kết luận loài đã tuyệt chủng."
+    },
+    {
+      "id": "l096",
+      "ch": "c06",
+      "vo": "Một điểm rất khác giữa phim viễn tưởng và phim tài liệu là ở đây: viễn tưởng có thể tạo ra một con Mê-ga-lô-đôn đang ẩn nấp trong đại dương hiện đại.",
+      "sub": "Một điểm rất khác giữa phim viễn tưởng và phim tài liệu là ở đây: viễn tưởng có thể tạo ra một con Megalodon đang ẩn nấp trong đại dương hiện đại."
+    },
+    {
+      "id": "l097",
+      "ch": "c06",
+      "vo": "Khoa học cần dấu tích mới có thể kiểm chứng; hiện không có bằng chứng đáng tin cậy xác nhận loài này còn sống.",
+      "sub": "Khoa học cần dấu tích mới có thể kiểm chứng; hiện không có bằng chứng đáng tin cậy xác nhận loài này còn sống."
+    },
+    {
+      "id": "l098",
+      "ch": "c07",
+      "vo": "Tại sao Mê-ga-lô-đôn vẫn là một biểu tượng mạnh mẽ?",
+      "sub": "Tại sao Megalodon vẫn là một biểu tượng mạnh mẽ?"
+    },
+    {
+      "id": "l099",
+      "ch": "c07",
+      "vo": "Có lẽ một phần vì chúng ta biết chắc nó từng tồn tại, thông qua những vật mẫu người ta có thể quan sát và nghiên cứu.",
+      "sub": "Có lẽ một phần vì chúng ta biết chắc nó từng tồn tại, thông qua những vật mẫu người ta có thể quan sát và nghiên cứu."
+    },
+    {
+      "id": "l100",
+      "ch": "c07",
+      "vo": "Đồng thời, còn nhiều chi tiết về nó mà hóa thạch chưa thể trả lời.",
+      "sub": "Đồng thời, còn nhiều chi tiết về nó mà hóa thạch chưa thể trả lời."
+    },
+    {
+      "id": "l101",
+      "ch": "c07",
+      "vo": "Khoảng trống đó khiến người kể chuyện muốn lấp đầy bằng những hình ảnh dễ nhớ.",
+      "sub": "Khoảng trống đó khiến người kể chuyện muốn lấp đầy bằng những hình ảnh dễ nhớ."
+    },
+    {
+      "id": "l102",
+      "ch": "c07",
+      "vo": "Nhưng hãy thử phân loại thông tin thành ba lớp.",
+      "sub": "Nhưng hãy thử phân loại thông tin thành ba lớp."
+    },
+    {
+      "id": "l103",
+      "ch": "c07",
+      "vo": "Lớp thứ nhất là vật chứng.",
+      "sub": "Lớp thứ nhất là vật chứng."
+    },
+    {
+      "id": "l104",
+      "ch": "c07",
+      "vo": "Đó là răng hóa thạch, đốt sống và những dấu tích có thể khảo sát.",
+      "sub": "Đó là răng hóa thạch, đốt sống và những dấu tích có thể khảo sát."
+    },
+    {
+      "id": "l105",
+      "ch": "c07",
+      "vo": "Những nhà nghiên cứu khác có thể nhìn vật mẫu, đo lại, so sánh và kiểm tra các kết luận.",
+      "sub": "Những nhà nghiên cứu khác có thể nhìn vật mẫu, đo lại, so sánh và kiểm tra các kết luận."
+    },
+    {
+      "id": "l106",
+      "ch": "c07",
+      "vo": "Lớp thứ hai là suy luận.",
+      "sub": "Lớp thứ hai là suy luận."
+    },
+    {
+      "id": "l107",
+      "ch": "c07",
+      "vo": "Chẳng hạn, các nhà nghiên cứu từ kích thước của những phần còn bảo tồn để ước lượng thân dài bao nhiêu.",
+      "sub": "Chẳng hạn, các nhà nghiên cứu từ kích thước của những phần còn bảo tồn để ước lượng thân dài bao nhiêu."
+    },
+    {
+      "id": "l108",
+      "ch": "c07",
+      "vo": "Suy luận có căn cứ khoa học, nhưng kết quả phụ thuộc cách lựa chọn mô hình.",
+      "sub": "Suy luận có căn cứ khoa học, nhưng kết quả phụ thuộc cách lựa chọn mô hình."
+    },
+    {
+      "id": "l109",
+      "ch": "c07",
+      "vo": "Một mô hình có thể được cải thiện, hoặc phải thay đổi nếu nguồn dữ liệu tốt hơn.",
+      "sub": "Một mô hình có thể được cải thiện, hoặc phải thay đổi nếu nguồn dữ liệu tốt hơn."
+    },
+    {
+      "id": "l110",
+      "ch": "c07",
+      "vo": "Lớp cuối cùng là minh họa.",
+      "sub": "Lớp cuối cùng là minh họa."
+    },
+    {
+      "id": "l111",
+      "ch": "c07",
+      "vo": "Hình ảnh mà chúng ta đang xem là một mô hình máy tính, dùng một phương án hình thái để dựng chuyển động, tỷ lệ và môi trường.",
+      "sub": "Hình ảnh mà chúng ta đang xem là một mô hình máy tính, dùng một phương án hình thái để dựng chuyển động, tỷ lệ và môi trường."
+    },
+    {
+      "id": "l112",
+      "ch": "c07",
+      "vo": "Những màu da, hướng bơi và cảnh ánh sáng trong phim không phải ảnh quay thật về Mê-ga-lô-đôn.",
+      "sub": "Những màu da, hướng bơi và cảnh ánh sáng trong phim không phải ảnh quay thật về Megalodon."
+    },
+    {
+      "id": "l113",
+      "ch": "c07",
+      "vo": "Nếu cần đưa ra một chi tiết chưa biết, chúng ta có thể minh họa nó bằng điều kiện giả định, miễn là người xem biết đó là giả định.",
+      "sub": "Nếu cần đưa ra một chi tiết chưa biết, chúng ta có thể minh họa nó bằng điều kiện giả định, miễn là người xem biết đó là giả định."
+    },
+    {
+      "id": "l114",
+      "ch": "c07",
+      "vo": "Ba lớp không cần loại bỏ lẫn nhau.",
+      "sub": "Ba lớp không cần loại bỏ lẫn nhau."
+    },
+    {
+      "id": "l115",
+      "ch": "c07",
+      "vo": "Một hình xi gi ai đẹp có thể giúp hiểu một loài từng tồn tại, còn bằng chứng khoa học giúp hình ảnh ấy không biến thành một câu chuyện thiếu căn cứ.",
+      "sub": "Một hình CGI đẹp có thể giúp hiểu một loài từng tồn tại, còn bằng chứng khoa học giúp hình ảnh ấy không biến thành một câu chuyện thiếu căn cứ."
+    },
+    {
+      "id": "l116",
+      "ch": "c07",
+      "vo": "Nhưng một video với tiêu đề hấp dẫn cũng không được thay thế nguồn nghiên cứu.",
+      "sub": "Nhưng một video với tiêu đề hấp dẫn cũng không được thay thế nguồn nghiên cứu."
+    },
+    {
+      "id": "l117",
+      "ch": "c07",
+      "vo": "Hãy quay trở lại chiếc răng đầu phim.",
+      "sub": "Hãy quay trở lại chiếc răng đầu phim."
+    },
+    {
+      "id": "l118",
+      "ch": "c07",
+      "vo": "Một cái răng có thể nằm trong lòng bàn tay, nhưng câu chuyện của nó nối tới cấu trúc của một cơ thể, hệ sinh thái cổ và lịch sử dài của đại dương.",
+      "sub": "Một cái răng có thể nằm trong lòng bàn tay, nhưng câu chuyện của nó nối tới cấu trúc của một cơ thể, hệ sinh thái cổ và lịch sử dài của đại dương."
+    },
+    {
+      "id": "l119",
+      "ch": "c07",
+      "vo": "Điều ấy đủ đáng kinh ngạc mà không cần thổi phồng thành một quái vật không thể kiểm chứng.",
+      "sub": "Điều ấy đủ đáng kinh ngạc mà không cần thổi phồng thành một quái vật không thể kiểm chứng."
+    },
+    {
+      "id": "l120",
+      "ch": "c08",
+      "vo": "Từ răng và các đốt sống, khoa học có thể khẳng định rằng Mê-ga-lô-đôn là một loài cá mập lớn đã tồn tại trong quá khứ và đã tuyệt chủng.",
+      "sub": "Từ răng và các đốt sống, khoa học có thể khẳng định rằng Megalodon là một loài cá mập lớn đã tồn tại trong quá khứ và đã tuyệt chủng."
+    },
+    {
+      "id": "l121",
+      "ch": "c08",
+      "vo": "Các ước tính chiều dài và hình thể có thể thay đổi theo những mô hình và phương pháp mới.",
+      "sub": "Các ước tính chiều dài và hình thể có thể thay đổi theo những mô hình và phương pháp mới."
+    },
+    {
+      "id": "l122",
+      "ch": "c08",
+      "vo": "Những dấu răng trên hóa thạch thú biển góp phần giải thích tương tác sinh thái, nhưng không ghi lại toàn bộ diễn biến của mỗi cuộc gặp.",
+      "sub": "Những dấu răng trên hóa thạch thú biển góp phần giải thích tương tác sinh thái, nhưng không ghi lại toàn bộ diễn biến của mỗi cuộc gặp."
+    },
+    {
+      "id": "l123",
+      "ch": "c08",
+      "vo": "Khi nhìn lại những cảnh đại dương trong tập phim, xin hãy nhớ: đó là hình ảnh phục dựng minh họa, không phải tư liệu quay thật.",
+      "sub": "Khi nhìn lại những cảnh đại dương trong tập phim, xin hãy nhớ: đó là hình ảnh phục dựng minh họa, không phải tư liệu quay thật."
+    },
+    {
+      "id": "l124",
+      "ch": "c08",
+      "vo": "Những nguồn được dẫn ở cuối phim giúp bạn đi từ hình ảnh đến bằng chứng.",
+      "sub": "Những nguồn được dẫn ở cuối phim giúp bạn đi từ hình ảnh đến bằng chứng."
+    },
+    {
+      "id": "l125",
+      "ch": "c08",
+      "vo": "Có thể tìm thêm thông tin tại X-mít-sô-ni-ân Ô-sần, Bảo tàng Lịch sử Tự nhiên ở London và những nghiên cứu chuyên ngành mới về hình thái Mê-ga-lô-đôn.",
+      "sub": "Có thể tìm thêm thông tin tại Smithsonian Ocean, Bảo tàng Lịch sử Tự nhiên ở London và những nghiên cứu chuyên ngành mới về hình thái Megalodon."
+    },
+    {
+      "id": "l126",
+      "ch": "c08",
+      "vo": "Điều kỳ diệu không nằm ở việc chúng ta khẳng định mình đã biết mọi thứ.",
+      "sub": "Điều kỳ diệu không nằm ở việc chúng ta khẳng định mình đã biết mọi thứ."
+    },
+    {
+      "id": "l127",
+      "ch": "c08",
+      "vo": "Nó nằm ở chỗ từ một phần nhỏ của quá khứ, con người vẫn có thể đặt câu hỏi, kiểm tra giả thuyết và dần hiểu một thế giới không còn tồn tại.",
+      "sub": "Nó nằm ở chỗ từ một phần nhỏ của quá khứ, con người vẫn có thể đặt câu hỏi, kiểm tra giả thuyết và dần hiểu một thế giới không còn tồn tại."
+    },
+    {
+      "id": "l128",
+      "ch": "c08",
+      "vo": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá chiếc răng của một loài cá mập khổng lồ.",
+      "sub": "Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá chiếc răng của một loài cá mập khổng lồ."
+    },
+    {
+      "id": "l129",
+      "ch": "c08",
+      "vo": "Hẹn gặp lại trong hành trình tiếp theo.",
+      "sub": "Hẹn gặp lại trong hành trình tiếp theo."
+    }
+  ]
+}
