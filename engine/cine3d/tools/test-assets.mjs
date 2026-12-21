@@ -557,6 +557,72 @@ for(const id of ids){
      }
    }
  }
+ if(['SV035','SV037','SV038','SV039','SV040'].includes(id)){
+   const find=n=>g.getObjectsByProperty('name',n);
+   const [top,bottom,pairs]={
+    SV035:[30,20,0],SV037:[44,30,2],SV038:[18,22,1],SV039:[0,0,2],SV040:[42,40,2]
+   }[id];
+   assert.equal(find('upper-tooth').length,top);
+   assert.equal(find('lower-tooth').length,bottom);
+   assert.equal(find('shoulder').length,pairs*2);
+   assert.equal(find('orbit').length,2);
+   if(id==='SV035')for(const name of ['dorsal','anal'])assert.equal(find(name).length,1);
+   else assert.match(d.label,/tái dựng/);
+   if(id==='SV039')assert.equal(find('blade').length,4);
+   if(id==='SV038')assert.equal(find('fluke').length,2);
+   if(['SV037','SV039'].includes(id))assert.equal(find('caudal').length,2);
+   const instance=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
+   assert(Math.abs(new THREE.Box3().setFromObject(instance).getSize(new THREE.Vector3()).z-d.length_m)<1e-6);
+   const trunk=find('body')[0],chin=find('chin')[0];
+   const row=lower=>find(lower?'lower-tooth':'upper-tooth');
+   const axis=id==='SV038'?'y':'x',v=new THREE.Vector3();
+   let lo=Infinity,hi=-Infinity,gap=Infinity,finGap=Infinity;
+   for(const action of ['cruise','attack_surge'])for(let i=0;i<48;i++){
+     tick(i/24,action);g.updateMatrixWorld(true);
+     const tail=trunk.geometry.attributes.position;
+     const x=v.fromBufferAttribute(tail,0)[axis];
+     lo=Math.min(lo,x);hi=Math.max(hi,x);
+     for(const fin of find('shoulder')){
+       const origin=fin.getWorldPosition(v);
+       for(const sign of [-1,1]){
+         const dir=new THREE.Vector3(sign,0,0);
+         const ray=new THREE.Raycaster(origin.clone().addScaledVector(dir,2),dir.negate());
+         assert(ray.intersectObject(trunk)[0]?.distance<2,'fin root outside '+id);
+       }
+     }
+     if(pairs===2){
+       const front=find('front'),rear=find('rear');
+       for(const [k,m] of front.entries()){
+         const a=new THREE.Box3().setFromObject(m,true),b=new THREE.Box3().setFromObject(rear[k],true);
+         finGap=Math.min(finGap,a.min.z-b.max.z);
+       }
+     }
+     // Compare in skull space to remove roll. Test the closest opposing crowns.
+     const tips=lower=>row(lower).map(o=>g.worldToLocal(o.localToWorld(new THREE.Vector3(0,o.geometry.parameters.height,0))));
+     if(top){
+       const upper=tips(false),lower=tips(true);
+       for(const a of upper)for(const b of lower){
+         if(Math.abs(a.z-b.z)<.09)gap=Math.min(gap,a.y-b.y);
+       }
+     }else{
+       const blades=lower=>find('blade').filter(o=>(o.parent.name==='jaw')===lower)
+         .map(o=>new THREE.Box3().setFromObject(o,true));
+       const upper=blades(false),lower=blades(true);
+       assert.equal(upper.length,2);
+       gap=Math.min(gap,...upper.map((a,j)=>a.min.y-lower[j].max.y));
+     }
+   }
+   console.log(id,axis,'sweep',hi-lo,'gape',gap,'fin separation',pairs===2?finGap:'N/A');
+   assert(hi-lo>.05&&gap>0&&gap<Infinity&&finGap>0);
+   for(const lower of [false,true])for(const o of row(lower)){
+     const root=o.getWorldPosition(v);
+     for(const sign of [1,-1]){
+       const dir=new THREE.Vector3(0,sign,0);
+       const ray=new THREE.Raycaster(root.clone().addScaledVector(dir,2),dir.negate());
+       assert(ray.intersectObject(lower?chin:trunk)[0]?.distance<2,'detached '+o.name+' '+o.position.toArray());
+     }
+   }
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));

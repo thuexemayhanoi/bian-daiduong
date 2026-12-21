@@ -18,12 +18,12 @@
   "tail": 0.71,
   "length_m": 3.5,
   "measure_axis": "z",
-  "label": "CGI tái dựng • bản nháp chưa duyệt",
+  "label": "CGI tái dựng · màu và mô mềm giả định",
   "evidence": "Tái dựng",
   "scale_note": "Mốc trình bày danh định, không phải số đo hóa thạch hay cực trị / trung bình của loài.",
   "color": "#735e49",
   "belly": "#b3a383",
   "fin": "#564b3d",
-  "status": "draft_pending_visual_review",
+  "status": "reconstructed_preview",
   "compiled_preview_only": true
 }
