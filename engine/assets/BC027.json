@@ -4,12 +4,12 @@
   "builder": "set-draft",
   "label": "TUYẾT BIỂN · hạt hữu cơ minh họa, không phải băng",
   "classification": "CGI MINH HỌA",
-  "version": "dot-draft-lit-aggregates",
+  "version": "dot-draft-drifting-through-light",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "snow",
-    "snowStyle": "lit-aggregates",
+    "snowStyle": "drifting-through-light",
     "seed": 71791,
     "background": "#173247",
     "colors": [

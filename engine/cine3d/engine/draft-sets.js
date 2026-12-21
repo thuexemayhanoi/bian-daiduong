@@ -1079,7 +1079,8 @@ export function buildSetDraft(def) {
     }
     if(p==='snow'){
       // Depth layers plus soft aggregate flecks, not flakes of actual ice.
-      const lit=d.snowStyle==='lit-aggregates';
+      const movingLight=d.snowStyle==='drifting-through-light';
+      const lit=movingLight||d.snowStyle==='lit-aggregates';
       let sprite=null;
       if(lit){
         const side=32,rgba=new Uint8Array(side*side*4);
@@ -1093,25 +1094,36 @@ export function buildSetDraft(def) {
         sprite=new T.DataTexture(rgba,side,side,T.RGBAFormat);
         sprite.minFilter=sprite.magFilter=T.LinearFilter;sprite.needsUpdate=true;
       }
-      const n=1550,bases=[],pA=new Float32Array(3*n),cA=new Float32Array(3*n),color=new T.Color();
+      const n=1550,bases=[],pA=new Float32Array(3*n),cA=new Float32Array((movingLight?4:3)*n),color=new T.Color();
+      const intrinsic=movingLight?new Float32Array(3*n):null, cold=new T.Color('#527f97');
+      const smooth=v=>{const u=Math.max(0,Math.min(1,v));return u*u*(3-2*u);};
+      function beam(x,y,z){
+        const radial=((x+.5+.12*z)/5)**2+((y-4.4)/3.1)**2+((z-.5)/10)**2;
+        return .21+.79*Math.exp(-radial);
+      }
       for(let i=0;i<n;i++){
         bases.push(jitter(36),R()*13,jitter(30),R()*.45+.08);
-        color.set('#c5d4d6').lerp(new T.Color('#527f97'),i%4*.22);
-        if(lit){
-          const [x,y,z]=bases.slice(i*4,i*4+3);
-          // Illustrative illumination pool in the water column, not photometric calibration.
-          const radial=((x+.5+.12*z)/5)**2+((y-4.4)/3.1)**2+((z-.5)/10)**2;
-          color.multiplyScalar(.21+.79*Math.exp(-radial));
+        color.set('#c5d4d6').lerp(cold,i%4*.22);
+        if(movingLight)color.toArray(intrinsic,3*i);
+        else{
+          if(lit)color.multiplyScalar(beam(bases[4*i],bases[4*i+1],bases[4*i+2]));
+          color.toArray(cA,3*i);
         }
-        color.toArray(cA,3*i);
       }
-      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,3));
+      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,movingLight?4:3));
       const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,map:sprite,size:lit?.22:.118,sizeAttenuation:true,transparent:true,opacity:lit?.70:.56,depthWrite:false}));
       pts.frustumCulled=false;root.add(pts);
       updates.push(t=>{for(let i=0;i<n;i++){
-        const [x,y,z,v]=bases.slice(i*4,i*4+4);
-        pA[3*i]=x+.137*Math.sin(t*.33+i*.16);pA[3*i+1]=((y-t*v)%13+13)%13;pA[3*i+2]=z+.25*Math.cos(t*.13+i);
-      }geo.attributes.position.needsUpdate=true;});
+        const k=4*i,j=3*i;
+        const x=bases[k]+.137*Math.sin(t*.33+i*.16), y=((bases[k+1]-t*bases[k+3])%13+13)%13, z=bases[k+2]+.25*Math.cos(t*.13+i);
+        pA[j]=x;pA[j+1]=y;pA[j+2]=z;
+        if(movingLight){
+          // A staging light in world space, not a measured light field. Hide the domain seam.
+          const gain=beam(x,y,z);
+          cA[k]=intrinsic[j]*gain;cA[k+1]=intrinsic[j+1]*gain;cA[k+2]=intrinsic[j+2]*gain;
+          cA[k+3]=smooth(y/.75)*smooth((13-y)/.75);
+        }
+      }geo.attributes.position.needsUpdate=true;if(movingLight)geo.attributes.color.needsUpdate=true;});
       for(const [x,y,z,s0] of [[-1.25,4,3.4,.19],[.6,4.9,1.5,.12],[1.6,3.4,-3.5,.15],[-.7,5.6,-4.1,.11]]){
         const g=group(x,y,z);
         for(let j=0;j<11;j++){

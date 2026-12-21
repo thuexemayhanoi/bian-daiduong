@@ -207,3 +207,6 @@
 
 ### Dot 21/12, lượt 19:30 · BC025 vòng tiếp
 - Nghiêng và hạ đá theo mặt sườn, thêm cạnh gãy và biến thiên bề rộng/màu. Tia tâm vẫn 0/52 mẫu hở hoặc chìm theo ngưỡng 0,004, giữ 30.322 tam giác/góc. So ba góc và xem 24 khung FAST CPU, kiểm tra BC025/BC024 trên Dot, BC025/BC018 trên main thử nghiệm và 27 cấu hình Ocean. Chất liệu nền, tỷ lệ và ghép phim chưa xác nhận; giữ Chưa đạt, không tính mã mới. [Bằng chứng](assets/BC025.md). API 0.
+
+### Dot 21/12, lượt 20:30 · BC027 vòng tiếp
+- Hạt nhỏ thay đổi độ sáng khi đi qua vùng đèn minh họa và mờ ở hai biên vòng lặp; quỹ đạo và 4.400 tam giác/góc không đổi. Kiểm 2.171 lần qua biên, 3 ảnh so sánh và 24 khung FAST CPU. Test-assets BC027/BC025 trên Dot, BC027/BC018 trên main thử nghiệm, 27 cấu hình Ocean. Cụm lớn và tỷ lệ trong phim vẫn chưa đạt; không tính mã mới. [Bằng chứng](assets/BC027.md). API 0.
