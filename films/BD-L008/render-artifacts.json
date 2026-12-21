@@ -1,0 +1,113 @@
+{
+  "initial_run": 50843927482,
+  "refined_run": 50844492798,
+  "initial": [
+    {
+      "id": 17457475106,
+      "name": "BD-L008-deep",
+      "size": 4591217,
+      "expired": false
+    },
+    {
+      "id": 17456936524,
+      "name": "BD-L008-hero",
+      "size": 6882200,
+      "expired": false
+    },
+    {
+      "id": 17456816428,
+      "name": "BD-L008-feed",
+      "size": 6756935,
+      "expired": false
+    },
+    {
+      "id": 17456726244,
+      "name": "BD-L008-fin",
+      "size": 7734706,
+      "expired": false
+    },
+    {
+      "id": 17456576079,
+      "name": "BD-L008-web",
+      "size": 7034825,
+      "expired": false
+    },
+    {
+      "id": 17456576072,
+      "name": "BD-L008-side",
+      "size": 5206319,
+      "expired": false
+    },
+    {
+      "id": 17456511589,
+      "name": "BD-L008-drift",
+      "size": 5851079,
+      "expired": false
+    },
+    {
+      "id": 17455979215,
+      "name": "BD-L008-young",
+      "size": 6728038,
+      "expired": false
+    }
+  ],
+  "refined": [
+    {
+      "id": 17457246806,
+      "name": "BD-L008-fin",
+      "size": 7017257,
+      "expired": false
+    },
+    {
+      "id": 17457135808,
+      "name": "BD-L008-drift",
+      "size": 6724091,
+      "expired": false
+    },
+    {
+      "id": 17457107074,
+      "name": "BD-L008-feed",
+      "size": 6557377,
+      "expired": false
+    },
+    {
+      "id": 17456966318,
+      "name": "BD-L008-hero",
+      "size": 7507986,
+      "expired": false
+    },
+    {
+      "id": 17456752757,
+      "name": "BD-L008-young",
+      "size": 6518095,
+      "expired": false
+    },
+    {
+      "id": 17456317126,
+      "name": "BD-L008-web",
+      "size": 7357279,
+      "expired": false
+    },
+    {
+      "id": 17455972988,
+      "name": "BD-L008-side",
+      "size": 5580586,
+      "expired": false
+    },
+    {
+      "id": 17455259875,
+      "name": "BD-L008-deep",
+      "size": 4423578,
+      "expired": false
+    }
+  ],
+  "voice": {
+    "run": 50843471694,
+    "artifacts": [
+      17456133343,
+      17456441258,
+      17455318009,
+      17455552754
+    ]
+  }
+}

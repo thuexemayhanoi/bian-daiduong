@@ -1,0 +1,1038 @@
+{
+  "id": "BD-L008",
+  "title": "Bạch tuộc Dumbo bay bằng đôi vây giữa vực thẳm",
+  "duration": 480,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0209998141609364,
+  "srt_cues": 128,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Đôi tai không dùng để nghe",
+      "start": 0.0,
+      "end": 48.7,
+      "start_frame": 0,
+      "end_frame": 1461
+    },
+    {
+      "id": "c01",
+      "title": "Thế giới của bạch tuộc có vây",
+      "start": 48.7,
+      "end": 102.4,
+      "start_frame": 1461,
+      "end_frame": 3072
+    },
+    {
+      "id": "c02",
+      "title": "Nơi ánh sáng mặt trời không đến",
+      "start": 102.4,
+      "end": 160.2,
+      "start_frame": 3072,
+      "end_frame": 4806
+    },
+    {
+      "id": "c03",
+      "title": "Bơi bằng hai vây mềm",
+      "start": 160.2,
+      "end": 222.73333333333332,
+      "start_frame": 4806,
+      "end_frame": 6682
+    },
+    {
+      "id": "c04",
+      "title": "Chiếc ô tám tay",
+      "start": 222.73333333333332,
+      "end": 283.93333333333334,
+      "start_frame": 6682,
+      "end_frame": 8518
+    },
+    {
+      "id": "c05",
+      "title": "Một bữa ăn trong bóng tối",
+      "start": 283.93333333333334,
+      "end": 344.46666666666664,
+      "start_frame": 8518,
+      "end_frame": 10334
+    },
+    {
+      "id": "c06",
+      "title": "Một con non đã biết bơi",
+      "start": 344.46666666666664,
+      "end": 404.5,
+      "start_frame": 10334,
+      "end_frame": 12135
+    },
+    {
+      "id": "c07",
+      "title": "Điều còn lại ngoài vùng sáng",
+      "start": 404.5,
+      "end": 480.0,
+      "start_frame": 12135,
+      "end_frame": 14400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 10.188270833333334,
+      "text": "Hãy tưởng tượng một chuyến lặn xuống đáy đại dương, nơi ánh đèn của robot chỉ soi sáng được một khoảng nhỏ trong bóng tối mênh mông."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 10.606354166666666,
+      "end": 18.055895833333334,
+      "text": "Ở phía trước, một bóng hình mềm mại từ từ hiện ra. Hai phần giống chiếc tai vẫy đều, thân hình tròn và tám cánh tay nối với nhau như một chiếc ô."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 18.473979166666666,
+      "end": 24.663604166666666,
+      "text": "Con vật không có cánh của chim, cũng không bay trong không khí. Đó là một nhóm bạch tuộc biển sâu thường được gọi là bạch tuộc Dumbo."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 25.0816875,
+      "end": 31.826208333333334,
+      "text": "Những chiếc tai kỳ lạ ấy thực chất là vây bơi. Chúng giúp con vật lướt qua nước, khác hẳn hình ảnh bạch tuộc quen thuộc bò trên rạn đá."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 32.24429166666667,
+      "end": 40.47691666666667,
+      "text": "Trong tám phút tới, chúng ta sẽ tìm hiểu cách đôi vây hoạt động, vì sao tám tay được nối bằng màng, và những điều máy quay dưới biển đã cho các nhà khoa học thấy."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 40.895,
+      "end": 47.7130625,
+      "text": "Toàn bộ hình ảnh sinh vật trong phim là CGI minh họa dựa vào đặc điểm của chi Grimpoteuthis, không phải cảnh quay một cá thể thật."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 49.7130625,
+      "end": 56.764291666666665,
+      "text": "Tên Dumbo được dùng khá rộng trong cách gọi thông thường. Nhiều bạch tuộc thuộc nhóm có vây trông tương tự, nhưng không phải tất cả đều thuộc cùng một chi."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 57.182375,
+      "end": 63.525375,
+      "text": "Trong phim này, chúng ta tập trung vào Grimpoteuthis. Các loài trong chi này thuộc nhóm bạch tuộc có vây sống ở biển sâu."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 63.94345833333333,
+      "end": 68.80372916666667,
+      "text": "Đó là họ hàng xa của những bạch tuộc không vây mà chúng ta dễ gặp trong tài liệu về vùng nước nông."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 69.2218125,
+      "end": 75.342,
+      "text": "Ở đây, thân mềm không mang bộ xương cứng bên ngoài. Tuy nhiên, bên trong áo có phần sụn nâng đỡ cho hoạt động của vây."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 75.76008333333333,
+      "end": 81.56322916666667,
+      "text": "Hai vây xuất hiện hai bên thân, gần phía trên mắt. Tám tay nằm ở đầu đối diện của thân, liên kết nhau nhờ màng mềm."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 81.9813125,
+      "end": 88.3318125,
+      "text": "Khi nhìn từ bên hông, con vật giống một chiếc chuông nhỏ. Nhìn từ dưới lên, các tay và màng tạo thành một hình gần giống chiếc ô."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 88.74989583333333,
+      "end": 95.17260416666667,
+      "text": "Đặc điểm của từng loài có thể khác nhau. Màu sắc, kích thước và độ dài của màng trong những cảnh mô phỏng không đại diện cho mọi cá thể."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 95.5906875,
+      "end": 101.39014583333334,
+      "text": "Chính sự đa dạng này khiến việc đặt tên chính xác một con bạch tuộc chỉ dựa vào video dưới biển trở nên khó khăn."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 103.39014583333334,
+      "end": 109.340875,
+      "text": "Ở tầng sâu, ánh sáng mặt trời dần biến mất. Không còn cây cỏ xanh hay những khu rừng tảo được nuôi bằng ánh sáng."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 109.75895833333334,
+      "end": 115.71652083333333,
+      "text": "Nước lạnh, áp suất tăng lên theo độ sâu. Các nguồn thức ăn hữu cơ cũng thường thưa hơn rất nhiều so với vùng nước gần mặt biển."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 116.13460416666666,
+      "end": 122.40658333333333,
+      "text": "Một số loài Dumbo sống gần đáy, trong khi những con khác có thể bơi lên khỏi lớp trầm tích và di chuyển trong cột nước."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 122.82466666666667,
+      "end": 129.56158333333335,
+      "text": "Đừng hiểu tên gọi vực thẳm là một địa chỉ duy nhất. Điều kiện sống phụ thuộc vào loài, địa điểm và độ sâu thực sự của lần quan sát."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 129.97966666666667,
+      "end": 137.973625,
+      "text": "Năm hai nghìn không trăm mười sáu, trong chuyến thám hiểm Hidden Ocean, robot Global Explorer quay được một bạch tuộc có vây ở độ sâu khoảng chín trăm mét."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 138.39170833333333,
+      "end": 144.33995833333333,
+      "text": "Đó là một quan sát về nhóm có vây, không phải bằng chứng rằng mọi loài Grimpoteuthis đều sống ở mức sâu ấy."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 144.75804166666666,
+      "end": 152.11254166666666,
+      "text": "Những lần gặp gỡ như vậy giúp các nhà nghiên cứu mở rộng hiểu biết về sự phân bố, nhưng không cho phép suy ra số lượng cá thể của cả đại dương."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 152.530625,
+      "end": 159.1931875,
+      "text": "Để nhìn được con vật, robot phải mang theo nguồn sáng riêng. Màu sắc camera ghi lại vì vậy còn phụ thuộc vào ánh sáng thám hiểm."
+    },
+    {
+      "id": "l022",
+      "chapter": "c03",
+      "start": 161.1931875,
+      "end": 167.07127083333333,
+      "text": "Ở nhiều loài bạch tuộc quen thuộc, nước có thể được đẩy qua ống xi phông để tạo lực phản lực, giúp chúng di chuyển nhanh."
+    },
+    {
+      "id": "l023",
+      "chapter": "c03",
+      "start": 167.48935416666666,
+      "end": 173.90877083333334,
+      "text": "Nhóm bạch tuộc có vây sử dụng một phương thức khác nổi bật hơn. Hai vây dao động nhịp nhàng, tạo lực để cơ thể dịch chuyển qua nước."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 174.32685416666666,
+      "end": 179.81689583333332,
+      "text": "Vây không hoạt động độc lập hoàn toàn với phần còn lại. Khi thân đổi hướng, tám tay và màng cũng thay đổi tư thế."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 180.23497916666668,
+      "end": 186.19108333333332,
+      "text": "Hãy quan sát trong mô phỏng này: đôi vây nghiêng xuống, rồi trở lại, trong khi phần thân tiến về phía trước một đoạn ngắn."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 186.60916666666665,
+      "end": 192.95470833333334,
+      "text": "Chuyển động thật không phải là một chiếc cánh cứng quay quanh bản lề. Vây mềm có thể uốn cong và biến đổi hình dáng trong nước."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 193.37279166666667,
+      "end": 199.87283333333335,
+      "text": "Nhờ khả năng nổi gần trung tính được ghi nhận ở nhóm này, con vật có thể trôi trong nước mà không phải liên tục lao lên hay chìm xuống."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 200.29091666666667,
+      "end": 205.93902083333333,
+      "text": "Những quan sát trên robot còn ghi nhận tư thế trôi với các tay dang ra, hoặc xòe màng như chiếc ô gần đáy biển."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 206.35710416666666,
+      "end": 213.8803125,
+      "text": "Đôi khi bạch tuộc co các tay và màng để rời đáy, sau đó chuyển sang bơi bằng vây. Đây không phải kiểu bay như chim mà là cơ chế vận động dưới nước."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 214.29839583333333,
+      "end": 221.74020833333333,
+      "text": "Mỗi cú vẫy vây trong CGI chỉ nhằm giải thích nguyên lý. Chúng tôi không sử dụng dữ liệu đo lực hoặc tốc độ để tái hiện chuyển động chính xác."
+    },
+    {
+      "id": "l031",
+      "chapter": "c04",
+      "start": 223.74020833333333,
+      "end": 230.32264583333333,
+      "text": "Một phần đáng chú ý khác là màng giữa các tay. Nếu trải tám tay ra, khoảng trống giữa chúng không hoàn toàn rỗng như ở nhiều bạch tuộc khác."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 230.74072916666665,
+      "end": 237.0111875,
+      "text": "Trong một số tư thế, phần màng tạo thành một cái ô rộng. Khi con vật khép tay, màng lại gập vào theo chuyển động của cơ thể."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 237.42927083333333,
+      "end": 244.55445833333334,
+      "text": "Mỗi tay có các giác hút xếp thành hàng. Ở nhóm bạch tuộc có vây, còn có những cấu trúc mềm nhỏ gọi là cirri, nằm gần giác hút."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 244.97254166666667,
+      "end": 251.08216666666667,
+      "text": "Những cấu trúc này trông như những sợi thịt nhỏ, không phải lông thật. Chúng là một dấu hiệu quan trọng trong giải phẫu của nhóm."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 251.50025,
+      "end": 259.1085625,
+      "text": "Giới nghiên cứu cho rằng cirri có thể tham gia vào quá trình đưa thức ăn nhỏ về phía miệng, nhưng không thể quan sát rõ từng động tác trong mọi chuyến lặn."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 259.52664583333336,
+      "end": 267.277625,
+      "text": "Miệng bạch tuộc nằm ở vùng giữa các tay. Do màng che khuất khi tay khép lại, việc thấy chính xác thức ăn được bắt và nuốt như thế nào là một thách thức."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 267.69570833333336,
+      "end": 274.99775,
+      "text": "Các nhà khoa học phải kết hợp hình ảnh, mẫu vật và những nghiên cứu giải phẫu, thay vì chỉ nhìn tư thế con vật rồi kết luận chắc chắn nó đang săn mồi."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 275.41583333333335,
+      "end": 282.9462291666667,
+      "text": "Cảnh đồ họa sau đây minh họa vị trí tương đối của vây, mắt, màng và tay. Các chi tiết đã được đơn giản hóa và không theo tỷ lệ đo từ mẫu thật."
+    },
+    {
+      "id": "l039",
+      "chapter": "c05",
+      "start": 284.9462291666667,
+      "end": 290.98772916666667,
+      "text": "Với nhiều loài sống gần đáy, lớp bùn và các hạt vật chất hữu cơ là nơi tập trung những động vật không xương sống nhỏ."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 291.4058125,
+      "end": 298.85175,
+      "text": "Nguồn thức ăn có thể gồm giáp xác nhỏ, giun biển và một số sinh vật đáy khác. Không có một thực đơn duy nhất cho toàn bộ các loài bạch tuộc có vây."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 299.26983333333334,
+      "end": 306.17670833333335,
+      "text": "Thay vì tưởng tượng Dumbo đuổi theo những con cá lớn với tốc độ cao, hãy hình dung một động vật di chuyển từ tốn gần nơi có con mồi nhỏ."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 306.59479166666665,
+      "end": 314.0399375,
+      "text": "Bạch tuộc có thể mở các tay và màng, rồi khép lại. Các giác hút và cirri ở mặt dưới cánh tay có thể hỗ trợ việc giữ hoặc xử lý thức ăn."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 314.4580208333333,
+      "end": 320.89127083333335,
+      "text": "Cảnh minh họa này chỉ thể hiện một giả thuyết về cách màng và tay phối hợp, không phải một lần săn mồi đã được quan sát trọn vẹn."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 321.30935416666665,
+      "end": 328.99002083333335,
+      "text": "Ở những nơi thức ăn không dồi dào, việc tìm kiếm và di chuyển là hai phần gắn liền với nhau. Nhưng chúng ta chưa có số đo năng lượng cho mọi loài Dumbo."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 329.40810416666665,
+      "end": 336.22245833333335,
+      "text": "Bạch tuộc Dumbo cũng không có túi mực như nhiều bạch tuộc sống vùng nước nông. Môi trường sống và cách vận động của chúng đã khác biệt."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 336.64054166666665,
+      "end": 343.46191666666664,
+      "text": "Thiếu túi mực không đồng nghĩa với việc không có nguy hiểm. Các tương tác giữa Dumbo và những động vật biển sâu khác còn rất ít được ghi hình."
+    },
+    {
+      "id": "l047",
+      "chapter": "c06",
+      "start": 345.46191666666664,
+      "end": 352.3686875,
+      "text": "Đời sống của Dumbo trước khi trưởng thành là một câu chuyện khó quan sát không kém. Trứng thường được đặt ở những bề mặt cứng dưới đáy biển."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 352.7867708333333,
+      "end": 359.91122916666666,
+      "text": "Một nghiên cứu đăng trên tạp chí Current Biology năm hai nghìn không trăm mười tám mô tả video đầu tiên về một cá thể mới nở còn sống."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 360.3293125,
+      "end": 366.6820625,
+      "text": "Nhóm nghiên cứu kết hợp video với ảnh cộng hưởng từ để khảo sát giải phẫu, đồng thời xác định cá thể thuộc chi Grimpoteuthis."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 367.10014583333333,
+      "end": 373.13514583333335,
+      "text": "Ngay khi mới nở, con non đã có các cấu trúc cần thiết để bơi bằng vây, cảm nhận môi trường và thực hiện hoạt động bắt mồi."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 373.55322916666665,
+      "end": 381.23270833333333,
+      "text": "Nhóm tác giả còn nhận thấy một túi noãn hoàng bên trong tương đối lớn. Nó cung cấp phần dự trữ trong giai đoạn đầu đời, khi việc kiếm thức ăn chưa chắc chắn."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 381.6507916666667,
+      "end": 389.179375,
+      "text": "Điều đó cho thấy Dumbo mới nở không chỉ là một hình ảnh thu nhỏ bất động của con trưởng thành. Nó có thể bắt đầu cuộc sống trong môi trường biển sâu."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 389.59745833333335,
+      "end": 395.62710416666664,
+      "text": "Tuy vậy, kết quả trên một cá thể không cho chúng ta biết chính xác tuổi thọ, tốc độ tăng trưởng hoặc lịch sinh sản của mọi loài."
+    },
+    {
+      "id": "l054",
+      "chapter": "c06",
+      "start": 396.0451875,
+      "end": 403.49041666666665,
+      "text": "Trong CGI, hình con non minh họa những đặc điểm chung đã được nghiên cứu, không mô phỏng lại kích thước hay hình dạng chính xác của mẫu vật năm đó."
+    },
+    {
+      "id": "l055",
+      "chapter": "c07",
+      "start": 405.49041666666665,
+      "end": 410.58504166666665,
+      "text": "Robot lặn biển mở ra một cửa sổ nhỏ vào nơi mà trước kia con người gần như không thể quan sát trực tiếp."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 411.003125,
+      "end": 418.0490625,
+      "text": "Một ghi hình trong vài phút có thể cho biết con vật đang bơi bằng vây, dang màng hay đổi hướng. Nhưng nó không phải toàn bộ cuộc đời của động vật."
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 418.46714583333335,
+      "end": 426.38345833333335,
+      "text": "Để phân loại chính xác, các nhà khoa học còn cần đặc điểm giải phẫu và đôi khi cả dữ liệu di truyền. Hình dáng bên ngoài tương tự không luôn có nghĩa là cùng loài."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 426.80154166666665,
+      "end": 435.0407083333333,
+      "text": "Vì vậy, những cảnh Dumbo trong phim giữ ở mức minh họa cho chi Grimpoteuthis. Chúng ta không gán một tên loài cụ thể hay một kích thước tuyệt đối cho mô hình này."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 435.4587916666667,
+      "end": 441.72164583333335,
+      "text": "Điều đáng nhớ nhất là hai chiếc tai thực chất là đôi vây có cấu trúc nâng đỡ bên trong, phối hợp với tám tay và màng mềm."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 442.13972916666665,
+      "end": 447.54572916666666,
+      "text": "Chúng giúp bạch tuộc có vây di chuyển trong môi trường biển sâu bằng những động tác rất khác với cách bơi phản lực quen thuộc."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 447.9638125,
+      "end": 455.6444583333333,
+      "text": "Nghiên cứu về con non cho thấy ngay từ lúc nở, những cơ quan quan trọng đã phát triển đủ để hoạt động, mở ra nhiều câu hỏi về cuộc sống ở đáy biển."
+    },
+    {
+      "id": "l062",
+      "chapter": "c07",
+      "start": 456.0625416666667,
+      "end": 464.76295833333336,
+      "text": "Và khi ánh đèn robot rời đi, sinh vật ấy lại biến mất vào bóng tối. Không phải vì đại dương không có gì ở đó, mà bởi vùng sáng con người nhìn thấy vẫn quá nhỏ."
+    },
+    {
+      "id": "l063",
+      "chapter": "c07",
+      "start": 465.18104166666666,
+      "end": 472.0005208333333,
+      "text": "Nguồn khoa học và giới hạn của hình ảnh được trình bày ở cuối phim. Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá thế giới dưới mặt nước."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 37.100877801000024,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "fin1",
+      "source": "fin1",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1461
+    },
+    {
+      "name": "chapter1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 1461,
+      "end_frame": 1581
+    },
+    {
+      "name": "web0",
+      "source": "web0",
+      "chapter": "c01",
+      "start_frame": 1581,
+      "end_frame": 1821
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c01",
+      "start_frame": 1821,
+      "end_frame": 2061
+    },
+    {
+      "name": "fin0",
+      "source": "fin0",
+      "chapter": "c01",
+      "start_frame": 2061,
+      "end_frame": 2301
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2301,
+      "end_frame": 2541
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c01",
+      "start_frame": 2541,
+      "end_frame": 2781
+    },
+    {
+      "name": "web1",
+      "source": "web1",
+      "chapter": "c01",
+      "start_frame": 2781,
+      "end_frame": 3012
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 3012,
+      "end_frame": 3072
+    },
+    {
+      "name": "chapter2",
+      "source": "deep0",
+      "chapter": "c02",
+      "start_frame": 3072,
+      "end_frame": 3192
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 3192,
+      "end_frame": 3432
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 3432,
+      "end_frame": 3672
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c02",
+      "start_frame": 3672,
+      "end_frame": 3912
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c02",
+      "start_frame": 3912,
+      "end_frame": 4152
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c02",
+      "start_frame": 4152,
+      "end_frame": 4392
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 4392,
+      "end_frame": 4632
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c02",
+      "start_frame": 4632,
+      "end_frame": 4806
+    },
+    {
+      "name": "chapter3",
+      "source": "fin0",
+      "chapter": "c03",
+      "start_frame": 4806,
+      "end_frame": 4926
+    },
+    {
+      "name": "fin1",
+      "source": "fin1",
+      "chapter": "c03",
+      "start_frame": 4926,
+      "end_frame": 5166
+    },
+    {
+      "name": "motion",
+      "source": "motion",
+      "chapter": "c03",
+      "start_frame": 5166,
+      "end_frame": 5406
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c03",
+      "start_frame": 5406,
+      "end_frame": 5646
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c03",
+      "start_frame": 5646,
+      "end_frame": 5886
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c03",
+      "start_frame": 5886,
+      "end_frame": 6126
+    },
+    {
+      "name": "fin0",
+      "source": "fin0",
+      "chapter": "c03",
+      "start_frame": 6126,
+      "end_frame": 6366
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c03",
+      "start_frame": 6366,
+      "end_frame": 6606
+    },
+    {
+      "name": "motion",
+      "source": "motion",
+      "chapter": "c03",
+      "start_frame": 6606,
+      "end_frame": 6682
+    },
+    {
+      "name": "chapter4",
+      "source": "web0",
+      "chapter": "c04",
+      "start_frame": 6682,
+      "end_frame": 6802
+    },
+    {
+      "name": "web1",
+      "source": "web1",
+      "chapter": "c04",
+      "start_frame": 6802,
+      "end_frame": 7042
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c04",
+      "start_frame": 7042,
+      "end_frame": 7282
+    },
+    {
+      "name": "web2",
+      "source": "web2",
+      "chapter": "c04",
+      "start_frame": 7282,
+      "end_frame": 7522
+    },
+    {
+      "name": "cirri",
+      "source": "cirri",
+      "chapter": "c04",
+      "start_frame": 7522,
+      "end_frame": 7762
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c04",
+      "start_frame": 7762,
+      "end_frame": 8002
+    },
+    {
+      "name": "web1",
+      "source": "web1",
+      "chapter": "c04",
+      "start_frame": 8002,
+      "end_frame": 8242
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c04",
+      "start_frame": 8242,
+      "end_frame": 8458
+    },
+    {
+      "name": "cirri",
+      "source": "cirri",
+      "chapter": "c04",
+      "start_frame": 8458,
+      "end_frame": 8518
+    },
+    {
+      "name": "chapter5",
+      "source": "feed1",
+      "chapter": "c05",
+      "start_frame": 8518,
+      "end_frame": 8638
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c05",
+      "start_frame": 8638,
+      "end_frame": 8878
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c05",
+      "start_frame": 8878,
+      "end_frame": 9118
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c05",
+      "start_frame": 9118,
+      "end_frame": 9358
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c05",
+      "start_frame": 9358,
+      "end_frame": 9598
+    },
+    {
+      "name": "web1",
+      "source": "web1",
+      "chapter": "c05",
+      "start_frame": 9598,
+      "end_frame": 9838
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c05",
+      "start_frame": 9838,
+      "end_frame": 10078
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c05",
+      "start_frame": 10078,
+      "end_frame": 10274
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c05",
+      "start_frame": 10274,
+      "end_frame": 10334
+    },
+    {
+      "name": "chapter6",
+      "source": "young0",
+      "chapter": "c06",
+      "start_frame": 10334,
+      "end_frame": 10454
+    },
+    {
+      "name": "young1",
+      "source": "young1",
+      "chapter": "c06",
+      "start_frame": 10454,
+      "end_frame": 10694
+    },
+    {
+      "name": "hatch",
+      "source": "hatch",
+      "chapter": "c06",
+      "start_frame": 10694,
+      "end_frame": 10934
+    },
+    {
+      "name": "young2",
+      "source": "young2",
+      "chapter": "c06",
+      "start_frame": 10934,
+      "end_frame": 11174
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c06",
+      "start_frame": 11174,
+      "end_frame": 11414
+    },
+    {
+      "name": "young0",
+      "source": "young0",
+      "chapter": "c06",
+      "start_frame": 11414,
+      "end_frame": 11654
+    },
+    {
+      "name": "hatch",
+      "source": "hatch",
+      "chapter": "c06",
+      "start_frame": 11654,
+      "end_frame": 11894
+    },
+    {
+      "name": "young2",
+      "source": "young2",
+      "chapter": "c06",
+      "start_frame": 11894,
+      "end_frame": 12075
+    },
+    {
+      "name": "young0",
+      "source": "young0",
+      "chapter": "c06",
+      "start_frame": 12075,
+      "end_frame": 12135
+    },
+    {
+      "name": "chapter7",
+      "source": "drift0",
+      "chapter": "c07",
+      "start_frame": 12135,
+      "end_frame": 12255
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c07",
+      "start_frame": 12255,
+      "end_frame": 12495
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c07",
+      "start_frame": 12495,
+      "end_frame": 12735
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c07",
+      "start_frame": 12735,
+      "end_frame": 12975
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 12975,
+      "end_frame": 13215
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c07",
+      "start_frame": 13215,
+      "end_frame": 13455
+    },
+    {
+      "name": "fin1",
+      "source": "fin1",
+      "chapter": "c07",
+      "start_frame": 13455,
+      "end_frame": 13695
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 13695,
+      "end_frame": 13935
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c07",
+      "start_frame": 13935,
+      "end_frame": 14175
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c07",
+      "start_frame": 14175,
+      "end_frame": 14400
+    }
+  ],
+  "source_plates": [
+    "deep0",
+    "deep1",
+    "deep2",
+    "drift0",
+    "drift1",
+    "drift2",
+    "feed1",
+    "feed2",
+    "fin0",
+    "fin1",
+    "fin2",
+    "hero0",
+    "hero1",
+    "hero2",
+    "side1",
+    "side2",
+    "web0",
+    "web1",
+    "web2",
+    "young0",
+    "young1",
+    "young2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
