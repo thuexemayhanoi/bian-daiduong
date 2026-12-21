@@ -3,40 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.776,
+  "elapsed_sec": 7.119,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9128,
-    9128,
-    9128,
-    9128,
-    9128,
-    9128
+    66452,
+    66452,
+    66452,
+    66452,
+    66452,
+    66452
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Thân đầy, mõm dài và đuôi vát thay mắt lồi/vây tấm; vây lưng nhỏ là giả định. Cạnh hàm và tỷ lệ đuôi chưa xác lập từ mô mềm đặc hiệu. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 15,
-    "measured_reference_m": 15,
-    "reference_x_m": 8.027,
-    "reference_y_m": 3.064,
-    "sampled_length_projection_m": [
-      14.967,
-      15.026
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5050289835922575,
+      0.5526001033309643
+    ],
+    "area": [
+      1992,
+      4443
+    ],
+    "meanEncodedLuma": [
+      117.13977243107718,
+      127.72744155903015
+    ],
+    "maxFrameLumaStep": 0.7216288210475597,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8033906114912912
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Bụng sâu có bóng chuyển dần sang vây và mõm, hai chi sau dài vẫn tách đuôi khi góc máy đổi. Răng mảnh khó đọc ở góc sau.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV043.jpg",
+  "rounds": [
+    "7,119 s kéo dài mõm, hạ vây lưng, dựng hai cặp chi hẹp và đuôi bất đối xứng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "f3ed1b203ee052261562df0ca569d698d46301bdba8877d742dafe077c5697a0",
+    "mean_luma_0_12_23": [
+      69.683,
+      71.192,
+      72.002
+    ],
+    "max_mean_luma_step": 0.1761,
+    "pixels_luma_lt_3": 6,
+    "pixels_any_channel_ge_250": 0
+  }
 }

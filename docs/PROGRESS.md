@@ -433,3 +433,28 @@
 
 - 5,194 s thay cổ, mõm, chân chèo và đuôi ngắn, ghi nhận khe răng âm 0,04155 · 7,376 s thu mắt, chỉnh chân răng, độ dài răng sau và độ mở miệng. Liopleurodon 6 m. Chuyển động ngoại suy từ nghiên cứu plesiosaur khác chi. 82 chân răng trong hàm. Qua 96 tư thế đuôi dịch ngang 0,0990 đơn vị, khe dọc chóp răng từ 0,03490 và hai cặp chi cách dọc thân từ 0,3872. FAST CPU 7.376 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv040). Bụng sáng nâng rõ khối cổ, mặt dưới chân chèo vẫn có sắc xanh. Nhịp hai cặp chân lệch nhau, góc ngang dễ khuất mép chân xa. Hai hàm mảnh còn răng cưa ở cỡ nhỏ.
 - Đã qua test-assets SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051 và test-ocean. Đã chạy thêm test-assets đủ 161. Tính cả lô này 63 đạt, 93 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV041 SV042 SV043 SV044 SV045. API 0.
+
+### Lô 12 · SV041
+
+- 8,031 s hạ vòm sọ, thay hàm và răng, tăng sải cặp chân sau. Kronosaurus 9 m. Hộp sọ chiếm khoảng 1/5 chiều dài, cổ ngắn. 70 chân răng minh họa trong hàm. Qua 96 tư thế, khe chóp đối ứng từ 0,04142 đơn vị, hai hộp bao cặp chân cách dọc thân từ 0,36962. Đuôi quét ngang tổng 0,08175. FAST CPU 8.031 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv041). Có viền lưng, bóng vây gần còn phân sắc với bụng, hàng răng trên rõ từ góc hông. Vây trước quét xuống trước cặp sau. Hông thẳng có lúc che vây xa.
+- Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Lô 11 đã gộp qua [#24](https://github.com/thuexemayhanoi/bian-daiduong/pull/24) tại 3c350c8. API 0.
+
+### Lô 12 · SV042
+
+- 6,818 s dựng cổ dài uốn nhẹ và vây lệch pha, sửa trục hàm và răng sau khi test kỹ thuật cho khe âm 0,01713. Elasmosaurus 10 m. Cổ hơn nửa thân theo mẫu có 72 đốt cổ, dùng cung liên tục nghiêng tối đa 0,148 rad. Khớp mũi với cổ sai lệch dưới 0,00001 đơn vị qua 96 tư thế. 42 chân răng gắn trong hàm, khe từ 0,00503. Hai cặp chi cách dọc thân từ 0,25926. Đuôi quét ngang tổng 0,05319. FAST CPU 6.818 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv042). Đầu đi theo cung cổ liền vai. Viền cổ xanh tách nền, dưới cổ có dải sáng, mặt dưới chân giữ màu. Vây gần thu sát thân giữa đoạn. Mắt và răng nhỏ trong cảnh toàn.
+- Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 12 · SV043
+
+- 7,119 s kéo dài mõm, hạ vây lưng, dựng hai cặp chi hẹp và đuôi bất đối xứng. Shonisaurus 15 m, minh họa hàm có răng theo phát hiện ở Nevada. Dáng vây lưng và đuôi là giả thuyết. 84 chân răng nằm trong hàm. 96 tư thế cho khe chóp từ 0,02457 đơn vị và khoảng cách dọc thân hai cặp chi từ 1,35742. Đuôi quét ngang tổng 0,21850. FAST CPU 7.119 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv043). Bụng sâu có bóng chuyển dần sang vây và mõm, hai chi sau dài vẫn tách đuôi khi góc máy đổi. Răng mảnh khó đọc ở góc sau.
+- Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 12 · SV044
+
+- 7,984 s mở rộng hốc mắt, kéo mõm, thu vây sau, uốn đầu và viền sau vây trước. Temnodontosaurus 8 m, đường kính mắt mô phỏng gần 26 cm. Đầu vây mềm có phần nhô. Tác dụng giảm ồn là giả thuyết. 118 chân răng trong hàm. Qua 96 tư thế, khe chóp từ 0,02438 đơn vị, hai cặp chi cách dọc thân từ 1,32999. Đuôi quét ngang tổng 0,27924. FAST CPU 7.984 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv044). Đuôi đổi hướng liên tục, mắt sáng trên viền sẫm. Mặt dưới mõm vẫn đọc được răng và mảng tối. Mép lượn vây khá nhỏ ở góc ngang, thước đã cách khỏi mõm.
+- Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Chi phí API 0.
+
+### Lô 12 · SV045
+
+- 8,084 s kéo dài thân, tạo đuôi ngang nhỏ, chân sau gập có ngón, lỗ mũi và răng má có múi phụ. Basilosaurus isis 17 m. Hai chi sau tiêu giảm, mỗi bên minh họa ba ngón rõ, không đạp bơi. 44 chân răng nằm trong hàm, thêm 48 múi nhỏ. Qua 96 tư thế, khe giữa chóp chính từ 0,00739 đơn vị, đuôi quét đứng tổng 0,44409. Khe giữa hai cặp vây N/A vì chỉ có cặp vây trước. FAST CPU 8.084 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv045). Sóng dọc bụng chạy ra đuôi ngang, lưng có dải sáng, bụng đổ bóng mềm, miệng rõ trên nền xanh. Chân sau đi theo thân, cần cận cảnh riêng để thấy ngón.
+- Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 68 đạt, 88 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV046 SV047 SV048 SV049 SV050. API 0.

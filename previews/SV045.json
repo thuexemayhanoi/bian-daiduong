@@ -3,40 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.715,
+  "elapsed_sec": 8.084,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9288,
-    9288,
-    9288,
-    9288,
-    9288,
-    9288
+    67760,
+    67760,
+    67760,
+    67760,
+    67760,
+    67760
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Kéo dài phần thân sau, vây đuôi ngang và chi sau nhỏ hơn chi trước. Dải đốm và vùng hông còn đều, chuyển động uốn mới kiểm tra pose, không xem là phục dựng sinh cơ học. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 17,
-    "measured_reference_m": 17,
-    "reference_x_m": 5.195,
-    "reference_y_m": 2.184,
-    "sampled_length_projection_m": [
-      16.926,
-      17.02
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.34506411822238675,
+      0.5746533091384798
+    ],
+    "area": [
+      1270,
+      2692
+    ],
+    "meanEncodedLuma": [
+      108.86902689335423,
+      114.27583381349483
+    ],
+    "maxFrameLumaStep": 0.7875469649136733,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7257731568842439
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Sóng dọc bụng chạy ra đuôi ngang, lưng có dải sáng, bụng đổ bóng mềm, miệng rõ trên nền xanh. Chân sau đi theo thân, cần cận cảnh riêng để thấy ngón.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV045.jpg",
+  "rounds": [
+    "8,084 s kéo dài thân, tạo đuôi ngang nhỏ, chân sau gập có ngón, lỗ mũi và răng má có múi phụ"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "9e6c18ee8a8537402cf24bad29f05eab2b84728d4c158be25c7f06d5c98b5e85",
+    "mean_luma_0_12_23": [
+      68.412,
+      69.096,
+      69.221
+    ],
+    "max_mean_luma_step": 0.0762,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

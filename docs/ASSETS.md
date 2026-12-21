@@ -50,11 +50,11 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV038 | Livyatan | Sinh vật | [JSON](../engine/assets/SV038.json) | [PASS kỹ thuật](../previews/SV038.json) | [Trước](qa/before/SV038.jpg) · [Sau](../previews/SV038.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Sáng dịu trên trán, còn chi tiết ở bụng và gốc vây. Hàm, răng hai bên đọc rõ từ góc ba phần tư. Nhìn thẳng còn một nếp nhỏ trước trán. Đuôi ngang mỏng khi máy ngang tầm. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 6.8 s. [Nguồn](assets/SV038.md). |
 | SV039 | Dunkleosteus | Sinh vật | [JSON](../engine/assets/SV039.json) | [PASS kỹ thuật](../previews/SV039.json) | [Trước](qa/before/SV039.jpg) · [Sau](../previews/SV039.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bóng ở rãnh giáp và hốc mắt vừa đủ nổi khối, cạnh cắt sáng tách trên nền miệng. Các đường giáp và lưỡi xương còn giản lược ở góc cận. Đuôi quét đều, thân trước ổn định. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 7.599 s. [Nguồn](assets/SV039.md). |
 | SV040 | Liopleurodon | Sinh vật | [JSON](../engine/assets/SV040.json) | [PASS kỹ thuật](../previews/SV040.json) | [Trước](qa/before/SV040.jpg) · [Sau](../previews/SV040.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bụng sáng nâng rõ khối cổ, mặt dưới chân chèo vẫn có sắc xanh. Nhịp hai cặp chân lệch nhau, góc ngang dễ khuất mép chân xa. Hai hàm mảnh còn răng cưa ở cỡ nhỏ. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 7.376 s. [Nguồn](assets/SV040.md). |
-| SV041 | Kronosaurus | Sinh vật | [JSON](../engine/assets/SV041.json) | [PASS kỹ thuật](../previews/SV041.json) | [Biên bản ảnh](../previews/SV041.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đầu nặng và mõm rộng hơn SV040, chi sau dạng vây bản cong và thân liền. Chưa thể chốt đường viền mô mềm hay tỷ lệ với hóa thạch; vân và viền bóng thiếu độ chi tiết. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV041.md). |
-| SV042 | Elasmosaurus | Sinh vật | [JSON](../engine/assets/SV042.json) | [PASS kỹ thuật](../previews/SV042.json) | [Biên bản ảnh](../previews/SV042.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Cổ liền thân, mắt thấy đọc được, bốn vây đã có độ dày. Cổ/hàm nhìn nghiêng còn ít chi tiết; biến dạng cổ ngang mới kiểm tra ở pose, không suy bơi thật. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV042.md). |
-| SV043 | Shonisaurus | Sinh vật | [JSON](../engine/assets/SV043.json) | [PASS kỹ thuật](../previews/SV043.json) | [Biên bản ảnh](../previews/SV043.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Thân đầy, mõm dài và đuôi vát thay mắt lồi/vây tấm; vây lưng nhỏ là giả định. Cạnh hàm và tỷ lệ đuôi chưa xác lập từ mô mềm đặc hiệu. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV043.md). |
-| SV044 | Temnodontosaurus | Sinh vật | [JSON](../engine/assets/SV044.json) | [PASS kỹ thuật](../previews/SV044.json) | [Biên bản ảnh](../previews/SV044.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Mắt thu vào mặt, mõm dài và vây lưng đọc được, thân bớt tách thành hai khối. Chi tiết miệng và bóng đáy còn cứng; tỷ lệ mắt chưa đối chiếu từng mẫu. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV044.md). |
-| SV045 | Basilosaurus | Sinh vật | [JSON](../engine/assets/SV045.json) | [PASS kỹ thuật](../previews/SV045.json) | [Biên bản ảnh](../previews/SV045.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Kéo dài phần thân sau, vây đuôi ngang và chi sau nhỏ hơn chi trước. Dải đốm và vùng hông còn đều, chuyển động uốn mới kiểm tra pose, không xem là phục dựng sinh cơ học. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV045.md). |
+| SV041 | Kronosaurus | Sinh vật | [JSON](../engine/assets/SV041.json) | [PASS kỹ thuật](../previews/SV041.json) | [Trước](qa/before/SV041.jpg) · [Sau](../previews/SV041.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Có viền lưng, bóng vây gần còn phân sắc với bụng, hàng răng trên rõ từ góc hông. Vây trước quét xuống trước cặp sau. Hông thẳng có lúc che vây xa. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 8.031 s. [Nguồn](assets/SV041.md). |
+| SV042 | Elasmosaurus | Sinh vật | [JSON](../engine/assets/SV042.json) | [PASS kỹ thuật](../previews/SV042.json) | [Trước](qa/before/SV042.jpg) · [Sau](../previews/SV042.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Đầu đi theo cung cổ liền vai. Viền cổ xanh tách nền, dưới cổ có dải sáng, mặt dưới chân giữ màu. Vây gần thu sát thân giữa đoạn. Mắt và răng nhỏ trong cảnh toàn. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 6.818 s. [Nguồn](assets/SV042.md). |
+| SV043 | Shonisaurus | Sinh vật | [JSON](../engine/assets/SV043.json) | [PASS kỹ thuật](../previews/SV043.json) | [Trước](qa/before/SV043.jpg) · [Sau](../previews/SV043.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Bụng sâu có bóng chuyển dần sang vây và mõm, hai chi sau dài vẫn tách đuôi khi góc máy đổi. Răng mảnh khó đọc ở góc sau. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 7.119 s. [Nguồn](assets/SV043.md). |
+| SV044 | Temnodontosaurus | Sinh vật | [JSON](../engine/assets/SV044.json) | [PASS kỹ thuật](../previews/SV044.json) | [Trước](qa/before/SV044.jpg) · [Sau](../previews/SV044.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Đuôi đổi hướng liên tục, mắt sáng trên viền sẫm. Mặt dưới mõm vẫn đọc được răng và mảng tối. Mép lượn vây khá nhỏ ở góc ngang, thước đã cách khỏi mõm. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 7.984 s. [Nguồn](assets/SV044.md). |
+| SV045 | Basilosaurus | Sinh vật | [JSON](../engine/assets/SV045.json) | [PASS kỹ thuật](../previews/SV045.json) | [Trước](qa/before/SV045.jpg) · [Sau](../previews/SV045.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Sóng dọc bụng chạy ra đuôi ngang, lưng có dải sáng, bụng đổ bóng mềm, miệng rõ trên nền xanh. Chân sau đi theo thân, cần cận cảnh riêng để thấy ngón. Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định. 8.084 s. [Nguồn](assets/SV045.md). |
 | SV046 | Pliosaurus | Sinh vật | [JSON](../engine/assets/SV046.json) | [PASS kỹ thuật](../previews/SV046.json) | [Biên bản ảnh](../previews/SV046.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đầu/hàm liền với cổ và thân, bốn vây có độ dày. Khoang hàm còn đơn giản, nền và bóng chưa tự nhiên; hình dạng phần mềm ngoại suy. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV046.md). |
 | SV047 | Helicoprion | Sinh vật | [JSON](../engine/assets/SV047.json) | [PASS kỹ thuật](../previews/SV047.json) | [Biên bản ảnh](../previews/SV047.json) | Hình thể 6; Tỉ lệ quy ước 6; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đưa cuộn răng vào khớp hàm dưới thay cuộn lộ dưới mõm; nhìn hông vẫn chưa đọc đủ đường xoắn, dáng thân và vây là ngoại suy. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV047.md). |
 | SV048 | Xiphactinus | Sinh vật | [JSON](../engine/assets/SV048.json) | [PASS kỹ thuật](../previews/SV048.json) | [Biên bản ảnh](../previews/SV048.json) | Hình thể 7; Tỉ lệ quy ước 7; Màu/chất liệu 7; Chuyển động chưa chấm; Ánh sáng 7 | Chưa đạt | Đầu liền thân sâu, hàm và hàng răng nhìn rõ hơn. Dáng vây đuôi còn cứng và thiếu đốt tia, tỉ lệ mắt chưa so với mẫu. Chuyển động còn chờ duyệt bằng mẫu động. [Nguồn](assets/SV048.md). |
@@ -718,5 +718,55 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV040 --out out/eleven2
 node engine/cine3d/tools/test-assets.mjs SV035 SV037 SV038 SV039 SV040 SV030 SV031 SV032 SV033 SV034 SV041 SV042 SV046 SV050 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV041
+
+8,031 s hạ vòm sọ, thay hàm và răng, tăng sải cặp chân sau. Kronosaurus 9 m. Hộp sọ chiếm khoảng 1/5 chiều dài, cổ ngắn. 70 chân răng minh họa trong hàm. Qua 96 tư thế, khe chóp đối ứng từ 0,04142 đơn vị, hai hộp bao cặp chân cách dọc thân từ 0,36962. Đuôi quét ngang tổng 0,08175. 60032 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV041.json) cho độ chói trung bình trên chủ thể 104.89–117.52, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.825 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV041 --out out/twelve1
+node engine/cine3d/tools/test-assets.mjs SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV042
+
+6,818 s dựng cổ dài uốn nhẹ và vây lệch pha, sửa trục hàm và răng sau khi test kỹ thuật cho khe âm 0,01713. Elasmosaurus 10 m. Cổ hơn nửa thân theo mẫu có 72 đốt cổ, dùng cung liên tục nghiêng tối đa 0,148 rad. Khớp mũi với cổ sai lệch dưới 0,00001 đơn vị qua 96 tư thế. 42 chân răng gắn trong hàm, khe từ 0,00503. Hai cặp chi cách dọc thân từ 0,25926. Đuôi quét ngang tổng 0,05319. 57920 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV042.json) cho độ chói trung bình trên chủ thể 109.92–115.39, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.715 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV042 --out out/twelve1
+node engine/cine3d/tools/test-assets.mjs SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV043
+
+7,119 s kéo dài mõm, hạ vây lưng, dựng hai cặp chi hẹp và đuôi bất đối xứng. Shonisaurus 15 m, minh họa hàm có răng theo phát hiện ở Nevada. Dáng vây lưng và đuôi là giả thuyết. 84 chân răng nằm trong hàm. 96 tư thế cho khe chóp từ 0,02457 đơn vị và khoảng cách dọc thân hai cặp chi từ 1,35742. Đuôi quét ngang tổng 0,21850. 66452 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV043.json) cho độ chói trung bình trên chủ thể 117.14–127.73, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.803 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV043 --out out/twelve1
+node engine/cine3d/tools/test-assets.mjs SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV044
+
+7,984 s mở rộng hốc mắt, kéo mõm, thu vây sau, uốn đầu và viền sau vây trước. Temnodontosaurus 8 m, đường kính mắt mô phỏng gần 26 cm. Đầu vây mềm có phần nhô. Tác dụng giảm ồn là giả thuyết. 118 chân răng trong hàm. Qua 96 tư thế, khe chóp từ 0,02438 đơn vị, hai cặp chi cách dọc thân từ 1,32999. Đuôi quét ngang tổng 0,27924. 67268 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV044.json) cho độ chói trung bình trên chủ thể 106.34–115.39, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.778 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV044 --out out/twelve1
+node engine/cine3d/tools/test-assets.mjs SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV045
+
+8,084 s kéo dài thân, tạo đuôi ngang nhỏ, chân sau gập có ngón, lỗ mũi và răng má có múi phụ. Basilosaurus isis 17 m. Hai chi sau tiêu giảm, mỗi bên minh họa ba ngón rõ, không đạp bơi. 44 chân răng nằm trong hàm, thêm 48 múi nhỏ. Qua 96 tư thế, khe giữa chóp chính từ 0,00739 đơn vị, đuôi quét đứng tổng 0,44409. Khe giữa hai cặp vây N/A vì chỉ có cặp vây trước. 67760 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV045.json) cho độ chói trung bình trên chủ thể 108.87–114.28, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.726 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV045 --out out/twelve1
+node engine/cine3d/tools/test-assets.mjs SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051
 node engine/cine3d/ocean/test-ocean.mjs
 ```
