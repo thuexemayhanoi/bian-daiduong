@@ -2,15 +2,42 @@
 
 Hướng dẫn cho mọi agent (Codex, Claude Code…) làm việc trong repo này. Đọc hết file này trước khi làm. `CLAUDE.md` trỏ về đây.
 
+
+## Ưu tiên hiện hành — PHIM DÀI TRƯỚC (cập nhật 21/12/2026)
+
+**Repo chính:** https://github.com/thuexemayhanoi/bian-daiduong  
+**Nhánh sản xuất hiện tại:** `production/pilot-long-01` — https://github.com/thuexemayhanoi/bian-daiduong/tree/production/pilot-long-01.  
+**Checkpoint bàn giao:** [docs/LONG_FORM_CHECKPOINT.md trên nhánh sản xuất](https://github.com/thuexemayhanoi/bian-daiduong/blob/production/pilot-long-01/docs/LONG_FORM_CHECKPOINT.md).
+
+Đây là chỉ thị mới nhất cho giai đoạn này, ưu tiên hơn các lệnh cũ về pilot Shorts tại Matrix, README, PROMPT_CODEX và tài liệu khác. Không sửa hay xóa kế hoạch Shorts; **CHỈ sản xuất phim dài BD-L, chưa làm Shorts, cho tới khi chủ dự án đổi chỉ thị.**
+
+### Khi bắt đầu phiên mới hoặc phiên trước bị gián đoạn
+
+1. Kết nối đúng GitHub repo trên; đọc AGENTS.md, kiểm tra HEAD nhánh sản xuất và các commit mới nhất, đọc checkpoint và phần cuối `docs/PROGRESS.md`. Không tự chuyển sang repo/kênh khác, không reset về main hoặc bắt đầu lại.
+2. Đọc workbook `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` (sheet "100 phim dài", "Lệnh Autopilot", "QA và checkpoint") và thứ tự giao `matrix/LONG_ONLY_DELIVERY_ORDER.json` **trên nhánh sản xuất**. Giữ nguyên ID, tiêu đề, thứ tự Matrix. Tổng kế hoạch 100 phim dài / 20 lô giao, 5 phim/lô, bắt đầu bằng 5 phim pilot.
+3. Khi nhận lệnh "Tiếp", "Duyệt" hoặc "Autopilot", kiểm tra phim đang làm, workflow run/job/artifact thực tế, bản MP4 và hồ sơ QA trước khi tiếp tục. Tận dụng tệp/giọng/cảnh đã tạo; không dựng lại phim đã giao, không bịa trạng thái. Nếu phiên cũ mất tệp cục bộ, tìm đúng tên tệp trong ChatGPT Library hoặc tải lại artifact hợp lệ; artifact có hạn lưu, không hardcode đường dẫn scratch hoặc token. Nếu artifact đã hết hạn, chạy lại đúng bước thiếu theo workflow/code của repo.
+4. **Làm lần lượt từng phim, không chạy song song các phim**: nghiên cứu → kịch bản → storyboard → giọng đọc → render → phối âm → SRT/thumbnail/SEO/JSON → QA → gửi MP4 trong chat → ghi checkpoint. Khi chủ dự án báo không nhận/tải được, ưu tiên giao lại đúng phim, không mở phim kế tiếp. Chỉ chuyển sang phim tiếp theo sau khi giao phim hiện tại và nhận lệnh tiếp tục.
+5. Sau từng phim cập nhật `docs/PROGRESS.md` và `docs/LONG_FORM_CHECKPOINT.md` (ID, thứ tự, trạng thái thực tế, thời lượng dự kiến/thực tế, QA, tên tệp, run/commit, lỗi cần xử lý). Commit/push code/tài liệu vào nhánh đang làm, không đẩy MP4. Sau **đủ 5 phim thực sự giao xong của một lô**, cập nhật đúng các dòng phim dài và checkpoint lô trong workbook Excel của repo, xác minh lại workbook; không ghi lô hoàn thành khi còn thiếu, không sửa sheet Shorts hay thay đổi Matrix gốc. Ghi phí API và thời gian render thực đo, để trống số liệu chưa biết.
+6. Hoàn thành pilot; vẫn giữ cổng QA, kiểm duyệt và điều kiện đánh giá pilot trước khi mở rộng hàng loạt. Không đăng YouTube nếu chưa có lệnh đăng.
+
+### Quy tắc giao MP4 và lưu tài liệu
+
+- Từng phim mang số thứ tự cố định 01, 02, 03... và mã BD-Lxxx; gửi tiêu đề và **tệp MP4 trong chính phiên chat**. Không gửi MP4 lên Google Drive, không đính vào GitHub commit/release do mình tạo và không xuất bản YouTube. Không đưa link Drive thay cho MP4.
+- Giữ bản master đúng chuẩn Matrix 1920×1080, 16:9, 30 FPS, H.264/AAC, VieNeu-TTS v3 Turbo giọng Thiện Minh, −14 LUFS (±0,5), đỉnh ≤ −1,5 dBTP, nhạc nền và SFX có quyền, SRT tiếng Việt. Nếu nguồn cảnh render độ phân giải/FPS thấp hơn, ghi rõ là upscale/duplication, không quảng cáo native 1080p/30FPS hoặc photorealistic khi chưa đạt. Phim dài theo thời lượng từng dòng Matrix (8–15 phút); ghi rõ chênh lệch nếu có.
+- Để giao trên điện thoại, ưu tiên bản MP4 mobile nhẹ `XX-BD-Lxxx-Ten-phim-mobile.mp4` (960×540, H.264/AAC, faststart, phụ đề tiếng Việt burn-in có safe zone, cố gắng khoảng 15–25 MB nếu phù hợp). Giữ nguyên toàn bộ thời lượng, nội dung và âm thanh, không biến thành teaser/Shorts. Bản master 1080p vẫn giữ riêng trong ChatGPT Library; bản mobile là bản xem, ghi rõ độ phân giải. Tùy dung lượng có thể dùng bitrate phù hợp, không giảm đến mức khó xem. 
+- Kiểm tra file thật bằng ffprobe (thời lượng, codec, kích thước, fps), giải mã toàn bộ video/âm bằng FFmpeg, SRT đúng thứ tự không chồng, xem still đại diện, kiểm loudness/peak bản master. Lưu file trong ChatGPT Library và trả tệp/link tải trực tiếp trong chat; nếu mất link, tìm theo tên đã ghi và giao lại, không upload trùng. Không báo đã nhận được khi người dùng chưa xác nhận.
+- **Google Drive chỉ lưu bộ hồ sơ của kênh** trong thư mục riêng theo lô/phim: SEO (.txt/.json: title, description, keyword/tag/hashtag, playlist, chương khớp thời gian thật, nguồn), 01 SRT tiếng Việt, 01 thumbnail 1280×720 và JSON hồ sơ/QA. Không có MP4 trong Drive, không thay đổi quyền chia sẻ. Tìm thư mục kênh "Bí Ẩn Đại Dương" và phim theo mã/tên, dùng thư mục hiện có, tránh tạo bản trùng. Repo công khai: tuyệt đối không ghi link/ID Drive, Library riêng tư hoặc credential/token vào Git.
+- Nếu tài sản/giọng/cảnh còn cần duyệt, ghi HOLD cụ thể; phân biệt TECHNICAL PASS với QA hình thái/biên tập/duyệt xuất bản. Không tự công bố kết quả QA chưa kiểm.
+
 ## Luật bắt buộc
 
 - Kế hoạch gốc: `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx`. Đọc sheet "Lệnh Autopilot" và "QA và checkpoint" trước khi làm. Giữ nguyên ID phim (BD-L…), ID Short và liên kết Short với phim nguồn.
 - Kênh này tách biệt với kênh Linh Thú: không sửa Matrix hay file của kênh khác.
-- Làm pilot trước (5 phim dài + 20 Shorts). Không sản xuất hàng loạt khi chưa qua QA và chưa có số liệu 7–14 ngày.
+- Làm pilot trước (5 phim dài). Shorts trong Matrix tạm hoãn, chỉ làm khi có lệnh mới. Không sản xuất hàng loạt khi chưa qua QA và chưa có số liệu 7–14 ngày.
 - Mỗi ID cần ít nhất 2 nguồn tin cậy (nghiên cứu khoa học, cơ quan hải dương, bảo tàng, khảo cổ, báo cáo điều tra). Phân biệt rõ dữ kiện, suy đoán, truyền thuyết; gắn nhãn CGI / tái dựng trên màn.
 - Giọng đọc: giọng nam trầm tiếng Việt, VieNeu-TTS v3 Turbo offline, giọng "Thiện Minh"; một giọng cho cả kênh. Không dùng 6 giọng v2 (Binh, Tuyen, Vinh, Doan, Ly, Ngoc) vì giấy phép phi thương mại.
 - Âm thanh −14 LUFS, đỉnh ≤ −1,5 dBTP đo trên file MP4 cuối, lời dẫn luôn rõ hơn nhạc và tiếng động.
-- Video: phim dài 1920×1080, 16:9, 30 fps; Shorts 1080×1920, 9:16, 30 fps; MP4 H.264 + AAC; phụ đề SRT tiếng Việt.
+- Video hiện hành: phim dài 1920×1080, 16:9, 30 fps; MP4 H.264 + AAC; phụ đề SRT tiếng Việt. Thông số Shorts 1080×1920, 9:16, 30 fps chỉ để tham chiếu cho giai đoạn sau.
 - Chỉ dùng công cụ miễn phí chạy trên CPU. Ghi số phút render và chi phí API thực tế vào Matrix.
 - Không đăng YouTube khi chưa có chỉ thị đăng. Không commit video hay thư mục `out/`.
 - Không báo "xong" khi chưa có bằng chứng chạy thật (lệnh đã chạy, log, ảnh still, file MP4).
