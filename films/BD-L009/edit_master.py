@@ -13,7 +13,7 @@ content={
 'pressure':('Áp suất tăng theo độ sâu','deep1',['Mỗi 10 m nước: tăng khoảng 1 atm.','1.000 m: tăng khoảng 100 atm.','Khí dễ nén hơn nước và mô nhiều nước.'],'NOAA Ocean Exploration · Mức tăng xấp xỉ'),
 'buoyancy':('Lực nổi và trọng lượng','swim1',['Mô mật độ thấp giúp giảm xu hướng chìm.','Gần cân bằng: ít năng lượng duy trì vị trí.','Không suy diễn mật độ chính xác từng loài.'],'Te Ara · Paddy Ryan (2009) · Sơ đồ nguyên lý'),
 'compare':('Ở trong nước và khi ra khỏi nước','side2',['Trong nước: mô được lực nổi nâng đỡ.','Ra khỏi nước: mô mềm có thể xệ.','Giảm áp, thu mẫu, bảo quản cũng ảnh hưởng.'],'Australian Museum · Không mô phỏng vật lý mô thật'),
-'habitat':('Thế giới gần nền đáy','bottom2',['Họ Psychrolutidae: 100–2.800 m.','Phạm vi của cả họ, không phải riêng một loài.','Ánh sáng ở đây từ phương tiện lặn.'],'Australian Museum · NOAA Ocean Exploration'),
+'habitat':('Thế giới gần nền đáy','bottom0',['Họ Psychrolutidae: 100–2.800 m.','Phạm vi của cả họ, không phải riêng một loài.','Ánh sáng ở đây từ phương tiện lặn.'],'Australian Museum · NOAA Ocean Exploration'),
 'food':('Thức ăn: đâu là bằng chứng?','feed1',['Đã thấy động vật chân bụng trong dạ dày một số cá.','Chờ cơ hội kiếm ăn là cách giải thích.','Chưa quan sát đủ hành vi riêng từng loài.'],'Australian Museum · Te Ara'),
 'eggs':('Cá họ hàng ở cạnh ổ trứng','brood1',['P. phrictus: cá trưởng thành gần ổ trứng trên đá.','Quạt vây làm sạch là giả thuyết.','Không gán hành vi cho P. microporos.'],'MBARI · Drazen et al. 2003 · DOI 10.2307/1543439'),
 'summary':('Ba điều cần nhớ','hero2',['Hình dạng cá trong nước khác ảnh trên cạn.','Mô mềm và lực nổi là phần quan trọng.','Mỗi loài cần bằng chứng riêng.'],'Bí Ẩn Đại Dương · CGI minh họa không định danh loài'),
@@ -33,6 +33,39 @@ def overlay(name,source,title=''):
   text(d,(88,565),'BÍ ẨN ĐẠI DƯƠNG   ·   BD-L009',32,(255,214,144,255),True)
   text(d,(88,630),wrap(d,title,64,1720,True),64,(240,247,241,255),True)
  im.save(G/(name+'-overlay.png'))
+def draw_diagram(name,src):
+ # 840x480 in left panel. Conceptual, never a measurement or actual sampled fish.
+ im=Image.new('RGB',(840,480),'#102936');d=ImageDraw.Draw(im)
+ def arrow(x1,y1,x2,y2,c,w=7):
+  import math
+  d.line((x1,y1,x2,y2),fill=c,width=w)
+  a=math.atan2(y2-y1,x2-x1)
+  d.polygon([(x2,y2),(x2-22*math.cos(a-.48),y2-22*math.sin(a-.48)),(x2-22*math.cos(a+.48),y2-22*math.sin(a+.48))],fill=c)
+ if name=='pressure':
+  d.rectangle((80,60,760,408),fill='#0c3548')
+  for yy,n in [(80,'0 m'),(226,'500 m'),(380,'1.000 m')]:
+   d.line((105,yy,750,yy),fill='#528298',width=2)
+   text(d,(115,yy-35),n,28,WHITE,True)
+  arrow(380,110,380,360,GOLD,9)
+  text(d,(450,125),'Áp suất tăng',31,WHITE,True);text(d,(450,270),'≈ +100 atm',35,GOLD,True)
+  text(d,(90,430),'Mức tăng xấp xỉ, không phải áp suất tuyệt đối.',22,MUTED)
+ elif name=='buoyancy':
+  photo=ImageOps.fit(Image.open(still(src)).convert('RGB'),(470,270));im.paste(photo,(185,105));d=ImageDraw.Draw(im)
+  arrow(180,220,180,62,BLUE,10);arrow(655,220,655,390,GOLD,10)
+  text(d,(30,22),'Lực nổi',30,BLUE,True);text(d,(607,406),'Trọng lực',30,GOLD,True)
+  text(d,(186,404),'Cân bằng gần đúng · minh họa',23,WHITE)
+ elif name=='compare':
+  d.rectangle((22,50,409,414),fill='#0b4055',outline='#467b8c',width=2);d.rectangle((431,50,818,414),fill='#2d3540',outline='#65737b',width=2)
+  text(d,(44,68),'TRONG NƯỚC',27,BLUE,True);text(d,(451,68),'RA KHỎI NƯỚC',27,GOLD,True)
+  # Cross section of an abstract soft body, not a portrait of a fish.
+  d.ellipse((100,152,333,294),fill='#caa192',outline='#f0cabb',width=4)
+  for xx in (152,216,280):arrow(xx,355,xx,300,BLUE,6)
+  d.ellipse((480,232,770,303),fill='#caa192',outline='#f0cabb',width=4)
+  d.line((470,305,782,305),fill='#9c9fa6',width=5)
+  for xx in (524,622,720):arrow(xx,150,xx,225,GOLD,6)
+  text(d,(64,370),'Lực nổi nâng đỡ mô',24,WHITE);text(d,(466,370),'Mô mềm có thể xệ',24,WHITE)
+  text(d,(36,435),'Sơ đồ nguyên lý · không phải ảnh trước/sau cùng cá thể',22,MUTED)
+ return im
 def card(name,fields,available):
  title,src,points,source=fields
  if src not in available:src=next((k for k in sorted(available) if k.rstrip('0123456789')==src.rstrip('0123456789')),sorted(available)[0])
@@ -40,8 +73,8 @@ def card(name,fields,available):
  text(d,(65,57),'BÍ ẨN ĐẠI DƯƠNG  /  KHÁM PHÁ BIỂN SÂU',31,GOLD,True)
  text(d,(65,116),title,58,WHITE,True)
  d.line((65,218,1855,218),fill='#41636f',width=3)
- img=ImageOps.fit(Image.open(still(src)).convert('RGB'),(840,480));im.paste(img,(66,262));d=ImageDraw.Draw(im)
- d.rectangle((66,262,905,741),outline='#75979d',width=3);text(d,(67,760),'CGI minh họa · không theo tỷ lệ mẫu thật',28,MUTED)
+ img=draw_diagram(name,src) if name in ('pressure','buoyancy','compare') else ImageOps.fit(Image.open(still(src)).convert('RGB'),(840,480));im.paste(img,(66,262));d=ImageDraw.Draw(im)
+ d.rectangle((66,262,905,741),outline='#75979d',width=3);text(d,(67,760),'Sơ đồ nguyên lý · không theo tỷ lệ' if name in ('pressure','buoyancy','compare') else 'CGI minh họa · không theo tỷ lệ mẫu thật',28,MUTED)
  x=964;y=280
  for i,p in enumerate(points):
   d.ellipse((x,y+6,x+18,y+24),fill=GOLD)

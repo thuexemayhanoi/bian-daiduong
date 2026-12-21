@@ -801,3 +801,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Storyboard 10 chương, dùng rig SV009 engine hiện có; cảnh cá họ hàng canh trứng chỉ minh họa. Workflow pilot-render-13.yml 8 job/32 plate MKV 960×540 15fps, không MP4. Chưa QA; render và TTS trong cùng ID, không chạy phim khác.
 
 - Thực tế đã khởi chạy TTS run 50855327550, render MKV run 50855511191, cả hai đang active. Chưa đo toàn bộ; các ZIP có sẵn được kiểm CRC trước dùng. Xem films/BD-L009/REPRODUCE.md; chưa có master, không chuyển phim. Giữ khóa và HOLD biên tập.
+
+- Voice 50855327550 SUCCESS, 4 artifact WAV đủ 78 đoạn, 593,04 s raw, tổng elapsed CPU 426,599 s. Conform 1,0953; tạo audio 600s, -14,4 LUFS/-2,6 dBTP, 161 cue SRT, phối 49,02 s. Render 50855511191 SUCCESS 8 job, 32 plate, tổng elapsed từng plate 515,6 s; ZIP 12/12 digest/CRC khớp. Kiểm still 0/60 cả 32 plate, loại deep1/deep3 tối và xa; dùng 30 plate. Đồ họa áp suất, lực nổi và so sánh mô mềm, phân biệt P. phrictus ở cảnh trứng. Dựng master/mobile đang chạy; chưa bàn giao. API trả phí 0; hóa đơn Actions chưa biết.
