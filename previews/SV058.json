@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.924,
+  "elapsed_sec": 7.505,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    71704,
-    71704,
-    71704,
-    71704,
-    71704,
-    71704
+    63904,
+    63904,
+    63904,
+    63904,
+    63904,
+    63904
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5912138417710876,
+      0.6962142459323861
+    ],
+    "area": [
+      3828,
+      5028
+    ],
+    "meanEncodedLuma": [
+      91.00739847573237,
+      98.79561518727569
+    ],
+    "maxFrameLumaStep": 0.6920711598207419,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8233480356575955
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Thay hai khối cầu rời bằng áo liền, màu đỏ nhiều sắc độ, chân có hai hàng giác hút; một số vết nổi và khớp gốc xúc tu còn kiểu đồ chơi. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      4.751,
-      1.295,
-      4.748
+  "notes": "Đỏ cam tách nền xanh. Bóng dưới đầu và giữa các tay vẫn cho thấy vân da, vòng giác hút sáng vừa. Các tay che một phần nhau theo góc nhìn chính diện, máy giữ trọn đầu và chóp tay.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV058.jpg",
+  "rounds": [
+    "5,995 s dựng tám tay uốn với 240 giác hút bám theo tiếp tuyến, đổi khung máy",
+    "7,505 s giảm nhiễu ở vân da đỏ"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "5f053c48c19c196440eac337afdeecb1bdb34f27ed48c28029602b9748aafe68",
+    "mean_luma_0_12_23": [
+      60.806,
+      60.733,
+      60.329
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      2.427,
-      2.616
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.0872,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

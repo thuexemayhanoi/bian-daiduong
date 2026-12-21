@@ -512,3 +512,28 @@ PR [#26](https://github.com/thuexemayhanoi/bian-daiduong/pull/26) đã gộp. Đ
 
 - 2,904 s dựng thân liền và hai tay bơi, dùng biến thể đuôi chẻ, lùi máy · 3,058 s bo đỉnh đầu, hạ đèn bù và đổi cung máy qua chính diện. Ningen, truyền thuyết mạng. Chọn biến thể vây đuôi theo ghi chép trên web. Qua 96 tư thế, đầu vây đuôi dịch 0,45551 đơn vị theo trục z, khoảng cách hộp bao hai tay từ 0,48089. Độ chói P1–P99 từ 82,2 đến 205,3. FAST CPU 3.058 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv056). Đã có khoảng trống trên đầu. Mặt trắng giữ sắc lam trong bóng, đọc được hai mắt và miệng. Tay quạt nhẹ, đuôi gập theo thân. Nét mặt nhỏ khi nhìn nghiêng.
 - Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 78 đạt, 78 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV057 SV058 SV059 SV060 SV061. API 0.
+
+### Lô 15 · SV057
+
+- 5,666 s dựng đầu trọc và vai nổi giữa bọt nước, giữ đường chân trời · 6,632 s hạ phản sáng, phá nhịp đều của các vòng sóng. Umibōzu theo tranh Nhật. Quan sát 96 tư thế cho hành trình đầu từ −0,11758 đến 0,11760 theo y, mắt mẫu cách đỉnh sóng ít nhất 0,91144 đơn vị. Độ chói P1–P99 từ 25,8 đến 225,5. FAST CPU 6.632 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv057). Viền xanh nhạt tách vai khỏi nước. Bóng dưới cằm chuyển theo nhịp nhô lên. Đỉnh sóng và mắt vẫn có chi tiết. Chỉ thử phần trên mặt biển và một mảng sóng cục bộ.
+- Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 15 · SV058
+
+- 5,995 s dựng tám tay uốn với 240 giác hút bám theo tiếp tuyến, đổi khung máy · 7,505 s giảm nhiễu ở vân da đỏ. Akkorokamui ở vịnh Uchiura. Dùng bạch tuộc Thái Bình Dương để tham chiếu giải phẫu. Chưa đối chiếu bản kể tiếng Ainu. Qua 96 tư thế, chóp tay mẫu y từ −0,15890 đến 0,82547. Khoảng hở giữa các tay từ 0,08703 đơn vị ở 28 tiết diện mẫu sau màng gốc. Độ chói P1–P99 từ 35,8 đến 185,4. FAST CPU 7.505 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv058). Đỏ cam tách nền xanh. Bóng dưới đầu và giữa các tay vẫn cho thấy vân da, vòng giác hút sáng vừa. Các tay che một phần nhau theo góc nhìn chính diện, máy giữ trọn đầu và chóp tay.
+- Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 15 · SV059
+
+- 7,406 s dựng rồng có trục uốn liền, vảy, phiến lưng, hai râu và hai hàm. Bakunawa nuốt trăng theo tư liệu Panitan. Màu lam và sừng theo tranh minh họa, vây và râu là lựa chọn tạo hình. Qua 96 tư thế, chóp đuôi x từ −1,00999 đến 1,00916, khe răng hai hàm từ 0,04083 đơn vị. Độ chói P1–P99 từ 50,2 đến 206,2. FAST CPU 7.406 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv059). Sống lưng và sừng bắt sáng, vảy giữ màu trong bóng. Hai hàm và chóp đuôi trong khung suốt cú quét. Râu chiếu lên răng khi nhìn ngang.
+- Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 15 · SV060
+
+- 12,468 s thêm tám tay với 240 giác hút, khe mang và đuôi đứng, đo được khoảng hở âm −0,01323 giữa hai tay · 11,001 s giãn gốc tay, thu bề ngang và lùi điểm bắt đầu cuộn. Lusca, chọn dị bản hiện đại đầu cá mập theo hồ sơ. Bản tổng hợp về Andros có cả mực hoặc bạch tuộc và rồng. Nguồn công viên chỉ xác nhận địa điểm hố xanh. Qua 96 tư thế, chóp tay mẫu y từ −0,95252 đến −0,78760. Khe giữa các tay từ 0,07375 đơn vị ở 28 tiết diện sau gốc. Kiểm thêm tia dọc về phía bụng và hàm tại sáu vị trí mỗi tay. Độ chói P1–P99 từ 38,7 đến 182,0. FAST CPU 11.001 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv060). Bụng nhạt và gờ lưng tách khỏi nền. Bóng tay dưới bụng rõ, khe mang còn nét. Góc chéo có chồng hình giữa các tay. Không thấy cắt hàm hoặc đuôi.
+- Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 15 · SV061
+
+- 7,34 s gắn đảo có đường bờ vào lưng cá voi, đặt chín đá bếp, dựng hàm và đuôi gập dọc. Aspidochelone theo dị bản cá voi đảo. Tia kiểm 132 đỉnh đường bờ gặp lưng và kiểm chín điểm tựa đá bếp. Qua 96 tư thế, khoảng hở vây chèo từ 1,52341 đơn vị, y đuôi từ −0,04419 đến 0,04674. Độ chói P1–P99 từ 37,8 đến 195,3. FAST CPU 7.34 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv061). Vây và đuôi giữ trong khung. Ánh xiên làm rõ gờ bờ đất và bóng ở chân đá. Bếp nguội chỉ đọc rõ từ góc cao, không có lửa.
+- Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. PR #27 đã gộp tại 72c6f85. Test-assets đủ 161 đã qua. Tính cả lô này 83 đạt, 73 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV062 SV063 SV064 SV065 SV066. API 0.
