@@ -142,3 +142,9 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 10 — BD-L006 đang sản xuất
 - 9:00 theo Matrix, 86 câu/9 chương; nghiên cứu MBARI, Hoving & Robison 2012, Monterey Bay Aquarium, Robison et al. 2003. TTS CPU Thiện Minh. Chưa master/giao; chỉ cập nhật Excel khi đủ 5 phim lô 02; HOLD biên tập, không công bố.
+
+
+## Phim 10 — BD-L006, đầu vào hoàn tất / dựng master
+- Voice run 50818242992, artifact 17444992369, 86 câu, CPU 322.42 s. Phối âm 540.000 s, 171 cue, -14.4 LUFS, -2.1 dBTP trên audio AAC; còn kiểm master.
+- Render gốc run 50818592382 đủ 28 plate; render sửa 50819183150 23 plate đổi màu, vật liệu, ánh sáng và mắt bớt giống hoạt hình. Job feed lần đầu lỗi apt 403, rerun job thành công. Tổng 51 plate/776.8 s đo theo log; 25 plate chọn (bỏ snow1 snow2 squid5); 15 thẻ đồ họa đã kiểm bố cục. Nguồn ảnh 540p15, CGI vẫn cách điệu, không mô phỏng động học, sinh lý, phổ hoặc tỉ lệ thật. Filament mảnh, cirri và lật màng xấp xỉ. Mắt không có emission; hiệu ứng đầu tay là CGI.
+- Artifact gốc: cloak:17446250572, macro:17446250459, squid-a:17446200739, squid-b:17446020577, feed:17445941501, glow:17445757105, context:17445123545. Artifact sửa: refined-squid-a:17445677897, refined-squid-b:17445642072, refined-glow:17444973361, refined-feed:17444849084, refined-macro:17444813948, refined-cloak:17444224219. Kiểm hạn trước tải. Chưa master/giao; chưa cập nhật Excel. Không công bố.

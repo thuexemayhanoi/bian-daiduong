@@ -1,0 +1,6 @@
+# BD-L006 — phục hồi phim 10
+Chỉ phục hồi nếu không tìm được MP4 đã lưu. Giữ HOLD biên tập; không đưa MP4 lên Drive/GitHub.
+- Nhánh production/pilot-long-01. Tải artifact narration run 50818242992 vào films/BD-L006/voice. ZIP voice.zip.
+- Tải 7 ZIP gốc run 50818592382 (squid-a, squid-b, macro, feed, cloak, glow, context), giải nén vào plates. Chép 6 ZIP refined-* của run 50819183150 sau, cùng thư mục để thay plate gốc. Kiểm hạn artifact trước khi tải. Nếu hết hạn, dùng workflow pilot-voice-10.yml, pilot-render-10.yml, pilot-render-10-refined.yml.
+- Python, numpy/scipy/Pillow, FFmpeg, DejaVu Sans. Từ films/BD-L006: mkdir -p master/clips master/graphics seo delivery; python mix_audio.py; DELIVERY_DIR=delivery python edit_master.py; DELIVERY_DIR=delivery python mobile_check.py; DELIVERY_DIR=delivery python finish_metadata.py. Giữ ZIP để kiểm tổng log. Kiểm SRT, frame, duration, decode, loudness, thumbnail, chapter stills. Các clip chọn trong accepted.json. Không dùng thông số render cũ khi tái tạo.
+- SVG/CGI cách điệu, tám tay có màng, hai filament, mắt phản chiếu; không đo tỷ lệ, vận tốc hay quang phổ, không phải footage ROV. Source 540p15 upscale. Cần QA biên tập và nghe/xem đầy đủ, không tự xuất bản.
