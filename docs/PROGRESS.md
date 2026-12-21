@@ -210,3 +210,6 @@
 
 ### Dot 21/12, lượt 20:30 · BC027 vòng tiếp
 - Hạt nhỏ thay đổi độ sáng khi đi qua vùng đèn minh họa và mờ ở hai biên vòng lặp; quỹ đạo và 4.400 tam giác/góc không đổi. Kiểm 2.171 lần qua biên, 3 ảnh so sánh và 24 khung FAST CPU. Test-assets BC027/BC025 trên Dot, BC027/BC018 trên main thử nghiệm, 27 cấu hình Ocean. Cụm lớn và tỷ lệ trong phim vẫn chưa đạt; không tính mã mới. [Bằng chứng](assets/BC027.md). API 0.
+
+### Dot 21/12, lượt 21:30 · BC023 vòng tiếp
+- Rãnh nhẹ ở thành trên và định vị đá trên lưới thật. Qua tia tâm, hở vượt 0,004 giảm 2/34 → 0/34, giữ 38.098 tam giác/góc. Ba ảnh so và 24 khung FAST CPU; test-assets BC023/BC024 trên Dot, BC023/BC018 trên main thử nghiệm và 27 preset Ocean PASS kỹ thuật. Cảnh sâu, tỷ lệ và ghép phim chưa được duyệt; giữ Chưa đạt, không tính mã mới. [Bằng chứng](assets/BC023.md). API 0.

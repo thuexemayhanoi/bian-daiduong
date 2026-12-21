@@ -914,14 +914,17 @@ export function buildSetDraft(def) {
     }
     if(p==='bluehole'){
       // A continuous karst wall/floor, not rings of submerged pebbles.
-      const broken=d.holeStyle==='broken-karst';
+      const cut=d.holeStyle==='jointed-karst';
+      const broken=cut||d.holeStyle==='broken-karst';
       const clamp01=v=>Math.max(0,Math.min(1,v));
       const radius=(a)=>7.5+.55*Math.sin(a*3+.2)+.40*Math.cos(a*7);
       const h=(x,z)=>{
         const a=Math.atan2(z,x),r=Math.hypot(x,z),R0=radius(a);
         const dist=r-R0,fade=Math.exp(-(dist*dist)/5.1);
         const scar=broken?fade*(.24*Math.sin(a*9+r*1.7)+.16*Math.cos(a*17-r*2.6)+.16*Math.sin(x*3.5+z*2.9)):0;
-        return -10.2+scar+10.0/(1+Math.exp(-(r-R0)*2.21))+.48*Math.sin(x*.79+z*.31)*Math.sin(z*.91)+1.2*Math.cos(4*a+r*.42)*Math.exp(-((r-R0)**2)/8);
+        const joints=cut?.17*Math.exp(-((dist+.42)**2)/1.8)*
+          (.7*Math.cos(2.6*x+1.1*z+.35*Math.sin(1.3*z))+.3*Math.cos(1.5*x-3.2*z)):0;
+        return -10.2+scar+joints+10.0/(1+Math.exp(-(r-R0)*2.21))+.48*Math.sin(x*.79+z*.31)*Math.sin(z*.91)+1.2*Math.cos(4*a+r*.42)*Math.exp(-((r-R0)**2)/8);
       };
       const g=new T.PlaneGeometry(43,43,broken?133:83,broken?133:83);g.rotateX(-Math.PI/2);const a=g.attributes.position,colors=new Float32Array(a.count*3), low=new T.Color(tone(3)),u=new T.Color(tone(1)),b=new T.Color(tone(2)),c=new T.Color();
       const limestone=new T.Color('#a3a38b');
@@ -935,14 +938,26 @@ export function buildSetDraft(def) {
           const upper=clamp01((y+5.5)/5.5);
           c.lerp(limestone,((.20+.53*pattern)*exposed*upper)+.06*upper)
            .multiplyScalar(.70+.30*clamp01((y+9.5)/7.2));
+          if(cut){
+            const seam=Math.max(0,.6-Math.abs(Math.sin(1.3*x+.55*z+.175*Math.sin(1.3*z))))/.6;
+            c.multiplyScalar(1-.23*seam*Math.exp(-((d0+.42)**2)/1.8));
+          }
         }
         c.toArray(colors,3*i);
       }
       g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
       const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.97,side:T.DoubleSide});
+      const ray=cut?new T.Raycaster():null,down=new T.Vector3(0,-1,0),start=new T.Vector3();
+      m.updateWorldMatrix(true,false);
       for(let k=0;k<34;k++){
         const turn=R()*6.283,r=radius(turn)+1.1+R()*3.2,x=Math.cos(turn)*r,z=Math.sin(turn)*r,s=.19+R()*.82;
-        rock(tone(1+k%2),x,h(x,z)+.06,z,s,s*.23,s*.63);
+        if(cut){
+          ray.set(start.set(x,5,z),down);
+          const hit=ray.intersectObject(m,false)[0];
+          if(!hit)throw new Error('BC023 fallen stone outside terrain');
+          const stone=rock(tone(1+k%2),x,hit.point.y-s*.09,z,s,s*.23,s*.63);
+          stone.quaternion.premultiply(new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),hit.face.normal));
+        }else rock(tone(1+k%2),x,h(x,z)+.06,z,s,s*.23,s*.63);
       }
       dust(145,12,.35,.066);
     }

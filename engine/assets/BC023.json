@@ -4,12 +4,12 @@
   "builder": "set-draft",
   "label": "HỐ XANH KARST · không phải độ sâu thực địa",
   "classification": "CGI MINH HỌA",
-  "version": "dot-draft-broken-karst",
+  "version": "dot-draft-jointed-karst",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "bluehole",
-    "holeStyle": "broken-karst",
+    "holeStyle": "jointed-karst",
     "seed": 71403,
     "background": "#2b667d",
     "colors": [

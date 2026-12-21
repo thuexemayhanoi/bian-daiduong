@@ -1,0 +1,17 @@
+{
+  "styles": {
+    "broken-karst": {
+      "rocks": 34,
+      "airGapOver004": 2,
+      "buriedOver004": 0,
+      "maxPositiveGap": 0.015428956562733687
+    },
+    "jointed-karst": {
+      "rocks": 34,
+      "airGapOver004": 0,
+      "buriedOver004": 0,
+      "maxPositiveGap": 0
+    }
+  },
+  "maxHeightDelta": 0.16775894165039062
+}
