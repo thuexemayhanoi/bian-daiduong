@@ -1,0 +1,67 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#07171c;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV014.json')).json(),bc=await(await fetch('/engine/assets/BC005.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.14;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.79,...opt});
+const modes={
+ hero:{a:.75,d:3.6,y:1.65,focus:[0,.13,0]},deep:{a:1.03,d:6.0,y:2.25,focus:[-.25,.05,.12]},
+ armor:{a:1.31,d:2.9,y:2.24,focus:[0,.17,-.12]},antenna:{a:.44,d:1.95,y:.70,focus:[0,.18,.67]},
+ food:{a:1.20,d:4.2,y:1.53,focus:[.28,.1,.95]},walk:{a:1.48,d:3.45,y:.64,focus:[0,.10,.10]},
+ tail:{a:2.65,d:2.12,y:1.63,focus:[0,.13,-.62]},swim:{a:1.24,d:4.15,y:1.48,focus:[0,.55,.15]}
+};
+let scene,cam,rig,particles,shadow,mode,variant,fish;
+const yfloor=-.17;
+function blob(parent,geo,material,pos,scale){let o=new T.Mesh(geo,material);o.position.set(...pos);o.scale.set(...scale);parent.add(o);return o;}
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;scene=new T.Scene();scene.background=new T.Color('#07141d');scene.fog=new T.FogExp2('#13242c',m==='deep'?.14:.085);cam=new T.PerspectiveCamera(40,960/540,.025,45);
+ const r=rng(bc.options.seed+v+Object.keys(modes).indexOf(m)*113);
+ scene.add(new T.HemisphereLight(0xc4d4e3,0x5a403a,1.19));
+ const key=new T.DirectionalLight(0xffe7cf,2.7);key.position.set(-2,3.6,4);scene.add(key);
+ const fill=new T.DirectionalLight(0x7baebf,.8);fill.position.set(4,1.4,-1);scene.add(fill);
+ const rim=new T.DirectionalLight(0x9bd1d9,1.7);rim.position.set(-1,3,-3);scene.add(rim);
+ const spot=new T.SpotLight(0xe0e4dc,20,14,Math.PI/4,.66,1.4);spot.position.set(-1.1,2.4,4.8);spot.target.position.set(0,0,0);scene.add(spot,spot.target);
+ rig=buildLivingDraft(def);scene.add(rig.group);
+ const floorGeo=new T.PlaneGeometry(28,28,90,90),fa=floorGeo.attributes.position,cols=[];
+ for(let i=0;i<fa.count;i++){let x=fa.getX(i),y=fa.getY(i),outside=Math.min(1,Math.max(0,(Math.hypot(x,y)-2.8)/2));
+  fa.setZ(i,(r()-.5)*.014+.018*Math.sin(x*2.1)*Math.cos(y*2.4)+outside*.12*Math.sin(x*.91)*Math.cos(y*.80));
+  let c=.72+.24*r();cols.push(c,c*.97,c*.91);}
+ floorGeo.setAttribute('color',new T.Float32BufferAttribute(cols,3));floorGeo.computeVertexNormals();
+ const floor=new T.Mesh(floorGeo,mat('#6c6b61',{vertexColors:true}));floor.rotation.x=-Math.PI/2;floor.position.y=yfloor;scene.add(floor);
+ const rockgeo=new T.IcosahedronGeometry(1,1),dummy=new T.Object3D();
+ for(let j=0;j<3;j++){const rocks=new T.InstancedMesh(rockgeo,mat(['#6a6760','#83796b','#454946'][j]),95),c=new T.Color();let k=0;while(k<95){let x=(r()-.5)*15,z=(r()-.5)*15;if(Math.abs(x)<.80&&Math.abs(z)<2.2||m==='food'&&Math.hypot(x-.35,z-2.1)<1.3)continue;let s=.018+r()**2*.11;dummy.position.set(x,yfloor+.012,z);dummy.scale.set(s,s*(.25+.3*r()),s*(.7+.45*r()));dummy.rotation.set(0,r()*6,0);dummy.updateMatrix();rocks.setMatrixAt(k,dummy.matrix);c.setScalar(.63+.34*r());rocks.setColorAt(k,c);k++}scene.add(rocks)}
+ // Soft contact mark (not a simulated ray-traced shadow), moves with rig, falls off when airborne.
+ const cv=document.createElement('canvas');cv.width=128;cv.height=128;const cx=cv.getContext('2d'),g=cx.createRadialGradient(64,64,8,64,64,62);g.addColorStop(0,'rgba(2,7,9,.70)');g.addColorStop(.58,'rgba(2,7,9,.39)');g.addColorStop(1,'rgba(2,7,9,0)');cx.fillStyle=g;cx.fillRect(0,0,128,128);
+ shadow=new T.Mesh(new T.PlaneGeometry(1.6,2.68),new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=yfloor+.025;scene.add(shadow);
+ // Food-fall prop: a generic fish carcass, no wounds or anatomy claim. Remains motionless.
+ fish=new T.Group();fish.position.set(.42,yfloor+.10,2.02);fish.rotation.y=1.43;scene.add(fish);fish.visible=m==='food';
+ const sphere=new T.SphereGeometry(1,26,16),bodyMat=mat('#717c79'),side=mat('#aba89b'),finMat=mat('#8c8b7f',{side:T.DoubleSide});
+ blob(fish,sphere,bodyMat,[0,0,0],[.16,.082,.52]);blob(fish,sphere,side,[0,.035,.13],[.13,.069,.35]);
+ blob(fish,sphere,bodyMat,[0,.005,.39],[.133,.074,.18]);blob(fish,sphere,mat('#262a2b'),[.088,.067,.45],[.033,.016,.033]);blob(fish,sphere,mat('#262a2b'),[-.088,.067,.45],[.033,.016,.033]);
+ const tri=(verts)=>{let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(verts.flat(),3));geo.computeVertexNormals();fish.add(new T.Mesh(geo,finMat))};
+ tri([[0,.02,-.44],[-.28,.025,-.72],[.28,.03,-.72]]);tri([[0,.06,-.08],[.08,.19,-.22],[0,.05,-.35]]);tri([[.09,.02,.19],[.32,.018,.04],[.13,.032,-.05]]);
+ const nP=370,buf=new Float32Array(nP*3);for(let i=0;i<nP;i++){buf[i*3]=(r()-.5)*14;buf[i*3+1]=r()*5;buf[i*3+2]=(r()-.5)*14}
+ const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(buf,3));particles=new T.Points(pg,new T.PointsMaterial({color:0xc0dbd5,size:.010,transparent:true,opacity:.28,depthWrite:false}));scene.add(particles);
+}
+function frame(t){
+ const u=t/8,v=variant,c=modes[mode];
+ const angle=c.a+(v-1.5)*.22+.15*Math.sin(u*Math.PI),d=c.d*(1+(v%2)*.07-.07*u);
+ const moving=mode==='walk'||mode==='hero'||mode==='food'||mode==='deep';
+ const swim=mode==='swim';
+ const z=swim?-.65+1.25*u:moving?-.36+.72*u:0;
+ const y=swim?.04+.65*Math.sin(Math.PI*u)**1.4:.022;
+ rig.group.position.set(.045*Math.sin(u*Math.PI),y,z);
+ rig.group.rotation.y=(v-1.5)*.12+.08*Math.sin(u*Math.PI);rig.group.rotation.x=swim?.10*Math.sin(2*Math.PI*u):0;
+ rig.update(t*(moving?.89:swim?.62:.36)+v*.50,moving?'cruise':'idle_swim');
+ shadow.position.x=rig.group.position.x;shadow.position.z=z;shadow.rotation.z=-rig.group.rotation.y;shadow.material.opacity=swim?.72-.50*Math.sin(Math.PI*u):.95;
+ particles.position.set(-.023*t,.004*t,.012*t);
+ const focus= [...c.focus];if(mode!=='food'){focus[2]+=z*.75;if(swim)focus[1]+=y*.65}
+ cam.position.set(focus[0]+Math.sin(angle)*d,c.y+(v-1.5)*.045+.055*Math.sin(Math.PI*u),focus[2]+Math.cos(angle)*d);
+ cam.lookAt(...focus);R.render(scene,cam);
+ return R.domElement.toDataURL('image/jpeg',.91).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>

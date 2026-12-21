@@ -1,0 +1,153 @@
+{
+  "id": "BD-L014",
+  "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+  "target_seconds": 540,
+  "source": "SV014 and BC005-inspired sediment slope adapted, 960x540 15fps; not field footage or measured terrain",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Áo giáp trong ánh đèn",
+      "mode": "hero",
+      "approx_start_seconds": 0,
+      "approx_end_seconds": 60,
+      "narration_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004",
+        "l005",
+        "l006"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Một nơi không có bữa ăn đều đặn",
+      "mode": "deep",
+      "approx_start_seconds": 60,
+      "approx_end_seconds": 120,
+      "narration_ids": [
+        "l007",
+        "l008",
+        "l009",
+        "l010",
+        "l011",
+        "l012",
+        "l013"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Bảy đôi chân, một bộ giáp",
+      "mode": "armor",
+      "approx_start_seconds": 120,
+      "approx_end_seconds": 180,
+      "narration_ids": [
+        "l014",
+        "l015",
+        "l016",
+        "l017",
+        "l018",
+        "l019",
+        "l020"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Đọc thế giới bằng râu",
+      "mode": "antenna",
+      "approx_start_seconds": 180,
+      "approx_end_seconds": 240,
+      "narration_ids": [
+        "l021",
+        "l022",
+        "l023",
+        "l024",
+        "l025",
+        "l026",
+        "l027"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Thực đơn dưới đáy biển",
+      "mode": "food",
+      "approx_start_seconds": 240,
+      "approx_end_seconds": 300,
+      "narration_ids": [
+        "l028",
+        "l029",
+        "l030",
+        "l031",
+        "l032",
+        "l033",
+        "l034"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Bữa tiệc và khoảng chờ",
+      "mode": "walk",
+      "approx_start_seconds": 300,
+      "approx_end_seconds": 360,
+      "narration_ids": [
+        "l035",
+        "l036",
+        "l037",
+        "l038",
+        "l039",
+        "l040",
+        "l041"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Những cá thể không giống hệt nhau",
+      "mode": "tail",
+      "approx_start_seconds": 360,
+      "approx_end_seconds": 420,
+      "narration_ids": [
+        "l042",
+        "l043",
+        "l044",
+        "l045",
+        "l046",
+        "l047",
+        "l048"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Mắt xích tái chế vật chất",
+      "mode": "food",
+      "approx_start_seconds": 420,
+      "approx_end_seconds": 480,
+      "narration_ids": [
+        "l049",
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054",
+        "l055"
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "Bí mật còn lại dưới nền bùn",
+      "mode": "hero",
+      "approx_start_seconds": 480,
+      "approx_end_seconds": 540,
+      "narration_ids": [
+        "l056",
+        "l057",
+        "l058",
+        "l059",
+        "l060",
+        "l061",
+        "l062"
+      ]
+    }
+  ],
+  "shots": "8s motion plates plus chapter cards; timeline generated from audio actual duration"
+}

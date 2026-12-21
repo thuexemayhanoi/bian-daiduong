@@ -1,0 +1,55 @@
+name: BD-L014 isopod sediment slope CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-18.yml','films/BD-L014/stage.html','films/BD-L014/render-plates.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L014-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: hero, shots: 'hero0 hero1 hero2 hero3'}
+          - {part: armor, shots: 'armor0 armor1 armor2 armor3'}
+          - {part: antenna, shots: 'antenna0 antenna1 antenna2 antenna3'}
+          - {part: deep, shots: 'deep0 deep1 deep2 deep3'}
+          - {part: food, shots: 'food0 food1 food2 food3'}
+          - {part: walk, shots: 'walk0 walk1 walk2 walk3'}
+          - {part: tail, shots: 'tail0 tail1 tail2 tail3'}
+          - {part: swim, shots: 'swim0 swim1 swim2 swim3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV014 and seafloor plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L014/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L014-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+

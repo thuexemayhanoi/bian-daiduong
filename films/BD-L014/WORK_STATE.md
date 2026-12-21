@@ -1,2 +1,2 @@
-# BD-L014 — IN_PROGRESS
-Owner scheduled run 07/10, 22 Dec 2026 ICT. Prior lock released; no active workflow. Research and source stage pending. Do not start film 19; do not steal live lock. Check this file, HEAD and action runs before any resume. No MP4 Drive/GitHub.
+# BD-L014 — IN_PROGRESS / source prepared
+Run 07/10, research/63 lines/9 chapters/SV014/BC005 variant. Commit triggers two workflows via path filter, one film only. Check actual runs by commit and workflow name before recovery. No MP4 artifact. Do not repeat SUCCESS jobs. Local mix/edit/QA still pending.

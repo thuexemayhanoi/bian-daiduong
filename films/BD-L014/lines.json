@@ -1,0 +1,397 @@
+{
+  "id": "BD-L014",
+  "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+  "voice": "Thiện Minh",
+  "status": "research verified / editorial HOLD",
+  "chapters": {
+    "c00": "Áo giáp trong ánh đèn",
+    "c01": "Một nơi không có bữa ăn đều đặn",
+    "c02": "Bảy đôi chân, một bộ giáp",
+    "c03": "Đọc thế giới bằng râu",
+    "c04": "Thực đơn dưới đáy biển",
+    "c05": "Bữa tiệc và khoảng chờ",
+    "c06": "Những cá thể không giống hệt nhau",
+    "c07": "Mắt xích tái chế vật chất",
+    "c08": "Bí mật còn lại dưới nền bùn"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Dưới biển sâu, một chiếc bóng nhỏ bò ra khỏi lớp trầm tích. Khi ánh đèn tiến gần, nó hiện lên với từng tấm giáp chồng nhau, râu dài và nhiều đôi chân.",
+      "sub": "Dưới biển sâu, một chiếc bóng nhỏ bò ra khỏi lớp trầm tích. Khi ánh đèn tiến gần, nó hiện lên với từng tấm giáp chồng nhau, râu dài và nhiều đôi chân."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Nếu ở trên cạn, hình dạng ấy khiến ta liên tưởng đến bọ ẩm cuộn mình. Nhưng đây là một loài giáp xác biển, có họ hàng với cua, tôm và bọ chân đều trên cạn.",
+      "sub": "Nếu ở trên cạn, hình dạng ấy khiến ta liên tưởng đến bọ ẩm cuộn mình. Nhưng đây là một loài giáp xác biển, có họ hàng với cua, tôm và bọ chân đều trên cạn."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Tên khoa học của loài chính trong phim là Ba-thi-nô-mút gi-gan-tê-út. Nó thuộc chi bọ chân đều khổng lồ, được mô tả khoa học từ cuối thế kỷ mười chín.",
+      "sub": "Tên khoa học của loài chính trong phim là Bathynomus giganteus. Nó thuộc chi bọ chân đều khổng lồ, được mô tả khoa học từ cuối thế kỷ mười chín."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Không có gì siêu nhiên trong bộ giáp khác thường ấy. Mỗi phần cơ thể đều gắn với việc di chuyển, cảm nhận môi trường, hô hấp hoặc tự bảo vệ.",
+      "sub": "Không có gì siêu nhiên trong bộ giáp khác thường ấy. Mỗi phần cơ thể đều gắn với việc di chuyển, cảm nhận môi trường, hô hấp hoặc tự bảo vệ."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Điều đáng tò mò là một sinh vật lớn như vậy tìm thức ăn ở đâu, khi vùng nước phía trên gần như không còn đủ ánh sáng cho quang hợp?",
+      "sub": "Điều đáng tò mò là một sinh vật lớn như vậy tìm thức ăn ở đâu, khi vùng nước phía trên gần như không còn đủ ánh sáng cho quang hợp?"
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Thay vì trông chờ vào cây cối mọc quanh mình, nó tận dụng nhiều vật chất hữu cơ từ nơi khác chuyển đến, trong đó có xác động vật chìm xuống đáy.",
+      "sub": "Thay vì trông chờ vào cây cối mọc quanh mình, nó tận dụng nhiều vật chất hữu cơ từ nơi khác chuyển đến, trong đó có xác động vật chìm xuống đáy."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Tất cả cảnh sinh vật trong phim là mô phỏng ba chiều. Chúng ta sẽ dùng các nghiên cứu và quan sát có thật để giải thích, không coi hình minh họa là hình hiện trường.",
+      "sub": "Tất cả cảnh sinh vật trong phim là mô phỏng ba chiều. Chúng ta sẽ dùng các nghiên cứu và quan sát có thật để giải thích, không coi hình minh họa là hình hiện trường."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Vùng biển sâu là một thế giới rộng, nhưng không phải chỗ nào cũng giống nhau. Bọ chân đều khổng lồ có thể gặp trên các sườn dốc và nền đáy trầm tích.",
+      "sub": "Vùng biển sâu là một thế giới rộng, nhưng không phải chỗ nào cũng giống nhau. Bọ chân đều khổng lồ có thể gặp trên các sườn dốc và nền đáy trầm tích."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Một nghiên cứu công bố năm một nghìn chín trăm chín mươi mốt đã lấy mẫu ngoài bán đảo Yucatán, ở dải độ sâu từ ba trăm bốn mươi chín đến bảy trăm ba mươi ba mét.",
+      "sub": "Một nghiên cứu công bố năm một nghìn chín trăm chín mươi mốt đã lấy mẫu ngoài bán đảo Yucatán, ở dải độ sâu từ ba trăm bốn mươi chín đến bảy trăm ba mươi ba mét."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Đó là phạm vi của những chuyến lấy mẫu ấy, không phải giới hạn độ sâu tuyệt đối của loài. Các nơi khác có địa hình, nhiệt độ và nguồn thức ăn khác nhau.",
+      "sub": "Đó là phạm vi của những chuyến lấy mẫu ấy, không phải giới hạn độ sâu tuyệt đối của loài. Các nơi khác có địa hình, nhiệt độ và nguồn thức ăn khác nhau."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Ánh sáng tự nhiên suy giảm nhanh khi đi xuống. Trong cảnh mô phỏng, vùng sáng trên nền bùn là do đèn thiết bị quan sát, không phải tia nắng xuyên từ mặt biển.",
+      "sub": "Ánh sáng tự nhiên suy giảm nhanh khi đi xuống. Trong cảnh mô phỏng, vùng sáng trên nền bùn là do đèn thiết bị quan sát, không phải tia nắng xuyên từ mặt biển."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Hạt vật chất hữu cơ liên tục rơi từ các tầng nước phía trên. Đôi khi một xác cá hay động vật lớn hơn cũng tới đáy và tạo ra một nguồn dinh dưỡng tập trung.",
+      "sub": "Hạt vật chất hữu cơ liên tục rơi từ các tầng nước phía trên. Đôi khi một xác cá hay động vật lớn hơn cũng tới đáy và tạo ra một nguồn dinh dưỡng tập trung."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Những sự kiện như thế không xuất hiện theo lịch cố định. Một vùng trầm tích có thể trông rất yên ắng, trong khi vài nơi khác lại trở thành điểm tụ tập kiếm ăn.",
+      "sub": "Những sự kiện như thế không xuất hiện theo lịch cố định. Một vùng trầm tích có thể trông rất yên ắng, trong khi vài nơi khác lại trở thành điểm tụ tập kiếm ăn."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Vì vậy, đối với một loài sống sát nền đáy, khả năng tìm ra thức ăn, tận dụng bữa ăn và sống qua khoảng thời gian khan hiếm đều rất quan trọng.",
+      "sub": "Vì vậy, đối với một loài sống sát nền đáy, khả năng tìm ra thức ăn, tận dụng bữa ăn và sống qua khoảng thời gian khan hiếm đều rất quan trọng."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Hãy nhìn từ trên xuống. Phần thân của bọ chân đều khá dẹt, bè ngang và được che bởi nhiều tấm vỏ cứng nối tiếp, thay vì một chiếc mai liền như ở cua.",
+      "sub": "Hãy nhìn từ trên xuống. Phần thân của bọ chân đều khá dẹt, bè ngang và được che bởi nhiều tấm vỏ cứng nối tiếp, thay vì một chiếc mai liền như ở cua."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Theo cơ quan thám hiểm đại dương Hoa Kỳ, phần ngực của bọ chân đều có bảy đốt tự do. Mỗi đốt mang một đôi chân đi, tổng cộng mười bốn chân.",
+      "sub": "Theo cơ quan thám hiểm đại dương Hoa Kỳ, phần ngực của bọ chân đều có bảy đốt tự do. Mỗi đốt mang một đôi chân đi, tổng cộng mười bốn chân."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Phần bụng phía sau ngắn hơn, cũng chia đốt. Các phần phụ ở mặt dưới bụng tham gia bơi và trao đổi khí, chứ không chỉ là một chiếc đuôi trang trí.",
+      "sub": "Phần bụng phía sau ngắn hơn, cũng chia đốt. Các phần phụ ở mặt dưới bụng tham gia bơi và trao đổi khí, chứ không chỉ là một chiếc đuôi trang trí."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Ở cuối thân là tấm chắn đuôi cùng những phần phụ hai bên. Hình dáng và gai ở mép tấm chắn là một trong các đặc điểm mà nhà phân loại học xem xét.",
+      "sub": "Ở cuối thân là tấm chắn đuôi cùng những phần phụ hai bên. Hình dáng và gai ở mép tấm chắn là một trong các đặc điểm mà nhà phân loại học xem xét."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Lớp vỏ giúp bảo vệ các mô mềm bên dưới. Các tấm giáp phải giữ được độ linh hoạt nhất định để cơ thể có thể thay đổi tư thế và chân có chỗ cử động.",
+      "sub": "Lớp vỏ giúp bảo vệ các mô mềm bên dưới. Các tấm giáp phải giữ được độ linh hoạt nhất định để cơ thể có thể thay đổi tư thế và chân có chỗ cử động."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Bộ mô hình sử dụng bảy giáp ngực, năm đốt bụng tự do và phần đuôi, cùng bảy đôi chân đi. Mặt dưới và các khớp nhỏ được giản lược.",
+      "sub": "Bộ mô hình sử dụng bảy giáp ngực, năm đốt bụng tự do và phần đuôi, cùng bảy đôi chân đi. Mặt dưới và các khớp nhỏ được giản lược."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Một số kích thước trong mô hình chỉ nhằm giúp người xem phân biệt các bộ phận. Không thể dùng ảnh phối cảnh này để xác định kích thước chính xác của mẫu vật.",
+      "sub": "Một số kích thước trong mô hình chỉ nhằm giúp người xem phân biệt các bộ phận. Không thể dùng ảnh phối cảnh này để xác định kích thước chính xác của mẫu vật."
+    },
+    {
+      "id": "l021",
+      "ch": "c03",
+      "vo": "Trên đầu sinh vật có đôi mắt kép, nhưng thị giác không phải là cách duy nhất để cảm nhận một môi trường gần như tối. Hai đôi râu cung cấp thông tin khác.",
+      "sub": "Trên đầu sinh vật có đôi mắt kép, nhưng thị giác không phải là cách duy nhất để cảm nhận một môi trường gần như tối. Hai đôi râu cung cấp thông tin khác."
+    },
+    {
+      "id": "l022",
+      "ch": "c03",
+      "vo": "Một đôi râu dài vươn ra phía trước, trong khi đôi ngắn hơn nằm gần đầu. Các phần phụ có thể giúp động vật tiếp nhận dấu hiệu hóa học và tiếp xúc.",
+      "sub": "Một đôi râu dài vươn ra phía trước, trong khi đôi ngắn hơn nằm gần đầu. Các phần phụ có thể giúp động vật tiếp nhận dấu hiệu hóa học và tiếp xúc."
+    },
+    {
+      "id": "l023",
+      "ch": "c03",
+      "vo": "Một bữa ăn ở xa có thể tạo ra những dấu hiệu trong nước. Dòng nước làm các dấu hiệu ấy thay đổi theo không gian và thời gian, không phải một đường thẳng hoàn hảo.",
+      "sub": "Một bữa ăn ở xa có thể tạo ra những dấu hiệu trong nước. Dòng nước làm các dấu hiệu ấy thay đổi theo không gian và thời gian, không phải một đường thẳng hoàn hảo."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Điều đó khiến việc tìm thức ăn khác với chuyện nhìn thấy một vật ngay trước mặt. Con vật cần kết hợp cảm nhận môi trường với những bước đi của chính mình.",
+      "sub": "Điều đó khiến việc tìm thức ăn khác với chuyện nhìn thấy một vật ngay trước mặt. Con vật cần kết hợp cảm nhận môi trường với những bước đi của chính mình."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Ở nơi tối, ta không nên biến mắt của sinh vật thành hai ngọn đèn phát sáng. Ánh phản chiếu trong cảnh là do thiết bị chiếu sáng từ bên ngoài.",
+      "sub": "Ở nơi tối, ta không nên biến mắt của sinh vật thành hai ngọn đèn phát sáng. Ánh phản chiếu trong cảnh là do thiết bị chiếu sáng từ bên ngoài."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Bọ chân đều không chỉ bò. Trong chuyến thám hiểm vịnh México năm hai nghìn không trăm mười bảy, tàu thăm dò của Hoa Kỳ đã ghi nhận một cá thể bơi rồi đáp xuống.",
+      "sub": "Bọ chân đều không chỉ bò. Trong chuyến thám hiểm vịnh México năm hai nghìn không trăm mười bảy, tàu thăm dò của Hoa Kỳ đã ghi nhận một cá thể bơi rồi đáp xuống."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Cá thể ấy dài gần ba mươi xăng ti mét. Đó là kết quả quan sát một cá thể cụ thể, không phải chiều dài bắt buộc đối với mọi thành viên của chi này.",
+      "sub": "Cá thể ấy dài gần ba mươi xăng ti mét. Đó là kết quả quan sát một cá thể cụ thể, không phải chiều dài bắt buộc đối với mọi thành viên của chi này."
+    },
+    {
+      "id": "l028",
+      "ch": "c04",
+      "vo": "Hãy tưởng tượng một con cá đã chết, từ tầng nước phía trên rơi xuống. Khi nằm trên nền trầm tích, nó trở thành nguồn thức ăn cho sinh vật đáy.",
+      "sub": "Hãy tưởng tượng một con cá đã chết, từ tầng nước phía trên rơi xuống. Khi nằm trên nền trầm tích, nó trở thành nguồn thức ăn cho sinh vật đáy."
+    },
+    {
+      "id": "l029",
+      "ch": "c04",
+      "vo": "Trong nghiên cứu ở Yucatán, các nhà khoa học xem xét phần chứa trong ruột của một trăm năm mươi tám cá thể được nhận dạng là bọ chân đều khổng lồ.",
+      "sub": "Trong nghiên cứu ở Yucatán, các nhà khoa học xem xét phần chứa trong ruột của một trăm năm mươi tám cá thể được nhận dạng là bọ chân đều khổng lồ."
+    },
+    {
+      "id": "l030",
+      "ch": "c04",
+      "vo": "Các nhóm thức ăn nổi bật gồm cá, động vật chân đầu như mực và giáp xác mười chân. Kết quả cho thấy khẩu phần không chỉ gồm một loại thức ăn duy nhất.",
+      "sub": "Các nhóm thức ăn nổi bật gồm cá, động vật chân đầu như mực và giáp xác mười chân. Kết quả cho thấy khẩu phần không chỉ gồm một loại thức ăn duy nhất."
+    },
+    {
+      "id": "l031",
+      "ch": "c04",
+      "vo": "Phát hiện ấy ủng hộ vai trò ăn xác của bọ chân đều, đồng thời có dấu hiệu chúng sử dụng cả động vật cố định hoặc di chuyển chậm trên nền đáy.",
+      "sub": "Phát hiện ấy ủng hộ vai trò ăn xác của bọ chân đều, đồng thời có dấu hiệu chúng sử dụng cả động vật cố định hoặc di chuyển chậm trên nền đáy."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Phân tích thức ăn không phải lúc nào cũng cho biết một con mồi đã chết từ trước, hay bị bắt khi còn sống. Ta không nên suy diễn mọi trường hợp thành săn mồi.",
+      "sub": "Phân tích thức ăn không phải lúc nào cũng cho biết một con mồi đã chết từ trước, hay bị bắt khi còn sống. Ta không nên suy diễn mọi trường hợp thành săn mồi."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Những mẫu vật trong nghiên cứu cũng đến từ bẫy, nên không thể đơn giản lấy tần suất từ mẫu đánh bắt rồi coi đó là tần suất bữa ăn ngoài tự nhiên.",
+      "sub": "Những mẫu vật trong nghiên cứu cũng đến từ bẫy, nên không thể đơn giản lấy tần suất từ mẫu đánh bắt rồi coi đó là tần suất bữa ăn ngoài tự nhiên."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Cảnh xác cá ở đây là một vật thể minh họa cho một nguồn thức ăn có thể gặp. Nó không tái hiện một cuộc săn hay một lần ăn được quan sát.",
+      "sub": "Cảnh xác cá ở đây là một vật thể minh họa cho một nguồn thức ăn có thể gặp. Nó không tái hiện một cuộc săn hay một lần ăn được quan sát."
+    },
+    {
+      "id": "l035",
+      "ch": "c05",
+      "vo": "Các nguồn thức ăn lớn có thể xuất hiện bất ngờ, rồi biến mất khi được nhiều loài sử dụng. Bọ chân đều sống trong một mạng lưới sinh vật cùng khai thác nguồn đó.",
+      "sub": "Các nguồn thức ăn lớn có thể xuất hiện bất ngờ, rồi biến mất khi được nhiều loài sử dụng. Bọ chân đều sống trong một mạng lưới sinh vật cùng khai thác nguồn đó."
+    },
+    {
+      "id": "l036",
+      "ch": "c05",
+      "vo": "Thủy cung Thái Bình Dương ghi nhận rằng bọ chân đều khổng lồ có thể trải qua thời gian rất dài không ăn trong điều kiện nuôi có kiểm soát.",
+      "sub": "Thủy cung Thái Bình Dương ghi nhận rằng bọ chân đều khổng lồ có thể trải qua thời gian rất dài không ăn trong điều kiện nuôi có kiểm soát."
+    },
+    {
+      "id": "l037",
+      "ch": "c05",
+      "vo": "Đó là một thông tin thú vị về khả năng thích nghi, nhưng không phải bằng chứng cho thấy tất cả cá thể luôn nhịn đói được một số năm nhất định.",
+      "sub": "Đó là một thông tin thú vị về khả năng thích nghi, nhưng không phải bằng chứng cho thấy tất cả cá thể luôn nhịn đói được một số năm nhất định."
+    },
+    {
+      "id": "l038",
+      "ch": "c05",
+      "vo": "Chế độ ăn, nhiệt độ, tuổi và tình trạng sinh lý có thể khác nhau giữa cá thể. Môi trường nuôi cũng không tái tạo đầy đủ những áp lực ngoài đại dương.",
+      "sub": "Chế độ ăn, nhiệt độ, tuổi và tình trạng sinh lý có thể khác nhau giữa cá thể. Môi trường nuôi cũng không tái tạo đầy đủ những áp lực ngoài đại dương."
+    },
+    {
+      "id": "l039",
+      "ch": "c05",
+      "vo": "Khi không có thức ăn, nhiều động vật đáy giảm hoạt động. Việc dành ít năng lượng hơn cho di chuyển có thể giúp chúng vượt qua khoảng thời gian khan hiếm.",
+      "sub": "Khi không có thức ăn, nhiều động vật đáy giảm hoạt động. Việc dành ít năng lượng hơn cho di chuyển có thể giúp chúng vượt qua khoảng thời gian khan hiếm."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Kích thước lớn ở bọ chân đều biển sâu thường được gọi là hiện tượng khổng lồ hóa biển sâu. Nhiều cơ chế như nhiệt độ và sinh lý đã được đề xuất.",
+      "sub": "Kích thước lớn ở bọ chân đều biển sâu thường được gọi là hiện tượng khổng lồ hóa biển sâu. Nhiều cơ chế như nhiệt độ và sinh lý đã được đề xuất."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Tuy nhiên, không có một lời giải đơn giản áp dụng cho mọi nhóm. Không thể chỉ nói áp suất nước đã làm động vật lớn lên, rồi coi đó là điều đã chứng minh.",
+      "sub": "Tuy nhiên, không có một lời giải đơn giản áp dụng cho mọi nhóm. Không thể chỉ nói áp suất nước đã làm động vật lớn lên, rồi coi đó là điều đã chứng minh."
+    },
+    {
+      "id": "l042",
+      "ch": "c06",
+      "vo": "Một con bọ chân đều lớn không nhất thiết là thành viên lớn nhất từng được biết. Cũng không thể nhận dạng chính xác loài chỉ dựa vào kích thước chung.",
+      "sub": "Một con bọ chân đều lớn không nhất thiết là thành viên lớn nhất từng được biết. Cũng không thể nhận dạng chính xác loài chỉ dựa vào kích thước chung."
+    },
+    {
+      "id": "l043",
+      "ch": "c06",
+      "vo": "Trong khảo sát Yucatán năm một nghìn chín trăm chín mươi mốt, hơn một nghìn sáu trăm mẫu được thu qua năm chuyến, kích cỡ từ nhỏ đến hơn ba mươi xăng ti mét.",
+      "sub": "Trong khảo sát Yucatán năm một nghìn chín trăm chín mươi mốt, hơn một nghìn sáu trăm mẫu được thu qua năm chuyến, kích cỡ từ nhỏ đến hơn ba mươi xăng ti mét."
+    },
+    {
+      "id": "l044",
+      "ch": "c06",
+      "vo": "Các nhà khoa học còn nghiên cứu sự trưởng thành sinh dục và thấy những tỷ lệ khác nhau giữa hai đợt lấy mẫu, gợi ý khả năng sinh sản theo mùa.",
+      "sub": "Các nhà khoa học còn nghiên cứu sự trưởng thành sinh dục và thấy những tỷ lệ khác nhau giữa hai đợt lấy mẫu, gợi ý khả năng sinh sản theo mùa."
+    },
+    {
+      "id": "l045",
+      "ch": "c06",
+      "vo": "Ở bọ chân đều, con cái có thể mang trứng trong một túi ấp phía bụng. Điều này khác với việc thả tất cả trứng tự do ra nước.",
+      "sub": "Ở bọ chân đều, con cái có thể mang trứng trong một túi ấp phía bụng. Điều này khác với việc thả tất cả trứng tự do ra nước."
+    },
+    {
+      "id": "l046",
+      "ch": "c06",
+      "vo": "Con non mới ra khỏi túi có hình dáng giống con trưởng thành nhưng chưa phát triển đầy đủ đôi chân đi cuối. Đặc điểm này được gọi là giai đoạn manca.",
+      "sub": "Con non mới ra khỏi túi có hình dáng giống con trưởng thành nhưng chưa phát triển đầy đủ đôi chân đi cuối. Đặc điểm này được gọi là giai đoạn manca."
+    },
+    {
+      "id": "l047",
+      "ch": "c06",
+      "vo": "Gần đây, công trình ZooKeys năm hai nghìn không trăm hai mươi lăm mô tả một loài bọ chân đều khổng lồ mới từ vùng biển Việt Nam, tên khoa học Ba-thi-nô-mút va-đe-ri.",
+      "sub": "Gần đây, công trình ZooKeys năm hai nghìn không trăm hai mươi lăm mô tả một loài bọ chân đều khổng lồ mới từ vùng biển Việt Nam, tên khoa học Bathynomus vaderi."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Loài mới không phải là Ba-thi-nô-mút gi-gan-tê-út. Những khác biệt ở phần đầu, chân và tấm chắn đuôi cần được đối chiếu cẩn thận để phân biệt.",
+      "sub": "Loài mới không phải là Bathynomus giganteus. Những khác biệt ở phần đầu, chân và tấm chắn đuôi cần được đối chiếu cẩn thận để phân biệt."
+    },
+    {
+      "id": "l049",
+      "ch": "c07",
+      "vo": "Xác động vật chìm từ mặt nước mang theo chất hữu cơ tích lũy trong cơ thể. Khi đến đáy, vật chất ấy không biến mất ngay khỏi hệ sinh thái.",
+      "sub": "Xác động vật chìm từ mặt nước mang theo chất hữu cơ tích lũy trong cơ thể. Khi đến đáy, vật chất ấy không biến mất ngay khỏi hệ sinh thái."
+    },
+    {
+      "id": "l050",
+      "ch": "c07",
+      "vo": "Động vật ăn xác làm thay đổi kích thước và phân bố vật chất, chia sẻ nó với những sinh vật khác thông qua các quá trình kiếm ăn và phân giải.",
+      "sub": "Động vật ăn xác làm thay đổi kích thước và phân bố vật chất, chia sẻ nó với những sinh vật khác thông qua các quá trình kiếm ăn và phân giải."
+    },
+    {
+      "id": "l051",
+      "ch": "c07",
+      "vo": "Bọ chân đều là một thành viên của hệ thống ấy. Các vi sinh vật và nhiều động vật đáy khác cũng góp phần vào việc chuyển hóa nguồn chất hữu cơ.",
+      "sub": "Bọ chân đều là một thành viên của hệ thống ấy. Các vi sinh vật và nhiều động vật đáy khác cũng góp phần vào việc chuyển hóa nguồn chất hữu cơ."
+    },
+    {
+      "id": "l052",
+      "ch": "c07",
+      "vo": "Chính bọ chân đều cũng có thể trở thành thức ăn. Nghiên cứu Yucatán ghi nhận một cá thể lớn trong dạ dày cá mập hổ, bằng chứng của một liên kết thức ăn nữa.",
+      "sub": "Chính bọ chân đều cũng có thể trở thành thức ăn. Nghiên cứu Yucatán ghi nhận một cá thể lớn trong dạ dày cá mập hổ, bằng chứng của một liên kết thức ăn nữa."
+    },
+    {
+      "id": "l053",
+      "ch": "c07",
+      "vo": "Những liên kết ấy cho thấy đáy biển không phải một bãi rác vô sinh. Sinh vật nơi đây tham gia vào các quá trình luân chuyển vật chất nối với tầng nước phía trên.",
+      "sub": "Những liên kết ấy cho thấy đáy biển không phải một bãi rác vô sinh. Sinh vật nơi đây tham gia vào các quá trình luân chuyển vật chất nối với tầng nước phía trên."
+    },
+    {
+      "id": "l054",
+      "ch": "c07",
+      "vo": "Tên gọi người dọn dẹp đáy đại dương là một cách nói dễ hiểu về vai trò ăn xác. Nó không có nghĩa bọ chân đều có thể tiêu hủy mọi chất thải.",
+      "sub": "Tên gọi người dọn dẹp đáy đại dương là một cách nói dễ hiểu về vai trò ăn xác. Nó không có nghĩa bọ chân đều có thể tiêu hủy mọi chất thải."
+    },
+    {
+      "id": "l055",
+      "ch": "c07",
+      "vo": "Đặc biệt, các chất do con người thải ra không nhất thiết có thể phân giải như chất hữu cơ tự nhiên. Ta không thể thay công tác bảo vệ đại dương bằng một phép ẩn dụ.",
+      "sub": "Đặc biệt, các chất do con người thải ra không nhất thiết có thể phân giải như chất hữu cơ tự nhiên. Ta không thể thay công tác bảo vệ đại dương bằng một phép ẩn dụ."
+    },
+    {
+      "id": "l056",
+      "ch": "c08",
+      "vo": "Từ trên cao nhìn xuống, bọ chân đều giống một chiếc khiên đang di chuyển. Nhìn gần hơn, đó là một cơ thể phân đốt và nhiều phần phụ hoạt động cùng nhau.",
+      "sub": "Từ trên cao nhìn xuống, bọ chân đều giống một chiếc khiên đang di chuyển. Nhìn gần hơn, đó là một cơ thể phân đốt và nhiều phần phụ hoạt động cùng nhau."
+    },
+    {
+      "id": "l057",
+      "ch": "c08",
+      "vo": "Nghiên cứu hình thái giúp phân biệt các loài. Phân tích phần chứa trong ruột giúp hiểu nguồn thức ăn; camera đáy biển cho thấy một phần hành vi trong điều kiện tự nhiên.",
+      "sub": "Nghiên cứu hình thái giúp phân biệt các loài. Phân tích phần chứa trong ruột giúp hiểu nguồn thức ăn; camera đáy biển cho thấy một phần hành vi trong điều kiện tự nhiên."
+    },
+    {
+      "id": "l058",
+      "ch": "c08",
+      "vo": "Không một phương pháp đơn lẻ có thể kể toàn bộ câu chuyện. Những khoảng thời gian dài giữa hai lần quan sát vẫn là một thách thức với khoa học biển sâu.",
+      "sub": "Không một phương pháp đơn lẻ có thể kể toàn bộ câu chuyện. Những khoảng thời gian dài giữa hai lần quan sát vẫn là một thách thức với khoa học biển sâu."
+    },
+    {
+      "id": "l059",
+      "ch": "c08",
+      "vo": "Phim minh họa chuyển động đi bằng chân, râu quét quanh và một cảnh bơi đơn giản. Nhịp chân, độ cao khỏi đáy và hình dạng vật thể không phải dữ liệu đo thực nghiệm.",
+      "sub": "Phim minh họa chuyển động đi bằng chân, râu quét quanh và một cảnh bơi đơn giản. Nhịp chân, độ cao khỏi đáy và hình dạng vật thể không phải dữ liệu đo thực nghiệm."
+    },
+    {
+      "id": "l060",
+      "ch": "c08",
+      "vo": "Điều chúng ta có thể khẳng định là những loài giáp xác này có cấu tạo rất khác với hình ảnh quái vật tưởng tượng và sử dụng nhiều dạng thức ăn.",
+      "sub": "Điều chúng ta có thể khẳng định là những loài giáp xác này có cấu tạo rất khác với hình ảnh quái vật tưởng tượng và sử dụng nhiều dạng thức ăn."
+    },
+    {
+      "id": "l061",
+      "ch": "c08",
+      "vo": "Trong bóng tối, các bữa ăn từ những nơi xa xôi kết nối tầng nước phía trên với cộng đồng dưới đáy. Bọ chân đều khổng lồ là một phần của kết nối ấy.",
+      "sub": "Trong bóng tối, các bữa ăn từ những nơi xa xôi kết nối tầng nước phía trên với cộng đồng dưới đáy. Bọ chân đều khổng lồ là một phần của kết nối ấy."
+    },
+    {
+      "id": "l062",
+      "ch": "c08",
+      "vo": "Khi ánh đèn rời khỏi nền trầm tích, điều đáng nhớ không chỉ là bộ giáp hay kích cỡ. Đó là cách sự sống tận dụng những cơ hội hiếm hoi của đại dương.",
+      "sub": "Khi ánh đèn rời khỏi nền trầm tích, điều đáng nhớ không chỉ là bộ giáp hay kích cỡ. Đó là cách sự sống tận dụng những cơ hội hiếm hoi của đại dương."
+    }
+  ]
+}
