@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;overflow:hidden;background:#031924}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildPreviewAsset} from '/engine/cine3d/engine/asset-builders.js';
+const W=960,H=540,renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:"low-power"});renderer.setSize(W,H);renderer.setPixelRatio(1);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.18;document.body.append(renderer.domElement);
+let scene,camera,models=[],environment,mode,variant;
+const vec=(...a)=>new T.Vector3(...a);
+const data={};for(const id of ['SV021','SV068','SV066','BC003','BC001'])data[id]=await fetch('/engine/assets/'+id+'.json').then(r=>r.json());
+function lights(dark){scene.add(new T.HemisphereLight('#c3ecee','#426b83',dark?.94:1.76));for(const[c,i,p] of [['#e1fbfb',dark?2.1:3.0,[-3,9,5]],['#6ac3f0',2.1,[5,4,-6]],['#aff4eb',.43,[0,-5,5]]]){const l=new T.DirectionalLight(c,i);l.position.set(...p);scene.add(l)}}
+function add(id,len,rot,pos){const a=buildPreviewAsset(data[id]);a.update?.(0,'cruise');let b=new T.Box3().setFromObject(a.group),s=b.getSize(vec()),mid=b.getCenter(vec());const pivot=new T.Group();a.group.position.sub(mid);pivot.add(a.group);pivot.scale.setScalar(len/s.z);pivot.rotation.y=rot;pivot.position.set(...pos);scene.add(pivot);models.push({a,pivot,pos,rot,id});return pivot;}
+window.init=(m,v)=>{
+ if(scene)scene.traverse(o=>{o.geometry?.dispose();for(const a of (Array.isArray(o.material)?o.material:[o.material]))a?.dispose()});
+ mode=m;variant=v;models=[];scene=new T.Scene();camera=new T.PerspectiveCamera(36,W/H,.025,280);
+ const reef=m==='reef'||m==='reefwide';
+ environment=buildPreviewAsset(data[reef?'BC001':'BC003']);scene.add(environment.group);scene.background=environment.background;scene.fog=reef?environment.fog:new T.FogExp2('#1c536a',.032);lights(m==='pair'&&v===2);
+ if(m==='shark')add('SV021',4.25,Math.PI/2,[0,12,0]);
+ else if(m==='seal')add('SV068',1.5,Math.PI/2,[0,18,0]);
+ else if(m==='pair'){add('SV021',4.25,Math.PI/2,[-1.20,10,-.15]);add('SV068',1.5,Math.PI/2,[2.0,12.4,-.8]);}
+ else if(m==='reef'){add('SV021',4.25,Math.PI/2,[0,2.9,0]);}
+ else if(m==='fish'){add('SV021',4.25,Math.PI/2,[-.9,12.0,.3]);add('SV066',2.1,Math.PI/2,[4.4,12.2,-2]);}
+ window.frame(0);return true;
+};
+window.frame=(t)=>{
+ const v=variant,u=t/8,k=Math.sin(Math.PI*u);environment.update(t);
+ for(let i=0;i<models.length;i++){const o=models[i], [x,y,z]=o.pos;o.a.update?.(t+v*.76+i*.73,'cruise');let dx=.22*Math.sin(t*.52+i),dy=.11*Math.sin(t*.67+i),yaw=.075*Math.sin(t*.45+i),roll=.025*Math.sin(t*.72+i);
+ if(mode==='pair'){
+  if(o.id==='SV021'){dx=-.65+.9*u;dy=-.55+.75*u;roll=.14+.09*u}
+  else{dx=.4+.6*u;dy=.13*Math.sin(t*.82);yaw=.34*k;roll=.11*k}
+ }else if(mode==='seal'){dy=.12*Math.sin(t*.78);yaw=.18*k;roll=.11*k}
+ else if(mode==='shark'&&v===7){dx=-1.1+2.2*u;roll=.08*k}
+ else if(mode==='fish'&&o.id==='SV066'){dx=.25+.9*u;}
+ o.pivot.position.set(x+dx,y+dy,z);o.pivot.rotation.y=o.rot+yaw;o.pivot.rotation.z=roll;
+ }
+ if(mode==='shark'){
+   const angles=[.03,-.56,.69,.22,1.04,-.96,.18,2.45];const ang=angles[v%8]+.17*(u-.5);
+   const dist=v===3?4.6:v===6?4.0:v===7?8.8:7.25;
+   camera.position.set(dist*Math.sin(ang),[12.6,10.1,14.65,12.7,13.0,11.5,12.6,12.3][v%8]+.18*k,dist*Math.cos(ang));
+   camera.lookAt(v===3?.95:v===6?-.75:0,12.0,0);
+ }else if(mode==='seal'){
+   const angle=[.1,-.46,.69,.21][v%4]+.25*(u-.5),dist=[3.8,4.4,3.35,4.8][v%4];
+   camera.position.set(dist*Math.sin(angle),[17.5,16.1,18.6,17.1][v%4]+.14*k,dist*Math.cos(angle));camera.lookAt(0,18,0);
+ }else if(mode==='pair'){
+   const angle=[.08,-.45,.6,.16,-.72,.28][v%6]+.13*(u-.5),dist=[10.5,10,10.5,10,10.5,9.5][v%6];
+   camera.position.set(dist*Math.sin(angle),[10.8,8.75,8.2,12.9,9.4,10.2][v%6]+.16*k,dist*Math.cos(angle));camera.lookAt(.7,11.15,0);
+ }else if(mode==='reef'){
+   const angle=[.16,-.65,.84][v%3]+.15*(u-.5),dist=8.7;
+   camera.position.set(dist*Math.sin(angle),[3.8,3.2,6.5][v%3]+.18*k,dist*Math.cos(angle));camera.lookAt(0,2.35,0);
+ }else if(mode==='reefwide'){
+   const p=environment.cameras[1];camera.position.set(p.position[0]+.65*u,p.position[1]+.12*k,p.position[2]-.5*u);camera.lookAt(...p.target);
+ }else if(mode==='fish'){
+   const ang=[-.15,.55][v%2]+.18*(u-.5);camera.position.set(11*Math.sin(ang),13.1-.7*k,11*Math.cos(ang));camera.lookAt(1.0,12,0);
+ }else{
+   camera.position.set(-1.8+1.1*u,9.1+.3*k,8.4-.5*u);camera.lookAt(.6,mode==='open'&&v===0?16:11,-7);
+ }
+ renderer.render(scene,camera);return renderer.domElement.toDataURL('image/jpeg',.92).split(',')[1];
+};window.ready=true;
+</script>

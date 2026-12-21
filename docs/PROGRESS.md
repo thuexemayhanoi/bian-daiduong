@@ -613,3 +613,6 @@ TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026).
 - Hạn chế: CGI cách điệu, lặp lại những đoạn motion ngắn, chưa chân thực; vẫn HOLD nghiệm thu biên tập/nghe toàn bộ, QA hình thái và cổng xuất bản.
 
 - Lô 01: 3/5 master đã render/giao bản xem; chưa sửa Excel cho tới khi đủ 5. Bước kế tiếp BD-L051 (chỉ khi có lệnh tiếp).
+
+## 2026-12-21 — BD-L051 phim 04, render đang bắt đầu
+- Khôi phục TTS 110 câu, voice run 50732589634 artifact 17408513912, 497,76 s tốc độ gốc, CPU 175,91 s. Chuẩn bị 26 plate CGI theo kịch bản: SV021, SV068, SV066, BC003, BC001; không tiếp xúc, không máu me, nhãn CGI minh họa. Mẫu hải cẩu SV068 không phải hải cẩu lông mao Cape, không gọi cảnh là quan sát Seal Island. Workflow CPU pilot-render-04.yml. Chưa MP4, chưa giao, chưa cập nhật Excel.
