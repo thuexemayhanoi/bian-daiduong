@@ -734,3 +734,7 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Xem films/BD-L005/REPRODUCE.md, films/BD-L005/master-qa.json, storyboards/BD-L005-rendered.json; artifact gốc và sửa theo mục ở trên. Kiểm hạn trước phục hồi; không dựng lại nếu còn hai bản đã lưu.
 
 - Lô 02: 4/5, thực tế 50:00; tổng 9/100 phim dài đã dựng bản xem. Workbook cập nhật sau phim 10, giữ nguyên 150 Shorts. Tiếp phim 10 BD-L006, 9:00 — Mực ma cà rồng: Sinh vật sống giữa vùng nước ít oxy. HOLD biên tập, không công bố, chưa có D7/D14.
+
+
+## Phim 10 — BD-L006 đang sản xuất
+- 9:00 theo Matrix, 86 câu/9 chương; nghiên cứu MBARI, Hoving & Robison 2012, Monterey Bay Aquarium, Robison et al. 2003. TTS CPU Thiện Minh. Chưa master/giao; chỉ cập nhật Excel khi đủ 5 phim lô 02; HOLD biên tập, không công bố.

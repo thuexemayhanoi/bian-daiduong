@@ -1,0 +1,535 @@
+{
+  "id": "BD-L006",
+  "title": "Mực ma cà rồng: Sinh vật sống giữa vùng nước ít oxy",
+  "voice": "Thiện Minh",
+  "status": "DRAFT; editorial review required",
+  "chapters": {
+    "c00": "Áo choàng trong bóng tối",
+    "c01": "Một nhánh riêng của họ hàng bạch tuộc",
+    "c02": "Nơi ôxy trở nên khan hiếm",
+    "c03": "Tiết kiệm năng lượng để tồn tại",
+    "c04": "Tuyết biển là nguồn thức ăn",
+    "c05": "Hai sợi mảnh và tám cánh tay",
+    "c06": "Phòng thủ bằng áo choàng và ánh sáng",
+    "c07": "Một mắt xích từ mặt biển xuống sâu",
+    "c08": "Điều đáng nhớ sau hành trình"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Giữa vùng biển mà ánh sáng mặt trời chỉ còn là một dấu vết mờ, một sinh vật đỏ sẫm lơ lửng trong dòng nước.",
+      "sub": "Giữa vùng biển mà ánh sáng mặt trời chỉ còn là một dấu vết mờ, một sinh vật đỏ sẫm lơ lửng trong dòng nước."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Hai mắt lớn hướng về phía khoảng không, trong khi những cánh tay mềm nối với nhau bằng một tấm màng rộng.",
+      "sub": "Hai mắt lớn hướng về phía khoảng không, trong khi những cánh tay mềm nối với nhau bằng một tấm màng rộng."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Khi bị quấy nhiễu, nó có thể gập ngược tấm màng ấy, để lộ những hàng gai trông đáng sợ bên trong.",
+      "sub": "Khi bị quấy nhiễu, nó có thể gập ngược tấm màng ấy, để lộ những hàng gai trông đáng sợ bên trong."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Hình dáng khác thường đã mang đến cho sinh vật này cái tên mực ma cà rồng, nhưng tên gọi rất dễ dẫn chúng ta đi sai hướng.",
+      "sub": "Hình dáng khác thường đã mang đến cho sinh vật này cái tên mực ma cà rồng, nhưng tên gọi rất dễ dẫn chúng ta đi sai hướng."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Nó không cần hút máu và cũng không phải kẻ săn mồi hung dữ chuyên đuổi theo những động vật lớn.",
+      "sub": "Nó không cần hút máu và cũng không phải kẻ săn mồi hung dữ chuyên đuổi theo những động vật lớn."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Điều thật sự đặc biệt là cách nó duy trì cuộc sống tại những lớp nước có rất ít ôxy hòa tan.",
+      "sub": "Điều thật sự đặc biệt là cách nó duy trì cuộc sống tại những lớp nước có rất ít ôxy hòa tan."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Hôm nay, chúng ta sẽ theo dấu từ chiếc áo choàng, các cơ quan phát sáng, đến bữa ăn được thu gom giữa dòng nước.",
+      "sub": "Hôm nay, chúng ta sẽ theo dấu từ chiếc áo choàng, các cơ quan phát sáng, đến bữa ăn được thu gom giữa dòng nước."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Những hình ảnh động trong phim là mô hình minh họa, không phải đoạn ghi hình một cá thể thật dưới đại dương.",
+      "sub": "Những hình ảnh động trong phim là mô hình minh họa, không phải đoạn ghi hình một cá thể thật dưới đại dương."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Hãy bắt đầu từ câu hỏi vì sao một nơi khắc nghiệt đối với nhiều sinh vật lại có thể trở thành nhà của nó.",
+      "sub": "Hãy bắt đầu từ câu hỏi vì sao một nơi khắc nghiệt đối với nhiều sinh vật lại có thể trở thành nhà của nó."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Trong tài liệu khoa học, mực ma cà rồng được biết đến dưới tên Vampyroteuthis infernalis, thuộc nhóm động vật thân mềm chân đầu.",
+      "sub": "Trong tài liệu khoa học, mực ma cà rồng được biết đến dưới tên Vampyroteuthis infernalis, thuộc nhóm động vật thân mềm chân đầu."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Mặc dù tên thông thường có chữ mực, nó không thuộc nhóm mực ống theo cách phân loại thông dụng.",
+      "sub": "Mặc dù tên thông thường có chữ mực, nó không thuộc nhóm mực ống theo cách phân loại thông dụng."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Các nhà khoa học nhận ra đây là một nhánh tiến hóa riêng, có những đặc điểm gợi nhớ cả bạch tuộc lẫn mực.",
+      "sub": "Các nhà khoa học nhận ra đây là một nhánh tiến hóa riêng, có những đặc điểm gợi nhớ cả bạch tuộc lẫn mực."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Cơ thể mềm có phần áo hình bầu dục, phía bên ngoài mang một cặp vây dùng khi di chuyển nhẹ nhàng.",
+      "sub": "Cơ thể mềm có phần áo hình bầu dục, phía bên ngoài mang một cặp vây dùng khi di chuyển nhẹ nhàng."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Tám cánh tay bao quanh miệng, được kết nối bởi những màng da tạo thành chiếc áo choàng đặc trưng.",
+      "sub": "Tám cánh tay bao quanh miệng, được kết nối bởi những màng da tạo thành chiếc áo choàng đặc trưng."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Ngoài tám tay, còn có hai sợi rất mảnh có thể kéo dài ra ngoài rồi thu lại, chứ không phải hai tay bắt mồi thông thường.",
+      "sub": "Ngoài tám tay, còn có hai sợi rất mảnh có thể kéo dài ra ngoài rồi thu lại, chứ không phải hai tay bắt mồi thông thường."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Viện nghiên cứu hải dương Monterey Bay ghi nhận chiều dài tổng cộng có thể đạt khoảng ba mươi centimét.",
+      "sub": "Viện nghiên cứu hải dương Monterey Bay ghi nhận chiều dài tổng cộng có thể đạt khoảng ba mươi centimét."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Đó là một kích thước nhỏ hơn nhiều so với hình dáng quái vật mà tên gọi của nó dễ khiến người ta tưởng tượng.",
+      "sub": "Đó là một kích thước nhỏ hơn nhiều so với hình dáng quái vật mà tên gọi của nó dễ khiến người ta tưởng tượng."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Mắt rất lớn nếu so với kích thước cơ thể, thích hợp với điều kiện ánh sáng yếu của môi trường sống.",
+      "sub": "Mắt rất lớn nếu so với kích thước cơ thể, thích hợp với điều kiện ánh sáng yếu của môi trường sống."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Khi được robot chiếu đèn, mắt có thể phản chiếu ánh xanh, nhưng chúng không được xem là đèn tự phát sáng như đầu các tay.",
+      "sub": "Khi được robot chiếu đèn, mắt có thể phản chiếu ánh xanh, nhưng chúng không được xem là đèn tự phát sáng như đầu các tay."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Ở ngoài khơi, ôxy trong nước không phân bố đồng đều từ mặt biển xuống mọi tầng sâu.",
+      "sub": "Ở ngoài khơi, ôxy trong nước không phân bố đồng đều từ mặt biển xuống mọi tầng sâu."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Nước gần mặt biển trao đổi khí với khí quyển, và sinh vật quang hợp cũng góp phần bổ sung ôxy tại những vùng có ánh sáng.",
+      "sub": "Nước gần mặt biển trao đổi khí với khí quyển, và sinh vật quang hợp cũng góp phần bổ sung ôxy tại những vùng có ánh sáng."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Khi vật chất hữu cơ chìm xuống, vi sinh vật phân giải chúng và có thể tiêu thụ một phần lượng ôxy hòa tan.",
+      "sub": "Khi vật chất hữu cơ chìm xuống, vi sinh vật phân giải chúng và có thể tiêu thụ một phần lượng ôxy hòa tan."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Tùy nơi, sự lưu thông và bổ sung nước giàu ôxy không đủ nhanh để bù cho lượng khí đã bị tiêu thụ.",
+      "sub": "Tùy nơi, sự lưu thông và bổ sung nước giàu ôxy không đủ nhanh để bù cho lượng khí đã bị tiêu thụ."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Vì thế, những lớp nước giữa đại dương có thể xuất hiện một vùng rất nghèo ôxy, gọi là vùng ôxy cực tiểu.",
+      "sub": "Vì thế, những lớp nước giữa đại dương có thể xuất hiện một vùng rất nghèo ôxy, gọi là vùng ôxy cực tiểu."
+    },
+    {
+      "id": "l024",
+      "ch": "c02",
+      "vo": "Đây không phải một tầng cố định ở khắp các đại dương, mà có độ sâu và mức độ khác nhau tùy vùng biển.",
+      "sub": "Đây không phải một tầng cố định ở khắp các đại dương, mà có độ sâu và mức độ khác nhau tùy vùng biển."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Hồ sơ của viện nghiên cứu Monterey Bay nêu khoảng độ sâu điển hình của mực ma cà rồng là sáu trăm đến chín trăm mét.",
+      "sub": "Hồ sơ của viện nghiên cứu Monterey Bay nêu khoảng độ sâu điển hình của mực ma cà rồng là sáu trăm đến chín trăm mét."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Ở đây, ánh sáng rất yếu và nhiều động vật có nhu cầu ôxy cao khó duy trì hoạt động trong thời gian dài.",
+      "sub": "Ở đây, ánh sáng rất yếu và nhiều động vật có nhu cầu ôxy cao khó duy trì hoạt động trong thời gian dài."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Những điều kiện ấy không có nghĩa vùng nước hoàn toàn không có ôxy, hoặc hoàn toàn không có sinh vật khác.",
+      "sub": "Những điều kiện ấy không có nghĩa vùng nước hoàn toàn không có ôxy, hoặc hoàn toàn không có sinh vật khác."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Đối với mực ma cà rồng, môi trường này mở ra một không gian sống khác với phần nước gần bề mặt.",
+      "sub": "Đối với mực ma cà rồng, môi trường này mở ra một không gian sống khác với phần nước gần bề mặt."
+    },
+    {
+      "id": "l029",
+      "ch": "c03",
+      "vo": "Hãy tưởng tượng mỗi lần tăng tốc đuổi theo thức ăn đều đòi hỏi cơ bắp hoạt động và tiêu hao năng lượng.",
+      "sub": "Hãy tưởng tượng mỗi lần tăng tốc đuổi theo thức ăn đều đòi hỏi cơ bắp hoạt động và tiêu hao năng lượng."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Khi nguồn ôxy có hạn, một cuộc đuổi bắt liên tục không phải lúc nào cũng đem lại lợi ích tương xứng với chi phí.",
+      "sub": "Khi nguồn ôxy có hạn, một cuộc đuổi bắt liên tục không phải lúc nào cũng đem lại lợi ích tương xứng với chi phí."
+    },
+    {
+      "id": "l031",
+      "ch": "c03",
+      "vo": "Mực ma cà rồng thường trôi hoặc bơi chậm, sử dụng những chuyển động mềm mại thay vì liên tục tăng tốc.",
+      "sub": "Mực ma cà rồng thường trôi hoặc bơi chậm, sử dụng những chuyển động mềm mại thay vì liên tục tăng tốc."
+    },
+    {
+      "id": "l032",
+      "ch": "c03",
+      "vo": "Đôi vây trên áo tham gia tạo chuyển động, trong khi cơ thể có thể duy trì vị trí giữa cột nước.",
+      "sub": "Đôi vây trên áo tham gia tạo chuyển động, trong khi cơ thể có thể duy trì vị trí giữa cột nước."
+    },
+    {
+      "id": "l033",
+      "ch": "c03",
+      "vo": "Các công trình về sinh lý của loài cho thấy nó thích nghi với điều kiện ít ôxy nhờ nhu cầu trao đổi chất thấp.",
+      "sub": "Các công trình về sinh lý của loài cho thấy nó thích nghi với điều kiện ít ôxy nhờ nhu cầu trao đổi chất thấp."
+    },
+    {
+      "id": "l034",
+      "ch": "c03",
+      "vo": "Sắc tố hô hấp chứa đồng trong máu, gọi là hemocyanin, có khả năng liên kết ôxy phù hợp với môi trường này.",
+      "sub": "Sắc tố hô hấp chứa đồng trong máu, gọi là hemocyanin, có khả năng liên kết ôxy phù hợp với môi trường này."
+    },
+    {
+      "id": "l035",
+      "ch": "c03",
+      "vo": "Điều đó không khiến nó trở thành sinh vật có thể sống mà không cần hô hấp, vì các tế bào vẫn cần năng lượng.",
+      "sub": "Điều đó không khiến nó trở thành sinh vật có thể sống mà không cần hô hấp, vì các tế bào vẫn cần năng lượng."
+    },
+    {
+      "id": "l036",
+      "ch": "c03",
+      "vo": "Việc di chuyển ít tốn sức kết hợp với phương pháp kiếm ăn thụ động giúp giảm chi phí cho mỗi bữa ăn.",
+      "sub": "Việc di chuyển ít tốn sức kết hợp với phương pháp kiếm ăn thụ động giúp giảm chi phí cho mỗi bữa ăn."
+    },
+    {
+      "id": "l037",
+      "ch": "c03",
+      "vo": "Không phải mọi cá thể đều bất động suốt ngày, bởi chúng vẫn phải di chuyển, phản ứng và tự bảo vệ khi cần thiết.",
+      "sub": "Không phải mọi cá thể đều bất động suốt ngày, bởi chúng vẫn phải di chuyển, phản ứng và tự bảo vệ khi cần thiết."
+    },
+    {
+      "id": "l038",
+      "ch": "c03",
+      "vo": "Bản chất của sự thích nghi nằm ở việc sử dụng nguồn lực hạn chế hiệu quả, chứ không phải loại bỏ mọi nhu cầu.",
+      "sub": "Bản chất của sự thích nghi nằm ở việc sử dụng nguồn lực hạn chế hiệu quả, chứ không phải loại bỏ mọi nhu cầu."
+    },
+    {
+      "id": "l039",
+      "ch": "c04",
+      "vo": "Trong bóng tối, những hạt trắng nhỏ trôi xuống từ lớp nước phía trên, đôi lúc khiến cảnh tượng giống như tuyết đang rơi.",
+      "sub": "Trong bóng tối, những hạt trắng nhỏ trôi xuống từ lớp nước phía trên, đôi lúc khiến cảnh tượng giống như tuyết đang rơi."
+    },
+    {
+      "id": "l040",
+      "ch": "c04",
+      "vo": "Chúng có thể gồm xác sinh vật phù du, chất nhầy, phân của động vật nhỏ và các mẩu vật chất hữu cơ khác.",
+      "sub": "Chúng có thể gồm xác sinh vật phù du, chất nhầy, phân của động vật nhỏ và các mẩu vật chất hữu cơ khác."
+    },
+    {
+      "id": "l041",
+      "ch": "c04",
+      "vo": "Tập hợp các hạt ấy thường được gọi là tuyết biển, và chúng mang năng lượng từ vùng có ánh sáng xuống sâu.",
+      "sub": "Tập hợp các hạt ấy thường được gọi là tuyết biển, và chúng mang năng lượng từ vùng có ánh sáng xuống sâu."
+    },
+    {
+      "id": "l042",
+      "ch": "c04",
+      "vo": "Đối với nhiều sinh vật sống xa bề mặt, nguồn vật chất hữu cơ chìm này là một phần quan trọng của chuỗi thức ăn.",
+      "sub": "Đối với nhiều sinh vật sống xa bề mặt, nguồn vật chất hữu cơ chìm này là một phần quan trọng của chuỗi thức ăn."
+    },
+    {
+      "id": "l043",
+      "ch": "c04",
+      "vo": "Mực ma cà rồng không cần rượt đuổi một con cá lớn khi những mẩu thức ăn như vậy đang đi qua môi trường sống.",
+      "sub": "Mực ma cà rồng không cần rượt đuổi một con cá lớn khi những mẩu thức ăn như vậy đang đi qua môi trường sống."
+    },
+    {
+      "id": "l044",
+      "ch": "c04",
+      "vo": "Một nghiên cứu của Hoving và Robison công bố năm hai nghìn không trăm mười hai đã làm sáng tỏ cách nó thu gom thức ăn.",
+      "sub": "Một nghiên cứu của Hoving và Robison công bố năm hai nghìn không trăm mười hai đã làm sáng tỏ cách nó thu gom thức ăn."
+    },
+    {
+      "id": "l045",
+      "ch": "c04",
+      "vo": "Các nhà nghiên cứu kết hợp quan sát bằng robot dưới biển với việc xem xét sinh vật và hành vi ăn trong điều kiện nghiên cứu.",
+      "sub": "Các nhà nghiên cứu kết hợp quan sát bằng robot dưới biển với việc xem xét sinh vật và hành vi ăn trong điều kiện nghiên cứu."
+    },
+    {
+      "id": "l046",
+      "ch": "c04",
+      "vo": "Bằng chứng cho thấy mực ma cà rồng sử dụng các sợi dài để bắt giữ mẩu vụn lơ lửng trong nước.",
+      "sub": "Bằng chứng cho thấy mực ma cà rồng sử dụng các sợi dài để bắt giữ mẩu vụn lơ lửng trong nước."
+    },
+    {
+      "id": "l047",
+      "ch": "c04",
+      "vo": "Khi kiểm tra thức ăn, họ phát hiện các loại hạt hữu cơ và vật chất có nguồn gốc từ những sinh vật nhỏ.",
+      "sub": "Khi kiểm tra thức ăn, họ phát hiện các loại hạt hữu cơ và vật chất có nguồn gốc từ những sinh vật nhỏ."
+    },
+    {
+      "id": "l048",
+      "ch": "c04",
+      "vo": "Điều này đã thay đổi cách chúng ta nhìn nhận loài vật, từ một kẻ săn mồi bí ẩn thành một sinh vật thu gom thức ăn đặc biệt.",
+      "sub": "Điều này đã thay đổi cách chúng ta nhìn nhận loài vật, từ một kẻ săn mồi bí ẩn thành một sinh vật thu gom thức ăn đặc biệt."
+    },
+    {
+      "id": "l049",
+      "ch": "c05",
+      "vo": "Một trong những bộ phận đáng chú ý nhất là hai sợi thu thức ăn mảnh hơn rất nhiều so với tám cánh tay.",
+      "sub": "Một trong những bộ phận đáng chú ý nhất là hai sợi thu thức ăn mảnh hơn rất nhiều so với tám cánh tay."
+    },
+    {
+      "id": "l050",
+      "ch": "c05",
+      "vo": "Chúng có thể vươn ra từ cơ thể, tiếp xúc với những hạt đi ngang qua và thu lại sau khi đã gom được vật chất.",
+      "sub": "Chúng có thể vươn ra từ cơ thể, tiếp xúc với những hạt đi ngang qua và thu lại sau khi đã gom được vật chất."
+    },
+    {
+      "id": "l051",
+      "ch": "c05",
+      "vo": "Khi quan sát ở khoảng cách xa, các sợi mảnh này đôi khi rất khó nhận ra, nhất là trong ánh sáng yếu.",
+      "sub": "Khi quan sát ở khoảng cách xa, các sợi mảnh này đôi khi rất khó nhận ra, nhất là trong ánh sáng yếu."
+    },
+    {
+      "id": "l052",
+      "ch": "c05",
+      "vo": "Cơ chế kiếm ăn không phải một chiếc lưới lọc toàn bộ nước qua cơ thể, mà là thu nhận hạt trên bề mặt sợi.",
+      "sub": "Cơ chế kiếm ăn không phải một chiếc lưới lọc toàn bộ nước qua cơ thể, mà là thu nhận hạt trên bề mặt sợi."
+    },
+    {
+      "id": "l053",
+      "ch": "c05",
+      "vo": "Sau khi sợi được kéo trở lại qua các cánh tay, chất nhầy từ vùng giác bám giúp kết tụ những hạt nhỏ.",
+      "sub": "Sau khi sợi được kéo trở lại qua các cánh tay, chất nhầy từ vùng giác bám giúp kết tụ những hạt nhỏ."
+    },
+    {
+      "id": "l054",
+      "ch": "c05",
+      "vo": "Các phần phụ mềm hình ngón tay, gọi là cirri, tham gia chuyển vật chất về phía miệng ở trung tâm.",
+      "sub": "Các phần phụ mềm hình ngón tay, gọi là cirri, tham gia chuyển vật chất về phía miệng ở trung tâm."
+    },
+    {
+      "id": "l055",
+      "ch": "c05",
+      "vo": "Hãy chú ý những cirri nằm trên mặt trong của tay, không phải những chiếc răng mọc ngoài cơ thể.",
+      "sub": "Hãy chú ý những cirri nằm trên mặt trong của tay, không phải những chiếc răng mọc ngoài cơ thể."
+    },
+    {
+      "id": "l056",
+      "ch": "c05",
+      "vo": "Bộ phận ấy cũng giúp giải thích vì sao khi lật áo choàng, hình dáng của nó trông như một quả cầu đầy gai.",
+      "sub": "Bộ phận ấy cũng giúp giải thích vì sao khi lật áo choàng, hình dáng của nó trông như một quả cầu đầy gai."
+    },
+    {
+      "id": "l057",
+      "ch": "c05",
+      "vo": "Các hình minh họa ở đây tách riêng từng bước để dễ quan sát, không phải đo tốc độ hay lực của từng chuyển động.",
+      "sub": "Các hình minh họa ở đây tách riêng từng bước để dễ quan sát, không phải đo tốc độ hay lực của từng chuyển động."
+    },
+    {
+      "id": "l058",
+      "ch": "c05",
+      "vo": "Một chiến lược kiếm ăn hiếm gặp như vậy giúp nó sử dụng những mẩu thức ăn mà nhiều kẻ săn mồi không theo đuổi.",
+      "sub": "Một chiến lược kiếm ăn hiếm gặp như vậy giúp nó sử dụng những mẩu thức ăn mà nhiều kẻ săn mồi không theo đuổi."
+    },
+    {
+      "id": "l059",
+      "ch": "c06",
+      "vo": "Dù sống trong vùng nước nghèo ôxy, mực ma cà rồng vẫn có thể gặp động vật săn mồi hoặc bị quấy nhiễu.",
+      "sub": "Dù sống trong vùng nước nghèo ôxy, mực ma cà rồng vẫn có thể gặp động vật săn mồi hoặc bị quấy nhiễu."
+    },
+    {
+      "id": "l060",
+      "ch": "c06",
+      "vo": "Một phản ứng đáng chú ý là lật những cánh tay có màng ra ngoài và phủ chúng lên phần áo cơ thể.",
+      "sub": "Một phản ứng đáng chú ý là lật những cánh tay có màng ra ngoài và phủ chúng lên phần áo cơ thể."
+    },
+    {
+      "id": "l061",
+      "ch": "c06",
+      "vo": "Khi ấy các cirri lộ rõ, làm thay đổi đường nét bên ngoài của sinh vật và có thể gây nhiễu cho đối phương.",
+      "sub": "Khi ấy các cirri lộ rõ, làm thay đổi đường nét bên ngoài của sinh vật và có thể gây nhiễu cho đối phương."
+    },
+    {
+      "id": "l062",
+      "ch": "c06",
+      "vo": "Những phần phụ trông sắc nhọn đó không phải gai độc, và hình minh họa không mô tả chúng như vũ khí cứng.",
+      "sub": "Những phần phụ trông sắc nhọn đó không phải gai độc, và hình minh họa không mô tả chúng như vũ khí cứng."
+    },
+    {
+      "id": "l063",
+      "ch": "c06",
+      "vo": "Các đầu tay có cơ quan phát quang sinh học, tạo nên những điểm sáng xanh khi sinh vật phản ứng trước nguy hiểm.",
+      "sub": "Các đầu tay có cơ quan phát quang sinh học, tạo nên những điểm sáng xanh khi sinh vật phản ứng trước nguy hiểm."
+    },
+    {
+      "id": "l064",
+      "ch": "c06",
+      "vo": "Ánh sáng sinh học khác với ánh phản xạ trên mắt dưới đèn của robot; một bên phát sáng, một bên phản chiếu.",
+      "sub": "Ánh sáng sinh học khác với ánh phản xạ trên mắt dưới đèn của robot; một bên phát sáng, một bên phản chiếu."
+    },
+    {
+      "id": "l065",
+      "ch": "c06",
+      "vo": "Thay vì phun ra một đám mực màu tối như nhiều họ hàng chân đầu, nó có thể giải phóng chất phát sáng.",
+      "sub": "Thay vì phun ra một đám mực màu tối như nhiều họ hàng chân đầu, nó có thể giải phóng chất phát sáng."
+    },
+    {
+      "id": "l066",
+      "ch": "c06",
+      "vo": "Đám vật chất sáng có thể làm phân tán sự chú ý của kẻ săn mồi, tạo cơ hội để sinh vật rời đi.",
+      "sub": "Đám vật chất sáng có thể làm phân tán sự chú ý của kẻ săn mồi, tạo cơ hội để sinh vật rời đi."
+    },
+    {
+      "id": "l067",
+      "ch": "c06",
+      "vo": "Tuy nhiên, những hình ảnh về ánh xanh trong phim chỉ minh họa vị trí và vai trò của cơ quan phát sáng.",
+      "sub": "Tuy nhiên, những hình ảnh về ánh xanh trong phim chỉ minh họa vị trí và vai trò của cơ quan phát sáng."
+    },
+    {
+      "id": "l068",
+      "ch": "c06",
+      "vo": "Chúng ta không thể căn cứ vào màu hay thời gian sáng của mô hình để đo quang phổ hoặc cường độ ngoài tự nhiên.",
+      "sub": "Chúng ta không thể căn cứ vào màu hay thời gian sáng của mô hình để đo quang phổ hoặc cường độ ngoài tự nhiên."
+    },
+    {
+      "id": "l069",
+      "ch": "c07",
+      "vo": "Mực ma cà rồng giúp chúng ta nhìn ra mối liên hệ giữa vùng biển có ánh sáng và tầng nước tối bên dưới.",
+      "sub": "Mực ma cà rồng giúp chúng ta nhìn ra mối liên hệ giữa vùng biển có ánh sáng và tầng nước tối bên dưới."
+    },
+    {
+      "id": "l070",
+      "ch": "c07",
+      "vo": "Nếu không có dòng vật chất hữu cơ liên tục chìm xuống, nhiều sinh vật giữa cột nước sẽ thiếu đi nguồn năng lượng.",
+      "sub": "Nếu không có dòng vật chất hữu cơ liên tục chìm xuống, nhiều sinh vật giữa cột nước sẽ thiếu đi nguồn năng lượng."
+    },
+    {
+      "id": "l071",
+      "ch": "c07",
+      "vo": "Những mẩu vụn bị thu gom, tiêu hóa rồi chuyển tiếp trong mạng lưới thức ăn thay vì đơn giản biến mất trong bóng tối.",
+      "sub": "Những mẩu vụn bị thu gom, tiêu hóa rồi chuyển tiếp trong mạng lưới thức ăn thay vì đơn giản biến mất trong bóng tối."
+    },
+    {
+      "id": "l072",
+      "ch": "c07",
+      "vo": "Vì chứa cacbon, vật chất chìm cũng tham gia vào quá trình vận chuyển cacbon qua các tầng nước của đại dương.",
+      "sub": "Vì chứa cacbon, vật chất chìm cũng tham gia vào quá trình vận chuyển cacbon qua các tầng nước của đại dương."
+    },
+    {
+      "id": "l073",
+      "ch": "c07",
+      "vo": "Điều đó không có nghĩa chỉ riêng mực ma cà rồng quyết định lượng cacbon được lưu trữ dưới biển.",
+      "sub": "Điều đó không có nghĩa chỉ riêng mực ma cà rồng quyết định lượng cacbon được lưu trữ dưới biển."
+    },
+    {
+      "id": "l074",
+      "ch": "c07",
+      "vo": "Vai trò cụ thể của từng sinh vật phụ thuộc vào mật độ, khối lượng thức ăn và nhiều quá trình sinh học khác.",
+      "sub": "Vai trò cụ thể của từng sinh vật phụ thuộc vào mật độ, khối lượng thức ăn và nhiều quá trình sinh học khác."
+    },
+    {
+      "id": "l075",
+      "ch": "c07",
+      "vo": "Các robot có camera đã cho phép nhà nghiên cứu quan sát trong môi trường tự nhiên mà trước đây rất khó tiếp cận.",
+      "sub": "Các robot có camera đã cho phép nhà nghiên cứu quan sát trong môi trường tự nhiên mà trước đây rất khó tiếp cận."
+    },
+    {
+      "id": "l076",
+      "ch": "c07",
+      "vo": "Dù vậy, một lần quan sát bằng đèn nhân tạo không thể đại diện cho mọi trạng thái trong cuộc sống của cả loài.",
+      "sub": "Dù vậy, một lần quan sát bằng đèn nhân tạo không thể đại diện cho mọi trạng thái trong cuộc sống của cả loài."
+    },
+    {
+      "id": "l077",
+      "ch": "c07",
+      "vo": "Chúng ta vẫn cần thời gian quan sát dài hơn để hiểu phản ứng của sinh vật với biến đổi của môi trường sống.",
+      "sub": "Chúng ta vẫn cần thời gian quan sát dài hơn để hiểu phản ứng của sinh vật với biến đổi của môi trường sống."
+    },
+    {
+      "id": "l078",
+      "ch": "c08",
+      "vo": "Bên dưới những chiếc tay có màng và đôi mắt lớn không phải là một quái vật như trong truyện kinh dị.",
+      "sub": "Bên dưới những chiếc tay có màng và đôi mắt lớn không phải là một quái vật như trong truyện kinh dị."
+    },
+    {
+      "id": "l079",
+      "ch": "c08",
+      "vo": "Đó là một sinh vật sử dụng những cấu tạo giải phẫu và sinh lý đặc biệt để tồn tại giữa nước nghèo ôxy.",
+      "sub": "Đó là một sinh vật sử dụng những cấu tạo giải phẫu và sinh lý đặc biệt để tồn tại giữa nước nghèo ôxy."
+    },
+    {
+      "id": "l080",
+      "ch": "c08",
+      "vo": "Những sợi thu thức ăn dài, chất nhầy và cirri phối hợp giúp nó tận dụng tuyết biển đang chìm qua cột nước.",
+      "sub": "Những sợi thu thức ăn dài, chất nhầy và cirri phối hợp giúp nó tận dụng tuyết biển đang chìm qua cột nước."
+    },
+    {
+      "id": "l081",
+      "ch": "c08",
+      "vo": "Khi gặp nguy hiểm, nó có thể thay đổi hình dáng bằng chiếc áo choàng và dùng ánh sáng sinh học để tự vệ.",
+      "sub": "Khi gặp nguy hiểm, nó có thể thay đổi hình dáng bằng chiếc áo choàng và dùng ánh sáng sinh học để tự vệ."
+    },
+    {
+      "id": "l082",
+      "ch": "c08",
+      "vo": "Câu chuyện của nó nhắc chúng ta rằng hình dáng kỳ lạ không thể tự nói lên toàn bộ cách sống của một loài.",
+      "sub": "Câu chuyện của nó nhắc chúng ta rằng hình dáng kỳ lạ không thể tự nói lên toàn bộ cách sống của một loài."
+    },
+    {
+      "id": "l083",
+      "ch": "c08",
+      "vo": "Chỉ bằng quan sát có kiểm chứng, các nhà nghiên cứu mới phân biệt được hình tượng đáng sợ với những hành vi thật.",
+      "sub": "Chỉ bằng quan sát có kiểm chứng, các nhà nghiên cứu mới phân biệt được hình tượng đáng sợ với những hành vi thật."
+    },
+    {
+      "id": "l084",
+      "ch": "c08",
+      "vo": "Ở biển sâu, tiết kiệm năng lượng đôi khi quan trọng không kém khả năng di chuyển nhanh hay có kích thước lớn.",
+      "sub": "Ở biển sâu, tiết kiệm năng lượng đôi khi quan trọng không kém khả năng di chuyển nhanh hay có kích thước lớn."
+    },
+    {
+      "id": "l085",
+      "ch": "c08",
+      "vo": "Nếu còn tò mò về những sinh vật sống giữa bóng tối, hãy tiếp tục khám phá các tập của Bí Ẩn Đại Dương.",
+      "sub": "Nếu còn tò mò về những sinh vật sống giữa bóng tối, hãy tiếp tục khám phá các tập của Bí Ẩn Đại Dương."
+    }
+  ]
+}
