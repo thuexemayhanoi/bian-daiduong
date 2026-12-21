@@ -234,3 +234,6 @@
 
 ### Dot 22/12, lượt 04:30 · BC021 màn mưa
 - Thay 125 vệt lắc đồng loạt bằng 2.200 vệt rơi dưới mây; 3.908 lần vòng lặp đều alpha 0 tại nhịp kiểm 12 Hz, 1.232 tia mẫu đầu đoạn nhìn thấy không chìm. 30.350 → 22.850 tam giác/góc. Xem ba góc và hai dãy 24 khung. Mây, góc cao và ghép phim chưa đạt. [Bằng chứng](assets/BC021.md). API trả phí 0.
+
+### Dot 22/12, lượt 05:30 · BC020 mặt trước sóng
+- Làm mặt trước dốc hơn và neo 2.150 hạt bọt theo lưới; 38 → 0/1.667 mẫu chìm, vẫn 22.050 tam giác/góc. Xem ba góc và hai dãy 24 khung. Chưa có cuộn/vỡ sóng hoặc quy mô phim được xác minh. [Bằng chứng](assets/BC020.md). API trả phí 0.

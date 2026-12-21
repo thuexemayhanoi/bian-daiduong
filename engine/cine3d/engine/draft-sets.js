@@ -117,6 +117,8 @@ export function buildSetDraft(def) {
     const g=group();line(col,pts,.037,g,true,opacity);
     updates.push(t=>{g.position.z=Math.sin(t*.5+x*.12)*.42;g.position.y=.13*Math.sin(t*.8+z*.31);});
   }
+  const steepCrest=p==='rogue-sea'&&d.crestStyle==='steep-forward-face';
+  const crestZ=(x,t)=>-4+t*.42+(steepCrest?.55*Math.sin(.29*x+.34*t)+.20*Math.sin(.83*x-.56*t):0);
   function waves(waveAmp=1,col=tone(0),crest=tone(2),rogue=false) {
     const detail=['rogue-sea','bermuda-storm','biolum-surf','sailing-era','sargasso'].includes(p);
     const seg=detail?105:55,geo=new T.PlaneGeometry(88,88,seg,seg);geo.rotateX(-Math.PI/2);
@@ -126,7 +128,13 @@ export function buildSetDraft(def) {
     const paint=t=>{
       for(let i=0;i<a.count;i++){
         let x=a.getX(i),z=a.getZ(i),y=waveAmp*(.48*Math.sin(z*.49+t*.68+x*.08)+.20*Math.cos(x*.48-z*.28-t*.43)+.11*Math.sin(x*.88+z*.92+t*.37));
-        if(rogue) y+=waveAmp*1.65*Math.exp(-((z+4-t*.42)**2)*.26)*Math.exp(-x*x*.0036);
+        if(rogue){
+          const dz=z-crestZ(x,t);
+          // Positive z is forward. Compress that face without a discontinuity
+          // at the crest; this heightfield cannot depict an overturning lip.
+          const q=steepCrest?dz*(1+.40*Math.tanh(.88*dz)):dz;
+          y+=waveAmp*1.65*Math.exp(-q*q*.26)*Math.exp(-x*x*.0036);
+        }
         const ripple=detail?.047*Math.sin(x*2.1+z*2.9-t*1.88)+.039*Math.cos(x*.72-z*3.15+t*1.39):0;
         a.setY(i,y+ripple);
         const curve=detail?(p==='biolum-surf'?.11:p==='rogue-sea'?.48:.40):.67;
@@ -511,13 +519,16 @@ export function buildSetDraft(def) {
       const baseGlow=patchy?rgb.slice():null;
       const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(poss,3));g.setAttribute('color',new T.BufferAttribute(rgb,3));
       const cloud=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:[.075,.11,.067,.10][mode],transparent:true,opacity:mode===2?.9:.66,depthWrite:false,blending:mode===2?T.AdditiveBlending:T.NormalBlending}));
+      if(mode===0)cloud.name='BC020 crest foam';
       cloud.frustumCulled=false;root.add(cloud);
       const Y=(x,z,t)=>-.2+amp*(.48*Math.sin(z*.49+t*.68+x*.08)+.20*Math.cos(x*.48-z*.28-t*.43)+.11*Math.sin(x*.88+z*.92+t*.37))+
                             (mode===0?amp*1.65*Math.exp(-((z+4-t*.42)**2)*.26)*Math.exp(-x*x*.0036):0);
       updates.push(t=>{
         for(let i=0;i<n;i++){
           let x=origins[4*i],z=origins[4*i+1],r=origins[4*i+2],v=origins[4*i+3];
-          if(mode===0&&i<n*.53)z=-4+t*.42+(r-.5)*2.77+.28*Math.sin(.38*x);
+          if(mode===0&&i<n*.53)z=steepCrest
+            ?crestZ(x,t)-.48+1.9*(r-.46)+.11*Math.sin(.79*x+t*.68)
+            :-4+t*.42+(r-.5)*2.77+.28*Math.sin(.38*x);
           else{
             const band=Math.round((z*.49+x*.08-1.47)/6.283)*6.283+1.47;
             z=(band-t*.68-x*.08)/.49+(r-.5)*(mode===2?3.5:2.05)+.28*Math.sin(x*.39+t*.34);
@@ -540,7 +551,8 @@ export function buildSetDraft(def) {
             rgb[off]=baseGlow[off]*shimmer;rgb[off+1]=baseGlow[off+1]*shimmer;rgb[off+2]=baseGlow[off+2]*shimmer;
           }
           poss[3*i]=px;
-          poss[3*i+1]=patchy?waveSurface(px,z)+.014+.022*r:Y(x,z,t)+.025+r*(mode===0?.24:.083);
+          poss[3*i+1]=steepCrest?waveSurface(px,z)+.019+.095*r*r:
+            patchy?waveSurface(px,z)+.014+.022*r:Y(x,z,t)+.025+r*(mode===0?.24:.083);
           poss[3*i+2]=z;
         }
         g.attributes.position.needsUpdate=true;
