@@ -44,6 +44,16 @@ if abs(mI+14)>.5 or mpk>-1.5:
 mI,mpk,mdur=validate(mobile,960,540);assert abs(mI+14)<=.5 and mpk<=-1.5
 def texts(x):return [' '.join(z.splitlines()[2:]) for z in re.split(r'\n\s*\n',x.strip())]
 raw=sp.check_output(['ffmpeg','-v','error','-i',str(master),'-map','0:s:0','-f','srt','-']).decode();assert texts(raw)==texts(s.read_text())
+def stamp(v):
+ h,m,s=v.split(':');return int(h)*3600+int(m)*60+float(s.replace(',','.'))
+blocks=re.split(r'\n\s*\n',s.read_text().strip())
+times=[]
+for i,block in enumerate(blocks,1):
+ l=block.splitlines();assert int(l[0])==i and 3<=len(l)<=4 and all(len(x)<=42 for x in l[2:])
+ start,end=map(stamp,l[1].split(' --> '));assert start<end;times.append((start,end))
+assert len(times)==q['srt_cues'] and all(b<=c for (a,b),(c,d) in zip(times,times[1:])) and times[-1][1]<=600
+minimum=min(b-a for a,b in times);assert minimum>=2.4
+q.update(srt_no_overlap=True,srt_min_cue_seconds=round(minimum,3),srt_max_lines=2)
 timeline=json.loads((o/'timeline.json').read_text())
 narr=' '.join(t['text'] for t in timeline['lines']); subs=' '.join(texts(s.read_text()));assert ' '.join(narr.split())==' '.join(subs.split())
 vals=[]

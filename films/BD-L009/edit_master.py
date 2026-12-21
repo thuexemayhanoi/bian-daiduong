@@ -136,7 +136,7 @@ def main():
  for y in range(720):
   a=int(190*max(0,1-y/230)+220*max(0,(y-420)/300));d.line((0,y,1280,y),fill=(2,15,22,min(235,a)))
  text(d,(48,30),'BÍ ẨN ĐẠI DƯƠNG',27,(179,236,232,255),True);text(d,(48,78),'CÁ GIỌT NƯỚC',67,(255,213,132,255),True)
- text(d,(53,543),'KHI Ở DƯỚI ĐÁY BIỂN',45,(245,248,244,255),True)
+ text(d,(53,596),'KHI Ở DƯỚI ĐÁY BIỂN',43,(245,248,244,255),True)
  d.rounded_rectangle((982,646,1248,699),radius=10,fill=(3,20,30,215));text(d,(996,658),'CGI MINH HỌA',24,(238,247,243,255),True)
  Image.alpha_composite(im,ov).convert('RGB').save(O/'13-BD-L009-thumbnail.jpg',quality=94)
  def mobile():
