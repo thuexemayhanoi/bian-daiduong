@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "PHÁT QUANG MINH HỌA · không phải đèn nền biển",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "draft-dot-surface-patches",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "biolum-surf",
+    "glowStyle": "surface-patches",
     "seed": 71694,
     "background": "#102335",
     "colors": [

@@ -219,3 +219,6 @@
 
 ### Dot 21/12, lượt 23:30 · BC006 vòng tiếp
 - Nối gờ khoáng vào vách, bỏ đĩa chắn gần miệng. Tia qua tâm: 7/7 → 0/7 bị chắn trong 0,15 đơn vị; 17.088 → 16.640 tam giác/góc. Đã xem ba góc và 24 khung FAST CPU; test-assets BC006/BC002 Dot, BC006/BC018 main thử nghiệm, Ocean 27 preset PASS kỹ thuật. Dòng hạt, ánh đáy và ghép phim chưa đạt; không tính mã mới. [Bằng chứng](assets/BC006.md). API 0.
+
+### Dot 22/12, lượt 00:30 · BC026 biển phát sáng ban đêm
+- Cụm sáng bám mặt lưới và thay đổi cường độ; 16/624 → 0/624 mẫu chìm, 556/624 → 0/624 ngoài khoảng cao độ kiểm thử. Vẫn 3.000 điểm, 22.050 tam giác/góc; đã xem ba góc và 24 khung mỗi bản. Bọt, tỷ lệ và tích hợp phim chưa đạt. [Bằng chứng](assets/BC026.md). Không đổi trạng thái; API trả phí 0.

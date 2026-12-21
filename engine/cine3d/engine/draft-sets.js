@@ -450,7 +450,7 @@ export function buildSetDraft(def) {
     dust(140,12,.34,.055);
   } else if(waveTags.has(p)) {
     const amp={ 'pack-ice':.47,'rogue-sea':2.58,'bermuda-storm':1.77,'biolum-surf':.62,'sailing-era':.90 }[p];
-    waves(amp,tone(0),tone(2),p==='rogue-sea');
+    const waveSurface=waves(amp,tone(0),tone(2),p==='rogue-sea');
     if(p==='pack-ice'){
       // BC019: layered polygonal floes rather than isolated sphere-like ice.
       const floes=[[-7,-5,4.7],[-6,1,3.5],[-10,4,2.7],[1,0,2.8],[4,-5,3.9],[5,2.8,3.3],[-1,-11,3.6],[6,-13,5],[-10,-12,4.8],[8,8,2.4],[-5,8,2.1],[-2,5.2,1.6]];
@@ -486,12 +486,14 @@ export function buildSetDraft(def) {
       // BC020, 021, 026, 031: fine crest particles follow the same analytic height as the sea.
       // These are illustrative wave shapes, never an estimate of a historical wave or storm.
       const mode=p==='rogue-sea'?0:p==='bermuda-storm'?1:p==='biolum-surf'?2:3;
+      const patchy=mode===2&&d.glowStyle==='surface-patches';
       const n=[2150,1700,3000,1250][mode], poss=new Float32Array(3*n), origins=[],rgb=new Float32Array(3*n);
       const dark=new T.Color(mode===2?'#167a9b':'#86969f'),light=new T.Color(mode===2?'#86e0ee':'#d8e7e9'),ink=new T.Color();
       for(let i=0;i<n;i++){
         origins.push(jitter(mode===2?41:58),jitter(45),R(),R()*.8+.2);
         ink.copy(dark).lerp(light,R()*R()*.97).toArray(rgb,i*3);
       }
+      const baseGlow=patchy?rgb.slice():null;
       const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(poss,3));g.setAttribute('color',new T.BufferAttribute(rgb,3));
       const cloud=new T.Points(g,new T.PointsMaterial({vertexColors:true,size:[.075,.11,.067,.10][mode],transparent:true,opacity:mode===2?.9:.66,depthWrite:false,blending:mode===2?T.AdditiveBlending:T.NormalBlending}));
       cloud.frustumCulled=false;root.add(cloud);
@@ -506,9 +508,28 @@ export function buildSetDraft(def) {
             z=(band-t*.68-x*.08)/.49+(r-.5)*(mode===2?3.5:2.05)+.28*Math.sin(x*.39+t*.34);
             if(mode===2)z+=(.33*Math.sin(x*.62)+.51*Math.cos(x*.15))*v;
           }
-          poss[3*i]=x+.11*Math.sin(t*.26+i*.4);poss[3*i+1]=Y(x,z,t)+.025+r*(mode===0?.24:.083);poss[3*i+2]=z;
+          const px=x+.11*Math.sin(t*.26+i*.4);
+          if(patchy){
+            // Woven crest fragments and a shorter, softer trail: stylized agitation,
+            // not a fluid simulation or a measured dinoflagellate flash.
+            const bend=.78*Math.sin(x*.24+origins[4*i+1]*.13+t*.55)
+                       +.34*Math.sin(x*.91+z*.31-t*.71);
+            const trail=r<.72?(r-.34)*.88:(r-.72)*5.4+.3344;
+            z+=(trail-(r-.5)*3.5)+bend;
+            const patch=.52+.31*Math.sin(px*.71+z*.28-t*.81)
+                            +.26*Math.cos(px*.34-z*.77+t*.72);
+            const flare=T.MathUtils.smoothstep(patch,.31,.76);
+            const pulse=.83+.17*Math.sin(t*4.1+(px+z)*1.8+v*6.28);
+            const shimmer=(.056+1.26*flare*flare)*pulse*Math.exp(-.92*Math.max(0,trail));
+            const off=3*i;
+            rgb[off]=baseGlow[off]*shimmer;rgb[off+1]=baseGlow[off+1]*shimmer;rgb[off+2]=baseGlow[off+2]*shimmer;
+          }
+          poss[3*i]=px;
+          poss[3*i+1]=patchy?waveSurface(px,z)+.014+.022*r:Y(x,z,t)+.025+r*(mode===0?.24:.083);
+          poss[3*i+2]=z;
         }
         g.attributes.position.needsUpdate=true;
+        if(patchy)g.attributes.color.needsUpdate=true;
       });
       if(mode===1){
         for(let i=0;i<8;i++)ell(['#5c6671','#464f60','#515969'][i%3],-22+i*6.7,8.1+jitter(1.3),-25+jitter(9),5.2+R()*4, .64+R()*.48,3.1+R()*4.2);
