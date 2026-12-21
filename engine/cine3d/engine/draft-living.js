@@ -944,127 +944,253 @@ function helmetJelly(d,g,upd){
  });
 }
 function livingCoronates(d,g,upd){
- const at=d.variant==='atolla', bell=joint(g);
- const ruby=mat(at?'#8c3748':'#903d50',{transparent:true,opacity:.79,depthWrite:false,roughness:.35,side:T.DoubleSide});
- const shadow=mat('#612d44',{roughness:.42,transparent:true,opacity:.83,depthWrite:false});
- const stripe=mat('#b76473',{roughness:.38,transparent:true,opacity:.84,depthWrite:false,side:T.DoubleSide});
- let curve=at?[[.001,.30],[.085,.30],[.18,.26],[.277,.239],[.325,.188],[.344,.134],[.409,.138],[.49,.129],[.578,.08],[.60,.025],[.557,.012],[.495,.023],[.414,-.02],[.328,-.048],[.235,-.063],[.001,-.074]]:[[.001,.738],[.075,.709],[.137,.633],[.228,.523],[.305,.396],[.382,.267],[.41,.172],[.392,.139],[.422,.115],[.47,.060],[.50,.031],[.492,.000],[.433,-.017],[.310,-.03],[.001,-.030]];
- const lathe=make(bell,new T.LatheGeometry(curve.map(([r,h])=>new T.Vector2(r,h)),52),ruby);
- ring(bell,shadow,at?.341:.401,[0,at?.145:.136,0],Math.PI/2);
- ell(bell,shadow,[0,-.048,0],[at?.30:.255,.068,at?.30:.255]);
- const n=at?22:12,r=at?.55:.464;
- const loc=[];
- for(let i=0;i<n;i++){
-  const a=i*2*Math.PI/n,s=Math.sin(a),c=Math.cos(a),A=[c*r,-.006,s*r],t=joint(bell,...A);
-  const d=at&&i===0?1.37:(at?.52:.77)+.08*Math.sin(i*2.6);
-  const paddle=ell(bell,stripe,[c*(r-.013),.014,s*(r-.013)],[.052,.030,.044]);paddle.rotation.y=-a;
-  line(bell,stripe,[[c*(r*.44),at?.23:.294,s*(r*.44)],[c*(r*.73),at?.12:.212,s*(r*.73)],[c*r,.039,s*r]],.008,15);
-  const tube=taperedSkin(t,shadow,(u,a,x,q)=>{
-   const k=.002+.015*(1-u)**.7, wave=(u**1.42)*.22*Math.sin(x*3.51+i*.52+u*5.1)*q;
-   return [c*(u*.14+wave)+k*Math.sin(a),-u*d,s*(u*.14+wave)+k*Math.cos(a)];
-  },22,10);loc.push(tube);
+ const dome=joint(g),bell=joint(dome);
+ const gel=(color,opacity)=>mat(color,{transparent:true,opacity,depthWrite:false,side:T.DoubleSide,roughness:.38});
+ const scarlet=gel('#b83924',.55),tissue=gel('#de6941',.53),rib=mat('#ab4128'),core=mat('#731c1e');
+ const outline=[[.001,-.054],[.19,-.042],[.313,.014],[.437,.036],[.535,.02],[.53,.062],[.431,.135],
+  [.343,.141],[.311,.117],[.306,.138],[.279,.189],[.211,.23],[.101,.257],[.001,.26]];
+ make(bell,new T.LatheGeometry(new T.SplineCurve(outline.map(p=>new T.Vector2(...p))).getPoints(48),88),scarlet).renderOrder=3;
+ ell(bell,core,[0,.048,0],[.276,.165,.276]);
+ const ring=make(bell,new T.TorusGeometry(.296,.022,12,66),rib,[0,.117,0]);ring.rotation.x=Math.PI/2;
+ const arms=[];
+ for(let i=0;i<21;i++){
+  const a=2*Math.PI*i/21,s=Math.sin(a),c=Math.cos(a);
+  const lobe=ell(bell,tissue,[.477*c,.018,.477*s],[.084,.057,.077]);lobe.rotation.y=-a;
+  line(bell,rib,[[.315*c,.12,.315*s],[.428*c,.129,.428*s],[.519*c,.047,.519*s],[.508*c,.016,.508*s]],.011,12);
+  const animal=ell(bell,core,[.353*c,.04,.353*s],[.063,.027,.042]);animal.rotation.y=-a;
+  const length=i===0?1.76:.39+.32*Math.cos(i*2.49)**2;
+  const arm=taperedSkin(bell,mat(i===0?'#d66d45':i%2?'#c85c34':'#b84c31'),(u,b,t,q)=>{
+   const r=(i===0?.013:.009)+.015*(1-u)**1.86;
+   const off=q*u*Math.sin(3.56*t+a*2-7*u);
+   const radius=.499+u*(i?.23:.36)+.12*off;
+   const bend=i===0?.26*u*Math.sin(4*u-t*1.76):.03*off;
+   return [radius*c-s*bend-r*Math.sin(b),.02-length*u,radius*s+c*bend+r*Math.cos(b)];
+  },40,10);
+  arm.mesh.name=i===0?'trailer':'marginal';arms.push(arm);
  }
- upd.push((t,q)=>{const k=.075*(.5+.5*Math.sin(t*4.8));bell.scale.set(1+k,1-.83*k,1+k);bell.rotation.x=.075*Math.sin(t*2.29);for(const z of loc)z.sample(t,q);});
+ upd.push((t,q)=>{
+  const pulse=.5-.5*Math.cos(4.49*t);
+  bell.scale.set(.952+.095*pulse,1.038-.061*pulse,.952+.095*pulse);
+  dome.rotation.x=.103*Math.sin(t*2.24);dome.rotation.z=.148*Math.sin(t*2.3);
+  for(const arm of arms)arm.sample(t,q);
+ });
 }
 function livingYeti(d,g,upd){
- const shell=mat('#cfc0a5',{roughness:.8}), clawMat=mat('#d8c9b0',{roughness:.74}), lower=mat('#aa9c86',{roughness:.77}), hair=mat('#dacfac',{roughness:.90});
- ell(g,shell,[0,.178,-.056],[.374,.191,.502]);ell(g,lower,[0,.130,-.324],[.272,.096,.271]);
- for(let n=0;n<4;n++)for(const s of [-1,1]){
-  const z=-.293+.171*n;
-  line(g,lower,[[s*.338,.17,z],[s*.261,.272,z-.057],[s*.12,.329,z-.069]],.011,13);
- }
+ const shell=mat('#bcaa89',{roughness:.61}),lower=mat('#9f8766'),cream=mat('#dcc9a4');
+ const gold=mat('#bd995f',{side:T.DoubleSide,roughness:.87}),fuzz=mat('#d6bd86',{side:T.DoubleSide});
+ const back=deepLoft(g,shell,[[-.486,0,0,.12],[-.418,.198,.089,.136],[-.341,.224,.122,.146],
+  [-.24,.246,.137,.146],[-.031,.243,.143,.148],[.135,.22,.129,.157],[.252,.156,.095,.154],[.355,.056,.047,.169],[.386,0,0,.164]]);
+ back.name='kiwa-carapace';
+ for(let j=0;j<3;j++)ell(g,j===2?lower:shell,[0,.115,-.397-j*.04],[.189-.019*j,.065,.061]);
+ line(g,lower,[[-.177,.212,.192],[-.107,.25,.11],[0,.289,.045],[.107,.25,.11],[.177,.212,.192]],.006,18);
  for(const s of [-1,1]){
-  line(g,lower,[[s*.095,.214,.331],[s*.159,.259,.439],[s*.199,.253,.517]],.016,12);
-  ell(g,clawMat,[s*.140,.207,.405],[.036,.033,.039]);
-  for(let i=0;i<4;i++){
-   const p=joint(g,s*.267,.126,.213-i*.177);
-   line(p,shell,[[0,0,0],[s*.183,.042,-.032],[s*.284,.022,-.120]],.060-i*.006,12);
-   const knee=joint(p,s*.280,.019,-.114);
-   line(knee,lower,[[0,0,0],[s*.090,-.133,-.026],[s*.181,-.216,-.015],[s*.221,-.196,.035]],.039-i*.004,13);
-   const toe=ell(knee,lower,[s*.212,-.207,.023],[.037,.029,.075]);toe.rotation.y=s*.32;
-   upd.push((t,q)=>{p.rotation.y=.20*q*Math.sin(t*5.1+i*.82+s);knee.rotation.x=.22*q*Math.sin(t*5.1+i*.82-s);});
+  line(g,lower,[[s*.079,.159,.26],[s*.093,.192,.418],[s*.066,.218,.681],[s*.057,.214,.852]],.006,16);
+  line(g,lower,[[s*.209,.199,-.288],[s*.15,.251,-.241],[s*.071,.276,-.225],[0,.288,-.214]],.006,12);
+  for(let j=0;j<5;j++)ell(g,lower,[s*(.046+.03*(j%2)),.271-.006*j,.1+.022*j],[.009,.006,.009]);
+  for(let j=0;j<4;j++){
+   const leg=joint(g,s*.138,.124,.104-.141*j);
+   const knee=joint(leg,s*.281,.04,-.102);
+   line(leg,shell,[[0,0,0],[s*.166,.073,-.011],knee.position.toArray()],.042,11);
+   line(knee,cream,[[0,0,0],[s*.078,-.094,-.087],[s*.076,-.175,-.219]],.027,13);
+   line(knee,lower,[[s*.076,-.175,-.219],[s*.054,-.204,-.262],[s*.032,-.209,-.298]],.013,9);
+   for(let k=0;k<14;k++){
+    const v=k/14;
+    line(leg,gold,[[s*(.04+.215*v),.061,-.064*v],[s*(.08+.19*v),.096,-.062*v],[s*(.054+.222*v),.11+.018*Math.sin(k),-.088*v]],.002,3);
+   }
+   if(j===3){leg.scale.setScalar(.45);leg.position.set(s*.103,.144,-.25);leg.rotation.y=-s*.74;continue;}
+   leg.name='kiwa-leg';
+   upd.push((t,q)=>{
+    const phase=t*3.59+j*1.81+s*1.57;
+    leg.rotation.y=s*.106*q*Math.sin(phase);
+    knee.rotation.x=.17*q*Math.max(0,Math.cos(phase));
+   });
   }
-  const arm=joint(g,s*.250,.173,.264);
-  line(arm,shell,[[0,0,0],[s*.262,.058,.062],[s*.343,.072,.257],[s*.369,.069,.524]],.083,16);
-  const hand=joint(arm,s*.368,.069,.523);
-  ell(hand,clawMat,[0,.009,.109],[.092,.059,.176]);
-  line(hand,shell,[[s*.056,.014,.177],[s*.065,.024,.287],[s*.019,.004,.354]],.047,13);
-  const thumb=joint(hand,-s*.047,0,.172);
-  line(thumb,shell,[[0,0,0],[-s*.041,.013,.101],[s*.043,-.005,.163]],.036,12);
-  for(let i=0;i<76;i++){
-   const a=i*2.399963,b=i/76,z=.08+b*.665,x=s*(.253+.115*Math.min(1,b*1.8)+.066*Math.cos(a)),y=.074+.064*Math.sin(a);
-   line(arm,hair,[[x,y,z],[x+s*(.033+.018*Math.sin(i)),y+.021*Math.cos(a),z+.024],[x+s*(.071+.036*(.5+.5*Math.sin(i*7.4))),y+.035*Math.sin(a),z+.072]],.0038,5);
+  const arm=joint(g,s*.138,.155,.174);arm.name='kiwa-arm';
+  const path=new T.CatmullRomCurve3([[0,0,0],[s*.124,.032,.139],[s*.201,.079,.432],[s*.215,.085,.746],[s*.17,.072,.976]].map(p=>new T.Vector3(...p)));
+  make(arm,new T.TubeGeometry(path,25,.066,14),shell);
+  const hand=joint(arm,...path.getPoint(1).toArray());
+  ell(hand,cream,[0,0,.015],[.076,.057,.136]);
+  for(const j of [-1,1]){
+   const finger=joint(hand,s*j*.038,0,.085);
+   const claw=taperedSkin(finger,cream,(u,a)=>{
+    const r=.032*(1-u)**.65;
+    return [s*j*(.007*Math.sin(Math.PI*u)-.017*u*u)-r*Math.sin(a),.014*u+.78*r*Math.cos(a),.13*u];
+   },14,12);
+   claw.mesh.name='pincer';
+   upd.push((t,q)=>{finger.rotation.y=s*j*.148*q*(1+Math.sin(3.9*t));});
   }
-  upd.push((t,q)=>{arm.rotation.y=s*.22*q*Math.sin(t*2.9+s*.52);arm.rotation.x=.16*Math.sin(t*2.8);thumb.rotation.z=s*.32*Math.sin(t*5.7)*q;});
+  // Dense tapered setae share buffers, with every root placed inside the arm.
+  for(let layer=0;layer<2;layer++){
+   const v=[],idx=[];
+   for(let k=0;k<550;k++){
+    const f=(k+.4)/550,a=k*2.39996+layer*Math.PI,c=Math.cos(a),b=Math.sin(a);
+    const p=path.getPointAt(.108+.885*f);
+    const n=new T.Vector3(c,b,0).normalize(),span=.105+.087*Math.sin(k*8.31+layer)**2;
+    for(let j=0;j<4;j++){
+     const u=j/3,t=p.clone().addScaledVector(n,.052+u*span*.62);
+     t.z+=span*(.86*u-.314*u*u)+.018*Math.sin(k*1.13)*u;
+     const w=.0065*(1-u);
+     v.push([t.x-w*b,t.y+w*c,t.z],[t.x+w*b,t.y-w*c,t.z]);
+     const q=v.length-2;if(j)idx.push(q-2,q-1,q,q-1,q+1,q);
+    }
+   }
+   staticWeb(arm,layer?fuzz:gold,v,idx).name='setae';
+  }
+  upd.push((t,q)=>{arm.rotation.y=s*.056*q*Math.sin(t*2.09+s*.53);arm.rotation.x=.108*q*Math.sin(t*2.78+s*.51);});
  }
 }
 function livingScaledSnail(d,g,upd){
- const skin=mat('#514441',{roughness:.79}), scales=mat('#272929',{roughness:.7,metalness:.12,side:T.DoubleSide});
- const shell=mat('#383333',{roughness:.74,metalness:.18,side:T.DoubleSide}), lip=mat('#282323',{roughness:.68});
- const foot=joint(g);
- ell(foot,skin,[0,.091,.049],[.366,.102,.614]);ell(foot,skin,[0,.130,.394],[.196,.126,.301]);
- const angle=u=>u*2*Math.PI*3.1;
- const outer=taperedSkin(foot,shell,(u,a)=>{
-  const q=.045*Math.exp(2.22*u),theta=angle(u), tube=.023*Math.exp(2.84*u);
-  return [(.75*q+.72*tube*Math.cos(a))*Math.cos(theta),.59-.25*u+(q+.90*tube*Math.cos(a))*Math.sin(theta),-.24+.39*u+tube*.60*Math.sin(a)];
- },110,22);
- for(let k=0;k<15;k++){
-  const u=.69+.30*k/15,a=angle(u),q=.045*Math.exp(2.22*u),s=.023*Math.exp(2.84*u);
-  if(k%4===0)line(foot,lip,Array.from({length:11},(_,i)=>{const t=(i/10)*Math.PI*1.36;return [(.75*q+.724*s*Math.cos(t))*Math.cos(a),.59-.25*u+(q+.910*s*Math.cos(t))*Math.sin(a),-.24+.39*u+s*.608*Math.sin(t)];}),.005,12);
+ const skin=mat('#995953',{roughness:.75}),soft=mat('#523332'),base=mat('#302a2c');
+ const scales=['#564a40','#413c39','#51483d','#6d5945'].map(c=>mat(c,{roughness:.57,metalness:.22,side:T.DoubleSide}));
+ const shell=mat('#ffffff',{roughness:.39,metalness:.21,side:T.DoubleSide,vertexColors:true});
+ const foot=joint(g);foot.name='snail-foot';
+ ell(foot,base,[0,.121,.01],[.44,.154,.566]);
+ ell(foot,soft,[0,.19,.325],[.359,.146,.294]);
+ const house=joint(g,.052,-.039,-.042);house.rotation.z=.205;
+ const mantle=ell(foot,soft,[0,.252,-.007],[.403,.198,.471]);mantle.name='mantle';
+ ell(house,mat('#493d37',{roughness:.42}),[0,.50,-.039],[.403,.281,.389]);
+ const spiral=(u,a)=>{
+  const theta=(u-1)*Math.PI*5.36-1.23,k=Math.exp((u-1)*1.81);
+  const r=k*(.237+.391*Math.cos(a)),h=.979-.532*u**1.73+.407*k*Math.sin(a);
+  return [Math.sin(theta)*r,h,Math.cos(theta)*r];
+ };
+ const body=taperedSkin(house,shell,spiral,316,44).mesh;body.name='iron-shell';
+ const col=[];
+ for(let j=0;j<317;j++)for(let k=0;k<44;k++){
+  const u=j/316,base=.069+.024*Math.sin(j*2.879+.19*Math.sin(k))+.009*Math.sin(j*.811+k*.33);
+  col.push(base*(.89+.46*(1-u)),base*.78,base*.76);
  }
- for(let j=0;j<3;j++)for(let k=0;k<36;k++){
-  const a=(k+.31*j)*2*Math.PI/36,r=.86+.061*j, x=.351*Math.cos(a)*r,z=.562*Math.sin(a)*r,side=j*.022;
-  const p=joint(foot,x,.098-side,z);
-  p.rotation.y=-a+.14;
-  staticWeb(p,scales,[[0,0,.02],[.082,.003,0],[.106,.044,-.025],[.074,.071,-.038],[.009,.048,-.025]],[0,1,4,1,2,4,2,3,4]);
+ body.geometry.setAttribute('color',new T.Float32BufferAttribute(col,3));
+ const rim=Array.from({length:49},(_,k)=>spiral(1,k*Math.PI/24));
+ line(house,base,rim,.019,52);
+ for(let j=0;j<18;j++){
+  const u=.685+.0173*j;
+  line(house,scales[j%3],Array.from({length:14},(_,k)=>spiral(u,k*.154-.664)),.004,16);
  }
- const feelers=[];
+ ell(foot,skin,[0,.248,.461],[.164,.082,.164]);
+ const shield=new T.SphereGeometry(1,10,6);
+ for(let j=0;j<6;j++)for(let k=0;k<46;k++){
+  const a=(k+.40*j)*Math.PI/23,r=.788+.047*j;
+  const p=joint(foot,.428*r*Math.cos(a),.271-.042*j,.551*r*Math.sin(a));
+  p.rotation.y=-a+.28;
+  const variation=.01*Math.sin(13*j+k*8.37);
+  const plate=make(p,shield,scales[(k+j*3)%4],[.028,0,0],[.078+variation,.017,.042]);
+  plate.rotation.z=-.64+.15*Math.cos(k);plate.name='sclerite';
+ }
  for(const s of [-1,1]){
-  const b=joint(foot,s*.118,.199,.487);line(b,skin,[[0,0,0],[s*.036,.095,.087],[s*.105,.108,.188]],.017,17);feelers.push(b);
+  const b=joint(foot,s*.108,.255,.548);
+  line(b,skin,[[0,0,0],[s*.039,.056,.115],[s*.131,.058,.185]],.018,17);
+  upd.push((t,q)=>{b.rotation.y=s*.266*q*Math.sin(t*2.37+s);b.rotation.x=.138*Math.sin(t*2.56+s*.7);});
  }
- upd.push((t,q)=>{foot.position.z=.046*q*Math.sin(t*1.6);foot.scale.z=1+.036*Math.sin(t*2.31);for(let i=0;i<2;i++)feelers[i].rotation.x=.15*Math.sin(t*2.5+i*.70);});
+ upd.push((t,q)=>{
+  foot.position.z=.015*q*Math.sin(t*2.04);
+  foot.scale.z=1+.028*Math.sin(t*3.24);
+  house.rotation.x=.019*Math.sin(t*2.02);
+ });
 }
+// Cetacean section profiles use (z, half width, half height, centre height).
 function livingWhales(d,g,upd){
- const orca=d.variant==='orca', root=joint(g);
- const material=mat('#d1d1cf',{vertexColors:true,roughness:.57,side:T.DoubleSide}), c0=mat(orca?'#203240':'#626d73',{roughness:.64,side:T.DoubleSide});
- const skin=spindle(root,material,orca?[[-1.365,0,0],[-1.19,.070,.084],[-.91,.135,.12],[-.53,.266,.225],[-.244,.332,.276],[0,.360,.289],[.30,.347,.280],[.53,.295,.251],[.74,.257,.221,.017],[.94,.179,.162,.026],[1.08,.098,.092,-.004],[1.164,0,0,-.010]]:[[-1.51,0,0],[-1.27,.063,.052],[-.93,.123,.089],[-.611,.208,.153],[-.27,.288,.212],[.06,.330,.270],[.362,.364,.311],[.635,.355,.333,.058],[.868,.338,.331,.069],[1.07,.329,.32,.053],[1.209,.298,.281,.044],[1.310,.220,.210,.021],[1.34,0,0,.031]],64);
- // Material color lives on the continuous skin rather than off-body white meshes.
- const p=skin.geometry.attributes.position,c=skin.geometry.attributes.color;
- const black=new T.Color('#1a2530'),white=new T.Color('#e7e3da'),sg=new T.Color('#6e828e'),dull=new T.Color('#50616c'),cc=new T.Color();
+ const orca=d.variant==='orca',skin=mat('#ffffff',{vertexColors:true,roughness:orca?.39:.62});
+ const ink=mat(orca?'#181d24':'#605f5a',{roughness:.5,side:T.DoubleSide});
+ const eyeRim=mat(orca?'#44494c':'#746e67'),lip=mat('#27282c');
+ const stations=orca?[
+  [-1.335,0,0,0],[-1.292,.063,.036,0],[-1.2,.077,.072,0],[-.95,.102,.109,.011],
+  [-.77,.145,.153,.026],[-.52,.211,.215,.023],[-.19,.262,.273,.017],[.19,.266,.281,.005],
+  [.459,.25,.262,.009],[.71,.22,.208,.021],[.924,.17,.152,.017],[1.12,.107,.103,0],
+  [1.2,.059,.066,-.018],[1.24,0,0,-.017]
+ ]:[
+  [-1.361,0,0,0],[-1.266,.065,.044,0],[-.99,.086,.08,0],[-.73,.126,.122,-.003],
+  [-.48,.18,.172,-.005],[-.21,.213,.209,0],[.091,.227,.241,.012],[.405,.225,.241,.026],
+  [.67,.233,.224,.056],[.94,.232,.221,.068],[1.21,.223,.214,.075],[1.336,.19,.198,.073],
+  [1.402,.121,.145,.067],[1.434,.056,.087,.063],[1.447,0,0,.063]
+ ];
+ const field=st=>new T.CatmullRomCurve3(st.map(([,w,h,y])=>new T.Vector3(w,h,y)),false,'catmullrom',.48);
+ const profile=field(stations),start=stations[0][0],end=stations.at(-1)[0];
+ const section=z=>{
+  z=T.MathUtils.clamp(z,start,end);
+  let j=0;while(j<stations.length-2&&z>stations[j+1][0])j++;
+  return profile.getPoint((j+(z-stations[j][0])/(stations[j+1][0]-stations[j][0]))/(stations.length-1));
+ };
+ const rows=188,sides=80;
+ const trunk=taperedSkin(g,skin,(u,a)=>{
+  const z=T.MathUtils.lerp(start,end,u),p=section(z);
+  const fold=orca?0:.0045*Math.sin(a)**4*Math.sin(96*z+3.1*Math.cos(a*3))*Math.max(0,1-Math.abs(z+.026)*1.86);
+  return [-(p.x+fold)*Math.sin(a),p.z+p.y*Math.cos(a),z];
+ },rows,sides).mesh;
+ trunk.name='cetacean-body';
+ const white=new T.Color('#dbd8cf'),black=new T.Color('#171c22'),saddle=new T.Color('#777a81'),grey=new T.Color('#585854');
+ const p=trunk.geometry.attributes.position,colors=[];
  for(let i=0;i<p.count;i++){
-  const x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+  const x=p.getX(i),y=p.getY(i),z=p.getZ(i),a=(i%sides)*Math.PI*2/sides,k=Math.cos(a);
+  const c=orca?black.clone():grey.clone().multiplyScalar(1.03-.23*k+.044*Math.sin(71*z+Math.sin(a*7))+.027*Math.cos(i*8.1));
   if(orca){
-   const eyePatch=((z-.634)/.185)**2+((y-.102)/.103)**2<1&&Math.abs(x)>.17;
-   const belly=y<-.19+Math.max(0,z-.62)*.24||z<-.24&&z>-.81&&y<-.155+(.37-Math.abs(z+.47))*.28;
-   const saddle=z<.10&&z>-.363&&y>.126&&((z+.121)/.29)**2+((y-.222)/.092)**2<1;
-   cc.copy(eyePatch||belly?white:saddle?sg:black);
-  }else cc.copy(dull).multiplyScalar(1.06+.11*Math.sin(i*.051)+.15*Math.max(-.25,-y));
-  c.setXYZ(i,cc.r,cc.g,cc.b);
- }
- c.needsUpdate=true;
- const tailRoot=joint(root,0,-.003,orca?-1.242:-1.391);
- for(const s of [-1,1]){
-  const fl=staticWeb(tailRoot,c0,[[0,.022,.08],[s*.22,.030,.093],[s*.458,.025,.051],[s*(orca?.72:.78),.053,-.066],[s*.439,.026,-.267],[s*.192,.012,-.293],[0,0,-.225]],[0,1,6,1,5,6,1,2,5,2,3,4,2,4,5]);
-  line(tailRoot,c0,[[0,.022,.080],[s*.22,.03,.093],[s*.458,.025,.051],[s*(orca?.72:.78),.053,-.066]],.034,18);
-  const b=joint(root,s*.266,-.150,orca?.408:.305);
-  staticWeb(b,c0,[[0,.019,.08],[s*.25,-.031,.021],[s*.402,-.126,-.14],[s*.367,-.162,-.311],[s*.261,-.110,-.424],[s*.093,-.045,-.309],[0,-.008,-.233]],[0,1,6,1,5,6,1,2,5,2,3,4,2,4,5]);
-  line(b,c0,[[0,.019,.08],[s*.25,-.031,.021],[s*.402,-.126,-.14],[s*.367,-.162,-.311]],.040,17);
-  ell(root,eye,[s*(orca?.238:.328),orca?.037:-.105,orca?.823:.616],[.021,.028,.026]);
-  if(!orca){
-   line(root,c0,[[s*.029,-.178,1.165],[s*.123,-.213,1.043],[s*.208,-.239,.807],[s*.230,-.223,.620]],.024,19);
-   for(let i=0;i<7;i++){
-    const z=-.593+i*.143;line(root,mat('#454f57',{roughness:.74}),[[s*(.199+.013*i),.090,z],[s*(.218+.016*i),.005,z-.03],[s*(.196+.007*i),-.078,z+.025]],.007,9);
-   }
+   const patch=((z-.838)/.132)**2+((y-.049+.16*(z-.838))/.041)**2;
+   const blend=T.MathUtils.smoothstep(z,.33,.82),b=section(z);
+   const border=T.MathUtils.lerp(b.z-b.y*(.72+.09*Math.sin(6*z)),-.037+.06*(z-.70),blend);
+   const belly=(1-T.MathUtils.smoothstep(y,border-.014,border+.014))*T.MathUtils.smoothstep(z,-1.06,-.83);
+   const flank=((z+.376)/.266)**2+((y+.139+.14*(z+.376))/.069)**2;
+   const marking=((z+.235-.36*(y-.15))/.147)**2+((y-.198)/.119)**2;
+   c.lerp(saddle,(1-T.MathUtils.smoothstep(marking,.73,1.21))*T.MathUtils.smoothstep(Math.abs(x),.059,.163));
+   c.lerp(white,Math.max(belly,1-T.MathUtils.smoothstep(flank,.68,1.28),1-T.MathUtils.smoothstep(patch,.73,1.26)));
   }
-  upd.push((t,q)=>{b.rotation.z=s*.12*q*Math.sin(t*2.76);});
+  colors.push(c.r,c.g,c.b);
+ }
+ trunk.geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+ const ridge=[];
+ const tailZ=-1.272,flukes=joint(g,0,0,tailZ);flukes.name='fluke-joint';
+ for(const s of [-1,1]){
+  const fluke=taperedSkin(flukes,ink,(u,a)=>{
+   const w=(orca?.155:.167)*(1-u**2)**.72*(.52+.48*Math.min(1,u*6));
+   return [s*u*(orca?.466:.433),.037*u*u+.037*(1-u**1.5)*Math.sin(a),-.013-.19*u**1.81+w*Math.cos(a)];
+  },46,22).mesh;
+  fluke.name='fluke-lobe';
+  const fin=joint(g,s*(orca?.167:.161),orca?-.104:-.082,orca?.627:.424);fin.name='whale-flipper';
+  taperedSkin(fin,ink,(u,a)=>{
+   const breadth=(orca?.202:.075)*Math.sin(Math.PI*u)**.61;
+   return [s*(u*(orca?.349:.223)+.037*Math.cos(a)*Math.sin(u*Math.PI)),(orca?-.305:-.075)*u+.045*Math.sin(Math.PI*u)*Math.cos(a),
+    -u*.218+breadth*Math.sin(a)];
+  },38,20);
+  const z=orca?.977:.652,y=orca?.015:-.058,b=section(z);
+  const x=b.x*Math.sqrt(1-((y-b.z)/b.y)**2);
+  ell(g,eyeRim,[s*x,y,z],[.013,.021,.032]);
+  ell(g,eye,[s*(x+.007),y,z+.003],[.014,.011,.021]);
+  if(orca){
+   const mouth=Array.from({length:22},(_,i)=>{
+    const z=.82+.417*i/21,b=section(z),y=-.037+.06*(z-.70);
+    return [s*b.x*Math.sqrt(Math.max(0,1-((y-b.z)/b.y)**2)),y,z];
+   });
+   line(g,lip,mouth,.005,28);
+  }else{
+   line(g,lip,[[s*.115,-.13,.674],[s*.064,-.143,.875],[s*.043,-.129,1.145],[s*.014,-.112,1.263]],.008,26);
+  }
+  upd.push((t,q)=>{fin.rotation.z=s*.13*q*Math.sin(t*2.29);});
  }
  if(orca){
-   panel(root,c0,[[.226,.206],[.089,.762],[-.025,1.033],[-.145,.855],[-.19,.526],[-.382,.257],[-.479,.222]]).rotation.y=Math.PI/2;
+  const dorsal=taperedSkin(g,ink,(u,a)=>{
+   const w=.243*(1-.68*u**.38)*Math.sqrt(1-u**8);
+   return [.043*(1-u**2)*Math.sin(a),.221+.551*u,-.034-.096*u+w*Math.cos(a)];
+  },48,26).mesh;dorsal.name='dorsal';
  }else{
-   panel(root,c0,[[.086,.19],[-.105,.297],[-.237,.323],[-.392,.26],[-.637,.161],[-.82,.118]]).rotation.y=Math.PI/2;
-   ell(root,eye,[-.151,.305,1.037],[.081,.020,.043]);
+  deepLoft(g,mat('#716e67'),[[.433,0,0,-.075],[.554,.122,.061,-.118],[.721,.106,.047,-.154],[1,.059,.034,-.155],[1.22,.044,.022,-.14],[1.274,0,0,-.12]]).name='mandible';
+  const hump=ell(g,ink,[0,.178,-.226],[.064,.067,.115]);
+  ridge.push([hump,.178]);
+  for(let j=0;j<5;j++){
+   const z=-.399-j*.083,h=section(z);
+   const y=h.z+h.y-.017;
+   ridge.push([ell(g,ink,[0,y,z],[.038,.035-.002*j,.056]),y]);
+  }
  }
- upd.push((t,q)=>{tailRoot.rotation.x=.24*q*Math.sin(t*3.71);root.rotation.x=.067*Math.sin(t*1.91);});
+ const hole=orca?[0,.24,.695]:[-.064,.272,1.218];
+ ell(g,lip,hole,orca?[.036,.011,.022]:[.043,.013,.061]).name='blowhole';
+ const rest=p.array.slice();
+ upd.push((t,q)=>{
+  const amp=q*(orca?.247:.184),freq=orca?3.51:2.41;
+  const bend=z=>amp*Math.max(0,(-z-.14)/1.132)**2*Math.sin(t*freq+z*2.28);
+  for(let i=0;i<p.count;i++)p.setY(i,rest[3*i+1]+bend(rest[3*i+2]));
+  p.needsUpdate=true;trunk.geometry.computeVertexNormals();trunk.geometry.computeBoundingBox();trunk.geometry.computeBoundingSphere();
+  for(const [m,y] of ridge){m.name='knuckle';m.position.y=y+bend(m.position.z);}
+  flukes.position.y=bend(tailZ);flukes.rotation.x=-Math.atan((bend(tailZ+.01)-bend(tailZ))/.01)*.71;
+ });
 }
 // Rest pose along +Z. The two feeding tentacles extend beyond the eight arms.
 function architeuthis(g,upd){
@@ -1427,5 +1553,5 @@ export function buildLivingDraft(d){
  case 'benthic':benthic(d,group,skin,fin,updates);break;
  default:throw new Error('Unsupported living draft '+d.family);
  }
- return {group,update(t,act='cruise'){const q=act==='attack_surge'?1:act==='idle_swim'?.35:.65;for(const f of updates)f(t,q,act);if(!['SV013','SV014'].includes(d.id))group.rotation.z=.023*Math.sin(t*1.7);}};
+ return {group,update(t,act='cruise'){const q=act==='attack_surge'?1:act==='idle_swim'?.35:.65;for(const f of updates)f(t,q,act);if(!['SV013','SV014','SV017','SV018'].includes(d.id))group.rotation.z=.023*Math.sin(t*1.7);}};
 }

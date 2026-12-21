@@ -333,3 +333,28 @@
 
 - 5,633 s thay mũ, thùy và 12 xúc tu · 6,080 s làm tròn mũ và tăng độ rõ đầu xúc tu. Đối chiếu hình Periphylla có mũ ngang rộng hơn chiều cao phần vòm. Mẫu rộng 0,91 trên chiều cao vòm 0,66, thước 22 cm đo cả xúc tu. Kiểm 12 xúc tu tại 39 tiết diện tương ứng qua 96 tư thế, khoảng hở nhỏ nhất đo được 0,0844 đơn vị. FAST CPU 6.08 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv015). Mũ trong có gờ và lõi đỏ, ánh rìa dịch liên tục, thấy bóng ở dưới các thùy. Xúc tu chồng hình chiếu lúc nghiêng. Chưa mô phỏng phát quang tự vệ hoặc khúc xạ.
 - Đã qua test-assets SV011 SV012 SV013 SV014 SV015 SV016 SV002 SV003 SV004 SV005 SV006 SV007 SV008 SV009 SV010 SV021 SV071 và test-ocean. Qua thêm test-assets toàn kho. Trên nhánh có 42 mã đạt gồm 8 DH, 114 cần sửa hoặc kiểm, 5 chờ nghe. BC018 đạt riêng ở [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17), chưa gộp. Tính cả nhánh đó có 43 đạt và 113 cần sửa hoặc kiểm. Lô kế SV016, SV017, SV018, SV022, SV023. API 0.
+
+### Lô 8 · SV016
+
+- 6,486 s thay đĩa và xúc tu · 14,606 s tăng sáng xúc tu dài. Chọn dáng Atolla wyvillei, 20 xúc tu ngắn và một xúc tu dài, khác A. reynoldsi. Dài nhất khoảng 1,76 trên đường kính chuông 1,12 đơn vị. Chiều cao minh họa 12 cm tính cả xúc tu. Khoảng hở tại 41 tiết diện tương ứng tối thiểu 0,092 qua 96 tư thế. FAST CPU 7.13 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv016). Chuông đỏ dẹt co theo nhịp, viền sáng nổi các gờ, thấy bóng lõi qua lớp ngoài. Xúc tu dài nằm trọn khung, có chồng hình chiếu lúc nghiêng. Chưa mô phỏng phát quang.
+- Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Đã đồng bộ main sau [#17](https://github.com/thuexemayhanoi/bian-daiduong/pull/17) BC018 ở 1149e9d. Render kiểm lại SV016–018, 3 JPG và 72 PNG khớp từng byte sau đồng bộ.
+
+### Lô 8 · SV017
+
+- 10,905 s thay càng, tơ và giáp · 6,140 s sửa chân cuối và đèn · 9,126 s nới sợi tơ và phân vùng mai. Đối chiếu Kiwa hirsuta nhìn từ lưng. Mai 0,87 trên chiều dài khoảng 1,9 đơn vị tới đầu càng, cỡ hai phần năm như ảnh. Thước 14 cm tính cả càng. Ba đôi chân lớn, đôi cuối thu nhỏ. Hai càng có tổng 2.200 sợi. Hộp bao hai ngón mỗi càng cách tối thiểu 0,01198 qua 96 tư thế. FAST CPU 5.306 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv017). Đèn bù thấp giữ sắc ngà, thấy bóng các chân dưới giáp. Càng và chân lệch pha, hai chùm tơ vẫn tách khi xoay. Tơ mảnh còn lấp lánh ở đầu, bước tại chỗ.
+- Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Chi phí API 0.
+
+### Lô 8 · SV018
+
+- 20,865 s thay vỏ, còn hở thân · 11,913 s đỡ vỏ bằng màng áo và sửa mặt · 11,651 s hạ vỏ, giảm đầu, sửa vảy. So ảnh Chrysomallon squamiferum, dạng vỏ thấp tròn gần bằng bề ngang chân, gờ xoắn quanh đỉnh. Chân rộng khoảng 0,88 và lõi vỏ 0,81 đơn vị. 276 vảy, qua 96 tư thế có ít nhất 1.138 đỉnh của vỏ nằm trong khối màng áo. FAST CPU 11.303 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv018). Vỏ tối có gân bắt viền sáng, bóng dưới mép vỏ và từng hàng vảy. Râu và chân chuyển động nhỏ tại chỗ, má còn đơn giản. Chỉ thể hiện biến thể vỏ tối.
+- Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Chi phí API 0.
+
+### Lô 8 · SV022
+
+- 5,843 s dựng lại thân và vây, ranh giới dưới hàm bị gãy · 5,612 s hòa đường bụng và yên, giới hạn nội suy ở hai đầu thân sau lỗi đọc ngoài miền. Dáng đực với vây lưng cao lộ ra khoảng 0,49 trên chiều dài 2,72 đơn vị, vây ngực bản rộng, đốm sau mắt tách yên lưng. Kiểm tia hai chiều qua hai gốc vây ngực và gốc đuôi đạt 288/288 ở 96 tư thế. FAST CPU 5.612 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv022). Mảng mắt trắng và yên xám tách rõ trên da sẫm có phản quang. Bóng dưới chân vây giữ rõ đường bụng. Đuôi đập dọc, vây lưng đứng, biên mảng mắt còn hơi răng cưa khi nhìn sát.
+- Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Chi phí API 0.
+
+### Lô 8 · SV023
+
+- 4,897 s dựng lại trán và hàm, thêm nếp da · 5,144 s hạ gù và buộc theo đường cong thân. Phần đầu tới mắt khoảng 0,80 trên chiều dài 2,93 đơn vị. Lỗ thở phía trước lệch trái. Kiểm 864/864 điểm bám qua 96 tư thế bằng tia hai chiều cho cặp vây, gốc đuôi và sáu gù. FAST CPU 5.144 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv023). Trán vuông, hàm dưới hẹp. Ánh lướt trên thân xám làm rõ nếp da, bóng phía dưới còn thấy mắt và mép hàm. Hàng gù đi theo đuôi, nhịp nếp da còn đều.
+- Đã qua test-assets SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018 và test-ocean. Đã chạy thêm test-assets đủ 161 mã. Tính cả lô này có 48 đạt, 108 cần sửa hoặc kiểm, 5 chờ nghe. Tiếp theo SV025–029. API 0.
