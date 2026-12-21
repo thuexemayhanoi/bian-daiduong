@@ -885,23 +885,55 @@ export function buildSetDraft(def) {
     }
     if(p==='brine'){
       // Mottled low beach around a highly local sharp halocline, no dry retaining wall.
+      const soft=d.brineStyle==='soft-interface';
       const edge=a=>1+.034*Math.sin(a*4)+.076*Math.cos(a*3+.6)+.016*Math.sin(11*a);
       const rr=(x,z)=>Math.hypot(x*.87,z*1.27),a0=(x,z)=>Math.atan2(z*1.27,x*.87);
       plane(tone(0),0,root,(x,z)=>-.36+.13*Math.exp(-((rr(x,z)-6.1*edge(a0(x,z)))**2)/.68)+.09*Math.sin(.81*x)*Math.cos(.69*z));
-      const shape=new T.Shape();
-      for(let k=0;k<84;k++){
-        const a=k*6.283/84,r=edge(a)*6.12,u=Math.cos(a)*r/ .87,v=Math.sin(a)*r/1.27;
-        if(k)shape.lineTo(u,v);else shape.moveTo(u,v);
-      }shape.closePath();
-      const surface=new T.ShapeGeometry(shape);surface.rotateX(-Math.PI/2);
-      const m=mesh(surface,tone(3),0,-.152,0);
-      m.material=new T.MeshStandardMaterial({color:'#3b5055',roughness:.29,metalness:.13});
-      const prof=[];
-      for(let k=0;k<=126;k++){
-        const a=k*6.283185307/126,r=6.12*edge(a);
-        prof.push([Math.cos(a)*r/.87,-.136+.006*Math.sin(11*a),Math.sin(a)*r/1.27]);
+      if(soft){
+        // CGI tonal boundary, not physical refraction or a salinity measurement.
+        const ns=96,nr=24,pos=[],rgb=[],tri=[],rim=new T.Color('#667a71'),deep=new T.Color('#344e55'),c=new T.Color();
+        for(let j=0;j<=nr;j++)for(let k=0;k<ns;k++){
+          const a=k*2*Math.PI/ns,f=Math.max(.0001,j/nr),r=edge(a)*6.12*f;
+          const x=Math.cos(a)*r/.87,z=Math.sin(a)*r/1.27;
+          pos.push(x,0,z);
+          const cloud=.08*(1+Math.cos(.85*x+.42*z)*Math.sin(1.35*z-.21*x));
+          const lip=Math.exp(-((f-.927)**2)/(.0011+.001*(.5+.5*Math.sin(3*a))));
+          c.copy(deep).lerp(rim,.10+cloud+lip*(.24+.13*Math.cos(5*a-.9))).toArray(rgb,rgb.length);
+          if(j<nr){
+            const i=j*ns+k,h=j*ns+(k+1)%ns;
+            tri.push(i,h,i+ns,h,h+ns,i+ns);
+          }
+        }
+        const g=new T.BufferGeometry();
+        g.setAttribute('position',new T.Float32BufferAttribute(pos,3));
+        g.setAttribute('color',new T.Float32BufferAttribute(rgb,3));g.setIndex(tri);g.computeVertexNormals();
+        const m=new T.Mesh(g,new T.MeshStandardMaterial({vertexColors:true,roughness:.44,metalness:0}));
+        m.position.y=-.152;m.receiveShadow=true;root.add(m);
+        // Restrained micro-surface movement, tapering out at the shoreline.
+        const attr=g.attributes.position;
+        updates.push(t=>{
+          for(let j=0;j<=nr;j++)for(let k=0;k<ns;k++){
+            const i=j*ns+k,f=j/nr,x=pos[3*i],z=pos[3*i+2];
+            attr.setY(i,(1-f*f)*(.007*Math.sin(x*2+z*1.35-t*.52)+.004*Math.sin(z*2.5-x*.63+t*.37)));
+          }
+          attr.needsUpdate=true;g.computeVertexNormals();
+        });
+      }else{
+        const shape=new T.Shape();
+        for(let k=0;k<84;k++){
+          const a=k*6.283/84,r=edge(a)*6.12,u=Math.cos(a)*r/ .87,v=Math.sin(a)*r/1.27;
+          if(k)shape.lineTo(u,v);else shape.moveTo(u,v);
+        }shape.closePath();
+        const surface=new T.ShapeGeometry(shape);surface.rotateX(-Math.PI/2);
+        const m=mesh(surface,tone(3),0,-.152,0);
+        m.material=new T.MeshStandardMaterial({color:'#3b5055',roughness:.29,metalness:.13});
+        const prof=[];
+        for(let k=0;k<=126;k++){
+          const a=k*6.283185307/126,r=6.12*edge(a);
+          prof.push([Math.cos(a)*r/.87,-.136+.006*Math.sin(11*a),Math.sin(a)*r/1.27]);
+        }
+        line('#7b938b',prof,.020,root,true,.48);
       }
-      line('#7b938b',prof,.020,root,true,.48);
       for(let i=0;i<69;i++){
         const a=R()*6.283,r=6.13*edge(a)+R()*.33,x=Math.cos(a)*r/.87,z=Math.sin(a)*r/1.27,s=.057+R()*.166;
         const v=ell(i%3===0?'#7f8b77':'#939288',x,-.145+R()*.05,z,s,.026+R()*.046,s*.49);v.rotation.y=-a;

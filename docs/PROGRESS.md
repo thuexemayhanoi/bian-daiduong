@@ -189,3 +189,6 @@
 
 ### Dot 21/12, lượt 13:30 · BC025 núi ngầm
 - Bổ sung gờ địa hình, phân biệt mặt đá và chân dốc lắng đọng. Đã mở ba góc trước/sau và chuỗi kiểm 24 khung trên main 0a1803b ghép bản sửa cục bộ. Test-assets BC025/BC027 (nhánh Dot), BC025/BC018 (main thử nghiệm), test-ocean 27 preset PASS kỹ thuật. Lưới 16.882 → 30.322 tam giác/góc. Tỷ lệ, chất đá cận cảnh và tích hợp chưa đạt; không đổi trạng thái QA. [Bằng chứng](assets/BC025.md). API 0.
+
+### Dot 21/12, lượt 14:30 · BC024 hồ nước mặn đáy biển
+- Đổi viền thành chuyển sắc trên lưới nước, thêm gợn nhỏ có biên cố định. Đã mở 3 góc trước/sau và 24 khung chẩn đoán từ main 0a1803b ghép patch cục bộ. 16.502 → 15.988 tam giác/góc. Test-assets BC024/BC025 trên Dot, BC024/BC018 trên bản main thử nghiệm, test-ocean 27 cấu hình đều PASS kỹ thuật. Sỏi, tỷ lệ/khúc xạ và tích hợp cảnh vẫn chưa đạt; không đổi trạng thái QA. [Bằng chứng](assets/BC024.md). API 0.

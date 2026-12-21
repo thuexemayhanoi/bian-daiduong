@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "HỒ BRINE · giao diện tỉ trọng minh họa",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "dot-draft-soft-interface",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "brine",
+    "brineStyle": "soft-interface",
     "seed": 71500,
     "background": "#233b4b",
     "colors": [
