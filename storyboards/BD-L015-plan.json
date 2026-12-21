@@ -1,0 +1,388 @@
+{
+  "id": "BD-L015",
+  "sequence": 19,
+  "title": "Sứa vương miện và những tín hiệu ánh sáng trong đêm",
+  "target_seconds": 900,
+  "voice": "Thiện Minh",
+  "assets": [
+    "SV015",
+    "BC004",
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT006",
+    "DH002",
+    "DH005",
+    "DH006",
+    "DH007"
+  ],
+  "source_resolution": "960x540 15fps; upscale/repeat to 1080p30",
+  "visuals": "real rendered 3D plates 8s, each with camera orbit/dolly & pulsing rig; diagrams static explicitly labelled. No actual footage.",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Ánh sáng bật lên giữa biển tối",
+      "approx_start_seconds": 0.0,
+      "approx_end_seconds": 69.231,
+      "source_sequence": [
+        "hero0",
+        "flash0",
+        "ident",
+        "hero1",
+        "wave0",
+        "drift0",
+        "spark0",
+        "hero2"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004",
+        "l005",
+        "l006"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Đại dương chuyển từ xanh sang đen",
+      "approx_start_seconds": 69.231,
+      "approx_end_seconds": 138.462,
+      "source_sequence": [
+        "drift0",
+        "dark0",
+        "depth",
+        "hero2",
+        "drift1",
+        "dark1",
+        "rise0",
+        "hero3"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l007",
+        "l008",
+        "l009",
+        "l010",
+        "l011",
+        "l012",
+        "l013"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Một chiếc chuông có vành vương miện",
+      "approx_start_seconds": 138.462,
+      "approx_end_seconds": 207.692,
+      "source_sequence": [
+        "groove0",
+        "oral0",
+        "body",
+        "groove1",
+        "hero3",
+        "groove2",
+        "oral1",
+        "rise1"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l014",
+        "l015",
+        "l016",
+        "l017",
+        "l018",
+        "l019",
+        "l020",
+        "l021"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Màu đỏ trong một thế giới ít ánh đỏ",
+      "approx_start_seconds": 207.692,
+      "approx_end_seconds": 276.923,
+      "source_sequence": [
+        "dark0",
+        "hero1",
+        "pigment",
+        "dark2",
+        "groove1",
+        "dark3",
+        "hero2",
+        "flash1"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l022",
+        "l023",
+        "l024",
+        "l025",
+        "l026",
+        "l027",
+        "l028"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Bơi bằng nhịp co của chiếc chuông",
+      "approx_start_seconds": 276.923,
+      "approx_end_seconds": 346.154,
+      "source_sequence": [
+        "rise0",
+        "rise1",
+        "motion",
+        "oral2",
+        "rise2",
+        "drift2",
+        "hero0",
+        "rise3"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l029",
+        "l030",
+        "l031",
+        "l032",
+        "l033",
+        "l034",
+        "l035"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Bữa ăn trong cột nước",
+      "approx_start_seconds": 346.154,
+      "approx_end_seconds": 415.385,
+      "source_sequence": [
+        "prey0",
+        "prey1",
+        "diet",
+        "rise2",
+        "prey2",
+        "groove3",
+        "prey3",
+        "oral0"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l036",
+        "l037",
+        "l038",
+        "l039",
+        "l040",
+        "l041",
+        "l042"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Hóa học đằng sau màu xanh",
+      "approx_start_seconds": 415.385,
+      "approx_end_seconds": 484.615,
+      "source_sequence": [
+        "groove2",
+        "flash0",
+        "chem",
+        "wave1",
+        "flash2",
+        "dark2",
+        "groove0",
+        "hero1"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l043",
+        "l044",
+        "l045",
+        "l046",
+        "l047",
+        "l048",
+        "l049"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Khi tín hiệu lan quanh chiếc mũ",
+      "approx_start_seconds": 484.615,
+      "approx_end_seconds": 553.846,
+      "source_sequence": [
+        "wave0",
+        "groove1",
+        "pattern",
+        "wave1",
+        "flash1",
+        "wave2",
+        "wave3",
+        "hero0"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054",
+        "l055",
+        "l056"
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "Những hạt sáng rời khỏi mép chuông",
+      "approx_start_seconds": 553.846,
+      "approx_end_seconds": 623.077,
+      "source_sequence": [
+        "spark0",
+        "spark1",
+        "particles",
+        "spark2",
+        "groove3",
+        "spark3",
+        "dark3",
+        "wave0"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l057",
+        "l058",
+        "l059",
+        "l060",
+        "l061",
+        "l062",
+        "l063"
+      ]
+    },
+    {
+      "id": "c09",
+      "title": "Phát sáng để làm gì?",
+      "approx_start_seconds": 623.077,
+      "approx_end_seconds": 692.308,
+      "source_sequence": [
+        "dark3",
+        "flash2",
+        "defense",
+        "wave2",
+        "hero2",
+        "spark2",
+        "flash3",
+        "dark2"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l064",
+        "l065",
+        "l066",
+        "l067",
+        "l068",
+        "l069",
+        "l070"
+      ]
+    },
+    {
+      "id": "c10",
+      "title": "Đêm ở một vịnh hẹp của Na Uy",
+      "approx_start_seconds": 692.308,
+      "approx_end_seconds": 761.538,
+      "source_sequence": [
+        "drift2",
+        "rise2",
+        "fjord",
+        "dark1",
+        "rise3",
+        "drift3",
+        "hero3",
+        "dark2"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l071",
+        "l072",
+        "l073",
+        "l074",
+        "l075",
+        "l076",
+        "l077"
+      ]
+    },
+    {
+      "id": "c11",
+      "title": "Một vòng đời không cần bám đáy",
+      "approx_start_seconds": 761.538,
+      "approx_end_seconds": 830.769,
+      "source_sequence": [
+        "hero0",
+        "groove0",
+        "cycle",
+        "oral3",
+        "rise0",
+        "drift1",
+        "groove2",
+        "hero1"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l078",
+        "l079",
+        "l080",
+        "l081",
+        "l082",
+        "l083",
+        "l084"
+      ]
+    },
+    {
+      "id": "c12",
+      "title": "Điều còn lại sau ánh chớp",
+      "approx_start_seconds": 830.769,
+      "approx_end_seconds": 900.0,
+      "source_sequence": [
+        "hero2",
+        "wave3",
+        "sources",
+        "spark3",
+        "rise3",
+        "dark3",
+        "hero1",
+        "sources"
+      ],
+      "camera": "orbit/dolly within water column; macro for anatomy and light, actual rig motion, no sun rays",
+      "light": "ROV-style light or dim light; slow conceptual emitted light for flash/wave/spark",
+      "audio": "original ambient cues / ducked BGM / Thiện Minh voice",
+      "voice_lines": [
+        "l085",
+        "l086",
+        "l087",
+        "l088",
+        "l089",
+        "l090",
+        "l091"
+      ]
+    }
+  ]
+}

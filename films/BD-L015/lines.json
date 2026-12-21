@@ -1,0 +1,575 @@
+{
+  "id": "BD-L015",
+  "title": "Sứa vương miện và những tín hiệu ánh sáng trong đêm",
+  "voice": "Thiện Minh",
+  "status": "research verified / editorial HOLD",
+  "chapters": {
+    "c00": "Ánh sáng bật lên giữa biển tối",
+    "c01": "Đại dương chuyển từ xanh sang đen",
+    "c02": "Một chiếc chuông có vành vương miện",
+    "c03": "Màu đỏ trong một thế giới ít ánh đỏ",
+    "c04": "Bơi bằng nhịp co của chiếc chuông",
+    "c05": "Bữa ăn trong cột nước",
+    "c06": "Hóa học đằng sau màu xanh",
+    "c07": "Khi tín hiệu lan quanh chiếc mũ",
+    "c08": "Những hạt sáng rời khỏi mép chuông",
+    "c09": "Phát sáng để làm gì?",
+    "c10": "Đêm ở một vịnh hẹp của Na Uy",
+    "c11": "Một vòng đời không cần bám đáy",
+    "c12": "Điều còn lại sau ánh chớp"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Giữa biển sâu, một chiếc chuông đỏ sẫm lặng lẽ co lại. Khi chịu kích thích, trên cơ thể trong mờ ấy có thể xuất hiện những đốm ánh sáng xanh. Tại sao một sinh vật tránh ánh sáng lại tự tạo ra ánh sáng?",
+      "sub": "Giữa biển sâu, một chiếc chuông đỏ sẫm lặng lẽ co lại. Khi chịu kích thích, trên cơ thể trong mờ ấy có thể xuất hiện những đốm ánh sáng xanh. Tại sao một sinh vật tránh ánh sáng lại tự tạo ra ánh sáng?"
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Trong phim này, chúng ta tìm hiểu sứa vương miện, tên khoa học là Pe-ri-fi-la pe-ri-fi-la. Nó còn được gọi là sứa mũ sắt. Hình dạng của chiếc chuông giống một chiếc mũ hơn là chiếc đĩa phẳng.",
+      "sub": "Trong phim này, chúng ta tìm hiểu sứa vương miện, tên khoa học là Periphylla periphylla. Nó còn được gọi là sứa mũ sắt. Hình dạng của chiếc chuông giống một chiếc mũ hơn là chiếc đĩa phẳng."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Chúng ta sẽ theo dõi cách chiếc chuông hoạt động, cách mười hai xúc tu bắt mồi, rồi tìm hiểu ánh sáng lan truyền trên mô sống như thế nào. Những cảnh phát sáng trong phim là mô phỏng, không phải bản ghi của chuyến lặn.",
+      "sub": "Chúng ta sẽ theo dõi cách chiếc chuông hoạt động, cách mười hai xúc tu bắt mồi, rồi tìm hiểu ánh sáng lan truyền trên mô sống như thế nào. Những cảnh phát sáng trong phim là mô phỏng, không phải bản ghi của chuyến lặn."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Bí mật nằm ở hai dạng ánh sáng hoàn toàn khác nhau. Một loại là ánh sáng mặt trời truyền xuống mặt nước. Loại còn lại được sinh vật tạo ra bằng phản ứng hóa học trong chính cơ thể.",
+      "sub": "Bí mật nằm ở hai dạng ánh sáng hoàn toàn khác nhau. Một loại là ánh sáng mặt trời truyền xuống mặt nước. Loại còn lại được sinh vật tạo ra bằng phản ứng hóa học trong chính cơ thể."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Trong bóng tối, một tín hiệu ngắn có thể trở thành dấu hiệu rất nổi bật. Nhưng nổi bật không phải lúc nào cũng có lợi. Bật sáng rồi tắt đi có thể là một chiến lược khác hẳn việc luôn phát sáng.",
+      "sub": "Trong bóng tối, một tín hiệu ngắn có thể trở thành dấu hiệu rất nổi bật. Nhưng nổi bật không phải lúc nào cũng có lợi. Bật sáng rồi tắt đi có thể là một chiến lược khác hẳn việc luôn phát sáng."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Các nhà nghiên cứu đã ghi nhận cả luồng ánh sáng trên cơ thể lẫn những hạt nhỏ phát sáng tách khỏi rìa chuông. Cách chúng giúp con sứa sống sót vẫn là câu hỏi cần tách riêng với điều đã quan sát.",
+      "sub": "Các nhà nghiên cứu đã ghi nhận cả luồng ánh sáng trên cơ thể lẫn những hạt nhỏ phát sáng tách khỏi rìa chuông. Cách chúng giúp con sứa sống sót vẫn là câu hỏi cần tách riêng với điều đã quan sát."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Để hiểu vì sao một chiếc chuông màu đỏ lại có thể lóe xanh, trước hết hãy rời khỏi mặt biển, đi qua vùng nước mờ và đến nơi ánh sáng mặt trời gần như biến mất.",
+      "sub": "Để hiểu vì sao một chiếc chuông màu đỏ lại có thể lóe xanh, trước hết hãy rời khỏi mặt biển, đi qua vùng nước mờ và đến nơi ánh sáng mặt trời gần như biến mất."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Ánh sáng đi vào nước không xuyên sâu giống như đi trong không khí. Một phần bị hấp thụ, một phần bị tán xạ. Lượng và phổ ánh sáng biến đổi theo độ sâu, độ trong của nước và điều kiện thời tiết.",
+      "sub": "Ánh sáng đi vào nước không xuyên sâu giống như đi trong không khí. Một phần bị hấp thụ, một phần bị tán xạ. Lượng và phổ ánh sáng biến đổi theo độ sâu, độ trong của nước và điều kiện thời tiết."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Ở đại dương khơi, người ta thường gọi vùng khoảng hai trăm đến một nghìn mét là tầng chạng vạng. Những con số ấy là quy ước để hình dung, không phải một bức tường vật lý dựng trong nước.",
+      "sub": "Ở đại dương khơi, người ta thường gọi vùng khoảng hai trăm đến một nghìn mét là tầng chạng vạng. Những con số ấy là quy ước để hình dung, không phải một bức tường vật lý dựng trong nước."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Tại đây, ánh sáng ban ngày còn lại quá yếu cho phần lớn quá trình quang hợp. Nhiều sinh vật vẫn có thể nhận ra sự khác biệt giữa phía trên sáng hơn và phía dưới tối hơn.",
+      "sub": "Tại đây, ánh sáng ban ngày còn lại quá yếu cho phần lớn quá trình quang hợp. Nhiều sinh vật vẫn có thể nhận ra sự khác biệt giữa phía trên sáng hơn và phía dưới tối hơn."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Sứa mũ sắt được tìm thấy ở nhiều vùng biển trên thế giới, không chỉ ở một vực thẳm nhất định. Thủy cung Mon-tơ-rây Bây ghi nhận nó từ vùng nước nông đến những nơi sâu vài nghìn mét.",
+      "sub": "Sứa mũ sắt được tìm thấy ở nhiều vùng biển trên thế giới, không chỉ ở một vực thẳm nhất định. Thủy cung Monterey Bay ghi nhận nó từ vùng nước nông đến những nơi sâu vài nghìn mét."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Trong cuộc thám hiểm Uyn-đâu tu đờ đíp năm hai nghìn không trăm mười chín, các nhà nghiên cứu Nô-a quan sát một cá thể đang xoay mình ở độ sâu gần tám trăm sáu mươi mét ngoài khơi phía đông Hoa Kỳ.",
+      "sub": "Trong cuộc thám hiểm Windows to the Deep năm hai nghìn không trăm mười chín, các nhà nghiên cứu NOAA quan sát một cá thể đang xoay mình ở độ sâu gần tám trăm sáu mươi mét ngoài khơi phía đông Hoa Kỳ."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Đó là một tọa độ độ sâu của lần gặp cụ thể, chứ không phải độ sâu duy nhất của loài. Cột nước có nhiều tầng chuyển tiếp và sứa có thể thay đổi vị trí trong cột nước đó.",
+      "sub": "Đó là một tọa độ độ sâu của lần gặp cụ thể, chứ không phải độ sâu duy nhất của loài. Cột nước có nhiều tầng chuyển tiếp và sứa có thể thay đổi vị trí trong cột nước đó."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Các cảnh trong phim dựng môi trường nước mở. Không có tia nắng chiếu mạnh từ trên xuống ở biển tối. Các góc quay sáng dùng ánh đèn quan sát giả lập để chúng ta nhìn rõ cấu trúc cơ thể.",
+      "sub": "Các cảnh trong phim dựng môi trường nước mở. Không có tia nắng chiếu mạnh từ trên xuống ở biển tối. Các góc quay sáng dùng ánh đèn quan sát giả lập để chúng ta nhìn rõ cấu trúc cơ thể."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Nhìn vào hình dạng tổng thể, sứa mũ sắt có phần vòm cao, tròn hoặc hơi hình nón. Tỷ lệ giữa chiều cao và chiều rộng thay đổi tùy cá thể, vì vậy không có một hình dáng duy nhất cho cả loài.",
+      "sub": "Nhìn vào hình dạng tổng thể, sứa mũ sắt có phần vòm cao, tròn hoặc hơi hình nón. Tỷ lệ giữa chiều cao và chiều rộng thay đổi tùy cá thể, vì vậy không có một hình dáng duy nhất cho cả loài."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Một rãnh chạy vòng quanh phần vòm, chia chiếc chuông thành các vùng khác nhau. Rãnh này là đặc điểm dễ nhận ra của nhóm sứa vương miện. Nó không phải một vòng trang trí được gắn lên cơ thể.",
+      "sub": "Một rãnh chạy vòng quanh phần vòm, chia chiếc chuông thành các vùng khác nhau. Rãnh này là đặc điểm dễ nhận ra của nhóm sứa vương miện. Nó không phải một vòng trang trí được gắn lên cơ thể."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Phần mô keo dày tạo nên hình thể của chiếc chuông. Bên trong là khoang tiêu hóa và những phần mô mang sắc tố. Có thể nhìn thấy vùng màu đỏ nâu đậm hơn qua lớp mô tương đối trong.",
+      "sub": "Phần mô keo dày tạo nên hình thể của chiếc chuông. Bên trong là khoang tiêu hóa và những phần mô mang sắc tố. Có thể nhìn thấy vùng màu đỏ nâu đậm hơn qua lớp mô tương đối trong."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Ở mép chuông, tài liệu mô tả mười sáu thùy hình lá. Các thùy có cấu trúc mềm và có thể đổi tư thế theo nhịp co của chuông. Chúng không phải là những xúc tu thêm vào.",
+      "sub": "Ở mép chuông, tài liệu mô tả mười sáu thùy hình lá. Các thùy có cấu trúc mềm và có thể đổi tư thế theo nhịp co của chuông. Chúng không phải là những xúc tu thêm vào."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Mười hai xúc tu tương đối chắc mọc gần vành chuông. Bốn cơ quan cảm giác nằm ở các khe giữa thùy, chia các xúc tu thành bốn nhóm, mỗi nhóm ba. Các cơ quan này không giống đôi mắt của cá.",
+      "sub": "Mười hai xúc tu tương đối chắc mọc gần vành chuông. Bốn cơ quan cảm giác nằm ở các khe giữa thùy, chia các xúc tu thành bốn nhóm, mỗi nhóm ba. Các cơ quan này không giống đôi mắt của cá."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Chiếc chuông vừa chứa các cơ quan sống, vừa thực hiện chuyển động. Khi cơ vòng làm chuông biến dạng, nước bị đẩy đi. Nhờ vậy, con vật có thể đổi vị trí dù phần lớn cơ thể là nước.",
+      "sub": "Chiếc chuông vừa chứa các cơ quan sống, vừa thực hiện chuyển động. Khi cơ vòng làm chuông biến dạng, nước bị đẩy đi. Nhờ vậy, con vật có thể đổi vị trí dù phần lớn cơ thể là nước."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Mô hình ba chiều minh họa các đặc điểm có thể đếm được, gồm vành thùy và mười hai xúc tu, cùng rãnh vòng và lõi đỏ. Hình bên trong được giản lược, không thay thế một mẫu giải phẫu.",
+      "sub": "Mô hình ba chiều minh họa các đặc điểm có thể đếm được, gồm vành thùy và mười hai xúc tu, cùng rãnh vòng và lõi đỏ. Hình bên trong được giản lược, không thay thế một mẫu giải phẫu."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Từ phía trên, các xúc tu có thể hiện ra như những tia bao quanh chiếc mũ. Nhìn từ phía dưới, chúng ta lại thấy vùng miệng và vành thùy. Hai góc nhìn khác nhau giúp tránh nhầm phần cơ thể.",
+      "sub": "Từ phía trên, các xúc tu có thể hiện ra như những tia bao quanh chiếc mũ. Nhìn từ phía dưới, chúng ta lại thấy vùng miệng và vành thùy. Hai góc nhìn khác nhau giúp tránh nhầm phần cơ thể."
+    },
+    {
+      "id": "l022",
+      "ch": "c03",
+      "vo": "Với ánh đèn trắng, sứa mũ sắt thường có màu nâu đỏ hoặc đỏ tím. Nhưng màu sắc ta nhìn thấy dưới đèn không nói lên chính xác vẻ ngoài của nó ở điều kiện nước tối tự nhiên.",
+      "sub": "Với ánh đèn trắng, sứa mũ sắt thường có màu nâu đỏ hoặc đỏ tím. Nhưng màu sắc ta nhìn thấy dưới đèn không nói lên chính xác vẻ ngoài của nó ở điều kiện nước tối tự nhiên."
+    },
+    {
+      "id": "l023",
+      "ch": "c03",
+      "vo": "Trong nước, thành phần ánh sáng đỏ từ mặt trời thường bị suy giảm nhanh hơn ánh xanh. Khi không có đủ ánh đỏ chiếu đến, một bề mặt phản xạ đỏ có thể xuất hiện rất tối đối với kẻ quan sát.",
+      "sub": "Trong nước, thành phần ánh sáng đỏ từ mặt trời thường bị suy giảm nhanh hơn ánh xanh. Khi không có đủ ánh đỏ chiếu đến, một bề mặt phản xạ đỏ có thể xuất hiện rất tối đối với kẻ quan sát."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Sắc tố nhóm poóc-fi-rin góp phần tạo nên màu của các mô trong cơ thể sứa. Nô-a mô tả một cá thể có phần dạ dày đỏ đậm, còn vùng ngoài trong mờ, trong lần gặp năm hai nghìn không trăm mười chín.",
+      "sub": "Sắc tố nhóm porphyrin góp phần tạo nên màu của các mô trong cơ thể sứa. NOAA mô tả một cá thể có phần dạ dày đỏ đậm, còn vùng ngoài trong mờ, trong lần gặp năm hai nghìn không trăm mười chín."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Một giả thuyết về lợi ích của màu đỏ là nó có thể che bớt ánh sáng từ con mồi đã bị nuốt. Nếu con mồi còn phát sáng trong khoang tiêu hóa, ánh sáng ấy có thể khiến kẻ săn mồi phát hiện ra con sứa.",
+      "sub": "Một giả thuyết về lợi ích của màu đỏ là nó có thể che bớt ánh sáng từ con mồi đã bị nuốt. Nếu con mồi còn phát sáng trong khoang tiêu hóa, ánh sáng ấy có thể khiến kẻ săn mồi phát hiện ra con sứa."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Sắc tố ấy cũng liên quan đến sự nhạy cảm với ánh sáng. Nghiên cứu về sứa ở các vịnh hẹp Na Uy cho thấy vị trí của chúng trong cột nước phụ thuộc vào môi trường ánh sáng, chứ không đơn thuần là một độ sâu cố định.",
+      "sub": "Sắc tố ấy cũng liên quan đến sự nhạy cảm với ánh sáng. Nghiên cứu về sứa ở các vịnh hẹp Na Uy cho thấy vị trí của chúng trong cột nước phụ thuộc vào môi trường ánh sáng, chứ không đơn thuần là một độ sâu cố định."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Đỏ dưới đèn và tối trong tự nhiên không mâu thuẫn với khả năng tự phát sáng màu xanh. Một bên là ánh sáng phản xạ từ sắc tố, bên kia là ánh sáng sinh ra từ phản ứng hóa học.",
+      "sub": "Đỏ dưới đèn và tối trong tự nhiên không mâu thuẫn với khả năng tự phát sáng màu xanh. Một bên là ánh sáng phản xạ từ sắc tố, bên kia là ánh sáng sinh ra từ phản ứng hóa học."
+    },
+    {
+      "id": "l028",
+      "ch": "c03",
+      "vo": "Trong cảnh minh họa, ánh đèn giảm dần để phần thân đỏ khuất trong nước tối. Đây là sự thay đổi điều kiện chiếu sáng, không phải con sứa chủ động biến đổi màu hoặc tự làm cơ thể biến mất.",
+      "sub": "Trong cảnh minh họa, ánh đèn giảm dần để phần thân đỏ khuất trong nước tối. Đây là sự thay đổi điều kiện chiếu sáng, không phải con sứa chủ động biến đổi màu hoặc tự làm cơ thể biến mất."
+    },
+    {
+      "id": "l029",
+      "ch": "c04",
+      "vo": "Sứa không có vây như cá, nhưng điều đó không có nghĩa là nó hoàn toàn phó mặc cho dòng nước. Phần chuông co lại làm nước bị đẩy ra, rồi giãn ra để chuẩn bị cho nhịp tiếp theo.",
+      "sub": "Sứa không có vây như cá, nhưng điều đó không có nghĩa là nó hoàn toàn phó mặc cho dòng nước. Phần chuông co lại làm nước bị đẩy ra, rồi giãn ra để chuẩn bị cho nhịp tiếp theo."
+    },
+    {
+      "id": "l030",
+      "ch": "c04",
+      "vo": "Nếu hướng phần vòm về phía trước, mỗi nhịp co có thể giúp sứa tiến theo hướng ấy. Vừa bơi vừa quay nhẹ làm các thùy và xúc tu thay đổi góc nhìn, tạo nên hình dạng rất sinh động.",
+      "sub": "Nếu hướng phần vòm về phía trước, mỗi nhịp co có thể giúp sứa tiến theo hướng ấy. Vừa bơi vừa quay nhẹ làm các thùy và xúc tu thay đổi góc nhìn, tạo nên hình dạng rất sinh động."
+    },
+    {
+      "id": "l031",
+      "ch": "c04",
+      "vo": "Trong nhóm cá thể được quan sát, khoảng chín mươi phần trăm bơi với xúc tu hướng về phía đỉnh chuông, tức là phía đối diện miệng. Đây là một tư thế khác với cách người ta thường hình dung xúc tu sứa thả xuống phía dưới.",
+      "sub": "Trong nhóm cá thể được quan sát, khoảng chín mươi phần trăm bơi với xúc tu hướng về phía đỉnh chuông, tức là phía đối diện miệng. Đây là một tư thế khác với cách người ta thường hình dung xúc tu sứa thả xuống phía dưới."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Các xúc tu tương đối chắc và có thể đứng về phía trước khi con vật bơi. Phần chóp của chúng thon nhỏ hơn và có thể cong, tạo thành một vòng các điểm tiếp xúc trải rộng trong nước.",
+      "sub": "Các xúc tu tương đối chắc và có thể đứng về phía trước khi con vật bơi. Phần chóp của chúng thon nhỏ hơn và có thể cong, tạo thành một vòng các điểm tiếp xúc trải rộng trong nước."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Tư thế hướng về phía miệng cũng có thể xuất hiện. Không nên mô tả sứa mũ sắt là một vật luôn có phần vòm ở trên hoặc có xúc tu luôn thả xuống giống như trên một tấm ảnh.",
+      "sub": "Tư thế hướng về phía miệng cũng có thể xuất hiện. Không nên mô tả sứa mũ sắt là một vật luôn có phần vòm ở trên hoặc có xúc tu luôn thả xuống giống như trên một tấm ảnh."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Chuyển động trong các cảnh minh họa gồm nhịp chuông co giãn, xoay và dịch chuyển ba chiều chậm. Chúng không phải phép tính thủy động lực học hay tốc độ đo được từ cá thể thật.",
+      "sub": "Chuyển động trong các cảnh minh họa gồm nhịp chuông co giãn, xoay và dịch chuyển ba chiều chậm. Chúng không phải phép tính thủy động lực học hay tốc độ đo được từ cá thể thật."
+    },
+    {
+      "id": "l035",
+      "ch": "c04",
+      "vo": "Trong những nhịp bơi bình thường, không nhất thiết xuất hiện ánh sáng. Chúng ta đang xem một con vật hoạt động trong nước, chứ không phải một chiếc đèn phải bật theo mỗi lần chuông co.",
+      "sub": "Trong những nhịp bơi bình thường, không nhất thiết xuất hiện ánh sáng. Chúng ta đang xem một con vật hoạt động trong nước, chứ không phải một chiếc đèn phải bật theo mỗi lần chuông co."
+    },
+    {
+      "id": "l036",
+      "ch": "c05",
+      "vo": "Khi bơi qua dòng nước, sứa có thể gặp những động vật phù du nhỏ. Trong số đó, các loài giáp xác chân chèo là một nguồn thức ăn đã được xác nhận trong nghiên cứu về sứa mũ sắt.",
+      "sub": "Khi bơi qua dòng nước, sứa có thể gặp những động vật phù du nhỏ. Trong số đó, các loài giáp xác chân chèo là một nguồn thức ăn đã được xác nhận trong nghiên cứu về sứa mũ sắt."
+    },
+    {
+      "id": "l037",
+      "ch": "c05",
+      "vo": "Xúc tu của sứa chứa các tế bào châm đặc trưng của ngành thích ty bào. Khi gặp tác nhân phù hợp, cấu trúc chuyên biệt trong tế bào có thể phóng ra, giúp giữ hoặc làm bất động con mồi.",
+      "sub": "Xúc tu của sứa chứa các tế bào châm đặc trưng của ngành thích ty bào. Khi gặp tác nhân phù hợp, cấu trúc chuyên biệt trong tế bào có thể phóng ra, giúp giữ hoặc làm bất động con mồi."
+    },
+    {
+      "id": "l038",
+      "ch": "c05",
+      "vo": "Nghiên cứu của Sơ-nét và đồng nghiệp mô tả các con sứa đưa xúc tu đã bắt được con mồi về vùng miệng, giữ chúng ở đó một khoảng thời gian. Các xúc tu chắc có thể hỗ trợ bắt những con mồi di động.",
+      "sub": "Nghiên cứu của Sørnes và đồng nghiệp mô tả các con sứa đưa xúc tu đã bắt được con mồi về vùng miệng, giữ chúng ở đó một khoảng thời gian. Các xúc tu chắc có thể hỗ trợ bắt những con mồi di động."
+    },
+    {
+      "id": "l039",
+      "ch": "c05",
+      "vo": "Trong bảy mươi mẫu được lấy gần mặt nước tại vịnh Lu-rê-fi-o-đần, khoảng chín mươi ba phần trăm có giáp xác chân chèo trong dạ dày. Các nhóm giáp xác khác như kril và ô-stra-cốt cũng được tìm thấy.",
+      "sub": "Trong bảy mươi mẫu được lấy gần mặt nước tại vịnh Lurefjorden, khoảng chín mươi ba phần trăm có giáp xác chân chèo trong dạ dày. Các nhóm giáp xác khác như krill và ostracod cũng được tìm thấy."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Các tỷ lệ này đơn giản là tỷ lệ mẫu có chứa từng nhóm thức ăn. Nếu một cá thể chứa nhiều nhóm thức ăn, nó có thể được tính trong nhiều tỷ lệ. Đây không phải một biểu đồ chia khẩu phần thành một trăm phần trăm.",
+      "sub": "Các tỷ lệ này đơn giản là tỷ lệ mẫu có chứa từng nhóm thức ăn. Nếu một cá thể chứa nhiều nhóm thức ăn, nó có thể được tính trong nhiều tỷ lệ. Đây không phải một biểu đồ chia khẩu phần thành một trăm phần trăm."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Mẫu thu ở một thời điểm tại một vịnh hẹp không thể đại diện cho mọi vùng biển và mọi mùa. Muốn biết sứa lựa chọn con mồi nào, còn phải so sánh với lượng con mồi có sẵn trong nước.",
+      "sub": "Mẫu thu ở một thời điểm tại một vịnh hẹp không thể đại diện cho mọi vùng biển và mọi mùa. Muốn biết sứa lựa chọn con mồi nào, còn phải so sánh với lượng con mồi có sẵn trong nước."
+    },
+    {
+      "id": "l042",
+      "ch": "c05",
+      "vo": "Thức ăn mang năng lượng vào cơ thể. Một phần năng lượng được dùng cho hoạt động bơi, trao đổi chất và sinh sản. Phản ứng phát sáng cũng cần nguyên liệu hóa học, nhưng phát sáng không phải cách lấy năng lượng từ mặt trời.",
+      "sub": "Thức ăn mang năng lượng vào cơ thể. Một phần năng lượng được dùng cho hoạt động bơi, trao đổi chất và sinh sản. Phản ứng phát sáng cũng cần nguyên liệu hóa học, nhưng phát sáng không phải cách lấy năng lượng từ mặt trời."
+    },
+    {
+      "id": "l043",
+      "ch": "c06",
+      "vo": "Phát quang sinh học là quá trình sinh vật tạo ra ánh sáng bằng phản ứng hóa học. Nó khác phản xạ ánh đèn, và khác huỳnh quang, khi một chất nhận ánh sáng từ nguồn bên ngoài rồi phát lại ở bước sóng khác.",
+      "sub": "Phát quang sinh học là quá trình sinh vật tạo ra ánh sáng bằng phản ứng hóa học. Nó khác phản xạ ánh đèn, và khác huỳnh quang, khi một chất nhận ánh sáng từ nguồn bên ngoài rồi phát lại ở bước sóng khác."
+    },
+    {
+      "id": "l044",
+      "ch": "c06",
+      "vo": "Nhóm nghiên cứu của Shi-mô-mu-ra và Flớt đã cô lập hai dạng enzyme phát sáng ở sứa mũ sắt, nghiên cứu trên mô và dịch chiết. Kết quả công bố trong Bai-ô-lô-gi-cồ bu-lơ-tin năm một nghìn chín trăm chín mươi tám.",
+      "sub": "Nhóm nghiên cứu của Shimomura và Flood đã cô lập hai dạng enzyme phát sáng ở sứa mũ sắt, nghiên cứu trên mô và dịch chiết. Kết quả công bố trong Biological Bulletin năm một nghìn chín trăm chín mươi tám."
+    },
+    {
+      "id": "l045",
+      "ch": "c06",
+      "vo": "Ở loài này, chất phản ứng xê-len-tê-ra-zin bị oxy hóa dưới tác động của enzyme lu-xi-fe-ra-zơ. Quá trình chuyển đổi hóa học có thể tạo ra trạng thái kích thích, khi trở về trạng thái năng lượng thấp hơn sẽ giải phóng ánh sáng.",
+      "sub": "Ở loài này, chất phản ứng coelenterazine bị oxy hóa dưới tác động của enzyme luciferase. Quá trình chuyển đổi hóa học có thể tạo ra trạng thái kích thích, khi trở về trạng thái năng lượng thấp hơn sẽ giải phóng ánh sáng."
+    },
+    {
+      "id": "l046",
+      "ch": "c06",
+      "vo": "Dạng enzyme liên quan đến biểu hiện phát sáng phía ngoài chuông được thu từ mô ở mép. Dạng khác được tìm thấy ở buồng trứng. Sự hiện diện của enzyme ở một mô không đủ chứng minh mọi mô ấy đều phát sáng trong cơ thể sống.",
+      "sub": "Dạng enzyme liên quan đến biểu hiện phát sáng phía ngoài chuông được thu từ mô ở mép. Dạng khác được tìm thấy ở buồng trứng. Sự hiện diện của enzyme ở một mô không đủ chứng minh mọi mô ấy đều phát sáng trong cơ thể sống."
+    },
+    {
+      "id": "l047",
+      "ch": "c06",
+      "vo": "Trong phép đo của nhóm nghiên cứu năm một nghìn chín trăm chín mươi tám, đỉnh phát xạ của hai dạng trên mẫu phản ứng nằm ở khoảng bốn trăm sáu mươi lăm và bốn trăm bảy mươi na-nô-mét.",
+      "sub": "Trong phép đo của nhóm nghiên cứu năm một nghìn chín trăm chín mươi tám, đỉnh phát xạ của hai dạng trên mẫu phản ứng nằm ở khoảng bốn trăm sáu mươi lăm và bốn trăm bảy mươi nanômét."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Đó là các bước sóng nằm trong vùng ánh sáng màu xanh của mắt người. Số liệu được đo trong điều kiện thí nghiệm; không nên suy ra mọi điểm trên mọi cá thể dưới biển phát ra đúng cùng một phổ.",
+      "sub": "Đó là các bước sóng nằm trong vùng ánh sáng màu xanh của mắt người. Số liệu được đo trong điều kiện thí nghiệm; không nên suy ra mọi điểm trên mọi cá thể dưới biển phát ra đúng cùng một phổ."
+    },
+    {
+      "id": "l049",
+      "ch": "c06",
+      "vo": "Sơ đồ hóa học trong phim chỉ trình bày các thành phần và chiều chuyển đổi. Nó không biểu diễn cấu trúc phân tử, điều kiện thí nghiệm hay toàn bộ các bước phản ứng. Chúng ta sẽ nhìn vào những hình mẫu ánh sáng mà nhà khoa học ghi được.",
+      "sub": "Sơ đồ hóa học trong phim chỉ trình bày các thành phần và chiều chuyển đổi. Nó không biểu diễn cấu trúc phân tử, điều kiện thí nghiệm hay toàn bộ các bước phản ứng. Chúng ta sẽ nhìn vào những hình mẫu ánh sáng mà nhà khoa học ghi được."
+    },
+    {
+      "id": "l050",
+      "ch": "c07",
+      "vo": "Trong nghiên cứu của He-ring và Uy-đơ công bố trực tuyến năm hai nghìn không trăm linh bốn, nhóm tác giả so sánh phản ứng phát sáng ở bảy loài sứa thuộc nhóm Cô-rô-na-tê, trong đó có sứa mũ sắt.",
+      "sub": "Trong nghiên cứu của Herring và Widder công bố trực tuyến năm hai nghìn không trăm linh bốn, nhóm tác giả so sánh phản ứng phát sáng ở bảy loài sứa thuộc nhóm Coronatae, trong đó có sứa mũ sắt."
+    },
+    {
+      "id": "l051",
+      "ch": "c07",
+      "vo": "Họ ghi nhận những chớp sáng tại chỗ và các làn sóng ánh sáng truyền trên bề mặt mô. Việc ánh sáng lan ra trong thời gian ngắn không nhất thiết có nghĩa là cả con vật được thắp sáng đồng thời.",
+      "sub": "Họ ghi nhận những chớp sáng tại chỗ và các làn sóng ánh sáng truyền trên bề mặt mô. Việc ánh sáng lan ra trong thời gian ngắn không nhất thiết có nghĩa là cả con vật được thắp sáng đồng thời."
+    },
+    {
+      "id": "l052",
+      "ch": "c07",
+      "vo": "Phần vòm phía trên rãnh của sứa mũ sắt có nhiều điểm có thể phát sáng. Các vị trí dọc theo rãnh hoặc gần mép chuông cũng có thể tham gia vào phản ứng với tác nhân kích thích.",
+      "sub": "Phần vòm phía trên rãnh của sứa mũ sắt có nhiều điểm có thể phát sáng. Các vị trí dọc theo rãnh hoặc gần mép chuông cũng có thể tham gia vào phản ứng với tác nhân kích thích."
+    },
+    {
+      "id": "l053",
+      "ch": "c07",
+      "vo": "Tại một số lần kích thích, một làn sóng di chuyển qua mô, rồi ánh sáng giảm dần. Nếu các lần kích thích nối tiếp nhau, phản ứng có thể thay đổi, chậm lại hoặc yếu đi. Cơ thể không phải một mạng đèn lập trình sẵn.",
+      "sub": "Tại một số lần kích thích, một làn sóng di chuyển qua mô, rồi ánh sáng giảm dần. Nếu các lần kích thích nối tiếp nhau, phản ứng có thể thay đổi, chậm lại hoặc yếu đi. Cơ thể không phải một mạng đèn lập trình sẵn."
+    },
+    {
+      "id": "l054",
+      "ch": "c07",
+      "vo": "Các mẫu vật được thu bằng thiết bị có thể giữ con vật nguyên vẹn để nghiên cứu. Tác động của dụng cụ và điều kiện trong bình vẫn cần được cân nhắc khi diễn giải kết quả về tập tính ngoài tự nhiên.",
+      "sub": "Các mẫu vật được thu bằng thiết bị có thể giữ con vật nguyên vẹn để nghiên cứu. Tác động của dụng cụ và điều kiện trong bình vẫn cần được cân nhắc khi diễn giải kết quả về tập tính ngoài tự nhiên."
+    },
+    {
+      "id": "l055",
+      "ch": "c07",
+      "vo": "Một điểm sáng có thể được thấy đầu tiên, sau đó một nhóm điểm tiếp theo được kích hoạt. Hình ảnh xi-gi-ai minh họa sự lan truyền với các điểm xanh dọc rãnh và vòm, không tái tạo tốc độ hoặc cường độ đo được.",
+      "sub": "Một điểm sáng có thể được thấy đầu tiên, sau đó một nhóm điểm tiếp theo được kích hoạt. Hình ảnh CGI minh họa sự lan truyền với các điểm xanh dọc rãnh và vòm, không tái tạo tốc độ hoặc cường độ đo được."
+    },
+    {
+      "id": "l056",
+      "ch": "c07",
+      "vo": "Nếu một sinh vật khác nhìn thấy luồng sáng ấy, nó có thể thay đổi hành vi. Để xác nhận chức năng của tín hiệu, cần quan sát cả con phát sáng và phản ứng của sinh vật nhận tín hiệu.",
+      "sub": "Nếu một sinh vật khác nhìn thấy luồng sáng ấy, nó có thể thay đổi hành vi. Để xác nhận chức năng của tín hiệu, cần quan sát cả con phát sáng và phản ứng của sinh vật nhận tín hiệu."
+    },
+    {
+      "id": "l057",
+      "ch": "c08",
+      "vo": "Ánh sáng ở một bề mặt không phải kiểu phát sáng duy nhất. Khi nghiên cứu sứa mũ sắt, He-ring và Uy-đơ còn mô tả các hạt nhỏ nhấp nháy được giải phóng từ mép thùy.",
+      "sub": "Ánh sáng ở một bề mặt không phải kiểu phát sáng duy nhất. Khi nghiên cứu sứa mũ sắt, Herring và Widder còn mô tả các hạt nhỏ nhấp nháy được giải phóng từ mép thùy."
+    },
+    {
+      "id": "l058",
+      "ch": "c08",
+      "vo": "Trong các quan sát thí nghiệm, những hạt phát sáng ấy có thể tách khỏi vùng mép khi con sứa thực hiện nhịp bơi. Điều này tạo ra một hình ảnh khác với một vòng sáng luôn gắn chặt vào chuông.",
+      "sub": "Trong các quan sát thí nghiệm, những hạt phát sáng ấy có thể tách khỏi vùng mép khi con sứa thực hiện nhịp bơi. Điều này tạo ra một hình ảnh khác với một vòng sáng luôn gắn chặt vào chuông."
+    },
+    {
+      "id": "l059",
+      "ch": "c08",
+      "vo": "Phim mô phỏng một lượng nhỏ hạt xanh ở ngay vành thùy, dần tách ra rồi mờ đi. Số lượng hạt, khoảng di chuyển và thời gian tắt được lựa chọn để người xem nhận ra nguyên lý, không phải số liệu định lượng.",
+      "sub": "Phim mô phỏng một lượng nhỏ hạt xanh ở ngay vành thùy, dần tách ra rồi mờ đi. Số lượng hạt, khoảng di chuyển và thời gian tắt được lựa chọn để người xem nhận ra nguyên lý, không phải số liệu định lượng."
+    },
+    {
+      "id": "l060",
+      "ch": "c08",
+      "vo": "Có thể những hạt này làm thay đổi vị trí ánh sáng mà sinh vật khác nhìn thấy. Đây là một khả năng hợp lý, nhưng quan sát hạt phát sáng một mình chưa đủ để xác nhận nó khiến kẻ săn mồi mất phương hướng.",
+      "sub": "Có thể những hạt này làm thay đổi vị trí ánh sáng mà sinh vật khác nhìn thấy. Đây là một khả năng hợp lý, nhưng quan sát hạt phát sáng một mình chưa đủ để xác nhận nó khiến kẻ săn mồi mất phương hướng."
+    },
+    {
+      "id": "l061",
+      "ch": "c08",
+      "vo": "Một con vật đang bị tấn công có thể có ít thời gian để phản ứng. Một lần lóe sáng có thể thu hút sự chú ý ngay lập tức, trong khi tắt sáng làm con vật trở lại với nền nước tối.",
+      "sub": "Một con vật đang bị tấn công có thể có ít thời gian để phản ứng. Một lần lóe sáng có thể thu hút sự chú ý ngay lập tức, trong khi tắt sáng làm con vật trở lại với nền nước tối."
+    },
+    {
+      "id": "l062",
+      "ch": "c08",
+      "vo": "Sự phát sáng không diễn ra giống nhau giữa mọi họ hàng của sứa mũ sắt. Các mẫu hình trên vòm, ở rãnh và hình thức giải phóng vật chất phát sáng có thể khác nhau giữa các loài.",
+      "sub": "Sự phát sáng không diễn ra giống nhau giữa mọi họ hàng của sứa mũ sắt. Các mẫu hình trên vòm, ở rãnh và hình thức giải phóng vật chất phát sáng có thể khác nhau giữa các loài."
+    },
+    {
+      "id": "l063",
+      "ch": "c08",
+      "vo": "Chính vì vậy, sử dụng tên khoa học trong nghiên cứu rất quan trọng. Phim này chỉ tập trung vào Pe-ri-fi-la pe-ri-fi-la. Không áp dụng cơ chế của loài sứa khác chỉ vì chúng đều có rãnh vương miện.",
+      "sub": "Chính vì vậy, sử dụng tên khoa học trong nghiên cứu rất quan trọng. Phim này chỉ tập trung vào Periphylla periphylla. Không áp dụng cơ chế của loài sứa khác chỉ vì chúng đều có rãnh vương miện."
+    },
+    {
+      "id": "l064",
+      "ch": "c09",
+      "vo": "Trong nhiều mô tả về sứa mũ sắt, ánh sáng được xem như một phản ứng phòng vệ có thể xảy ra khi bị tác động. Thủy cung Mon-tơ-rây Bây gợi ý rằng các chớp xanh có khả năng làm kẻ săn mồi giật mình.",
+      "sub": "Trong nhiều mô tả về sứa mũ sắt, ánh sáng được xem như một phản ứng phòng vệ có thể xảy ra khi bị tác động. Thủy cung Monterey Bay gợi ý rằng các chớp xanh có khả năng làm kẻ săn mồi giật mình."
+    },
+    {
+      "id": "l065",
+      "ch": "c09",
+      "vo": "Điều cần nhấn mạnh là đây là một giải thích chức năng, không phải một kết quả được chứng minh cho mọi cuộc gặp. Một kẻ săn mồi khác loài có thể có đôi mắt, độ nhạy ánh sáng và hành vi rất khác.",
+      "sub": "Điều cần nhấn mạnh là đây là một giải thích chức năng, không phải một kết quả được chứng minh cho mọi cuộc gặp. Một kẻ săn mồi khác loài có thể có đôi mắt, độ nhạy ánh sáng và hành vi rất khác."
+    },
+    {
+      "id": "l066",
+      "ch": "c09",
+      "vo": "Một chớp sáng bất ngờ trong vùng nước tối có thể tạo ra sự tương phản mạnh. Nếu con sứa tiếp tục bơi trong lúc ánh sáng giảm dần, vị trí lần cuối bị nhìn thấy không nhất thiết là vị trí hiện tại của nó.",
+      "sub": "Một chớp sáng bất ngờ trong vùng nước tối có thể tạo ra sự tương phản mạnh. Nếu con sứa tiếp tục bơi trong lúc ánh sáng giảm dần, vị trí lần cuối bị nhìn thấy không nhất thiết là vị trí hiện tại của nó."
+    },
+    {
+      "id": "l067",
+      "ch": "c09",
+      "vo": "Có một nghịch lý thú vị: khi phát sáng, con sứa có thể để lộ vị trí của mình. Trong một môi trường có nhiều loài cảm nhận ánh sáng, tự làm mình nổi bật có thể là một rủi ro.",
+      "sub": "Có một nghịch lý thú vị: khi phát sáng, con sứa có thể để lộ vị trí của mình. Trong một môi trường có nhiều loài cảm nhận ánh sáng, tự làm mình nổi bật có thể là một rủi ro."
+    },
+    {
+      "id": "l068",
+      "ch": "c09",
+      "vo": "Vì vậy, thời điểm tạo tín hiệu có thể quan trọng không kém màu sắc. Phát sáng ngắn trong một tình huống nhất định và chiếu sáng kéo dài là hai chiến lược rất khác nhau, với những chi phí và lợi ích khác nhau.",
+      "sub": "Vì vậy, thời điểm tạo tín hiệu có thể quan trọng không kém màu sắc. Phát sáng ngắn trong một tình huống nhất định và chiếu sáng kéo dài là hai chiến lược rất khác nhau, với những chi phí và lợi ích khác nhau."
+    },
+    {
+      "id": "l069",
+      "ch": "c09",
+      "vo": "Khoa học không gọi tất cả chớp sáng là lời cảnh báo đã được giải mã. Điều chắc chắn là cơ thể có phản ứng phát quang với kích thích và các hình mẫu đã được ghi lại; chức năng sinh thái cần kiểm tra riêng.",
+      "sub": "Khoa học không gọi tất cả chớp sáng là lời cảnh báo đã được giải mã. Điều chắc chắn là cơ thể có phản ứng phát quang với kích thích và các hình mẫu đã được ghi lại; chức năng sinh thái cần kiểm tra riêng."
+    },
+    {
+      "id": "l070",
+      "ch": "c09",
+      "vo": "Cảnh tối, chớp sáng chậm và trở lại bóng tối trong phim là hình ảnh giải thích tương phản. Không mô tả một kẻ săn mồi cụ thể bị đánh lừa, vì chúng ta chưa có bằng chứng về một lần tương tác như vậy.",
+      "sub": "Cảnh tối, chớp sáng chậm và trở lại bóng tối trong phim là hình ảnh giải thích tương phản. Không mô tả một kẻ săn mồi cụ thể bị đánh lừa, vì chúng ta chưa có bằng chứng về một lần tương tác như vậy."
+    },
+    {
+      "id": "l071",
+      "ch": "c10",
+      "vo": "Vùng nước tối không chỉ hiện diện giữa đại dương khơi. Những vịnh hẹp ở phía tây Na Uy có các đặc điểm địa hình và quang học khiến chúng trở thành địa điểm đặc biệt để nghiên cứu sứa mũ sắt.",
+      "sub": "Vùng nước tối không chỉ hiện diện giữa đại dương khơi. Những vịnh hẹp ở phía tây Na Uy có các đặc điểm địa hình và quang học khiến chúng trở thành địa điểm đặc biệt để nghiên cứu sứa mũ sắt."
+    },
+    {
+      "id": "l072",
+      "ch": "c10",
+      "vo": "Trong nghiên cứu về phân bố sứa năm hai nghìn không trăm mười bảy, Lu-rê-fi-o-đần có lòng vịnh sâu tối đa khoảng bốn trăm bốn mươi mét, với một ngưỡng nông ở lối ra vào.",
+      "sub": "Trong nghiên cứu về phân bố sứa năm hai nghìn không trăm mười bảy, Lurefjorden có lòng vịnh sâu tối đa khoảng bốn trăm bốn mươi mét, với một ngưỡng nông ở lối ra vào."
+    },
+    {
+      "id": "l073",
+      "ch": "c10",
+      "vo": "Nước ven biển ở đó làm ánh sáng suy giảm nhanh hơn nước đại dương lân cận. Vì vậy một độ sâu không quá lớn trong vịnh có thể tạo điều kiện tối phù hợp với sinh vật thường sống xa dưới mặt biển.",
+      "sub": "Nước ven biển ở đó làm ánh sáng suy giảm nhanh hơn nước đại dương lân cận. Vì vậy một độ sâu không quá lớn trong vịnh có thể tạo điều kiện tối phù hợp với sinh vật thường sống xa dưới mặt biển."
+    },
+    {
+      "id": "l074",
+      "ch": "c10",
+      "vo": "Nhóm nghiên cứu lấy mẫu và quan sát bằng robot tại các thời điểm ban ngày, chạng vạng và ban đêm. Phân bố sứa không giống nhau ở từng thời điểm, phù hợp với việc chúng lựa chọn môi trường ánh sáng.",
+      "sub": "Nhóm nghiên cứu lấy mẫu và quan sát bằng robot tại các thời điểm ban ngày, chạng vạng và ban đêm. Phân bố sứa không giống nhau ở từng thời điểm, phù hợp với việc chúng lựa chọn môi trường ánh sáng."
+    },
+    {
+      "id": "l075",
+      "ch": "c10",
+      "vo": "Trong đêm tối, một số cá thể có thể xuất hiện ở gần mặt nước. Điều đó không có nghĩa chúng chỉ sống trong biển sâu tuyệt đối, cũng không có nghĩa toàn bộ quần thể đồng loạt thực hiện đúng một hành trình.",
+      "sub": "Trong đêm tối, một số cá thể có thể xuất hiện ở gần mặt nước. Điều đó không có nghĩa chúng chỉ sống trong biển sâu tuyệt đối, cũng không có nghĩa toàn bộ quần thể đồng loạt thực hiện đúng một hành trình."
+    },
+    {
+      "id": "l076",
+      "ch": "c10",
+      "vo": "Sự tập trung quần thể sứa tại một vài vịnh hẹp là một hiện tượng đã được ghi nhận. Tuy nhiên, không thể dùng một vịnh để kết luận mọi đại dương đang gia tăng sứa, hay một nguyên nhân duy nhất giải thích mọi quần thể.",
+      "sub": "Sự tập trung quần thể sứa tại một vài vịnh hẹp là một hiện tượng đã được ghi nhận. Tuy nhiên, không thể dùng một vịnh để kết luận mọi đại dương đang gia tăng sứa, hay một nguyên nhân duy nhất giải thích mọi quần thể."
+    },
+    {
+      "id": "l077",
+      "ch": "c10",
+      "vo": "Sơ đồ ngày đêm trong phim thể hiện sự thay đổi tương đối theo ánh sáng chứ không mô phỏng quỹ đạo của một cá thể được theo dõi thật. Nó nhắc chúng ta rằng độ sâu chỉ là một phần câu chuyện.",
+      "sub": "Sơ đồ ngày đêm trong phim thể hiện sự thay đổi tương đối theo ánh sáng chứ không mô phỏng quỹ đạo của một cá thể được theo dõi thật. Nó nhắc chúng ta rằng độ sâu chỉ là một phần câu chuyện."
+    },
+    {
+      "id": "l078",
+      "ch": "c11",
+      "vo": "Nhiều loài sứa có vòng đời với một giai đoạn pô-líp nhỏ bám trên bề mặt, sau đó mới tạo ra dạng sứa bơi tự do. Nhưng sứa mũ sắt cho thấy một đường phát triển khác.",
+      "sub": "Nhiều loài sứa có vòng đời với một giai đoạn polyp nhỏ bám trên bề mặt, sau đó mới tạo ra dạng sứa bơi tự do. Nhưng sứa mũ sắt cho thấy một đường phát triển khác."
+    },
+    {
+      "id": "l079",
+      "ch": "c11",
+      "vo": "Công trình của Yam-s và các đồng nghiệp, đăng trên Sa-xi-a năm một nghìn chín trăm chín mươi chín, mô tả sự phát triển trực tiếp từ trứng đến cá thể sứa non của Pe-ri-fi-la pe-ri-fi-la trong cột nước.",
+      "sub": "Công trình của Jarms và các đồng nghiệp, đăng trên Sarsia năm một nghìn chín trăm chín mươi chín, mô tả sự phát triển trực tiếp từ trứng đến cá thể sứa non của Periphylla periphylla trong cột nước."
+    },
+    {
+      "id": "l080",
+      "ch": "c11",
+      "vo": "Nghiên cứu mô tả tám giai đoạn phát triển dễ nhận biết, từ trứng đến sứa non. Những giai đoạn này diễn ra mà không cần một pô-líp bám đáy, cũng không đi qua dạng ấu trùng pla-nu-la và dạng ê-fi-ra điển hình.",
+      "sub": "Nghiên cứu mô tả tám giai đoạn phát triển dễ nhận biết, từ trứng đến sứa non. Những giai đoạn này diễn ra mà không cần một polyp bám đáy, cũng không đi qua dạng ấu trùng planula và dạng ephyra điển hình."
+    },
+    {
+      "id": "l081",
+      "ch": "c11",
+      "vo": "Một cá thể non không đơn giản là phiên bản thu nhỏ hoàn chỉnh của cá thể trưởng thành. Hình dáng, độ trong của mô và cấu trúc của các bộ phận có thể chuyển đổi dần trong quá trình phát triển.",
+      "sub": "Một cá thể non không đơn giản là phiên bản thu nhỏ hoàn chỉnh của cá thể trưởng thành. Hình dáng, độ trong của mô và cấu trúc của các bộ phận có thể chuyển đổi dần trong quá trình phát triển."
+    },
+    {
+      "id": "l082",
+      "ch": "c11",
+      "vo": "Nghiên cứu tại Lu-rê-fi-o-đần cũng cho thấy cấu trúc kích thước quần thể thay đổi giữa các lần lấy mẫu. Từ đó các tác giả gợi ý loài có tiềm năng sống lâu, nhưng không xác nhận tuổi của mỗi cá thể cụ thể.",
+      "sub": "Nghiên cứu tại Lurefjorden cũng cho thấy cấu trúc kích thước quần thể thay đổi giữa các lần lấy mẫu. Từ đó các tác giả gợi ý loài có tiềm năng sống lâu, nhưng không xác nhận tuổi của mỗi cá thể cụ thể."
+    },
+    {
+      "id": "l083",
+      "ch": "c11",
+      "vo": "Sự phát triển hoàn toàn trong cột nước có nghĩa là nơi cư trú của cả vòng đời không nhất thiết cần một nền cứng để bám. Nhiệt độ, thức ăn, dòng chảy và ánh sáng vẫn là những điều kiện quan trọng.",
+      "sub": "Sự phát triển hoàn toàn trong cột nước có nghĩa là nơi cư trú của cả vòng đời không nhất thiết cần một nền cứng để bám. Nhiệt độ, thức ăn, dòng chảy và ánh sáng vẫn là những điều kiện quan trọng."
+    },
+    {
+      "id": "l084",
+      "ch": "c11",
+      "vo": "Đồ họa vòng đời thể hiện trứng, các bước phát triển trung gian rồi cá thể non, trưởng thành. Hình chỉ là sơ đồ, không phải một chuỗi ảnh hiển vi có tỷ lệ tương đối chính xác.",
+      "sub": "Đồ họa vòng đời thể hiện trứng, các bước phát triển trung gian rồi cá thể non, trưởng thành. Hình chỉ là sơ đồ, không phải một chuỗi ảnh hiển vi có tỷ lệ tương đối chính xác."
+    },
+    {
+      "id": "l085",
+      "ch": "c12",
+      "vo": "Trở lại với chiếc chuông đỏ trong bóng tối. Ta có thể nhận ra rãnh vương miện, mười hai xúc tu, các thùy quanh vành và phần mô trong mờ bao bọc vùng tiêu hóa. Đây là những đặc điểm làm nên sứa mũ sắt.",
+      "sub": "Trở lại với chiếc chuông đỏ trong bóng tối. Ta có thể nhận ra rãnh vương miện, mười hai xúc tu, các thùy quanh vành và phần mô trong mờ bao bọc vùng tiêu hóa. Đây là những đặc điểm làm nên sứa mũ sắt."
+    },
+    {
+      "id": "l086",
+      "ch": "c12",
+      "vo": "Trong cột nước mở, nhịp co của chiếc chuông giúp nó di chuyển và gặp thức ăn. Ở một số nơi, những thay đổi của ánh sáng trong ngày đi cùng với thay đổi vị trí của quần thể.",
+      "sub": "Trong cột nước mở, nhịp co của chiếc chuông giúp nó di chuyển và gặp thức ăn. Ở một số nơi, những thay đổi của ánh sáng trong ngày đi cùng với thay đổi vị trí của quần thể."
+    },
+    {
+      "id": "l087",
+      "ch": "c12",
+      "vo": "Khi chịu tác động, mô có thể phát ra ánh sáng xanh. Các nghiên cứu đã phân lập enzyme tham gia phản ứng, ghi nhận làn sóng phát sáng và cả những hạt phát sáng rời khỏi mép chuông.",
+      "sub": "Khi chịu tác động, mô có thể phát ra ánh sáng xanh. Các nghiên cứu đã phân lập enzyme tham gia phản ứng, ghi nhận làn sóng phát sáng và cả những hạt phát sáng rời khỏi mép chuông."
+    },
+    {
+      "id": "l088",
+      "ch": "c12",
+      "vo": "Nhưng có một khoảng cách giữa ghi nhận ánh sáng và giải mã ý nghĩa sinh thái của ánh sáng. Không nên biến một khả năng phòng vệ thành một câu chuyện thần thoại về con vật có quyền năng.",
+      "sub": "Nhưng có một khoảng cách giữa ghi nhận ánh sáng và giải mã ý nghĩa sinh thái của ánh sáng. Không nên biến một khả năng phòng vệ thành một câu chuyện thần thoại về con vật có quyền năng."
+    },
+    {
+      "id": "l089",
+      "ch": "c12",
+      "vo": "Những cảnh ba chiều ở đây dùng hình dáng minh họa cùng chuyển động và ánh sáng được dựng. Chúng không thay thế video hiện trường, không đo được tốc độ bơi, bước sóng thực tế hay tỷ lệ giải phẫu của từng mẫu vật.",
+      "sub": "Những cảnh ba chiều ở đây dùng hình dáng minh họa cùng chuyển động và ánh sáng được dựng. Chúng không thay thế video hiện trường, không đo được tốc độ bơi, bước sóng thực tế hay tỷ lệ giải phẫu của từng mẫu vật."
+    },
+    {
+      "id": "l090",
+      "ch": "c12",
+      "vo": "Các tài liệu của He-ring và Uy-đơ, Shi-mô-mu-ra và Flớt, Sơ-nét và các đồng nghiệp, Yam-s và các đồng nghiệp, cùng quan sát Nô-a là cơ sở cho câu chuyện này. Đường dẫn cụ thể nằm ở phần nguồn.",
+      "sub": "Các tài liệu của Herring và Widder, Shimomura và Flood, Sørnes và các đồng nghiệp, Jarms và các đồng nghiệp, cùng quan sát NOAA là cơ sở cho câu chuyện này. Đường dẫn cụ thể nằm ở phần nguồn."
+    },
+    {
+      "id": "l091",
+      "ch": "c12",
+      "vo": "Trong đại dương, bóng tối không phải là sự vắng mặt của mọi tín hiệu. Một làn sáng có thể hiện lên rồi biến mất, còn phần sinh học phía sau nó vẫn mở ra những câu hỏi đáng để tìm hiểu.",
+      "sub": "Trong đại dương, bóng tối không phải là sự vắng mặt của mọi tín hiệu. Một làn sáng có thể hiện lên rồi biến mất, còn phần sinh học phía sau nó vẫn mở ra những câu hỏi đáng để tìm hiểu."
+    }
+  ]
+}

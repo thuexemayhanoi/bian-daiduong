@@ -1,2 +1,2 @@
-# BD-L015 — IN_PROGRESS
-Lượt 08/10, sequence 19, 900s. Exclusive lock from preflight HEAD 01f7108d1f720981e28e2fc2a99b122d81f8659a. Research and production preparation. No run launched and neither MP4 exists. Keep lock until QA and verified Library/Drive delivery. No #20, no MP4 in GitHub/Drive, no YouTube. If interrupted, inspect current HEAD/actual runs/artifacts/Library and resume only missing work.
+# BD-L015 — IN_PROGRESS: launch inputs
+Lượt 08/10; sequence 19; 900s. Research, lines, plan, SV015 stage prepared; push-trigger workflows render/voice expected. Locate actual run IDs by commit and workflow names. Intermediate MKV/JPG/WAV/log only, no master/mobile yet. Keep lock; never duplicate successful jobs. No #20, no MP4 Drive/GitHub, no YouTube.

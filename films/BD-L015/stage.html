@@ -1,0 +1,86 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#061523;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV015.json')).json(),bc=await(await fetch('/engine/assets/BC004.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);
+R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.12;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const modes={
+ hero:{a:.62,d:3.45,y:.36,f:[0,.0,0]},groove:{a:1.22,d:2.15,y:.72,f:[0,.31,0]},
+ oral:{a:1.15,d:2.36,y:-1.42,f:[0,-.14,0]},rise:{a:1.07,d:3.8,y:.57,f:[0,.44,0]},
+ drift:{a:2.56,d:4.1,y:.4,f:[0,.05,0]},dark:{a:.46,d:3.15,y:.7,f:[0,.14,0]},
+ flash:{a:.86,d:2.85,y:.67,f:[0,.39,0]},wave:{a:1.19,d:2.75,y:1.15,f:[0,.39,0]},
+ spark:{a:2.03,d:3.8,y:.44,f:[0,.24,0]},prey:{a:.77,d:3.95,y:.5,f:[.16,.30,0]}
+};
+let scene,cam,rig,pulse,particles,points,emissions,prey,key,fill,rim,hemi,mode,variant;
+let loci=[],sparkDefs=[],preyDefs=[];
+const geoDot=new T.SphereGeometry(1,12,8);
+function addMesh(parent,material,pos,scale){let o=new T.Mesh(geoDot,material);o.position.set(...pos);o.scale.set(...scale);parent.add(o);return o}
+function glowing(positions){const n=positions.length,geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(positions.flat(),3));geo.setAttribute('strength',new T.Float32BufferAttribute(new Float32Array(n),1));const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:'attribute float strength; varying float v; void main(){v=strength; vec4 p=modelViewMatrix*vec4(position,1.); gl_Position=projectionMatrix*p; gl_PointSize=clamp(19.0/(-p.z)*(.70+strength*.65),2.0,16.0);}',fragmentShader:'varying float v; void main(){float d=length(gl_PointCoord-.5)*2.; float a=exp(-5.*d*d)*(1.-smoothstep(.55,1.,d))*v; gl_FragColor=vec4(vec3(.12,.61,1.)+vec3(.28,.27,.0)*exp(-18.*d*d),a);}'});
+const obj=new T.Points(geo,mat);obj.renderOrder=12;obj.frustumCulled=false;return obj}
+function init(m,v){
+ mode=m;variant=v;scene=new T.Scene();const dim=['dark','flash','wave','spark'].includes(m);
+ scene.background=new T.Color(dim?'#020a16':'#071b2c');scene.fog=new T.FogExp2(dim?'#040d1a':'#0b2435',m==='drift'?.15:.085);
+ cam=new T.PerspectiveCamera(41,960/540,.03,40);
+ const r=rng(bc.options.seed+v+Object.keys(modes).indexOf(m)*379);
+ hemi=new T.HemisphereLight(0x96c9e5,0x39202b,dim?.25:1.15);scene.add(hemi);
+ key=new T.DirectionalLight(0xffe4d9,dim?.45:2.8);key.position.set(-2,2.5,4.0);scene.add(key);
+ fill=new T.DirectionalLight(0x84b6d1,dim?.17:1.03);fill.position.set(3,-.4,2);scene.add(fill);
+ rim=new T.DirectionalLight(0x86cde3,dim?.45:1.8);rim.position.set(-1,2.6,-3.2);scene.add(rim);
+ rig=buildLivingDraft(def);scene.add(rig.group);let arms=[];rig.group.traverse(o=>{if(o.name==='helmet-tentacle')arms.push(o)});
+ if(arms.length!==12)throw Error('Expected 12 tentacles; got '+arms.length);pulse=arms[0].parent;
+ // Render oral posture for anatomy, otherwise predominantly aboral posture described by Sørnes et al.
+ if(m!=='oral' && !(m==='hero'&&v===3) && !(m==='drift'&&v===3))for(const arm of arms){arm.scale.y=-1;arm.position.y=.116}
+ // Four subtle sensory structures at gaps in the mesh. Illustrative positions, not histological detail.
+ for(let i=0;i<4;i++){const a=(i*4+3.5)*Math.PI/8;const material=new T.MeshStandardMaterial({color:0x8a545a,roughness:.65});addMesh(pulse,material,[.448*Math.cos(a),.025,.448*Math.sin(a)],[.018,.035,.018])}
+ loci=[];
+ // Distributed point sources on upper dome and near coronal groove/16 marginal lappets.
+ for(let ring=0;ring<6;ring++){let radii=[.085,.17,.255,.329,.399,.435],ys=[.651,.619,.550,.461,.354,.234],count=[7,11,15,19,25,28][ring];
+  for(let j=0;j<count;j++){const a=(j+.2*ring)*2*Math.PI/count;let rad=radii[ring]+.003*(r()-.5);loci.push({a,p:[rad*Math.cos(a),ys[ring],rad*Math.sin(a)],zone:'dome',weight:.65+.35*r()})}}
+ for(let j=0;j<32;j++){let a=(j+.5)*Math.PI/16;loci.push({a,p:[.46*Math.cos(a),.056+.035*(j%2),.46*Math.sin(a)],zone:'rim',weight:.7+.3*r()})}
+ for(let j=0;j<40;j++){let a=j*2*Math.PI/40;loci.push({a,p:[.409*Math.cos(a),.166,.409*Math.sin(a)],zone:'groove',weight:.55+.45*r()})}
+ points=glowing(loci.map(q=>q.p));pulse.add(points);
+ sparkDefs=Array.from({length:38},(_,i)=>({a:2*Math.PI*(i/38)+.08*r(),speed:.095+.20*r(),y:(r()-.65)*.18,delay:.43*r(),weight:.5+.5*r()}));
+ emissions=glowing(sparkDefs.map(()=>[0,0,0]));scene.add(emissions);
+ const n=430,buf=new Float32Array(n*3);
+ for(let i=0;i<n;i++){buf[i*3]=(r()-.5)*17;buf[i*3+1]=(r()-.5)*10;buf[i*3+2]=(r()-.5)*17}
+ let pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(buf,3));
+ particles=new T.Points(pg,new T.PointsMaterial({color:dim?0x6d9bb0:0xb8c6bb,size:.011,transparent:true,opacity:dim?.12:.36,depthWrite:false}));scene.add(particles);
+ prey=new T.Group();scene.add(prey);prey.visible=m==='prey';preyDefs=[];
+ // Generic copepod-like silhouettes only; relative dimensions indicative, not a measured capture.
+ for(let j=0;j<8;j++){let p=new T.Group();prey.add(p);let mm=new T.MeshStandardMaterial({color:0xcda887,roughness:.8});
+ addMesh(p,mm,[0,0,0],[.022,.042,.016]);addMesh(p,mm,[0,-.037,0],[.013,.028,.013]);
+ for(const k of [-1,1]){const curve=new T.CatmullRomCurve3([[.012*k,.023,0],[.047*k,.059,0],[.077*k,.09,.006]].map(v=>new T.Vector3(...v)));p.add(new T.Mesh(new T.TubeGeometry(curve,10,.0023,5,false),mm))}
+ preyDefs.push({p,x:(r()-.5)*2.8,y:(r()-.5)*2,z:(r()-.5)*2.5,phase:r()*6})}
+}
+function frame(t){
+ const u=t/8,v=variant,c=modes[mode],dim=['dark','flash','wave','spark'].includes(mode);
+ const up=mode==='rise',dark=mode==='dark',isSpark=mode==='spark';
+ rig.update(t*(up?.83:.67)+v*.63,'idle_swim');
+ rig.group.position.set((mode==='drift'?-.48+.96*u:.13*Math.sin(u*Math.PI)),up?-.42+.83*u:.08*Math.sin(u*2*Math.PI),.08*Math.sin(u*Math.PI));
+ rig.group.rotation.y=(v-1.5)*.25+.28*u;rig.group.rotation.x=(mode==='oral'?-.16:.09)*Math.sin(u*Math.PI);rig.group.rotation.z+=(mode==='drift'?.37*Math.sin((u-.2)*Math.PI):.07*Math.sin(t*.6));
+ if(dark){let f=1-.83*Math.min(1,u*1.4);key.intensity=.65*f;fill.intensity=.26*f;rim.intensity=.6*f;}
+ const strength=points.geometry.attributes.strength,phase=(t-1.25),origin=(v*.9+.2);
+ for(let i=0;i<loci.length;i++){
+   const z=loci[i];let y=0;
+   if(mode==='flash'){let dt=phase-(i%5)*.025;let loc=Math.exp(-3.5*(Math.atan2(Math.sin(z.a-origin),Math.cos(z.a-origin)))**2);y=dt>0?loc*Math.exp(-dt*1.3)*(1-Math.exp(-dt*8)):0}
+   if(mode==='wave'){let dist=Math.abs(Math.atan2(Math.sin(z.a-origin),Math.cos(z.a-origin)));let dt=phase-(dist*.48+(z.zone==='dome'?.20:0));y=dt>0?Math.exp(-dt*1.7)*(1-Math.exp(-dt*10)):0}
+   if(isSpark){let dt=t-1.4;y=dt>0?.68*Math.exp(-dt*.95)*(1-Math.exp(-dt*9))*(z.zone==='rim'?1:.44):0}
+   strength.setX(i,y*z.weight*1.6)
+ }
+ strength.needsUpdate=true;points.visible=mode==='flash'||mode==='wave'||isSpark;
+ emissions.visible=isSpark;rig.group.updateMatrixWorld(true);
+ if(isSpark){const ap=emissions.geometry.attributes.position,as=emissions.geometry.attributes.strength;
+ for(let i=0;i<sparkDefs.length;i++){let s=sparkDefs[i],dt=t-1.65-s.delay;let vv=new T.Vector3(.46*Math.cos(s.a),.055,.46*Math.sin(s.a));pulse.localToWorld(vv);
+  let r=Math.max(0,dt)*s.speed;ap.setXYZ(i,vv.x+r*Math.cos(s.a),vv.y-Math.max(0,dt)*.045+s.y*Math.max(0,dt),vv.z+r*Math.sin(s.a));as.setX(i,dt>0?1.5*s.weight*Math.exp(-dt*.80)*(1-Math.exp(-dt*9)):0)}
+ ap.needsUpdate=as.needsUpdate=true}
+ for(const o of preyDefs){o.p.position.set(o.x+.12*Math.sin(t*.5+o.phase),o.y+.13*Math.cos(t*.55+o.phase),o.z+.06*t);o.p.rotation.set(.2*Math.sin(t+o.phase),o.phase,.25*Math.sin(t*.6))}
+ particles.position.set(-.021*t,-.009*t,.008*t);
+ const angle=c.a+(v-1.5)*.27+.16*Math.sin(Math.PI*u),d=c.d*(1+(v%2)*.06-.065*u);
+ const f=[...c.f];f[0]+=rig.group.position.x*.75;f[1]+=rig.group.position.y*.65;
+ cam.position.set(f[0]+Math.sin(angle)*d,c.y+rig.group.position.y*.50+(v-1.5)*.06+.08*Math.sin(Math.PI*u),f[2]+Math.cos(angle)*d);cam.lookAt(...f);
+ R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.91).split(',')[1]
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
