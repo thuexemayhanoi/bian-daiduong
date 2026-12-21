@@ -120,3 +120,7 @@ Thứ tự 08, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 09 — BD-L005 (đang sản xuất)
 - Lô giao 02, 14:00: Cá lươn bồ nông và chiếc miệng như túi khổng lồ. 141 câu/11 chương; đối chiếu Australian Museum, Fishes of Australia, Acta Zoologica 1989, FAO, Nautilus 2018 và NOAA. Phân biệt khoang họng/miệng với dạ dày, giả thuyết ăn và ánh sáng đuôi; TTS CPU. Chưa master/giao; chưa cập nhật workbook đến hết lô. Không công bố.
+
+
+## Phim 09 — BD-L005, hình đã render và đang phối/dựng
+- Voice run 50807534334. Render 50807747351: 37 plate gốc; sau QA ảnh, 50808360133 chạy lại 26 plate eel/macro/mouth, màu da tối hơn, thêm màng mềm nối sau hàm; dùng 26 plate sửa (trừ 4 góc eel4 eel6 eel11 mouth7), 11 plate gốc tail/context, 33 plate chấp nhận bản nháp; 17 bảng minh họa kiểm bố cục. Không sửa engine chung. Artifact gốc 17439829008 eel-a, 17441425178 eel-b, 17440068541 macro, 17440832458 mouth-a, 17441305308 mouth-b, 17438954752 tail, 17441515036 context. Artifact sửa 17441630358 eel-a, 17441196797 eel-b, 17441151914 macro, 17441151869 mouth-a, 17441380488 mouth-b. Kiểm hạn trước phục hồi. Code dựng/mix/metadata và REPRODUCE.md đã ghi. Chưa master/giao, không sửa Excel, không công bố.
