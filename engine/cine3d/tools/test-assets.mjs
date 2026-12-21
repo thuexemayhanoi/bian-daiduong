@@ -557,24 +557,25 @@ for(const id of ids){
      }
    }
  }
- if(['SV035','SV037','SV038','SV039','SV040','SV041','SV042','SV043','SV044','SV045'].includes(id)){
+ if(['SV035','SV037','SV038','SV039','SV040','SV041','SV042','SV043','SV044','SV045','SV046','SV047','SV048','SV049','SV050'].includes(id)){
    const find=n=>g.getObjectsByProperty('name',n);
    const [top,bottom,pairs]={
     SV035:[30,20,0],SV037:[44,30,2],SV038:[18,22,1],SV039:[0,0,2],SV040:[42,40,2],
-    SV041:[36,34,2],SV042:[22,20,2],SV043:[42,42,2],SV044:[60,58,2],SV045:[22,22,1]
+    SV041:[36,34,2],SV042:[22,20,2],SV043:[42,42,2],SV044:[60,58,2],SV045:[22,22,1],
+    SV046:[58,54,2],SV047:[0,0,2],SV048:[32,30,2],SV049:[0,0,2],SV050:[42,28,2]
    }[id];
    assert.equal(find('upper-tooth').length,top);
    assert.equal(find('lower-tooth').length,bottom);
    assert.equal(find('shoulder').length,pairs*2);
    assert.equal(find('orbit').length,2);
-   if(id==='SV035')for(const name of ['dorsal','anal'])assert.equal(find(name).length,1);
-   else assert.match(d.label,/tái dựng/);
+   if(id==='SV035'||id==='SV048')for(const name of ['dorsal','anal'])assert.equal(find(name).length,1);
+   if(id!=='SV035')assert.match(d.label,/tái dựng/);
    if(id==='SV039')assert.equal(find('blade').length,4);
    if(id==='SV045'){
      assert.equal(find('toe').length,6);assert.equal(find('cusp').length,48);
    }
    if(['SV038','SV045'].includes(id))assert.equal(find('fluke').length,2);
-   if(['SV037','SV039','SV043','SV044'].includes(id))assert.equal(find('caudal').length,2);
+   if(['SV037','SV039','SV043','SV044','SV047','SV048','SV050'].includes(id))assert.equal(find('caudal').length,2);
    const instance=makeCharacter(LOOKS.photoreal,{kind:'asset',def:d,filmScale:1});
    assert(Math.abs(new THREE.Box3().setFromObject(instance).getSize(new THREE.Vector3()).z-d.length_m)<1e-6);
    const trunk=find('body')[0],chin=find('chin')[0];
@@ -615,6 +616,23 @@ for(const id of ids){
        for(const a of upper)for(const b of lower){
          if(Math.abs(a.z-b.z)<.09)gap=Math.min(gap,a.y-b.y);
        }
+     }else if(id==='SV047'){
+       const crowns=find('crown');
+       assert.equal(crowns.length,117);
+       const points=crowns.map(o=>g.worldToLocal(o.localToWorld(new THREE.Vector3(0,.90*o.geometry.parameters.height,0))));
+       for(const tip of points){
+         assert(Math.abs(tip.x)<1e-6);
+         if(tip.y<-.17)continue;
+         const dir=new THREE.Vector3(0,-1,0).transformDirection(g.matrixWorld);
+         const ray=new THREE.Raycaster(g.localToWorld(tip).addScaledVector(dir,.5),dir.negate());
+         const hit=ray.intersectObject(trunk)[0];
+         assert(hit);
+         gap=Math.min(gap,hit.distance-.5);
+       }
+     }else if(id==='SV049'){
+       // The lower beak must stay behind the downward hook.
+       const p=chin.geometry.attributes.position;
+       for(let j=0;j<p.count;j++)gap=Math.min(gap,2.446-g.worldToLocal(chin.localToWorld(v.fromBufferAttribute(p,j))).z);
      }else{
        const blades=lower=>find('blade').filter(o=>(o.parent.name==='jaw')===lower)
          .map(o=>new THREE.Box3().setFromObject(o,true));

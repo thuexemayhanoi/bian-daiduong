@@ -3,44 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.958,
+  "elapsed_sec": 6.177,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    13160,
-    13160,
-    13160,
-    13160,
-    13160,
-    13160
+    58352,
+    58352,
+    58352,
+    58352,
+    58352,
+    58352
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.49136321609675254,
+      0.5595588112033092
+    ],
+    "area": [
+      2098,
+      4104
+    ],
+    "meanEncodedLuma": [
+      110.27380790774279,
+      115.8009920906802
+    ],
+    "maxFrameLumaStep": 0.6025436170005918,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7025984563865133
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Mai liền thân thay cho hai lớp tròn xếp chồng; vây trước lớn hơn, mỏ không răng. Đường gờ thân và chất da chưa đủ mềm, vây còn phẳng. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 4,
-    "measured_reference_m": 4,
-    "bounds_xyz": [
-      4.432,
-      0.578,
-      4
+  "notes": "Viền mỏ sáng tách khỏi họng, mai có gờ thấp bắt sáng, bóng chi trước đổi dần trên bụng. Lúc nhìn đúng ngang chi gần trùng đường mai rồi quạt xuống.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV049.jpg",
+  "rounds": [
+    "6,177 s thêm gờ mai mềm, mỏ quặp, chi trước có tiết diện dày và biên độ quạt lớn hơn chi sau"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "39778df24f9d96e6cc7808e94af6431424d6eaa5651bc96c71efe81d0df836aa",
+    "mean_luma_0_12_23": [
+      69.297,
+      69.12,
+      70.37
     ],
-    "bound_units": "m",
-    "sampled_length_projection": [
-      3.987,
-      4
-    ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.221,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
