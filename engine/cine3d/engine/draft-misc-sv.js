@@ -498,18 +498,37 @@ function refinedJoint(root,m,a,b,r1,r2){
  const g=mesh(root,new THREE.CylinderGeometry(r2,r1,d.length(),8),m,c.x,c.y,c.z);
  g.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());return g;
 }
+// Deterministic micro-colour on rigid chitin; no external textures.
+function chitinColour(o,base,frequency=1){
+ const v=o.geometry.getAttribute('position'),colors=[],c=new THREE.Color(base);
+ for(let i=0;i<v.count;i++){
+   const x=v.getX(i),y=v.getY(i),z=v.getZ(i);
+   const n=.055*Math.sin(77*x*frequency+39*z)*Math.cos(83*y-31*z)+.075*Math.sin(19*z+7*x);
+   colors.push(...c.clone().multiplyScalar(1+n).toArray());
+ }
+ o.material=o.material.clone();o.material.color.set('#ffffff');o.material.vertexColors=true;
+ o.geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+ return o;
+}
 function refinedVent(p){
- const shrimp=obj(p,-.60,.23,-.04),crab=obj(p,.63,-.052,-.11);
+ const shrimp=obj(p,-.83,.23,-.04),crab=obj(p,.83,-.052,-.11);
+ shrimp.name='vent-shrimp';crab.name='vent-crab';
  shrimp.rotation.y=.29;crab.rotation.y=-.19;
  const ceph=mat('#c7b49d',{roughness:.45}),cream=mat('#e6d3b8',{roughness:.43}),edge=mat('#b99179');
  const shell=mat('#a38770',{roughness:.52}),joint=mat('#8b674f'),claw=mat('#bc9b80',{roughness:.44});
- loft(shrimp,ceph,[[-.105,.067,.081,-.02],[.03,.105,.111,.012],[.22,.133,.122,.018],[.354,.101,.093,.024],[.412,.056,.049,.018],[.46,.01,.012,.02]]);
+ chitinColour(loft(shrimp,ceph,[[-.105,.067,.081,-.02],[.03,.105,.111,.012],[.22,.133,.122,.018],[.354,.101,.093,.024],[.412,.056,.049,.018],[.46,.01,.012,.02]],48),'#c7b49d');
  const rostrum=refinedMembrane(obj(shrimp,0,.073,.315),cream,[0,0],[[.08,.066,.127,.053,.20,.014],[.12,.002,.07,-.038,0,0]],1,[0,-Math.PI/2,0]);
- const tailParts=[];let chain=obj(shrimp,0,-.027,-.06);
+ const tailParts=[],pleopods=[];let chain=obj(shrimp,0,-.027,-.06);
  for(let i=0;i<6;i++){
    const w=.102-.0105*i,h=.090-.0095*i;
    loft(chain,i%2?cream:ceph,[[-.114,w*.81,h*.83,-.002],[-.087,w*.94,h*.91,0],[-.04,w,h,.008],[.026,w*.82,h*.77,.008]]);
    tailParts.push(chain);
+   if(i<5)for(const sign of [-1,1]){
+     const leg=obj(chain,sign*w*.53,-h*.73,-.047);leg.name='shrimp-swimmeret';
+     refinedJoint(leg,cream,[0,0,0],[sign*.019,-.045,-.022],.009,.006);
+     const leaf=egg(leg,edge,[sign*.025,-.058,-.042],[.009,.029,.023]);leaf.rotation.x=-.46;
+     pleopods.push([leg,sign,i]);
+   }
    chain=obj(chain,0,-.019,-.105);
  }
  const fan=obj(chain,0,.007,-.019);
@@ -527,7 +546,7 @@ function refinedVent(p){
    paddles.push([a,s,i]);
   }
  }
- loft(crab,shell,[[-.26,.08,.065,-.025],[-.197,.24,.085,-.017],[-.099,.308,.115,.003],[.07,.319,.104,.012],[.16,.286,.083,.007],[.228,.17,.062,-.004],[.262,.073,.04,-.013]]);
+ chitinColour(loft(crab,shell,[[-.26,.08,.065,-.025],[-.197,.24,.085,-.017],[-.099,.308,.115,.003],[.07,.319,.104,.012],[.16,.286,.083,.007],[.228,.17,.062,-.004],[.262,.073,.04,-.013]],52),'#a38770',.9);
  const shield=egg(crab,claw,[0,-.073,.044],[.185,.037,.167]);
  for(const s of [-1,1]){
   for(let i=0;i<4;i++){
@@ -548,11 +567,12 @@ function refinedVent(p){
   const cadence=q==='attack_surge'?6.5:q==='idle_swim'?2.85:4.2,g=q==='idle_swim'?.40:1.0;
   for(let i=0;i<tailParts.length;i++)tailParts[i].rotation.x=.088*g*bent(t*cadence+i*.48);
   fan.rotation.x=.19*g*bent(t*cadence-1.7);
+  for(const [leg,sign,i] of pleopods){leg.rotation.x=.24*g*bent(t*cadence*1.34-i*.82+(sign>0?.24:0));}
   for(const [a,s] of feel){a.rotation.y=s*.10*g*bent(t*cadence*.49); a.rotation.x=.11*bent(t*cadence*.6+s*.8);}
   for(const [a,s,i] of paddles)a.rotation.x=.24*g*bent(t*cadence*1.4-i*.72+(s>0?.55:0));
   for(const [a,s,i] of scuttles){const u=t*cadence*.75-i*.61+(s>0?.58:0);a.rotation.y=s*.19*g*bent(u);a.rotation.z=s*.16*g*bent(u+.77);}
   for(const [a,f,s] of pincers){a.rotation.y=s*.10*g*bent(t*cadence*.52+s*.8);f.rotation.y=s*(.16+.12*g*bent(t*cadence*.83+s*.8));}
-  shrimp.position.y=.23+.025*g*bent(t*cadence);crab.position.x=.63+.036*g*bent(t*cadence*.35);
+  shrimp.position.y=.23+.025*g*bent(t*cadence);crab.position.x=.83+.036*g*bent(t*cadence*.35);
  };
 }
 function refinedGreenTurtle(p){
@@ -563,7 +583,7 @@ function refinedGreenTurtle(p){
  egg(inner,underside,[0,-.037,-.006],[.516,.134,.697]);
  const colors=['#7b6f45','#6e6941','#827348','#857950','#726345','#796f46','#756d48'];
  const rim=(q,z)=>{const w=Math.sqrt(Math.max(0,1-(z/.77)**2))*.56;return [q*w,z];};
- function scute(corners,c,extra=.004){
+ function scute(corners,c,extra=.004,name="shell-scute"){
   const mid=[corners.reduce((r,q)=>r+q[0],0)/corners.length,corners.reduce((r,q)=>r+q[1],0)/corners.length];
   const clamp=(x,z,r)=>{const val=Math.sqrt(Math.max(.004,1-(x/.563)**2-((z+.013)/.773)**2));return [x,.268*val+r,z];};
   const rings=[0,.25,.55,.80,1],p=[],color=[],ix=[];
@@ -577,16 +597,18 @@ function refinedGreenTurtle(p){
   }
   for(let k=0;k<rings.length-1;k++)for(let i=0;i<n;i++){const a=k*n+i,b=k*n+(i+1)%n;ix.push(a,b,a+n,b,b+n,a+n);}
   const geom=new THREE.BufferGeometry();geom.setAttribute('position',new THREE.Float32BufferAttribute(p,3));geom.setAttribute('color',new THREE.Float32BufferAttribute(color,3));geom.setIndex(ix);geom.computeVertexNormals();
-  mesh(inner,geom,mat('#ffffff',{vertexColors:true,roughness:.51}));
+  const tile=mesh(inner,geom,mat('#ffffff',{vertexColors:true,roughness:.51}));tile.name=name;
+  const border=skirt.map(([x,z])=>clamp(mid[0]+(x-mid[0])*.975,mid[1]+(z-mid[1])*.975,extra+.002));
+  border.push(border[0]);line(inner,seam,border,.0024,n*2);
  }
  for(let i=0;i<5;i++){
   const z0=-.651+i*.261,z1=z0+.261;
-  scute([rim(-.27,z0),rim(.27,z0),rim(.31,z0+.12),rim(.27,z1),rim(-.27,z1),rim(-.31,z0+.12)],colors[(i+1)%7],.008);
+  scute([rim(-.27,z0),rim(.27,z0),rim(.31,z0+.12),rim(.27,z1),rim(-.27,z1),rim(-.31,z0+.12)],colors[(i+1)%7],.008,"vertebral-scute");
  }
  for(const s of [-1,1]){
   for(let i=0;i<4;i++){
    const z0=-.606+i*.302,z1=z0+.302;
-   scute([rim(s*.27,z0),rim(s*.80,z0+.022),rim(s*.858,z0+.146),rim(s*.80,z1-.022),rim(s*.27,z1),rim(s*.31,z0+.146)],colors[(i+(s===1?2:4))%7],.009);
+   scute([rim(s*.27,z0),rim(s*.80,z0+.022),rim(s*.858,z0+.146),rim(s*.80,z1-.022),rim(s*.27,z1),rim(s*.31,z0+.146)],colors[(i+(s===1?2:4))%7],.009,"costal-scute");
   }
   for(let i=0;i<11;i++){
    const z0=-.716+i*.129,z1=z0+.128;
@@ -603,7 +625,7 @@ function refinedGreenTurtle(p){
  }
  const flippers=[];
  for (const s of [-1,1])for(const back of [false,true]){
-   const k=obj(p,s*(back?.315:.407),-.051,back?-.489:.415);
+   const k=obj(p,s*(back?.315:.407),-.051,back?-.489:.415);k.name=back?"hind-flipper":"front-flipper";
    const f=refinedMembrane(k,sk,[0,.055],
      back?[[.089,.073,.244,.061,.350,.005],[.412,-.055,.339,-.135,.227,-.160],[.112,-.177,.028,-.084,0,.055]]:
       [[.093,.099,.305,.094,.642,-.012],[.824,-.099,.916,-.286,.876,-.349],[.758,-.338,.684,-.259,.533,-.204],[.292,-.130,.109,-.100,0,.055]],
@@ -644,7 +666,7 @@ function refinedBottlenose(p){
  }
  for(let i=0;i<stations.length-1;i++)for(let j=0;j<n;j++){const a=i*n+j,b=i*n+(j+1)%n;I.push(a,b,a+n,b,b+n,a+n);}
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(P,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(C,3));geo.setIndex(I);geo.computeVertexNormals();
- mesh(p,geo,material);
+ const dolphinBody=mesh(p,geo,material);dolphinBody.name="dolphin-body";
  const shade=mat('#617885',{roughness:.43}),darker=mat('#4f606a',{roughness:.43}),flesh=mat('#a9a99b',{roughness:.50}),mouth=mat('#4f666d',{roughness:.53});
  refinedMembrane(obj(p,0,.22,-.42),darker,[.328,.004],[[.219,.157,.043,.431,-.25,.37],[-.194,.292,-.178,.204,-.214,.167],[-.243,.124,-.325,.084,-.437,-.026],[-.253,-.026,-.08,-.019,.328,.004]],1,[0,-Math.PI/2,0]);
  for(const s of [-1,1]){
@@ -655,16 +677,18 @@ function refinedBottlenose(p){
   joints.push([k,s]);
  }
  const blow=egg(p,mouth,[0,.265,.317],[.037,.006,.054]);blow.rotation.x=.15;
- const tk=obj(p,0,-.035,-1.452);
+ const tk=obj(p,0,-.0312,-1.452);tk.name="dolphin-fluke-joint";
  egg(tk,shade,[0,0,.023],[.062,.039,.071]);
  for(const s of [-1,1])refinedMembrane(tk,shade,[0,-.025],[[.241,.030,.508,.033,.705,-.088],[.687,-.171,.364,-.207,.279,-.249],[.188,-.315,.065,-.280,0,-.192]],s,[-Math.PI/2,0,0]);
  const coords=geo.getAttribute('position');
  return(t,q)=>{
    const f=q==='attack_surge'?1.28:q==='idle_swim'?.55:.92,w=q==='attack_surge'?5.4:3.7;
-   for(let i=0;i<P.length/3;i++){const z=P[i*3+2],a=Math.pow(Math.max(0,Math.min(1,(-z-.59)/.92)),2);
-     coords.setY(i,P[i*3+1]+.125*f*a*bent(t*w-.82+a*.81));}
+   const deflect=z=>{const a=Math.pow(Math.max(0,Math.min(1,(-z-.59)/.92)),2);return .125*f*a*bent(t*w-.82+a*.81);};
+   for(let i=0;i<P.length/3;i++)coords.setY(i,P[i*3+1]+deflect(P[i*3+2]));
    coords.needsUpdate=true;geo.computeVertexNormals();
-   tk.position.y=-.035+.125*f*bent(t*w-.006);tk.rotation.x=.32*f*bent(t*w-.39);
+   // Root follows the same flex field as the body ring; use the local derivative for the fluke pitch.
+   tk.position.y=-.0312+deflect(tk.position.z);
+   const dz=.0005;tk.rotation.x=-Math.atan((deflect(tk.position.z+dz)-deflect(tk.position.z-dz))/(2*dz));
    p.rotation.x=.05*f*bent(t*w-1.06);p.rotation.z=.065*f*bent(t*1.92);
    for(const [j,s] of joints){j.rotation.z=s*(-.08+.105*f*bent(t*w+.7));j.rotation.y=-s*.046*f*bent(t*w-.75);}
  };
@@ -675,7 +699,7 @@ function refinedMoonJellies(p){
  const cores=[];
  for(let i=0;i<3;i++){
    const g=obj(p,[0,.69,-.62][i],[.24,-.24,-.10][i],[.14,-.16,-.47][i]);g.scale.setScalar([1,.63,.54][i]);
-   const swim=obj(g,0,0,0),soft=obj(g,0,0,0),arms=[];
+   const swim=obj(g,0,0,0),soft=obj(g,0,0,0),arms=[],fringe=[];g.name="moon-jelly";
    const dome=mesh(swim,new THREE.SphereGeometry(1,40,18,0,TAU,0,Math.PI*.50),outer,0,.027,0);dome.scale.set(.51,.143,.51);
    const underside=mesh(swim,new THREE.SphereGeometry(1,30,10,0,TAU,Math.PI*.50,Math.PI*.50),sub,0,.026,0);underside.scale.set(.51,.044,.51);
    const rim=mesh(swim,new THREE.TorusGeometry(.505,.008,6,52),lines,0,.026,0);rim.rotation.x=Math.PI/2;
@@ -693,19 +717,25 @@ function refinedMoonJellies(p){
    for(let j=0;j<16;j++){
     const a=TAU*j/16,x=Math.cos(a),z=Math.sin(a),q=.024*Math.sin(j*3.51);
     line(swim,lines,[[x*.135,.11,z*.135],[x*.297,.111,z*.297],[x*.41,.088,z*.41],[x*.495,.033,z*.495]],.0027,9);
-    const b=obj(swim,x*.495,.026,z*.495);
-    const l=line(b,lines,[[0,0,0],[x*.014,-.044,z*.014],[x*.010,-.088+q,z*.012],[x*.021,-.120+q,z*.006]],.0038,9);
+   }
+   // Short marginal fringe; representative, not a literal anatomical count.
+   for(let j=0;j<64;j++){
+    const a=TAU*j/64,x=Math.cos(a),z=Math.sin(a),q=.016*Math.sin(j*3.51);
+    const b=obj(swim,x*.495,.026,z*.495);b.name="jelly-fringe";
+    line(b,lines,[[0,0,0],[x*.009,-.030,z*.009],[x*.015,-.058+q,z*.015],[x*.023,-.092+q,z*.011]],.0018,8);
+    fringe.push([b,a]);
    }
    g.traverse(o=>{if(o.isMesh){o.castShadow=false;o.receiveShadow=false;}});
-   cores.push([g,swim,soft,arms,i]);
+   cores.push([g,swim,soft,arms,fringe,i]);
  }
  return(t,q)=>{
   const f=q==='attack_surge'?1.24:q==='idle_swim'?.60:.97;
-  for(const [g,swim,soft,arms,i] of cores){
+  for(const [g,swim,soft,arms,fringe,i] of cores){
    const a=t*3.33+i*.95,b=f*bent(a,.082);swim.scale.set(1+b,1-b*1.43,1+b);soft.scale.y=1-f*bent(a-.54,.07);
    g.position.y=[.24,-.24,-.10][i]+f*(.089*bent(t*1.18+i)+.031*bent(a-.56));
    g.rotation.x=f*bent(t*1.15+i,.114);g.rotation.z=f*bent(t*1.35+i,.14);
    for(const [a,phase] of arms){a.rotation.z=.10*f*bent(t*3.3+i+phase);a.rotation.x=.10*f*bent(t*2.9+i+.75*phase);}
+   for(const [b,phase] of fringe){b.rotation.z=.13*f*bent(a-.45+phase);b.rotation.x=.12*f*bent(a-.7+phase);}
   }
  };
 }
@@ -718,9 +748,21 @@ function refinedLongfinShoal(p){
    const mantlePart=obj(g), fins=[], append=[];
    loft(mantlePart,mat(['#ac756f','#ab8770','#976f6d','#ae8074','#bc8877'][i]),[[-.719,0,0],[-.63,.041,.040],[-.512,.088,.075],[-.372,.111,.099],[-.204,.14,.123],[-.062,.158,.126],[.089,.154,.118],[.211,.116,.094],[.262,.092,.075]]);
    for(const s of [-1,1]){
-     const f=obj(mantlePart,s*.086,.014,-.292);
-     refinedMembrane(f,finM,[0,-.127],[[s*.052,-.10,s*.157,-.02,s*.226,.096],[s*.242,.135,s*.160,.242,s*.012,.421],[-s*.024,.257,-s*.028,.097,0,-.127]],1,[-Math.PI/2,0,0]);
-     fins.push([f,s]);
+     const pos=[],tri=[],row=8,col=25;
+     // Anchor each fin cross-section inside the mantle; the edge can flex with a travelling wave.
+     for(let j=0;j<col;j++){
+       const u=j/(col-1),z=-.682+.63*u,k=Math.sin(Math.PI*u);
+       const radial=[[-.719,0],[-.63,.041],[-.512,.088],[-.372,.111],[-.204,.14],[-.062,.158],[.089,.154]];
+       const end=radial.findIndex(([zz])=>zz>=z),lo=radial[end-1],hi=radial[end];
+       const root=Math.max(.006,lo[1]+(hi[1]-lo[1])*(z-lo[0])/(hi[0]-lo[0])-.009);
+       for(let k2=0;k2<=row;k2++){const v=k2/row;pos.push(s*(root+.205*Math.pow(k,.76)*v),.012-.015*v*v,z);}
+     }
+     for(let j=0;j<col-1;j++)for(let k=0;k<row;k++){
+       const a0=j*(row+1)+k,b0=a0+1,c0=a0+row+1,d0=c0+1;tri.push(a0,b0,c0,b0,d0,c0);
+     }
+     const geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));geo.setIndex(tri);geo.computeVertexNormals();
+     const f=mesh(mantlePart,geo,finM);f.name="squid-flex-fin";
+     fins.push([f,s,pos,row,col]);
      const x=s*.120;egg(g,eyeRing,[x,.006,.186],[.034,.048,.046]);eye(g,x+s*.024,.007,.189,.030);
      for(let j=0;j<7;j++){const u=j/7;egg(mantlePart,armsM,[s*(.133-.038*u),.064+.027*Math.sin(j*1.48),-.061-u*.48],[.014,.010,.018]);}
    }
@@ -745,7 +787,14 @@ function refinedLongfinShoal(p){
  for(const [g,mantlePart,fins,append,i,y,z] of models){
    const a=t*(q==='attack_surge'?5.7:3.8)+.84*i;g.rotation.y=.20*f*bent(a*.77+i)+.13;g.rotation.x=.075*f*bent(a);g.position.y=y+.047*f*bent(t*2+i);g.position.z=z+.062*f*bent(t*2.35+i);
    mantlePart.scale.x=1+.064*f*bent(a);mantlePart.scale.y=1+.057*f*bent(a);mantlePart.scale.z=1-.026*f*bent(a);
-   for(const [fl,s] of fins)fl.rotation.z=s*.21*f*bent(a*1.4-.59);
+   for(const [fl,s,base,row,col] of fins){
+     const pos=fl.geometry.getAttribute("position");
+     for(let j=0;j<col;j++)for(let k=0;k<=row;k++){
+       const v=k/row,u=j/(col-1),i0=j*(row+1)+k;
+       pos.setY(i0,base[i0*3+1]+.074*f*v*v*Math.sin(Math.PI*u)*bent(a*1.4-4.8*u+s*.18));
+     }
+     pos.needsUpdate=true;fl.geometry.computeVertexNormals();
+   }
    for(const [b,p,fe] of append){b.rotation.x=(fe?.19:.22)*f*bent(a+p);b.rotation.y=.16*f*bent(a*.91+p*1.1);b.scale.z=fe?(q==='attack_surge'?1.06:.76+.06*bent(a+.86)):1.0;}
  }
  };
