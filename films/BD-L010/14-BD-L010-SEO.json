@@ -1,0 +1,99 @@
+{
+  "id": "BD-L010",
+  "sequence": 14,
+  "delivery_batch": 3,
+  "title": "Cá ốc biển sâu: Cuộc sống dưới áp suất cực lớn",
+  "duration_seconds": 720,
+  "description": "Cá ốc biển sâu sống thế nào dưới áp suất cực lớn? Khám phá họ Liparidae, rãnh Mariana, kỷ lục ghi hình 8.336 m, TMAO và giả thuyết giới hạn độ sâu của cá xương. Hình ảnh CGI minh họa, không phải tư liệu thực địa hay tái dựng chính xác một cá thể. Đang HOLD biên tập, chưa công bố.",
+  "tags": [
+    "cá ốc biển sâu",
+    "snailfish",
+    "Liparidae",
+    "Pseudoliparis",
+    "rãnh Mariana",
+    "hadal",
+    "áp suất biển sâu",
+    "TMAO",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#CaOcBienSau",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Dưới tám nghìn mét"
+    },
+    {
+      "timestamp": "01:02",
+      "title": "Tên gọi và hình dáng"
+    },
+    {
+      "timestamp": "01:59",
+      "title": "Đại dương theo chiều thẳng đứng"
+    },
+    {
+      "timestamp": "02:59",
+      "title": "Sức ép từ mọi hướng"
+    },
+    {
+      "timestamp": "03:57",
+      "title": "Bí mật cấp phân tử"
+    },
+    {
+      "timestamp": "04:57",
+      "title": "Cái giá của sự thích nghi"
+    },
+    {
+      "timestamp": "05:55",
+      "title": "Họ hàng trong rãnh Mariana"
+    },
+    {
+      "timestamp": "06:56",
+      "title": "Bữa ăn dưới đáy rãnh"
+    },
+    {
+      "timestamp": "07:55",
+      "title": "Kỷ lục quanh Nhật Bản"
+    },
+    {
+      "timestamp": "08:55",
+      "title": "Công nghệ tìm kiếm sự sống"
+    },
+    {
+      "timestamp": "09:53",
+      "title": "Giới hạn chưa đóng"
+    },
+    {
+      "timestamp": "10:53",
+      "title": "Điều đại dương dạy chúng ta"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gerringer et al. (2017), Zootaxa 4358:161–177",
+      "url": "https://doi.org/10.11646/zootaxa.4358.1.7"
+    },
+    {
+      "name": "Yancey et al. (2014), PNAS 111:4461–4465",
+      "url": "https://doi.org/10.1073/pnas.1322003111"
+    },
+    {
+      "name": "Wang et al. (2019), Nature Ecology & Evolution 3:823–833",
+      "url": "https://www.nature.com/articles/s41559-019-0864-8"
+    },
+    {
+      "name": "Jamieson et al. (2023), Deep Sea Research I 199:104132",
+      "url": "https://doi.org/10.1016/j.dsr.2023.104132"
+    },
+    {
+      "name": "University of Western Australia (2023), record announcement",
+      "url": "https://www.uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

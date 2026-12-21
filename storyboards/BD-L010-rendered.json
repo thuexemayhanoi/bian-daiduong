@@ -1,0 +1,1526 @@
+{
+  "id": "BD-L010",
+  "title": "Cá ốc biển sâu: Cuộc sống dưới áp suất cực lớn",
+  "duration": 720,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0266781411359724,
+  "srt_cues": 192,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Dưới tám nghìn mét",
+      "start": 0.0,
+      "end": 62.56666666666667,
+      "start_frame": 0,
+      "end_frame": 1877
+    },
+    {
+      "id": "c01",
+      "title": "Tên gọi và hình dáng",
+      "start": 62.56666666666667,
+      "end": 119.96666666666667,
+      "start_frame": 1877,
+      "end_frame": 3599
+    },
+    {
+      "id": "c02",
+      "title": "Đại dương theo chiều thẳng đứng",
+      "start": 119.96666666666667,
+      "end": 179.06666666666666,
+      "start_frame": 3599,
+      "end_frame": 5372
+    },
+    {
+      "id": "c03",
+      "title": "Sức ép từ mọi hướng",
+      "start": 179.06666666666666,
+      "end": 237.06666666666666,
+      "start_frame": 5372,
+      "end_frame": 7112
+    },
+    {
+      "id": "c04",
+      "title": "Bí mật cấp phân tử",
+      "start": 237.06666666666666,
+      "end": 297.8666666666667,
+      "start_frame": 7112,
+      "end_frame": 8936
+    },
+    {
+      "id": "c05",
+      "title": "Cái giá của sự thích nghi",
+      "start": 297.8666666666667,
+      "end": 355.9,
+      "start_frame": 8936,
+      "end_frame": 10677
+    },
+    {
+      "id": "c06",
+      "title": "Họ hàng trong rãnh Mariana",
+      "start": 355.9,
+      "end": 416.3,
+      "start_frame": 10677,
+      "end_frame": 12489
+    },
+    {
+      "id": "c07",
+      "title": "Bữa ăn dưới đáy rãnh",
+      "start": 416.3,
+      "end": 475.53333333333336,
+      "start_frame": 12489,
+      "end_frame": 14266
+    },
+    {
+      "id": "c08",
+      "title": "Kỷ lục quanh Nhật Bản",
+      "start": 475.53333333333336,
+      "end": 535.8666666666667,
+      "start_frame": 14266,
+      "end_frame": 16076
+    },
+    {
+      "id": "c09",
+      "title": "Công nghệ tìm kiếm sự sống",
+      "start": 535.8666666666667,
+      "end": 593.8,
+      "start_frame": 16076,
+      "end_frame": 17814
+    },
+    {
+      "id": "c10",
+      "title": "Giới hạn chưa đóng",
+      "start": 593.8,
+      "end": 653.6666666666666,
+      "start_frame": 17814,
+      "end_frame": 19610
+    },
+    {
+      "id": "c11",
+      "title": "Điều đại dương dạy chúng ta",
+      "start": 653.6666666666666,
+      "end": 720.0,
+      "start_frame": 19610,
+      "end_frame": 21600
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 10.858020833333333,
+      "text": "Một đốm sáng lướt qua nền bùn đen thẫm. Trong chùm sáng tưởng chừng trống rỗng, một con cá nhỏ xoay mình, vẫy vây rồi khuất vào bóng tối."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 11.275541666666667,
+      "end": 18.3681875,
+      "text": "Đó không phải quái vật bí ẩn, cũng không phải sinh vật ngoài hành tinh. Nó thuộc họ cá ốc, một nhóm cá xương với những thành viên kỳ lạ."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 18.785708333333332,
+      "end": 26.0348125,
+      "text": "Ở biển sâu đến hơn tám nghìn mét, ánh sáng mặt trời đã biến mất từ rất lâu. Nước lạnh, sức ép khổng lồ, và mỗi mẩu thức ăn đều đáng giá."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 26.452333333333332,
+      "end": 33.31516666666667,
+      "text": "Hình ảnh bạn đang xem là tái dựng bằng đồ họa ba chiều, minh họa môi trường và hình dáng chung, không phải đoạn phim quay trực tiếp dưới rãnh biển."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 33.7326875,
+      "end": 40.35910416666667,
+      "text": "Điều thú vị nhất không phải con cá trông khác lạ thế nào. Đó là tại sao các tế bào của nó vẫn vận hành ở một nơi khắc nghiệt như vậy."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 40.776625,
+      "end": 47.3959375,
+      "text": "Nếu tưởng tượng sức ép ở đây như một chiếc máy ép, ta dễ hình dung sai. Nước bao quanh sinh vật từ mọi phía, không chỉ đè lên lưng."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 47.81345833333334,
+      "end": 54.7514375,
+      "text": "Hành trình hôm nay sẽ đưa chúng ta qua những rãnh sâu quanh Nhật Bản, đến Mariana, rồi thu nhỏ xuống kích thước phân tử trong cơ thể cá."
+    },
+    {
+      "id": "l007",
+      "chapter": "c00",
+      "start": 55.168958333333336,
+      "end": 61.5634375,
+      "text": "Và cuối cùng, một giới hạn đầy bất ngờ sẽ xuất hiện: có thể bí mật về nơi cá không còn sống được nằm trong chính hóa học của chúng."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 63.5634375,
+      "end": 70.42635416666667,
+      "text": "Tên cá ốc nghe rất giống một loài thân mềm có vỏ. Nhưng những sinh vật này thật sự là cá có xương sống, thuộc họ cá ốc Liparidae."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 70.843875,
+      "end": 77.54208333333334,
+      "text": "Trong họ ấy có nhiều loài sống ở độ sâu rất khác nhau. Không phải bất cứ cá ốc nào cũng là cư dân của những rãnh sâu nhất đại dương."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 77.95960416666667,
+      "end": 84.11479166666666,
+      "text": "Những cá thể thích nghi với rãnh biển thường có hình dáng mềm mại, đầu tương đối rộng, thân thuôn nhỏ dần về đuôi và vây khá mảnh."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 84.5323125,
+      "end": 91.399,
+      "text": "Thân có vẻ mờ hoặc nhạt màu ở một số loài. Điều đó không có nghĩa các mô của chúng được làm hoàn toàn từ một thứ thạch trong suốt."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 91.81652083333333,
+      "end": 98.60172916666667,
+      "text": "Mắt có thể nhỏ, nhưng không nên kết luận mọi cá thể đều mù. Khả năng cảm nhận môi trường của cá phụ thuộc nhiều yếu tố khác ngoài thị giác."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 99.01925,
+      "end": 105.335,
+      "text": "Vây ngực giúp điều khiển tư thế, còn chuyển động của thân và đuôi tạo lực bơi. Những chi tiết vây khác nhau giữa các loài cá ốc."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 105.75252083333334,
+      "end": 111.91595833333334,
+      "text": "Ở đây mô hình chỉ đại diện cho hình thái tổng quát, không phải bản sao giải phẫu của một cá thể đã được đo đạc ngoài thực địa."
+    },
+    {
+      "id": "l015",
+      "chapter": "c01",
+      "start": 112.33347916666666,
+      "end": 118.95414583333333,
+      "text": "Điều tưởng chừng mong manh này đặt ra một câu hỏi: vì sao sinh vật không cần mang một bộ giáp dày để chống lại toàn bộ cột nước?"
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 120.95414583333333,
+      "end": 127.112375,
+      "text": "Hãy đặt mặt biển ở điểm không trên một thước đo. Cứ xuống sâu thêm khoảng mười mét nước biển, áp suất tăng xấp xỉ một khí quyển."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 127.52989583333333,
+      "end": 133.999625,
+      "text": "Khi vượt qua những vùng nước có ánh sáng, đại dương dần trở thành một không gian tối hoàn toàn. Sự thay đổi không chỉ nằm ở màu sắc."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 134.41714583333334,
+      "end": 141.58908333333332,
+      "text": "Từ khoảng sáu nghìn mét trở xuống, các nhà hải dương học thường gọi đó là vùng hadal, nơi có những rãnh biển sâu nằm giữa các mảng kiến tạo."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 142.00660416666668,
+      "end": 148.71352083333332,
+      "text": "Đây không phải một lớp phẳng, liên tục phủ đáy biển. Các rãnh có địa hình, trầm tích, dòng chảy, nhiệt độ và lịch sử địa chất khác nhau."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 149.13104166666668,
+      "end": 155.99635416666666,
+      "text": "Ở độ sâu tám nghìn mét, áp suất nước vào khoảng tám chục megapascal, lớn gấp khoảng tám trăm lần áp suất khí quyển tại mặt biển."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 156.413875,
+      "end": 163.127875,
+      "text": "Đó là một phép tính gần đúng, vì mật độ nước và nhiệt độ thay đổi. Nhưng con số đủ để cho thấy sự khác biệt giữa hai môi trường."
+    },
+    {
+      "id": "l022",
+      "chapter": "c02",
+      "start": 163.54539583333334,
+      "end": 170.9425,
+      "text": "Ánh sáng trên phim chỉ là nguồn sáng minh họa giống đèn khảo sát. Trong thực tế, nếu không có nguồn sáng sinh học hoặc nhân tạo, khung cảnh ấy tối đen."
+    },
+    {
+      "id": "l023",
+      "chapter": "c02",
+      "start": 171.36002083333332,
+      "end": 178.06008333333332,
+      "text": "Đáy rãnh không phải khoảng trống tuyệt đối. Những sinh vật nhỏ vẫn hiện diện, và cá ốc là một phần của hệ sinh thái đã thích nghi đặc biệt."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 180.06008333333332,
+      "end": 187.08175,
+      "text": "Thử tưởng tượng một chiếc chai kín có đầy không khí và một chiếc túi mềm chứa đầy nước. Khi được đưa sâu xuống biển, chúng sẽ phản ứng khác nhau."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 187.49927083333333,
+      "end": 193.80977083333335,
+      "text": "Không khí dễ bị nén hơn nước rất nhiều. Vì thế, khoang chứa khí kín có thể là một thách thức lớn ở những độ sâu cực kỳ lớn."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 194.22729166666667,
+      "end": 200.297125,
+      "text": "Nhiều cá xương có bóng hơi để điều chỉnh sức nổi. Cá ốc rãnh sâu không dựa vào một bóng hơi chứa khí như vậy để tồn tại."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 200.71464583333332,
+      "end": 207.2626875,
+      "text": "Cơ thể của cá chứa phần lớn là nước, và áp suất trong mô gần cân bằng với môi trường bên ngoài. Nó không chịu một chiều ép đơn giản."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 207.68020833333333,
+      "end": 214.38429166666666,
+      "text": "Điều đó không đồng nghĩa áp suất vô hại với mô. Cấu trúc màng tế bào, phản ứng hóa học và hình dạng protein đều có thể bị ảnh hưởng."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 214.8018125,
+      "end": 221.59014583333334,
+      "text": "Một thiết bị có khoang không khí cần vỏ chịu sức ép lớn. Cơ thể sinh vật sống lại cần giải quyết những vấn đề khác ở cấp độ tế bào."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 222.00766666666667,
+      "end": 228.79152083333332,
+      "text": "Vì vậy, chỉ quan sát hình dạng mềm của cá không đủ để giải thích khả năng sống sâu. Chúng ta phải xem những cấu trúc vô cùng nhỏ bên trong."
+    },
+    {
+      "id": "l031",
+      "chapter": "c03",
+      "start": 229.20904166666668,
+      "end": 236.06939583333335,
+      "text": "Tại đó, những phân tử thực hiện công việc thiết yếu mỗi giây, từ chuyển hóa chất dinh dưỡng đến giữ tín hiệu và cấu trúc trong từng tế bào."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 238.06939583333335,
+      "end": 245.16164583333332,
+      "text": "Protein có hình dạng ba chiều rất cụ thể. Hình dạng ấy liên quan trực tiếp đến khả năng liên kết, xúc tác phản ứng và vận hành tế bào."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 245.57916666666668,
+      "end": 252.2054375,
+      "text": "Áp suất lớn có thể làm thay đổi sự ổn định của một số cấu trúc protein. Không phải tất cả phân tử đều phản ứng theo cùng một cách."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 252.62295833333334,
+      "end": 260.26377083333335,
+      "text": "Một hướng thích nghi được nghiên cứu là sự thay đổi của chính protein qua tiến hóa. Một hướng khác là dùng những chất hòa tan giúp protein ổn định hơn."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 260.68129166666665,
+      "end": 267.61625,
+      "text": "Trong nhiều cá biển sâu, các nhà nghiên cứu chú ý tới trimethylamine N oxide, thường được viết tắt bằng bốn chữ cái T M A O."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 268.03377083333334,
+      "end": 275.2046875,
+      "text": "Ta có thể hình dung chất này như một môi trường hóa học giúp một số protein duy trì cấu trúc dưới sức ép, chứ không phải chiếc áo giáp vật lý."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 275.62220833333333,
+      "end": 282.2486666666667,
+      "text": "Nghiên cứu của Yancey và cộng sự năm hai nghìn không trăm mười bốn đo hàm lượng chất ấy ở cá sống tại nhiều độ sâu khác nhau."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 282.6661875,
+      "end": 289.3575833333333,
+      "text": "Kết quả trên các cá được khảo sát cho thấy xu hướng tăng hàm lượng theo độ sâu. Những cá ốc tại rãnh Kermadec là ví dụ đặc biệt."
+    },
+    {
+      "id": "l039",
+      "chapter": "c04",
+      "start": 289.77510416666667,
+      "end": 296.86966666666666,
+      "text": "Các nhà khoa học vẫn cần nghiên cứu rất nhiều yếu tố đi kèm. Không thể lấy riêng một phân tử làm lời giải hoàn chỉnh cho mọi sinh vật biển sâu."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 298.86966666666666,
+      "end": 305.89197916666666,
+      "text": "Càng thêm các chất hòa tan vào dịch mô, cân bằng nước và muối trong cơ thể càng thay đổi. Đây là một bài toán sinh lý không hề đơn giản."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 306.3095,
+      "end": 312.8549791666667,
+      "text": "Nhiều cá xương biển giữ độ thẩm thấu bên trong thấp hơn nước biển. Việc duy trì trạng thái này đòi hỏi các cơ chế điều hòa rất tinh tế."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 313.2725,
+      "end": 319.9734583333333,
+      "text": "Nếu chất giúp ổn định protein tăng quá cao, cơ thể có thể tiến gần mức cân bằng thẩm thấu với nước biển, tạo ra những thách thức mới."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 320.3909791666667,
+      "end": 326.55608333333333,
+      "text": "Từ dữ liệu đã đo được, nhóm nghiên cứu năm hai nghìn không trăm mười bốn ngoại suy một giới hạn tiềm năng gần tám nghìn hai trăm mét."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 326.9736041666667,
+      "end": 333.6022708333333,
+      "text": "Con số đó là kết quả của mô hình và giả thuyết sinh lý, không phải một bức tường tuyệt đối mà mọi loài cá đều phải dừng lại."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 334.01979166666666,
+      "end": 340.0993125,
+      "text": "Chúng ta biết điều này nhờ những quan sát thực tế về sau, khi thiết bị khảo sát tìm thấy cá ở độ sâu vượt qua mức dự đoán."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 340.51683333333335,
+      "end": 347.45610416666665,
+      "text": "Một phát hiện mới không nhất thiết bác bỏ toàn bộ nghiên cứu cũ. Nó thường cho phép đặt câu hỏi tốt hơn và kiểm tra phạm vi một giả thuyết."
+    },
+    {
+      "id": "l047",
+      "chapter": "c05",
+      "start": 347.873625,
+      "end": 354.89377083333335,
+      "text": "Để hiểu giới hạn sống thực sự, cần kết hợp hóa học của mô, di truyền, môi trường và các quan sát đã được xác nhận tại từng rãnh biển."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 356.89377083333335,
+      "end": 364.853375,
+      "text": "Một trong những cá ốc nổi tiếng nhất sống ở rãnh Mariana là loài Pseudoliparis swirei. Các nhà nghiên cứu đã công bố mô tả khoa học năm hai nghìn mười bảy."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 365.2708958333333,
+      "end": 371.89295833333335,
+      "text": "Công trình ấy dựa vào ba mươi bảy mẫu cá thu được trong khoảng sáu nghìn tám trăm chín mươi tám đến bảy nghìn chín trăm sáu mươi sáu mét."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 372.31047916666665,
+      "end": 378.69820833333335,
+      "text": "Mỗi mẫu thu được giúp giới nghiên cứu kiểm tra đặc điểm hình thái, đối chiếu các đặc điểm phân loại và nghiên cứu mối quan hệ với loài khác."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 379.11572916666665,
+      "end": 386.90704166666666,
+      "text": "Năm hai nghìn không trăm mười chín, một nghiên cứu đăng trên tạp chí Nature Ecology and Evolution đã khảo sát hình thái và hệ gen của loài này."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 387.3245625,
+      "end": 394.10175,
+      "text": "Những đặc điểm như thân mềm, mức khoáng hóa xương thấp và các khác biệt trong hệ gen đem lại manh mối về quá trình thích nghi với biển sâu."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 394.51927083333334,
+      "end": 401.1490625,
+      "text": "Tuy nhiên, sự hiện diện của một biến thể gen chưa tự động chứng minh nó là nguyên nhân duy nhất khiến sinh vật tồn tại trong một môi trường."
+    },
+    {
+      "id": "l054",
+      "chapter": "c06",
+      "start": 401.5665833333333,
+      "end": 408.2605,
+      "text": "Hình dạng cơ thể, hóa học mô và điều kiện sống là những phần của cùng một câu chuyện tiến hóa, được kiểm tra bằng nhiều phương pháp độc lập."
+    },
+    {
+      "id": "l055",
+      "chapter": "c06",
+      "start": 408.67802083333333,
+      "end": 415.30316666666664,
+      "text": "Và loài ở Mariana không nên bị nhầm lẫn với mọi cá ốc khác quay được quanh Nhật Bản. Mỗi rãnh biển có thể chứa các dòng dõi khác nhau."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 417.30316666666664,
+      "end": 424.15347916666667,
+      "text": "Sống được dưới áp suất cực lớn chỉ là một nửa thử thách. Cá còn phải tìm đủ năng lượng trong môi trường không có thực vật quang hợp ở đáy."
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 424.571,
+      "end": 431.18910416666665,
+      "text": "Các mẩu chất hữu cơ từ những tầng nước phía trên có thể chìm xuống, bổ sung dinh dưỡng cho nhiều mắt xích nhỏ của chuỗi thức ăn biển sâu."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 431.606625,
+      "end": 438.30347916666665,
+      "text": "Địa hình dốc của rãnh biển cũng có thể tập trung vật chất hữu cơ ở nhiều vị trí, tạo ra những khu vực có nguồn thức ăn tương đối khác biệt."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 438.721,
+      "end": 445.7330416666667,
+      "text": "Một con cá ốc rãnh sâu có thể kiếm ăn bằng cách bắt những động vật giáp xác nhỏ, chẳng hạn các loài giáp xác chân khác, gọi là amphipod."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 446.1505625,
+      "end": 452.6206041666667,
+      "text": "Đây không phải bữa tiệc diễn ra đều đặn ở mọi nơi. Nguồn mồi, số lượng cá và các yếu tố môi trường biến động theo rãnh và thời gian."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 453.038125,
+      "end": 460.3634375,
+      "text": "Đoạn CGI đang minh họa một tình huống kiếm ăn có thể xảy ra, không tái hiện nguyên văn một hành vi của cá thể đã được quay phim thực tế."
+    },
+    {
+      "id": "l062",
+      "chapter": "c07",
+      "start": 460.78095833333333,
+      "end": 467.020125,
+      "text": "Các thiết bị có mồi nhử giúp ghi nhận sinh vật đến gần, nhưng mồi nhử cũng thay đổi hành vi và thành phần sinh vật được quan sát."
+    },
+    {
+      "id": "l063",
+      "chapter": "c07",
+      "start": 467.4376458333333,
+      "end": 474.5403333333333,
+      "text": "Vì thế, các nhà khoa học cần kết hợp nhiều cách lấy mẫu để hiểu vai trò của cá trong lưới thức ăn, thay vì chỉ dựa vào một đoạn video."
+    },
+    {
+      "id": "l064",
+      "chapter": "c08",
+      "start": 476.5403333333333,
+      "end": 483.2414791666667,
+      "text": "Trong một chuyến khảo sát các rãnh sâu phía tây Thái Bình Dương năm hai nghìn không trăm hai mươi hai, các nhà nghiên cứu ghi lại hình ảnh đáng chú ý."
+    },
+    {
+      "id": "l065",
+      "chapter": "c08",
+      "start": 483.659,
+      "end": 491.372,
+      "text": "Tại rãnh Izu Ogasawara, phía nam Nhật Bản, một cá ốc được ghi hình ở độ sâu tám nghìn ba trăm ba mươi sáu mét, được công bố năm sau."
+    },
+    {
+      "id": "l066",
+      "chapter": "c08",
+      "start": 491.7895208333333,
+      "end": 498.7315625,
+      "text": "Đây là mốc độ sâu quan sát được bằng thiết bị khảo sát, một cá thể nhỏ thuộc chi Pseudoliparis. Ghi nhận bằng ảnh không giống việc thu mẫu."
+    },
+    {
+      "id": "l067",
+      "chapter": "c08",
+      "start": 499.14908333333335,
+      "end": 506.47979166666664,
+      "text": "Ở rãnh Nhật Bản, nhóm khảo sát cũng thu được hai cá thể ở độ sâu tám nghìn không trăm hai mươi hai mét, thuộc loài Pseudoliparis belyaevi."
+    },
+    {
+      "id": "l068",
+      "chapter": "c08",
+      "start": 506.8973125,
+      "end": 513.673125,
+      "text": "Hai mốc này cần phân biệt rõ: tám nghìn ba trăm ba mươi sáu mét là quan sát, còn tám nghìn không trăm hai mươi hai mét là thu mẫu."
+    },
+    {
+      "id": "l069",
+      "chapter": "c08",
+      "start": 514.0906458333334,
+      "end": 521.34,
+      "text": "Chúng ta cũng không nên gọi cả hai là loài swirei của rãnh Mariana. Xác định chính xác loài từ hình ảnh có thể gặp những giới hạn nhất định."
+    },
+    {
+      "id": "l070",
+      "chapter": "c08",
+      "start": 521.7575208333334,
+      "end": 528.3744375,
+      "text": "Kỷ lục ấy rất có ý nghĩa vì nó cung cấp dữ kiện thực nghiệm về khoảng độ sâu mà cá xương có thể hoạt động trong môi trường tự nhiên."
+    },
+    {
+      "id": "l071",
+      "chapter": "c08",
+      "start": 528.7919583333334,
+      "end": 534.8695833333334,
+      "text": "Nhưng một cá thể không đủ để kết luận toàn bộ rãnh đều có cá, hay bất kỳ loài cá nào cũng sống được ở độ sâu tương tự."
+    },
+    {
+      "id": "l072",
+      "chapter": "c09",
+      "start": 536.8695833333334,
+      "end": 543.6593541666666,
+      "text": "Để khảo sát đáy sâu, các nhà nghiên cứu có thể đưa một thiết bị tự hành xuống nước, với đèn, camera và bộ ghi độ sâu được kiểm tra."
+    },
+    {
+      "id": "l073",
+      "chapter": "c09",
+      "start": 544.076875,
+      "end": 550.3127916666666,
+      "text": "Một thiết bị hạ đáy có thể mang vật nặng, thiết bị lấy mẫu hay mồi nhử tùy thiết kế. Các cảm biến ghi lại điều kiện tại chỗ."
+    },
+    {
+      "id": "l074",
+      "chapter": "c09",
+      "start": 550.7303125,
+      "end": 557.6619583333334,
+      "text": "Khi đèn bật lên, camera ghi một vùng rất nhỏ giữa không gian tối. Mỗi khung hình cung cấp một cửa sổ quý giá nhưng có phạm vi hữu hạn."
+    },
+    {
+      "id": "l075",
+      "chapter": "c09",
+      "start": 558.0794791666667,
+      "end": 564.3940833333334,
+      "text": "Mô hình thiết bị trong phim này là minh họa khái niệm. Nó không phải bản sao của thiết bị thật đã xác lập kỷ lục ở quanh Nhật Bản."
+    },
+    {
+      "id": "l076",
+      "chapter": "c09",
+      "start": 564.8116041666667,
+      "end": 571.2050416666667,
+      "text": "Các nhà khoa học phải biết độ sâu nào được đo, ảnh nào tương ứng với phép đo đó, và làm thế nào loại bỏ các sai khác về thiết bị."
+    },
+    {
+      "id": "l077",
+      "chapter": "c09",
+      "start": 571.6225625,
+      "end": 578.7117708333334,
+      "text": "Một mẫu thu được còn đem lại thông tin khác ảnh chụp, từ hình thái chi tiết đến trình tự di truyền. Mỗi loại bằng chứng có những ưu điểm riêng."
+    },
+    {
+      "id": "l078",
+      "chapter": "c09",
+      "start": 579.1292916666666,
+      "end": 585.5970416666667,
+      "text": "Việc đưa sinh vật từ đáy lên mặt nước có thể làm thay đổi trạng thái mô và hành vi. Cần hết sức cẩn trọng khi so sánh hình ảnh."
+    },
+    {
+      "id": "l079",
+      "chapter": "c09",
+      "start": 586.0145625,
+      "end": 592.80075,
+      "text": "Chính kết hợp quan sát tại chỗ, mẫu vật và dữ liệu hóa học mới làm cho bức tranh về cá ốc trở nên gần với thực tế hơn."
+    },
+    {
+      "id": "l080",
+      "chapter": "c10",
+      "start": 594.80075,
+      "end": 601.3471458333333,
+      "text": "Đại dương còn có những vị trí sâu hơn tám nghìn ba trăm mét. Vậy tại sao chúng ta không thường xuyên nhìn thấy cá xương ở những nơi ấy?"
+    },
+    {
+      "id": "l081",
+      "chapter": "c10",
+      "start": 601.7646666666667,
+      "end": 608.4622916666667,
+      "text": "Giả thuyết về giới hạn hóa sinh là một lời giải đáng chú ý, nhưng nó không loại trừ ảnh hưởng của nhiệt độ, thức ăn hay các điều kiện khác."
+    },
+    {
+      "id": "l082",
+      "chapter": "c10",
+      "start": 608.8798125,
+      "end": 616.2069375,
+      "text": "Các rãnh sâu có điều kiện khác nhau, và mỗi loài trải qua lịch sử tiến hóa riêng. Không nên biến một phép đo tại một rãnh thành quy luật phổ quát."
+    },
+    {
+      "id": "l083",
+      "chapter": "c10",
+      "start": 616.6244583333333,
+      "end": 623.5624791666667,
+      "text": "Cá còn phải sinh trưởng, sinh sản, tìm mồi và duy trì cân bằng bên trong suốt vòng đời. Khả năng tồn tại không chỉ là bơi qua một vùng nước."
+    },
+    {
+      "id": "l084",
+      "chapter": "c10",
+      "start": 623.98,
+      "end": 631.0712708333333,
+      "text": "Ranh giới sinh học cũng khác với giới hạn mà thiết bị quan sát được. Không phát hiện ra cá ở một khu vực chưa đồng nghĩa ở đó chắc chắn không có."
+    },
+    {
+      "id": "l085",
+      "chapter": "c10",
+      "start": 631.4887916666667,
+      "end": 638.192625,
+      "text": "Muốn trả lời chắc hơn cần lặp lại khảo sát và phân tích thêm các mẫu. Một giả thuyết khoa học mạnh luôn phải để ngỏ khả năng được sửa đổi."
+    },
+    {
+      "id": "l086",
+      "chapter": "c10",
+      "start": 638.6101458333334,
+      "end": 645.07925,
+      "text": "Những kết quả mới có thể thu hẹp khoảng trống hiểu biết, hoặc phát hiện cơ chế thích nghi mà chúng ta chưa tính đến trong mô hình ban đầu."
+    },
+    {
+      "id": "l087",
+      "chapter": "c10",
+      "start": 645.4967708333334,
+      "end": 652.6709166666667,
+      "text": "Ở đây, câu hỏi quan trọng không chỉ là con cá sâu nhất ở đâu, mà là bằng cách nào một sự sống có xương sống lại duy trì được cơ thể."
+    },
+    {
+      "id": "l088",
+      "chapter": "c11",
+      "start": 654.6709166666667,
+      "end": 661.6104791666667,
+      "text": "Cá ốc rãnh sâu không sở hữu phép màu. Chúng là kết quả của lịch sử tiến hóa dài, từng bước phù hợp với môi trường mà tổ tiên chúng sống."
+    },
+    {
+      "id": "l089",
+      "chapter": "c11",
+      "start": 662.028,
+      "end": 668.6551458333333,
+      "text": "Một con cá có vẻ nhỏ bé và mềm mại có thể là minh chứng sinh động cho sự đa dạng của những cách sinh vật tồn tại trên hành tinh."
+    },
+    {
+      "id": "l090",
+      "chapter": "c11",
+      "start": 669.0726666666667,
+      "end": 675.3049166666667,
+      "text": "Từ hình dáng ngoài đến protein và cân bằng nước, tất cả tạo thành một bài toán mà giới khoa học đang dần giải bằng bằng chứng thực nghiệm."
+    },
+    {
+      "id": "l091",
+      "chapter": "c11",
+      "start": 675.7224375,
+      "end": 681.8777916666667,
+      "text": "Các mốc kỷ lục và những giả thuyết được trình bày trong phim dựa trên công trình khoa học và thông tin công bố của nhóm khảo sát."
+    },
+    {
+      "id": "l092",
+      "chapter": "c11",
+      "start": 682.2953125,
+      "end": 689.463,
+      "text": "Những cảnh cá bơi, môi trường, phân tử và thiết bị đều là minh họa bằng đồ họa, không phải cảnh quay thực địa hay mô phỏng vật lý chính xác."
+    },
+    {
+      "id": "l093",
+      "chapter": "c11",
+      "start": 689.8805208333333,
+      "end": 697.1281666666666,
+      "text": "Giữa những vùng nước tối sâu thẳm, còn vô số sinh vật và mối quan hệ sinh thái chưa được nghiên cứu đầy đủ. Mỗi chuyến khảo sát lại mở ra câu hỏi mới."
+    },
+    {
+      "id": "l094",
+      "chapter": "c11",
+      "start": 697.5456875,
+      "end": 704.5637083333334,
+      "text": "Lần tới khi nghe đến sức ép của hàng nghìn mét nước, hãy nhớ rằng đối với cá ốc, đó có thể là môi trường sống quen thuộc của cả một dòng dõi."
+    },
+    {
+      "id": "l095",
+      "chapter": "c11",
+      "start": 704.9812291666667,
+      "end": 711.9998333333333,
+      "text": "Bí Ẩn Đại Dương sẽ tiếp tục theo dấu những bằng chứng đó. Không chỉ để ngạc nhiên trước sự sống, mà còn để hiểu vì sao sự sống lại kỳ diệu."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 50.54486219400002,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "swim0",
+      "source": "swim0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 1877
+    },
+    {
+      "name": "chapter1",
+      "source": "macro1",
+      "chapter": "c01",
+      "start_frame": 1877,
+      "end_frame": 1997
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 1997,
+      "end_frame": 2237
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c01",
+      "start_frame": 2237,
+      "end_frame": 2477
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c01",
+      "start_frame": 2477,
+      "end_frame": 2717
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 2717,
+      "end_frame": 2957
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 2957,
+      "end_frame": 3197
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c01",
+      "start_frame": 3197,
+      "end_frame": 3437
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c01",
+      "start_frame": 3437,
+      "end_frame": 3599
+    },
+    {
+      "name": "chapter2",
+      "source": "deep0",
+      "chapter": "c02",
+      "start_frame": 3599,
+      "end_frame": 3719
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 3719,
+      "end_frame": 3959
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 3959,
+      "end_frame": 4199
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c02",
+      "start_frame": 4199,
+      "end_frame": 4439
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c02",
+      "start_frame": 4439,
+      "end_frame": 4679
+    },
+    {
+      "name": "bottom1",
+      "source": "bottom1",
+      "chapter": "c02",
+      "start_frame": 4679,
+      "end_frame": 4919
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c02",
+      "start_frame": 4919,
+      "end_frame": 5159
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c02",
+      "start_frame": 5159,
+      "end_frame": 5372
+    },
+    {
+      "name": "chapter3",
+      "source": "swim0",
+      "chapter": "c03",
+      "start_frame": 5372,
+      "end_frame": 5492
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c03",
+      "start_frame": 5492,
+      "end_frame": 5732
+    },
+    {
+      "name": "buoyancy",
+      "source": "buoyancy",
+      "chapter": "c03",
+      "start_frame": 5732,
+      "end_frame": 5972
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c03",
+      "start_frame": 5972,
+      "end_frame": 6212
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c03",
+      "start_frame": 6212,
+      "end_frame": 6452
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c03",
+      "start_frame": 6452,
+      "end_frame": 6692
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 6692,
+      "end_frame": 6932
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c03",
+      "start_frame": 6932,
+      "end_frame": 7112
+    },
+    {
+      "name": "chapter4",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 7112,
+      "end_frame": 7232
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c04",
+      "start_frame": 7232,
+      "end_frame": 7472
+    },
+    {
+      "name": "compare",
+      "source": "compare",
+      "chapter": "c04",
+      "start_frame": 7472,
+      "end_frame": 7712
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c04",
+      "start_frame": 7712,
+      "end_frame": 7952
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c04",
+      "start_frame": 7952,
+      "end_frame": 8192
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c04",
+      "start_frame": 8192,
+      "end_frame": 8432
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c04",
+      "start_frame": 8432,
+      "end_frame": 8672
+    },
+    {
+      "name": "compare",
+      "source": "compare",
+      "chapter": "c04",
+      "start_frame": 8672,
+      "end_frame": 8876
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c04",
+      "start_frame": 8876,
+      "end_frame": 8936
+    },
+    {
+      "name": "chapter5",
+      "source": "deep1",
+      "chapter": "c05",
+      "start_frame": 8936,
+      "end_frame": 9056
+    },
+    {
+      "name": "limit",
+      "source": "limit",
+      "chapter": "c05",
+      "start_frame": 9056,
+      "end_frame": 9296
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 9296,
+      "end_frame": 9536
+    },
+    {
+      "name": "compare",
+      "source": "compare",
+      "chapter": "c05",
+      "start_frame": 9536,
+      "end_frame": 9776
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c05",
+      "start_frame": 9776,
+      "end_frame": 10016
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c05",
+      "start_frame": 10016,
+      "end_frame": 10256
+    },
+    {
+      "name": "limit",
+      "source": "limit",
+      "chapter": "c05",
+      "start_frame": 10256,
+      "end_frame": 10496
+    },
+    {
+      "name": "bottom1",
+      "source": "bottom1",
+      "chapter": "c05",
+      "start_frame": 10496,
+      "end_frame": 10677
+    },
+    {
+      "name": "chapter6",
+      "source": "side1",
+      "chapter": "c06",
+      "start_frame": 10677,
+      "end_frame": 10797
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c06",
+      "start_frame": 10797,
+      "end_frame": 11037
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c06",
+      "start_frame": 11037,
+      "end_frame": 11277
+    },
+    {
+      "name": "mariana",
+      "source": "mariana",
+      "chapter": "c06",
+      "start_frame": 11277,
+      "end_frame": 11517
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c06",
+      "start_frame": 11517,
+      "end_frame": 11757
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c06",
+      "start_frame": 11757,
+      "end_frame": 11997
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c06",
+      "start_frame": 11997,
+      "end_frame": 12237
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c06",
+      "start_frame": 12237,
+      "end_frame": 12429
+    },
+    {
+      "name": "mariana",
+      "source": "mariana",
+      "chapter": "c06",
+      "start_frame": 12429,
+      "end_frame": 12489
+    },
+    {
+      "name": "chapter7",
+      "source": "feed0",
+      "chapter": "c07",
+      "start_frame": 12489,
+      "end_frame": 12609
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c07",
+      "start_frame": 12609,
+      "end_frame": 12849
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c07",
+      "start_frame": 12849,
+      "end_frame": 13089
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c07",
+      "start_frame": 13089,
+      "end_frame": 13329
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c07",
+      "start_frame": 13329,
+      "end_frame": 13569
+    },
+    {
+      "name": "bottom0",
+      "source": "bottom0",
+      "chapter": "c07",
+      "start_frame": 13569,
+      "end_frame": 13809
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 13809,
+      "end_frame": 14049
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c07",
+      "start_frame": 14049,
+      "end_frame": 14266
+    },
+    {
+      "name": "chapter8",
+      "source": "deep2",
+      "chapter": "c08",
+      "start_frame": 14266,
+      "end_frame": 14386
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c08",
+      "start_frame": 14386,
+      "end_frame": 14626
+    },
+    {
+      "name": "record",
+      "source": "record",
+      "chapter": "c08",
+      "start_frame": 14626,
+      "end_frame": 14866
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c08",
+      "start_frame": 14866,
+      "end_frame": 15106
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c08",
+      "start_frame": 15106,
+      "end_frame": 15346
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c08",
+      "start_frame": 15346,
+      "end_frame": 15586
+    },
+    {
+      "name": "record",
+      "source": "record",
+      "chapter": "c08",
+      "start_frame": 15586,
+      "end_frame": 15826
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c08",
+      "start_frame": 15826,
+      "end_frame": 16016
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c08",
+      "start_frame": 16016,
+      "end_frame": 16076
+    },
+    {
+      "name": "chapter9",
+      "source": "bait0",
+      "chapter": "c09",
+      "start_frame": 16076,
+      "end_frame": 16196
+    },
+    {
+      "name": "bait1",
+      "source": "bait1",
+      "chapter": "c09",
+      "start_frame": 16196,
+      "end_frame": 16436
+    },
+    {
+      "name": "lander",
+      "source": "lander",
+      "chapter": "c09",
+      "start_frame": 16436,
+      "end_frame": 16676
+    },
+    {
+      "name": "bait0",
+      "source": "bait0",
+      "chapter": "c09",
+      "start_frame": 16676,
+      "end_frame": 16916
+    },
+    {
+      "name": "bait3",
+      "source": "bait3",
+      "chapter": "c09",
+      "start_frame": 16916,
+      "end_frame": 17156
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c09",
+      "start_frame": 17156,
+      "end_frame": 17396
+    },
+    {
+      "name": "lander",
+      "source": "lander",
+      "chapter": "c09",
+      "start_frame": 17396,
+      "end_frame": 17636
+    },
+    {
+      "name": "bait0",
+      "source": "bait0",
+      "chapter": "c09",
+      "start_frame": 17636,
+      "end_frame": 17814
+    },
+    {
+      "name": "chapter10",
+      "source": "swim2",
+      "chapter": "c10",
+      "start_frame": 17814,
+      "end_frame": 17934
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c10",
+      "start_frame": 17934,
+      "end_frame": 18174
+    },
+    {
+      "name": "limit",
+      "source": "limit",
+      "chapter": "c10",
+      "start_frame": 18174,
+      "end_frame": 18414
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c10",
+      "start_frame": 18414,
+      "end_frame": 18654
+    },
+    {
+      "name": "bottom1",
+      "source": "bottom1",
+      "chapter": "c10",
+      "start_frame": 18654,
+      "end_frame": 18894
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c10",
+      "start_frame": 18894,
+      "end_frame": 19134
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c10",
+      "start_frame": 19134,
+      "end_frame": 19374
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c10",
+      "start_frame": 19374,
+      "end_frame": 19610
+    },
+    {
+      "name": "chapter11",
+      "source": "hero2",
+      "chapter": "c11",
+      "start_frame": 19610,
+      "end_frame": 19730
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c11",
+      "start_frame": 19730,
+      "end_frame": 19970
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c11",
+      "start_frame": 19970,
+      "end_frame": 20210
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c11",
+      "start_frame": 20210,
+      "end_frame": 20450
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c11",
+      "start_frame": 20450,
+      "end_frame": 20690
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c11",
+      "start_frame": 20690,
+      "end_frame": 20930
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c11",
+      "start_frame": 20930,
+      "end_frame": 21170
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c11",
+      "start_frame": 21170,
+      "end_frame": 21410
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c11",
+      "start_frame": 21410,
+      "end_frame": 21600
+    }
+  ],
+  "source_plates": [
+    "bait0",
+    "bait1",
+    "bait3",
+    "bottom0",
+    "bottom1",
+    "bottom2",
+    "deep0",
+    "deep1",
+    "deep2",
+    "deep3",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "swim0",
+    "swim1",
+    "swim2",
+    "swim3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
