@@ -1,2 +1,2 @@
-# BD-L014 — IN_PROGRESS / repair render
-Run 07/10, voice 50913766006 complete; mix complete local. First render 50913766020 technically successful but all ground shots show hovering foot contact; rejected. Stage repair only triggers one render run on this commit. Verify new run and artifacts, use corrected plates; do not repeat voice. Retain first artifact manifest and measured time. No MP4 yet, lock held.
+# BD-L014 — IN_PROGRESS / repair render running
+Corrected render run 50914526039 (source 191b801281ee113a09f68f3929cff573ef0e9feb), first rejected run 50913766020 SUCCESS with visually defective hovering feet. Voice 50913766006 SUCCESS, mix 540s local, no voice rerun. Recover corrected artifact only, validate digest, inspect stills, then edit+QA. Lock held; no final MP4.

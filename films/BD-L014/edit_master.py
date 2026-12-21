@@ -51,8 +51,8 @@ def draw_diagram(name,src):
   for s in [-1,1]:
    d.line((x+s*35,63,x+s*60,30,x+s*91,18),fill=BLUE,width=5)
    d.line((x+s*17,60,x+s*20,24),fill=GOLD,width=5)
-  for y,label,pt in [(66,'Đầu, 2 đôi râu',(278,70)),(192,'7 đôi chân đi',(211,225)),(386,'Đốt bụng',(285,390))]:
-   text(d,(28,y),label,24,WHITE,True);arrow((190,y+32),pt,GOLD,3)
+  for y,label,pt in [(66,'Đầu, 2 đôi râu',(278,70)),(178,'7 đôi chân\nđi',(211,248)),(386,'Đốt bụng',(285,390))]:
+   text(d,(28,y),label,24,WHITE,True);arrow((148,y+64) if '\n' in label else (190,y+32),pt,GOLD,3)
   text(d,(525,415),'Tấm chắn đuôi',23,WHITE,True);arrow((535,449),(420,436),BLUE,4)
  elif name=='depth':
   d.rectangle((34,54,806,430),fill='#173a4c');d.polygon([(30,169),(190,220),(315,295),(480,377),(803,430),(803,459),(30,459)],fill='#605f59')
@@ -62,10 +62,16 @@ def draw_diagram(name,src):
   d.rounded_rectangle((350,229,768,350),radius=15,fill='#1e4050',outline=GOLD,width=3)
   text(d,(373,245),'Khoảng lấy mẫu',29,GOLD,True);text(d,(373,293),'Không phải giới hạn loài',24,WHITE)
   text(d,(35,14),'MẶT BIỂN / SƯỜN ĐÁY MINH HỌA',24,WHITE,True)
- elif name=='diet' or name=='web':
-  labels=['Cá','Mực / chân đầu','Giáp xác'] if name=='diet' else ['Xác động vật','Động vật ăn xác','Vi sinh vật']
+ elif name=='web':
+  for x,y,w,h,label in [(26,172,225,112,'Xác động vật'),(313,55,232,124,'Bọ chân đều'),(313,309,232,115,'Vi sinh vật'),(606,55,208,124,'Sinh vật ăn mồi')]:
+   d.rounded_rectangle((x,y,x+w,y+h),radius=17,fill='#264957',outline=BLUE,width=3)
+   text(d,(x+12,y+40),wrap(d,label,25,w-24,True),25,WHITE,True)
+  arrow((252,203),(309,116),GOLD);arrow((252,258),(309,365),GOLD);arrow((547,114),(601,114),GOLD)
+  text(d,(35,444),'Nhiều tuyến luân chuyển vật chất · không theo tỷ lệ',24,MUTED)
+ elif name=='diet':
+  labels=['Cá','Mực / chân đầu','Giáp xác']
   for i,z in enumerate(labels):
-   y=55+i*122;d.rounded_rectangle((35,y,295,y+80),radius=15,fill='#264957',outline=BLUE,width=2);text(d,(55,y+23),z,28,WHITE,True)
+   y=55+i*122;d.rounded_rectangle((35,y,295,y+80),radius=15,fill='#264957',outline=BLUE,width=2);text(d,(55,y+22),wrap(d,z,24,215,True),24,WHITE,True)
    arrow((295,y+39),(480,200+i*21))
   d.rounded_rectangle((480,130,809,312),radius=20,fill='#4c4b4a',outline=GOLD,width=3)
   text(d,(505,165),'Bọ chân đều',29,GOLD,True);text(d,(505,220),'Nguồn hữu cơ',27,WHITE)
