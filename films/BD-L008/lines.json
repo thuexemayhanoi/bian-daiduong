@@ -1,0 +1,402 @@
+{
+  "id": "BD-L008",
+  "title": "Bạch tuộc Dumbo bay bằng đôi vây giữa vực thẳm",
+  "voice": "Thiện Minh",
+  "status": "DRAFT / EDITORIAL REVIEW REQUIRED",
+  "chapters": {
+    "c00": "Đôi tai không dùng để nghe",
+    "c01": "Thế giới của bạch tuộc có vây",
+    "c02": "Nơi ánh sáng mặt trời không đến",
+    "c03": "Bơi bằng hai vây mềm",
+    "c04": "Chiếc ô tám tay",
+    "c05": "Một bữa ăn trong bóng tối",
+    "c06": "Một con non đã biết bơi",
+    "c07": "Điều còn lại ngoài vùng sáng"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Hãy tưởng tượng một chuyến lặn xuống đáy đại dương, nơi ánh đèn của robot chỉ soi sáng được một khoảng nhỏ trong bóng tối mênh mông.",
+      "sub": "Hãy tưởng tượng một chuyến lặn xuống đáy đại dương, nơi ánh đèn của robot chỉ soi sáng được một khoảng nhỏ trong bóng tối mênh mông."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Ở phía trước, một bóng hình mềm mại từ từ hiện ra. Hai phần giống chiếc tai vẫy đều, thân hình tròn và tám cánh tay nối với nhau như một chiếc ô.",
+      "sub": "Ở phía trước, một bóng hình mềm mại từ từ hiện ra. Hai phần giống chiếc tai vẫy đều, thân hình tròn và tám cánh tay nối với nhau như một chiếc ô."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Con vật không có cánh của chim, cũng không bay trong không khí. Đó là một nhóm bạch tuộc biển sâu thường được gọi là bạch tuộc Dumbo.",
+      "sub": "Con vật không có cánh của chim, cũng không bay trong không khí. Đó là một nhóm bạch tuộc biển sâu thường được gọi là bạch tuộc Dumbo."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Những chiếc tai kỳ lạ ấy thực chất là vây bơi. Chúng giúp con vật lướt qua nước, khác hẳn hình ảnh bạch tuộc quen thuộc bò trên rạn đá.",
+      "sub": "Những chiếc tai kỳ lạ ấy thực chất là vây bơi. Chúng giúp con vật lướt qua nước, khác hẳn hình ảnh bạch tuộc quen thuộc bò trên rạn đá."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Trong tám phút tới, chúng ta sẽ tìm hiểu cách đôi vây hoạt động, vì sao tám tay được nối bằng màng, và những điều máy quay dưới biển đã cho các nhà khoa học thấy.",
+      "sub": "Trong tám phút tới, chúng ta sẽ tìm hiểu cách đôi vây hoạt động, vì sao tám tay được nối bằng màng, và những điều máy quay dưới biển đã cho các nhà khoa học thấy."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Toàn bộ hình ảnh sinh vật trong phim là CGI minh họa dựa vào đặc điểm của chi Grimpoteuthis, không phải cảnh quay một cá thể thật.",
+      "sub": "Toàn bộ hình ảnh sinh vật trong phim là CGI minh họa dựa vào đặc điểm của chi Grimpoteuthis, không phải cảnh quay một cá thể thật."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Tên Dumbo được dùng khá rộng trong cách gọi thông thường. Nhiều bạch tuộc thuộc nhóm có vây trông tương tự, nhưng không phải tất cả đều thuộc cùng một chi.",
+      "sub": "Tên Dumbo được dùng khá rộng trong cách gọi thông thường. Nhiều bạch tuộc thuộc nhóm có vây trông tương tự, nhưng không phải tất cả đều thuộc cùng một chi."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Trong phim này, chúng ta tập trung vào Grimpoteuthis. Các loài trong chi này thuộc nhóm bạch tuộc có vây sống ở biển sâu.",
+      "sub": "Trong phim này, chúng ta tập trung vào Grimpoteuthis. Các loài trong chi này thuộc nhóm bạch tuộc có vây sống ở biển sâu."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Đó là họ hàng xa của những bạch tuộc không vây mà chúng ta dễ gặp trong tài liệu về vùng nước nông.",
+      "sub": "Đó là họ hàng xa của những bạch tuộc không vây mà chúng ta dễ gặp trong tài liệu về vùng nước nông."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Ở đây, thân mềm không mang bộ xương cứng bên ngoài. Tuy nhiên, bên trong áo có phần sụn nâng đỡ cho hoạt động của vây.",
+      "sub": "Ở đây, thân mềm không mang bộ xương cứng bên ngoài. Tuy nhiên, bên trong áo có phần sụn nâng đỡ cho hoạt động của vây."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Hai vây xuất hiện hai bên thân, gần phía trên mắt. Tám tay nằm ở đầu đối diện của thân, liên kết nhau nhờ màng mềm.",
+      "sub": "Hai vây xuất hiện hai bên thân, gần phía trên mắt. Tám tay nằm ở đầu đối diện của thân, liên kết nhau nhờ màng mềm."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Khi nhìn từ bên hông, con vật giống một chiếc chuông nhỏ. Nhìn từ dưới lên, các tay và màng tạo thành một hình gần giống chiếc ô.",
+      "sub": "Khi nhìn từ bên hông, con vật giống một chiếc chuông nhỏ. Nhìn từ dưới lên, các tay và màng tạo thành một hình gần giống chiếc ô."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Đặc điểm của từng loài có thể khác nhau. Màu sắc, kích thước và độ dài của màng trong những cảnh mô phỏng không đại diện cho mọi cá thể.",
+      "sub": "Đặc điểm của từng loài có thể khác nhau. Màu sắc, kích thước và độ dài của màng trong những cảnh mô phỏng không đại diện cho mọi cá thể."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Chính sự đa dạng này khiến việc đặt tên chính xác một con bạch tuộc chỉ dựa vào video dưới biển trở nên khó khăn.",
+      "sub": "Chính sự đa dạng này khiến việc đặt tên chính xác một con bạch tuộc chỉ dựa vào video dưới biển trở nên khó khăn."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Ở tầng sâu, ánh sáng mặt trời dần biến mất. Không còn cây cỏ xanh hay những khu rừng tảo được nuôi bằng ánh sáng.",
+      "sub": "Ở tầng sâu, ánh sáng mặt trời dần biến mất. Không còn cây cỏ xanh hay những khu rừng tảo được nuôi bằng ánh sáng."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Nước lạnh, áp suất tăng lên theo độ sâu. Các nguồn thức ăn hữu cơ cũng thường thưa hơn rất nhiều so với vùng nước gần mặt biển.",
+      "sub": "Nước lạnh, áp suất tăng lên theo độ sâu. Các nguồn thức ăn hữu cơ cũng thường thưa hơn rất nhiều so với vùng nước gần mặt biển."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Một số loài Dumbo sống gần đáy, trong khi những con khác có thể bơi lên khỏi lớp trầm tích và di chuyển trong cột nước.",
+      "sub": "Một số loài Dumbo sống gần đáy, trong khi những con khác có thể bơi lên khỏi lớp trầm tích và di chuyển trong cột nước."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Đừng hiểu tên gọi vực thẳm là một địa chỉ duy nhất. Điều kiện sống phụ thuộc vào loài, địa điểm và độ sâu thực sự của lần quan sát.",
+      "sub": "Đừng hiểu tên gọi vực thẳm là một địa chỉ duy nhất. Điều kiện sống phụ thuộc vào loài, địa điểm và độ sâu thực sự của lần quan sát."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Năm hai nghìn không trăm mười sáu, trong chuyến thám hiểm Hidden Ocean, robot Global Explorer quay được một bạch tuộc có vây ở độ sâu khoảng chín trăm mét.",
+      "sub": "Năm hai nghìn không trăm mười sáu, trong chuyến thám hiểm Hidden Ocean, robot Global Explorer quay được một bạch tuộc có vây ở độ sâu khoảng chín trăm mét."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Đó là một quan sát về nhóm có vây, không phải bằng chứng rằng mọi loài Grimpoteuthis đều sống ở mức sâu ấy.",
+      "sub": "Đó là một quan sát về nhóm có vây, không phải bằng chứng rằng mọi loài Grimpoteuthis đều sống ở mức sâu ấy."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Những lần gặp gỡ như vậy giúp các nhà nghiên cứu mở rộng hiểu biết về sự phân bố, nhưng không cho phép suy ra số lượng cá thể của cả đại dương.",
+      "sub": "Những lần gặp gỡ như vậy giúp các nhà nghiên cứu mở rộng hiểu biết về sự phân bố, nhưng không cho phép suy ra số lượng cá thể của cả đại dương."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Để nhìn được con vật, robot phải mang theo nguồn sáng riêng. Màu sắc camera ghi lại vì vậy còn phụ thuộc vào ánh sáng thám hiểm.",
+      "sub": "Để nhìn được con vật, robot phải mang theo nguồn sáng riêng. Màu sắc camera ghi lại vì vậy còn phụ thuộc vào ánh sáng thám hiểm."
+    },
+    {
+      "id": "l022",
+      "ch": "c03",
+      "vo": "Ở nhiều loài bạch tuộc quen thuộc, nước có thể được đẩy qua ống xi phông để tạo lực phản lực, giúp chúng di chuyển nhanh.",
+      "sub": "Ở nhiều loài bạch tuộc quen thuộc, nước có thể được đẩy qua ống xi phông để tạo lực phản lực, giúp chúng di chuyển nhanh."
+    },
+    {
+      "id": "l023",
+      "ch": "c03",
+      "vo": "Nhóm bạch tuộc có vây sử dụng một phương thức khác nổi bật hơn. Hai vây dao động nhịp nhàng, tạo lực để cơ thể dịch chuyển qua nước.",
+      "sub": "Nhóm bạch tuộc có vây sử dụng một phương thức khác nổi bật hơn. Hai vây dao động nhịp nhàng, tạo lực để cơ thể dịch chuyển qua nước."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Vây không hoạt động độc lập hoàn toàn với phần còn lại. Khi thân đổi hướng, tám tay và màng cũng thay đổi tư thế.",
+      "sub": "Vây không hoạt động độc lập hoàn toàn với phần còn lại. Khi thân đổi hướng, tám tay và màng cũng thay đổi tư thế."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Hãy quan sát trong mô phỏng này: đôi vây nghiêng xuống, rồi trở lại, trong khi phần thân tiến về phía trước một đoạn ngắn.",
+      "sub": "Hãy quan sát trong mô phỏng này: đôi vây nghiêng xuống, rồi trở lại, trong khi phần thân tiến về phía trước một đoạn ngắn."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Chuyển động thật không phải là một chiếc cánh cứng quay quanh bản lề. Vây mềm có thể uốn cong và biến đổi hình dáng trong nước.",
+      "sub": "Chuyển động thật không phải là một chiếc cánh cứng quay quanh bản lề. Vây mềm có thể uốn cong và biến đổi hình dáng trong nước."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Nhờ khả năng nổi gần trung tính được ghi nhận ở nhóm này, con vật có thể trôi trong nước mà không phải liên tục lao lên hay chìm xuống.",
+      "sub": "Nhờ khả năng nổi gần trung tính được ghi nhận ở nhóm này, con vật có thể trôi trong nước mà không phải liên tục lao lên hay chìm xuống."
+    },
+    {
+      "id": "l028",
+      "ch": "c03",
+      "vo": "Những quan sát trên robot còn ghi nhận tư thế trôi với các tay dang ra, hoặc xòe màng như chiếc ô gần đáy biển.",
+      "sub": "Những quan sát trên robot còn ghi nhận tư thế trôi với các tay dang ra, hoặc xòe màng như chiếc ô gần đáy biển."
+    },
+    {
+      "id": "l029",
+      "ch": "c03",
+      "vo": "Đôi khi bạch tuộc co các tay và màng để rời đáy, sau đó chuyển sang bơi bằng vây. Đây không phải kiểu bay như chim mà là cơ chế vận động dưới nước.",
+      "sub": "Đôi khi bạch tuộc co các tay và màng để rời đáy, sau đó chuyển sang bơi bằng vây. Đây không phải kiểu bay như chim mà là cơ chế vận động dưới nước."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Mỗi cú vẫy vây trong CGI chỉ nhằm giải thích nguyên lý. Chúng tôi không sử dụng dữ liệu đo lực hoặc tốc độ để tái hiện chuyển động chính xác.",
+      "sub": "Mỗi cú vẫy vây trong CGI chỉ nhằm giải thích nguyên lý. Chúng tôi không sử dụng dữ liệu đo lực hoặc tốc độ để tái hiện chuyển động chính xác."
+    },
+    {
+      "id": "l031",
+      "ch": "c04",
+      "vo": "Một phần đáng chú ý khác là màng giữa các tay. Nếu trải tám tay ra, khoảng trống giữa chúng không hoàn toàn rỗng như ở nhiều bạch tuộc khác.",
+      "sub": "Một phần đáng chú ý khác là màng giữa các tay. Nếu trải tám tay ra, khoảng trống giữa chúng không hoàn toàn rỗng như ở nhiều bạch tuộc khác."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Trong một số tư thế, phần màng tạo thành một cái ô rộng. Khi con vật khép tay, màng lại gập vào theo chuyển động của cơ thể.",
+      "sub": "Trong một số tư thế, phần màng tạo thành một cái ô rộng. Khi con vật khép tay, màng lại gập vào theo chuyển động của cơ thể."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Mỗi tay có các giác hút xếp thành hàng. Ở nhóm bạch tuộc có vây, còn có những cấu trúc mềm nhỏ gọi là cirri, nằm gần giác hút.",
+      "sub": "Mỗi tay có các giác hút xếp thành hàng. Ở nhóm bạch tuộc có vây, còn có những cấu trúc mềm nhỏ gọi là cirri, nằm gần giác hút."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Những cấu trúc này trông như những sợi thịt nhỏ, không phải lông thật. Chúng là một dấu hiệu quan trọng trong giải phẫu của nhóm.",
+      "sub": "Những cấu trúc này trông như những sợi thịt nhỏ, không phải lông thật. Chúng là một dấu hiệu quan trọng trong giải phẫu của nhóm."
+    },
+    {
+      "id": "l035",
+      "ch": "c04",
+      "vo": "Giới nghiên cứu cho rằng cirri có thể tham gia vào quá trình đưa thức ăn nhỏ về phía miệng, nhưng không thể quan sát rõ từng động tác trong mọi chuyến lặn.",
+      "sub": "Giới nghiên cứu cho rằng cirri có thể tham gia vào quá trình đưa thức ăn nhỏ về phía miệng, nhưng không thể quan sát rõ từng động tác trong mọi chuyến lặn."
+    },
+    {
+      "id": "l036",
+      "ch": "c04",
+      "vo": "Miệng bạch tuộc nằm ở vùng giữa các tay. Do màng che khuất khi tay khép lại, việc thấy chính xác thức ăn được bắt và nuốt như thế nào là một thách thức.",
+      "sub": "Miệng bạch tuộc nằm ở vùng giữa các tay. Do màng che khuất khi tay khép lại, việc thấy chính xác thức ăn được bắt và nuốt như thế nào là một thách thức."
+    },
+    {
+      "id": "l037",
+      "ch": "c04",
+      "vo": "Các nhà khoa học phải kết hợp hình ảnh, mẫu vật và những nghiên cứu giải phẫu, thay vì chỉ nhìn tư thế con vật rồi kết luận chắc chắn nó đang săn mồi.",
+      "sub": "Các nhà khoa học phải kết hợp hình ảnh, mẫu vật và những nghiên cứu giải phẫu, thay vì chỉ nhìn tư thế con vật rồi kết luận chắc chắn nó đang săn mồi."
+    },
+    {
+      "id": "l038",
+      "ch": "c04",
+      "vo": "Cảnh đồ họa sau đây minh họa vị trí tương đối của vây, mắt, màng và tay. Các chi tiết đã được đơn giản hóa và không theo tỷ lệ đo từ mẫu thật.",
+      "sub": "Cảnh đồ họa sau đây minh họa vị trí tương đối của vây, mắt, màng và tay. Các chi tiết đã được đơn giản hóa và không theo tỷ lệ đo từ mẫu thật."
+    },
+    {
+      "id": "l039",
+      "ch": "c05",
+      "vo": "Với nhiều loài sống gần đáy, lớp bùn và các hạt vật chất hữu cơ là nơi tập trung những động vật không xương sống nhỏ.",
+      "sub": "Với nhiều loài sống gần đáy, lớp bùn và các hạt vật chất hữu cơ là nơi tập trung những động vật không xương sống nhỏ."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Nguồn thức ăn có thể gồm giáp xác nhỏ, giun biển và một số sinh vật đáy khác. Không có một thực đơn duy nhất cho toàn bộ các loài bạch tuộc có vây.",
+      "sub": "Nguồn thức ăn có thể gồm giáp xác nhỏ, giun biển và một số sinh vật đáy khác. Không có một thực đơn duy nhất cho toàn bộ các loài bạch tuộc có vây."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Thay vì tưởng tượng Dumbo đuổi theo những con cá lớn với tốc độ cao, hãy hình dung một động vật di chuyển từ tốn gần nơi có con mồi nhỏ.",
+      "sub": "Thay vì tưởng tượng Dumbo đuổi theo những con cá lớn với tốc độ cao, hãy hình dung một động vật di chuyển từ tốn gần nơi có con mồi nhỏ."
+    },
+    {
+      "id": "l042",
+      "ch": "c05",
+      "vo": "Bạch tuộc có thể mở các tay và màng, rồi khép lại. Các giác hút và cirri ở mặt dưới cánh tay có thể hỗ trợ việc giữ hoặc xử lý thức ăn.",
+      "sub": "Bạch tuộc có thể mở các tay và màng, rồi khép lại. Các giác hút và cirri ở mặt dưới cánh tay có thể hỗ trợ việc giữ hoặc xử lý thức ăn."
+    },
+    {
+      "id": "l043",
+      "ch": "c05",
+      "vo": "Cảnh minh họa này chỉ thể hiện một giả thuyết về cách màng và tay phối hợp, không phải một lần săn mồi đã được quan sát trọn vẹn.",
+      "sub": "Cảnh minh họa này chỉ thể hiện một giả thuyết về cách màng và tay phối hợp, không phải một lần săn mồi đã được quan sát trọn vẹn."
+    },
+    {
+      "id": "l044",
+      "ch": "c05",
+      "vo": "Ở những nơi thức ăn không dồi dào, việc tìm kiếm và di chuyển là hai phần gắn liền với nhau. Nhưng chúng ta chưa có số đo năng lượng cho mọi loài Dumbo.",
+      "sub": "Ở những nơi thức ăn không dồi dào, việc tìm kiếm và di chuyển là hai phần gắn liền với nhau. Nhưng chúng ta chưa có số đo năng lượng cho mọi loài Dumbo."
+    },
+    {
+      "id": "l045",
+      "ch": "c05",
+      "vo": "Bạch tuộc Dumbo cũng không có túi mực như nhiều bạch tuộc sống vùng nước nông. Môi trường sống và cách vận động của chúng đã khác biệt.",
+      "sub": "Bạch tuộc Dumbo cũng không có túi mực như nhiều bạch tuộc sống vùng nước nông. Môi trường sống và cách vận động của chúng đã khác biệt."
+    },
+    {
+      "id": "l046",
+      "ch": "c05",
+      "vo": "Thiếu túi mực không đồng nghĩa với việc không có nguy hiểm. Các tương tác giữa Dumbo và những động vật biển sâu khác còn rất ít được ghi hình.",
+      "sub": "Thiếu túi mực không đồng nghĩa với việc không có nguy hiểm. Các tương tác giữa Dumbo và những động vật biển sâu khác còn rất ít được ghi hình."
+    },
+    {
+      "id": "l047",
+      "ch": "c06",
+      "vo": "Đời sống của Dumbo trước khi trưởng thành là một câu chuyện khó quan sát không kém. Trứng thường được đặt ở những bề mặt cứng dưới đáy biển.",
+      "sub": "Đời sống của Dumbo trước khi trưởng thành là một câu chuyện khó quan sát không kém. Trứng thường được đặt ở những bề mặt cứng dưới đáy biển."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Một nghiên cứu đăng trên tạp chí Current Biology năm hai nghìn không trăm mười tám mô tả video đầu tiên về một cá thể mới nở còn sống.",
+      "sub": "Một nghiên cứu đăng trên tạp chí Current Biology năm hai nghìn không trăm mười tám mô tả video đầu tiên về một cá thể mới nở còn sống."
+    },
+    {
+      "id": "l049",
+      "ch": "c06",
+      "vo": "Nhóm nghiên cứu kết hợp video với ảnh cộng hưởng từ để khảo sát giải phẫu, đồng thời xác định cá thể thuộc chi Grimpoteuthis.",
+      "sub": "Nhóm nghiên cứu kết hợp video với ảnh cộng hưởng từ để khảo sát giải phẫu, đồng thời xác định cá thể thuộc chi Grimpoteuthis."
+    },
+    {
+      "id": "l050",
+      "ch": "c06",
+      "vo": "Ngay khi mới nở, con non đã có các cấu trúc cần thiết để bơi bằng vây, cảm nhận môi trường và thực hiện hoạt động bắt mồi.",
+      "sub": "Ngay khi mới nở, con non đã có các cấu trúc cần thiết để bơi bằng vây, cảm nhận môi trường và thực hiện hoạt động bắt mồi."
+    },
+    {
+      "id": "l051",
+      "ch": "c06",
+      "vo": "Nhóm tác giả còn nhận thấy một túi noãn hoàng bên trong tương đối lớn. Nó cung cấp phần dự trữ trong giai đoạn đầu đời, khi việc kiếm thức ăn chưa chắc chắn.",
+      "sub": "Nhóm tác giả còn nhận thấy một túi noãn hoàng bên trong tương đối lớn. Nó cung cấp phần dự trữ trong giai đoạn đầu đời, khi việc kiếm thức ăn chưa chắc chắn."
+    },
+    {
+      "id": "l052",
+      "ch": "c06",
+      "vo": "Điều đó cho thấy Dumbo mới nở không chỉ là một hình ảnh thu nhỏ bất động của con trưởng thành. Nó có thể bắt đầu cuộc sống trong môi trường biển sâu.",
+      "sub": "Điều đó cho thấy Dumbo mới nở không chỉ là một hình ảnh thu nhỏ bất động của con trưởng thành. Nó có thể bắt đầu cuộc sống trong môi trường biển sâu."
+    },
+    {
+      "id": "l053",
+      "ch": "c06",
+      "vo": "Tuy vậy, kết quả trên một cá thể không cho chúng ta biết chính xác tuổi thọ, tốc độ tăng trưởng hoặc lịch sinh sản của mọi loài.",
+      "sub": "Tuy vậy, kết quả trên một cá thể không cho chúng ta biết chính xác tuổi thọ, tốc độ tăng trưởng hoặc lịch sinh sản của mọi loài."
+    },
+    {
+      "id": "l054",
+      "ch": "c06",
+      "vo": "Trong CGI, hình con non minh họa những đặc điểm chung đã được nghiên cứu, không mô phỏng lại kích thước hay hình dạng chính xác của mẫu vật năm đó.",
+      "sub": "Trong CGI, hình con non minh họa những đặc điểm chung đã được nghiên cứu, không mô phỏng lại kích thước hay hình dạng chính xác của mẫu vật năm đó."
+    },
+    {
+      "id": "l055",
+      "ch": "c07",
+      "vo": "Robot lặn biển mở ra một cửa sổ nhỏ vào nơi mà trước kia con người gần như không thể quan sát trực tiếp.",
+      "sub": "Robot lặn biển mở ra một cửa sổ nhỏ vào nơi mà trước kia con người gần như không thể quan sát trực tiếp."
+    },
+    {
+      "id": "l056",
+      "ch": "c07",
+      "vo": "Một ghi hình trong vài phút có thể cho biết con vật đang bơi bằng vây, dang màng hay đổi hướng. Nhưng nó không phải toàn bộ cuộc đời của động vật.",
+      "sub": "Một ghi hình trong vài phút có thể cho biết con vật đang bơi bằng vây, dang màng hay đổi hướng. Nhưng nó không phải toàn bộ cuộc đời của động vật."
+    },
+    {
+      "id": "l057",
+      "ch": "c07",
+      "vo": "Để phân loại chính xác, các nhà khoa học còn cần đặc điểm giải phẫu và đôi khi cả dữ liệu di truyền. Hình dáng bên ngoài tương tự không luôn có nghĩa là cùng loài.",
+      "sub": "Để phân loại chính xác, các nhà khoa học còn cần đặc điểm giải phẫu và đôi khi cả dữ liệu di truyền. Hình dáng bên ngoài tương tự không luôn có nghĩa là cùng loài."
+    },
+    {
+      "id": "l058",
+      "ch": "c07",
+      "vo": "Vì vậy, những cảnh Dumbo trong phim giữ ở mức minh họa cho chi Grimpoteuthis. Chúng ta không gán một tên loài cụ thể hay một kích thước tuyệt đối cho mô hình này.",
+      "sub": "Vì vậy, những cảnh Dumbo trong phim giữ ở mức minh họa cho chi Grimpoteuthis. Chúng ta không gán một tên loài cụ thể hay một kích thước tuyệt đối cho mô hình này."
+    },
+    {
+      "id": "l059",
+      "ch": "c07",
+      "vo": "Điều đáng nhớ nhất là hai chiếc tai thực chất là đôi vây có cấu trúc nâng đỡ bên trong, phối hợp với tám tay và màng mềm.",
+      "sub": "Điều đáng nhớ nhất là hai chiếc tai thực chất là đôi vây có cấu trúc nâng đỡ bên trong, phối hợp với tám tay và màng mềm."
+    },
+    {
+      "id": "l060",
+      "ch": "c07",
+      "vo": "Chúng giúp bạch tuộc có vây di chuyển trong môi trường biển sâu bằng những động tác rất khác với cách bơi phản lực quen thuộc.",
+      "sub": "Chúng giúp bạch tuộc có vây di chuyển trong môi trường biển sâu bằng những động tác rất khác với cách bơi phản lực quen thuộc."
+    },
+    {
+      "id": "l061",
+      "ch": "c07",
+      "vo": "Nghiên cứu về con non cho thấy ngay từ lúc nở, những cơ quan quan trọng đã phát triển đủ để hoạt động, mở ra nhiều câu hỏi về cuộc sống ở đáy biển.",
+      "sub": "Nghiên cứu về con non cho thấy ngay từ lúc nở, những cơ quan quan trọng đã phát triển đủ để hoạt động, mở ra nhiều câu hỏi về cuộc sống ở đáy biển."
+    },
+    {
+      "id": "l062",
+      "ch": "c07",
+      "vo": "Và khi ánh đèn robot rời đi, sinh vật ấy lại biến mất vào bóng tối. Không phải vì đại dương không có gì ở đó, mà bởi vùng sáng con người nhìn thấy vẫn quá nhỏ.",
+      "sub": "Và khi ánh đèn robot rời đi, sinh vật ấy lại biến mất vào bóng tối. Không phải vì đại dương không có gì ở đó, mà bởi vùng sáng con người nhìn thấy vẫn quá nhỏ."
+    },
+    {
+      "id": "l063",
+      "ch": "c07",
+      "vo": "Nguồn khoa học và giới hạn của hình ảnh được trình bày ở cuối phim. Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá thế giới dưới mặt nước.",
+      "sub": "Nguồn khoa học và giới hạn của hình ảnh được trình bày ở cuối phim. Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá thế giới dưới mặt nước."
+    }
+  ]
+}
