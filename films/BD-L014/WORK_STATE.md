@@ -1,2 +1,2 @@
-# BD-L014 — IN_PROGRESS / four food plates targeted repair
-First render 50913766020 rejected (hover); corrected render 50914526039 SUCCESS, 28 non-food plate accepted pending selection; food0–3 rejected because prop looks vertical/no contact. Push only food-fix workflow with 4 plates; check actual run; replace only food plates after verified digest. Voice 50913766006 and mix completed. No MP4 yet. Lock held.
+# BD-L014 — IN_PROGRESS / local final encode
+Run 07/10. Render 50913766020 rejected; 50914526039 corrected non-food, 50915249161 repaired food only; 50913766006 voice SUCCESS. Final artifacts.json 12 ZIP verified, 32 source plate, selected 30. 540s mix complete; local edit running, no final QA/delivery yet. Recovery REPRODUCE.md. Do not rerender, no MP4 Drive/GitHub, no opening next film.
