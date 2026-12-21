@@ -1,0 +1,1089 @@
+{
+  "id": "BD-L014",
+  "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+  "duration": 540,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.9856944330908199,
+  "srt_cues": 128,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Áo giáp trong ánh đèn",
+      "start": 0.0,
+      "end": 62.36666666666667,
+      "start_frame": 0,
+      "end_frame": 1871
+    },
+    {
+      "id": "c01",
+      "title": "Một nơi không có bữa ăn đều đặn",
+      "start": 62.36666666666667,
+      "end": 123.56666666666666,
+      "start_frame": 1871,
+      "end_frame": 3707
+    },
+    {
+      "id": "c02",
+      "title": "Bảy đôi chân, một bộ giáp",
+      "start": 123.56666666666666,
+      "end": 182.13333333333333,
+      "start_frame": 3707,
+      "end_frame": 5464
+    },
+    {
+      "id": "c03",
+      "title": "Đọc thế giới bằng râu",
+      "start": 182.13333333333333,
+      "end": 241.0,
+      "start_frame": 5464,
+      "end_frame": 7230
+    },
+    {
+      "id": "c04",
+      "title": "Thực đơn dưới đáy biển",
+      "start": 241.0,
+      "end": 299.6666666666667,
+      "start_frame": 7230,
+      "end_frame": 8990
+    },
+    {
+      "id": "c05",
+      "title": "Bữa tiệc và khoảng chờ",
+      "start": 299.6666666666667,
+      "end": 356.8666666666667,
+      "start_frame": 8990,
+      "end_frame": 10706
+    },
+    {
+      "id": "c06",
+      "title": "Những cá thể không giống hệt nhau",
+      "start": 356.8666666666667,
+      "end": 413.9,
+      "start_frame": 10706,
+      "end_frame": 12417
+    },
+    {
+      "id": "c07",
+      "title": "Mắt xích tái chế vật chất",
+      "start": 413.9,
+      "end": 473.06666666666666,
+      "start_frame": 12417,
+      "end_frame": 14192
+    },
+    {
+      "id": "c08",
+      "title": "Bí mật còn lại dưới nền bùn",
+      "start": 473.06666666666666,
+      "end": 540.0,
+      "start_frame": 14192,
+      "end_frame": 16200
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 11.944020833333333,
+      "text": "Dưới biển sâu, một chiếc bóng nhỏ bò ra khỏi lớp trầm tích. Khi ánh đèn tiến gần, nó hiện lên với từng tấm giáp chồng nhau, râu dài và nhiều đôi chân."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 12.374770833333333,
+      "end": 20.640604166666666,
+      "text": "Nếu ở trên cạn, hình dạng ấy khiến ta liên tưởng đến bọ ẩm cuộn mình. Nhưng đây là một loài giáp xác biển, có họ hàng với cua, tôm và bọ chân đều trên cạn."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 21.071354166666666,
+      "end": 29.580041666666666,
+      "text": "Tên khoa học của loài chính trong phim là Bathynomus giganteus. Nó thuộc chi bọ chân đều khổng lồ, được mô tả khoa học từ cuối thế kỷ mười chín."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 30.010791666666666,
+      "end": 37.0593125,
+      "text": "Không có gì siêu nhiên trong bộ giáp khác thường ấy. Mỗi phần cơ thể đều gắn với việc di chuyển, cảm nhận môi trường, hô hấp hoặc tự bảo vệ."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 37.4900625,
+      "end": 44.37929166666667,
+      "text": "Điều đáng tò mò là một sinh vật lớn như vậy tìm thức ăn ở đâu, khi vùng nước phía trên gần như không còn đủ ánh sáng cho quang hợp?"
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 44.81004166666666,
+      "end": 52.270875,
+      "text": "Thay vì trông chờ vào cây cối mọc quanh mình, nó tận dụng nhiều vật chất hữu cơ từ nơi khác chuyển đến, trong đó có xác động vật chìm xuống đáy."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 52.701625,
+      "end": 61.37827083333333,
+      "text": "Tất cả cảnh sinh vật trong phim là mô phỏng ba chiều. Chúng ta sẽ dùng các nghiên cứu và quan sát có thật để giải thích, không coi hình minh họa là hình hiện trường."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 63.37827083333333,
+      "end": 70.9974375,
+      "text": "Vùng biển sâu là một thế giới rộng, nhưng không phải chỗ nào cũng giống nhau. Bọ chân đều khổng lồ có thể gặp trên các sườn dốc và nền đáy trầm tích."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 71.4281875,
+      "end": 80.10327083333334,
+      "text": "Một nghiên cứu công bố năm một nghìn chín trăm chín mươi mốt đã lấy mẫu ngoài bán đảo Yucatán, ở dải độ sâu từ ba trăm bốn mươi chín đến bảy trăm ba mươi ba mét."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 80.53402083333333,
+      "end": 88.47916666666667,
+      "text": "Đó là phạm vi của những chuyến lấy mẫu ấy, không phải giới hạn độ sâu tuyệt đối của loài. Các nơi khác có địa hình, nhiệt độ và nguồn thức ăn khác nhau."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 88.90991666666666,
+      "end": 96.93739583333333,
+      "text": "Ánh sáng tự nhiên suy giảm nhanh khi đi xuống. Trong cảnh mô phỏng, vùng sáng trên nền bùn là do đèn thiết bị quan sát, không phải tia nắng xuyên từ mặt biển."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 97.36814583333333,
+      "end": 106.04266666666666,
+      "text": "Hạt vật chất hữu cơ liên tục rơi từ các tầng nước phía trên. Đôi khi một xác cá hay động vật lớn hơn cũng tới đáy và tạo ra một nguồn dinh dưỡng tập trung."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 106.47341666666667,
+      "end": 114.74645833333334,
+      "text": "Những sự kiện như thế không xuất hiện theo lịch cố định. Một vùng trầm tích có thể trông rất yên ắng, trong khi vài nơi khác lại trở thành điểm tụ tập kiếm ăn."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 115.17720833333334,
+      "end": 122.55002083333333,
+      "text": "Vì vậy, đối với một loài sống sát nền đáy, khả năng tìm ra thức ăn, tận dụng bữa ăn và sống qua khoảng thời gian khan hiếm đều rất quan trọng."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 124.55002083333333,
+      "end": 132.41097916666666,
+      "text": "Hãy nhìn từ trên xuống. Phần thân của bọ chân đều khá dẹt, bè ngang và được che bởi nhiều tấm vỏ cứng nối tiếp, thay vì một chiếc mai liền như ở cua."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 132.84172916666665,
+      "end": 140.37891666666667,
+      "text": "Theo cơ quan thám hiểm đại dương Hoa Kỳ, phần ngực của bọ chân đều có bảy đốt tự do. Mỗi đốt mang một đôi chân đi, tổng cộng mười bốn chân."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 140.80966666666666,
+      "end": 148.51458333333332,
+      "text": "Phần bụng phía sau ngắn hơn, cũng chia đốt. Các phần phụ ở mặt dưới bụng tham gia bơi và trao đổi khí, chứ không chỉ là một chiếc đuôi trang trí."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 148.94533333333334,
+      "end": 157.21327083333333,
+      "text": "Ở cuối thân là tấm chắn đuôi cùng những phần phụ hai bên. Hình dáng và gai ở mép tấm chắn là một trong các đặc điểm mà nhà phân loại học xem xét."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 157.64402083333334,
+      "end": 165.5888125,
+      "text": "Lớp vỏ giúp bảo vệ các mô mềm bên dưới. Các tấm giáp phải giữ được độ linh hoạt nhất định để cơ thể có thể thay đổi tư thế và chân có chỗ cử động."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 166.0195625,
+      "end": 172.99352083333332,
+      "text": "Bộ mô hình sử dụng bảy giáp ngực, năm đốt bụng tự do và phần đuôi, cùng bảy đôi chân đi. Mặt dưới và các khớp nhỏ được giản lược."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 173.42427083333334,
+      "end": 181.12533333333334,
+      "text": "Một số kích thước trong mô hình chỉ nhằm giúp người xem phân biệt các bộ phận. Không thể dùng ảnh phối cảnh này để xác định kích thước chính xác của mẫu vật."
+    },
+    {
+      "id": "l021",
+      "chapter": "c03",
+      "start": 183.12533333333334,
+      "end": 191.14925,
+      "text": "Trên đầu sinh vật có đôi mắt kép, nhưng thị giác không phải là cách duy nhất để cảm nhận một môi trường gần như tối. Hai đôi râu cung cấp thông tin khác."
+    },
+    {
+      "id": "l022",
+      "chapter": "c03",
+      "start": 191.58,
+      "end": 199.28210416666667,
+      "text": "Một đôi râu dài vươn ra phía trước, trong khi đôi ngắn hơn nằm gần đầu. Các phần phụ có thể giúp động vật tiếp nhận dấu hiệu hóa học và tiếp xúc."
+    },
+    {
+      "id": "l023",
+      "chapter": "c03",
+      "start": 199.71285416666666,
+      "end": 207.48964583333333,
+      "text": "Một bữa ăn ở xa có thể tạo ra những dấu hiệu trong nước. Dòng nước làm các dấu hiệu ấy thay đổi theo không gian và thời gian, không phải một đường thẳng hoàn hảo."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 207.92039583333334,
+      "end": 215.376125,
+      "text": "Điều đó khiến việc tìm thức ăn khác với chuyện nhìn thấy một vật ngay trước mặt. Con vật cần kết hợp cảm nhận môi trường với những bước đi của chính mình."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 215.806875,
+      "end": 223.01516666666666,
+      "text": "Ở nơi tối, ta không nên biến mắt của sinh vật thành hai ngọn đèn phát sáng. Ánh phản chiếu trong cảnh là do thiết bị chiếu sáng từ bên ngoài."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 223.44591666666668,
+      "end": 231.79927083333334,
+      "text": "Bọ chân đều không chỉ bò. Trong chuyến thám hiểm vịnh México năm hai nghìn không trăm mười bảy, tàu thăm dò của Hoa Kỳ đã ghi nhận một cá thể bơi rồi đáp xuống."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 232.23002083333333,
+      "end": 240.01358333333334,
+      "text": "Cá thể ấy dài gần ba mươi xăng ti mét. Đó là kết quả quan sát một cá thể cụ thể, không phải chiều dài bắt buộc đối với mọi thành viên của chi này."
+    },
+    {
+      "id": "l028",
+      "chapter": "c04",
+      "start": 242.01358333333334,
+      "end": 249.5533125,
+      "text": "Hãy tưởng tượng một con cá đã chết, từ tầng nước phía trên rơi xuống. Khi nằm trên nền trầm tích, nó trở thành nguồn thức ăn cho sinh vật đáy."
+    },
+    {
+      "id": "l029",
+      "chapter": "c04",
+      "start": 249.9840625,
+      "end": 257.44570833333336,
+      "text": "Trong nghiên cứu ở Yucatán, các nhà khoa học xem xét phần chứa trong ruột của một trăm năm mươi tám cá thể được nhận dạng là bọ chân đều khổng lồ."
+    },
+    {
+      "id": "l030",
+      "chapter": "c04",
+      "start": 257.87645833333335,
+      "end": 265.90166666666664,
+      "text": "Các nhóm thức ăn nổi bật gồm cá, động vật chân đầu như mực và giáp xác mười chân. Kết quả cho thấy khẩu phần không chỉ gồm một loại thức ăn duy nhất."
+    },
+    {
+      "id": "l031",
+      "chapter": "c04",
+      "start": 266.3324166666667,
+      "end": 274.03372916666666,
+      "text": "Phát hiện ấy ủng hộ vai trò ăn xác của bọ chân đều, đồng thời có dấu hiệu chúng sử dụng cả động vật cố định hoặc di chuyển chậm trên nền đáy."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 274.46447916666665,
+      "end": 282.65260416666666,
+      "text": "Phân tích thức ăn không phải lúc nào cũng cho biết một con mồi đã chết từ trước, hay bị bắt khi còn sống. Ta không nên suy diễn mọi trường hợp thành săn mồi."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 283.08335416666665,
+      "end": 290.545,
+      "text": "Những mẫu vật trong nghiên cứu cũng đến từ bẫy, nên không thể đơn giản lấy tần suất từ mẫu đánh bắt rồi coi đó là tần suất bữa ăn ngoài tự nhiên."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 290.97575,
+      "end": 298.67895833333336,
+      "text": "Cảnh xác cá ở đây là một vật thể minh họa cho một nguồn thức ăn có thể gặp. Nó không tái hiện một cuộc săn hay một lần ăn được quan sát."
+    },
+    {
+      "id": "l035",
+      "chapter": "c05",
+      "start": 300.67895833333336,
+      "end": 309.02483333333333,
+      "text": "Các nguồn thức ăn lớn có thể xuất hiện bất ngờ, rồi biến mất khi được nhiều loài sử dụng. Bọ chân đều sống trong một mạng lưới sinh vật cùng khai thác nguồn đó."
+    },
+    {
+      "id": "l036",
+      "chapter": "c05",
+      "start": 309.4555833333333,
+      "end": 316.0244375,
+      "text": "Thủy cung Thái Bình Dương ghi nhận rằng bọ chân đều khổng lồ có thể trải qua thời gian rất dài không ăn trong điều kiện nuôi có kiểm soát."
+    },
+    {
+      "id": "l037",
+      "chapter": "c05",
+      "start": 316.4551875,
+      "end": 323.26504166666666,
+      "text": "Đó là một thông tin thú vị về khả năng thích nghi, nhưng không phải bằng chứng cho thấy tất cả cá thể luôn nhịn đói được một số năm nhất định."
+    },
+    {
+      "id": "l038",
+      "chapter": "c05",
+      "start": 323.69579166666665,
+      "end": 331.5602083333333,
+      "text": "Chế độ ăn, nhiệt độ, tuổi và tình trạng sinh lý có thể khác nhau giữa cá thể. Môi trường nuôi cũng không tái tạo đầy đủ những áp lực ngoài đại dương."
+    },
+    {
+      "id": "l039",
+      "chapter": "c05",
+      "start": 331.9909583333333,
+      "end": 339.61347916666665,
+      "text": "Khi không có thức ăn, nhiều động vật đáy giảm hoạt động. Việc dành ít năng lượng hơn cho di chuyển có thể giúp chúng vượt qua khoảng thời gian khan hiếm."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 340.04422916666664,
+      "end": 347.5820625,
+      "text": "Kích thước lớn ở bọ chân đều biển sâu thường được gọi là hiện tượng khổng lồ hóa biển sâu. Nhiều cơ chế như nhiệt độ và sinh lý đã được đề xuất."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 348.0128125,
+      "end": 355.87579166666666,
+      "text": "Tuy nhiên, không có một lời giải đơn giản áp dụng cho mọi nhóm. Không thể chỉ nói áp suất nước đã làm động vật lớn lên, rồi coi đó là điều đã chứng minh."
+    },
+    {
+      "id": "l042",
+      "chapter": "c06",
+      "start": 357.87579166666666,
+      "end": 365.1723958333333,
+      "text": "Một con bọ chân đều lớn không nhất thiết là thành viên lớn nhất từng được biết. Cũng không thể nhận dạng chính xác loài chỉ dựa vào kích thước chung."
+    },
+    {
+      "id": "l043",
+      "chapter": "c06",
+      "start": 365.6031458333333,
+      "end": 373.7894166666667,
+      "text": "Trong khảo sát Yucatán năm một nghìn chín trăm chín mươi mốt, hơn một nghìn sáu trăm mẫu được thu qua năm chuyến, kích cỡ từ nhỏ đến hơn ba mươi xăng ti mét."
+    },
+    {
+      "id": "l044",
+      "chapter": "c06",
+      "start": 374.22016666666667,
+      "end": 381.1049791666667,
+      "text": "Các nhà khoa học còn nghiên cứu sự trưởng thành sinh dục và thấy những tỷ lệ khác nhau giữa hai đợt lấy mẫu, gợi ý khả năng sinh sản theo mùa."
+    },
+    {
+      "id": "l045",
+      "chapter": "c06",
+      "start": 381.53572916666667,
+      "end": 388.0179791666667,
+      "text": "Ở bọ chân đều, con cái có thể mang trứng trong một túi ấp phía bụng. Điều này khác với việc thả tất cả trứng tự do ra nước."
+    },
+    {
+      "id": "l046",
+      "chapter": "c06",
+      "start": 388.4487291666667,
+      "end": 395.9903541666667,
+      "text": "Con non mới ra khỏi túi có hình dáng giống con trưởng thành nhưng chưa phát triển đầy đủ đôi chân đi cuối. Đặc điểm này được gọi là giai đoạn manca."
+    },
+    {
+      "id": "l047",
+      "chapter": "c06",
+      "start": 396.4211041666667,
+      "end": 405.0985416666667,
+      "text": "Gần đây, công trình ZooKeys năm hai nghìn không trăm hai mươi lăm mô tả một loài bọ chân đều khổng lồ mới từ vùng biển Việt Nam, tên khoa học Bathynomus vaderi."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 405.52929166666667,
+      "end": 412.9075625,
+      "text": "Loài mới không phải là Bathynomus giganteus. Những khác biệt ở phần đầu, chân và tấm chắn đuôi cần được đối chiếu cẩn thận để phân biệt."
+    },
+    {
+      "id": "l049",
+      "chapter": "c07",
+      "start": 414.9075625,
+      "end": 422.2020625,
+      "text": "Xác động vật chìm từ mặt nước mang theo chất hữu cơ tích lũy trong cơ thể. Khi đến đáy, vật chất ấy không biến mất ngay khỏi hệ sinh thái."
+    },
+    {
+      "id": "l050",
+      "chapter": "c07",
+      "start": 422.6328125,
+      "end": 430.09091666666666,
+      "text": "Động vật ăn xác làm thay đổi kích thước và phân bố vật chất, chia sẻ nó với những sinh vật khác thông qua các quá trình kiếm ăn và phân giải."
+    },
+    {
+      "id": "l051",
+      "chapter": "c07",
+      "start": 430.52166666666665,
+      "end": 437.7385625,
+      "text": "Bọ chân đều là một thành viên của hệ thống ấy. Các vi sinh vật và nhiều động vật đáy khác cũng góp phần vào việc chuyển hóa nguồn chất hữu cơ."
+    },
+    {
+      "id": "l052",
+      "chapter": "c07",
+      "start": 438.1693125,
+      "end": 446.83985416666667,
+      "text": "Chính bọ chân đều cũng có thể trở thành thức ăn. Nghiên cứu Yucatán ghi nhận một cá thể lớn trong dạ dày cá mập hổ, bằng chứng của một liên kết thức ăn nữa."
+    },
+    {
+      "id": "l053",
+      "chapter": "c07",
+      "start": 447.27060416666666,
+      "end": 455.459,
+      "text": "Những liên kết ấy cho thấy đáy biển không phải một bãi rác vô sinh. Sinh vật nơi đây tham gia vào các quá trình luân chuyển vật chất nối với tầng nước phía trên."
+    },
+    {
+      "id": "l054",
+      "chapter": "c07",
+      "start": 455.88975,
+      "end": 463.26979166666666,
+      "text": "Tên gọi người dọn dẹp đáy đại dương là một cách nói dễ hiểu về vai trò ăn xác. Nó không có nghĩa bọ chân đều có thể tiêu hủy mọi chất thải."
+    },
+    {
+      "id": "l055",
+      "chapter": "c07",
+      "start": 463.70054166666665,
+      "end": 472.0501875,
+      "text": "Đặc biệt, các chất do con người thải ra không nhất thiết có thể phân giải như chất hữu cơ tự nhiên. Ta không thể thay công tác bảo vệ đại dương bằng một phép ẩn dụ."
+    },
+    {
+      "id": "l056",
+      "chapter": "c08",
+      "start": 474.0501875,
+      "end": 482.07120833333335,
+      "text": "Từ trên cao nhìn xuống, bọ chân đều giống một chiếc khiên đang di chuyển. Nhìn gần hơn, đó là một cơ thể phân đốt và nhiều phần phụ hoạt động cùng nhau."
+    },
+    {
+      "id": "l057",
+      "chapter": "c08",
+      "start": 482.50195833333333,
+      "end": 490.9363125,
+      "text": "Nghiên cứu hình thái giúp phân biệt các loài. Phân tích phần chứa trong ruột giúp hiểu nguồn thức ăn; camera đáy biển cho thấy một phần hành vi trong điều kiện tự nhiên."
+    },
+    {
+      "id": "l058",
+      "chapter": "c08",
+      "start": 491.3670625,
+      "end": 498.9051666666667,
+      "text": "Không một phương pháp đơn lẻ có thể kể toàn bộ câu chuyện. Những khoảng thời gian dài giữa hai lần quan sát vẫn là một thách thức với khoa học biển sâu."
+    },
+    {
+      "id": "l059",
+      "chapter": "c08",
+      "start": 499.33591666666666,
+      "end": 508.0865,
+      "text": "Phim minh họa chuyển động đi bằng chân, râu quét quanh và một cảnh bơi đơn giản. Nhịp chân, độ cao khỏi đáy và hình dạng vật thể không phải dữ liệu đo thực nghiệm."
+    },
+    {
+      "id": "l060",
+      "chapter": "c08",
+      "start": 508.51725,
+      "end": 515.5701875,
+      "text": "Điều chúng ta có thể khẳng định là những loài giáp xác này có cấu tạo rất khác với hình ảnh quái vật tưởng tượng và sử dụng nhiều dạng thức ăn."
+    },
+    {
+      "id": "l061",
+      "chapter": "c08",
+      "start": 516.0009375,
+      "end": 523.9479791666666,
+      "text": "Trong bóng tối, các bữa ăn từ những nơi xa xôi kết nối tầng nước phía trên với cộng đồng dưới đáy. Bọ chân đều khổng lồ là một phần của kết nối ấy."
+    },
+    {
+      "id": "l062",
+      "chapter": "c08",
+      "start": 524.3787291666666,
+      "end": 531.9994583333333,
+      "text": "Khi ánh đèn rời khỏi nền trầm tích, điều đáng nhớ không chỉ là bộ giáp hay kích cỡ. Đó là cách sự sống tận dụng những cơ hội hiếm hoi của đại dương."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 34.56993978100007,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "walk1",
+      "source": "walk1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "armor2",
+      "source": "armor2",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "antenna1",
+      "source": "antenna1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 1871
+    },
+    {
+      "name": "chapter1",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 1871,
+      "end_frame": 1991
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c01",
+      "start_frame": 1991,
+      "end_frame": 2231
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 2231,
+      "end_frame": 2471
+    },
+    {
+      "name": "walk0",
+      "source": "walk0",
+      "chapter": "c01",
+      "start_frame": 2471,
+      "end_frame": 2711
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c01",
+      "start_frame": 2711,
+      "end_frame": 2951
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 2951,
+      "end_frame": 3191
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 3191,
+      "end_frame": 3431
+    },
+    {
+      "name": "walk2",
+      "source": "walk2",
+      "chapter": "c01",
+      "start_frame": 3431,
+      "end_frame": 3647
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 3647,
+      "end_frame": 3707
+    },
+    {
+      "name": "chapter2",
+      "source": "armor0",
+      "chapter": "c02",
+      "start_frame": 3707,
+      "end_frame": 3827
+    },
+    {
+      "name": "walk0",
+      "source": "walk0",
+      "chapter": "c02",
+      "start_frame": 3827,
+      "end_frame": 4067
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c02",
+      "start_frame": 4067,
+      "end_frame": 4307
+    },
+    {
+      "name": "armor2",
+      "source": "armor2",
+      "chapter": "c02",
+      "start_frame": 4307,
+      "end_frame": 4547
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c02",
+      "start_frame": 4547,
+      "end_frame": 4787
+    },
+    {
+      "name": "armor3",
+      "source": "armor3",
+      "chapter": "c02",
+      "start_frame": 4787,
+      "end_frame": 5027
+    },
+    {
+      "name": "walk1",
+      "source": "walk1",
+      "chapter": "c02",
+      "start_frame": 5027,
+      "end_frame": 5267
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c02",
+      "start_frame": 5267,
+      "end_frame": 5464
+    },
+    {
+      "name": "chapter3",
+      "source": "antenna1",
+      "chapter": "c03",
+      "start_frame": 5464,
+      "end_frame": 5584
+    },
+    {
+      "name": "antenna1",
+      "source": "antenna1",
+      "chapter": "c03",
+      "start_frame": 5584,
+      "end_frame": 5824
+    },
+    {
+      "name": "senses",
+      "source": "senses",
+      "chapter": "c03",
+      "start_frame": 5824,
+      "end_frame": 6064
+    },
+    {
+      "name": "walk2",
+      "source": "walk2",
+      "chapter": "c03",
+      "start_frame": 6064,
+      "end_frame": 6304
+    },
+    {
+      "name": "swim0",
+      "source": "swim0",
+      "chapter": "c03",
+      "start_frame": 6304,
+      "end_frame": 6544
+    },
+    {
+      "name": "antenna3",
+      "source": "antenna3",
+      "chapter": "c03",
+      "start_frame": 6544,
+      "end_frame": 6784
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c03",
+      "start_frame": 6784,
+      "end_frame": 7024
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c03",
+      "start_frame": 7024,
+      "end_frame": 7230
+    },
+    {
+      "name": "chapter4",
+      "source": "food0",
+      "chapter": "c04",
+      "start_frame": 7230,
+      "end_frame": 7350
+    },
+    {
+      "name": "food1",
+      "source": "food1",
+      "chapter": "c04",
+      "start_frame": 7350,
+      "end_frame": 7590
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c04",
+      "start_frame": 7590,
+      "end_frame": 7830
+    },
+    {
+      "name": "food2",
+      "source": "food2",
+      "chapter": "c04",
+      "start_frame": 7830,
+      "end_frame": 8070
+    },
+    {
+      "name": "antenna2",
+      "source": "antenna2",
+      "chapter": "c04",
+      "start_frame": 8070,
+      "end_frame": 8310
+    },
+    {
+      "name": "food3",
+      "source": "food3",
+      "chapter": "c04",
+      "start_frame": 8310,
+      "end_frame": 8550
+    },
+    {
+      "name": "walk0",
+      "source": "walk0",
+      "chapter": "c04",
+      "start_frame": 8550,
+      "end_frame": 8790
+    },
+    {
+      "name": "food1",
+      "source": "food1",
+      "chapter": "c04",
+      "start_frame": 8790,
+      "end_frame": 8990
+    },
+    {
+      "name": "chapter5",
+      "source": "walk0",
+      "chapter": "c05",
+      "start_frame": 8990,
+      "end_frame": 9110
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c05",
+      "start_frame": 9110,
+      "end_frame": 9350
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c05",
+      "start_frame": 9350,
+      "end_frame": 9590
+    },
+    {
+      "name": "walk3",
+      "source": "walk3",
+      "chapter": "c05",
+      "start_frame": 9590,
+      "end_frame": 9830
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c05",
+      "start_frame": 9830,
+      "end_frame": 10070
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c05",
+      "start_frame": 10070,
+      "end_frame": 10310
+    },
+    {
+      "name": "armor1",
+      "source": "armor1",
+      "chapter": "c05",
+      "start_frame": 10310,
+      "end_frame": 10550
+    },
+    {
+      "name": "walk2",
+      "source": "walk2",
+      "chapter": "c05",
+      "start_frame": 10550,
+      "end_frame": 10706
+    },
+    {
+      "name": "chapter6",
+      "source": "tail0",
+      "chapter": "c06",
+      "start_frame": 10706,
+      "end_frame": 10826
+    },
+    {
+      "name": "armor0",
+      "source": "armor0",
+      "chapter": "c06",
+      "start_frame": 10826,
+      "end_frame": 11066
+    },
+    {
+      "name": "cycle",
+      "source": "cycle",
+      "chapter": "c06",
+      "start_frame": 11066,
+      "end_frame": 11306
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c06",
+      "start_frame": 11306,
+      "end_frame": 11546
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c06",
+      "start_frame": 11546,
+      "end_frame": 11786
+    },
+    {
+      "name": "armor3",
+      "source": "armor3",
+      "chapter": "c06",
+      "start_frame": 11786,
+      "end_frame": 12026
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c06",
+      "start_frame": 12026,
+      "end_frame": 12266
+    },
+    {
+      "name": "antenna2",
+      "source": "antenna2",
+      "chapter": "c06",
+      "start_frame": 12266,
+      "end_frame": 12417
+    },
+    {
+      "name": "chapter7",
+      "source": "food1",
+      "chapter": "c07",
+      "start_frame": 12417,
+      "end_frame": 12537
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c07",
+      "start_frame": 12537,
+      "end_frame": 12777
+    },
+    {
+      "name": "web",
+      "source": "web",
+      "chapter": "c07",
+      "start_frame": 12777,
+      "end_frame": 13017
+    },
+    {
+      "name": "food3",
+      "source": "food3",
+      "chapter": "c07",
+      "start_frame": 13017,
+      "end_frame": 13257
+    },
+    {
+      "name": "walk3",
+      "source": "walk3",
+      "chapter": "c07",
+      "start_frame": 13257,
+      "end_frame": 13497
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c07",
+      "start_frame": 13497,
+      "end_frame": 13737
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c07",
+      "start_frame": 13737,
+      "end_frame": 13977
+    },
+    {
+      "name": "food2",
+      "source": "food2",
+      "chapter": "c07",
+      "start_frame": 13977,
+      "end_frame": 14192
+    },
+    {
+      "name": "chapter8",
+      "source": "hero2",
+      "chapter": "c08",
+      "start_frame": 14192,
+      "end_frame": 14312
+    },
+    {
+      "name": "armor1",
+      "source": "armor1",
+      "chapter": "c08",
+      "start_frame": 14312,
+      "end_frame": 14552
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 14552,
+      "end_frame": 14792
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c08",
+      "start_frame": 14792,
+      "end_frame": 15032
+    },
+    {
+      "name": "walk1",
+      "source": "walk1",
+      "chapter": "c08",
+      "start_frame": 15032,
+      "end_frame": 15272
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c08",
+      "start_frame": 15272,
+      "end_frame": 15512
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c08",
+      "start_frame": 15512,
+      "end_frame": 15752
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 15752,
+      "end_frame": 15992
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c08",
+      "start_frame": 15992,
+      "end_frame": 16200
+    }
+  ],
+  "source_plates": [
+    "antenna1",
+    "antenna2",
+    "antenna3",
+    "armor0",
+    "armor1",
+    "armor2",
+    "armor3",
+    "deep0",
+    "deep1",
+    "deep2",
+    "food0",
+    "food1",
+    "food2",
+    "food3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "swim0",
+    "swim1",
+    "swim2",
+    "swim3",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "walk0",
+    "walk1",
+    "walk2",
+    "walk3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

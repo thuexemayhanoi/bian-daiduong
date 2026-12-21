@@ -1,0 +1,85 @@
+{
+  "id": "BD-L014",
+  "sequence": 18,
+  "delivery_batch": 4,
+  "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+  "duration_seconds": 540,
+  "description": "Khám phá bọ chân đều khổng lồ Bathynomus giganteus: bảy đôi chân, lớp giáp phân đốt, râu cảm nhận, nguồn thức ăn từ xác động vật và vai trò tái chế vật chất dưới đáy biển. Phân biệt các loài trong chi Bathynomus, quan sát và giả thuyết khổng lồ hóa. CGI minh họa, không phải tư liệu thực địa; HOLD biên tập, chưa công bố.",
+  "tags": [
+    "bọ chân đều khổng lồ",
+    "Bathynomus giganteus",
+    "giant isopod",
+    "giáp xác biển sâu",
+    "sinh vật ăn xác",
+    "sinh vật biển sâu",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#BoChanDeuKhongLo",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Áo giáp trong ánh đèn"
+    },
+    {
+      "timestamp": "01:02",
+      "title": "Một nơi không có bữa ăn đều đặn"
+    },
+    {
+      "timestamp": "02:03",
+      "title": "Bảy đôi chân, một bộ giáp"
+    },
+    {
+      "timestamp": "03:02",
+      "title": "Đọc thế giới bằng râu"
+    },
+    {
+      "timestamp": "04:01",
+      "title": "Thực đơn dưới đáy biển"
+    },
+    {
+      "timestamp": "04:59",
+      "title": "Bữa tiệc và khoảng chờ"
+    },
+    {
+      "timestamp": "05:56",
+      "title": "Những cá thể không giống hệt nhau"
+    },
+    {
+      "timestamp": "06:53",
+      "title": "Mắt xích tái chế vật chất"
+    },
+    {
+      "timestamp": "07:53",
+      "title": "Bí mật còn lại dưới nền bùn"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Briones-Fourzán & Lozano-Alvarez (1991), Journal of Crustacean Biology 11(3):375–385",
+      "url": "https://doi.org/10.2307/1548464"
+    },
+    {
+      "name": "NOAA Ocean Exploration, What is an isopod? (updated 2023)",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/isopod/"
+    },
+    {
+      "name": "Ng, Sidabalok & Nguyen (2025), ZooKeys 1223:289–310",
+      "url": "https://doi.org/10.3897/zookeys.1223.139335"
+    },
+    {
+      "name": "Aquarium of the Pacific, Giant Isopod (2020)",
+      "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/giant_isopod/P2"
+    },
+    {
+      "name": "Smithsonian Ocean, Meet the Giant Isopods",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/meet-giant-isopods"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

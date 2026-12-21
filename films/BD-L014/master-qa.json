@@ -1,0 +1,135 @@
+{
+  "id": "BD-L014",
+  "title": "Bọ chân đều khổng lồ: Người dọn dẹp đáy đại dương",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 540,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 16200,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 0.9856944330908199,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "srt_cues": 128,
+  "srt_no_overlap": true,
+  "sha256": "8dc5ab7f3ed985be783ad9fe301a5f6ac8366d484ac59e0b5df1a9f1a06778bb",
+  "bytes": 194189555,
+  "mobile_sha256": "9962c6543916316c144610abde059bbc764c43a45d834a6850103148e5aa2dbd",
+  "mobile_bytes": 21610389,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 540.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 50914526039,
+  "voice_run": 50913766006,
+  "edit_seconds": 226.786035674,
+  "shots": 75,
+  "distinct_motion_plates": 30,
+  "limitations": "SV014 rig 7 pairs of walking legs, 2 antenna pairs, segmented plates and tail shield; simplified joints and ventral anatomy; no measured gait, foot contacts, swimming pleopods or body-size quantification. Sediment slope and generic fish food prop illustrative, not actual location or recorded feeding. Repeated plates, CGI stylized not photorealistic, full editorial listening/anatomy review pending; no publication. Subtitle timing aligned per narration segment; splits proportional to text length, not word-level alignment.",
+  "srt_min_cue_seconds": 2.778,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.0,
+  "mobile_true_peak_dbtp": -1.8,
+  "master_duration": 540.0,
+  "srt_sha256": "0c358eee4d61cd8a3a335cc770ed7926d6bd5b8963a549866728b6324d8005e3",
+  "srt_bytes": 16979,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "8734efd87150fccffd9201d84c9a8f1752652b81c502c3211c536cfdd479ddc6",
+  "thumbnail_bytes": 146576,
+  "render_measured": {
+    "plates": 32,
+    "elapsed_sum_seconds": 488.4,
+    "selected": 30,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 1122.0,
+  "voice_raw_seconds": 482.32,
+  "voice_worker_elapsed_sum_seconds": 286.42968978900007,
+  "audio_seconds": 34.56993978100007,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "render_runs": [
+    {
+      "run": 50913766020,
+      "source": "e1a209ac5afa01993be0525e8ac8c9c507e0f063",
+      "plates": 32,
+      "wall_seconds": 154,
+      "worker_elapsed_sum_seconds": 582.3,
+      "disposition": "rejected hovering stance and food prop"
+    },
+    {
+      "run": 50914526039,
+      "source": "191b801281ee113a09f68f3929cff573ef0e9feb",
+      "plates": 32,
+      "wall_seconds": 135,
+      "worker_elapsed_sum_seconds": 465.8,
+      "disposition": "28 non-food plates retained; 4 food plates rejected (51.3s)"
+    },
+    {
+      "run": 50915249161,
+      "source": "1fe245fc8d5ad4db85018718d44ed685dbec9a11",
+      "plates": 4,
+      "wall_seconds": 143,
+      "worker_elapsed_sum_seconds": 73.9,
+      "disposition": "four food-only replacement plates retained"
+    }
+  ],
+  "voice_wall_seconds": 138,
+  "voice_wavs": 63,
+  "qa_wall_seconds": 38.767,
+  "qa_user_cpu_seconds": 80.438,
+  "qa_sys_cpu_seconds": 8.314,
+  "accepted_plates": 30,
+  "rejected_plates": [
+    "deep3",
+    "antenna0"
+  ],
+  "visual_review": {
+    "source_stills_viewed": 136,
+    "first_render_stills_viewed": 64,
+    "corrected_render_stills_viewed": 64,
+    "targeted_food_stills_viewed": 8,
+    "motion_samples_viewed": 8,
+    "master_stills_viewed": 9,
+    "mobile_chapter_openers_viewed": 9,
+    "mobile_diagram_stills_viewed": 6,
+    "graphics_reviewed": 9,
+    "thumbnail_viewed": true,
+    "subtitles": "Legible at inspected 15 sample frames; proportional cue splits, not word-level alignment; no continuous real-time review.",
+    "repair": "Rejected first 32 render plates due to apparent hovering stance; corrected floor contact. Four food plates from second run rejected due to vertical/floating prop, repaired only those. Two final plates excluded (distant deep3, dark frontal seam antenna0)."
+  },
+  "representative_still": {
+    "filename": "c00-still.jpg",
+    "timestamp_seconds": 6.0,
+    "sha256": "8c647dd543fe439ca42ae54cf43124ddffbb9a452379a0a9fa7681782292b58f",
+    "bytes": 11283,
+    "dimensions": [
+      640,
+      360
+    ]
+  },
+  "iphone_playback_tested": false,
+  "full_realtime_listen_view": false,
+  "editorial_audio_review": "Full decode, per-file loudness, non-silent WAV tests and timeline check passed; actual subjective listening unavailable in environment.",
+  "format_details": {
+    "master": "H.264 High / AAC LC / yuv420p / faststart / mov_text vi",
+    "mobile": "H.264 Main / AAC LC / yuv420p / faststart / Vietnamese burn-in"
+  },
+  "delivered_files": {
+    "master": "18-BD-L014-Bo-chan-deu-khong-lo.mp4",
+    "mobile": "18-BD-L014-Bo-chan-deu-khong-lo-mobile.mp4"
+  },
+  "source_artifacts_sha_verified": 12
+}
