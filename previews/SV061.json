@@ -3,35 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.692,
+  "elapsed_sec": 7.34,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8012,
-    8012,
-    8012,
-    8012,
-    8012,
-    8012
+    85040,
+    85040,
+    85040,
+    85040,
+    85040,
+    85040
   ],
-  "visual_review": "Chưa đạt",
-  "visual_scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5148940049850096,
+      0.5525446463541722
+    ],
+    "area": [
+      3154,
+      5154
+    ],
+    "meanEncodedLuma": [
+      111.47329001182005,
+      125.2864942145526
+    ],
+    "maxFrameLumaStep": 0.7409817584885019,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "limits": "Chuyển từ mẫu rùa sang cách diễn giải cá voi–đảo theo bestiary; hòa đường bờ đất đá vào sống lưng, thêm vết trại/lửa lạnh để đọc mô-típ, không tạo quy mô giả, không gán kích thước hay vận động sinh học cho sinh vật hư cấu. Cần làm đất/rêu ít đồng đều và điều chỉnh sống lưng để đảo không giống một nắp.",
-  "motion_review": "Đã kiểm tra pose xác định và các tư thế; chưa xem chuyển động liên tục.",
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8350979251273023
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Chuyển từ mẫu rùa sang cách diễn giải cá voi–đảo theo bestiary; hòa đường bờ đất đá vào sống lưng, thêm vết trại/lửa lạnh để đọc mô-típ, không tạo quy mô giả, không gán kích thước hay vận động sinh học cho sinh vật hư cấu. Cần làm đất/rêu ít đồng đều và điều chỉnh sống lưng để đảo không giống một nắp.",
-  "continuous_motion": "PENDING"
+  "notes": "Vây và đuôi giữ trong khung. Ánh xiên làm rõ gờ bờ đất và bóng ở chân đá. Bếp nguội chỉ đọc rõ từ góc cao, không có lửa.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV061.jpg",
+  "rounds": [
+    "7,34 s gắn đảo có đường bờ vào lưng cá voi, đặt chín đá bếp, dựng hàm và đuôi gập dọc"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "a7a50fc167681cf36264cf9ac5c65b644b100e549ee9a367f90f5a131fabc686",
+    "mean_luma_0_12_23": [
+      62.105,
+      63.129,
+      63.63
+    ],
+    "max_mean_luma_step": 0.1225,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

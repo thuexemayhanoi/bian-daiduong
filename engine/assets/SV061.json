@@ -2,10 +2,11 @@
   "id": "SV061",
   "type": "animal",
   "builder": "misc-sv-draft",
-  "label": "Truyền thuyết · CGI bản nháp",
+  "label": "Truyền thuyết · CGI minh họa",
   "evidence": "legend",
   "compiled_preview_only": true,
-  "quality_state": "REVIEWED_NEEDS_WORK",
+  "status": "legend_preview",
+  "quality_state": "REVIEWED_PREVIEW",
   "sources": [
     "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002698",
     "https://fantasy.bnf.fr/en/grand/fan_136.php"

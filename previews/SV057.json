@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.684,
+  "elapsed_sec": 6.632,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    6444,
-    6444,
-    6444,
-    6444,
-    6444,
-    6444
+    44520,
+    44520,
+    44520,
+    44520,
+    44520,
+    44520
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5185074729395659,
+      0.6211771076225596
+    ],
+    "area": [
+      4026,
+      4813
+    ],
+    "meanEncodedLuma": [
+      108.97669230004985,
+      117.87789943502804
+    ],
+    "maxFrameLumaStep": 0.7780463378580151,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8562570203190836
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 6
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Đầu vai tối đọc được và có gợn chân hình, nhưng gợn còn đều như vòng trang trí; bóng quá đen làm mất khối ở hông và chưa có mặt biển thực. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      2.347,
-      2.42,
-      2.15
+  "notes": "Viền xanh nhạt tách vai khỏi nước. Bóng dưới cằm chuyển theo nhịp nhô lên. Đỉnh sóng và mắt vẫn có chi tiết. Chỉ thử phần trên mặt biển và một mảng sóng cục bộ.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV057.jpg",
+  "rounds": [
+    "5,666 s dựng đầu trọc và vai nổi giữa bọt nước, giữ đường chân trời",
+    "6,632 s hạ phản sáng, phá nhịp đều của các vòng sóng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "67877c531f14845499be3131c0b9dd93ba960ed797d96b147ad7c71c98a20289",
+    "mean_luma_0_12_23": [
+      64.151,
+      62.966,
+      62.28
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      2.103,
-      2.305
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.2419,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

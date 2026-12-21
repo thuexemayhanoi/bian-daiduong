@@ -1,3 +1,4 @@
+import {legend} from './asset-legends.js';
 import { neogeneAnimal } from './asset-neogene.js';
 import * as THREE from 'three';
 
@@ -905,39 +906,6 @@ function refinedGull(p){
   p.rotation.x=.073*G*bent(t*w-.56);head.rotation.x=.043*G*bent(t*w+1.00);
  };
 }
-function aspidocheloneIsland(p){
- // Whale-island interpretation per illuminated bestiary, not a dinosaur or named species.
- const skin=mat('#52696b',{roughness:.71}),pale=mat('#8e9586',{roughness:.77}),deep=mat('#344e52'),rock=mat('#725f4d',{roughness:.89}),silt=mat('#8a7756',{roughness:.88}),growth=mat('#6c7344',{roughness:.90}),wood=mat('#805f42',{roughness:.91}),ash=mat('#463b32',{roughness:.91});
- const top=obj(p);
- loft(p,skin,[[-1.83,0,.01,-.04],[-1.69,.10,.09,-.038],[-1.42,.21,.17,-.01],[-1.15,.32,.24,.05],[-.76,.42,.34,.111],[-.42,.52,.47,.148],[-.08,.58,.48,.17],[.32,.60,.48,.168],[.64,.56,.40,.121],[.93,.47,.31,.069],[1.21,.37,.226,.047],[1.42,.26,.136,.02],[1.55,.11,.064,.007],[1.59,.01,.016,0]]);
- for(const s of [-1,1]){
-   eye(p,s*.414,-.012,.973,.045);
-   line(p,deep,[[s*.420,-.035,.862],[s*.38,-.071,1.13],[s*.243,-.047,1.386],[s*.122,-.023,1.501]],.015,12);
-   refinedMembrane(obj(p,s*.37,-.084,.511),pale,[0,.103],[[.16,.074,.39,.047,.59,-.055],[.71,-.122,.65,-.236,.515,-.253],[.333,-.218,.132,-.167,.04,-.132],[0,-.101,-.025,.047,0,.103]],s,[-Math.PI/2,0,0]);
- }
- egg(p,pale,[0,-.062,1.179],[.372,.118,.366]);
- const signPivot=obj(p,0,.420,-.037);
- const pebb=new THREE.IcosahedronGeometry(1,1);
- function crag(parent,mat,xyz,sc,r){const o=mesh(parent,pebb,mat,...xyz);o.scale.set(...sc);o.rotation.set(r*.37,r*.75,r*.61);return o;}
- loft(signPivot,silt,[[-.885,0,0,-.012],[-.781,.149,.071,.018],[-.582,.319,.131,.052],[-.346,.461,.167,.084],[-.115,.477,.191,.088],[.147,.467,.176,.089],[.383,.424,.137,.082],[.58,.321,.113,.058],[.679,.184,.075,.03],[.737,0,0,-.007]]);
- for(let i=0;i<13;i++){const q=i*2.39996;crag(signPivot,i%2?rock:silt,[.363*Math.cos(q),.079+.041*Math.sin(i*4.2),.638*Math.sin(q)],[.135,.062,.151],q);}
- for(let i=0;i<23;i++){
-   const a=i*2.3999632,r=.19+.26*((i*11)%23)/23,z=.685*Math.sin(a)*(.37+r),x=.452*Math.cos(a)*(.42+r);
-   const h=.181+.064*Math.sin(i*3.67),rr=.043+.068*((i*7)%11)/11;
-   crag(signPivot,i%4===2?growth:rock,[x,h,z],[rr*1.41,rr*(.70+.60*((i*3)%11)/11),rr*1.27],a);
- }
- // Quiet storytelling cue: cold camp ring and mast fragment, no emissive fire.
- for(let i=0;i<9;i++){
-   const a=i*TAU/9;
-   crag(signPivot,ash,[.08+.068*Math.cos(a),.230,.27+.065*Math.sin(a)],[.027,.024,.026],a);
- }
- for(let i=0;i<3;i++)line(signPivot,wood,[[.037+i*.034,.237,.247],[.063+i*.033,.239,.296]],.011,6);
- line(signPivot,wood,[[-.22,.23,-.083],[-.226,.323,-.137],[-.246,.390,-.192]],.017,8);
- const flat=refinedMembrane(obj(signPivot,-.24,.325,-.16),mat('#c7ae81'),[0,0],[[.025,.020,.058,.026,.08,.023],[.072,-.009,.036,-.047,0,-.04],[-.004,-.017,-.005,-.009,0,0]],1,[0,.15,-.30]);
- const tail=obj(p,0,-.043,-1.700);htail(tail,skin,.82,.481);
- return(t,q)=>{const g=q==='attack_surge'?1.15:q==='idle_swim'?.58:.98;
-  p.rotation.x=.13*g*bent(t*1.42-.28)-(q==='attack_surge'?.067:0);p.rotation.z=.11*g*bent(t*.94);tail.rotation.x=.21*g*bent(t*2.73-1.1);flat.rotation.y=.13*g*bent(t*4.27); };
-}
 // Refined SV062–066 only. Biologically unverified creatures remain labeled Truyền thuyết.
 function refinedHafgufa(p){
  const body=mat('#4a5e59',{roughness:.67}),pale=mat('#767f70',{roughness:.66}),rim=mat('#56665b',{roughness:.61});
@@ -1098,13 +1066,14 @@ function refinedBaitSchool(p){
  };
 }
 const make={
- SV061:aspidocheloneIsland,SV062:refinedHafgufa,SV063:p=>refinedLegendSerpent(p,true),
+ SV062:refinedHafgufa,SV063:p=>refinedLegendSerpent(p,true),
  SV064:p=>refinedLegendSerpent(p,false),SV065:refinedMerfolk,SV066:refinedBaitSchool,SV068:seal,
  SV070:snail,SV071:amphipod,SV072:refinedVent,SV073:refinedGreenTurtle,
  SV074:refinedBottlenose,SV075:refinedMoonJellies,SV076:refinedLongfinShoal,SV077:refinedHumpback,
  SV078:refinedBottomPair,SV079:refinedCoralAnemone,SV080:refinedGull,
 };
 export function buildMiscSVDraft(def){
+ if(def.id==='SV061')return legend(def);
  if(def.id==='SV069')return neogeneAnimal(true);
  const spawn=make[def.id];if(!spawn)throw new Error('Unknown miscellaneous marine draft: '+def.id);
  const group=new THREE.Group(),model=obj(group);const pose=spawn(model);

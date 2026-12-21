@@ -732,6 +732,82 @@ for(const id of ids){
    assert(max-min>.05&&clear>0);
    if(id==='SV054')assert(max-min>.84);
  }
+ if(['SV057','SV058','SV059','SV060','SV061'].includes(id)){
+   const get=n=>g.getObjectsByProperty('name',n);
+   assert(d.label.includes('Truyền thuyết')&&!d.length_m);
+   if(id==='SV057')assert.equal(get('eye').length,2);
+   if(id==='SV058'||id==='SV060'){
+     assert.equal(get('arm').length,8);
+     assert.equal(get('cup').length,240);
+   }
+   if(id==='SV059')for(const n of ['horn','barbel'])assert.equal(get(n).length,2);
+   if(id==='SV060')assert.equal(get('gill').length,10);
+   if(id==='SV061'){
+     const island=get('island')[0],trunk=get('body')[0];
+     assert.equal(get('hearth').length,9);
+     for(const stone of get('hearth')){
+       const ray=new THREE.Raycaster(stone.position,new THREE.Vector3(0,-1,0));
+       assert(ray.intersectObject(island)[0]?.distance<.042);
+     }
+     // Shore ring should run into the stationary section of the back.
+     const p=island.geometry.attributes.position;
+     for(let k=p.count-132;k<p.count;k++){
+       const origin=new THREE.Vector3().fromBufferAttribute(p,k),dir=new THREE.Vector3(0,-1,0);
+       const ray=new THREE.Raycaster(origin.clone().addScaledVector(dir,-2),dir);
+       assert(ray.intersectObject(trunk)[0]?.distance<2,'floating shore '+origin.toArray());
+     }
+   }
+   let gap=Infinity,low=Infinity,high=-Infinity;
+   const v=new THREE.Vector3();
+   for(const action of ['cruise','attack_surge'])for(let frame=0;frame<48;frame++){
+     tick(frame/24,action);g.updateMatrixWorld(true);
+     let value;
+     if(id==='SV057'){
+       const p=get('monk')[0],water=get('wash')[0];
+       const box=o=>new THREE.Box3().setFromObject(o,true);
+       value=get('silhouette')[0].position.y;
+       gap=Math.min(gap,box(get('eye')[0]).min.y-box(water).max.y);
+       assert(box(p).min.y<box(water).max.y);
+     }else if(id==='SV058'||id==='SV060'){
+       const arms=get('muscle'),other=[];
+       for(const [index,arm] of arms.entries()){
+         const p=arm.geometry.attributes.position;
+         const samples=[];
+         // Compare outer bounds of separate arms beyond their shared web.
+         for(let i=12;i<=66;i+=2){
+           const center=new THREE.Vector3();
+           for(let j=0;j<22;j++)center.add(v.fromBufferAttribute(p,22*i+j));
+           arm.localToWorld(center.divideScalar(22));
+           const radius=((id==='SV058'?.164:.123)*(1-i/66)**1.08+.007)*1.26;
+           for(const b of other)gap=Math.min(gap,center.distanceTo(b.center)-radius-b.radius);
+           if(id==='SV060'&&i>=24&&i%8===0){
+             // A ray from below must reach the arm before the belly or chin.
+             const up=new THREE.Vector3(0,1,0);
+             const ray=new THREE.Raycaster(center.clone().addScaledVector(up,-2),up,0,2+radius);
+             assert(!ray.intersectObjects([get('body')[0],get('chin')[0]]).length,'arm vs belly '+index+' '+i);
+           }
+           samples.push({center,radius});
+           if(i===66&&index===0)value=center.y;
+         }
+         other.push(...samples);
+       }
+     }else if(id==='SV059'){
+       const tip=o=>o.localToWorld(new THREE.Vector3(0,o.geometry.parameters.height,0));
+       const lower=get('lower-tooth').map(tip);
+       for(const a of get('upper-tooth').map(tip))for(const b of lower)
+         if(Math.abs(a.z-b.z)<.096)gap=Math.min(gap,a.y-b.y);
+       value=get('wyrm')[0].geometry.attributes.position.getX(0);
+     }else{
+       value=get('body')[0].geometry.attributes.position.getY(0);
+       const paddle=new THREE.Box3().setFromObject(get('front')[0],true);
+       const tail=new THREE.Box3().setFromObject(get('fluke')[0],true);
+       gap=Math.min(gap,paddle.min.z-tail.max.z);
+     }
+     low=Math.min(low,value);high=Math.max(high,value);
+   }
+   console.log(id,'range',low,high,'clearance',gap);
+   assert(gap>0&&Number.isFinite(gap)&&high-low>.075);
+ }
  if(id==='SV051'){
    assert.equal(d.length_m,undefined);
    assert(d.label.includes('Truyền thuyết'));
