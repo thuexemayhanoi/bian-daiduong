@@ -1,0 +1,50 @@
+name: BD-L015 helmet jelly enhanced signal CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-19-fix.yml','films/BD-L015/stage-fix.html','films/BD-L015/render-fix.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L015-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: flash, shots: 'flash0 flash1 flash2 flash3'}
+          - {part: wave, shots: 'wave0 wave1 wave2 wave3'}
+          - {part: spark, shots: 'spark0 spark1 spark2 spark3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV015 and midwater plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L015/render-fix.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L015-fix-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
