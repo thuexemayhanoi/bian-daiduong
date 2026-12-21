@@ -868,3 +868,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Nghiên cứu Kubota 1991, Tanaka 1990, Australian Museum 2023, FishBase và Ebert/Compagno 2009. Kịch bản 88 câu/11 chương, 2988 từ; storyboard SV012 frilled deepShark, 32 plate 960×540/15fps, 8 nhóm, 4 phần voice Thiện Minh CPU offline. Push workflow giọng/render, only MKV/WAV/JPG/log intermediate. Chưa có file cuối, không lặp run; giữ khóa.
 
 - Voice run 50889850167, render run 50889850140 (source 8e5cdef6db55dd114ca861717d513204289cf18e), cả hai in_progress. Code local mix, edit/QA/SEO compiled; recovery REPRODUCE.md. Chờ artifact, không render lại nếu thành công; chưa file cuối, giữ lock.
+
+- Voice 50889850167 SUCCESS (wall 169s), render 50889850140 SUCCESS (wall 125s), đủ 12 ZIP SHA256/CRC verified. 88 WAV non-silent, raw 684,8s; tempo 1,149649; 64 still render reviewed, chọn 30/32 (deep1/deep3 quá xa/tối); thumbnail teeth1. Đang mix/dựng local 660s; chưa có final, chưa giao. Tiếp sử dụng manifest/accepted.json/thumb-source.txt/REPRODUCE.md, không render lại.

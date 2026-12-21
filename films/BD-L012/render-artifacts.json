@@ -1,0 +1,86 @@
+{
+  "id": "BD-L012",
+  "source_commit": "8e5cdef6db55dd114ca861717d513204289cf18e",
+  "voice_run": 50889850167,
+  "render_run": 50889850140,
+  "voice_status": "success",
+  "render_status": "success",
+  "voice_wall_elapsed_seconds": 169,
+  "render_wall_elapsed_seconds": 125,
+  "artifacts": [
+    {
+      "id": 17477105635,
+      "name": "BD-L012-voice-2",
+      "digest": "sha256:96c6f9463aa9bba5ca10fd43e8a15eaa82c1a4cd355fbfc16b95cb73cf3cf80e",
+      "bytes": 13219736
+    },
+    {
+      "id": 17475697859,
+      "name": "BD-L012-voice-1",
+      "digest": "sha256:c8ddaa39d04913e2005fba1532da9df8bfd63f9c9478abe76e06ee1bb6fb324e",
+      "bytes": 13520090
+    },
+    {
+      "id": 17475333547,
+      "name": "BD-L012-voice-0",
+      "digest": "sha256:ec884630e404b4f67a9c9262476e354243e559112a00928ddd463f62fc1f2849",
+      "bytes": 13373977
+    },
+    {
+      "id": 17474669529,
+      "name": "BD-L012-voice-3",
+      "digest": "sha256:72609d85fe9ef2ac475827fbe806bf2d24f7b80fb991d55250daf065f2344e18",
+      "bytes": 13546419
+    },
+    {
+      "id": 17477420335,
+      "name": "BD-L012-swim",
+      "digest": "sha256:4e8c73d32c0e5fcba22d6d48f5a1b1e1460b82872eea46b91af29ed97c5b983c",
+      "bytes": 8050917
+    },
+    {
+      "id": 17477225894,
+      "name": "BD-L012-feed",
+      "digest": "sha256:aca068de4dfbeb362e011b6000430fa42c7b4b280a6e61969bdd058e67b46d34",
+      "bytes": 9262850
+    },
+    {
+      "id": 17477095386,
+      "name": "BD-L012-teeth",
+      "digest": "sha256:5363ac27fd098dfba2eccdeae8930ba5f6486b65135958fee307258b753ea921",
+      "bytes": 10092429
+    },
+    {
+      "id": 17476861241,
+      "name": "BD-L012-hero",
+      "digest": "sha256:3d9eeff7afae7e4455acd3618f817842f7fdcca962bf8cbb97ef2cc1ab6bf5b7",
+      "bytes": 7939269
+    },
+    {
+      "id": 17476657565,
+      "name": "BD-L012-deep",
+      "digest": "sha256:400a6d95bedc60fda49ced99114922de9c251c22df2f2e7fa29a7e32eba9c5dd",
+      "bytes": 6113797
+    },
+    {
+      "id": 17476622749,
+      "name": "BD-L012-macro",
+      "digest": "sha256:d95a8eea6c4dcfaaf1f1603731b103988e6ec50f4c29ab6d975ab6226e6a3bc5",
+      "bytes": 8778258
+    },
+    {
+      "id": 17474594533,
+      "name": "BD-L012-gills",
+      "digest": "sha256:8f977b5735ac2f491cdd6056272e3665337d9777b5df8af55c9e4fdb9959290f",
+      "bytes": 9047423
+    },
+    {
+      "id": 17474344846,
+      "name": "BD-L012-side",
+      "digest": "sha256:05a605f6fd538670c86e821d51c87def0fcd37e6ce01c9e2a92bca8f8a6327cd",
+      "bytes": 8351592
+    }
+  ],
+  "validation": "All 12 ZIPs verified SHA256 and CRC; no MP4.",
+  "plate_selection": "30/32; deep1/deep3 excluded due faint distant subject; close-up cropping intentional."
+}
