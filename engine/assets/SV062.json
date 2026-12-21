@@ -2,10 +2,11 @@
   "id": "SV062",
   "type": "animal",
   "builder": "misc-sv-draft",
-  "label": "Truyền thuyết · CGI bản nháp",
+  "label": "Truyền thuyết · CGI minh họa",
   "evidence": "legend",
   "compiled_preview_only": true,
-  "quality_state": "REVIEWED_NEEDS_WORK",
+  "status": "legend_preview",
+  "quality_state": "REVIEWED_PREVIEW",
   "sources": [
     "https://www.gutenberg.org/files/61264/61264-h/61264-h.htm",
     "https://doi.org/10.1111/mms.13009"

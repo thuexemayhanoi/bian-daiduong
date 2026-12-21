@@ -2,10 +2,11 @@
   "id": "SV065",
   "type": "animal",
   "builder": "misc-sv-draft",
-  "label": "Truyền thuyết · CGI bản nháp",
+  "label": "Truyền thuyết · CGI minh họa",
   "evidence": "legend",
   "compiled_preview_only": true,
-  "quality_state": "REVIEWED_NEEDS_WORK",
+  "status": "legend_preview",
+  "quality_state": "REVIEWED_PREVIEW",
   "sources": [
     "https://www.hcandersen-homepage.dk/?page_id=1946",
     "https://oceanservice.noaa.gov/facts/mermaids.html"

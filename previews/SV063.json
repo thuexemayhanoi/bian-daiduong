@@ -3,34 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.343,
+  "elapsed_sec": 20.94,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    17740,
-    17740,
-    17740,
-    17740,
-    17740,
-    17740
+    113464,
+    113464,
+    113464,
+    113464,
+    113464,
+    113464
   ],
-  "visual_review": "Chưa đạt",
-  "visual_scores": {
-    "Hình thể": 8,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5049196309602014,
+      0.5655994403318033
+    ],
+    "area": [
+      2862,
+      6195
+    ],
+    "meanEncodedLuma": [
+      114.74867788180276,
+      119.70229389338704
+    ],
+    "maxFrameLumaStep": 0.6023750696465839,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "review_limits": "Thay thân chuỗi khối bằng thân uốn liền, thêm vòi, ngà, các mấu trang trí. Đây chỉ là một cách diễn giải nghệ thuật; tiết diện đuôi và vật liệu còn đơn giản, không gán tỉ lệ sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7821928289889026
+  },
+  "visual_review": "Đạt",
   "scores": {
     "Hình thể": 8,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Thay thân chuỗi khối bằng thân uốn liền, thêm vòi, ngà, các mấu trang trí. Đây chỉ là một cách diễn giải nghệ thuật; tiết diện đuôi và vật liệu còn đơn giản, không gán tỉ lệ sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
-  "continuous_motion": "PENDING"
+  "notes": "Sống lưng vàng và nếp vòi sáng rõ trên nền lam, bóng dưới hàm vẫn hiện răng. Vòi che một phần mắt ở góc chính diện.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV063.jpg",
+  "rounds": [
+    "8,975 s dựng vòi cuộn, tai vây, khoen má và vảy nổi, nới khung",
+    "8,846 s thu đuôi, sửa vòi, phát hiện khe răng âm −0,0075",
+    "20,94 s rút ngắn răng, mở hàm"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "e54af4e820e10ce39a7418fd56d977137b16e56adacd9a18a6f5439e414ed91f",
+    "mean_luma_0_12_23": [
+      62.886,
+      64.487,
+      64.987
+    ],
+    "max_mean_luma_step": 0.1704,
+    "pixels_luma_lt_3": 12,
+    "pixels_any_channel_ge_250": 0
+  }
 }

@@ -3,34 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.151,
+  "elapsed_sec": 6.182,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    27168,
-    27168,
-    27168,
-    27168,
-    27168,
-    27168
+    57956,
+    57956,
+    57956,
+    57956,
+    57956,
+    57956
   ],
-  "visual_review": "Chưa đạt",
-  "visual_scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.494417519584975,
+      0.5704175199231329
+    ],
+    "area": [
+      1993,
+      3267
+    ],
+    "meanEncodedLuma": [
+      81.45189031610622,
+      101.66623122362864
+    ],
+    "maxFrameLumaStep": 0.951314682378154,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "review_limits": "Thêm tóc, tay có khớp, áo kín và đuôi uốn liền; khuôn mặt hư cấu. Khớp vai/mặt còn hoạt hình và bóng đuôi đậm; không gán chiều dài sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8185983745768699
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9,
+    "Trang phục": 8,
+    "Phụ kiện": 8
   },
-  "notes": "Thêm tóc, tay có khớp, áo kín và đuôi uốn liền; khuôn mặt hư cấu. Khớp vai/mặt còn hoạt hình và bóng đuôi đậm; không gán chiều dài sinh học. Test kỹ thuật xác nhận tư thế theo thời gian, không thay cho xem chuyển động liên tục.",
-  "continuous_motion": "PENDING"
+  "notes": "Áo chàm kín, đai và vòng tay màu đồng. Bóng búi tóc có chuyển sắc, viền đuôi xanh rõ. Vai che gốc đuôi ở góc thẳng, góc nghiêng tách rõ. Mặt cách điệu.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV065.jpg",
+  "rounds": [
+    "6,182 s dựng lại áo, tóc, cánh tay có khớp, đầu xoay, đuôi vảy chẻ hai thùy uốn dọc"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "22fc2886b6daaefeec7aad67842cfadd4b1591b2f0d431ca6b5d97e8b6dc4f83",
+    "mean_luma_0_12_23": [
+      58.994,
+      60.145,
+      60.679
+    ],
+    "max_mean_luma_step": 0.165,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

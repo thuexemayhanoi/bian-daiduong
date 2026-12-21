@@ -2,10 +2,11 @@
   "id": "SV064",
   "type": "animal",
   "builder": "misc-sv-draft",
-  "label": "Truyền thuyết · CGI bản nháp",
+  "label": "Truyền thuyết · CGI minh họa",
   "evidence": "legend",
   "compiled_preview_only": true,
-  "quality_state": "REVIEWED_NEEDS_WORK",
+  "status": "legend_preview",
+  "quality_state": "REVIEWED_PREVIEW",
   "sources": [
     "https://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafgRa",
     "https://truclamtruyen.com/truyen/linh-nam-chich-quai/chuong/2"

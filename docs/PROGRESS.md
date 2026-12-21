@@ -537,3 +537,32 @@ PR [#26](https://github.com/thuexemayhanoi/bian-daiduong/pull/26) đã gộp. Đ
 
 - 7,34 s gắn đảo có đường bờ vào lưng cá voi, đặt chín đá bếp, dựng hàm và đuôi gập dọc. Aspidochelone theo dị bản cá voi đảo. Tia kiểm 132 đỉnh đường bờ gặp lưng và kiểm chín điểm tựa đá bếp. Qua 96 tư thế, khoảng hở vây chèo từ 1,52341 đơn vị, y đuôi từ −0,04419 đến 0,04674. Độ chói P1–P99 từ 37,8 đến 195,3. FAST CPU 7.34 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv061). Vây và đuôi giữ trong khung. Ánh xiên làm rõ gờ bờ đất và bóng ở chân đá. Bếp nguội chỉ đọc rõ từ góc cao, không có lửa.
 - Đã qua test-assets SV057 SV058 SV059 SV060 SV061 SV052 SV053 SV054 SV055 SV056 SV051 SV062 SV063 SV064 SV065 SV066 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. PR #27 đã gộp tại 72c6f85. Test-assets đủ 161 đã qua. Tính cả lô này 83 đạt, 73 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV062 SV063 SV064 SV065 SV066. API 0.
+
+Đã đối chiếu main b90bf79 sau PR #28. Lô 16 thử hình SV062–066, giữ nhãn Truyền thuyết cho bốn mã đầu. Các số khoảng cách đo bằng đơn vị mô hình.
+
+### Lô 16 · SV062
+
+- 5,955 s dựng dáng cá voi ngửa đầu giữ miệng mở, đuôi quạt dọc · 10,037 s giảm tốc khép hàm. 96 tư thế mở hàm 0,026–1,186 rad, khe dọc trục nửa trước nhỏ nhất 0,102. P1/50/99 độ chói 28/103/213 trên vùng khác nền của 24 khung. FAST CPU 10.037 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv062). Hàm luôn rõ khi xoay. Nếp cằm ấm, vòm miệng có bóng chuyển, viền bụng tách nền. Lúc nhìn thẳng, hàm che thân. Chưa có mặt nước và cá mồi.
+- Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
+
+### Lô 16 · SV063
+
+- 8,975 s dựng vòi cuộn, tai vây, khoen má và vảy nổi, nới khung · 8,846 s thu đuôi, sửa vòi, phát hiện khe răng âm −0,0075 · 20,94 s rút ngắn răng, mở hàm. 96 tư thế, khe răng tối thiểu 0,0264. Mẫu đuôi dao động ngang −0,476 đến 0,476. P1/50/99 độ chói 52/119/187. FAST CPU 20.94 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv063). Sống lưng vàng và nếp vòi sáng rõ trên nền lam, bóng dưới hàm vẫn hiện răng. Vòi che một phần mắt ở góc chính diện.
+- Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
+
+### Lô 16 · SV064
+
+- 8,236 s tạo thân dài liền, sừng phân nhánh, râu và vảy nổi, chỉnh máy · 19,212 s tăng khoảng hở hai hàm. 96 tư thế, khe răng từ 0,0009 lên tối thiểu 0,0211. Đuôi quét ngang −0,870 đến 0,869. P1/50/99 độ chói 40/98/200. FAST CPU 19.212 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv064). Sừng ngà bắt sáng, các lớp vảy xanh có bóng mềm. Đầu, đuôi đều lọt khung khi uốn chữ S. Râu có lúc chiếu ngang răng.
+- Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
+
+### Lô 16 · SV065
+
+- 6,182 s dựng lại áo, tóc, cánh tay có khớp, đầu xoay, đuôi vảy chẻ hai thùy uốn dọc. 96 tư thế, biên độ mẫu đuôi theo chiều đứng −0,274 đến 0,413. Khe nhỏ nhất giữa bàn tay và áo 0,639. P1/50/99 độ chói 16/87/191. FAST CPU 6.182 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv065). Áo chàm kín, đai và vòng tay màu đồng. Bóng búi tóc có chuyển sắc, viền đuôi xanh rõ. Vai che gốc đuôi ở góc thẳng, góc nghiêng tách rõ. Mặt cách điệu.
+- Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
+
+### Lô 16 · SV066
+
+- 14,095 s uốn đuôi lệch pha cho 22 con, chỉnh máy và ánh sáng · 9,388 s thêm cận một cá thể · 14,331 s sửa mõm nhô, mắt, họng, vảy và nắp mang. 96 tư thế × 231 cặp, khoảng cách nhỏ nhất giữa hộp bao trong hệ đàn 0,0964. Góc đổi hướng −0,211 đến 0,290 rad. P1/50/99 độ chói 52/122/201. FAST CPU 14.331 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv066). Bụng bạc giữ chi tiết, bóng dưới nắp mang và viền lưng xanh tách nền. Toàn đàn lọt khung, vài con che nhau theo hướng nhìn. Góc thứ sáu kiểm riêng mắt và mõm.
+- Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
+
+Các phân vị trên dùng Y′ Rec.709 thang 0–255, tổng chênh RGB với góc nền ≥12, 24 PNG. Đỉnh kênh 228/231/228/232/232 theo thứ tự mã. Lô 16 đạt tại máy, sau gộp dự kiến 88 đạt (gồm 8 DH đã có), 68 cần xử lý, 5 chờ nghe. Tiếp SV072–SV076.
