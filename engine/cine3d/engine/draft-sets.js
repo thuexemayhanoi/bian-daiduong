@@ -476,11 +476,26 @@ export function buildSetDraft(def) {
           for(let j=0;j<5;j++)ell('#91adb6',jitter(v*.73),h-.023,jitter(v*.70),.097+R()*.20,.017,.044+R()*.14,g);
         }
       };
+      const seated=d.iceMotion==='local-waterline';
+      const up=new T.Vector3(0,1,0),normal=new T.Vector3(),tilt=new T.Quaternion();
       for(const [x,z,v] of floes){
         const g=group(x,0,z);g.rotation.y=R()*6.28;buildIce(g,v);
-        updates.push(t=>{g.position.y=.13*Math.sin(t*.63+z*.43);g.rotation.z=.037*Math.sin(t*.31+x);});
+        g.name='BC019 floe';
+        if(seated){
+          const yaw=g.quaternion.clone(),span=Math.max(.38,.56*v),draft=.30*(.22+.076*v);
+          updates.push(()=>{
+            // Approximate rigid heave/roll over the rendered surface, not ice dynamics.
+            const west=waveSurface(x-span,z),east=waveSurface(x+span,z);
+            const north=waveSurface(x,z-span),south=waveSurface(x,z+span);
+            g.position.y=.68*waveSurface(x,z)+.08*(west+east+north+south)-draft;
+            const gain=.68/(2*span);
+            normal.set((west-east)*gain,1,(north-south)*gain).normalize();
+            g.quaternion.copy(tilt.setFromUnitVectors(up,normal)).multiply(yaw);
+          });
+        }else updates.push(t=>{g.position.y=.13*Math.sin(t*.63+z*.43);g.rotation.z=.037*Math.sin(t*.31+x);});
       }
-      for(let k=0;k<13;k++)foam(jitter(32),jitter(29),.14+R()*.16,.3+R()*2,tone(2),.43);
+      // The legacy floating tubes do not sit on the water and read as drawn strokes.
+      if(!seated)for(let k=0;k<13;k++)foam(jitter(32),jitter(29),.14+R()*.16,.3+R()*2,tone(2),.43);
     }
     if(p==='rogue-sea'||p==='bermuda-storm'||p==='biolum-surf'||p==='sailing-era'){
       // BC020, 021, 026, 031: fine crest particles follow the same analytic height as the sea.

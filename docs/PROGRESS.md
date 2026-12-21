@@ -228,3 +228,6 @@
 
 ### Dot 22/12, lượt 02:30 · BC029 vỏ ammonite minh họa
 - Đổi 14 ống xoắn sang vỏ cuộn có sườn; 14/14 lưới kín, 1.876 mẫu tia xác minh cả 14 vỏ có phần bị vùi. Tổng 38.600 → 48.736 tam giác/góc. Đã xem ba góc và 24 khung mỗi bản. Khẩu độ, vật liệu, địa tầng và tỷ lệ phim chưa đạt. [Bằng chứng](assets/BC029.md). API trả phí 0.
+
+### Dot 22/12, lượt 03:30 · BC019 mảng băng
+- Đặt 47 mảng băng theo mặt lưới nước thực; bỏ 13 vệt bọt dạng dây. Tia tâm ngoài mặt nước 3.510 → 0/4.512, 73.966 → 68.246 tam giác/góc. Xem ba góc và 24 khung mỗi bản; QA vật liệu, độ dày và lịch sử chưa đạt. [Bằng chứng](assets/BC019.md). API trả phí 0.
