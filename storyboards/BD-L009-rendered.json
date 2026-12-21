@@ -1,0 +1,1273 @@
+{
+  "id": "BD-L009",
+  "title": "Cá giọt nước trông ra sao trong môi trường tự nhiên?",
+  "duration": 600,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.095301418439716,
+  "srt_cues": 161,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Hình ảnh khiến cả thế giới hiểu lầm",
+      "start": 0.0,
+      "end": 57.166666666666664,
+      "start_frame": 0,
+      "end_frame": 1715
+    },
+    {
+      "id": "c01",
+      "title": "Hồ sơ của Mr Blobby",
+      "start": 57.166666666666664,
+      "end": 117.2,
+      "start_frame": 1715,
+      "end_frame": 3516
+    },
+    {
+      "id": "c02",
+      "title": "Nhận diện một con cá dưới đáy",
+      "start": 117.2,
+      "end": 177.7,
+      "start_frame": 3516,
+      "end_frame": 5331
+    },
+    {
+      "id": "c03",
+      "title": "Áp suất nước thực sự thay đổi ra sao",
+      "start": 177.7,
+      "end": 237.1,
+      "start_frame": 5331,
+      "end_frame": 7113
+    },
+    {
+      "id": "c04",
+      "title": "Vì sao thân mềm có lợi",
+      "start": 237.1,
+      "end": 297.06666666666666,
+      "start_frame": 7113,
+      "end_frame": 8912
+    },
+    {
+      "id": "c05",
+      "title": "Bức ảnh trên cạn đã làm biến dạng điều gì",
+      "start": 297.06666666666666,
+      "end": 356.5,
+      "start_frame": 8912,
+      "end_frame": 10695
+    },
+    {
+      "id": "c06",
+      "title": "Thế giới gần nền đáy",
+      "start": 356.5,
+      "end": 408.56666666666666,
+      "start_frame": 10695,
+      "end_frame": 12257
+    },
+    {
+      "id": "c07",
+      "title": "Nó kiếm thức ăn như thế nào",
+      "start": 408.56666666666666,
+      "end": 467.26666666666665,
+      "start_frame": 12257,
+      "end_frame": 14018
+    },
+    {
+      "id": "c08",
+      "title": "Một họ hàng chăm sóc trứng",
+      "start": 467.26666666666665,
+      "end": 530.8,
+      "start_frame": 14018,
+      "end_frame": 15924
+    },
+    {
+      "id": "c09",
+      "title": "Nhìn lại bằng đôi mắt khác",
+      "start": 530.8,
+      "end": 600.0,
+      "start_frame": 15924,
+      "end_frame": 18000
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 11.238270833333333,
+      "text": "Nếu một bức ảnh chụp cá trên cạn có thể làm hàng triệu người hiểu sai về nó, điều gì sẽ xảy ra khi ta nhìn chính con cá ấy trong thế giới của nó?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 11.648541666666667,
+      "end": 19.253020833333334,
+      "text": "Hãy đi xuống dưới mặt biển, qua những tầng nước dần tối, đến sườn lục địa. Một con cá đầu lớn nằm gần đáy, thân thuôn về phía đuôi, đôi mắt nhìn ra hai bên."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 19.663291666666666,
+      "end": 26.835083333333333,
+      "text": "Nó không giống một giọt thạch có khuôn mặt buồn. Đây là cách ta nên bắt đầu tìm hiểu cá giọt nước, từ môi trường sống thay vì từ một tấm ảnh lan truyền."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 27.245354166666665,
+      "end": 34.26204166666667,
+      "text": "Trong mười phút tới, chúng ta sẽ theo dấu một tiêu bản nổi tiếng, giải thích sức nổi, áp suất, hình dạng, rồi khám phá một loài họ hàng có hành vi chăm trứng."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 34.6723125,
+      "end": 40.805083333333336,
+      "text": "Nhưng có một nguyên tắc quan trọng: cá giọt nước là tên gọi thường dùng cho nhiều loài, không phải một loài duy nhất với đúng một hình dáng."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 41.215354166666664,
+      "end": 49.188208333333336,
+      "text": "Tất cả sinh vật trong phim là đồ họa ba chiều minh họa khoa học. Chúng ta không sử dụng hình ảnh quay thật, cũng không giả định có thể nhận dạng loài chỉ từ mô hình này."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 49.598479166666664,
+      "end": 56.183125,
+      "text": "Hãy tưởng tượng chiếc robot lặn di chuyển sát đáy. Trong chùm sáng nhân tạo, một con cá có vẻ yên lặng hiện lên giữa nền trầm tích lạnh."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 58.183125,
+      "end": 65.94170833333334,
+      "text": "Năm hai nghìn không trăm linh ba, chuyến khảo sát biển NORFANZ đã thu được một mẫu cá ở sống núi Norfolk, về phía tây bắc New Zealand."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 66.35197916666667,
+      "end": 72.93547916666667,
+      "text": "Bảo tàng Úc ghi rằng mẫu vật được thu bằng lưới kéo ở độ sâu từ một nghìn không trăm mười ba đến một nghìn ba trăm bốn mươi mét, vào tháng sáu."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 73.34575,
+      "end": 80.43522916666667,
+      "text": "Trên tàu nghiên cứu Tangaroa, các nhà khoa học và thủy thủ đặt biệt danh cho nó là Mr Blobby, cái tên sau này được rất nhiều người biết đến."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 80.8455,
+      "end": 85.81477083333333,
+      "text": "Chiều dài chuẩn của mẫu được ghi là hai trăm tám mươi lăm mi li mét. Chiều dài chuẩn của cá không bao gồm vây đuôi."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 86.22504166666667,
+      "end": 93.83483333333334,
+      "text": "Tên khoa học mà bảo tàng ghi cho tiêu bản là Psychrolutes microporos. Đây là một thành viên của họ cá đầu béo, thường được gọi là cá giọt nước."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 94.24510416666666,
+      "end": 100.82089583333334,
+      "text": "Hình ảnh nổi tiếng cho thấy mô mềm xệ xuống, đôi mắt nhỏ và phần phía trước đầu nhô rõ, trong điều kiện con vật đã được đưa ra khỏi nước."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 101.23116666666667,
+      "end": 107.95475,
+      "text": "Vật màu vàng nhạt bên miệng cá không phải mẩu thức ăn hay một bộ phận đặc biệt của nó. Bảo tàng xác định đó là một loài giáp xác chân chèo ký sinh."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 108.36502083333333,
+      "end": 116.19202083333333,
+      "text": "Tiêu bản vẫn được lưu trong bộ sưu tập ngư học của bảo tàng. Mã lưu trữ giúp nhà nghiên cứu biết mình đang nói về đúng cá thể nào, thay vì một hình ảnh không có xuất xứ."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 118.19202083333333,
+      "end": 124.7745,
+      "text": "Bây giờ ta chuyển sang hình dáng của những cá thể được nhìn thấy trong nước. Phần đầu to, thân nhỏ dần về phía đuôi, vây ngực mở rộng ở hai bên."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 125.18477083333333,
+      "end": 131.6265625,
+      "text": "Những đặc điểm này không tạo nên khuôn mặt người. Đó là cấu trúc của một con cá sống gần đáy, và vẫn cần quan sát kỹ các vây, miệng, mắt để hiểu."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 132.03683333333333,
+      "end": 138.83339583333333,
+      "text": "Bảo tàng Úc cung cấp một ví dụ hữu ích: ảnh do thiết bị điều khiển từ xa chụp ở vùng biển phía tây nước Úc, ở độ sâu khoảng một nghìn hai trăm hai mươi mét."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 139.24366666666666,
+      "end": 147.4223125,
+      "text": "Con cá trong ảnh được đánh giá nhiều khả năng là một loài cá giọt nước phía tây, Psychrolutes occidentalis, chứ không được xác nhận là mẫu Mr Blobby khi còn sống."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 147.83258333333333,
+      "end": 154.84954166666665,
+      "text": "Đây là sự khác biệt quan trọng giữa một quan sát dưới nước của loài họ hàng và ảnh tiêu bản của một loài cụ thể. Chúng bổ sung cho nhau nhưng không thể hoán đổi."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 155.2598125,
+      "end": 162.13964583333333,
+      "text": "Trong môi trường tự nhiên, nước nâng đỡ các mô, bề mặt cơ thể có thể giữ đường nét gọn hơn, và vây vẫn là những bộ phận thích nghi với chuyển động."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 162.54991666666666,
+      "end": 169.63854166666667,
+      "text": "Màu sắc dưới đèn của robot cũng phụ thuộc nguồn chiếu, khoảng cách và góc máy. Vì thế màu của mô hình trong phim là ước lượng minh họa, không phải màu chuẩn."
+    },
+    {
+      "id": "l022",
+      "chapter": "c02",
+      "start": 170.0488125,
+      "end": 176.69166666666666,
+      "text": "Khi nhìn từ bên cạnh, ta thấy phần đuôi và các vây rõ hơn. Một bức ảnh chụp mặt trực diện có thể che mất gần như toàn bộ cấu trúc ấy."
+    },
+    {
+      "id": "l023",
+      "chapter": "c03",
+      "start": 178.69166666666666,
+      "end": 185.4131875,
+      "text": "Càng đi xuống sâu, cột nước phía trên càng dày. Áp suất thủy tĩnh tăng gần một át mốt phe cho mỗi mười mét nước, theo cơ quan hải dương Hoa Kỳ."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 185.82345833333332,
+      "end": 192.11022916666667,
+      "text": "Ở độ sâu một nghìn mét, áp suất tăng xấp xỉ một trăm át mốt phe so với phần đóng góp của nước ở bề mặt, chưa kể áp suất khí quyển."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 192.5205,
+      "end": 199.10689583333334,
+      "text": "Đó là một khác biệt khổng lồ đối với chúng ta. Nhưng không có nghĩa là mọi sinh vật dưới đáy đều bị ép bẹp như một vật chứa đầy không khí."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 199.51716666666667,
+      "end": 206.24241666666666,
+      "text": "Nước và phần lớn mô sinh học ít bị nén hơn khí. Những khoang chứa khí có thể thay đổi thể tích rất mạnh khi áp suất môi trường thay đổi."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 206.6526875,
+      "end": 213.89835416666668,
+      "text": "Cơ thể sinh vật sống ở vùng nước sâu có nhiều cách thích nghi. Một số có ít hoặc không có những khoang khí dễ thay đổi thể tích như ở nhiều loài nước nông."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 214.308625,
+      "end": 221.25564583333335,
+      "text": "Áp suất tác động cả bên trong và bên ngoài cơ thể. Nếu các mô cân bằng với môi trường, con vật không cần phải có một lớp vỏ cứng giống thân tàu ngầm."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 221.66591666666667,
+      "end": 229.12010416666666,
+      "text": "Điều này không có nghĩa rằng mọi loài biển sâu đều giống nhau. Chúng có các giới hạn sinh lý khác nhau, phụ thuộc vào tiến hóa, nhiệt độ và vị trí sinh sống."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 229.530375,
+      "end": 236.1101875,
+      "text": "Một thước độ sâu trên màn hình chỉ giúp ta hình dung chênh lệch vật lý. Nó không phải thí nghiệm đo sức chịu đựng của chính loài cá giọt nước này."
+    },
+    {
+      "id": "l031",
+      "chapter": "c04",
+      "start": 238.1101875,
+      "end": 245.13122916666666,
+      "text": "Cá giọt nước thường được mô tả có mô mềm, nhiều nước và dạng bở hoặc sền sệt. Đặc điểm này có thể mang lại lợi thế về khối lượng riêng của cơ thể."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 245.5415,
+      "end": 253.08014583333335,
+      "text": "Nếu khối lượng riêng của một vật gần bằng nước xung quanh, lực nâng do nước tác dụng gần cân bằng trọng lượng của nó. Vật có thể giữ vị trí với ít nỗ lực hơn."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 253.49041666666668,
+      "end": 260.4264375,
+      "text": "Bách khoa toàn thư New Zealand giải thích rằng mô có mật độ thấp của cá giọt nước giúp giảm chi phí để không chìm, thay cho một khoang chứa khí lớn."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 260.8367083333333,
+      "end": 267.49283333333335,
+      "text": "Đó là cách giải thích hữu ích cho một nhóm cá sống sâu. Tuy nhiên, ta không lấy một con số về mật độ chưa được đo rồi gán cho mọi cá thể."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 267.90310416666665,
+      "end": 274.26172916666667,
+      "text": "Các mô mềm không phải dấu hiệu của một cơ thể vô dụng. Miệng, mắt, mang, hệ thần kinh và vây vẫn góp phần vào sự tồn tại của con vật."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 274.672,
+      "end": 281.3266458333333,
+      "text": "Vây ngực có thể giúp thay đổi tư thế, trong khi thân và đuôi hỗ trợ di chuyển. Những động tác nhỏ có thể phù hợp với đời sống gần đáy."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 281.7369166666667,
+      "end": 289.052375,
+      "text": "Cách di chuyển trong phim được minh họa chậm, không phải video đo tốc độ bơi. Tốc độ và chuyển động thực có thể thay đổi theo loài, cá thể và tình huống."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 289.46264583333334,
+      "end": 296.05041666666665,
+      "text": "Một con cá không cần bơi liên tục như cá ngừ để thành công. Cách tiết kiệm năng lượng có thể đặc biệt quan trọng nơi thức ăn không đến đều đặn."
+    },
+    {
+      "id": "l039",
+      "chapter": "c05",
+      "start": 298.05041666666665,
+      "end": 305.1474166666667,
+      "text": "Hãy trở lại với hình ảnh nổi tiếng. Một con vật vốn sống ngập trong nước được đưa lên mặt biển, nơi cả môi trường vật lý lẫn nhiệt độ có thể thay đổi."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 305.5576875,
+      "end": 312.5829375,
+      "text": "Khi rời khỏi nước, lực nâng giảm đi và trọng lực khiến mô mềm bị xệ. Thay đổi áp suất trong quá trình thu mẫu cũng là một yếu tố cần tính đến."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 312.9932083333333,
+      "end": 320.15914583333335,
+      "text": "Lưới kéo, thao tác thu mẫu, thời gian sau khi bắt và cách bảo quản đều có thể ảnh hưởng đến hình dạng. Không thể tách riêng từng nguyên nhân chỉ bằng một bức ảnh."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 320.56941666666665,
+      "end": 327.372875,
+      "text": "Cách kể rằng con cá ở sâu bị nén chặt và lập tức tan chảy khi lên bờ là quá đơn giản. Mô nhiều nước không hoạt động như một chiếc bóng bơm khí."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 327.7831458333333,
+      "end": 335.5374791666667,
+      "text": "Thậm chí, sau khi bảo quản chính mẫu Mr Blobby, bảo tàng mô tả da cá co lại và phần mũi trông nhỏ hơn trước. Hình dạng tiếp tục đổi theo cách bảo quản."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 335.94775,
+      "end": 341.80379166666665,
+      "text": "Trong minh họa so sánh, một bên là mô hình cá được nước nâng đỡ; bên kia là sơ đồ khái niệm về mô mềm xệ dưới trọng lực."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 342.2140625,
+      "end": 348.94666666666666,
+      "text": "Sơ đồ ấy không tái dựng chính xác con cá trước và sau khi bắt, bởi vì chúng ta không có cặp ảnh cùng cá thể trong hai tình trạng để đối chứng."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 349.3569375,
+      "end": 355.5006875,
+      "text": "Vì vậy, đừng chọn hình ảnh gây cười nhất làm chuẩn giải phẫu cho cả loài. Hãy hỏi ảnh chụp khi nào, ở đâu và trong điều kiện nào."
+    },
+    {
+      "id": "l047",
+      "chapter": "c06",
+      "start": 357.5006875,
+      "end": 363.12889583333333,
+      "text": "Những loài cá đầu béo thuộc họ cá giọt nước được ghi nhận ở các vùng biển thuộc Đại Tây Dương, Ấn Độ Dương và Thái Bình Dương."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 363.5391666666667,
+      "end": 369.835375,
+      "text": "Bảo tàng Úc nêu phạm vi của cả họ từ khoảng một trăm tới hai nghìn tám trăm mét. Đây không phải phạm vi riêng của mẫu Mr Blobby."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 370.24564583333336,
+      "end": 377.55766666666665,
+      "text": "Ở sườn lục địa và những sống núi dưới biển, nền đáy có thể gồm bùn, cát, đá và các sinh vật bám trên bề mặt. Mỗi địa điểm có điều kiện khác nhau."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 377.9679375,
+      "end": 385.42195833333335,
+      "text": "Ở những độ sâu hơn một nghìn mét, ánh sáng mặt trời hầu như không còn đủ để sinh vật quang hợp. Chùm sáng ta nhìn thấy ở đây là ánh đèn minh họa của phương tiện lặn."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 385.83222916666665,
+      "end": 392.99083333333334,
+      "text": "Vật chất hữu cơ từ tầng nước phía trên rơi dần xuống. Một phần đi vào mạng lưới thức ăn của các sinh vật nhỏ sinh sống trên hoặc gần nền đáy."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 393.40110416666664,
+      "end": 400.11875,
+      "text": "Con cá đầu lớn không nhất thiết phải nằm bất động một chỗ. Viện nghiên cứu hải dương Monterey đã ghi hình một loài họ hàng bơi ngay phía trên đáy biển."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 400.52902083333333,
+      "end": 407.55322916666665,
+      "text": "Các đoạn phim minh họa ở đây thay đổi góc nhìn để ta thấy miệng, vây và hình dáng thân từ những phía khác nhau, thay vì giả làm phim khảo sát thực địa."
+    },
+    {
+      "id": "l054",
+      "chapter": "c07",
+      "start": 409.55322916666665,
+      "end": 415.25579166666665,
+      "text": "Ở môi trường thiếu thức ăn dễ gặp, một cách kiếm ăn ít tốn sức có thể có lợi hơn so với rượt đuổi con mồi liên tục."
+    },
+    {
+      "id": "l055",
+      "chapter": "c07",
+      "start": 415.6660625,
+      "end": 422.31825,
+      "text": "Bách khoa toàn thư New Zealand mô tả lối kiếm ăn chờ thức ăn đến gần của cá giọt nước. Nhưng hành vi từng loài vẫn chưa được ghi chép đầy đủ."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 422.72852083333333,
+      "end": 429.6713125,
+      "text": "Bảo tàng Úc cũng cho biết có những cá thể trong họ được tìm thấy với động vật chân bụng trong dạ dày. Đó là bằng chứng về thức ăn đã tiêu thụ."
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 430.08158333333336,
+      "end": 436.1546666666667,
+      "text": "Tuy nhiên, bằng chứng từ dạ dày không giống với việc quan sát trực tiếp lúc cá phát hiện, đớp hoặc nuốt con mồi trong tự nhiên."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 436.5649375,
+      "end": 444.3205625,
+      "text": "Nó có thể tận dụng cơ hội gặp thức ăn gần đáy, thay vì cần tiêu hao năng lượng cho những cuộc đuổi bắt dài. Đây là cách giải thích chứ không phải quy tắc cho cả họ."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 444.73083333333335,
+      "end": 450.8094375,
+      "text": "Trong cảnh đồ họa, một sinh vật nhỏ di chuyển sát mặt đá. Chuyển động của con cá được giản lược để minh họa việc tiếp cận thức ăn."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 451.21970833333336,
+      "end": 458.90233333333333,
+      "text": "Không có bằng chứng đủ để nói chính Mr Blobby đã ăn con mồi cụ thể trong cảnh này. Chi tiết kiểu này cần được ghi là minh họa, không phải phát hiện mới."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 459.3126041666667,
+      "end": 466.2636875,
+      "text": "Một câu chuyện khoa học hay không nhất thiết phải có một màn săn mồi dữ dội. Đôi khi điều đáng tìm hiểu lại là cách động vật sống với rất ít năng lượng."
+    },
+    {
+      "id": "l062",
+      "chapter": "c08",
+      "start": 468.2636875,
+      "end": 476.8910416666667,
+      "text": "Có một khám phá đặc biệt về cá đầu béo ở biển sâu phía bắc California. Các nhà nghiên cứu ghi nhận những nhóm cá thuộc loài Psychrolutes phrictus bên các ổ trứng."
+    },
+    {
+      "id": "l063",
+      "chapter": "c08",
+      "start": 477.3013125,
+      "end": 486.3699375,
+      "text": "Bài báo của Jeffrey Drazen và các cộng sự được đăng năm hai nghìn không trăm linh ba trên tạp chí The Biological Bulletin, về các điểm tập trung sinh vật chăm trứng ở biển sâu."
+    },
+    {
+      "id": "l064",
+      "chapter": "c08",
+      "start": 486.78020833333335,
+      "end": 492.71039583333334,
+      "text": "Trong những quan sát do viện nghiên cứu hải dương Monterey công bố, trứng màu hồng nằm trên đá và cá trưởng thành ở gần chúng."
+    },
+    {
+      "id": "l065",
+      "chapter": "c08",
+      "start": 493.1206666666667,
+      "end": 500.500375,
+      "text": "Các nhà khoa học còn nhận thấy trứng sạch trầm tích hơn các tảng đá xung quanh. Họ đề xuất cá bố hoặc mẹ có thể dùng vây quạt nước để giúp giữ sạch trứng."
+    },
+    {
+      "id": "l066",
+      "chapter": "c08",
+      "start": 500.9106458333333,
+      "end": 507.1290833333333,
+      "text": "Đây là giả thuyết dựa trên một dấu hiệu quan sát. Ta không nên biến nó thành kết luận rằng mọi cá giọt nước phải quạt trứng giống hệt nhau."
+    },
+    {
+      "id": "l067",
+      "chapter": "c08",
+      "start": 507.53935416666667,
+      "end": 514.4849166666667,
+      "text": "Cảnh này chuyển sang một cá thể họ hàng minh họa, có thân và vây tương tự về cấu trúc chung. Ổ trứng cũng là mô hình chứ không phải một tổ được quay thật."
+    },
+    {
+      "id": "l068",
+      "chapter": "c08",
+      "start": 514.8951875,
+      "end": 521.76775,
+      "text": "Mẫu Mr Blobby là loài khác. Bảo tàng Úc cho biết trứng và ấu trùng của loài cá giọt nước được nêu trong hồ sơ của họ chưa được mô tả đầy đủ."
+    },
+    {
+      "id": "l069",
+      "chapter": "c08",
+      "start": 522.1780208333333,
+      "end": 529.7894375,
+      "text": "Có thể thấy khoảng cách lớn giữa hiểu biết về một loài họ hàng và những điều chưa biết về chính một loài. Một ngày quan sát dưới biển có thể làm sáng tỏ một phần nhỏ."
+    },
+    {
+      "id": "l070",
+      "chapter": "c09",
+      "start": 531.7894375,
+      "end": 538.9615416666667,
+      "text": "Từ một bức ảnh trên mạng, chúng ta đã đi tới hồ sơ một tiêu bản và những quan sát dưới đáy biển. Mỗi nguồn bằng chứng có giới hạn của riêng mình."
+    },
+    {
+      "id": "l071",
+      "chapter": "c09",
+      "start": 539.3718125,
+      "end": 547.0485833333333,
+      "text": "Điều đầu tiên cần nhớ là cá giọt nước không phải một sinh vật có khuôn mặt người cố định. Trong nước, thân cá có đầu, vây, đuôi và một tư thế phù hợp với môi trường."
+    },
+    {
+      "id": "l072",
+      "chapter": "c09",
+      "start": 547.4588541666667,
+      "end": 553.166125,
+      "text": "Điều thứ hai là áp suất chỉ là một phần câu chuyện. Nước nâng đỡ mô, còn thu mẫu và bảo quản có thể làm thay đổi ngoại hình."
+    },
+    {
+      "id": "l073",
+      "chapter": "c09",
+      "start": 553.5763958333333,
+      "end": 560.0142291666667,
+      "text": "Điều thứ ba là họ cá này bao gồm nhiều loài. Bằng chứng về thức ăn, độ sâu và hành vi sinh sản của một loài không thể áp đặt cho loài khác."
+    },
+    {
+      "id": "l074",
+      "chapter": "c09",
+      "start": 560.4245,
+      "end": 568.3960208333333,
+      "text": "Các robot lặn có thể quan sát động vật mà không nhất thiết đưa nó lên mặt nước. Hình ảnh theo thời gian, dữ liệu độ sâu và mẫu vật giúp chúng ta kiểm tra các giả thuyết."
+    },
+    {
+      "id": "l075",
+      "chapter": "c09",
+      "start": 568.8062916666667,
+      "end": 575.0260208333333,
+      "text": "Nhiều câu hỏi vẫn còn mở: cách những loài khác nhau tìm thức ăn, mức độ vận động và cách chúng sinh sản trong môi trường sườn lục địa."
+    },
+    {
+      "id": "l076",
+      "chapter": "c09",
+      "start": 575.4362916666666,
+      "end": 583.0365833333333,
+      "text": "Mọi cảnh sinh vật trong bộ phim là mô hình ba chiều minh họa, không phải tài liệu ghi hình thực tế. Nguồn của các dữ kiện được liệt kê để bạn có thể tìm hiểu thêm."
+    },
+    {
+      "id": "l077",
+      "chapter": "c09",
+      "start": 583.4468541666666,
+      "end": 591.9997083333334,
+      "text": "Nếu một vật mềm mại xuất hiện trong ánh sáng của robot giữa đáy biển tối, hãy nhìn những chiếc vây và đường nét của nó trước. Có thể bạn sẽ thấy một con cá thích nghi đáng kinh ngạc."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 49.01488562999998,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "swim0",
+      "source": "swim0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1715
+    },
+    {
+      "name": "chapter1",
+      "source": "macro1",
+      "chapter": "c01",
+      "start_frame": 1715,
+      "end_frame": 1835
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 1835,
+      "end_frame": 2075
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c01",
+      "start_frame": 2075,
+      "end_frame": 2315
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c01",
+      "start_frame": 2315,
+      "end_frame": 2555
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 2555,
+      "end_frame": 2795
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 2795,
+      "end_frame": 3035
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c01",
+      "start_frame": 3035,
+      "end_frame": 3275
+    },
+    {
+      "name": "specimen",
+      "source": "specimen",
+      "chapter": "c01",
+      "start_frame": 3275,
+      "end_frame": 3456
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c01",
+      "start_frame": 3456,
+      "end_frame": 3516
+    },
+    {
+      "name": "chapter2",
+      "source": "side1",
+      "chapter": "c02",
+      "start_frame": 3516,
+      "end_frame": 3636
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c02",
+      "start_frame": 3636,
+      "end_frame": 3876
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c02",
+      "start_frame": 3876,
+      "end_frame": 4116
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c02",
+      "start_frame": 4116,
+      "end_frame": 4356
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c02",
+      "start_frame": 4356,
+      "end_frame": 4596
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c02",
+      "start_frame": 4596,
+      "end_frame": 4836
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c02",
+      "start_frame": 4836,
+      "end_frame": 5076
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c02",
+      "start_frame": 5076,
+      "end_frame": 5271
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c02",
+      "start_frame": 5271,
+      "end_frame": 5331
+    },
+    {
+      "name": "chapter3",
+      "source": "deep0",
+      "chapter": "c03",
+      "start_frame": 5331,
+      "end_frame": 5451
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c03",
+      "start_frame": 5451,
+      "end_frame": 5691
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c03",
+      "start_frame": 5691,
+      "end_frame": 5931
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c03",
+      "start_frame": 5931,
+      "end_frame": 6171
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c03",
+      "start_frame": 6171,
+      "end_frame": 6411
+    },
+    {
+      "name": "bottom1",
+      "source": "bottom1",
+      "chapter": "c03",
+      "start_frame": 6411,
+      "end_frame": 6651
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c03",
+      "start_frame": 6651,
+      "end_frame": 6891
+    },
+    {
+      "name": "pressure",
+      "source": "pressure",
+      "chapter": "c03",
+      "start_frame": 6891,
+      "end_frame": 7113
+    },
+    {
+      "name": "chapter4",
+      "source": "swim0",
+      "chapter": "c04",
+      "start_frame": 7113,
+      "end_frame": 7233
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c04",
+      "start_frame": 7233,
+      "end_frame": 7473
+    },
+    {
+      "name": "buoyancy",
+      "source": "buoyancy",
+      "chapter": "c04",
+      "start_frame": 7473,
+      "end_frame": 7713
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c04",
+      "start_frame": 7713,
+      "end_frame": 7953
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c04",
+      "start_frame": 7953,
+      "end_frame": 8193
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c04",
+      "start_frame": 8193,
+      "end_frame": 8433
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 8433,
+      "end_frame": 8673
+    },
+    {
+      "name": "buoyancy",
+      "source": "buoyancy",
+      "chapter": "c04",
+      "start_frame": 8673,
+      "end_frame": 8912
+    },
+    {
+      "name": "chapter5",
+      "source": "side2",
+      "chapter": "c05",
+      "start_frame": 8912,
+      "end_frame": 9032
+    },
+    {
+      "name": "compare",
+      "source": "compare",
+      "chapter": "c05",
+      "start_frame": 9032,
+      "end_frame": 9272
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c05",
+      "start_frame": 9272,
+      "end_frame": 9512
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c05",
+      "start_frame": 9512,
+      "end_frame": 9752
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c05",
+      "start_frame": 9752,
+      "end_frame": 9992
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c05",
+      "start_frame": 9992,
+      "end_frame": 10232
+    },
+    {
+      "name": "compare",
+      "source": "compare",
+      "chapter": "c05",
+      "start_frame": 10232,
+      "end_frame": 10472
+    },
+    {
+      "name": "bottom0",
+      "source": "bottom0",
+      "chapter": "c05",
+      "start_frame": 10472,
+      "end_frame": 10695
+    },
+    {
+      "name": "chapter6",
+      "source": "bottom0",
+      "chapter": "c06",
+      "start_frame": 10695,
+      "end_frame": 10815
+    },
+    {
+      "name": "bottom1",
+      "source": "bottom1",
+      "chapter": "c06",
+      "start_frame": 10815,
+      "end_frame": 11055
+    },
+    {
+      "name": "habitat",
+      "source": "habitat",
+      "chapter": "c06",
+      "start_frame": 11055,
+      "end_frame": 11295
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c06",
+      "start_frame": 11295,
+      "end_frame": 11535
+    },
+    {
+      "name": "bottom2",
+      "source": "bottom2",
+      "chapter": "c06",
+      "start_frame": 11535,
+      "end_frame": 11775
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c06",
+      "start_frame": 11775,
+      "end_frame": 12015
+    },
+    {
+      "name": "bottom3",
+      "source": "bottom3",
+      "chapter": "c06",
+      "start_frame": 12015,
+      "end_frame": 12197
+    },
+    {
+      "name": "habitat",
+      "source": "habitat",
+      "chapter": "c06",
+      "start_frame": 12197,
+      "end_frame": 12257
+    },
+    {
+      "name": "chapter7",
+      "source": "feed0",
+      "chapter": "c07",
+      "start_frame": 12257,
+      "end_frame": 12377
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c07",
+      "start_frame": 12377,
+      "end_frame": 12617
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c07",
+      "start_frame": 12617,
+      "end_frame": 12857
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c07",
+      "start_frame": 12857,
+      "end_frame": 13097
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c07",
+      "start_frame": 13097,
+      "end_frame": 13337
+    },
+    {
+      "name": "bottom3",
+      "source": "bottom3",
+      "chapter": "c07",
+      "start_frame": 13337,
+      "end_frame": 13577
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 13577,
+      "end_frame": 13817
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c07",
+      "start_frame": 13817,
+      "end_frame": 14018
+    },
+    {
+      "name": "chapter8",
+      "source": "brood0",
+      "chapter": "c08",
+      "start_frame": 14018,
+      "end_frame": 14138
+    },
+    {
+      "name": "brood1",
+      "source": "brood1",
+      "chapter": "c08",
+      "start_frame": 14138,
+      "end_frame": 14378
+    },
+    {
+      "name": "eggs",
+      "source": "eggs",
+      "chapter": "c08",
+      "start_frame": 14378,
+      "end_frame": 14618
+    },
+    {
+      "name": "brood2",
+      "source": "brood2",
+      "chapter": "c08",
+      "start_frame": 14618,
+      "end_frame": 14858
+    },
+    {
+      "name": "brood3",
+      "source": "brood3",
+      "chapter": "c08",
+      "start_frame": 14858,
+      "end_frame": 15098
+    },
+    {
+      "name": "brood0",
+      "source": "brood0",
+      "chapter": "c08",
+      "start_frame": 15098,
+      "end_frame": 15338
+    },
+    {
+      "name": "eggs",
+      "source": "eggs",
+      "chapter": "c08",
+      "start_frame": 15338,
+      "end_frame": 15578
+    },
+    {
+      "name": "brood2",
+      "source": "brood2",
+      "chapter": "c08",
+      "start_frame": 15578,
+      "end_frame": 15818
+    },
+    {
+      "name": "brood0",
+      "source": "brood0",
+      "chapter": "c08",
+      "start_frame": 15818,
+      "end_frame": 15924
+    },
+    {
+      "name": "chapter9",
+      "source": "hero2",
+      "chapter": "c09",
+      "start_frame": 15924,
+      "end_frame": 16044
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c09",
+      "start_frame": 16044,
+      "end_frame": 16284
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c09",
+      "start_frame": 16284,
+      "end_frame": 16524
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c09",
+      "start_frame": 16524,
+      "end_frame": 16764
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c09",
+      "start_frame": 16764,
+      "end_frame": 17004
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c09",
+      "start_frame": 17004,
+      "end_frame": 17244
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c09",
+      "start_frame": 17244,
+      "end_frame": 17484
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c09",
+      "start_frame": 17484,
+      "end_frame": 17724
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c09",
+      "start_frame": 17724,
+      "end_frame": 17940
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c09",
+      "start_frame": 17940,
+      "end_frame": 18000
+    }
+  ],
+  "source_plates": [
+    "bottom0",
+    "bottom1",
+    "bottom2",
+    "bottom3",
+    "brood0",
+    "brood1",
+    "brood2",
+    "brood3",
+    "deep0",
+    "deep2",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "swim0",
+    "swim1",
+    "swim2",
+    "swim3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required",
+  "subtitle_revision": "Balanced cue groups within original speech segment boundaries"
+}
