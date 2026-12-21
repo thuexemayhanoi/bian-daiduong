@@ -1020,7 +1020,8 @@ export function buildSetDraft(def) {
       dust(155,13,.35,.063);
     }
     if(p==='seamount'){
-      const exposed=d.seamountStyle==='exposed-spurs';
+      const grounded=d.seamountStyle==='grounded-scree';
+      const exposed=grounded||d.seamountStyle==='exposed-spurs';
       const clamp01=v=>Math.max(0,Math.min(1,v));
       const H=(x,z)=>{
         const a=Math.atan2(z+6,x),r=Math.hypot(x*.91,(z+6)*1.1);
@@ -1045,14 +1046,34 @@ export function buildSetDraft(def) {
         c.toArray(colors,3*i);
       }g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
       const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
+      const down=new T.Vector3(0,-1,0), start=new T.Vector3(), ray=grounded?new T.Raycaster():null;
+      m.updateWorldMatrix(true,false);
+      function slopeBed(x,z){
+        ray.set(start.set(x,16,z),down);
+        const hit=ray.intersectObject(m,false)[0];
+        if(!hit)throw new Error('BC025 scree placement outside terrain');
+        return hit;
+      }
       for(let i=0;i<52;i++){
-        const x=jitter(23),z=jitter(22)-5,sz=.18+R()*.69;rock(tone(i%3),x,H(x,z)-.04,z,sz,sz*.38,sz*.77);
+        const x=jitter(23),z=jitter(22)-5,sz=.18+R()*.69;
+        const y=H(x,z);
+        if(grounded){
+          const s=sediment(x,z,y),h=sz*(.22+.22*(1-s)+.08*Math.sin(i*2.39996));
+          const color=new T.Color(tone(i%3)).lerp(sand,.40*s).lerp(rockLight,.09*(1-s));
+          // Place within the visible mesh, leaving a low cap instead of a floating boulder.
+          const hit=slopeBed(x,z), normal=hit.face.normal;
+          const q=rock('#'+color.getHexString(),x,hit.point.y-h*.42,z,sz,h,sz*(.49+.25*(1+Math.cos(i*2.39996))));
+          const align=new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),normal);
+          q.quaternion.premultiply(align);
+          q.material=q.material.clone();
+          q.material.flatShading=true;
+        }else rock(tone(i%3),x,y-.04,z,sz,sz*.38,sz*.77);
       }
       for(let k=0;k<8;k++){
         const x=jitter(18),z=jitter(18)-4;
         const y=H(x,z),h=.37+R()*.83;
         if(exposed&&sediment(x,z,y)>.58)continue;
-        const q=group(x,y,z);
+        const q=group(x,grounded?slopeBed(x,z).point.y-.018:y,z);
         for(let j=0;j<5;j++)line(tone(2),[[0,0,0],[jitter(.32),h*.51,jitter(.27)],[jitter(.74),h*(.85+R()*.25),jitter(.59)]],.034,q);
       }dust(185,13,.36,.075);
     }

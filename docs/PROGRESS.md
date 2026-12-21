@@ -204,3 +204,6 @@
 
 ### Dot 21/12, lượt 18:30 · BC001 vòng tiếp
 - Vuốt nhỏ ngọn và lệch hướng nhánh con, giữ 69.322 tam giác/góc. Đo 120 thân chính và 360 nhánh con, mở ba góc trước/sau và 24 khung FAST CPU trên main 0a1803b ghép patch. Test-assets BC001/BC002 trên Dot, BC001/BC018 trên main, test-ocean 27 preset PASS kỹ thuật. Ghi nhận hình ngọn tốt hơn, không đổi điểm/Chưa đạt hoặc tính thành mã mới. [Bằng chứng](assets/BC001.md). API 0.
+
+### Dot 21/12, lượt 19:30 · BC025 vòng tiếp
+- Nghiêng và hạ đá theo mặt sườn, thêm cạnh gãy và biến thiên bề rộng/màu. Tia tâm vẫn 0/52 mẫu hở hoặc chìm theo ngưỡng 0,004, giữ 30.322 tam giác/góc. So ba góc và xem 24 khung FAST CPU, kiểm tra BC025/BC024 trên Dot, BC025/BC018 trên main thử nghiệm và 27 cấu hình Ocean. Chất liệu nền, tỷ lệ và ghép phim chưa xác nhận; giữ Chưa đạt, không tính mã mới. [Bằng chứng](assets/BC025.md). API 0.
