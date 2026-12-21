@@ -1,0 +1,86 @@
+{
+  "id": "BD-L010",
+  "source_commit": "81c8b790ee7d957f7f24fda3307c1055b498fc26",
+  "voice_run": 50866962606,
+  "render_run": 50866961607,
+  "voice_status": "success",
+  "render_status": "success",
+  "voice_wall_elapsed_seconds": 173,
+  "render_wall_elapsed_seconds": 128,
+  "artifacts": [
+    {
+      "id": 17466214024,
+      "name": "BD-L010-bottom",
+      "digest": "sha256:79edb469d3e288e0f34358a09f4daf58254198f70ae01eb6b450505d7238365c",
+      "bytes": 7460845
+    },
+    {
+      "id": 17465712761,
+      "name": "BD-L010-swim",
+      "digest": "sha256:1692c1843901c5a72dd5bac5377da3efadb76fbfe9661061ec39a46c8b82b47c",
+      "bytes": 7766867
+    },
+    {
+      "id": 17464834413,
+      "name": "BD-L010-side",
+      "digest": "sha256:9367db9395de7f7f38de44f1ae2c9e2637361ee1a0c560a4ac4ebe2eecd53d99",
+      "bytes": 7505924
+    },
+    {
+      "id": 17467560435,
+      "name": "BD-L010-bait",
+      "digest": "sha256:7fc0a28aeffff0199ae7b5586be6f0bc282cc2214c8f07fc24ce30ea01e46a96",
+      "bytes": 8244860
+    },
+    {
+      "id": 17466257071,
+      "name": "BD-L010-macro",
+      "digest": "sha256:3fd373364d84b63300f415715052b9e16c0d07908d95dc662a980a554802941a",
+      "bytes": 8531154
+    },
+    {
+      "id": 17467565006,
+      "name": "BD-L010-deep",
+      "digest": "sha256:87bc45a5b0664c9b2f3161509e3f7b0a33449d54bae9ecce4c452467b81ad0d1",
+      "bytes": 6053597
+    },
+    {
+      "id": 17466238650,
+      "name": "BD-L010-feed",
+      "digest": "sha256:6454e5b76c28864262651e673f3e77dfa497e1f8f9ad46094a03cb0f95eee35c",
+      "bytes": 8273919
+    },
+    {
+      "id": 17467016025,
+      "name": "BD-L010-hero",
+      "digest": "sha256:f130dcc57cde17853a511b916daed69d7638cd18f918f28f5afbebfa5a8c78c6",
+      "bytes": 7402131
+    },
+    {
+      "id": 17466677919,
+      "name": "BD-L010-voice-1",
+      "digest": "sha256:ad80a662769612347fd2fddb70a6805d5444cc4fbfefec7acdb03d28421993d3",
+      "bytes": 13054548
+    },
+    {
+      "id": 17466673055,
+      "name": "BD-L010-voice-2",
+      "digest": "sha256:0c675ac21b67d80353ebe7c35985bd8a1cf373e6ca2ffe4e80d9f8bd65aca2d0",
+      "bytes": 13445033
+    },
+    {
+      "id": 17466103989,
+      "name": "BD-L010-voice-3",
+      "digest": "sha256:fc5b2cb995b7d236f87d52b498ebe0c719c3c8e0e273008be655b459f5999cde",
+      "bytes": 13048382
+    },
+    {
+      "id": 17467260593,
+      "name": "BD-L010-voice-0",
+      "digest": "sha256:49365f3a430d0d4dce2144e716533e0fba8bdfc65e00592dc15f07020a10c619",
+      "bytes": 12971347
+    }
+  ],
+  "validation": "All 12 ZIPs verified with SHA256 digest and unzip CRC; no MP4.",
+  "plate_selection": "30/32; excluded bottom3 and bait2 due angle/occlusion"
+}
