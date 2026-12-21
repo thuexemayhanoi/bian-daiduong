@@ -1,0 +1,27 @@
+{
+  "id": "BC001",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 2.336,
+  "category": "B\u1ed1i c\u1ea3nh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    69322,
+    69322,
+    69322
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
+  },
+  "visual_review": "PENDING",
+  "generated_tube_tip_radius_over_base_radius_counts": {
+    "0.56": 120,
+    "0.32": 360
+  }
+}

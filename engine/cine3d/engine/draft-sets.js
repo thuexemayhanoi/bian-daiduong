@@ -545,6 +545,28 @@ export function buildSetDraft(def) {
       }
       reefSand.geometry.setAttribute('color',new T.BufferAttribute(sandRgb,3));
       reefSand.material=new T.MeshStandardMaterial({color:'#ffffff',vertexColors:true,roughness:.96});
+      const tapered=d.coralStyle==='tapered-growth';
+      const growthTip=new T.Color('#e8cda2');
+      function branch(col,points,r,parent,taper){
+        const m=line(col,points,r,parent);
+        if(!tapered)return m;
+        const g=m.geometry,{path,tubularSegments,radialSegments}=g.parameters;
+        const attr=g.attributes.position, rgb=new Float32Array(attr.count*3);
+        const base=new T.Color(col),mixCol=new T.Color(),axis=new T.Vector3(),v=new T.Vector3();
+        for(let i=0;i<=tubularSegments;i++){
+          const f=i/tubularSegments, shrink=1-(1-taper)*f*f;
+          path.getPointAt(f,axis);
+          mixCol.copy(base).lerp(growthTip,.41*Math.max(0,(f-.55)/.45)**2);
+          for(let j=0;j<=radialSegments;j++){
+            const k=i*(radialSegments+1)+j;
+            v.fromBufferAttribute(attr,k).sub(axis).multiplyScalar(shrink).add(axis);
+            attr.setXYZ(k,v.x,v.y,v.z);mixCol.toArray(rgb,3*k);
+          }
+        }
+        g.setAttribute('color',new T.BufferAttribute(rgb,3));g.computeVertexNormals();
+        m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.91,side:T.DoubleSide});
+        return m;
+      }
       const st=['#5e7174','#7a7a62','#7e9090','#81927e'];
       const co=['#d87968','#b97d62','#b29868','#a7889b','#bdad83','#aead85'];
       for(let i=0;i<43;i++){
@@ -555,12 +577,14 @@ export function buildSetDraft(def) {
           const c=co[i%6],count=8;for(let j=0;j<count;j++){
             const a=j*6.28/count,h0=.48+R()*r,w0=.30+R()*.50;
             const base=[Math.cos(a)*w0,.20+R()*.2,Math.sin(a)*w0], tip=[Math.cos(a)*w0*.76,h0+.23,Math.sin(a)*w0*.74];
-            line(c,[base,[base[0]*.81,(base[1]+tip[1])*.54,base[2]*.82],tip],r*.059,gx);
+            branch(c,[base,[base[0]*.81,(base[1]+tip[1])*.54,base[2]*.82],tip],r*.059,gx,.56);
             for(let k=0;k<3;k++){
-              const off=.20+k*.05;
-              line(c,[[tip[0],tip[1]-.20-k*.095,tip[2]],[tip[0]+Math.cos(a+.55*k)*off,tip[1]+k*.032,tip[2]+Math.sin(a+.55*k)*off]],r*.032,gx);
+              const off=tapered?.18+.057*k+.047*Math.sin(j*2+i):.20+k*.05;
+              const phi=tapered?a+(k-1)*.69+.17*Math.cos(i+j):a+.55*k;
+              branch(c,[[tip[0],tip[1]-.20-k*.095,tip[2]],[tip[0]+Math.cos(phi)*off,tip[1]+k*.032,tip[2]+Math.sin(phi)*off]],r*.032,gx,.32);
             }
-            ell(c,tip[0],tip[1]-.018,tip[2],r*.068,r*.081,r*.061,gx);
+            const cap=tapered?new T.Color(c).lerp(growthTip,.33).getHexString():null;
+            ell(tapered?'#'+cap:c,tip[0],tip[1]-.018,tip[2],r*(tapered?.033:.068),r*(tapered?.043:.081),r*(tapered?.033:.061),gx);
           }
         }else if(i%3===1){
           for(let j=0;j<11;j++){
