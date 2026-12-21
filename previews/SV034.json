@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.934,
+  "elapsed_sec": 14.892,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    28064,
-    28064,
-    28064,
-    28064,
-    28064,
-    28064
+    150696,
+    150696,
+    150696,
+    150696,
+    150696,
+    150696
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 6
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.511922646986583,
+      0.6184458785933264
+    ],
+    "area": [
+      5186,
+      7997
+    ],
+    "meanEncodedLuma": [
+      104.09875180619242,
+      107.70973246584262
+    ],
+    "maxFrameLumaStep": 0.4112382013950935,
+    "highlightFraction": [
+      0,
+      0.00012866700977869275
+    ]
   },
-  "notes": "Thân bầu sần, mắt cao, dãy gai và vây ngực tia bè. Khối sần đọc như sỏi gắn lên, chưa có bề mặt rêu giả/dải sắc tự nhiên và chưa khoá mẫu Synanceia.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8474728084120721
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Rãnh mắt và bóng dưới môi giữ được độ nổi khi quay. Da sần nâu xám có vệt đỏ, gốc vây dày. Các đốm quanh vây còn đều, có đường nối mảnh ở chính giữa môi. Chỉ dùng cho góc toàn thân.",
+  "not_applicable": "Kiến trúc và bóng trên nền N/A vì chỉ kiểm cá cô lập, chưa thử khả năng ngụy trang trên đáy rạn.",
+  "before": "../docs/qa/before/SV034.jpg",
+  "rounds": [
+    "10,841 s thay da và dựng gai, môi chưa nối cằm",
+    "12,666 s nối cằm, chỉnh màu màng vây và nắp mang",
+    "14,892 s làm dày gốc vây, hạ độ sáng đốm và hòa sắc hốc mắt"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "0134be0ee89fdf64b78af45142a08c76ec104ca2e9507ac917d345c5bbd17c1a",
+    "mean_luma_0_12_23": [
+      70.208,
+      70.604,
+      70.642
+    ],
+    "max_mean_luma_step": 0.0585,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

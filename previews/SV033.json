@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.548,
+  "elapsed_sec": 8.355,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    17616,
-    17616,
-    17616,
-    17616,
-    17616,
-    17616
+    51912,
+    51912,
+    51912,
+    51912,
+    51912,
+    51912
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 6,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5665905964453108,
+      0.6364351703913033
+    ],
+    "area": [
+      2461,
+      3189
+    ],
+    "meanEncodedLuma": [
+      127.46441374095988,
+      135.74992219220516
+    ],
+    "maxFrameLumaStep": 1.875650764181131,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Mũ vuông bo mềm có đúng bốn điểm gốc chứa chùm xúc tu. Đường viền cần bớt sáng đồ họa, chiều dài xúc tu đang rút ngắn để lọt bố cục, chưa phải giải phẫu loài đầy đủ.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8266912205995599
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Chuông trong, dịu sáng ở nếp gấp, đọc được cấu trúc bên trong khi co. Các bó tua tách rõ ở góc chéo, có chồng hình chiếu và răng cưa ở sợi mảnh. Không đổ bóng đặc qua mô trong.",
+  "not_applicable": "Kiến trúc và bóng đáy N/A vì sứa lơ lửng giữa nước.",
+  "before": "../docs/qa/before/SV033.jpg",
+  "rounds": [
+    "8,279 s sửa mũ, bốn góc, tua và chiều cao khung",
+    "8,355 s giảm sáng đường viền và tăng độ liền của tua"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "1e11a32ee7bdade6e317f757766fd3f10d4c1f9d27bc43e14fbee774278730b7",
+    "mean_luma_0_12_23": [
+      69.788,
+      70.534,
+      70.615
+    ],
+    "max_mean_luma_step": 0.1625,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

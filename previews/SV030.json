@@ -3,27 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.1,
+  "elapsed_sec": 5.026,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    7292,
-    7292,
-    7292,
-    7292,
-    7292,
-    7292
+    34284,
+    34284,
+    34284,
+    34284,
+    34284,
+    34284
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.42067130139687114,
+      0.5678767848209427
+    ],
+    "area": [
+      1777,
+      4043
+    ],
+    "meanEncodedLuma": [
+      119.77353462214369,
+      131.26934696173979
+    ],
+    "maxFrameLumaStep": 1.9055322853343881,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Hai vây lưng tách, hàm nhô và răng ra rõ ở pose mở. Răng ngoài nướu và vệt bên còn thô; ảnh chưa đủ căn cứ tỷ lệ mẫu Sphyraena.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7775514228143493
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Hai vây lưng tách, hàm dưới nhô, vệt tối bên sườn còn rõ khi thân bạc hắt sáng. Bóng dưới hàm có chi tiết. Răng mảnh dễ mất nét ở cỡ nhỏ, nên dùng góc ba phần tư.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV030.jpg",
+  "rounds": [
+    "5,012 s thay thân, vây và hàm, kiểm thấy hai hàng răng chạm nhau",
+    "5,026 s sửa độ mở, chiều cao và điểm đặt răng"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "5b6a73d0534d5a102d8be34b0abc3b38a85597208114f4a0264fcbcb27c73ab7",
+    "mean_luma_0_12_23": [
+      47.693,
+      48.911,
+      48.925
+    ],
+    "max_mean_luma_step": 0.1714,
+    "pixels_luma_lt_3": 288,
+    "pixels_any_channel_ge_250": 0
+  }
 }
