@@ -192,3 +192,6 @@
 
 ### Dot 21/12, lượt 14:30 · BC024 hồ nước mặn đáy biển
 - Đổi viền thành chuyển sắc trên lưới nước, thêm gợn nhỏ có biên cố định. Đã mở 3 góc trước/sau và 24 khung chẩn đoán từ main 0a1803b ghép patch cục bộ. 16.502 → 15.988 tam giác/góc. Test-assets BC024/BC025 trên Dot, BC024/BC018 trên bản main thử nghiệm, test-ocean 27 cấu hình đều PASS kỹ thuật. Sỏi, tỷ lệ/khúc xạ và tích hợp cảnh vẫn chưa đạt; không đổi trạng thái QA. [Bằng chứng](assets/BC024.md). API 0.
+
+### Dot 21/12, lượt 15:30 · BC023 hố xanh
+- Tạo gờ karst nhẹ, tách tông miệng hố và thành sâu. 3 góc so sánh WebGL; 24 khung chẩn đoán 480×270, 12 fps trên main 0a1803b ghép bản sửa cục bộ. Lưới 16.498 → 38.098 tam giác/góc, chưa đo hiệu năng phim. Test-assets BC023/BC024 trên Dot, BC023/BC018 trên main thử nghiệm, test-ocean 27 cấu hình PASS kỹ thuật. Chưa đạt chất liệu và tỷ lệ; không đổi QA. [Bằng chứng](assets/BC023.md). API 0.

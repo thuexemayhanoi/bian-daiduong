@@ -865,15 +865,29 @@ export function buildSetDraft(def) {
     }
     if(p==='bluehole'){
       // A continuous karst wall/floor, not rings of submerged pebbles.
+      const broken=d.holeStyle==='broken-karst';
+      const clamp01=v=>Math.max(0,Math.min(1,v));
       const radius=(a)=>7.5+.55*Math.sin(a*3+.2)+.40*Math.cos(a*7);
       const h=(x,z)=>{
         const a=Math.atan2(z,x),r=Math.hypot(x,z),R0=radius(a);
-        return -10.2+10.0/(1+Math.exp(-(r-R0)*2.21))+.48*Math.sin(x*.79+z*.31)*Math.sin(z*.91)+1.2*Math.cos(4*a+r*.42)*Math.exp(-((r-R0)**2)/8);
+        const dist=r-R0,fade=Math.exp(-(dist*dist)/5.1);
+        const scar=broken?fade*(.24*Math.sin(a*9+r*1.7)+.16*Math.cos(a*17-r*2.6)+.16*Math.sin(x*3.5+z*2.9)):0;
+        return -10.2+scar+10.0/(1+Math.exp(-(r-R0)*2.21))+.48*Math.sin(x*.79+z*.31)*Math.sin(z*.91)+1.2*Math.cos(4*a+r*.42)*Math.exp(-((r-R0)**2)/8);
       };
-      const g=new T.PlaneGeometry(43,43,83,83);g.rotateX(-Math.PI/2);const a=g.attributes.position,colors=new Float32Array(a.count*3), low=new T.Color(tone(3)),u=new T.Color(tone(1)),b=new T.Color(tone(2)),c=new T.Color();
+      const g=new T.PlaneGeometry(43,43,broken?133:83,broken?133:83);g.rotateX(-Math.PI/2);const a=g.attributes.position,colors=new Float32Array(a.count*3), low=new T.Color(tone(3)),u=new T.Color(tone(1)),b=new T.Color(tone(2)),c=new T.Color();
+      const limestone=new T.Color('#a3a38b');
       for(let i=0;i<a.count;i++){
         const x=a.getX(i),z=a.getZ(i),y=h(x,z);
-        a.setY(i,y);c.copy(low).lerp(u,Math.max(0,Math.min(1,(y+8.6)/8.7))).lerp(b,.10+.11*Math.sin(z*1.92-x*.31));c.toArray(colors,3*i);
+        a.setY(i,y);c.copy(low).lerp(u,clamp01((y+8.6)/8.7)).lerp(b,.10+.11*Math.sin(z*1.92-x*.31));
+        if(broken){
+          const r=Math.hypot(x,z),turn=Math.atan2(z,x),d0=r-radius(turn);
+          const exposed=Math.exp(-(d0*d0)/2.3);
+          const pattern=.5+.3*Math.sin(2.65*y+.24*x+.31*z)+.2*Math.cos(3.17*x-2.28*z);
+          const upper=clamp01((y+5.5)/5.5);
+          c.lerp(limestone,((.20+.53*pattern)*exposed*upper)+.06*upper)
+           .multiplyScalar(.70+.30*clamp01((y+9.5)/7.2));
+        }
+        c.toArray(colors,3*i);
       }
       g.setAttribute('color',new T.BufferAttribute(colors,3));g.computeVertexNormals();
       const m=mesh(g,tone(0),0,0,0);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.97,side:T.DoubleSide});
