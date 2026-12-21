@@ -16,7 +16,7 @@ function tube(q,fn,rad){setGrid(q,(u,v)=>{let p=fn(u),d=fn(Math.min(1,u+.002)).s
 function tissue(color,opacity=.11){const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,uniforms:{base:{value:new T.Color(color)},opa:{value:opacity},pig:{value:0},lamp:{value:new T.Vector3(-.4,.8,.7).normalize()}},vertexShader:`
 varying vec3 n;varying vec3 viewP;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);viewP=-p.xyz;gl_Position=projectionMatrix*p;}`,fragmentShader:`
 uniform vec3 base;uniform float opa,pig;uniform vec3 lamp;varying vec3 n;varying vec3 viewP;
-void main(){vec3 N=normalize(n);vec3 E=normalize(viewP);float f=pow(1.-abs(dot(N,E)),2.3);float l=abs(dot(N,lamp));vec3 c=base*(.52+.48*l)+vec3(.14,.28,.34)*f; c=mix(c,vec3(.16,.065,.049)+vec3(.10,.14,.17)*f,pig*.9);float a=clamp(opa+f*.36+pig*.67,0.,.95);gl_FragColor=vec4(c,a);}`});skins.push({m,opa});return m}
+void main(){vec3 N=normalize(n);vec3 E=normalize(viewP);float f=pow(1.-abs(dot(N,E)),2.3);float l=abs(dot(N,lamp));vec3 c=base*(.52+.48*l)+vec3(.14,.28,.34)*f; c=mix(c,vec3(.16,.065,.049)+vec3(.10,.14,.17)*f,pig*.9);float a=clamp(opa+f*.36+pig*.67,0.,.95);gl_FragColor=vec4(c,a);}`});skins.push({m,opa:opacity});return m}
 function body(){
  animal=new T.Group();scene.add(animal);
  const broad=mode==='types'&&variant%2===1?.93:.64;
