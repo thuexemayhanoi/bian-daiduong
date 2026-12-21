@@ -1,0 +1,858 @@
+{
+  "id": "BD-L051",
+  "title": "Cá mập trắng và chiến thuật phục kích ngoài khơi",
+  "duration": 780,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Mở: hình bóng bên dưới",
+      "start": 0,
+      "end": 53.733333333333334,
+      "start_frame": 0,
+      "end_frame": 1612
+    },
+    {
+      "id": "c01",
+      "title": "Một cơ thể thích nghi",
+      "start": 53.733333333333334,
+      "end": 164.66666666666666,
+      "start_frame": 1612,
+      "end_frame": 4940
+    },
+    {
+      "id": "c02",
+      "title": "Ánh sáng và vị trí",
+      "start": 164.66666666666666,
+      "end": 269.3666666666667,
+      "start_frame": 4940,
+      "end_frame": 8081
+    },
+    {
+      "id": "c03",
+      "title": "Quan sát tại Seal Island",
+      "start": 269.3666666666667,
+      "end": 380.06666666666666,
+      "start_frame": 8081,
+      "end_frame": 11402
+    },
+    {
+      "id": "c04",
+      "title": "Phục kích và con mồi",
+      "start": 380.06666666666666,
+      "end": 476.3666666666667,
+      "start_frame": 11402,
+      "end_frame": 14291
+    },
+    {
+      "id": "c05",
+      "title": "Thức ăn theo tuổi và nơi sống",
+      "start": 476.3666666666667,
+      "end": 571.9666666666667,
+      "start_frame": 14291,
+      "end_frame": 17159
+    },
+    {
+      "id": "c06",
+      "title": "Vai trò sinh thái",
+      "start": 571.9666666666667,
+      "end": 668.1666666666666,
+      "start_frame": 17159,
+      "end_frame": 20045
+    },
+    {
+      "id": "c07",
+      "title": "Bảo tồn và kết luận",
+      "start": 668.1666666666666,
+      "end": 730.9666666666667,
+      "start_frame": 20045,
+      "end_frame": 21929
+    },
+    {
+      "id": "c08",
+      "title": "Nguồn và credits",
+      "start": 730.9666666666667,
+      "end": 780,
+      "start_frame": 21929,
+      "end_frame": 23400
+    }
+  ],
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "pair0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "seal1",
+      "source": "seal1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "shark1",
+      "source": "shark1",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "open0",
+      "source": "open0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "seal0",
+      "source": "seal0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1552
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c00",
+      "start_frame": 1552,
+      "end_frame": 1612
+    },
+    {
+      "name": "chapter1",
+      "source": "shark0",
+      "chapter": "c01",
+      "start_frame": 1612,
+      "end_frame": 1732
+    },
+    {
+      "name": "shark3",
+      "source": "shark3",
+      "chapter": "c01",
+      "start_frame": 1732,
+      "end_frame": 1972
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c01",
+      "start_frame": 1972,
+      "end_frame": 2212
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c01",
+      "start_frame": 2212,
+      "end_frame": 2452
+    },
+    {
+      "name": "shark6",
+      "source": "shark6",
+      "chapter": "c01",
+      "start_frame": 2452,
+      "end_frame": 2692
+    },
+    {
+      "name": "shark4",
+      "source": "shark4",
+      "chapter": "c01",
+      "start_frame": 2692,
+      "end_frame": 2932
+    },
+    {
+      "name": "shark5",
+      "source": "shark5",
+      "chapter": "c01",
+      "start_frame": 2932,
+      "end_frame": 3172
+    },
+    {
+      "name": "shark1",
+      "source": "shark1",
+      "chapter": "c01",
+      "start_frame": 3172,
+      "end_frame": 3412
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c01",
+      "start_frame": 3412,
+      "end_frame": 3652
+    },
+    {
+      "name": "shark7",
+      "source": "shark7",
+      "chapter": "c01",
+      "start_frame": 3652,
+      "end_frame": 3892
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c01",
+      "start_frame": 3892,
+      "end_frame": 4132
+    },
+    {
+      "name": "shark3",
+      "source": "shark3",
+      "chapter": "c01",
+      "start_frame": 4132,
+      "end_frame": 4372
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c01",
+      "start_frame": 4372,
+      "end_frame": 4612
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c01",
+      "start_frame": 4612,
+      "end_frame": 4852
+    },
+    {
+      "name": "shark3",
+      "source": "shark3",
+      "chapter": "c01",
+      "start_frame": 4852,
+      "end_frame": 4940
+    },
+    {
+      "name": "chapter2",
+      "source": "seal1",
+      "chapter": "c02",
+      "start_frame": 4940,
+      "end_frame": 5060
+    },
+    {
+      "name": "open0",
+      "source": "open0",
+      "chapter": "c02",
+      "start_frame": 5060,
+      "end_frame": 5300
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c02",
+      "start_frame": 5300,
+      "end_frame": 5540
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c02",
+      "start_frame": 5540,
+      "end_frame": 5780
+    },
+    {
+      "name": "shark1",
+      "source": "shark1",
+      "chapter": "c02",
+      "start_frame": 5780,
+      "end_frame": 6020
+    },
+    {
+      "name": "shark5",
+      "source": "shark5",
+      "chapter": "c02",
+      "start_frame": 6020,
+      "end_frame": 6260
+    },
+    {
+      "name": "pair2",
+      "source": "pair2",
+      "chapter": "c02",
+      "start_frame": 6260,
+      "end_frame": 6500
+    },
+    {
+      "name": "open1",
+      "source": "open1",
+      "chapter": "c02",
+      "start_frame": 6500,
+      "end_frame": 6740
+    },
+    {
+      "name": "pair4",
+      "source": "pair4",
+      "chapter": "c02",
+      "start_frame": 6740,
+      "end_frame": 6980
+    },
+    {
+      "name": "seal2",
+      "source": "seal2",
+      "chapter": "c02",
+      "start_frame": 6980,
+      "end_frame": 7220
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c02",
+      "start_frame": 7220,
+      "end_frame": 7460
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c02",
+      "start_frame": 7460,
+      "end_frame": 7700
+    },
+    {
+      "name": "pair3",
+      "source": "pair3",
+      "chapter": "c02",
+      "start_frame": 7700,
+      "end_frame": 7940
+    },
+    {
+      "name": "seal1",
+      "source": "seal1",
+      "chapter": "c02",
+      "start_frame": 7940,
+      "end_frame": 8081
+    },
+    {
+      "name": "chapter3",
+      "source": "pair2",
+      "chapter": "c03",
+      "start_frame": 8081,
+      "end_frame": 8201
+    },
+    {
+      "name": "scope",
+      "source": "scope",
+      "chapter": "c03",
+      "start_frame": 8201,
+      "end_frame": 8441
+    },
+    {
+      "name": "pair2",
+      "source": "pair2",
+      "chapter": "c03",
+      "start_frame": 8441,
+      "end_frame": 8681
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c03",
+      "start_frame": 8681,
+      "end_frame": 8921
+    },
+    {
+      "name": "seal0",
+      "source": "seal0",
+      "chapter": "c03",
+      "start_frame": 8921,
+      "end_frame": 9161
+    },
+    {
+      "name": "pair4",
+      "source": "pair4",
+      "chapter": "c03",
+      "start_frame": 9161,
+      "end_frame": 9401
+    },
+    {
+      "name": "shark3",
+      "source": "shark3",
+      "chapter": "c03",
+      "start_frame": 9401,
+      "end_frame": 9641
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c03",
+      "start_frame": 9641,
+      "end_frame": 9881
+    },
+    {
+      "name": "open0",
+      "source": "open0",
+      "chapter": "c03",
+      "start_frame": 9881,
+      "end_frame": 10121
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c03",
+      "start_frame": 10121,
+      "end_frame": 10361
+    },
+    {
+      "name": "pair5",
+      "source": "pair5",
+      "chapter": "c03",
+      "start_frame": 10361,
+      "end_frame": 10601
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c03",
+      "start_frame": 10601,
+      "end_frame": 10841
+    },
+    {
+      "name": "scope",
+      "source": "scope",
+      "chapter": "c03",
+      "start_frame": 10841,
+      "end_frame": 11081
+    },
+    {
+      "name": "seal2",
+      "source": "seal2",
+      "chapter": "c03",
+      "start_frame": 11081,
+      "end_frame": 11321
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c03",
+      "start_frame": 11321,
+      "end_frame": 11402
+    },
+    {
+      "name": "chapter4",
+      "source": "pair3",
+      "chapter": "c04",
+      "start_frame": 11402,
+      "end_frame": 11522
+    },
+    {
+      "name": "seal0",
+      "source": "seal0",
+      "chapter": "c04",
+      "start_frame": 11522,
+      "end_frame": 11762
+    },
+    {
+      "name": "pair4",
+      "source": "pair4",
+      "chapter": "c04",
+      "start_frame": 11762,
+      "end_frame": 12002
+    },
+    {
+      "name": "interaction",
+      "source": "interaction",
+      "chapter": "c04",
+      "start_frame": 12002,
+      "end_frame": 12242
+    },
+    {
+      "name": "shark5",
+      "source": "shark5",
+      "chapter": "c04",
+      "start_frame": 12242,
+      "end_frame": 12482
+    },
+    {
+      "name": "seal2",
+      "source": "seal2",
+      "chapter": "c04",
+      "start_frame": 12482,
+      "end_frame": 12722
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c04",
+      "start_frame": 12722,
+      "end_frame": 12962
+    },
+    {
+      "name": "pair5",
+      "source": "pair5",
+      "chapter": "c04",
+      "start_frame": 12962,
+      "end_frame": 13202
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c04",
+      "start_frame": 13202,
+      "end_frame": 13442
+    },
+    {
+      "name": "pair2",
+      "source": "pair2",
+      "chapter": "c04",
+      "start_frame": 13442,
+      "end_frame": 13682
+    },
+    {
+      "name": "interaction",
+      "source": "interaction",
+      "chapter": "c04",
+      "start_frame": 13682,
+      "end_frame": 13922
+    },
+    {
+      "name": "shark6",
+      "source": "shark6",
+      "chapter": "c04",
+      "start_frame": 13922,
+      "end_frame": 14162
+    },
+    {
+      "name": "pair3",
+      "source": "pair3",
+      "chapter": "c04",
+      "start_frame": 14162,
+      "end_frame": 14291
+    },
+    {
+      "name": "chapter5",
+      "source": "reef0",
+      "chapter": "c05",
+      "start_frame": 14291,
+      "end_frame": 14411
+    },
+    {
+      "name": "fish0",
+      "source": "fish0",
+      "chapter": "c05",
+      "start_frame": 14411,
+      "end_frame": 14651
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c05",
+      "start_frame": 14651,
+      "end_frame": 14891
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 14891,
+      "end_frame": 15131
+    },
+    {
+      "name": "reef0",
+      "source": "reef0",
+      "chapter": "c05",
+      "start_frame": 15131,
+      "end_frame": 15371
+    },
+    {
+      "name": "fish1",
+      "source": "fish1",
+      "chapter": "c05",
+      "start_frame": 15371,
+      "end_frame": 15611
+    },
+    {
+      "name": "reef1",
+      "source": "reef1",
+      "chapter": "c05",
+      "start_frame": 15611,
+      "end_frame": 15851
+    },
+    {
+      "name": "seal0",
+      "source": "seal0",
+      "chapter": "c05",
+      "start_frame": 15851,
+      "end_frame": 16091
+    },
+    {
+      "name": "reef1",
+      "source": "reef1",
+      "chapter": "c05",
+      "start_frame": 16091,
+      "end_frame": 16331
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c05",
+      "start_frame": 16331,
+      "end_frame": 16571
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 16571,
+      "end_frame": 16811
+    },
+    {
+      "name": "reefwide0",
+      "source": "reefwide0",
+      "chapter": "c05",
+      "start_frame": 16811,
+      "end_frame": 17051
+    },
+    {
+      "name": "shark7",
+      "source": "shark7",
+      "chapter": "c05",
+      "start_frame": 17051,
+      "end_frame": 17159
+    },
+    {
+      "name": "chapter6",
+      "source": "shark4",
+      "chapter": "c06",
+      "start_frame": 17159,
+      "end_frame": 17279
+    },
+    {
+      "name": "ecology",
+      "source": "ecology",
+      "chapter": "c06",
+      "start_frame": 17279,
+      "end_frame": 17519
+    },
+    {
+      "name": "fish0",
+      "source": "fish0",
+      "chapter": "c06",
+      "start_frame": 17519,
+      "end_frame": 17759
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c06",
+      "start_frame": 17759,
+      "end_frame": 17999
+    },
+    {
+      "name": "reefwide0",
+      "source": "reefwide0",
+      "chapter": "c06",
+      "start_frame": 17999,
+      "end_frame": 18239
+    },
+    {
+      "name": "seal1",
+      "source": "seal1",
+      "chapter": "c06",
+      "start_frame": 18239,
+      "end_frame": 18479
+    },
+    {
+      "name": "open0",
+      "source": "open0",
+      "chapter": "c06",
+      "start_frame": 18479,
+      "end_frame": 18719
+    },
+    {
+      "name": "ecology",
+      "source": "ecology",
+      "chapter": "c06",
+      "start_frame": 18719,
+      "end_frame": 18959
+    },
+    {
+      "name": "fish1",
+      "source": "fish1",
+      "chapter": "c06",
+      "start_frame": 18959,
+      "end_frame": 19199
+    },
+    {
+      "name": "reef1",
+      "source": "reef1",
+      "chapter": "c06",
+      "start_frame": 19199,
+      "end_frame": 19439
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c06",
+      "start_frame": 19439,
+      "end_frame": 19679
+    },
+    {
+      "name": "open1",
+      "source": "open1",
+      "chapter": "c06",
+      "start_frame": 19679,
+      "end_frame": 19919
+    },
+    {
+      "name": "shark4",
+      "source": "shark4",
+      "chapter": "c06",
+      "start_frame": 19919,
+      "end_frame": 20045
+    },
+    {
+      "name": "chapter7",
+      "source": "shark7",
+      "chapter": "c07",
+      "start_frame": 20045,
+      "end_frame": 20165
+    },
+    {
+      "name": "shark5",
+      "source": "shark5",
+      "chapter": "c07",
+      "start_frame": 20165,
+      "end_frame": 20405
+    },
+    {
+      "name": "conserv",
+      "source": "conserv",
+      "chapter": "c07",
+      "start_frame": 20405,
+      "end_frame": 20645
+    },
+    {
+      "name": "reefwide0",
+      "source": "reefwide0",
+      "chapter": "c07",
+      "start_frame": 20645,
+      "end_frame": 20885
+    },
+    {
+      "name": "shark7",
+      "source": "shark7",
+      "chapter": "c07",
+      "start_frame": 20885,
+      "end_frame": 21125
+    },
+    {
+      "name": "open1",
+      "source": "open1",
+      "chapter": "c07",
+      "start_frame": 21125,
+      "end_frame": 21365
+    },
+    {
+      "name": "shark0",
+      "source": "shark0",
+      "chapter": "c07",
+      "start_frame": 21365,
+      "end_frame": 21605
+    },
+    {
+      "name": "conserv",
+      "source": "conserv",
+      "chapter": "c07",
+      "start_frame": 21605,
+      "end_frame": 21845
+    },
+    {
+      "name": "shark4",
+      "source": "shark4",
+      "chapter": "c07",
+      "start_frame": 21845,
+      "end_frame": 21929
+    },
+    {
+      "name": "chapter8",
+      "source": "open1",
+      "chapter": "c08",
+      "start_frame": 21929,
+      "end_frame": 22049
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c08",
+      "start_frame": 22049,
+      "end_frame": 22289
+    },
+    {
+      "name": "scope",
+      "source": "scope",
+      "chapter": "c08",
+      "start_frame": 22289,
+      "end_frame": 22529
+    },
+    {
+      "name": "shark2",
+      "source": "shark2",
+      "chapter": "c08",
+      "start_frame": 22529,
+      "end_frame": 22769
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 22769,
+      "end_frame": 23009
+    },
+    {
+      "name": "open0",
+      "source": "open0",
+      "chapter": "c08",
+      "start_frame": 23009,
+      "end_frame": 23249
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 23249,
+      "end_frame": 23400
+    }
+  ],
+  "source_plates": [
+    "fish0",
+    "fish1",
+    "open0",
+    "open1",
+    "pair0",
+    "pair1",
+    "pair2",
+    "pair3",
+    "pair4",
+    "pair5",
+    "reef0",
+    "reef1",
+    "reefwide0",
+    "seal0",
+    "seal1",
+    "seal2",
+    "shark0",
+    "shark1",
+    "shark2",
+    "shark3",
+    "shark4",
+    "shark5",
+    "shark6",
+    "shark7"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

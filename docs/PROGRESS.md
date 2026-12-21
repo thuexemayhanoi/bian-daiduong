@@ -615,4 +615,18 @@ TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026).
 - Lô 01: 3/5 master đã render/giao bản xem; chưa sửa Excel cho tới khi đủ 5. Bước kế tiếp BD-L051 (chỉ khi có lệnh tiếp).
 
 ## 2026-12-21 — BD-L051 phim 04, render đang bắt đầu
-- Khôi phục TTS 110 câu, voice run 50732589634 artifact 17408513912, 497,76 s tốc độ gốc, CPU 175,91 s. Chuẩn bị 26 plate CGI theo kịch bản: SV021, SV068, SV066, BC003, BC001; không tiếp xúc, không máu me, nhãn CGI minh họa. Mẫu hải cẩu SV068 không phải hải cẩu lông mao Cape, không gọi cảnh là quan sát Seal Island. Workflow CPU pilot-render-04.yml. Chưa MP4, chưa giao, chưa cập nhật Excel.
+- Khôi phục TTS 110 câu, voice run 50732589634 artifact 17408513912, 497,76 s tốc độ gốc, CPU 175,91 s. Chuẩn bị 25 plate CGI theo kịch bản: SV021, SV068, SV066, BC003, BC001; không tiếp xúc, không máu me, nhãn CGI minh họa. Mẫu hải cẩu SV068 không phải hải cẩu lông mao Cape, không gọi cảnh là quan sát Seal Island. Workflow CPU pilot-render-04.yml. Chưa MP4, chưa giao, chưa cập nhật Excel.
+
+## 2026-12-21 — lô 01, phim 04 đã render và giao bản xem
+# BD-L051 — phim dài 04, Cá mập trắng và chiến thuật phục kích ngoài khơi
+TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026).
+
+- Matrix 13:00; thực tế 13:00, 23.400 frame 1920×1080/30 fps H.264/AAC; nguồn plate 960×540/15 fps upscale/duplication, không phải native 1080p30.
+- 107 shot, 24 plate động CGI trong 25 plate đã render; loại reef2 do góc rạn có nguy cơ gây hiểu nhầm. Đồ họa 9 loại. Cảnh CGI có nhãn; mô hình SV068 là hải cẩu tham chiếu Phoca vitulina, không phải hải cẩu lông mao Cape. Cảnh minh họa hướng tiếp cận, không tiếp xúc/không máu me và không tái hiện địa điểm/sự kiện Seal Island. Nguồn NOAA Fisheries, Martin et al. (2005), PubMed Central PMC8790382.
+- Voice VieNeu-TTS v3 Turbo Thiện Minh, 110 dòng, tempo 0.755 để đạt 13:00; 167 cue SRT theo thứ tự, không chồng; −14.4 LUFS, −2.5 dBTP. Nhạc nền gốc tổng hợp, SFX underwater_rumble, suspense_drone, bubble_drift, sonar_ping, reveal_sting và ducking. Full decode master và mobile PASS; 9 still chương, 3 mẫu mobile kiểm; chỉnh phụ đề FontSize 17 MarginV 24 để không che đồ họa.
+- Render 50742148159 4 job SUCCESS, tổng thời gian 25 plate 291,5 s CPU (tổng job, không phải wall time); voice 50732589634 SUCCESS 175,91 s; phối âm 52,07 s; dựng + encode + QA 126,78 s + xuất lại mobile 102,91 s. API USD 0.
+- Master 242039474 bytes, SHA256 31e801cc143730924d186930d09e9b507ecf8b41114eead3526a00d7512aac96. Mobile 23009361 bytes, 960×540, 780,01 s, SHA256 e868284504b2334d644d9e4347327611b2c98007fbb843aa767403d908b427d5. Master lưu riêng; mobile đã gửi trong chat.
+- 5 tệp hồ sơ SEO/TXT/JSON, SRT, thumbnail, QA JSON đã xác minh trong thư mục riêng; không MP4 trên Drive/GitHub. Chưa xuất bản và chưa có phản hồi xác nhận xem/tải của chủ dự án.
+- Hạn chế: CGI cách điệu, lặp lại đoạn motion ngắn; giọng đã giảm tốc, chưa nghe/duyệt toàn bộ; vẫn HOLD nghiệm thu biên tập, QA hình thái và cổng xuất bản.
+
+- Lô 01: 4/5 master đã render/giao bản xem; chưa sửa Excel cho tới khi đủ 5. Bước kế tiếp BD-L086 (chỉ khi có lệnh tiếp).
