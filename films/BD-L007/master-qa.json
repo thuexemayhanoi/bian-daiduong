@@ -1,0 +1,95 @@
+{
+  "id": "BD-L007",
+  "title": "Mực kính và chiến thuật biến mất trong làn nước",
+  "status": "TECHNICAL PASS / EDITORIAL REVIEW REQUIRED",
+  "duration": 900,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 27000,
+  "codec": "H264/AAC",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 0.9336911441815078,
+  "lufs": -14.3,
+  "true_peak_dbtp": -2.6,
+  "srt_cues": 244,
+  "sha256": "13fefc68e491be307591e62d03f557041bbafbd39dc9f598dfbc5e74b7091b43",
+  "bytes": 255459181,
+  "mobile_sha256": "6e25124609ad68745e12593ecca231af708021088088226b094dbd7850fc199d",
+  "mobile_bytes": 20891478,
+  "mobile_resolution": "960x540",
+  "source_resolution": "960x540 @15fps; upscaled to 1920x1080 and frames duplicated to 30fps",
+  "render_run": 50825003764,
+  "voice_run": 50824159533,
+  "edit_seconds": 193.84990847599965,
+  "shots": 124,
+  "distinct_motion_plates": 42,
+  "limitations": "Stylized original SV007-referenced CGI from repeated motion plates; mantle, fins, eyes, eight arms, two tentacles, chromatophores, photophores and juvenile eye stalks are approximations, not species-specific anatomy. Translucent shading is not physical refraction; optical and behavioral scenes illustrative. 540p15 source upscaled; full editorial/listening/anatomy review pending.",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "srt_ordering_nonoverlap": "PASS",
+  "render_job_seconds": 474.8,
+  "rendered_plates": 44,
+  "failed_render_run": 50824445527,
+  "narration_cpu_seconds": 415.8658172449997,
+  "narration_lines": 122,
+  "audio_post_seconds": 68.67766813900016,
+  "api_usd": 0,
+  "graphics_cards": 21,
+  "sound_effects": [
+    "underwater_rumble",
+    "suspense_drone",
+    "bubble_drift",
+    "sonar_ping",
+    "reveal_sting"
+  ],
+  "music": "Original synthesized harmonic beds with voice ducking",
+  "editorial_status": "HOLD — full editorial/listening review required",
+  "review": "Chapter stills and selected mobile samples inspected; full real-time playback/listening not performed.",
+  "render_artifacts": [
+    {
+      "id": 17448821311,
+      "name": "BD-L007-defense",
+      "size": 12094034
+    },
+    {
+      "id": 17448527054,
+      "name": "BD-L007-young",
+      "size": 7567457
+    },
+    {
+      "id": 17448522000,
+      "name": "BD-L007-types",
+      "size": 10654036
+    },
+    {
+      "id": 17448357544,
+      "name": "BD-L007-drift",
+      "size": 7715751
+    },
+    {
+      "id": 17447699691,
+      "name": "BD-L007-light",
+      "size": 8795881
+    },
+    {
+      "id": 17447463132,
+      "name": "BD-L007-feed",
+      "size": 7250534
+    },
+    {
+      "id": 17447427715,
+      "name": "BD-L007-macro",
+      "size": 13269916
+    },
+    {
+      "id": 17447253943,
+      "name": "BD-L007-squid-a",
+      "size": 10925316
+    }
+  ],
+  "mobile_duration": 900.01,
+  "mobile_frames": 27000,
+  "mobile_subtitles": "Burn-in Vietnamese FontSize 16, MarginV 12. Sampled title, chapter and 6 graphics views; no overlap visible in these samples.",
+  "qa_technical": "PASS: ffprobe + full FFmpeg decode of video/audio both versions; SRT ordering and duration; master loudness measured."
+}

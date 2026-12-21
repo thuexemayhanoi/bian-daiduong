@@ -1,0 +1,1025 @@
+{
+  "id": "BD-L007",
+  "title": "Mực kính và chiến thuật biến mất trong làn nước",
+  "duration": 900,
+  "voice": "Thiện Minh",
+  "voice_tempo": 0.9336911441815078,
+  "srt_cues": 244,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bóng ma giữa cột nước",
+      "start": 0.0,
+      "end": 74.23333333333333,
+      "start_frame": 0,
+      "end_frame": 2227
+    },
+    {
+      "id": "c01",
+      "title": "Một thế giới không có chỗ trú",
+      "start": 74.23333333333333,
+      "end": 142.46666666666667,
+      "start_frame": 2227,
+      "end_frame": 4274
+    },
+    {
+      "id": "c02",
+      "title": "Họ mực kính, không chỉ một loài",
+      "start": 142.46666666666667,
+      "end": 215.76666666666668,
+      "start_frame": 4274,
+      "end_frame": 6473
+    },
+    {
+      "id": "c03",
+      "title": "Cơ thể trong suốt hoạt động ra sao",
+      "start": 215.76666666666668,
+      "end": 289.1333333333333,
+      "start_frame": 6473,
+      "end_frame": 8674
+    },
+    {
+      "id": "c04",
+      "title": "Đôi mắt là điểm dễ bị lộ",
+      "start": 289.1333333333333,
+      "end": 361.56666666666666,
+      "start_frame": 8674,
+      "end_frame": 10847
+    },
+    {
+      "id": "c05",
+      "title": "Phát sáng để che giấu bóng",
+      "start": 361.56666666666666,
+      "end": 432.46666666666664,
+      "start_frame": 10847,
+      "end_frame": 12974
+    },
+    {
+      "id": "c06",
+      "title": "Một thí nghiệm về những sợi dẫn sáng",
+      "start": 432.46666666666664,
+      "end": 511.0,
+      "start_frame": 12974,
+      "end_frame": 15330
+    },
+    {
+      "id": "c07",
+      "title": "Giữ mình lơ lửng mà không tốn sức liên tục",
+      "start": 511.0,
+      "end": 592.1,
+      "start_frame": 15330,
+      "end_frame": 17763
+    },
+    {
+      "id": "c08",
+      "title": "Bữa ăn và khoảnh khắc ngụy trang thất bại",
+      "start": 592.1,
+      "end": 663.1666666666666,
+      "start_frame": 17763,
+      "end_frame": 19895
+    },
+    {
+      "id": "c09",
+      "title": "Khi cần chuyển từ ẩn mình sang chạy trốn",
+      "start": 663.1666666666666,
+      "end": 733.9666666666667,
+      "start_frame": 19895,
+      "end_frame": 22019
+    },
+    {
+      "id": "c10",
+      "title": "Từ mực non đến cơ thể trưởng thành",
+      "start": 733.9666666666667,
+      "end": 816.2666666666667,
+      "start_frame": 22019,
+      "end_frame": 24488
+    },
+    {
+      "id": "c11",
+      "title": "Điều còn lại sau ánh sáng",
+      "start": 816.2666666666667,
+      "end": 900.0,
+      "start_frame": 24488,
+      "end_frame": 27000
+    }
+  ],
+  "lufs": -14.3,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 68.67766813900016,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "squid0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "light0",
+      "source": "light0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "types0",
+      "source": "types0",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2227
+    },
+    {
+      "name": "chapter1",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 2227,
+      "end_frame": 2347
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c01",
+      "start_frame": 2347,
+      "end_frame": 2587
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 2587,
+      "end_frame": 2827
+    },
+    {
+      "name": "squid2",
+      "source": "squid2",
+      "chapter": "c01",
+      "start_frame": 2827,
+      "end_frame": 3067
+    },
+    {
+      "name": "lightfield",
+      "source": "lightfield",
+      "chapter": "c01",
+      "start_frame": 3067,
+      "end_frame": 3307
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c01",
+      "start_frame": 3307,
+      "end_frame": 3547
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c01",
+      "start_frame": 3547,
+      "end_frame": 3787
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c01",
+      "start_frame": 3787,
+      "end_frame": 4027
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 4027,
+      "end_frame": 4214
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c01",
+      "start_frame": 4214,
+      "end_frame": 4274
+    },
+    {
+      "name": "chapter2",
+      "source": "types0",
+      "chapter": "c02",
+      "start_frame": 4274,
+      "end_frame": 4394
+    },
+    {
+      "name": "types1",
+      "source": "types1",
+      "chapter": "c02",
+      "start_frame": 4394,
+      "end_frame": 4634
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c02",
+      "start_frame": 4634,
+      "end_frame": 4874
+    },
+    {
+      "name": "types2",
+      "source": "types2",
+      "chapter": "c02",
+      "start_frame": 4874,
+      "end_frame": 5114
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c02",
+      "start_frame": 5114,
+      "end_frame": 5354
+    },
+    {
+      "name": "types3",
+      "source": "types3",
+      "chapter": "c02",
+      "start_frame": 5354,
+      "end_frame": 5594
+    },
+    {
+      "name": "shell0",
+      "source": "shell0",
+      "chapter": "c02",
+      "start_frame": 5594,
+      "end_frame": 5834
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c02",
+      "start_frame": 5834,
+      "end_frame": 6074
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c02",
+      "start_frame": 6074,
+      "end_frame": 6314
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c02",
+      "start_frame": 6314,
+      "end_frame": 6473
+    },
+    {
+      "name": "chapter3",
+      "source": "shell0",
+      "chapter": "c03",
+      "start_frame": 6473,
+      "end_frame": 6593
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c03",
+      "start_frame": 6593,
+      "end_frame": 6833
+    },
+    {
+      "name": "transparency",
+      "source": "transparency",
+      "chapter": "c03",
+      "start_frame": 6833,
+      "end_frame": 7073
+    },
+    {
+      "name": "shell2",
+      "source": "shell2",
+      "chapter": "c03",
+      "start_frame": 7073,
+      "end_frame": 7313
+    },
+    {
+      "name": "pigment",
+      "source": "pigment",
+      "chapter": "c03",
+      "start_frame": 7313,
+      "end_frame": 7553
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c03",
+      "start_frame": 7553,
+      "end_frame": 7793
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 7793,
+      "end_frame": 8033
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c03",
+      "start_frame": 8033,
+      "end_frame": 8273
+    },
+    {
+      "name": "transparency",
+      "source": "transparency",
+      "chapter": "c03",
+      "start_frame": 8273,
+      "end_frame": 8513
+    },
+    {
+      "name": "defense0",
+      "source": "defense0",
+      "chapter": "c03",
+      "start_frame": 8513,
+      "end_frame": 8674
+    },
+    {
+      "name": "chapter4",
+      "source": "macro0",
+      "chapter": "c04",
+      "start_frame": 8674,
+      "end_frame": 8794
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c04",
+      "start_frame": 8794,
+      "end_frame": 9034
+    },
+    {
+      "name": "eye",
+      "source": "eye",
+      "chapter": "c04",
+      "start_frame": 9034,
+      "end_frame": 9274
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 9274,
+      "end_frame": 9514
+    },
+    {
+      "name": "squid3",
+      "source": "squid3",
+      "chapter": "c04",
+      "start_frame": 9514,
+      "end_frame": 9754
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c04",
+      "start_frame": 9754,
+      "end_frame": 9994
+    },
+    {
+      "name": "light0",
+      "source": "light0",
+      "chapter": "c04",
+      "start_frame": 9994,
+      "end_frame": 10234
+    },
+    {
+      "name": "counter",
+      "source": "counter",
+      "chapter": "c04",
+      "start_frame": 10234,
+      "end_frame": 10474
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c04",
+      "start_frame": 10474,
+      "end_frame": 10714
+    },
+    {
+      "name": "light1",
+      "source": "light1",
+      "chapter": "c04",
+      "start_frame": 10714,
+      "end_frame": 10847
+    },
+    {
+      "name": "chapter5",
+      "source": "light0",
+      "chapter": "c05",
+      "start_frame": 10847,
+      "end_frame": 10967
+    },
+    {
+      "name": "light1",
+      "source": "light1",
+      "chapter": "c05",
+      "start_frame": 10967,
+      "end_frame": 11207
+    },
+    {
+      "name": "counter",
+      "source": "counter",
+      "chapter": "c05",
+      "start_frame": 11207,
+      "end_frame": 11447
+    },
+    {
+      "name": "light2",
+      "source": "light2",
+      "chapter": "c05",
+      "start_frame": 11447,
+      "end_frame": 11687
+    },
+    {
+      "name": "lightfield",
+      "source": "lightfield",
+      "chapter": "c05",
+      "start_frame": 11687,
+      "end_frame": 11927
+    },
+    {
+      "name": "light3",
+      "source": "light3",
+      "chapter": "c05",
+      "start_frame": 11927,
+      "end_frame": 12167
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c05",
+      "start_frame": 12167,
+      "end_frame": 12407
+    },
+    {
+      "name": "counter",
+      "source": "counter",
+      "chapter": "c05",
+      "start_frame": 12407,
+      "end_frame": 12647
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c05",
+      "start_frame": 12647,
+      "end_frame": 12887
+    },
+    {
+      "name": "light0",
+      "source": "light0",
+      "chapter": "c05",
+      "start_frame": 12887,
+      "end_frame": 12974
+    },
+    {
+      "name": "chapter6",
+      "source": "macro2",
+      "chapter": "c06",
+      "start_frame": 12974,
+      "end_frame": 13094
+    },
+    {
+      "name": "fiber",
+      "source": "fiber",
+      "chapter": "c06",
+      "start_frame": 13094,
+      "end_frame": 13334
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c06",
+      "start_frame": 13334,
+      "end_frame": 13574
+    },
+    {
+      "name": "fiber2",
+      "source": "fiber2",
+      "chapter": "c06",
+      "start_frame": 13574,
+      "end_frame": 13814
+    },
+    {
+      "name": "light1",
+      "source": "light1",
+      "chapter": "c06",
+      "start_frame": 13814,
+      "end_frame": 14054
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c06",
+      "start_frame": 14054,
+      "end_frame": 14294
+    },
+    {
+      "name": "light2",
+      "source": "light2",
+      "chapter": "c06",
+      "start_frame": 14294,
+      "end_frame": 14534
+    },
+    {
+      "name": "fiber",
+      "source": "fiber",
+      "chapter": "c06",
+      "start_frame": 14534,
+      "end_frame": 14774
+    },
+    {
+      "name": "shell2",
+      "source": "shell2",
+      "chapter": "c06",
+      "start_frame": 14774,
+      "end_frame": 15014
+    },
+    {
+      "name": "light3",
+      "source": "light3",
+      "chapter": "c06",
+      "start_frame": 15014,
+      "end_frame": 15254
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c06",
+      "start_frame": 15254,
+      "end_frame": 15330
+    },
+    {
+      "name": "chapter7",
+      "source": "drift0",
+      "chapter": "c07",
+      "start_frame": 15330,
+      "end_frame": 15450
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c07",
+      "start_frame": 15450,
+      "end_frame": 15690
+    },
+    {
+      "name": "buoyancy",
+      "source": "buoyancy",
+      "chapter": "c07",
+      "start_frame": 15690,
+      "end_frame": 15930
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c07",
+      "start_frame": 15930,
+      "end_frame": 16170
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c07",
+      "start_frame": 16170,
+      "end_frame": 16410
+    },
+    {
+      "name": "jet",
+      "source": "jet",
+      "chapter": "c07",
+      "start_frame": 16410,
+      "end_frame": 16650
+    },
+    {
+      "name": "drift3",
+      "source": "drift3",
+      "chapter": "c07",
+      "start_frame": 16650,
+      "end_frame": 16890
+    },
+    {
+      "name": "squid1",
+      "source": "squid1",
+      "chapter": "c07",
+      "start_frame": 16890,
+      "end_frame": 17130
+    },
+    {
+      "name": "buoyancy",
+      "source": "buoyancy",
+      "chapter": "c07",
+      "start_frame": 17130,
+      "end_frame": 17370
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c07",
+      "start_frame": 17370,
+      "end_frame": 17610
+    },
+    {
+      "name": "feed0",
+      "source": "feed0",
+      "chapter": "c07",
+      "start_frame": 17610,
+      "end_frame": 17763
+    },
+    {
+      "name": "chapter8",
+      "source": "feed0",
+      "chapter": "c08",
+      "start_frame": 17763,
+      "end_frame": 17883
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c08",
+      "start_frame": 17883,
+      "end_frame": 18123
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c08",
+      "start_frame": 18123,
+      "end_frame": 18363
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c08",
+      "start_frame": 18363,
+      "end_frame": 18603
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c08",
+      "start_frame": 18603,
+      "end_frame": 18843
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c08",
+      "start_frame": 18843,
+      "end_frame": 19083
+    },
+    {
+      "name": "limitations",
+      "source": "limitations",
+      "chapter": "c08",
+      "start_frame": 19083,
+      "end_frame": 19323
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c08",
+      "start_frame": 19323,
+      "end_frame": 19563
+    },
+    {
+      "name": "feed0",
+      "source": "feed0",
+      "chapter": "c08",
+      "start_frame": 19563,
+      "end_frame": 19803
+    },
+    {
+      "name": "food",
+      "source": "food",
+      "chapter": "c08",
+      "start_frame": 19803,
+      "end_frame": 19895
+    },
+    {
+      "name": "chapter9",
+      "source": "defense0",
+      "chapter": "c09",
+      "start_frame": 19895,
+      "end_frame": 20015
+    },
+    {
+      "name": "defense1",
+      "source": "defense1",
+      "chapter": "c09",
+      "start_frame": 20015,
+      "end_frame": 20255
+    },
+    {
+      "name": "pigment",
+      "source": "pigment",
+      "chapter": "c09",
+      "start_frame": 20255,
+      "end_frame": 20495
+    },
+    {
+      "name": "defense2",
+      "source": "defense2",
+      "chapter": "c09",
+      "start_frame": 20495,
+      "end_frame": 20735
+    },
+    {
+      "name": "defense",
+      "source": "defense",
+      "chapter": "c09",
+      "start_frame": 20735,
+      "end_frame": 20975
+    },
+    {
+      "name": "escape0",
+      "source": "escape0",
+      "chapter": "c09",
+      "start_frame": 20975,
+      "end_frame": 21215
+    },
+    {
+      "name": "escape1",
+      "source": "escape1",
+      "chapter": "c09",
+      "start_frame": 21215,
+      "end_frame": 21455
+    },
+    {
+      "name": "escape2",
+      "source": "escape2",
+      "chapter": "c09",
+      "start_frame": 21455,
+      "end_frame": 21695
+    },
+    {
+      "name": "defense0",
+      "source": "defense0",
+      "chapter": "c09",
+      "start_frame": 21695,
+      "end_frame": 21935
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c09",
+      "start_frame": 21935,
+      "end_frame": 22019
+    },
+    {
+      "name": "chapter10",
+      "source": "young0",
+      "chapter": "c10",
+      "start_frame": 22019,
+      "end_frame": 22139
+    },
+    {
+      "name": "young1",
+      "source": "young1",
+      "chapter": "c10",
+      "start_frame": 22139,
+      "end_frame": 22379
+    },
+    {
+      "name": "growth",
+      "source": "growth",
+      "chapter": "c10",
+      "start_frame": 22379,
+      "end_frame": 22619
+    },
+    {
+      "name": "young2",
+      "source": "young2",
+      "chapter": "c10",
+      "start_frame": 22619,
+      "end_frame": 22859
+    },
+    {
+      "name": "observation",
+      "source": "observation",
+      "chapter": "c10",
+      "start_frame": 22859,
+      "end_frame": 23099
+    },
+    {
+      "name": "young3",
+      "source": "young3",
+      "chapter": "c10",
+      "start_frame": 23099,
+      "end_frame": 23339
+    },
+    {
+      "name": "types0",
+      "source": "types0",
+      "chapter": "c10",
+      "start_frame": 23339,
+      "end_frame": 23579
+    },
+    {
+      "name": "young0",
+      "source": "young0",
+      "chapter": "c10",
+      "start_frame": 23579,
+      "end_frame": 23819
+    },
+    {
+      "name": "types1",
+      "source": "types1",
+      "chapter": "c10",
+      "start_frame": 23819,
+      "end_frame": 24059
+    },
+    {
+      "name": "growth",
+      "source": "growth",
+      "chapter": "c10",
+      "start_frame": 24059,
+      "end_frame": 24299
+    },
+    {
+      "name": "young1",
+      "source": "young1",
+      "chapter": "c10",
+      "start_frame": 24299,
+      "end_frame": 24488
+    },
+    {
+      "name": "chapter11",
+      "source": "squid5",
+      "chapter": "c11",
+      "start_frame": 24488,
+      "end_frame": 24608
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c11",
+      "start_frame": 24608,
+      "end_frame": 24848
+    },
+    {
+      "name": "squid4",
+      "source": "squid4",
+      "chapter": "c11",
+      "start_frame": 24848,
+      "end_frame": 25088
+    },
+    {
+      "name": "light2",
+      "source": "light2",
+      "chapter": "c11",
+      "start_frame": 25088,
+      "end_frame": 25328
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c11",
+      "start_frame": 25328,
+      "end_frame": 25568
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c11",
+      "start_frame": 25568,
+      "end_frame": 25808
+    },
+    {
+      "name": "sources1",
+      "source": "sources1",
+      "chapter": "c11",
+      "start_frame": 25808,
+      "end_frame": 26048
+    },
+    {
+      "name": "squid5",
+      "source": "squid5",
+      "chapter": "c11",
+      "start_frame": 26048,
+      "end_frame": 26288
+    },
+    {
+      "name": "sources2",
+      "source": "sources2",
+      "chapter": "c11",
+      "start_frame": 26288,
+      "end_frame": 26528
+    },
+    {
+      "name": "summary",
+      "source": "summary",
+      "chapter": "c11",
+      "start_frame": 26528,
+      "end_frame": 26768
+    },
+    {
+      "name": "squid0",
+      "source": "squid0",
+      "chapter": "c11",
+      "start_frame": 26768,
+      "end_frame": 27000
+    }
+  ],
+  "source_plates": [
+    "deep0",
+    "deep3",
+    "defense0",
+    "defense1",
+    "defense2",
+    "drift0",
+    "drift1",
+    "drift2",
+    "drift3",
+    "escape0",
+    "escape1",
+    "escape2",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "light0",
+    "light1",
+    "light2",
+    "light3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "shell0",
+    "shell1",
+    "shell2",
+    "shell3",
+    "squid0",
+    "squid1",
+    "squid2",
+    "squid3",
+    "squid4",
+    "squid5",
+    "types0",
+    "types1",
+    "types2",
+    "types3",
+    "young0",
+    "young1",
+    "young2",
+    "young3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
