@@ -34,11 +34,11 @@ Ngưỡng: hình thể/giải phẫu 8, tỉ lệ theo nguồn 8, màu/chất li
 | SV022 | Cá voi sát thủ | Sinh vật | [JSON](../engine/assets/SV022.json) | [PASS kỹ thuật](../previews/SV022.json) | [Trước](qa/before/SV022.jpg) · [Sau](../previews/SV022.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mảng mắt trắng và yên xám tách rõ trên da sẫm có phản quang. Bóng dưới chân vây giữ rõ đường bụng. Đuôi đập dọc, vây lưng đứng, biên mảng mắt còn hơi răng cưa khi nhìn sát. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 5.612 s. [Nguồn](assets/SV022.md). |
 | SV023 | Cá nhà táng | Sinh vật | [JSON](../engine/assets/SV023.json) | [PASS kỹ thuật](../previews/SV023.json) | [Trước](qa/before/SV023.jpg) · [Sau](../previews/SV023.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Trán vuông, hàm dưới hẹp. Ánh lướt trên thân xám làm rõ nếp da, bóng phía dưới còn thấy mắt và mép hàm. Hàng gù đi theo đuôi, nhịp nếp da còn đều. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 5.144 s. [Nguồn](assets/SV023.md). |
 | SV024 | Mực khổng lồ | Sinh vật | [JSON](../engine/assets/SV024.json) | [PASS kỹ thuật](../previews/SV024.json) | [Trước](qa/before/SV024.jpg) · [Sau](../previews/SV024.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Áo dài thuôn, vây sau tròn uốn được, mắt và hai chùy xúc tu tách rõ. Ánh viền dọc áo, bóng dưới tay và hốc mắt không mất chi tiết. Thước không che xúc tu. Từng giác bám vẫn nhỏ ở cảnh toàn. Chưa thử động tác chụp mồi. Kiến trúc và đáy biển N/A vì mực bơi trong cột nước. 5.508 s. [Nguồn](assets/SV024.md). |
-| SV025 | Mực ống khổng lồ Nam Cực | Sinh vật | [JSON](../engine/assets/SV025.json) | [PASS kỹ thuật](../previews/SV025.json) | [Biên bản ảnh](../previews/SV025.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Áo dày và vây rộng, mắt lớn, hai chùy xúc tu có móc vòng đơn giản. Chưa dựng cơ chế móc xoay và số móc/tỉ lệ theo một mẫu Te Papa. [Nguồn](assets/SV025.md). |
-| SV026 | Cá mập hổ | Sinh vật | [JSON](../engine/assets/SV026.json) | [PASS kỹ thuật](../previews/SV026.json) | [Biên bản ảnh](../previews/SV026.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu tù hơn, sọc tối tích hợp thân và đuôi lệch. Sọc còn nhòe theo sắc độ; cần đối chiếu tuổi/độ nhạt và tiết diện hơn. [Nguồn](assets/SV026.md). |
-| SV027 | Cá mập đầu búa | Sinh vật | [JSON](../engine/assets/SV027.json) | [PASS kỹ thuật](../previews/SV027.json) | [Biên bản ảnh](../previews/SV027.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Đầu hai đầu mắt rõ, vây lưng cao và đuôi bất đối xứng. Mảng đầu sắc cạnh và sáng hơn thân, tỉ lệ đầu búa chưa đạt theo mẫu Sphyrna mokarran. [Nguồn](assets/SV027.md). |
-| SV028 | Cá kiếm | Sinh vật | [JSON](../engine/assets/SV028.json) | [PASS kỹ thuật](../previews/SV028.json) | [Biên bản ảnh](../previews/SV028.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Mỏ dài dẹt, đuôi trăng khuyết, vây ngực lượn. Chuyển nối mỏ-vòm và gốc vây vẫn sắc; thiếu bằng chứng tiết diện mẫu Xiphias. [Nguồn](assets/SV028.md). |
-| SV029 | Cá cờ | Sinh vật | [JSON](../engine/assets/SV029.json) | [PASS kỹ thuật](../previews/SV029.json) | [Biên bản ảnh](../previews/SV029.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Vây cờ đưa về đúng phía lưng và có tia, thêm đôi vây bụng kéo dài. Vây cờ còn thấp/ngắn và chưa duyệt chuỗi cụp/mở; màu xanh được cách điệu. [Nguồn](assets/SV029.md). |
+| SV025 | Mực ống khổng lồ Nam Cực | Sinh vật | [JSON](../engine/assets/SV025.json) | [PASS kỹ thuật](../previews/SV025.json) | [Trước](qa/before/SV025.jpg) · [Sau](../previews/SV025.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mắt tách rõ, nếp sáng trên áo đỏ và bóng giữa các tay, thấy đủ chiều dài khi quạt vây. Hai chùy có lúc chồng hình chiếu. Chuyển động móc chỉ minh họa, không kết luận mực chủ động điều khiển từng móc. Kiến trúc và nền đáy N/A vì mực bơi giữa cột nước. 6.537 s. [Nguồn](assets/SV025.md). |
+| SV026 | Cá mập hổ | Sinh vật | [JSON](../engine/assets/SV026.json) | [PASS kỹ thuật](../previews/SV026.json) | [Trước](qa/before/SV026.jpg) · [Sau](../previews/SV026.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Mõm tù, mang có bóng hẹp, dải sáng lưng và bụng kem giữ được vằn khi đổi góc. Thùy đuôi trên dài có khía. Vằn hơi đều, chỉ minh họa cá còn hiện sọc. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 5.148 s. [Nguồn](assets/SV026.md). |
+| SV027 | Cá mập đầu búa | Sinh vật | [JSON](../engine/assets/SV027.json) | [PASS kỹ thuật](../previews/SV027.json) | [Trước](qa/before/SV027.jpg) · [Sau](../previews/SV027.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Ánh sáng xiên làm rõ sống đầu rộng, bóng dưới mắt bên và khía nông. Vây lưng cao cong, đuôi sau có lúc sẫm khi quay xa đèn. Tư thế bơi ngang, chưa thử bơi nghiêng kéo dài. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 5.588 s. [Nguồn](assets/SV027.md). |
+| SV028 | Cá kiếm | Sinh vật | [JSON](../engine/assets/SV028.json) | [PASS kỹ thuật](../previews/SV028.json) | [Trước](qa/before/SV028.jpg) · [Sau](../previews/SV028.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Dải sáng bạc chạy trên mỏ liền thân. Vây và bóng cạnh bụng tách nền khi đuôi đổi hướng. Chóp mỏ rất mảnh khi nhìn chính diện, nên dùng thêm góc chéo. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 4.731 s. [Nguồn](assets/SV028.md). |
+| SV029 | Cá cờ | Sinh vật | [JSON](../engine/assets/SV029.json) | [PASS kỹ thuật](../previews/SV029.json) | [Trước](qa/before/SV029.jpg) · [Sau](../previews/SV029.jpg) | Hình thể 8, Tỉ lệ 8, Màu/chất liệu 8, Máy quay 8, Chuyển động 7, Ánh sáng/bóng 9 | Đạt | Vây xanh mở rõ trên nền tối, mép lưng có bóng và phản sáng nhẹ, mỏ luôn trong khung. Thấy cả chu kỳ cụp, mở và cụp lại. Tia mảnh còn nhiễu nhẹ khi xoay, vây cụp chưa ép sát hẳn. Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước. 6.828 s. [Nguồn](assets/SV029.md). |
 | SV030 | Cá barracuda | Sinh vật | [JSON](../engine/assets/SV030.json) | [PASS kỹ thuật](../previews/SV030.json) | [Biên bản ảnh](../previews/SV030.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Hai vây lưng tách, hàm nhô và răng ra rõ ở pose mở. Răng ngoài nướu và vệt bên còn thô; ảnh chưa đủ căn cứ tỷ lệ mẫu Sphyraena. [Nguồn](assets/SV030.md). |
 | SV031 | Bạch tuộc vòng xanh | Sinh vật | [JSON](../engine/assets/SV031.json) | [PASS kỹ thuật](../previews/SV031.json) | [Biên bản ảnh](../previews/SV031.json) | Hình thể 7; Tỉ lệ theo nguồn 7; Chất liệu/màu 6; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Tám tay thuôn mềm, vòng xanh hiện trên áo và tay. Vòng còn gờ 3D hơi tách khỏi da và giác bố trí minh họa; không coi là mô hình định danh loài. [Nguồn](assets/SV031.md). |
 | SV032 | Tôm bọ ngựa | Sinh vật | [JSON](../engine/assets/SV032.json) | [PASS kỹ thuật](../previews/SV032.json) | [Biên bản ảnh](../previews/SV032.json) | Hình thể 7; Tỉ lệ theo nguồn 6; Chất liệu/màu 7; Chuyển động chưa chấm; Ánh sáng/bóng đổ 7 | Chưa đạt | Mắt có cuống/bậc màu, giáp phân đốt, khớp chi trước gập và đuôi quạt rõ. Tay trước còn quá tròn và chưa chốt một loài Stomatopoda để đối chiếu tỉ lệ. [Nguồn](assets/SV032.md). |
@@ -568,5 +568,55 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV023 --out out/eight2
 node engine/cine3d/tools/test-assets.mjs SV016 SV017 SV018 SV022 SV023 SV011 SV012 SV013 SV014 SV015 SV021 SV024 SV036 SV069 SV071 BC018
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV025
+
+6,304 s dựng lại thân và vòng tay · 6,41 s nới vây, phát hiện tay giao xúc tu · 6,537 s đưa gốc xúc tu vào trong, giảm độ xoắn. Tham chiếu Te Papa, tám tay dài khác nhau (0,85–1,15 m), hai xúc tu cỡ 2,1 m tính cả chùy, 24 móc xoay trong hai hàng mỗi chùy. Mẫu 4,5 m có áo dọc trục chiếm 47,74%. Kiểm 110 tiết diện ngoài gốc chung qua 96 tư thế, khoảng hở giữa các ống tay tối thiểu 0,00469 đơn vị. Chưa kiểm riêng tiếp xúc giác hút. 48800 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 314 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV025.json) cho độ chói trung bình trên chủ thể 111.00–115.31, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.837 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV025 --out out/nine3
+node engine/cine3d/tools/test-assets.mjs SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV026
+
+5,106 s thay thân, sọc, mang và đuôi · 5,152 s đổi nền, góc máy và thước · 5,148 s sửa gốc vây ngực và đèn viền. So hình FAO, cao thân 0,40 trên chiều dài 3,02 đơn vị, vây lưng đầu ở khoảng một phần ba tính từ mõm. Mười khe mang. 96 tư thế cho khoảng dịch ngang chóp đuôi 1,028 đơn vị. Độ đậm của sọc giảm theo tuổi, không dùng mẫu để xác định tuổi. 34976 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV026.json) cho độ chói trung bình trên chủ thể 107.22–119.40, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.775 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV026 --out out/nine3
+node engine/cine3d/tools/test-assets.mjs SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV027
+
+4,93 s dựng lại đầu và mắt · 4,774 s chỉnh độ cong vây và thước · 5,588 s đặt lại gốc vây, tăng tách nền. Chọn dáng trưởng thành, bờ trước gần thẳng, có khía giữa. Bề ngang phần đầu 24,71% chiều dài toàn mẫu, trong khoảng 23–27% tham khảo. Mười khe mang. Chóp đuôi dịch ngang 1,028 đơn vị qua 96 tư thế. 40784 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV027.json) cho độ chói trung bình trên chủ thể 109.26–124.70, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.843 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV027 --out out/nine3
+node engine/cine3d/tools/test-assets.mjs SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV028
+
+3,965 s dựng mỏ liền, sửa hàm dưới · 3,863 s đổi đuôi và nền tối, vây hậu môn rõ hơn · 4,731 s tăng phản sáng mỏ và đổi gốc vây. Dáng trưởng thành với mỏ dài dẹt và không có vây bụng, thùy đuôi gần đối xứng. Tỉ lệ ngang trên cao ở tiết diện z≈1,14 là 2,99 trong mẫu. Đây là lựa chọn tạo hình theo dạng bầu dục dẹt. Dịch ngang chóp đuôi 0,778 đơn vị qua 96 tư thế. 34032 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV028.json) cho độ chói trung bình trên chủ thể 99.48–111.15, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.778 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV028 --out out/nine3
+node engine/cine3d/tools/test-assets.mjs SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+### QA SV029
+
+4,876 s dựng mỏ tròn, hai vây bụng và vây cờ · 5,128 s giảm gợn trên màng và đổi nền · 6,828 s đổi độ sáng mỏ, gốc vây và góc trên. Tỉ lệ ngang trên cao của mỏ ở z≈1,14 là 0,997. Hai vây bụng dài. Chiều cao vây cờ trong mẫu từ 0,115 khi cụp tới 0,606 khi mở, vượt chiều cao thân 0,336. Đo mở và khép ở 0, 1 và 1,96 giây trong cả hai động tác. Dịch ngang chóp đuôi 0,778 đơn vị. 45360 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 288 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV029.json) cho độ chói trung bình trên chủ thể 95.51–109.99, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.765 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV029 --out out/nine3
+node engine/cine3d/tools/test-assets.mjs SV025 SV026 SV027 SV028 SV029 SV024 SV021 SV022 SV023 SV016 SV017 SV018 SV030 SV036 SV051
 node engine/cine3d/ocean/test-ocean.mjs
 ```

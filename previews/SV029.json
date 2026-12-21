@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 2.189,
+  "elapsed_sec": 6.828,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    16308,
-    16308,
-    16308,
-    16308,
-    16308,
-    16308
+    45360,
+    45360,
+    45360,
+    45360,
+    45360,
+    45360
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4737228495547582,
+      0.5623706164207073
+    ],
+    "area": [
+      1105,
+      4259
+    ],
+    "meanEncodedLuma": [
+      95.5084338339476,
+      109.99229619526218
+    ],
+    "maxFrameLumaStep": 1.7568210988009696,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Vây cờ đưa về đúng phía lưng và có tia, thêm đôi vây bụng kéo dài. Vây cờ còn thấp/ngắn và chưa duyệt chuỗi cụp/mở; màu xanh được cách điệu.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7653068213619012
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Vây xanh mở rõ trên nền tối, mép lưng có bóng và phản sáng nhẹ, mỏ luôn trong khung. Thấy cả chu kỳ cụp, mở và cụp lại. Tia mảnh còn nhiễu nhẹ khi xoay, vây cụp chưa ép sát hẳn.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV029.jpg",
+  "rounds": [
+    "4,876 s dựng mỏ tròn, hai vây bụng và vây cờ",
+    "5,128 s giảm gợn trên màng và đổi nền",
+    "6,828 s đổi độ sáng mỏ, gốc vây và góc trên"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "aef9ea91c42ef7fab711abb3cc20598f2a1b6260165ba745e316624491a67f87",
+    "mean_luma_0_12_23": [
+      44.883,
+      47.959,
+      46.353
+    ],
+    "max_mean_luma_step": 0.385,
+    "pixels_luma_lt_3": 50,
+    "pixels_any_channel_ge_250": 0
+  }
 }

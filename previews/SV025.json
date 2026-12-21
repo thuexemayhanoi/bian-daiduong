@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.672,
+  "elapsed_sec": 6.537,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    45088,
-    45088,
-    45088,
-    45088,
-    45088,
-    45088
+    48800,
+    48800,
+    48800,
+    48800,
+    48800,
+    48800
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 7,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4456529696768158,
+      0.5609588111439274
+    ],
+    "area": [
+      1970,
+      4161
+    ],
+    "meanEncodedLuma": [
+      111.00496376068406,
+      115.31080231604439
+    ],
+    "maxFrameLumaStep": 0.7987465091057402,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Áo dày và vây rộng, mắt lớn, hai chùy xúc tu có móc vòng đơn giản. Chưa dựng cơ chế móc xoay và số móc/tỉ lệ theo một mẫu Te Papa.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8367715236815696
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mắt tách rõ, nếp sáng trên áo đỏ và bóng giữa các tay, thấy đủ chiều dài khi quạt vây. Hai chùy có lúc chồng hình chiếu. Chuyển động móc chỉ minh họa, không kết luận mực chủ động điều khiển từng móc.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì mực bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV025.jpg",
+  "rounds": [
+    "6,304 s dựng lại thân và vòng tay",
+    "6,41 s nới vây, phát hiện tay giao xúc tu",
+    "6,537 s đưa gốc xúc tu vào trong, giảm độ xoắn"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "d17f4631782663bc4c0552c56c7e4ed6a29964400ab439f38b971c6668f1810f",
+    "mean_luma_0_12_23": [
+      61.737,
+      62.003,
+      62.312
+    ],
+    "max_mean_luma_step": 0.0421,
+    "pixels_luma_lt_3": 1184,
+    "pixels_any_channel_ge_250": 0
+  }
 }

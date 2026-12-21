@@ -1264,109 +1264,259 @@ function architeuthis(g,upd){
  });
  for(const fn of upd)fn(0,0);
 }
-function livingGiantSquid(d,g,upd){
- const stout=d.variant==='colossal';
- const root=joint(g), flesh=mat('#a36768',{roughness:.62,side:T.DoubleSide}), skin=mat('#a56262',{roughness:.57,vertexColors:true,side:T.DoubleSide}), thin=mat('#98636d',{roughness:.63,side:T.DoubleSide,transparent:true,opacity:.86});
- spindle(root,skin,stout?[[-1.03,0,0],[-.862,.224,.201],[-.637,.326,.298],[-.396,.399,.328],[-.168,.404,.327],[-.007,.323,.281],[.123,.233,.221]]:[[-1.257,0,0],[-1.067,.164,.148],[-.79,.249,.212],[-.407,.310,.265],[-.193,.294,.238],[-.007,.257,.213],[.123,.208,.198]],40);
- ell(root,flesh,[0,-.011,.197],[.212,.193,.261]);
- for(const s of [-1,1]){
-  ell(root,mat('#c48b84',{roughness:.53}),[s*.172,.043,.237],[.076,.098,.102]);ell(root,eye,[s*(stout?.221:.219),.042,.239],[stout?.069:.057,stout?.093:.073,stout?.088:.076]);
-  ell(root,ivory,[s*.247,.064,.272],[.013,.016,.013]);
-  const f=joint(root,s*(stout?.233:.172),.014,stout?-.615:-.785);if(stout)f.scale.set(1.38,1.27,1.13);
-  staticWeb(f,thin,[[0,.026,.203],[s*.192,.029,.112],[s*.305,.031,-.158],[s*.267,.017,-.293],[s*.133,.003,-.398],[0,-.009,-.419]],[0,1,5,1,2,5,2,3,4,2,4,5]);
-  line(f,flesh,[[0,.026,.203],[s*.192,.029,.112],[s*.305,.031,-.158],[s*.267,.017,-.293],[s*.133,.003,-.398]],.012,15);
-  upd.push((t,q)=>{f.rotation.z=s*.20*Math.sin(t*3.7)*q;});
+// Mesonychoteuthis. The two longer tentacles occupy gaps in the arm crown.
+function colossalSquid(d,g,upd){
+ const skin=mat('#ac625c',{roughness:.5}),edge=mat('#824542'),sucker=mat('#c38a75');
+ const wing=mat('#a4544d',{roughness:.57,side:T.DoubleSide});
+ const mantle=deepLoft(g,mat('#ffffff',{vertexColors:true,roughness:.51}),[
+  [-2.4,0,0,0],[-2.35,.116,.105,0],[-2.21,.21,.18,0],[-1.96,.28,.26,0],
+  [-1.68,.354,.313,0],[-1.38,.443,.376,0],[-1.14,.518,.431,0],[-.86,.526,.464,0],
+  [-.65,.484,.435,0],[-.48,.397,.358,0],[-.38,.336,.315,0],[-.35,.34,.32,0],[-.34,0,0,0]]);
+ mantle.name='colossal-mantle';
+ const colors=[],p=mantle.geometry.attributes.position;
+ for(let i=0;i<p.count;i++){
+  const c=new T.Color('#9e4b47').lerp(new T.Color('#c08376'),.38-.55*p.getY(i)+.131*Math.sin(i*27.791));
+  colors.push(c.r,c.g,c.b);
  }
+ mantle.geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+ ell(g,skin,[0,-.022,-.196],[.277,.269,.336]);
+ ell(g,edge,[0,-.24,-.348],[.091,.104,.2]);
+ for(const s of [-1,1]){
+  ell(g,edge,[s*.221,.016,-.135],[.122,.153,.157]);
+  ell(g,mat('#a47a6e'),[s*.277,.018,-.127],[.101,.133,.139]);
+  ell(g,eye,[s*.315,.018,-.116],[.074,.114,.12]);
+  ell(g,ivory,[s*.381,.052,-.094],[.012,.016,.016]);
+  const fin=taperedSkin(g,wing,(u,a,t,q)=>{
+   const w=.526*Math.sin(Math.PI*u)**.62;
+   const x=(.052+.182*u+w*(1+Math.cos(a))*.88)*s;
+   const flex=q*.133*x*x*Math.sin(3*t-4*u);
+   return [x,.045+.091*w*Math.sin(a)+flex-.041*x*x,-2.357+1.14*u];
+  },46,30);
+  fin.mesh.name='colossal-fin';upd.push(fin.sample);
+ }
+ const cup=new T.TorusGeometry(.016,.005,5,10),claw=mat('#703833'),hooks=[];
  for(let i=0;i<10;i++){
-  const A=i>=8?3.74+(i-8)*1.43:2*Math.PI*i/8, long=i>=8,len=long?(stout?1.11:1.75):stout?.73:.630;
-  const f=(u,t,q)=>[(.139+(long?.24:.17)*u)*Math.cos(A)+.048*u*Math.sin(t*3.8+i+u*4),(.135+u*.23)*Math.sin(A)+.08*q*u*Math.sin(t*3.52+u*5.1+i*.42),.356+len*u-(long?.13:.065)*u*u];
-  const a=taperedSkin(root,flesh,(u,ang,t,q)=>{const x=f(u,t,q),r=.002+(long?(stout?.038:.028):(stout?.057:.047))*(1-u)**.64;return[x[0]+r*Math.cos(ang),x[1]+r*Math.sin(ang),x[2]];},32,12);
-  const knobs=[];
+  const long=i>=8,a=long?Math.PI*(i===8?1.375:1.625):Math.PI*i/4;
+  const len=long?1.925:[.85,.93,1,1.09,1.15,1.04,.98,.91][i];
+  const rad=u=>long?.028+.012*(1-u):.002+.068*(1-u)**.68;
+  const center=(u,t,q)=>{
+   const r=(long?.085:.207)+u*(long?.427:.272)+q*u*.116*Math.sin(3.21*t-6*u+a);
+   const b=a+.09*u*q*Math.sin(t*2.91-3*u+a);
+   return new T.Vector3(r*Math.cos(b),r*Math.sin(b),len*u-.01);
+  };
+  const arm=taperedSkin(g,skin,(u,b,t,q)=>{
+   const p=center(u,t,q),r=rad(u);
+   return [p.x-r*Math.sin(b),p.y+r*Math.cos(b),p.z];
+  },46,14);
+  arm.mesh.name=long?'tentacle':'short-arm';
+  const mounts=[];
   if(long){
-   const club=ell(root,flesh,[0,0,0],[.043,.056,.148]);knobs.push([club,.965]);
-   for(let j=0;j<11;j++){const cup=ell(root,mat('#b6172c',{roughness:.63}),[0,0,0],[.013,.009,.012]);knobs.push([cup,.881+.01*j,j%2?-.021:.020]);}if(stout)for(let j=0;j<10;j++){const hooks=make(root,new T.TorusGeometry(.019,.005,5,9,Math.PI*1.28),ivory);hooks.rotation.y=(j%2)*1.37;knobs.push([hooks,.888+.01*j,j%2?-.025:.024]);}
-  }else for(let j=0;j<6;j++)knobs.push([ell(root,thin,[0,0,0],[.018,.013,.017]),.23+.118*j,-.017]);
+   const club=joint(g);club.name='tentacle-club';
+   ell(club,skin,[0,0,.038],[.068,.079,.163]);
+   // Local -Y faces the midline. Hooks rotate about their stalks.
+   for(const side of [-1,1])for(let j=0;j<12;j++){
+    const z=(j-5.5)*.016+.038,y=-.074*Math.sqrt(1-((z-.038)/.163)**2);
+    const stalk=joint(club,side*.021,y,z);stalk.name='swivel';
+    line(stalk,ivory,[[0,.007,0],[0,-.018,0],[.009,-.029,0],[.017,-.028,0]],.004,6);
+    hooks.push([stalk,side,j]);
+    const rim=make(club,cup,sucker,[side*.05,y*.69,z]);rim.scale.setScalar(.45);
+    rim.rotation.x=Math.PI/2;
+   }
+   mounts.push([club,1]);
+  }else{
+   for(let j=0;j<12;j++){
+    const u=.118+.065*j,r=rad(u),node=joint(g);
+    for(const side of [-1,1]){
+     if(j>=4&&j<=8){
+      line(node,claw,[[side*.32*r,-.81*r,0],[side*.32*r,-1.3*r,0],[side*.32*r,-1.51*r,-.014],[side*.32*r,-1.43*r,-.022]],.005,5);
+     }else{
+      const m=make(node,cup,sucker,[side*.35*r,-.93*r,0]);
+      m.scale.setScalar(r*14);m.rotation.x=Math.PI/2;
+     }
+    }
+    mounts.push([node,u]);
+   }
+  }
   upd.push((t,q)=>{
-   a.sample(t,q);for(const [obj,u,dx] of knobs){const p=f(u,t,q);obj.position.set(p[0]+(dx??0),p[1]+(dx===undefined?0:-.036),p[2]);}
+   arm.sample(t,q);
+   for(const [m,u] of mounts){
+    const p=center(u,t,q);m.position.copy(p);m.rotation.z=Math.atan2(p.y,p.x)-Math.PI/2;
+   }
   });
  }
- upd.push((t,q)=>{root.rotation.z=.048*Math.sin(t*3.1);});
+ upd.push((t,q)=>{
+  for(const [m,s,j] of hooks)m.rotation.y=s*(.4+q*.53*Math.sin(3*t-.42*j));
+  mantle.scale.y=1+.025*Math.sin(3.21*t);
+ });
 }
-function livingStreamFish(d,g,upd) {
- const f=d.variant,tiger=f==='tiger',hammer=f==='hammer',sail=f==='sail',shark=tiger||hammer;
- const r=joint(g), w=tiger?.292:hammer?.226:sail?.180:.22,h=tiger?.259:hammer?.225:sail?.210:.247;
- const model=mat('#e4dfcc',{vertexColors:true,side:T.DoubleSide,roughness:.55}), fins=mat(shark?'#70818a':sail?'#516b8b':'#526b80',{side:T.DoubleSide,roughness:.62});
- const membrane=mat(sail?'#3765a1':'#6496a6',{side:T.DoubleSide,transparent:true,opacity:.79,roughness:.60});
- const marks=mat('#303940'), face=mat(tiger?'#748187':'#647589');
- const fin=joint(r,0,0,.210);
- let endpoints=[[-1.26,0,0],[-1.09,w*.18,h*.22],[-.86,w*.27,h*.33],[-.66,w*.51,h*.58],[-.42,w*.79,h*.86],[-.19,w*.95,h*.96],[.09,w,h],[.34,w*.95,h*.92],[.60,w*.87,h*.78],[.80,w*.69,h*.54,.018],[.97,w*.44,h*.33,.034],[1.04,0,0,.047]];
- if(tiger)endpoints=endpoints.slice(0,-3).concat([[.74,w*.88,h*.67,.011],[.89,w*.71,h*.44,.031],[.99,w*.42,h*.27,.028],[1.035,0,0,.025]]);
- if(hammer)endpoints=endpoints.slice(0,-2).concat([[.86,w*.60,h*.43,.042],[1.013,.045,.047,.047]]);
- const pts=[];
- for(let j=0;j<endpoints.length-1;j++){
-  const a=endpoints[j],b=endpoints[j+1];
-  for(let i=0;i<4;i++){
-   pts.push(Array.from({length:4},(_,k)=>(a[k]??0)*(1-i/4)+(b[k]??0)*i/4));
-  }
+// Normalized tail-to-nose profiles. Keep the bill continuous with the skull.
+function livingStreamFish(d,g,upd){
+ const tiger=d.variant==='tiger',hammer=d.variant==='hammer',sail=d.variant==='sail',shark=tiger||hammer;
+ const w=tiger?.24:hammer?.177:sail?.133:.175,h=tiger?.2:hammer?.178:sail?.168:.218;
+ const stations=[[-1.233,0,0,0],[-1.17,.041,.043,0],[-1.025,.055,.063,0],[-.86,w*.36,h*.46,.004],[-.64,w*.55,h*.636,.008],
+  [-.36,w*.79,h*.841,.009],[-.105,w*.94,h*.975,.007],[.14,w,h,0],[.36,.97*w,.978*h,-.005],
+  [.54,.88*w,.874*h,-.006],[.69,.8*w,.713*h,-.003]];
+ if(tiger)stations.push([.854,.168,.102,.002],[.97,.128,.062,.014],[1.027,.078,.035,.018],[1.065,0,0,.021]);
+ else if(hammer)stations.push([.78,.131,.094,.004],[.918,.08,.043,.031],[.975,0,0,.027]);
+ else stations.push([.79,w*.596,h*.452,.006],[.906,.058,.052,.012],[1,sail?.028:.055,sail?.028:.021,.019],
+  [1.14,sail?.021:.048,sail?.021:.016,.023],[1.425,sail?.012:.031,.011,.025],[sail?1.617:1.952,0,0,.026]);
+ const path=new T.CatmullRomCurve3(stations.map(([,x,y,c])=>new T.Vector3(x,y,c)),false,'catmullrom',.46);
+ function at(z){
+  let k=0;
+  while(k<stations.length-2&&z>stations[k+1][0])k++;
+  return path.getPoint((k+T.MathUtils.clamp((z-stations[k][0])/(stations[k+1][0]-stations[k][0]),0,1))/(stations.length-1));
  }
- pts.push(endpoints.at(-1));const surface=spindle(r,model,pts,48);
- const p=surface.geometry.attributes.position,c=surface.geometry.attributes.color;
- const lower=new T.Color(shark?'#e4d9bc':'#ccdbdc'),dorsum=new T.Color(tiger?'#6a7979':hammer?'#758787':'#295673'), bars=new T.Color('#485651'), col=new T.Color();
+ const end=stations.at(-1)[0],N=164,S=58;
+ const hide=mat('#ffffff',{vertexColors:true,roughness:shark?.57:.421,metalness:shark?.02:.21});
+ const fins=mat(tiger?'#56676d':hammer?'#655f58':sail?'#3c536e':'#4b6069',{side:T.DoubleSide,roughness:.62});
+ const side=new T.Color(shark?'#adb0a0':'#98adbc'),back=new T.Color(tiger?'#3f5159':hammer?'#635e50':sail?'#123664':'#1c344e');
+ const belly=new T.Color(shark?'#d2c8b2':'#c7ccc8'),dark=new T.Color('#27343b'),blue=new T.Color('#5082ae');
+ const trunk=taperedSkin(g,hide,(u,a)=>{
+  const z=T.MathUtils.lerp(-1.233,end,u),b=at(z);
+  return [-b.x*Math.sin(a),b.z+b.y*Math.cos(a),z];
+ },N,S).mesh;
+ trunk.name='pelagic-skin';
+ const p=trunk.geometry.attributes.position,colors=[];
  for(let i=0;i<p.count;i++){
-  const x=p.getX(i),y=p.getY(i),z=p.getZ(i);
-  col.lerpColors(lower,dorsum,Math.max(0,Math.min(1,.54+y*3.6)));
-  if(tiger&&y>-.052&&z<.46&&z>-.91){
-   const rag=.041*Math.sin(y*42)+.030*Math.sin(y*79+z*14);const gate=Math.sin((z+2*y+rag)*36);
-   if(gate>.54)col.lerp(bars,Math.min(.84,(y+.085)*3.9));
+  const z=p.getZ(i),y=p.getY(i),c=Math.cos(i%S*2*Math.PI/S);
+  const color=side.clone().lerp(back,T.MathUtils.smoothstep(c,-.36,.63)).lerp(belly,T.MathUtils.smoothstep(-c,.24,.75));
+  if(tiger&&z<.543&&z>-.978){
+   const band=.5+.5*Math.cos(51*z+1.8*Math.sin(y*17+z*4)+.45*Math.sin(58*y+31*z));
+   const fade=T.MathUtils.smoothstep(c+.23*Math.sin(z*12),-.25,.51);
+   color.lerp(dark,.84*fade*T.MathUtils.smoothstep(band,.51,.95));
   }
-  c.setXYZ(i,col.r,col.g,col.b);
+  if(sail&&z<.463&&z>-.899)color.lerp(blue,.78*Math.max(0,Math.cos(92*z-2*y))**3*(1-c*c));
+  if(!shark)color.lerp(side,.58*T.MathUtils.smoothstep(z,.829,1.217));
+  color.multiplyScalar(1+.031*Math.sin(216*z+4*c)+.023*Math.cos(i*1.74));
+  colors.push(color.r,color.g,color.b);
  }
- c.needsUpdate=true;
+ trunk.geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+ const mouth=mat('#352d2a'),gill=mat('#343437'),iris=mat(shark?'#908f80':'#6c97ac');
+ const flank=(z,y)=>{
+  const b=at(z);return b.x*Math.sqrt(Math.max(0,1-((y-b.z)/b.y)**2));
+ };
  if(hammer){
-  for(const s of [-1,1]){
-   const t=joint(r,s*.010,.041,.815);
-   // Bilateral head is a continuous broad blade, not a floating capsule.
-   staticWeb(t,face,[[0,-.052,-.09],[s*.34,-.025,-.126],[s*.491,-.019,-.052],[s*.508,.016,.108],[s*.371,.035,.193],[s*.092,.046,.202],[0,.039,.19],[s*.27,.062,.064]],
-   [0,1,7,1,2,7,2,3,7,3,4,7,4,5,7,5,6,7,6,0,7,0,6,1,1,6,2,2,6,5,2,5,3,3,5,4]);
-   ell(t,eye,[s*.494,.013,.089],[.027,.035,.029]);ell(t,ivory,[s*.514,.028,.102],[.007,.009,.007]);
-   line(t,marks,[[s*.147,.015,.207],[s*.236,.015,.199],[s*.292,.019,.193]],.006,12);
+  const head=taperedSkin(g,mat('#ffffff',{vertexColors:true,roughness:.57,side:T.DoubleSide}),(u,a)=>{
+   const l=2*u-1,k=Math.abs(l),edge=Math.sqrt(1-k**11);
+   const nose=1.067-.041*k*k-.024*Math.exp(-120*k*k)-.014*Math.exp(-260*(k-.76)**2);
+   const rear=.814-.079*Math.exp(-32*l*l)+.025*Math.sin(3*k);
+   return [.374*l,.029+.062*edge*Math.sin(a),(nose+rear)/2+.5*(nose-rear)*edge*Math.cos(a)];
+  },78,36).mesh;
+  head.name='cephalofoil';
+  const shade=[];
+  for(let i=0;i<head.geometry.attributes.position.count;i++){
+   const k=Math.sin(i%36*Math.PI/18);
+   const color=side.clone().lerp(back,T.MathUtils.smoothstep(k,-.36,.63)).lerp(belly,T.MathUtils.smoothstep(-k,.24,.75));
+   shade.push(color.r,color.g,color.b);
   }
- } else for(const s of [-1,1]){
-  ell(r,eye,[s*w*.694,h*.24,.737],[.023,.028,.032]);ell(r,ivory,[s*w*.771,h*.29,.749],[.006,.008,.007]);
- }
- if(!shark){
-  spindle(r,mat(sail?'#51738d':'#557f91',{side:T.DoubleSide}),[[.787,.095,.051,.023],[1.051,sail?.054:.075,.038,.041],[1.209,sail?.036:.062,sail?.031:.016,.049],[1.57,sail?.019:.032,sail?.019:.014,.047],[sail?1.689:1.946,.001,.001,.041]],25);
-  if(sail)for(const s of [-1,1]){
-   const v=joint(r,s*.080,-.123,.31);line(v,fins,[[0,0,0],[s*.027,-.063,-.24],[s*.073,-.075,-.435],[s*.079,-.071,-.659]],.009,20);
-   for(let j=0;j<9;j++)ell(r,mat('#5e89ae',{roughness:.57}),[s*.146,-.018,.36-j*.075],[.019,.022,.012]);
-   upd.push((t,q)=>{v.rotation.z=s*.11*Math.sin(t*3.1)*q;});
-  }
+  head.geometry.setAttribute('color',new T.Float32BufferAttribute(shade,3));
  }
  for(const s of [-1,1]){
-  const z=shark?.795:.833;
-  line(r,marks,[[s*w*.077,-h*.29,z+.198],[s*w*.438,-h*.38,z+.089],[s*w*.68,-h*.30,z-.039]],.011,13);
-  if(shark)for(let i=0;i<5;i++){
-   const z=.36-i*.042;line(r,marks,[[s*w*.792,h*.296,z],[s*w*.968,h*.043,z+.014],[s*w*.867,-h*.42,z+.035]],.009,13);
+  const z=hammer?.954:tiger?.895:.71,y=hammer?.032:tiger?.038:.03;
+  const x=hammer?.362:flank(z,y),r=shark?.024:.04;
+  ell(g,iris,[s*x,y,z],[r*.82,r*1.12,r*1.15]);
+  ell(g,eye,[s*(x+.011),y,z],[r*.69,r*.82,r*.82]);
+  ell(g,ivory,[s*(x+.011+.64*r),y+r*.26,z+.21*r],[.004,.005,.005]);
+  if(hammer)line(g,mouth,[[s*.261,.018,1.039],[s*.286,.008,1.028],[s*.301,0,1.014]],.004,8);
+  if(!shark){
+   if(s===1)deepLoft(g,mat('#a0a6a1'),[[.598,0,0,-.054],[.69,.108*w/.15,.054,-.064],[.846,.059,.033,-.061],[.998,.023,.014,-.041],[sail?1.141:1.026,0,0,-.036]]).name='lower-jaw';
+   line(g,mouth,[[s*flank(.634,-.046),-.046,.634],[s*flank(.79,-.021),-.021,.79],[s*.046,-.018,.93]],.006,12);
+  }else{
+   const pts=[];
+   for(let k=0;k<=15;k++){
+    const u=k/15,z=(hammer?.854:.959)-u*u*(hammer?.153:.212),b=at(z);
+    pts.push([s*b.x*.882*u,b.z-b.y*Math.sqrt(1-(u*.882)**2),z]);
+   }
+   line(g,mouth,pts,.008,18);
   }
-  const f0=joint(r,s*w*.722,-h*.41,.29);
-  staticWeb(f0,fins,[[0,.002,.125],[s*.233,-.051,.051],[s*(shark?.551:.333),-.134,-.191],[s*.311,-.098,-.293],[s*.16,-.036,-.292],[0,-.005,-.204]],[0,1,5,1,4,5,1,2,3,1,3,4]);
-  upd.push((t,q)=>{f0.rotation.z=s*.12*Math.sin(t*4.3)*q;});
+  for(let i=0;i<(shark?5:1);i++){
+   const pts=[];
+   for(let k=0;k<=10;k++){
+    const a=k/10,y=h*(.32-.879*a),z=(shark?.551:.442)-.038*i+.051*(a-.325)**2;
+    pts.push([s*flank(z,y),y,z]);
+   }
+   line(g,gill,pts,shark?.005:.004,12).name='operculum-or-slit';
+  }
+  const pec=taperedSkin(g,fins,(u,a)=>{
+   const shape=(1-u)**.72*(1-.28*Math.sin(u*Math.PI)),span=shark?.392:.195;
+   return [s*(w*.616+span*u),-.28*h-(shark?.262:.282)*u**1.26+.029*shape*Math.sin(a),
+    .269-(shark?.202:.382)*u**1.38+.161*shape*Math.cos(a)];
+  },31,16).mesh;pec.name='pectoral';
+  if(shark)taperedSkin(g,fins,(u,a)=>[s*(.065+.118*u),-.087-.133*u+.018*(1-u)*Math.sin(a),
+    -.466-.174*u**1.48+.112*(1-u)**.66*Math.cos(a)],24,14).mesh.name='pelvic';
+  if(sail)line(g,fins,[[s*.062,-.113,.284],[s*.1,-.182,.091],[s*.121,-.222,-.212],[s*.126,-.225,-.527]],.008,24).name='pelvic';
  }
+ // Curved dorsal/anal profiles and asymmetric caudal lobes.
+ function blade(name,z,y,reach,sweep,width,thickness,curve){
+  const m=taperedSkin(g,fins,(u,a)=>{
+   const k=(1-u)**.68*(1-curve*Math.sin(Math.PI*u));
+   return [thickness*k*Math.sin(a),y+u*reach,z-sweep*u**1.42+k*width*Math.cos(a)];
+  },32,22).mesh;
+  m.name=name;
+ }
+ if(!sail)blade('first-dorsal',shark?.068:.249,h*.76,hammer?.522:tiger?.281:.444,hammer?.214:tiger?.19:.153,shark?.273:.238,.033,hammer?.41:.25);
+ blade('second-dorsal',-.786,.059,hammer?.167:shark?.106:.072,.104,.104,.014,.34);
+ if(!shark)blade('first-anal',-.544,-.091,-.20,.117,.128,.014,.28);
+ blade('last-anal',-.836,-.045,hammer?-.142:shark?-.083:-.06,.102,.091,.013,.27);
+ for(const s of [-1,1]){
+  const height=shark?s===1?.394:.278:sail?.43:.49;
+  const sweep=shark?s===1?.74:.316:.324;
+  const tail=taperedSkin(g,fins,(u,a)=>{
+   const notch=shark&&s===1?.38*Math.exp(-640*(u-.862)**2):0;
+   const width=shark?.203*(1-u)**.62*(1-.18*Math.sin(2*Math.PI*u)-notch):.138*(1-u)**.74*(1-.18*Math.sin(2*Math.PI*u));
+   const z=-1.218-sweep*(shark?u:u**1.28)+(shark?0:.051*(1-u));
+   return [.032*(1-u)*Math.sin(a),s*height*u,z+width*Math.cos(a)];
+  },54,18).mesh;
+  tail.name='caudal-lobe';
+ }
+ // Keep the skin and all fin roots on one travelling wave, including the sail.
+ const mobile=[];
+ g.traverse(o=>{
+  if(!o.isMesh||o.position.lengthSq()>0)return;
+  const a=o.geometry.attributes.position;
+  if(o.geometry.boundingBox===null)o.geometry.computeBoundingBox();
+  if(o.geometry.boundingBox.min.z<0)mobile.push([o,a,a.array.slice()]);
+ });
+ const sway=(t,q,z)=>(shark?.22:.165)*q*Math.max(0,.21-z)**1.53*Math.sin(t*(shark?3.6:5.76)+2.24*z);
+ upd.push((t,q)=>{
+  for(const [m,p,base] of mobile){
+   for(let i=0;i<p.count;i++){
+    const z=base[3*i+2];
+    p.setX(i,base[3*i]+sway(t,q,z));
+    if(m.name==='pectoral')p.setY(i,base[3*i+1]+.048*q*Math.sin(t*3.27)*Math.max(0,Math.abs(base[3*i])-w));
+   }
+   p.needsUpdate=true;m.geometry.computeVertexNormals();m.geometry.computeBoundingSphere();m.geometry.computeBoundingBox();
+  }
+ });
  if(sail){
-  const base=[[0,.151],[.019,.237],[-.069,.465],[-.125,.622],[-.266,.735],[-.416,.754],[-.557,.707],[-.674,.622],[-.763,.494],[-.834,.375],[-.916,.174],[-1.062,.047]];
-  const web=panel(fin,membrane,base.concat([[-.995,.035],[-.672,.106],[-.30,.176],[-.106,.159]]));web.rotation.y=-Math.PI/2;
-  for(let i=2;i<=10;i++){
-   const [z,y]=base[i];line(fin,mat('#698cb5',{side:T.DoubleSide,roughness:.70}),[[.008,.155+i*.001,z+.079],[.010,y*.68,z+.037],[0,y,z]],.0060,12);
+  const cloth=mat('#ffffff',{vertexColors:true,side:T.DoubleSide,roughness:.64});
+  const pos=[],idx=[],color=[],columns=160,rows=38;
+  for(let i=0;i<=columns;i++)for(let j=0;j<=rows;j++){
+   const u=i/columns,v=j/rows,k=i*(rows+1)+j;
+   if(i&&j)idx.push(k-rows-2,k-1,k,k-rows-2,k,k-rows-1);
+   pos.push(0,0,0);
+   const paint=new T.Color('#1e3c69').lerp(new T.Color('#5387b1'),.31+.27*v+.20*Math.cos(80*Math.PI*u));
+   if(i%4===2&&(j+Math.floor(i/4)*5)%6===0)paint.multiplyScalar(.17);
+   color.push(paint.r,paint.g,paint.b);
   }
-  upd.push((t,q,act)=>{fin.scale.y=(act==='attack_surge'?.88:.66)+.19*Math.sin(t*2.97);});
- }else{
- const a=panel(r,fins,[[-.101,.17],[-.156,hammer?.91:shark?.64:.454],[-.323,hammer?.72:.465],[-.41,.33],[-.593,.177],[-.699,.152]]);a.rotation.y=Math.PI/2;
- panel(r,fins,[[-.733,.077],[-.799,.219],[-.908,.172],[-1.031,.082]]).rotation.y=Math.PI/2;
+  const geo=new T.BufferGeometry(),p=new T.Float32BufferAttribute(pos,3);
+  geo.setAttribute('position',p);geo.setIndex(idx);geo.setAttribute('color',new T.Float32BufferAttribute(color,3));
+  make(g,geo,cloth).name='sail';
+  const pose=(t,q)=>{
+   const raise=.19+.81*(.5-.5*Math.cos(Math.PI*t));
+   for(let i=0;i<=columns;i++){
+    const u=i/columns,z=.491-1.18*u,b=at(z);
+    const length=(.34+.269*Math.sin(u*3.26)**2)*(1-u**5)**.8+.008;
+    for(let j=0;j<=rows;j++){
+     const v=j/rows,zz=z-v*length*(.101+.65*(1-raise));
+     p.setXYZ(i*(rows+1)+j,sway(t,q,zz)+v*.0022*Math.sin(80*Math.PI*u),
+      b.z+b.y-.016+v*length*raise,zz);
+    }
+   }
+   p.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingBox();geo.computeBoundingSphere();
+  };
+  pose(0,0);upd.push(pose);
  }
- const t=joint(r,0,0,-1.148);
- const blade=shark?[[.078,.022],[-.123,.124],[-.377,.415],[-.522,.448],[-.387,.089],[-.284,-.040],[-.349,-.243],[-.321,-.341],[-.234,-.223],[-.043,-.091],[.07,-.045]]:[[.068,.023],[-.115,.113],[-.378,.413],[-.481,.568],[-.439,.329],[-.327,.091],[-.204,.007],[-.341,-.173],[-.442,-.449],[-.442,-.508],[-.302,-.308],[-.078,-.107],[.065,-.032]];
- panel(t,fins,blade).rotation.y=-Math.PI/2;
- upd.push((x,q)=>{t.rotation.y=.37*q*Math.sin(x*(shark?3.25:5.33));r.rotation.z=.06*Math.sin(x*(shark?2.35:3.11));});
 }
 function livingBarracuda(d,g,upd){
  const r=joint(g),skin=mat('#bdd2c5',{side:T.DoubleSide,vertexColors:true,roughness:.48}),fin=mat('#658482',{side:T.DoubleSide,roughness:.64}), lip=mat('#8da29b'), dark=mat('#3a4950'), pale=mat('#eff0d8');
@@ -1543,7 +1693,7 @@ export function buildLivingDraft(d){
  if(d.id==='SV021')return whiteShark();
  const group=new T.Group(),updates=[],skin=mat(d.color),fin=mat(d.accent,{side:T.DoubleSide});
  if(d.qaRevision==='dec20-body-v2'){
- const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:veiledSwimmer,glass:glassSquid,dumbo:veiledSwimmer,blob:demersalFish,tube:livingRiftia,isopod:livingIsopod,snailfish:demersalFish,goblin:deepShark,frilled:deepShark,crown:helmetJelly,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:livingGiantSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
+ const hi={fang:livingFang,barreleye:livingBarrel,dragon:livingContinuousEel,gulper:livingContinuousEel,vampire:veiledSwimmer,glass:glassSquid,dumbo:veiledSwimmer,blob:demersalFish,tube:livingRiftia,isopod:livingIsopod,snailfish:demersalFish,goblin:deepShark,frilled:deepShark,crown:helmetJelly,atolla:livingCoronates,yeti:livingYeti,snail:livingScaledSnail,orca:livingWhales,sperm:livingWhales,giantsquid:(_,g,u)=>architeuthis(g,u),colossal:colossalSquid,tiger:livingStreamFish,hammer:livingStreamFish,sword:livingStreamFish,sail:livingStreamFish,barracuda:livingBarracuda,rings:livingBlueRings,mantis:livingMantis,boxjelly:livingBoxJelly,stone:livingStone,moray:livingMoray}[d.variant];
  if(!hi)throw Error('Missing QA builder '+d.variant);hi(d,group,updates);
  }else switch(d.family){
  case 'fish':bodyFish(d,group,skin,fin,updates);break;

@@ -3,27 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.772,
+  "elapsed_sec": 5.588,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    8248,
-    8248,
-    8248,
-    8248,
-    8248,
-    8248
+    40784,
+    40784,
+    40784,
+    40784,
+    40784,
+    40784
   ],
-  "visual_review": "Chưa đạt",
-  "qa_status": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ theo nguồn": 7,
-    "Chất liệu/màu": 6,
-    "Chuyển động": null,
-    "Ánh sáng/bóng đổ": 7
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.50624012009065,
+      0.5454858917752157
+    ],
+    "area": [
+      1861,
+      3676
+    ],
+    "meanEncodedLuma": [
+      109.26410308182732,
+      124.69935721775819
+    ],
+    "maxFrameLumaStep": 1.6197733549530682,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "notes": "Đầu hai đầu mắt rõ, vây lưng cao và đuôi bất đối xứng. Mảng đầu sắc cạnh và sáng hơn thân, tỉ lệ đầu búa chưa đạt theo mẫu Sphyrna mokarran.",
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8430588380361836
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Ánh sáng xiên làm rõ sống đầu rộng, bóng dưới mắt bên và khía nông. Vây lưng cao cong, đuôi sau có lúc sẫm khi quay xa đèn. Tư thế bơi ngang, chưa thử bơi nghiêng kéo dài.",
+  "not_applicable": "Kiến trúc và nền đáy N/A vì cá bơi giữa cột nước.",
+  "before": "../docs/qa/before/SV027.jpg",
+  "rounds": [
+    "4,93 s dựng lại đầu và mắt",
+    "4,774 s chỉnh độ cong vây và thước",
+    "5,588 s đặt lại gốc vây, tăng tách nền"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "79e5a65faad3fe9581fb20dd7cc7ac58a05c206b56d671d10ce8ccf948f594b5",
+    "mean_luma_0_12_23": [
+      47.075,
+      48.087,
+      47.853
+    ],
+    "max_mean_luma_step": 0.1096,
+    "pixels_luma_lt_3": 8,
+    "pixels_any_channel_ge_250": 0
+  }
 }
