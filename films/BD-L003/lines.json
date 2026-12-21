@@ -1,0 +1,793 @@
+{
+  "id": "BD-L003",
+  "title": "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt",
+  "voice": "Thiện Minh",
+  "status": "DRAFT; editorial review required",
+  "chapters": {
+    "c00": "01. Hai đôi mắt tưởng tượng",
+    "c01": "02. Một sinh vật nhỏ ở Bắc Thái Bình Dương",
+    "c02": "03. Ánh sáng yếu của tầng chạng vạng",
+    "c03": "04. Bên trong vòm đầu trong suốt",
+    "c04": "05. Đôi mắt có thể đổi hướng",
+    "c05": "06. Màu xanh và cuộc tìm kiếm thức ăn",
+    "c06": "07. Nghệ thuật đứng yên giữa nước",
+    "c07": "08. Từ mẫu vật đến bằng chứng sống",
+    "c08": "09. Điều chưa biết sau lớp vòm"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Giữa vùng nước tối của đại dương, một con cá nhỏ dường như đang nhìn thẳng vào chúng ta bằng hai chấm đen.",
+      "sub": "Giữa vùng nước tối của đại dương, một con cá nhỏ dường như đang nhìn thẳng vào chúng ta bằng hai chấm đen."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Nhưng nếu quan sát kỹ phần đầu của nó, bạn sẽ nhận ra hai vật thể màu xanh nằm ở vị trí rất khác.",
+      "sub": "Nhưng nếu quan sát kỹ phần đầu của nó, bạn sẽ nhận ra hai vật thể màu xanh nằm ở vị trí rất khác."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Đó mới chính là đôi mắt thật của sinh vật kỳ lạ này, còn cặp chấm đen phía trước không phải mắt.",
+      "sub": "Đó mới chính là đôi mắt thật của sinh vật kỳ lạ này, còn cặp chấm đen phía trước không phải mắt."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Cá mắt thùng có một cấu trúc trong suốt trên đầu, cho phép ánh sáng đi vào một hệ thống mắt đặc biệt.",
+      "sub": "Cá mắt thùng có một cấu trúc trong suốt trên đầu, cho phép ánh sáng đi vào một hệ thống mắt đặc biệt."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Câu hỏi không chỉ là vì sao đầu nó trong suốt, mà còn là làm sao nó nhìn thấy bữa ăn của mình.",
+      "sub": "Câu hỏi không chỉ là vì sao đầu nó trong suốt, mà còn là làm sao nó nhìn thấy bữa ăn của mình."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Trong hàng chục năm, các nhà nghiên cứu không hiểu tại sao mắt cá hướng lên trên trong khi miệng nằm phía trước.",
+      "sub": "Trong hàng chục năm, các nhà nghiên cứu không hiểu tại sao mắt cá hướng lên trên trong khi miệng nằm phía trước."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Một phát hiện từ robot thám hiểm và quan sát cá sống đã giúp giải quyết điều tưởng như mâu thuẫn ấy.",
+      "sub": "Một phát hiện từ robot thám hiểm và quan sát cá sống đã giúp giải quyết điều tưởng như mâu thuẫn ấy."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Hôm nay chúng ta sẽ đi từ vùng mặt nước, xuống nơi ánh mặt trời đang dần biến mất trong biển khơi.",
+      "sub": "Hôm nay chúng ta sẽ đi từ vùng mặt nước, xuống nơi ánh mặt trời đang dần biến mất trong biển khơi."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Ở đó, chúng ta sẽ tìm hiểu những mắt hình ống, lớp vòm chứa dịch và sự phối hợp giữa mắt với cơ thể.",
+      "sub": "Ở đó, chúng ta sẽ tìm hiểu những mắt hình ống, lớp vòm chứa dịch và sự phối hợp giữa mắt với cơ thể."
+    },
+    {
+      "id": "l009",
+      "ch": "c00",
+      "vo": "Mọi cảnh dưới nước trong phim là mô hình minh họa, không phải thước phim ghi lại một chuyến thám hiểm.",
+      "sub": "Mọi cảnh dưới nước trong phim là mô hình minh họa, không phải thước phim ghi lại một chuyến thám hiểm."
+    },
+    {
+      "id": "l010",
+      "ch": "c00",
+      "vo": "Các sơ đồ giải thích nguyên lý quan sát, chứ không tái tạo chính xác đường truyền quang học của một mẫu vật.",
+      "sub": "Các sơ đồ giải thích nguyên lý quan sát, chứ không tái tạo chính xác đường truyền quang học của một mẫu vật."
+    },
+    {
+      "id": "l011",
+      "ch": "c00",
+      "vo": "Và điều đáng chú ý nhất là sinh vật có vẻ ngoài phi thường này thật ra lại không hề to lớn.",
+      "sub": "Và điều đáng chú ý nhất là sinh vật có vẻ ngoài phi thường này thật ra lại không hề to lớn."
+    },
+    {
+      "id": "l012",
+      "ch": "c00",
+      "vo": "Hãy bắt đầu với một thân hình có thể nhỏ hơn rất nhiều so với những gì một ảnh cận cảnh khiến ta tưởng tượng.",
+      "sub": "Hãy bắt đầu với một thân hình có thể nhỏ hơn rất nhiều so với những gì một ảnh cận cảnh khiến ta tưởng tượng."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Cá mắt thùng được gọi bằng tên khoa học là Macropinna microstoma, một loài cá đã được mô tả từ năm một nghìn chín trăm ba mươi chín.",
+      "sub": "Cá mắt thùng được gọi bằng tên khoa học là Macropinna microstoma, một loài cá đã được mô tả từ năm một nghìn chín trăm ba mươi chín."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Hồ sơ của Viện nghiên cứu Hải dương Monterey mô tả chiều dài tối đa khoảng mười lăm xen ti mét.",
+      "sub": "Hồ sơ của Viện nghiên cứu Hải dương Monterey mô tả chiều dài tối đa khoảng mười lăm xen ti mét."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Đó là chiều dài của một con cá nhỏ, chứ không phải một quái vật khổng lồ như một số hình ảnh có thể gợi lên.",
+      "sub": "Đó là chiều dài của một con cá nhỏ, chứ không phải một quái vật khổng lồ như một số hình ảnh có thể gợi lên."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Tên gọi mắt thùng có liên quan đến hình ống của mắt, một thiết kế khác với hình cầu mà chúng ta thường thấy.",
+      "sub": "Tên gọi mắt thùng có liên quan đến hình ống của mắt, một thiết kế khác với hình cầu mà chúng ta thường thấy."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Phần thân cá có màu sẫm, trong khi phần vòm phía trên đầu có thể nhìn xuyên qua trong điều kiện chiếu sáng phù hợp.",
+      "sub": "Phần thân cá có màu sẫm, trong khi phần vòm phía trên đầu có thể nhìn xuyên qua trong điều kiện chiếu sáng phù hợp."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Hai mắt nằm ở bên trong vùng đầu ấy, được che bởi một tấm chắn mềm và trong suốt có chứa dịch.",
+      "sub": "Hai mắt nằm ở bên trong vùng đầu ấy, được che bởi một tấm chắn mềm và trong suốt có chứa dịch."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Ở bên ngoài tấm chắn, phần miệng nhỏ và nhọn nằm về phía trước, còn cặp cơ quan khứu giác ở gần miệng.",
+      "sub": "Ở bên ngoài tấm chắn, phần miệng nhỏ và nhọn nằm về phía trước, còn cặp cơ quan khứu giác ở gần miệng."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Nếu chỉ nhìn một hình mặt trước mà không biết giải phẫu, ta rất dễ nhầm vị trí mắt và mũi của cá.",
+      "sub": "Nếu chỉ nhìn một hình mặt trước mà không biết giải phẫu, ta rất dễ nhầm vị trí mắt và mũi của cá."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Các vây lớn và dẹt là một đặc điểm khác giúp giải thích khả năng giữ vị trí của nó trong nước.",
+      "sub": "Các vây lớn và dẹt là một đặc điểm khác giúp giải thích khả năng giữ vị trí của nó trong nước."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Loài cá này được ghi nhận ở vùng Bắc Thái Bình Dương, từ biển Bering đến Nhật Bản và ngoài khơi Baja California.",
+      "sub": "Loài cá này được ghi nhận ở vùng Bắc Thái Bình Dương, từ biển Bering đến Nhật Bản và ngoài khơi Baja California."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Tuy nhiên bản đồ phạm vi phân bố không có nghĩa là người ta có thể tìm thấy cá ở mọi điểm trong vùng đó.",
+      "sub": "Tuy nhiên bản đồ phạm vi phân bố không có nghĩa là người ta có thể tìm thấy cá ở mọi điểm trong vùng đó."
+    },
+    {
+      "id": "l024",
+      "ch": "c01",
+      "vo": "Chúng ta cần phân biệt chiều dài tối đa trong hồ sơ với kích thước của một con cá được quay tại một thời điểm.",
+      "sub": "Chúng ta cần phân biệt chiều dài tối đa trong hồ sơ với kích thước của một con cá được quay tại một thời điểm."
+    },
+    {
+      "id": "l025",
+      "ch": "c01",
+      "vo": "Và trước khi tìm hiểu vì sao đôi mắt trông xanh, hãy xem môi trường ánh sáng mà nó phải sống trong đó.",
+      "sub": "Và trước khi tìm hiểu vì sao đôi mắt trông xanh, hãy xem môi trường ánh sáng mà nó phải sống trong đó."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Khi rời mặt biển, ánh sáng mặt trời không biến mất ngay mà giảm dần khi truyền qua những tầng nước.",
+      "sub": "Khi rời mặt biển, ánh sáng mặt trời không biến mất ngay mà giảm dần khi truyền qua những tầng nước."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Cơ quan thám hiểm đại dương Hoa Kỳ chia vùng từ hai trăm đến một nghìn mét thành tầng chạng vạng.",
+      "sub": "Cơ quan thám hiểm đại dương Hoa Kỳ chia vùng từ hai trăm đến một nghìn mét thành tầng chạng vạng."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Ở đây, ánh sáng từ trên cao suy yếu rất nhiều, nhưng không nhất thiết tối đen như những tầng sâu hơn.",
+      "sub": "Ở đây, ánh sáng từ trên cao suy yếu rất nhiều, nhưng không nhất thiết tối đen như những tầng sâu hơn."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Hồ sơ loài của Viện nghiên cứu Hải dương Monterey ghi khoảng độ sâu từ bốn trăm sáu mươi đến tám trăm mét.",
+      "sub": "Hồ sơ loài của Viện nghiên cứu Hải dương Monterey ghi khoảng độ sâu từ bốn trăm sáu mươi đến tám trăm mét."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Thủy cung Monterey mô tả phạm vi sáu trăm đến tám trăm mét ở vùng đông bắc Thái Bình Dương.",
+      "sub": "Thủy cung Monterey mô tả phạm vi sáu trăm đến tám trăm mét ở vùng đông bắc Thái Bình Dương."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Hai con số có phạm vi mô tả khác nhau, nên không nên lấy một trong hai làm giới hạn tuyệt đối của loài.",
+      "sub": "Hai con số có phạm vi mô tả khác nhau, nên không nên lấy một trong hai làm giới hạn tuyệt đối của loài."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Khi nhìn lên trên trong tầng chạng vạng, một động vật có thị giác thích hợp vẫn có thể nhận ra bóng của sinh vật khác.",
+      "sub": "Khi nhìn lên trên trong tầng chạng vạng, một động vật có thị giác thích hợp vẫn có thể nhận ra bóng của sinh vật khác."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Hình bóng nhỏ sẽ dễ nổi bật hơn nếu nó đi ngang qua phần nền còn nhận được ánh sáng yếu từ mặt biển.",
+      "sub": "Hình bóng nhỏ sẽ dễ nổi bật hơn nếu nó đi ngang qua phần nền còn nhận được ánh sáng yếu từ mặt biển."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Nhưng cơ thể của một sinh vật có thể hòa vào nền nước nếu nó phát ánh sáng ở phía bụng để ngụy trang.",
+      "sub": "Nhưng cơ thể của một sinh vật có thể hòa vào nền nước nếu nó phát ánh sáng ở phía bụng để ngụy trang."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Đó là một trong những thách thức về thị giác mà những sinh vật sống giữa cột nước phải đối mặt.",
+      "sub": "Đó là một trong những thách thức về thị giác mà những sinh vật sống giữa cột nước phải đối mặt."
+    },
+    {
+      "id": "l036",
+      "ch": "c02",
+      "vo": "Đôi mắt hình ống của cá mắt thùng có thể thu nhận ánh sáng rất hiệu quả theo hướng chúng đang nhìn.",
+      "sub": "Đôi mắt hình ống của cá mắt thùng có thể thu nhận ánh sáng rất hiệu quả theo hướng chúng đang nhìn."
+    },
+    {
+      "id": "l037",
+      "ch": "c02",
+      "vo": "Hãy tưởng tượng một hệ thống quan sát ưu tiên một vùng nhỏ, thay vì tìm cách nhìn rõ mọi hướng cùng lúc.",
+      "sub": "Hãy tưởng tượng một hệ thống quan sát ưu tiên một vùng nhỏ, thay vì tìm cách nhìn rõ mọi hướng cùng lúc."
+    },
+    {
+      "id": "l038",
+      "ch": "c02",
+      "vo": "Trên sơ đồ, chúng ta làm nổi bật đường nhìn hướng lên để minh họa lợi ích của việc nhận ra một hình bóng.",
+      "sub": "Trên sơ đồ, chúng ta làm nổi bật đường nhìn hướng lên để minh họa lợi ích của việc nhận ra một hình bóng."
+    },
+    {
+      "id": "l039",
+      "ch": "c02",
+      "vo": "Bức hình không mô phỏng màu sắc thật mà cá cảm nhận, vì đó là vấn đề khác với điều một máy quay ghi được.",
+      "sub": "Bức hình không mô phỏng màu sắc thật mà cá cảm nhận, vì đó là vấn đề khác với điều một máy quay ghi được."
+    },
+    {
+      "id": "l040",
+      "ch": "c02",
+      "vo": "Ở độ sâu này, ánh đèn mạnh của robot cũng có thể làm một sinh vật trông khác xa khi không được chiếu sáng.",
+      "sub": "Ở độ sâu này, ánh đèn mạnh của robot cũng có thể làm một sinh vật trông khác xa khi không được chiếu sáng."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Nếu nhìn từ hai bên, vùng đầu trong suốt của cá giống như một chiếc mái bảo vệ các bộ phận ở bên trong.",
+      "sub": "Nếu nhìn từ hai bên, vùng đầu trong suốt của cá giống như một chiếc mái bảo vệ các bộ phận ở bên trong."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Vòm đầu ấy không phải một khoảng rỗng chứa không khí hay chiếc mũ mà con cá có thể tháo rời.",
+      "sub": "Vòm đầu ấy không phải một khoảng rỗng chứa không khí hay chiếc mũ mà con cá có thể tháo rời."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Theo các quan sát của viện nghiên cứu Monterey, đó là một tấm chắn trong, chứa dịch, phủ trên vùng mắt.",
+      "sub": "Theo các quan sát của viện nghiên cứu Monterey, đó là một tấm chắn trong, chứa dịch, phủ trên vùng mắt."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Hai phần tròn màu xanh nổi bật là các thấu kính ở đầu trên của những mắt có dạng ống.",
+      "sub": "Hai phần tròn màu xanh nổi bật là các thấu kính ở đầu trên của những mắt có dạng ống."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Bên dưới mỗi thấu kính là cấu trúc mắt kéo dài, giúp con cá thu nhận ánh sáng theo hướng cụ thể.",
+      "sub": "Bên dưới mỗi thấu kính là cấu trúc mắt kéo dài, giúp con cá thu nhận ánh sáng theo hướng cụ thể."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Cặp đốm nằm trước mắt thật và ngay phía trên miệng là cơ quan khứu giác, được gọi là nares.",
+      "sub": "Cặp đốm nằm trước mắt thật và ngay phía trên miệng là cơ quan khứu giác, được gọi là nares."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Chúng ta sẽ dùng một sơ đồ rất đơn giản để phân biệt đường nhìn đi qua vòm với vị trí của cơ quan khứu giác.",
+      "sub": "Chúng ta sẽ dùng một sơ đồ rất đơn giản để phân biệt đường nhìn đi qua vòm với vị trí của cơ quan khứu giác."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Mỗi thấu kính trong sơ đồ được vẽ ở vùng trên đầu, trong khi các cơ quan ngửi được đánh dấu gần miệng.",
+      "sub": "Mỗi thấu kính trong sơ đồ được vẽ ở vùng trên đầu, trong khi các cơ quan ngửi được đánh dấu gần miệng."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Đó là lý do nhìn trực diện vào hai chấm đen không giúp ta xác định đúng hướng con cá đang quan sát.",
+      "sub": "Đó là lý do nhìn trực diện vào hai chấm đen không giúp ta xác định đúng hướng con cá đang quan sát."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Các nhà khoa học đã đề xuất rằng tấm chắn có thể giúp mắt được bảo vệ khi cá tiếp xúc xúc tu sinh vật khác.",
+      "sub": "Các nhà khoa học đã đề xuất rằng tấm chắn có thể giúp mắt được bảo vệ khi cá tiếp xúc xúc tu sinh vật khác."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "Đây là một giả thuyết chức năng được nêu trong nghiên cứu, chứ không phải bằng chứng rằng mọi lần tiếp xúc đều an toàn.",
+      "sub": "Đây là một giả thuyết chức năng được nêu trong nghiên cứu, chứ không phải bằng chứng rằng mọi lần tiếp xúc đều an toàn."
+    },
+    {
+      "id": "l052",
+      "ch": "c03",
+      "vo": "Điểm quan trọng là tấm chắn có thể rất dễ bị tổn hại trong quá trình đưa cá lên từ vùng nước sâu.",
+      "sub": "Điểm quan trọng là tấm chắn có thể rất dễ bị tổn hại trong quá trình đưa cá lên từ vùng nước sâu."
+    },
+    {
+      "id": "l053",
+      "ch": "c03",
+      "vo": "Vì thế các mẫu thu bằng lưới trong quá khứ có thể không giữ được vẻ ngoài như khi cá vẫn ở dưới biển.",
+      "sub": "Vì thế các mẫu thu bằng lưới trong quá khứ có thể không giữ được vẻ ngoài như khi cá vẫn ở dưới biển."
+    },
+    {
+      "id": "l054",
+      "ch": "c03",
+      "vo": "Muốn hiểu hình thái của con cá, cần đặt ảnh mẫu vật cạnh ghi nhận về một con cá sống trong môi trường của nó.",
+      "sub": "Muốn hiểu hình thái của con cá, cần đặt ảnh mẫu vật cạnh ghi nhận về một con cá sống trong môi trường của nó."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Một mắt hình ống thu ánh sáng rất tốt theo hướng mà nó đối diện, nhưng đổi lại trường nhìn có thể bị giới hạn.",
+      "sub": "Một mắt hình ống thu ánh sáng rất tốt theo hướng mà nó đối diện, nhưng đổi lại trường nhìn có thể bị giới hạn."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Nếu mắt chỉ nhìn lên trên, con cá có thể phát hiện một mục tiêu nhưng lại khó nhìn thấy phần phía trước miệng.",
+      "sub": "Nếu mắt chỉ nhìn lên trên, con cá có thể phát hiện một mục tiêu nhưng lại khó nhìn thấy phần phía trước miệng."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Điều này giải thích vì sao hướng của mắt và hướng của miệng từng trở thành một câu hỏi lớn đối với các nhà khoa học.",
+      "sub": "Điều này giải thích vì sao hướng của mắt và hướng của miệng từng trở thành một câu hỏi lớn đối với các nhà khoa học."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Các quan sát của Bruce Robison và Kim Reisenbichler đã chỉ ra rằng mắt không bị cố định ở một tư thế.",
+      "sub": "Các quan sát của Bruce Robison và Kim Reisenbichler đã chỉ ra rằng mắt không bị cố định ở một tư thế."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Khi cá nằm ngang giữa cột nước, cặp mắt có thể hướng lên để tìm những hình bóng ở phía trên cơ thể.",
+      "sub": "Khi cá nằm ngang giữa cột nước, cặp mắt có thể hướng lên để tìm những hình bóng ở phía trên cơ thể."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Khi cá thay đổi tư thế và chuyển sang giai đoạn tiếp cận thức ăn, mắt có khả năng xoay về phía trước.",
+      "sub": "Khi cá thay đổi tư thế và chuyển sang giai đoạn tiếp cận thức ăn, mắt có khả năng xoay về phía trước."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Điều đó cho phép nó điều chỉnh vùng quan sát để tiếp tục theo dõi mục tiêu thay vì mất dấu khi tiến tới.",
+      "sub": "Điều đó cho phép nó điều chỉnh vùng quan sát để tiếp tục theo dõi mục tiêu thay vì mất dấu khi tiến tới."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Trong sơ đồ thứ nhất, bạn thấy mũi tên hướng từ mắt lên vùng nước còn nhận ánh sáng yếu.",
+      "sub": "Trong sơ đồ thứ nhất, bạn thấy mũi tên hướng từ mắt lên vùng nước còn nhận ánh sáng yếu."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Trong sơ đồ thứ hai, đường nhìn được xoay về trước, trong khi miệng vẫn nằm ở đầu trước của thân.",
+      "sub": "Trong sơ đồ thứ hai, đường nhìn được xoay về trước, trong khi miệng vẫn nằm ở đầu trước của thân."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Chúng ta không cần tưởng tượng mắt chui ra khỏi lớp vòm hay cả bộ phận đầu quay sang một vị trí mới.",
+      "sub": "Chúng ta không cần tưởng tượng mắt chui ra khỏi lớp vòm hay cả bộ phận đầu quay sang một vị trí mới."
+    },
+    {
+      "id": "l065",
+      "ch": "c04",
+      "vo": "Chuyển động xảy ra ở mắt bên trong cấu trúc trong suốt, đồng thời cá cũng có thể điều chỉnh tư thế của cơ thể.",
+      "sub": "Chuyển động xảy ra ở mắt bên trong cấu trúc trong suốt, đồng thời cá cũng có thể điều chỉnh tư thế của cơ thể."
+    },
+    {
+      "id": "l066",
+      "ch": "c04",
+      "vo": "Mô hình trong phim diễn giải hai hướng nhìn; góc và tốc độ chuyển động chỉ mang tính minh họa.",
+      "sub": "Mô hình trong phim diễn giải hai hướng nhìn; góc và tốc độ chuyển động chỉ mang tính minh họa."
+    },
+    {
+      "id": "l067",
+      "ch": "c04",
+      "vo": "Nghiên cứu không yêu cầu kết luận rằng con cá luôn nhìn lên, bởi nó có thể thay đổi cách sử dụng mắt.",
+      "sub": "Nghiên cứu không yêu cầu kết luận rằng con cá luôn nhìn lên, bởi nó có thể thay đổi cách sử dụng mắt."
+    },
+    {
+      "id": "l068",
+      "ch": "c04",
+      "vo": "Và cũng không có bằng chứng trong những nguồn này rằng nó có khả năng nhìn đồng thời rõ ràng ở mọi hướng.",
+      "sub": "Và cũng không có bằng chứng trong những nguồn này rằng nó có khả năng nhìn đồng thời rõ ràng ở mọi hướng."
+    },
+    {
+      "id": "l069",
+      "ch": "c04",
+      "vo": "Một bí mật tưởng chừng khó hiểu trở nên hợp lý khi ta xem bộ phận đó đang vận động trên một cơ thể sống.",
+      "sub": "Một bí mật tưởng chừng khó hiểu trở nên hợp lý khi ta xem bộ phận đó đang vận động trên một cơ thể sống."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Màu xanh của đôi mắt dưới ánh đèn robot có thể khiến nhiều người liên tưởng đến một nguồn sáng tự phát.",
+      "sub": "Màu xanh của đôi mắt dưới ánh đèn robot có thể khiến nhiều người liên tưởng đến một nguồn sáng tự phát."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Nhưng màu nổi bật của thấu kính khi được chiếu sáng không tự nó chứng minh cá đang tạo ra ánh sáng.",
+      "sub": "Nhưng màu nổi bật của thấu kính khi được chiếu sáng không tự nó chứng minh cá đang tạo ra ánh sáng."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Theo viện nghiên cứu Monterey, thấu kính xanh giúp cá phân biệt ánh sáng từ mặt biển và ánh sáng sinh học của con mồi ngụy trang.",
+      "sub": "Theo viện nghiên cứu Monterey, thấu kính xanh giúp cá phân biệt ánh sáng từ mặt biển và ánh sáng sinh học của con mồi ngụy trang."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Ánh sáng sinh học là ánh sáng do một sinh vật tạo ra thông qua quá trình sinh hóa bên trong cơ thể của nó.",
+      "sub": "Ánh sáng sinh học là ánh sáng do một sinh vật tạo ra thông qua quá trình sinh hóa bên trong cơ thể của nó."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "Trong vùng nước còn một ít ánh sáng từ trên cao, một số sinh vật dùng ánh sáng của mình để che hình bóng bên dưới.",
+      "sub": "Trong vùng nước còn một ít ánh sáng từ trên cao, một số sinh vật dùng ánh sáng của mình để che hình bóng bên dưới."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Hệ thống thị giác của cá mắt thùng được cho là phù hợp với cuộc cạnh tranh rất tinh tế giữa phát hiện và ngụy trang đó.",
+      "sub": "Hệ thống thị giác của cá mắt thùng được cho là phù hợp với cuộc cạnh tranh rất tinh tế giữa phát hiện và ngụy trang đó."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Điều này không có nghĩa thấu kính là một thiết bị có thể loại bỏ hết mọi dạng ngụy trang trong đại dương.",
+      "sub": "Điều này không có nghĩa thấu kính là một thiết bị có thể loại bỏ hết mọi dạng ngụy trang trong đại dương."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Hồ sơ của viện mô tả thức ăn của nó gồm các động vật phù du, trong đó có giáp xác và siphonophore.",
+      "sub": "Hồ sơ của viện mô tả thức ăn của nó gồm các động vật phù du, trong đó có giáp xác và siphonophore."
+    },
+    {
+      "id": "l078",
+      "ch": "c05",
+      "vo": "Siphonophore là những sinh vật dạng tập đoàn trong nhóm thích ty bào, có thể mang các xúc tu bắt mồi.",
+      "sub": "Siphonophore là những sinh vật dạng tập đoàn trong nhóm thích ty bào, có thể mang các xúc tu bắt mồi."
+    },
+    {
+      "id": "l079",
+      "ch": "c05",
+      "vo": "Một khả năng mà các nhà nghiên cứu đã đề xuất là cá lấy những sinh vật nhỏ bị giữ trong xúc tu.",
+      "sub": "Một khả năng mà các nhà nghiên cứu đã đề xuất là cá lấy những sinh vật nhỏ bị giữ trong xúc tu."
+    },
+    {
+      "id": "l080",
+      "ch": "c05",
+      "vo": "Nhưng giả thuyết này không nên biến thành một cảnh săn được tuyên bố là đã ghi hình hoặc chứng minh cho mọi cá thể.",
+      "sub": "Nhưng giả thuyết này không nên biến thành một cảnh săn được tuyên bố là đã ghi hình hoặc chứng minh cho mọi cá thể."
+    },
+    {
+      "id": "l081",
+      "ch": "c05",
+      "vo": "Trong phim, các hình dạng sinh vật phù du và giáp xác chỉ minh họa loại thức ăn, không định danh một mẫu vật cụ thể.",
+      "sub": "Trong phim, các hình dạng sinh vật phù du và giáp xác chỉ minh họa loại thức ăn, không định danh một mẫu vật cụ thể."
+    },
+    {
+      "id": "l082",
+      "ch": "c05",
+      "vo": "Miệng nhỏ của cá gợi ý khả năng lựa chọn mục tiêu nhỏ, đòi hỏi nó định vị được nơi cần tiếp cận.",
+      "sub": "Miệng nhỏ của cá gợi ý khả năng lựa chọn mục tiêu nhỏ, đòi hỏi nó định vị được nơi cần tiếp cận."
+    },
+    {
+      "id": "l083",
+      "ch": "c05",
+      "vo": "Một hệ thống mắt có khả năng đổi hướng sẽ rất hữu ích với một động vật phải thực hiện việc đó trong ánh sáng cực yếu.",
+      "sub": "Một hệ thống mắt có khả năng đổi hướng sẽ rất hữu ích với một động vật phải thực hiện việc đó trong ánh sáng cực yếu."
+    },
+    {
+      "id": "l084",
+      "ch": "c05",
+      "vo": "Và sự phối hợp giữa mắt, vây, miệng và môi trường tạo nên một bức tranh lớn hơn bất kỳ bộ phận riêng lẻ nào.",
+      "sub": "Và sự phối hợp giữa mắt, vây, miệng và môi trường tạo nên một bức tranh lớn hơn bất kỳ bộ phận riêng lẻ nào."
+    },
+    {
+      "id": "l085",
+      "ch": "c06",
+      "vo": "Trong các video quan sát dưới biển, cá mắt thùng thường giữ thân ở tư thế gần như nằm ngang trong nước.",
+      "sub": "Trong các video quan sát dưới biển, cá mắt thùng thường giữ thân ở tư thế gần như nằm ngang trong nước."
+    },
+    {
+      "id": "l086",
+      "ch": "c06",
+      "vo": "Những vây lớn và dẹt giúp cá điều chỉnh vị trí một cách chính xác, thay vì phải liên tục bơi với tốc độ lớn.",
+      "sub": "Những vây lớn và dẹt giúp cá điều chỉnh vị trí một cách chính xác, thay vì phải liên tục bơi với tốc độ lớn."
+    },
+    {
+      "id": "l087",
+      "ch": "c06",
+      "vo": "Một cơ thể đứng tương đối yên có thể dành thời gian quan sát những vật thể rất nhỏ đang chuyển động phía trên.",
+      "sub": "Một cơ thể đứng tương đối yên có thể dành thời gian quan sát những vật thể rất nhỏ đang chuyển động phía trên."
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Hãy nghĩ đến sự khác biệt giữa việc nhìn một đốm mờ khi máy ảnh đứng yên và khi máy ảnh đang rung lắc.",
+      "sub": "Hãy nghĩ đến sự khác biệt giữa việc nhìn một đốm mờ khi máy ảnh đứng yên và khi máy ảnh đang rung lắc."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Đó chỉ là một phép so sánh để giải thích lợi ích có thể có của tư thế ổn định, không phải phép đo năng lượng.",
+      "sub": "Đó chỉ là một phép so sánh để giải thích lợi ích có thể có của tư thế ổn định, không phải phép đo năng lượng."
+    },
+    {
+      "id": "l090",
+      "ch": "c06",
+      "vo": "Giữa cột nước, cá không có một tảng đá ngay dưới thân để dựa vào như một loài sống trên đáy.",
+      "sub": "Giữa cột nước, cá không có một tảng đá ngay dưới thân để dựa vào như một loài sống trên đáy."
+    },
+    {
+      "id": "l091",
+      "ch": "c06",
+      "vo": "Vì thế, nó phải sử dụng các bộ phận điều khiển bơi lội để giữ và thay đổi hướng trong không gian ba chiều.",
+      "sub": "Vì thế, nó phải sử dụng các bộ phận điều khiển bơi lội để giữ và thay đổi hướng trong không gian ba chiều."
+    },
+    {
+      "id": "l092",
+      "ch": "c06",
+      "vo": "Ở cảnh toàn thân, ta có thể thấy phần đuôi và các vây mở rộng, trong khi phần đầu vẫn nổi bật nhờ hai mắt xanh.",
+      "sub": "Ở cảnh toàn thân, ta có thể thấy phần đuôi và các vây mở rộng, trong khi phần đầu vẫn nổi bật nhờ hai mắt xanh."
+    },
+    {
+      "id": "l093",
+      "ch": "c06",
+      "vo": "Trong cảnh cận đầu, một góc quay khác sẽ cho chúng ta thấy hai mắt không phải là hai chấm đen ở phía trước.",
+      "sub": "Trong cảnh cận đầu, một góc quay khác sẽ cho chúng ta thấy hai mắt không phải là hai chấm đen ở phía trước."
+    },
+    {
+      "id": "l094",
+      "ch": "c06",
+      "vo": "Hai góc nhìn phục vụ những mục đích khác nhau, chứ không phải hai hình ảnh mô tả hai loài cá khác nhau.",
+      "sub": "Hai góc nhìn phục vụ những mục đích khác nhau, chứ không phải hai hình ảnh mô tả hai loài cá khác nhau."
+    },
+    {
+      "id": "l095",
+      "ch": "c06",
+      "vo": "Chuyển động chậm của mô hình dựa trên mô tả hành vi giữ vị trí của loài, không phải dữ liệu theo dõi một cá thể.",
+      "sub": "Chuyển động chậm của mô hình dựa trên mô tả hành vi giữ vị trí của loài, không phải dữ liệu theo dõi một cá thể."
+    },
+    {
+      "id": "l096",
+      "ch": "c06",
+      "vo": "Độ sâu điển hình trong các hồ sơ đặt loài cá này ở tầng chạng vạng, chứ không phải nơi sâu nhất của đại dương.",
+      "sub": "Độ sâu điển hình trong các hồ sơ đặt loài cá này ở tầng chạng vạng, chứ không phải nơi sâu nhất của đại dương."
+    },
+    {
+      "id": "l097",
+      "ch": "c06",
+      "vo": "Một môi trường như vậy vẫn thay đổi theo thời gian và vị trí, từ lượng ánh sáng đến số lượng sinh vật phù du.",
+      "sub": "Một môi trường như vậy vẫn thay đổi theo thời gian và vị trí, từ lượng ánh sáng đến số lượng sinh vật phù du."
+    },
+    {
+      "id": "l098",
+      "ch": "c06",
+      "vo": "Chúng ta chưa thể biết cá có sử dụng cùng một tư thế trong tất cả những điều kiện đó chỉ từ các video đã xem.",
+      "sub": "Chúng ta chưa thể biết cá có sử dụng cùng một tư thế trong tất cả những điều kiện đó chỉ từ các video đã xem."
+    },
+    {
+      "id": "l099",
+      "ch": "c07",
+      "vo": "Khi một sinh vật được mô tả từ mẫu vật, nhà khoa học có thể đo và so sánh nhiều chi tiết hình thái.",
+      "sub": "Khi một sinh vật được mô tả từ mẫu vật, nhà khoa học có thể đo và so sánh nhiều chi tiết hình thái."
+    },
+    {
+      "id": "l100",
+      "ch": "c07",
+      "vo": "Nhưng mẫu vật tách khỏi môi trường sống không tự cho biết bộ phận nào thay đổi vị trí trong một hành vi cụ thể.",
+      "sub": "Nhưng mẫu vật tách khỏi môi trường sống không tự cho biết bộ phận nào thay đổi vị trí trong một hành vi cụ thể."
+    },
+    {
+      "id": "l101",
+      "ch": "c07",
+      "vo": "Với cá mắt thùng, chính phần vòm chứa dịch dễ tổn thương đã làm cho một số hình minh họa trước đây không đầy đủ.",
+      "sub": "Với cá mắt thùng, chính phần vòm chứa dịch dễ tổn thương đã làm cho một số hình minh họa trước đây không đầy đủ."
+    },
+    {
+      "id": "l102",
+      "ch": "c07",
+      "vo": "Ở vùng biển ngoài khơi miền trung California, các camera của robot lặn đã ghi nhận cá ở độ sâu sáu trăm đến tám trăm mét.",
+      "sub": "Ở vùng biển ngoài khơi miền trung California, các camera của robot lặn đã ghi nhận cá ở độ sâu sáu trăm đến tám trăm mét."
+    },
+    {
+      "id": "l103",
+      "ch": "c07",
+      "vo": "Những quan sát này cho phép nhà nghiên cứu nhìn cá từ nhiều hướng và nhận ra lớp chắn trong vẫn còn nguyên.",
+      "sub": "Những quan sát này cho phép nhà nghiên cứu nhìn cá từ nhiều hướng và nhận ra lớp chắn trong vẫn còn nguyên."
+    },
+    {
+      "id": "l104",
+      "ch": "c07",
+      "vo": "Các nhà nghiên cứu cũng có cơ hội theo dõi một cá thể sống trong bể trên tàu trong vài giờ.",
+      "sub": "Các nhà nghiên cứu cũng có cơ hội theo dõi một cá thể sống trong bể trên tàu trong vài giờ."
+    },
+    {
+      "id": "l105",
+      "ch": "c07",
+      "vo": "Họ có thể so sánh hướng mắt khi con cá đổi tư thế, bổ sung vào những điều đã thấy từ hình ảnh dưới nước.",
+      "sub": "Họ có thể so sánh hướng mắt khi con cá đổi tư thế, bổ sung vào những điều đã thấy từ hình ảnh dưới nước."
+    },
+    {
+      "id": "l106",
+      "ch": "c07",
+      "vo": "Bài nghiên cứu của Robison và Reisenbichler được đăng trên tạp chí Copeia vào năm hai nghìn không trăm linh tám.",
+      "sub": "Bài nghiên cứu của Robison và Reisenbichler được đăng trên tạp chí Copeia vào năm hai nghìn không trăm linh tám."
+    },
+    {
+      "id": "l107",
+      "ch": "c07",
+      "vo": "Thông báo phổ biến của viện nghiên cứu được công bố vào tháng hai năm hai nghìn không trăm linh chín.",
+      "sub": "Thông báo phổ biến của viện nghiên cứu được công bố vào tháng hai năm hai nghìn không trăm linh chín."
+    },
+    {
+      "id": "l108",
+      "ch": "c07",
+      "vo": "Hai mốc thời gian đó không mâu thuẫn với nhau, vì một mốc là xuất bản bài báo, mốc kia là công bố giới thiệu.",
+      "sub": "Hai mốc thời gian đó không mâu thuẫn với nhau, vì một mốc là xuất bản bài báo, mốc kia là công bố giới thiệu."
+    },
+    {
+      "id": "l109",
+      "ch": "c07",
+      "vo": "Trong bài nghiên cứu có một khung hình của cá ở bảy trăm bốn mươi bốn mét, với phần vòm còn nguyên vẹn.",
+      "sub": "Trong bài nghiên cứu có một khung hình của cá ở bảy trăm bốn mươi bốn mét, với phần vòm còn nguyên vẹn."
+    },
+    {
+      "id": "l110",
+      "ch": "c07",
+      "vo": "Một khung hình là bằng chứng về lần ghi nhận đó, chứ không xác định được toàn bộ sự phân bố của loài.",
+      "sub": "Một khung hình là bằng chứng về lần ghi nhận đó, chứ không xác định được toàn bộ sự phân bố của loài."
+    },
+    {
+      "id": "l111",
+      "ch": "c07",
+      "vo": "Robot trong cảnh minh họa là một thiết bị dựng giả lập, không phải hình ảnh của robot thực sự thuộc viện nghiên cứu.",
+      "sub": "Robot trong cảnh minh họa là một thiết bị dựng giả lập, không phải hình ảnh của robot thực sự thuộc viện nghiên cứu."
+    },
+    {
+      "id": "l112",
+      "ch": "c07",
+      "vo": "Việc nhìn thấy một đặc điểm trong video và giải thích nó bằng quan sát có kiểm soát là hai bước bổ sung cho nhau.",
+      "sub": "Việc nhìn thấy một đặc điểm trong video và giải thích nó bằng quan sát có kiểm soát là hai bước bổ sung cho nhau."
+    },
+    {
+      "id": "l113",
+      "ch": "c07",
+      "vo": "Câu chuyện ấy nhắc chúng ta rằng công cụ quan sát có thể thay đổi cách con người hiểu một sinh vật tưởng như đã biết.",
+      "sub": "Câu chuyện ấy nhắc chúng ta rằng công cụ quan sát có thể thay đổi cách con người hiểu một sinh vật tưởng như đã biết."
+    },
+    {
+      "id": "l114",
+      "ch": "c08",
+      "vo": "Cá mắt thùng khiến chúng ta ngạc nhiên không phải vì kích thước, mà vì sự kết hợp giữa nhiều cấu trúc rất đặc biệt.",
+      "sub": "Cá mắt thùng khiến chúng ta ngạc nhiên không phải vì kích thước, mà vì sự kết hợp giữa nhiều cấu trúc rất đặc biệt."
+    },
+    {
+      "id": "l115",
+      "ch": "c08",
+      "vo": "Một cơ thể nhỏ, một cặp mắt hình ống và một phần đầu trong suốt cùng thích nghi với cuộc sống trong vùng ánh sáng yếu.",
+      "sub": "Một cơ thể nhỏ, một cặp mắt hình ống và một phần đầu trong suốt cùng thích nghi với cuộc sống trong vùng ánh sáng yếu."
+    },
+    {
+      "id": "l116",
+      "ch": "c08",
+      "vo": "Những nguồn khoa học cho phép khẳng định mắt có thể đổi hướng, và lớp vòm là cấu trúc có chứa dịch.",
+      "sub": "Những nguồn khoa học cho phép khẳng định mắt có thể đổi hướng, và lớp vòm là cấu trúc có chứa dịch."
+    },
+    {
+      "id": "l117",
+      "ch": "c08",
+      "vo": "Có lý do để cho rằng thấu kính xanh liên quan đến việc phân biệt nguồn ánh sáng tự nhiên với ánh sáng sinh học.",
+      "sub": "Có lý do để cho rằng thấu kính xanh liên quan đến việc phân biệt nguồn ánh sáng tự nhiên với ánh sáng sinh học."
+    },
+    {
+      "id": "l118",
+      "ch": "c08",
+      "vo": "Cũng có giả thuyết về thức ăn và chức năng bảo vệ của vòm, nhưng cần giữ đúng mức độ chắc chắn của từng kết luận.",
+      "sub": "Cũng có giả thuyết về thức ăn và chức năng bảo vệ của vòm, nhưng cần giữ đúng mức độ chắc chắn của từng kết luận."
+    },
+    {
+      "id": "l119",
+      "ch": "c08",
+      "vo": "Điều chưa biết không nên được lấp đầy bằng một khẳng định nghe thật ấn tượng nhưng không có bằng chứng.",
+      "sub": "Điều chưa biết không nên được lấp đầy bằng một khẳng định nghe thật ấn tượng nhưng không có bằng chứng."
+    },
+    {
+      "id": "l120",
+      "ch": "c08",
+      "vo": "Chúng ta không thể dùng một mô hình đồ họa để xác định cá nhìn xa bao nhiêu, trường nhìn rộng bao nhiêu độ.",
+      "sub": "Chúng ta không thể dùng một mô hình đồ họa để xác định cá nhìn xa bao nhiêu, trường nhìn rộng bao nhiêu độ."
+    },
+    {
+      "id": "l121",
+      "ch": "c08",
+      "vo": "Đó phải là những câu hỏi dành cho đo đạc và nghiên cứu thị giác, chứ không phải cho trí tưởng tượng của người dựng phim.",
+      "sub": "Đó phải là những câu hỏi dành cho đo đạc và nghiên cứu thị giác, chứ không phải cho trí tưởng tượng của người dựng phim."
+    },
+    {
+      "id": "l122",
+      "ch": "c08",
+      "vo": "Trên màn hình, các nguồn được liệt kê để bạn có thể đọc thêm thông tin gốc về loài và phạm vi quan sát.",
+      "sub": "Trên màn hình, các nguồn được liệt kê để bạn có thể đọc thêm thông tin gốc về loài và phạm vi quan sát."
+    },
+    {
+      "id": "l123",
+      "ch": "c08",
+      "vo": "Viện nghiên cứu Hải dương Monterey và Thủy cung Monterey mô tả cả hình thái, nơi sống và những đặc điểm thị giác.",
+      "sub": "Viện nghiên cứu Hải dương Monterey và Thủy cung Monterey mô tả cả hình thái, nơi sống và những đặc điểm thị giác."
+    },
+    {
+      "id": "l124",
+      "ch": "c08",
+      "vo": "Bài báo của Robison và Reisenbichler trình bày bằng chứng về chuyển động của mắt và giả thuyết chức năng của lớp chắn.",
+      "sub": "Bài báo của Robison và Reisenbichler trình bày bằng chứng về chuyển động của mắt và giả thuyết chức năng của lớp chắn."
+    },
+    {
+      "id": "l125",
+      "ch": "c08",
+      "vo": "Tài liệu của cơ quan thám hiểm đại dương Hoa Kỳ giúp đặt những đặc điểm đó vào bối cảnh tầng chạng vạng.",
+      "sub": "Tài liệu của cơ quan thám hiểm đại dương Hoa Kỳ giúp đặt những đặc điểm đó vào bối cảnh tầng chạng vạng."
+    },
+    {
+      "id": "l126",
+      "ch": "c08",
+      "vo": "Nếu lần sau nhìn thấy hình ảnh một con cá có đầu trong suốt, hãy thử tìm đúng vị trí của hai mắt.",
+      "sub": "Nếu lần sau nhìn thấy hình ảnh một con cá có đầu trong suốt, hãy thử tìm đúng vị trí của hai mắt."
+    },
+    {
+      "id": "l127",
+      "ch": "c08",
+      "vo": "Một chi tiết nhỏ có thể mở ra cả một câu chuyện về ánh sáng, thích nghi và cách khoa học kiểm chứng một phát hiện.",
+      "sub": "Một chi tiết nhỏ có thể mở ra cả một câu chuyện về ánh sáng, thích nghi và cách khoa học kiểm chứng một phát hiện."
+    },
+    {
+      "id": "l128",
+      "ch": "c08",
+      "vo": "Và đó cũng chính là điều khiến đại dương còn vô cùng hấp dẫn, ngay cả khi ta đã biết tên của loài vật đang nhìn mình.",
+      "sub": "Và đó cũng chính là điều khiến đại dương còn vô cùng hấp dẫn, ngay cả khi ta đã biết tên của loài vật đang nhìn mình."
+    }
+  ]
+}

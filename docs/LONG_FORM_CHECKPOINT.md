@@ -75,3 +75,6 @@ Thứ tự 06, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Artifact render: 17416522116 (fang-a), 17416313460 (jaw), 17416117081 (fang-b), 17415259344 (context); kiểm hạn trước khi phục hồi. Workflow `.github/workflows/pilot-render-06.yml`, nguồn `films/BD-L002/stage.html`, `films/BD-L002/render-plates.mjs`; hồ sơ `films/BD-L002/master-qa.json`, `storyboards/BD-L002-rendered.json`. Tìm đúng master/mobile đã lưu theo tên nếu cần; không làm lại khi đổi phiên.
 
 - Tiến độ lô 02: 1/5; tổng cộng 6/100 phim dài đã dựng/giao bản xem. Chưa sửa Excel cho tới khi đủ 5 phim lô 02, không đụng 150 Shorts. Tiếp theo phim 07 BD-L003 (13:00) khi có chỉ thị. Không công bố, không có D7/D14; HOLD biên tập.
+
+## 21/12/2026 — BD-L003, phim 07 / lô 02 bắt đầu
+- Chủ dự án yêu cầu tiếp; giữ phim dài theo Matrix, chính xác 13:00, "Cá mắt thùng nhìn xuyên qua chiếc đầu trong suốt". Nghiên cứu MBARI, Monterey Bay Aquarium, Robison & Reisenbichler (2008), NOAA; 129 câu 9 chương; workflow TTS Thiện Minh CPU. Chưa master, chưa giao. CGI tham chiếu SV003, phân biệt mắt và nares, không mô phỏng thị trường đo được. Không sửa Excel trước đủ 5 phim lô 02, không đăng.
