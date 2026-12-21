@@ -1,0 +1,867 @@
+{
+  "id": "BD-L005",
+  "title": "Cá lươn bồ nông và chiếc miệng như túi khổng lồ",
+  "voice": "Thiện Minh",
+  "status": "DRAFT; editorial review required",
+  "chapters": {
+    "c00": "01. Chiếc miệng thay đổi hình dạng",
+    "c01": "02. Một loài cá có chiếc đuôi rất dài",
+    "c02": "03. Kích thước thật và nơi sống",
+    "c03": "04. Hai chiếc hàm dài và một khoang lớn",
+    "c04": "05. Từ dáng thon đến chiếc túi phồng lên",
+    "c05": "06. Con mồi không nhất thiết phải khổng lồ",
+    "c06": "07. Nước đi đâu sau khi cá thu nhận thức ăn",
+    "c07": "08. Điểm sáng ở tận cuối chiếc đuôi",
+    "c08": "09. Cơ thể thay đổi khi trưởng thành",
+    "c09": "10. Cuộc gặp dưới vùng biển Hawaii",
+    "c10": "11. Vì sao chiếc miệng lớn có giá trị"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Hãy tưởng tượng bạn đang quan sát một sợi dây đen chuyển động trong vùng biển tối, rồi một đầu của nó bất ngờ biến đổi.",
+      "sub": "Hãy tưởng tượng bạn đang quan sát một sợi dây đen chuyển động trong vùng biển tối, rồi một đầu của nó bất ngờ biến đổi."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Thoạt nhìn, sinh vật ấy có vẻ nhỏ bé và mảnh mai, nhưng phần miệng mở ra khiến hình dáng cơ thể thay đổi hoàn toàn.",
+      "sub": "Thoạt nhìn, sinh vật ấy có vẻ nhỏ bé và mảnh mai, nhưng phần miệng mở ra khiến hình dáng cơ thể thay đổi hoàn toàn."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Đó không phải một sinh vật trong thần thoại, mà là một loài cá sống ở vùng nước sâu của các đại dương.",
+      "sub": "Đó không phải một sinh vật trong thần thoại, mà là một loài cá sống ở vùng nước sâu của các đại dương."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Nó thường được gọi là cá lươn bồ nông, bởi chiếc miệng và khoang họng có thể mở rộng như một chiếc túi.",
+      "sub": "Nó thường được gọi là cá lươn bồ nông, bởi chiếc miệng và khoang họng có thể mở rộng như một chiếc túi."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Một cái tên khác trong tiếng Anh gợi đến hành động nuốt chửng, nhưng cái tên không kể hết câu chuyện về chiếc miệng ấy.",
+      "sub": "Một cái tên khác trong tiếng Anh gợi đến hành động nuốt chửng, nhưng cái tên không kể hết câu chuyện về chiếc miệng ấy."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Liệu chiếc miệng khổng lồ có thực sự được dùng để nuốt những con mồi lớn hơn cả cơ thể của nó không?",
+      "sub": "Liệu chiếc miệng khổng lồ có thực sự được dùng để nuốt những con mồi lớn hơn cả cơ thể của nó không?"
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Hay khả năng mở rộng khoang miệng mang lại một lợi thế khác, đặc biệt khi những sinh vật nhỏ phân bố thưa thớt trong nước?",
+      "sub": "Hay khả năng mở rộng khoang miệng mang lại một lợi thế khác, đặc biệt khi những sinh vật nhỏ phân bố thưa thớt trong nước?"
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Đằng sau hình dáng kỳ lạ là những đặc điểm rất cụ thể của bộ hàm, cấu trúc họng và cách cá tìm kiếm thức ăn.",
+      "sub": "Đằng sau hình dáng kỳ lạ là những đặc điểm rất cụ thể của bộ hàm, cấu trúc họng và cách cá tìm kiếm thức ăn."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Trong chuyến thám hiểm hôm nay, chúng ta sẽ đi từ hình thái của một cá thể tới bằng chứng từ nghiên cứu mẫu vật.",
+      "sub": "Trong chuyến thám hiểm hôm nay, chúng ta sẽ đi từ hình thái của một cá thể tới bằng chứng từ nghiên cứu mẫu vật."
+    },
+    {
+      "id": "l009",
+      "ch": "c00",
+      "vo": "Sau đó, chúng ta sẽ trở lại một cuộc gặp nổi tiếng giữa nhóm thám hiểm đại dương và một cá lươn bồ nông đang sống.",
+      "sub": "Sau đó, chúng ta sẽ trở lại một cuộc gặp nổi tiếng giữa nhóm thám hiểm đại dương và một cá lươn bồ nông đang sống."
+    },
+    {
+      "id": "l010",
+      "ch": "c00",
+      "vo": "Những cảnh sinh vật trong phim đều là hình ảnh ba chiều minh họa, không phải video thực địa hoặc bản ghi nguyên gốc.",
+      "sub": "Những cảnh sinh vật trong phim đều là hình ảnh ba chiều minh họa, không phải video thực địa hoặc bản ghi nguyên gốc."
+    },
+    {
+      "id": "l011",
+      "ch": "c00",
+      "vo": "Những chuyển động của mô hình giúp thể hiện nguyên lý mở và khép khoang miệng, không tái tạo vận tốc hay kích thước đo thật.",
+      "sub": "Những chuyển động của mô hình giúp thể hiện nguyên lý mở và khép khoang miệng, không tái tạo vận tốc hay kích thước đo thật."
+    },
+    {
+      "id": "l012",
+      "ch": "c00",
+      "vo": "Để hiểu tại sao một chiếc miệng rộng có giá trị, trước hết hãy làm quen với chính sinh vật mang nó.",
+      "sub": "Để hiểu tại sao một chiếc miệng rộng có giá trị, trước hết hãy làm quen với chính sinh vật mang nó."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Tên khoa học của cá lươn bồ nông là Eurypharynx pelecanoides, một loài được nhà khoa học Vaillant mô tả vào năm một nghìn tám trăm tám mươi hai.",
+      "sub": "Tên khoa học của cá lươn bồ nông là Eurypharynx pelecanoides, một loài được nhà khoa học Vaillant mô tả vào năm một nghìn tám trăm tám mươi hai."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Nó là đại diện duy nhất của họ Eurypharyngidae, theo các hồ sơ phân loại được sử dụng trong tập phim.",
+      "sub": "Nó là đại diện duy nhất của họ Eurypharyngidae, theo các hồ sơ phân loại được sử dụng trong tập phim."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Mặc dù từ lươn khiến nhiều người liên tưởng đến những con vật dài trườn trong bùn, loài cá này không sống theo cách đó.",
+      "sub": "Mặc dù từ lươn khiến nhiều người liên tưởng đến những con vật dài trườn trong bùn, loài cá này không sống theo cách đó."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Nó thường sống giữa các tầng nước của biển khơi, nơi không có một bề mặt rắn ngay dưới cơ thể để dựa vào.",
+      "sub": "Nó thường sống giữa các tầng nước của biển khơi, nơi không có một bề mặt rắn ngay dưới cơ thể để dựa vào."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Thân cá sẫm màu, không có lớp vảy kiểu quen thuộc, và thu nhỏ dần về một chiếc đuôi rất dài.",
+      "sub": "Thân cá sẫm màu, không có lớp vảy kiểu quen thuộc, và thu nhỏ dần về một chiếc đuôi rất dài."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Ở đầu trước, một cặp mắt nhỏ nằm gần mút mõm, rất khác đôi mắt lớn nổi bật của một số loài cá biển sâu khác.",
+      "sub": "Ở đầu trước, một cặp mắt nhỏ nằm gần mút mõm, rất khác đôi mắt lớn nổi bật của một số loài cá biển sâu khác."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Bên dưới và phía sau mắt là bộ hàm dài, bao quanh một khoang có khả năng thay đổi hình dạng đáng kể.",
+      "sub": "Bên dưới và phía sau mắt là bộ hàm dài, bao quanh một khoang có khả năng thay đổi hình dạng đáng kể."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Các vây nhỏ và những dải vây dọc thân không trông giống bộ vây lớn của những loài cá sống trên rạn.",
+      "sub": "Các vây nhỏ và những dải vây dọc thân không trông giống bộ vây lớn của những loài cá sống trên rạn."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Phần đuôi kéo thành một dải rất mảnh, không kết thúc bằng một vây đuôi lớn như ở nhiều loài cá nổi quen thuộc.",
+      "sub": "Phần đuôi kéo thành một dải rất mảnh, không kết thúc bằng một vây đuôi lớn như ở nhiều loài cá nổi quen thuộc."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Ở tận cùng của chiếc đuôi ấy lại có một cơ quan phát sáng nhỏ, tạo nên sự tương phản thú vị với bộ hàm đồ sộ.",
+      "sub": "Ở tận cùng của chiếc đuôi ấy lại có một cơ quan phát sáng nhỏ, tạo nên sự tương phản thú vị với bộ hàm đồ sộ."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Nhìn từ xa, toàn bộ cơ thể có thể giống một sinh vật dài và nhỏ, mặc dù phần đầu có thể mở rộng bất thường.",
+      "sub": "Nhìn từ xa, toàn bộ cơ thể có thể giống một sinh vật dài và nhỏ, mặc dù phần đầu có thể mở rộng bất thường."
+    },
+    {
+      "id": "l024",
+      "ch": "c01",
+      "vo": "Khi camera đến gần hoặc chuyển góc quan sát, tỷ lệ giữa đầu, hàm và đuôi trong khung hình khiến ta dễ đánh giá sai.",
+      "sub": "Khi camera đến gần hoặc chuyển góc quan sát, tỷ lệ giữa đầu, hàm và đuôi trong khung hình khiến ta dễ đánh giá sai."
+    },
+    {
+      "id": "l025",
+      "ch": "c01",
+      "vo": "Không nên biến vẻ ngoài khác lạ ấy thành bằng chứng rằng cá lươn bồ nông là một sinh vật có kích thước khổng lồ.",
+      "sub": "Không nên biến vẻ ngoài khác lạ ấy thành bằng chứng rằng cá lươn bồ nông là một sinh vật có kích thước khổng lồ."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Hồ sơ của Bảo tàng Australia cho biết loài này có thể dài tới tám mươi xen ti mét.",
+      "sub": "Hồ sơ của Bảo tàng Australia cho biết loài này có thể dài tới tám mươi xen ti mét."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Hệ thống Fishes of Australia ghi nhận chiều dài tới bảy mươi lăm xen ti mét, với phạm vi dữ liệu của riêng hồ sơ đó.",
+      "sub": "Hệ thống Fishes of Australia ghi nhận chiều dài tới bảy mươi lăm xen ti mét, với phạm vi dữ liệu của riêng hồ sơ đó."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Một hồ sơ khác có thể nêu chiều dài tối đa lớn hơn, vì các tập hợp mẫu và tài liệu được sử dụng không giống nhau.",
+      "sub": "Một hồ sơ khác có thể nêu chiều dài tối đa lớn hơn, vì các tập hợp mẫu và tài liệu được sử dụng không giống nhau."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Chúng ta không cần chọn một con số duy nhất và tuyên bố đó là giới hạn tuyệt đối của mọi cá thể trong tự nhiên.",
+      "sub": "Chúng ta không cần chọn một con số duy nhất và tuyên bố đó là giới hạn tuyệt đối của mọi cá thể trong tự nhiên."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Điều quan trọng là chiều dài được nói tới bao gồm cả phần đuôi rất mảnh, vốn chiếm một phần đáng kể của cơ thể.",
+      "sub": "Điều quan trọng là chiều dài được nói tới bao gồm cả phần đuôi rất mảnh, vốn chiếm một phần đáng kể của cơ thể."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Một cá thể trẻ có thể nhỏ hơn rất nhiều so với những con số tối đa ấy, và hình cận cảnh không cho biết tuổi.",
+      "sub": "Một cá thể trẻ có thể nhỏ hơn rất nhiều so với những con số tối đa ấy, và hình cận cảnh không cho biết tuổi."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Cá lươn bồ nông có phân bố ở nhiều vùng biển nhiệt đới và ôn đới trên thế giới, chứ không chỉ tại một đại dương.",
+      "sub": "Cá lươn bồ nông có phân bố ở nhiều vùng biển nhiệt đới và ôn đới trên thế giới, chứ không chỉ tại một đại dương."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Theo Bảo tàng Australia, những ghi nhận được họ tổng hợp nằm trong khoảng năm trăm đến ba nghìn mét dưới mặt nước.",
+      "sub": "Theo Bảo tàng Australia, những ghi nhận được họ tổng hợp nằm trong khoảng năm trăm đến ba nghìn mét dưới mặt nước."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Khoảng độ sâu này đi qua hai vùng có điều kiện ánh sáng khác nhau, từ phần dưới của tầng chạng vạng đến tầng đêm.",
+      "sub": "Khoảng độ sâu này đi qua hai vùng có điều kiện ánh sáng khác nhau, từ phần dưới của tầng chạng vạng đến tầng đêm."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Cơ quan nghiên cứu đại dương Hoa Kỳ mô tả tầng chạng vạng thường bắt đầu ở khoảng hai trăm mét dưới mặt biển.",
+      "sub": "Cơ quan nghiên cứu đại dương Hoa Kỳ mô tả tầng chạng vạng thường bắt đầu ở khoảng hai trăm mét dưới mặt biển."
+    },
+    {
+      "id": "l036",
+      "ch": "c02",
+      "vo": "Tới khoảng một nghìn mét, ánh sáng mặt trời không còn chiếu tới; phần lớn không gian phía dưới luôn ở trong bóng tối.",
+      "sub": "Tới khoảng một nghìn mét, ánh sáng mặt trời không còn chiếu tới; phần lớn không gian phía dưới luôn ở trong bóng tối."
+    },
+    {
+      "id": "l037",
+      "ch": "c02",
+      "vo": "Vì thế, phần lớn môi trường mà chúng ta tìm hiểu không giống mặt biển xanh sáng trong những thước phim lặn nông.",
+      "sub": "Vì thế, phần lớn môi trường mà chúng ta tìm hiểu không giống mặt biển xanh sáng trong những thước phim lặn nông."
+    },
+    {
+      "id": "l038",
+      "ch": "c02",
+      "vo": "Biển sâu cũng không phải một cái hố trống rỗng, mà là một khối nước chứa các sinh vật có kích thước rất khác nhau.",
+      "sub": "Biển sâu cũng không phải một cái hố trống rỗng, mà là một khối nước chứa các sinh vật có kích thước rất khác nhau."
+    },
+    {
+      "id": "l039",
+      "ch": "c03",
+      "vo": "Hãy nhìn kỹ phần đầu, bởi để hiểu chiếc túi kỳ lạ này cần phân biệt ít nhất ba khu vực của cơ thể cá.",
+      "sub": "Hãy nhìn kỹ phần đầu, bởi để hiểu chiếc túi kỳ lạ này cần phân biệt ít nhất ba khu vực của cơ thể cá."
+    },
+    {
+      "id": "l040",
+      "ch": "c03",
+      "vo": "Phần trước gồm mõm và mắt, rồi đến bộ hàm rất dài, có thể mở rộng khoảng không mà miệng chiếm giữ.",
+      "sub": "Phần trước gồm mõm và mắt, rồi đến bộ hàm rất dài, có thể mở rộng khoảng không mà miệng chiếm giữ."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Phía dưới và phía sau hàm có vùng mô mềm của khoang miệng và họng, góp phần tạo nên hình dạng như một túi.",
+      "sub": "Phía dưới và phía sau hàm có vùng mô mềm của khoang miệng và họng, góp phần tạo nên hình dạng như một túi."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Một điều đáng chú ý là hộp sọ không lớn tương ứng với toàn bộ hình dáng mà chiếc miệng đang mở tạo ra.",
+      "sub": "Một điều đáng chú ý là hộp sọ không lớn tương ứng với toàn bộ hình dáng mà chiếc miệng đang mở tạo ra."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Nó tương đối nhỏ so với các xương hàm kéo dài, vì vậy một đường viền đầu lớn không đồng nghĩa với một bộ não lớn.",
+      "sub": "Nó tương đối nhỏ so với các xương hàm kéo dài, vì vậy một đường viền đầu lớn không đồng nghĩa với một bộ não lớn."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Theo mô tả hình thái trong Fishes of Australia, khoảng cách từ đầu mõm tới góc hàm chiếm khoảng mười tám đến hai mươi bốn phần trăm tổng chiều dài.",
+      "sub": "Theo mô tả hình thái trong Fishes of Australia, khoảng cách từ đầu mõm tới góc hàm chiếm khoảng mười tám đến hai mươi bốn phần trăm tổng chiều dài."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Đây là khoảng tỷ lệ của một đặc điểm được đo, chứ không phải tỷ lệ thể tích khoang miệng khi nó mở hết cỡ.",
+      "sub": "Đây là khoảng tỷ lệ của một đặc điểm được đo, chứ không phải tỷ lệ thể tích khoang miệng khi nó mở hết cỡ."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Cá có rất nhiều răng nhỏ, không phải những chiếc nanh lớn giống cá răng nanh mà chúng ta đã khám phá ở tập trước.",
+      "sub": "Cá có rất nhiều răng nhỏ, không phải những chiếc nanh lớn giống cá răng nanh mà chúng ta đã khám phá ở tập trước."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Sự kết hợp giữa bộ hàm dài, răng nhỏ và khoang mềm gợi ý một cách thu nhận thức ăn khá đặc biệt.",
+      "sub": "Sự kết hợp giữa bộ hàm dài, răng nhỏ và khoang mềm gợi ý một cách thu nhận thức ăn khá đặc biệt."
+    },
+    {
+      "id": "l048",
+      "ch": "c03",
+      "vo": "Đừng nhầm khoang miệng này với một cái dạ dày nằm ngay bên dưới hàm như một chiếc túi chứa thức ăn lâu dài.",
+      "sub": "Đừng nhầm khoang miệng này với một cái dạ dày nằm ngay bên dưới hàm như một chiếc túi chứa thức ăn lâu dài."
+    },
+    {
+      "id": "l049",
+      "ch": "c03",
+      "vo": "Khoang miệng là vị trí tiếp nhận thức ăn và nước ở giai đoạn ban đầu, trong khi dạ dày là một bộ phận tiêu hóa phía sau.",
+      "sub": "Khoang miệng là vị trí tiếp nhận thức ăn và nước ở giai đoạn ban đầu, trong khi dạ dày là một bộ phận tiêu hóa phía sau."
+    },
+    {
+      "id": "l050",
+      "ch": "c03",
+      "vo": "Các sơ đồ trong phim tách hai khái niệm ra để tránh hiểu nhầm giữa khả năng mở miệng và khả năng tiêu hóa.",
+      "sub": "Các sơ đồ trong phim tách hai khái niệm ra để tránh hiểu nhầm giữa khả năng mở miệng và khả năng tiêu hóa."
+    },
+    {
+      "id": "l051",
+      "ch": "c03",
+      "vo": "Bộ hàm dù mở rộng đến đâu vẫn có những giới hạn sinh học mà một mô hình hình ảnh không thể tự xác định.",
+      "sub": "Bộ hàm dù mở rộng đến đâu vẫn có những giới hạn sinh học mà một mô hình hình ảnh không thể tự xác định."
+    },
+    {
+      "id": "l052",
+      "ch": "c04",
+      "vo": "Khi phần miệng gần khép, một cá lươn bồ nông có thể mang hình dáng khá hẹp, nhất là khi nhìn cùng trục thân.",
+      "sub": "Khi phần miệng gần khép, một cá lươn bồ nông có thể mang hình dáng khá hẹp, nhất là khi nhìn cùng trục thân."
+    },
+    {
+      "id": "l053",
+      "ch": "c04",
+      "vo": "Khi các xương hàm thay đổi vị trí và mô mềm giãn ra, cùng một cơ thể sẽ cho thấy một hình dáng rất khác.",
+      "sub": "Khi các xương hàm thay đổi vị trí và mô mềm giãn ra, cùng một cơ thể sẽ cho thấy một hình dáng rất khác."
+    },
+    {
+      "id": "l054",
+      "ch": "c04",
+      "vo": "Chính khả năng thay đổi hình dáng này làm cho những ảnh chụp của loài trông như thể chúng mô tả nhiều sinh vật khác nhau.",
+      "sub": "Chính khả năng thay đổi hình dáng này làm cho những ảnh chụp của loài trông như thể chúng mô tả nhiều sinh vật khác nhau."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Bản dựng trong chương này biểu diễn chuyển động mở rộng khoang miệng bằng các tư thế liên tục của bộ hàm và màng mềm.",
+      "sub": "Bản dựng trong chương này biểu diễn chuyển động mở rộng khoang miệng bằng các tư thế liên tục của bộ hàm và màng mềm."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Hình ảnh ấy không có nghĩa là cá tạo ra một bong bóng khí giống như cách con người thổi một quả bóng.",
+      "sub": "Hình ảnh ấy không có nghĩa là cá tạo ra một bong bóng khí giống như cách con người thổi một quả bóng."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Ở độ sâu mà cá sinh sống, khoang mở rộng được bao quanh và chứa nước biển, không phải một túi khí được thổi phồng.",
+      "sub": "Ở độ sâu mà cá sinh sống, khoang mở rộng được bao quanh và chứa nước biển, không phải một túi khí được thổi phồng."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Trong nghiên cứu sinh học về loài này, các tác giả đã đưa ra một giải thích dựa trên sự tương tác với nước.",
+      "sub": "Trong nghiên cứu sinh học về loài này, các tác giả đã đưa ra một giải thích dựa trên sự tương tác với nước."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Theo họ, chuyển động lao về trước có thể đẩy một lượng nước vào khoang miệng, nhờ đó góp phần làm khoang nở rộng.",
+      "sub": "Theo họ, chuyển động lao về trước có thể đẩy một lượng nước vào khoang miệng, nhờ đó góp phần làm khoang nở rộng."
+    },
+    {
+      "id": "l060",
+      "ch": "c04",
+      "vo": "Đây là một đề xuất cơ học về cách thu nhận thức ăn, không phải quỹ đạo đã được đo chính xác trong mọi trường hợp.",
+      "sub": "Đây là một đề xuất cơ học về cách thu nhận thức ăn, không phải quỹ đạo đã được đo chính xác trong mọi trường hợp."
+    },
+    {
+      "id": "l061",
+      "ch": "c04",
+      "vo": "Nếu một loài cá chủ yếu hút mồi, nó phải tạo ra dòng nước hướng vào miệng thông qua những thay đổi thể tích có hiệu quả.",
+      "sub": "Nếu một loài cá chủ yếu hút mồi, nó phải tạo ra dòng nước hướng vào miệng thông qua những thay đổi thể tích có hiệu quả."
+    },
+    {
+      "id": "l062",
+      "ch": "c04",
+      "vo": "Tuy nhiên, các tác giả nghiên cứu cá lươn bồ nông nhận định một chiếc miệng quá rộng không thuận lợi cho kiểu hút mồi như vậy.",
+      "sub": "Tuy nhiên, các tác giả nghiên cứu cá lươn bồ nông nhận định một chiếc miệng quá rộng không thuận lợi cho kiểu hút mồi như vậy."
+    },
+    {
+      "id": "l063",
+      "ch": "c04",
+      "vo": "Họ vì thế đề xuất một cơ chế thu nhận nước cùng sinh vật nhỏ, liên quan tới chuyển động tiến của phần đầu cá.",
+      "sub": "Họ vì thế đề xuất một cơ chế thu nhận nước cùng sinh vật nhỏ, liên quan tới chuyển động tiến của phần đầu cá."
+    },
+    {
+      "id": "l064",
+      "ch": "c04",
+      "vo": "Những hướng di chuyển và mũi tên trong sơ đồ chỉ minh họa đề xuất đó, không phải kết quả mô phỏng dòng chảy đã kiểm chứng.",
+      "sub": "Những hướng di chuyển và mũi tên trong sơ đồ chỉ minh họa đề xuất đó, không phải kết quả mô phỏng dòng chảy đã kiểm chứng."
+    },
+    {
+      "id": "l065",
+      "ch": "c05",
+      "vo": "Câu hỏi tiếp theo là một bộ hàm có vẻ ngoại cỡ thực sự đưa những loại thức ăn nào vào hệ tiêu hóa của cá.",
+      "sub": "Câu hỏi tiếp theo là một bộ hàm có vẻ ngoại cỡ thực sự đưa những loại thức ăn nào vào hệ tiêu hóa của cá."
+    },
+    {
+      "id": "l066",
+      "ch": "c05",
+      "vo": "Trong một nghiên cứu xuất bản năm một nghìn chín trăm tám mươi chín, các nhà khoa học đã khảo sát hàng trăm mẫu cá.",
+      "sub": "Trong một nghiên cứu xuất bản năm một nghìn chín trăm tám mươi chín, các nhà khoa học đã khảo sát hàng trăm mẫu cá."
+    },
+    {
+      "id": "l067",
+      "ch": "c05",
+      "vo": "Bài báo về sinh học của Eurypharynx pelecanoides dựa trên bảy trăm sáu mươi mẫu vật thu thập tại Đại Tây Dương.",
+      "sub": "Bài báo về sinh học của Eurypharynx pelecanoides dựa trên bảy trăm sáu mươi mẫu vật thu thập tại Đại Tây Dương."
+    },
+    {
+      "id": "l068",
+      "ch": "c05",
+      "vo": "Trong số đó, họ phân tích thức ăn trong dạ dày của một trăm hai mươi mẫu, để biết cá thực sự đã ăn gì.",
+      "sub": "Trong số đó, họ phân tích thức ăn trong dạ dày của một trăm hai mươi mẫu, để biết cá thực sự đã ăn gì."
+    },
+    {
+      "id": "l069",
+      "ch": "c05",
+      "vo": "Những kết quả ấy cho thấy một chế độ ăn gồm nhiều loại động vật, nổi bật là giáp xác, cá và mực.",
+      "sub": "Những kết quả ấy cho thấy một chế độ ăn gồm nhiều loại động vật, nổi bật là giáp xác, cá và mực."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Các tác giả còn nhận thấy ở nhiều mẫu có tảo biển thuộc nhóm Sargassum, điều khiến họ xem xét mức độ chọn lọc con mồi.",
+      "sub": "Các tác giả còn nhận thấy ở nhiều mẫu có tảo biển thuộc nhóm Sargassum, điều khiến họ xem xét mức độ chọn lọc con mồi."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Phát hiện vật liệu thực vật trong dạ dày không biến cá lươn bồ nông thành một loài chuyên ăn tảo hay thực vật.",
+      "sub": "Phát hiện vật liệu thực vật trong dạ dày không biến cá lươn bồ nông thành một loài chuyên ăn tảo hay thực vật."
+    },
+    {
+      "id": "l072",
+      "ch": "c05",
+      "vo": "Nó có thể cho thấy rằng khi cá thu nhận một lượng nước và thức ăn, những vật liệu khác cũng được đưa vào.",
+      "sub": "Nó có thể cho thấy rằng khi cá thu nhận một lượng nước và thức ăn, những vật liệu khác cũng được đưa vào."
+    },
+    {
+      "id": "l073",
+      "ch": "c05",
+      "vo": "Những bằng chứng từ dạ dày hữu ích vì chúng không chỉ dựa vào việc chúng ta đoán chức năng của một chiếc miệng có hình dạng lạ.",
+      "sub": "Những bằng chứng từ dạ dày hữu ích vì chúng không chỉ dựa vào việc chúng ta đoán chức năng của một chiếc miệng có hình dạng lạ."
+    },
+    {
+      "id": "l074",
+      "ch": "c05",
+      "vo": "Ngoài ra, tài liệu nhận dạng cá của tổ chức lương thực và nông nghiệp Liên Hợp Quốc lưu ý bộ răng và cấu trúc miệng khá yếu.",
+      "sub": "Ngoài ra, tài liệu nhận dạng cá của tổ chức lương thực và nông nghiệp Liên Hợp Quốc lưu ý bộ răng và cấu trúc miệng khá yếu."
+    },
+    {
+      "id": "l075",
+      "ch": "c05",
+      "vo": "Tài liệu này nhận định loài cá phù hợp hơn với việc gom những động vật nhỏ đi cùng lượng nước xung quanh.",
+      "sub": "Tài liệu này nhận định loài cá phù hợp hơn với việc gom những động vật nhỏ đi cùng lượng nước xung quanh."
+    },
+    {
+      "id": "l076",
+      "ch": "c05",
+      "vo": "Giả thuyết đó không phủ nhận mọi khả năng ăn một con mồi tương đối lớn, nhưng chống lại hình ảnh một kẻ nuốt mọi thứ.",
+      "sub": "Giả thuyết đó không phủ nhận mọi khả năng ăn một con mồi tương đối lớn, nhưng chống lại hình ảnh một kẻ nuốt mọi thứ."
+    },
+    {
+      "id": "l077",
+      "ch": "c05",
+      "vo": "Một chiếc miệng có thể rộng hơn thân không tự động kể cho chúng ta kích thước tối đa của những gì cá nuốt được.",
+      "sub": "Một chiếc miệng có thể rộng hơn thân không tự động kể cho chúng ta kích thước tối đa của những gì cá nuốt được."
+    },
+    {
+      "id": "l078",
+      "ch": "c06",
+      "vo": "Nếu khoang miệng chứa nhiều nước cùng những sinh vật nhỏ, một vấn đề thú vị khác xuất hiện ở các bước tiếp theo.",
+      "sub": "Nếu khoang miệng chứa nhiều nước cùng những sinh vật nhỏ, một vấn đề thú vị khác xuất hiện ở các bước tiếp theo."
+    },
+    {
+      "id": "l079",
+      "ch": "c06",
+      "vo": "Cá không có lý do để giữ toàn bộ lượng nước đã đi vào miệng như thể nó vừa thu được một bữa ăn.",
+      "sub": "Cá không có lý do để giữ toàn bộ lượng nước đã đi vào miệng như thể nó vừa thu được một bữa ăn."
+    },
+    {
+      "id": "l080",
+      "ch": "c06",
+      "vo": "Theo cách giải thích trong tài liệu của Bảo tàng Australia và hướng dẫn nhận dạng cá của tổ chức lương thực Liên Hợp Quốc, nước có thể được đẩy ra qua các lỗ mang sau khi phần thức ăn được thu nhận, rồi thức ăn đi tiếp vào đường tiêu hóa.",
+      "sub": "Theo cách giải thích trong tài liệu của Bảo tàng Australia và hướng dẫn nhận dạng cá của tổ chức lương thực Liên Hợp Quốc, nước có thể được đẩy ra qua các lỗ mang sau khi phần thức ăn được thu nhận, rồi thức ăn đi tiếp vào đường tiêu hóa."
+    },
+    {
+      "id": "l081",
+      "ch": "c06",
+      "vo": "Đó là một lời giải thích về cơ chế ăn hợp lý với cấu trúc của loài, nhưng không nên biến thành thước phim quan sát thật.",
+      "sub": "Đó là một lời giải thích về cơ chế ăn hợp lý với cấu trúc của loài, nhưng không nên biến thành thước phim quan sát thật."
+    },
+    {
+      "id": "l082",
+      "ch": "c06",
+      "vo": "Trong mô hình của chúng ta, mũi tên nước đi vào khoang miệng, rồi đi ra khỏi vùng mang, được phân biệt với hướng thức ăn.",
+      "sub": "Trong mô hình của chúng ta, mũi tên nước đi vào khoang miệng, rồi đi ra khỏi vùng mang, được phân biệt với hướng thức ăn."
+    },
+    {
+      "id": "l083",
+      "ch": "c06",
+      "vo": "Các mũi tên không cho biết lượng nước bao nhiêu, áp suất thật, tốc độ dòng chảy hoặc thời gian để cá hoàn thành mỗi bước.",
+      "sub": "Các mũi tên không cho biết lượng nước bao nhiêu, áp suất thật, tốc độ dòng chảy hoặc thời gian để cá hoàn thành mỗi bước."
+    },
+    {
+      "id": "l084",
+      "ch": "c06",
+      "vo": "Tương tự, phần miệng rất dễ nở không có nghĩa dạ dày của cá cũng có thể giãn với cùng một tỷ lệ.",
+      "sub": "Tương tự, phần miệng rất dễ nở không có nghĩa dạ dày của cá cũng có thể giãn với cùng một tỷ lệ."
+    },
+    {
+      "id": "l085",
+      "ch": "c06",
+      "vo": "Một số hồ sơ phổ biến mô tả khả năng giãn của cả họng và dạ dày, trong khi tài liệu của tổ chức lương thực thận trọng hơn.",
+      "sub": "Một số hồ sơ phổ biến mô tả khả năng giãn của cả họng và dạ dày, trong khi tài liệu của tổ chức lương thực thận trọng hơn."
+    },
+    {
+      "id": "l086",
+      "ch": "c06",
+      "vo": "Tài liệu đó nhấn mạnh rằng dạ dày của cá lươn bồ nông không giãn mạnh như ở nhóm lươn nuốt họ hàng khác.",
+      "sub": "Tài liệu đó nhấn mạnh rằng dạ dày của cá lươn bồ nông không giãn mạnh như ở nhóm lươn nuốt họ hàng khác."
+    },
+    {
+      "id": "l087",
+      "ch": "c06",
+      "vo": "Vì vậy, tập phim không đưa ra bất kỳ con số nào về khả năng dạ dày giãn hoặc kích thước con mồi tối đa.",
+      "sub": "Vì vậy, tập phim không đưa ra bất kỳ con số nào về khả năng dạ dày giãn hoặc kích thước con mồi tối đa."
+    },
+    {
+      "id": "l088",
+      "ch": "c06",
+      "vo": "Khi so sánh các nguồn, ta học được điều quan trọng hơn là hình thái của miệng chính là đặc điểm thích nghi nổi bật ở loài này.",
+      "sub": "Khi so sánh các nguồn, ta học được điều quan trọng hơn là hình thái của miệng chính là đặc điểm thích nghi nổi bật ở loài này."
+    },
+    {
+      "id": "l089",
+      "ch": "c06",
+      "vo": "Việc phân biệt miệng, khoang họng, mang và đường tiêu hóa giúp chúng ta giải thích ảnh hưởng của chiếc túi mà không phóng đại.",
+      "sub": "Việc phân biệt miệng, khoang họng, mang và đường tiêu hóa giúp chúng ta giải thích ảnh hưởng của chiếc túi mà không phóng đại."
+    },
+    {
+      "id": "l090",
+      "ch": "c07",
+      "vo": "Nếu phần đầu của cá đã khiến chúng ta ngạc nhiên, hãy theo dõi cơ thể mảnh dài đến tận cùng chiếc đuôi.",
+      "sub": "Nếu phần đầu của cá đã khiến chúng ta ngạc nhiên, hãy theo dõi cơ thể mảnh dài đến tận cùng chiếc đuôi."
+    },
+    {
+      "id": "l091",
+      "ch": "c07",
+      "vo": "Tại đó, hồ sơ khoa học mô tả một cơ quan phát sáng nhỏ, thay vì vây đuôi dạng thông thường.",
+      "sub": "Tại đó, hồ sơ khoa học mô tả một cơ quan phát sáng nhỏ, thay vì vây đuôi dạng thông thường."
+    },
+    {
+      "id": "l092",
+      "ch": "c07",
+      "vo": "Trong những hình ảnh dưới đèn của robot, một chấm sáng có thể nổi bật hoặc biến đổi màu theo ánh sáng chiếu tới.",
+      "sub": "Trong những hình ảnh dưới đèn của robot, một chấm sáng có thể nổi bật hoặc biến đổi màu theo ánh sáng chiếu tới."
+    },
+    {
+      "id": "l093",
+      "ch": "c07",
+      "vo": "Điều này có nghĩa màu sắc trong video thông thường chưa đủ để đo bước sóng ánh sáng mà chính cơ quan đó phát ra.",
+      "sub": "Điều này có nghĩa màu sắc trong video thông thường chưa đủ để đo bước sóng ánh sáng mà chính cơ quan đó phát ra."
+    },
+    {
+      "id": "l094",
+      "ch": "c07",
+      "vo": "Fishes of Australia mô tả cơ quan ở cuối đuôi có màu hơi hồng, nhưng màu mô hình ở đây không phải phép đo quang phổ.",
+      "sub": "Fishes of Australia mô tả cơ quan ở cuối đuôi có màu hơi hồng, nhưng màu mô hình ở đây không phải phép đo quang phổ."
+    },
+    {
+      "id": "l095",
+      "ch": "c07",
+      "vo": "Tại vùng nước gần như tối hoàn toàn, ánh sáng sinh học là một trong nhiều cách động vật tương tác với môi trường xung quanh.",
+      "sub": "Tại vùng nước gần như tối hoàn toàn, ánh sáng sinh học là một trong nhiều cách động vật tương tác với môi trường xung quanh."
+    },
+    {
+      "id": "l096",
+      "ch": "c07",
+      "vo": "Ở các sinh vật khác, những điểm phát sáng có thể dùng cho việc thu hút thức ăn, liên lạc, hoặc thay đổi khả năng bị phát hiện.",
+      "sub": "Ở các sinh vật khác, những điểm phát sáng có thể dùng cho việc thu hút thức ăn, liên lạc, hoặc thay đổi khả năng bị phát hiện."
+    },
+    {
+      "id": "l097",
+      "ch": "c07",
+      "vo": "Đối với cá lươn bồ nông, việc xác định chính xác cơ quan cuối đuôi hoạt động thế nào cần thêm những quan sát phù hợp.",
+      "sub": "Đối với cá lươn bồ nông, việc xác định chính xác cơ quan cuối đuôi hoạt động thế nào cần thêm những quan sát phù hợp."
+    },
+    {
+      "id": "l098",
+      "ch": "c07",
+      "vo": "Một lời giải thích được nhắc đến trong hồ sơ Fishes of Australia là ánh sáng có thể khiến kẻ săn mồi hướng sự chú ý về đuôi.",
+      "sub": "Một lời giải thích được nhắc đến trong hồ sơ Fishes of Australia là ánh sáng có thể khiến kẻ săn mồi hướng sự chú ý về đuôi."
+    },
+    {
+      "id": "l099",
+      "ch": "c07",
+      "vo": "Nếu đúng, nó có thể chuyển hướng một cuộc tấn công về vùng ít quan trọng hơn so với phần đầu của cơ thể.",
+      "sub": "Nếu đúng, nó có thể chuyển hướng một cuộc tấn công về vùng ít quan trọng hơn so với phần đầu của cơ thể."
+    },
+    {
+      "id": "l100",
+      "ch": "c07",
+      "vo": "Tuy vậy, đây là cách giải thích về chức năng có thể có, không phải hành vi đã được khẳng định trên tất cả cá thể.",
+      "sub": "Tuy vậy, đây là cách giải thích về chức năng có thể có, không phải hành vi đã được khẳng định trên tất cả cá thể."
+    },
+    {
+      "id": "l101",
+      "ch": "c07",
+      "vo": "Cũng không nên kết luận rằng cá lúc nào cũng đưa đuôi sáng sát miệng để nhử mồi chỉ từ hình dáng cơ quan phát sáng.",
+      "sub": "Cũng không nên kết luận rằng cá lúc nào cũng đưa đuôi sáng sát miệng để nhử mồi chỉ từ hình dáng cơ quan phát sáng."
+    },
+    {
+      "id": "l102",
+      "ch": "c07",
+      "vo": "Giữa một cơ quan đã được mô tả rõ ràng và công dụng thực tế của nó vẫn còn khoảng trống cần những bằng chứng khác.",
+      "sub": "Giữa một cơ quan đã được mô tả rõ ràng và công dụng thực tế của nó vẫn còn khoảng trống cần những bằng chứng khác."
+    },
+    {
+      "id": "l103",
+      "ch": "c08",
+      "vo": "Một cá thể trẻ và một cá thể đã trưởng thành có thể không giống nhau ở những bộ phận rất quan trọng của vùng đầu.",
+      "sub": "Một cá thể trẻ và một cá thể đã trưởng thành có thể không giống nhau ở những bộ phận rất quan trọng của vùng đầu."
+    },
+    {
+      "id": "l104",
+      "ch": "c08",
+      "vo": "Bảo tàng Australia mô tả quá trình trưởng thành của con đực trong đó các cơ quan liên quan đến khứu giác trở nên lớn hơn.",
+      "sub": "Bảo tàng Australia mô tả quá trình trưởng thành của con đực trong đó các cơ quan liên quan đến khứu giác trở nên lớn hơn."
+    },
+    {
+      "id": "l105",
+      "ch": "c08",
+      "vo": "Trong khi ấy, răng và bộ hàm của con đực trải qua quá trình tiêu giảm, khác với hình thái trước giai đoạn trưởng thành.",
+      "sub": "Trong khi ấy, răng và bộ hàm của con đực trải qua quá trình tiêu giảm, khác với hình thái trước giai đoạn trưởng thành."
+    },
+    {
+      "id": "l106",
+      "ch": "c08",
+      "vo": "Sự khác biệt này nhắc chúng ta rằng hình ảnh một cá thể với khoang miệng lớn không thể dùng để mô tả mọi giai đoạn sống.",
+      "sub": "Sự khác biệt này nhắc chúng ta rằng hình ảnh một cá thể với khoang miệng lớn không thể dùng để mô tả mọi giai đoạn sống."
+    },
+    {
+      "id": "l107",
+      "ch": "c08",
+      "vo": "Các cá thể cái được tài liệu mô tả là có ít thay đổi rõ rệt hơn ở những đặc điểm nói trên.",
+      "sub": "Các cá thể cái được tài liệu mô tả là có ít thay đổi rõ rệt hơn ở những đặc điểm nói trên."
+    },
+    {
+      "id": "l108",
+      "ch": "c08",
+      "vo": "Những thay đổi trên đầu và hàm có thể đặt ra câu hỏi về cách các vai trò sinh học khác nhau thay đổi trong đời cá.",
+      "sub": "Những thay đổi trên đầu và hàm có thể đặt ra câu hỏi về cách các vai trò sinh học khác nhau thay đổi trong đời cá."
+    },
+    {
+      "id": "l109",
+      "ch": "c08",
+      "vo": "Tuy vậy, không thể suy ra hành vi tìm bạn tình, tuổi thọ chính xác hoặc số lần sinh sản chỉ từ ảnh của một bộ hàm.",
+      "sub": "Tuy vậy, không thể suy ra hành vi tìm bạn tình, tuổi thọ chính xác hoặc số lần sinh sản chỉ từ ảnh của một bộ hàm."
+    },
+    {
+      "id": "l110",
+      "ch": "c08",
+      "vo": "Các nhà khoa học thu thập thông tin bằng cách so sánh hình thái nhiều mẫu và tìm kiếm các mẫu vật ở từng giai đoạn phát triển.",
+      "sub": "Các nhà khoa học thu thập thông tin bằng cách so sánh hình thái nhiều mẫu và tìm kiếm các mẫu vật ở từng giai đoạn phát triển."
+    },
+    {
+      "id": "l111",
+      "ch": "c08",
+      "vo": "Mỗi phương pháp có những giới hạn của nó, bởi việc đưa một sinh vật mềm sống ở biển sâu lên mặt nước rất khó khăn.",
+      "sub": "Mỗi phương pháp có những giới hạn của nó, bởi việc đưa một sinh vật mềm sống ở biển sâu lên mặt nước rất khó khăn."
+    },
+    {
+      "id": "l112",
+      "ch": "c08",
+      "vo": "Một cá thể được đưa lên bằng lưới có thể mang những tổn thương làm biến dạng hình ảnh mà ta nhìn thấy sau chuyến thu mẫu.",
+      "sub": "Một cá thể được đưa lên bằng lưới có thể mang những tổn thương làm biến dạng hình ảnh mà ta nhìn thấy sau chuyến thu mẫu."
+    },
+    {
+      "id": "l113",
+      "ch": "c08",
+      "vo": "Tài liệu nhận dạng cá của tổ chức lương thực cũng lưu ý nhiều mẫu vật của loài này bị hư hại trong quá trình thu bằng lưới.",
+      "sub": "Tài liệu nhận dạng cá của tổ chức lương thực cũng lưu ý nhiều mẫu vật của loài này bị hư hại trong quá trình thu bằng lưới."
+    },
+    {
+      "id": "l114",
+      "ch": "c08",
+      "vo": "Đó là lý do quan sát cá còn sống trong môi trường tự nhiên cung cấp thông tin đặc biệt hữu ích bên cạnh các mẫu được bảo quản.",
+      "sub": "Đó là lý do quan sát cá còn sống trong môi trường tự nhiên cung cấp thông tin đặc biệt hữu ích bên cạnh các mẫu được bảo quản."
+    },
+    {
+      "id": "l115",
+      "ch": "c08",
+      "vo": "Cá lươn bồ nông là một ví dụ cho thấy để hiểu một loài, cần đặt hình thái của nó trong cả bối cảnh môi trường và vòng đời.",
+      "sub": "Cá lươn bồ nông là một ví dụ cho thấy để hiểu một loài, cần đặt hình thái của nó trong cả bối cảnh môi trường và vòng đời."
+    },
+    {
+      "id": "l116",
+      "ch": "c09",
+      "vo": "Vào tháng chín năm hai nghìn không trăm mười tám, nhóm thám hiểm trên tàu Nautilus đã ghi nhận một cuộc gặp với cá lươn bồ nông.",
+      "sub": "Vào tháng chín năm hai nghìn không trăm mười tám, nhóm thám hiểm trên tàu Nautilus đã ghi nhận một cuộc gặp với cá lươn bồ nông."
+    },
+    {
+      "id": "l117",
+      "ch": "c09",
+      "vo": "Sự kiện diễn ra tại khu bảo tồn biển Papahānaumokuākea ở vùng trung tâm Bắc Thái Bình Dương, trong một chuyến nghiên cứu bằng thiết bị điều khiển từ xa.",
+      "sub": "Sự kiện diễn ra tại khu bảo tồn biển Papahānaumokuākea ở vùng trung tâm Bắc Thái Bình Dương, trong một chuyến nghiên cứu bằng thiết bị điều khiển từ xa."
+    },
+    {
+      "id": "l118",
+      "ch": "c09",
+      "vo": "Trong video được nhóm thám hiểm công bố, cá có thể thay đổi hình dạng phần miệng và khoang họng một cách rất rõ ràng.",
+      "sub": "Trong video được nhóm thám hiểm công bố, cá có thể thay đổi hình dạng phần miệng và khoang họng một cách rất rõ ràng."
+    },
+    {
+      "id": "l119",
+      "ch": "c09",
+      "vo": "Nhóm nghiên cứu cho rằng đây có thể là một cá thể chưa trưởng thành, có kích thước nhỏ hơn những cá thể lớn của loài.",
+      "sub": "Nhóm nghiên cứu cho rằng đây có thể là một cá thể chưa trưởng thành, có kích thước nhỏ hơn những cá thể lớn của loài."
+    },
+    {
+      "id": "l120",
+      "ch": "c09",
+      "vo": "Những cảnh mà họ ghi được gây ấn tượng bởi sự khác biệt giữa hình dạng thon dài và hình dạng có khoang miệng phồng mở.",
+      "sub": "Những cảnh mà họ ghi được gây ấn tượng bởi sự khác biệt giữa hình dạng thon dài và hình dạng có khoang miệng phồng mở."
+    },
+    {
+      "id": "l121",
+      "ch": "c09",
+      "vo": "Video thực địa như vậy là bằng chứng sống rất đáng giá về khả năng chuyển đổi hình dạng của bộ phận kỳ lạ ấy.",
+      "sub": "Video thực địa như vậy là bằng chứng sống rất đáng giá về khả năng chuyển đổi hình dạng của bộ phận kỳ lạ ấy."
+    },
+    {
+      "id": "l122",
+      "ch": "c09",
+      "vo": "Nhưng chỉ từ một cuộc gặp, ta vẫn không thể xác định chắc chắn lý do cá thực hiện động tác ở từng thời điểm.",
+      "sub": "Nhưng chỉ từ một cuộc gặp, ta vẫn không thể xác định chắc chắn lý do cá thực hiện động tác ở từng thời điểm."
+    },
+    {
+      "id": "l123",
+      "ch": "c09",
+      "vo": "Nó có thể tương tác với môi trường xung quanh khác đi vì sự hiện diện của robot, ánh sáng chiếu hoặc những yếu tố chưa xác định.",
+      "sub": "Nó có thể tương tác với môi trường xung quanh khác đi vì sự hiện diện của robot, ánh sáng chiếu hoặc những yếu tố chưa xác định."
+    },
+    {
+      "id": "l124",
+      "ch": "c09",
+      "vo": "Phim của chúng ta không sử dụng những khung hình nguyên gốc của chuyến lặn và không cố tái tạo chính xác từng động tác đã ghi nhận.",
+      "sub": "Phim của chúng ta không sử dụng những khung hình nguyên gốc của chuyến lặn và không cố tái tạo chính xác từng động tác đã ghi nhận."
+    },
+    {
+      "id": "l125",
+      "ch": "c09",
+      "vo": "Robot và sinh vật dựng bằng máy tính chỉ giúp hình dung cách thiết bị quan sát và sự thay đổi hình thái tại vùng nước sâu.",
+      "sub": "Robot và sinh vật dựng bằng máy tính chỉ giúp hình dung cách thiết bị quan sát và sự thay đổi hình thái tại vùng nước sâu."
+    },
+    {
+      "id": "l126",
+      "ch": "c09",
+      "vo": "Để nghiên cứu quá trình kiếm ăn, cần thêm bằng chứng về thức ăn, chuyển động của cá, và những gì xảy ra trước và sau khi miệng mở.",
+      "sub": "Để nghiên cứu quá trình kiếm ăn, cần thêm bằng chứng về thức ăn, chuyển động của cá, và những gì xảy ra trước và sau khi miệng mở."
+    },
+    {
+      "id": "l127",
+      "ch": "c09",
+      "vo": "Mẫu vật, nội dung dạ dày, thiết bị ghi hình và phân tích cơ học là các nguồn thông tin bổ sung cho nhau.",
+      "sub": "Mẫu vật, nội dung dạ dày, thiết bị ghi hình và phân tích cơ học là các nguồn thông tin bổ sung cho nhau."
+    },
+    {
+      "id": "l128",
+      "ch": "c09",
+      "vo": "Sự kết hợp giữa các phương pháp ấy giúp chúng ta tiến gần hơn tới câu trả lời, thay vì chỉ dựa vào một video gây kinh ngạc.",
+      "sub": "Sự kết hợp giữa các phương pháp ấy giúp chúng ta tiến gần hơn tới câu trả lời, thay vì chỉ dựa vào một video gây kinh ngạc."
+    },
+    {
+      "id": "l129",
+      "ch": "c10",
+      "vo": "Trở lại câu hỏi ban đầu, bộ hàm khổng lồ của cá lươn bồ nông không đơn giản là một công cụ để nuốt những con vật khổng lồ.",
+      "sub": "Trở lại câu hỏi ban đầu, bộ hàm khổng lồ của cá lươn bồ nông không đơn giản là một công cụ để nuốt những con vật khổng lồ."
+    },
+    {
+      "id": "l130",
+      "ch": "c10",
+      "vo": "Cấu trúc bộ hàm dài và khoang họng dễ mở rộng có thể giúp cá thu nhận thức ăn cùng một lượng nước xung quanh.",
+      "sub": "Cấu trúc bộ hàm dài và khoang họng dễ mở rộng có thể giúp cá thu nhận thức ăn cùng một lượng nước xung quanh."
+    },
+    {
+      "id": "l131",
+      "ch": "c10",
+      "vo": "Khi cơ hội gặp sinh vật làm thức ăn xuất hiện trong vùng nước sâu, một khoang tiếp nhận rộng có thể mang lại lợi thế.",
+      "sub": "Khi cơ hội gặp sinh vật làm thức ăn xuất hiện trong vùng nước sâu, một khoang tiếp nhận rộng có thể mang lại lợi thế."
+    },
+    {
+      "id": "l132",
+      "ch": "c10",
+      "vo": "Những mẫu dạ dày đã được nghiên cứu cho thấy giáp xác, cá và mực là các thành phần đáng kể trong chế độ ăn.",
+      "sub": "Những mẫu dạ dày đã được nghiên cứu cho thấy giáp xác, cá và mực là các thành phần đáng kể trong chế độ ăn."
+    },
+    {
+      "id": "l133",
+      "ch": "c10",
+      "vo": "Các nhà khoa học có đề xuất cơ học về việc tiến về trước và gom nước, nhưng không đo được mọi tình huống ngoài tự nhiên.",
+      "sub": "Các nhà khoa học có đề xuất cơ học về việc tiến về trước và gom nước, nhưng không đo được mọi tình huống ngoài tự nhiên."
+    },
+    {
+      "id": "l134",
+      "ch": "c10",
+      "vo": "Bởi vậy, không cần tưởng tượng cá lươn bồ nông như một quái vật có thể nuốt bất cứ thứ gì đi ngang trước mặt.",
+      "sub": "Bởi vậy, không cần tưởng tượng cá lươn bồ nông như một quái vật có thể nuốt bất cứ thứ gì đi ngang trước mặt."
+    },
+    {
+      "id": "l135",
+      "ch": "c10",
+      "vo": "Nhìn kỹ cá hơn, ta còn thấy chiếc đuôi rất mảnh, cơ quan phát sáng, và những nét thay đổi khác biệt khi con đực trưởng thành.",
+      "sub": "Nhìn kỹ cá hơn, ta còn thấy chiếc đuôi rất mảnh, cơ quan phát sáng, và những nét thay đổi khác biệt khi con đực trưởng thành."
+    },
+    {
+      "id": "l136",
+      "ch": "c10",
+      "vo": "Tất cả những đặc điểm ấy tạo thành một cơ thể thích nghi với thế giới cột nước sâu, chứ không phải bộ phận rời rạc.",
+      "sub": "Tất cả những đặc điểm ấy tạo thành một cơ thể thích nghi với thế giới cột nước sâu, chứ không phải bộ phận rời rạc."
+    },
+    {
+      "id": "l137",
+      "ch": "c10",
+      "vo": "Sự giống nhau giữa dáng miệng và chiếc túi của chim bồ nông là một cách dễ nhớ để đặt tên, không phải mối quan hệ họ hàng.",
+      "sub": "Sự giống nhau giữa dáng miệng và chiếc túi của chim bồ nông là một cách dễ nhớ để đặt tên, không phải mối quan hệ họ hàng."
+    },
+    {
+      "id": "l138",
+      "ch": "c10",
+      "vo": "Cá lươn bồ nông nhắc nhở chúng ta rằng hình dạng ấn tượng có thể dẫn tới những câu hỏi tốt hơn nhiều so với lời đồn phóng đại.",
+      "sub": "Cá lươn bồ nông nhắc nhở chúng ta rằng hình dạng ấn tượng có thể dẫn tới những câu hỏi tốt hơn nhiều so với lời đồn phóng đại."
+    },
+    {
+      "id": "l139",
+      "ch": "c10",
+      "vo": "Trong tập tiếp theo, chúng ta sẽ khám phá mực ma cà rồng, một sinh vật có đời sống đặc biệt ở vùng nước ít ôxy.",
+      "sub": "Trong tập tiếp theo, chúng ta sẽ khám phá mực ma cà rồng, một sinh vật có đời sống đặc biệt ở vùng nước ít ôxy."
+    },
+    {
+      "id": "l140",
+      "ch": "c10",
+      "vo": "Hãy đồng hành cùng Bí ẩn đại dương để tiếp tục tìm hiểu những sinh vật không cần ánh sáng mặt trời vẫn duy trì sự sống.",
+      "sub": "Hãy đồng hành cùng Bí ẩn đại dương để tiếp tục tìm hiểu những sinh vật không cần ánh sáng mặt trời vẫn duy trì sự sống."
+    }
+  ]
+}

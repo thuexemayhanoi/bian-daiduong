@@ -1,0 +1,151 @@
+{
+  "id": "BD-L005",
+  "title": "Cá lươn bồ nông và chiếc miệng như túi khổng lồ",
+  "target_seconds": 840,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Chiếc miệng thay đổi hình dạng",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một loài cá có chiếc đuôi rất dài",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Kích thước thật và nơi sống",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Hai chiếc hàm dài và một khoang lớn",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Từ dáng thon đến chiếc túi phồng lên",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Con mồi không nhất thiết phải khổng lồ",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "SV066",
+        "SV067",
+        "SV076"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Nước đi đâu sau khi cá thu nhận thức ăn",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "SV066",
+        "SV067",
+        "SV076"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Điểm sáng ở tận cuối chiếc đuôi",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Cơ thể thay đổi khi trưởng thành",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Cuộc gặp dưới vùng biển Hawaii",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "PT012"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Vì sao chiếc miệng lớn có giá trị",
+      "asset_ids": [
+        "SV005",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI SV005; mở khoang miệng minh họa, không mô phỏng phổ phát sáng, áp lực, tỉ lệ/cự ly thực tế; không tái hiện footage Nautilus.",
+      "voice": "Thiện Minh"
+    }
+  ]
+}

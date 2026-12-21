@@ -712,3 +712,7 @@ Thứ tự 08, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Workflow pilot-render-08.yml, pilot-voice-08.yml; artifact 17426519108 dragon-a, 17428295156 dragon-b, 17427254107 macro, 17426358845 glow, 17426519194 context. Kiểm hạn artifact trước phục hồi. Xem films/BD-L004/REPRODUCE.md, films/BD-L004/master-qa.json, storyboards/BD-L004-rendered.json. Không dựng lại nếu còn bản đã lưu.
 
 - Lô 02: 3/5, thực tế 36:00; tổng 8/100 phim dài dựng/giao bản xem. Chưa sửa workbook trước đủ 5 phim lô 02, giữ nguyên 150 Shorts. Tiếp phim 09 BD-L005, 14:00 (Cá lươn bồ nông và chiếc miệng như túi khổng lồ) khi được chỉ thị. HOLD biên tập, không công bố, chưa có D7/D14.
+
+
+## Phim 09 — BD-L005 (đang sản xuất)
+- Lô giao 02, 14:00: Cá lươn bồ nông và chiếc miệng như túi khổng lồ. 141 câu/11 chương; đối chiếu Australian Museum, Fishes of Australia, Acta Zoologica 1989, FAO, Nautilus 2018 và NOAA. Phân biệt khoang họng/miệng với dạ dày, giả thuyết ăn và ánh sáng đuôi; TTS CPU. Chưa master/giao; chưa cập nhật workbook đến hết lô. Không công bố.
