@@ -630,3 +630,6 @@ TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026).
 - Hạn chế: CGI cách điệu, lặp lại đoạn motion ngắn; giọng đã giảm tốc, chưa nghe/duyệt toàn bộ; vẫn HOLD nghiệm thu biên tập, QA hình thái và cổng xuất bản.
 
 - Lô 01: 4/5 master đã render/giao bản xem; chưa sửa Excel cho tới khi đủ 5. Bước kế tiếp BD-L086 (chỉ khi có lệnh tiếp).
+
+## 2026-12-21 — BD-L086 phim 05, bắt đầu render
+- TTS 86 câu từ run 50732589634 artifact 17408174596, 398,96 s tốc độ gốc, CPU 303,60 s. Chuẩn bị 24 plate CGI theo kịch bản: PT011, SV070, SV071, BC018, BC003. Thiết bị chiếu sáng ở môi trường hadal; cá ốc mô hình, amphipod mô hình tách mốc độ sâu/mẫu báo cáo, không gán cho Challenger Deep. Workflow CPU pilot-render-05.yml. Chưa có master, chưa giao, chưa đổi Excel.

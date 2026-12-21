@@ -1,0 +1,73 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;overflow:hidden;background:#081624}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildPreviewAsset} from '/engine/cine3d/engine/asset-builders.js';
+const W=960,H=540,renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:"low-power"});renderer.setSize(W,H);renderer.setPixelRatio(1);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.3;document.body.append(renderer.domElement);
+let scene,camera,models=[],environment,mode,variant,lamp,fill,motes;
+const vec=(...a)=>new T.Vector3(...a);
+const data={};for(const id of ['SV070','SV071','PT011','BC018','BC003'])data[id]=await fetch('/engine/assets/'+id+'.json').then(r=>r.json());
+function add(id,len,rot,pos){const a=buildPreviewAsset(data[id]);a.update?.(0,'cruise');let b=new T.Box3().setFromObject(a.group),s=b.getSize(vec()),mid=b.getCenter(vec());const pivot=new T.Group();a.group.position.sub(mid);pivot.add(a.group);pivot.scale.setScalar(len/s.z);pivot.rotation.y=rot;pivot.position.set(...pos);scene.add(pivot);models.push({a,pivot,pos,rot,id});return pivot;}
+function water(){
+ scene.background=new T.Color('#081724');scene.fog=new T.FogExp2('#081724',.045);
+ let xyz=[];for(let i=0;i<410;i++){xyz.push(18*(Math.sin(i*109.83)*43758.54%1),10*(Math.sin(i*34.52)*43758.54%1),18*(Math.cos(i*54.92)*43758.54%1))}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(xyz,3));motes=new T.Points(g,new T.PointsMaterial({color:'#a9b9be',size:.018,transparent:true,opacity:.29,depthWrite:false}));scene.add(motes);
+}
+function deviceLight(power=92){
+ lamp=new T.SpotLight('#dceefd',power,37,Math.PI*.31,.78,1.45);lamp.position.set(-3,4,6);lamp.target.position.set(0,.2,0);scene.add(lamp,lamp.target);
+ fill=new T.PointLight('#6e9ec5',8,14,1.6);fill.position.set(3,.8,-3);scene.add(fill);
+ // Very dim light is for camera-readable lamp scatter, not ambient sunlight.
+ scene.add(new T.AmbientLight('#9eb7c8',.17));
+}
+function sediment(){
+ const g=new T.PlaneGeometry(24,24,90,90);g.rotateX(-Math.PI/2);const a=g.attributes.position,c=[];
+ for(let i=0;i<a.count;i++){const x=a.getX(i),z=a.getZ(i);a.setY(i,-.43+.018*Math.sin(x*5+z*2)+.035*Math.sin(z*1.8+x*.7));const hue=.36+.035*Math.sin(x*4.1+z*3.3);c.push(hue,hue*.93,hue*.83)}
+ g.setAttribute('color',new T.Float32BufferAttribute(c,3));g.computeVertexNormals();const mat=new T.MeshStandardMaterial({vertexColors:true,color:'#bcb5a2',roughness:1});scene.add(new T.Mesh(g,mat));
+ let seed=70918;const rand=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
+ const geo=new T.IcosahedronGeometry(1,0);const mm=new T.MeshStandardMaterial({color:'#8d8174',roughness:.94});for(let i=0;i<60;i++){let m=new T.Mesh(geo,mm);let s=.019+.037*rand();m.scale.set(s,s*.35,s*.57);m.position.set((rand()-.5)*10,-.43,(rand()-.5)*12);scene.add(m)}
+}
+window.init=(m,v)=>{
+ if(scene)scene.traverse(o=>{o.geometry?.dispose();for(const a of (Array.isArray(o.material)?o.material:[o.material]))a?.dispose()});
+ mode=m;variant=v;models=[];scene=new T.Scene();camera=new T.PerspectiveCamera(37,W/H,.02,280);environment=null;lamp=null;fill=null;motes=null;
+ if(m==='open'){
+  environment=buildPreviewAsset(data.BC003);scene.add(environment.group);scene.background=environment.background;scene.fog=environment.fog;
+ } else if(m==='bed'||m==='subbed'){
+  environment=buildPreviewAsset(data.BC018);scene.add(environment.group);scene.background=environment.background;scene.fog=environment.fog;
+  if(m==='subbed'){add('PT011',6.6,Math.PI/2,[0,2.2,0]);deviceLight(104)}
+  else scene.add(new T.AmbientLight('#a7bfce',.07));
+ } else {
+  water();
+  if(m==='sub'){add('PT011',6.6,Math.PI/2,[0,0,0]);deviceLight(126)}
+  else if(m==='snail'){add('SV070',2.55,Math.PI/2,[0,0,0]);deviceLight(49)}
+  else if(m==='amph'){sediment();add('SV071',1.6,Math.PI/2,[0,.03,0]);deviceLight(46)}
+  else if(m==='dark'){deviceLight(40)}
+ }
+ window.frame(0);return true;
+};
+window.frame=(t)=>{
+ const u=t/8,k=Math.sin(Math.PI*u),v=variant;
+ if(environment)environment.update(t);
+ if(motes){motes.position.set(.08*t,-.02*t,.045*Math.sin(t*.4))}
+ for(let i=0;i<models.length;i++){let o=models[i];o.a.update?.(t+.7*v,'cruise');let [x,y,z]=o.pos;
+ if(mode==='sub'){x+=.16*Math.sin(t*.41);y+=.5-.85*u}
+ if(mode==='subbed'){x+=.4*(u-.5);y+=.08*k}
+ if(mode==='snail'){x+=.13*Math.sin(.5*t);y+=.10*k;o.pivot.rotation.y=o.rot+.13*Math.sin(t*.56);o.pivot.rotation.z=.04*Math.sin(t*.81)}
+ if(mode==='amph'){x+=.18*(u-.5);o.pivot.rotation.y=o.rot+.1*k;}
+ o.pivot.position.set(x,y,z);
+ }
+ if(mode==='open'){camera.position.set(-1.8+1.1*u,8+1.0*k,10-.5*u);camera.lookAt(.6,v===0?15:8,-6)}
+ else if(mode==='bed'){
+ const p=environment.cameras[v%environment.cameras.length];camera.position.set(p.position[0]+.65*(u-.5),p.position[1]+.18*k,p.position[2]-.65*u);camera.lookAt(...p.target);
+ const l=environment.group.getObjectByName('inspection-light');if(l){l.target.position.x=.72+.6*Math.sin(t*.55);l.position.x=-2.1+.18*k}
+ }else if(mode==='subbed'){
+ const angle=[.15,-.57,.66][v%3]+.16*(u-.5),dist=12.4;camera.position.set(dist*Math.sin(angle),[4.7,3.25,6.4][v%3]+.12*k,dist*Math.cos(angle));camera.lookAt(.3,1.6,0);
+ }else if(mode==='sub'){
+ const angle=[.08,-.65,.76,.36][v%4]+.18*(u-.5),dist=v===3?13:10.3;camera.position.set(dist*Math.sin(angle),[1.0,-.85,2.9,.35][v%4]+.25*k,dist*Math.cos(angle));camera.lookAt(0,-.15,0);
+ }else if(mode==='snail'){
+ const angle=[.12,-.75,.62,.28,-.15,1.10][v%6]+.22*(u-.5),dist=[4.2,4.7,4.15,3.4,3.85,5.3][v%6];camera.position.set(dist*Math.sin(angle),[.30,.12,1.4,.5,-.4,.24][v%6]+.15*k,dist*Math.cos(angle));camera.lookAt(v===3?.3:0,0,0);
+ }else if(mode==='amph'){
+ const angle=[.12,-.55,.7,.1,.88][v%5]+.22*(u-.5),dist=[3.2,3.2,3.45,2.7,3.5][v%5];camera.position.set(dist*Math.sin(angle),[.7,.45,1.5,.65,1.15][v%5]+.12*k,dist*Math.cos(angle));camera.lookAt(.05,0,0);
+ }else{camera.position.set(.2+u*.3,.6,8-.7*u);camera.lookAt(0,0,0)}
+ if(lamp){lamp.position.copy(camera.position).add(vec(-.6,1.4,.1));lamp.target.position.set(0,mode==='subbed'?2.2:0,0);}
+ renderer.render(scene,camera);return renderer.domElement.toDataURL('image/jpeg',.92).split(',')[1];
+};window.ready=true;
+</script>
