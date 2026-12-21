@@ -7,12 +7,13 @@ const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSi
 const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
 const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.79,...opt});
 const modes={
- hero:{a:.75,d:3.6,y:1.65,focus:[0,.13,0]},deep:{a:1.03,d:6.0,y:2.25,focus:[-.25,.05,.12]},
+ hero:{a:.75,d:3.0,y:1.50,focus:[0,.13,0]},deep:{a:1.03,d:5.2,y:2.15,focus:[-.25,.05,.12]},
  armor:{a:1.31,d:2.9,y:2.24,focus:[0,.17,-.12]},antenna:{a:.44,d:1.95,y:.70,focus:[0,.18,.67]},
- food:{a:1.20,d:4.2,y:1.53,focus:[.28,.1,.95]},walk:{a:1.48,d:3.45,y:.64,focus:[0,.10,.10]},
+ food:{a:1.20,d:3.6,y:1.43,focus:[.28,.1,.95]},walk:{a:1.48,d:3.45,y:.64,focus:[0,.10,.10]},
  tail:{a:2.65,d:2.12,y:1.63,focus:[0,.13,-.62]},swim:{a:1.24,d:4.15,y:1.48,focus:[0,.55,.15]}
 };
-let scene,cam,rig,particles,shadow,mode,variant,fish;
+let scene,cam,rig,particles,shadow,mode,variant,fish,feet;
+const box=new T.Box3();
 const yfloor=-.17;
 function blob(parent,geo,material,pos,scale){let o=new T.Mesh(geo,material);o.position.set(...pos);o.scale.set(...scale);parent.add(o);return o;}
 function init(m,v){
@@ -24,10 +25,10 @@ function init(m,v){
  const fill=new T.DirectionalLight(0x7baebf,.8);fill.position.set(4,1.4,-1);scene.add(fill);
  const rim=new T.DirectionalLight(0x9bd1d9,1.7);rim.position.set(-1,3,-3);scene.add(rim);
  const spot=new T.SpotLight(0xe0e4dc,20,14,Math.PI/4,.66,1.4);spot.position.set(-1.1,2.4,4.8);spot.target.position.set(0,0,0);scene.add(spot,spot.target);
- rig=buildLivingDraft(def);scene.add(rig.group);
+ rig=buildLivingDraft(def);scene.add(rig.group);feet=[];rig.group.traverse(o=>{if(o.name==='foot')feet.push(o)});if(feet.length!==14)throw Error('Expected 14 foot meshes, found '+feet.length);
  const floorGeo=new T.PlaneGeometry(28,28,90,90),fa=floorGeo.attributes.position,cols=[];
  for(let i=0;i<fa.count;i++){let x=fa.getX(i),y=fa.getY(i),outside=Math.min(1,Math.max(0,(Math.hypot(x,y)-2.8)/2));
-  fa.setZ(i,(r()-.5)*.014+.018*Math.sin(x*2.1)*Math.cos(y*2.4)+outside*.12*Math.sin(x*.91)*Math.cos(y*.80));
+  fa.setZ(i,outside*((r()-.5)*.014+.018*Math.sin(x*2.1)*Math.cos(y*2.4)+.12*Math.sin(x*.91)*Math.cos(y*.80)));
   let c=.72+.24*r();cols.push(c,c*.97,c*.91);}
  floorGeo.setAttribute('color',new T.Float32BufferAttribute(cols,3));floorGeo.computeVertexNormals();
  const floor=new T.Mesh(floorGeo,mat('#6c6b61',{vertexColors:true}));floor.rotation.x=-Math.PI/2;floor.position.y=yfloor;scene.add(floor);
@@ -35,9 +36,9 @@ function init(m,v){
  for(let j=0;j<3;j++){const rocks=new T.InstancedMesh(rockgeo,mat(['#6a6760','#83796b','#454946'][j]),95),c=new T.Color();let k=0;while(k<95){let x=(r()-.5)*15,z=(r()-.5)*15;if(Math.abs(x)<.80&&Math.abs(z)<2.2||m==='food'&&Math.hypot(x-.35,z-2.1)<1.3)continue;let s=.018+r()**2*.11;dummy.position.set(x,yfloor+.012,z);dummy.scale.set(s,s*(.25+.3*r()),s*(.7+.45*r()));dummy.rotation.set(0,r()*6,0);dummy.updateMatrix();rocks.setMatrixAt(k,dummy.matrix);c.setScalar(.63+.34*r());rocks.setColorAt(k,c);k++}scene.add(rocks)}
  // Soft contact mark (not a simulated ray-traced shadow), moves with rig, falls off when airborne.
  const cv=document.createElement('canvas');cv.width=128;cv.height=128;const cx=cv.getContext('2d'),g=cx.createRadialGradient(64,64,8,64,64,62);g.addColorStop(0,'rgba(2,7,9,.70)');g.addColorStop(.58,'rgba(2,7,9,.39)');g.addColorStop(1,'rgba(2,7,9,0)');cx.fillStyle=g;cx.fillRect(0,0,128,128);
- shadow=new T.Mesh(new T.PlaneGeometry(1.6,2.68),new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=yfloor+.025;scene.add(shadow);
+ shadow=new T.Mesh(new T.PlaneGeometry(1.6,2.68),new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=yfloor+.009;scene.add(shadow);
  // Food-fall prop: a generic fish carcass, no wounds or anatomy claim. Remains motionless.
- fish=new T.Group();fish.position.set(.42,yfloor+.10,2.02);fish.rotation.y=1.43;scene.add(fish);fish.visible=m==='food';
+ fish=new T.Group();fish.position.set(.42,yfloor+.145,2.02);fish.rotation.set(0,1.43,1.45,'YXZ');scene.add(fish);fish.visible=m==='food';
  const sphere=new T.SphereGeometry(1,26,16),bodyMat=mat('#717c79'),side=mat('#aba89b'),finMat=mat('#8c8b7f',{side:T.DoubleSide});
  blob(fish,sphere,bodyMat,[0,0,0],[.16,.082,.52]);blob(fish,sphere,side,[0,.035,.13],[.13,.069,.35]);
  blob(fish,sphere,bodyMat,[0,.005,.39],[.133,.074,.18]);blob(fish,sphere,mat('#262a2b'),[.088,.067,.45],[.033,.016,.033]);blob(fish,sphere,mat('#262a2b'),[-.088,.067,.45],[.033,.016,.033]);
@@ -52,10 +53,16 @@ function frame(t){
  const moving=mode==='walk'||mode==='hero'||mode==='food'||mode==='deep';
  const swim=mode==='swim';
  const z=swim?-.65+1.25*u:moving?-.36+.72*u:0;
- const y=swim?.04+.65*Math.sin(Math.PI*u)**1.4:.022;
+ const y=swim?-.035+.65*Math.sin(Math.PI*u)**1.4:0;
  rig.group.position.set(.045*Math.sin(u*Math.PI),y,z);
  rig.group.rotation.y=(v-1.5)*.12+.08*Math.sin(u*Math.PI);rig.group.rotation.x=swim?.10*Math.sin(2*Math.PI*u):0;
  rig.update(t*(moving?.89:swim?.62:.36)+v*.50,moving?'cruise':'idle_swim');
+ // Align lowest visible foot mesh to the flat local substrate in walking/resting shots.
+ // No measured gait or IK: other contacts and sliding remain approximate.
+ if(!swim){rig.group.updateMatrixWorld(true);let low=Infinity;
+ for(const foot of feet){box.setFromObject(foot);low=Math.min(low,box.min.y);}
+ rig.group.position.y=yfloor+.003-low;
+ }
  shadow.position.x=rig.group.position.x;shadow.position.z=z;shadow.rotation.z=-rig.group.rotation.y;shadow.material.opacity=swim?.72-.50*Math.sin(Math.PI*u):.95;
  particles.position.set(-.023*t,.004*t,.012*t);
  const focus= [...c.focus];if(mode!=='food'){focus[2]+=z*.75;if(swim)focus[1]+=y*.65}

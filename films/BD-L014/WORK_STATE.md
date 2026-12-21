@@ -1,2 +1,2 @@
-# BD-L014 — IN_PROGRESS / workflow running
-Run 07/10. Source e1a209ac5afa01993be0525e8ac8c9c507e0f063. Render 50913766020, voice 50913766006. Check run/job/artifacts before resuming; do not duplicate successful jobs. Scripts compiled; follow REPRODUCE.md. No final MP4 yet.
+# BD-L014 — IN_PROGRESS / repair render
+Run 07/10, voice 50913766006 complete; mix complete local. First render 50913766020 technically successful but all ground shots show hovering foot contact; rejected. Stage repair only triggers one render run on this commit. Verify new run and artifacts, use corrected plates; do not repeat voice. Retain first artifact manifest and measured time. No MP4 yet, lock held.
