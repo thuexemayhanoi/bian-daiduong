@@ -357,16 +357,6 @@ node engine/cine3d/tools/test-assets.mjs PT011 PT012 PT018 SV068 SV069 SV070 SV0
 node engine/cine3d/ocean/test-ocean.mjs
 ```
 
-### QA SV071
-
-Vòng 1 (3,650 s) đối chiếu dáng lưng cong và phần sau thuôn khoảng một phần ba thân ở Hình 1 của Kobayashi và cộng sự (PLOS ONE, 2019). Dựng hai đôi chân xúc vệ, bảy đôi tấm coxa, ba đôi chân đuôi. Vòng 2 (4,504 s) sửa gốc râu, màu và đốt bụng. Kiểm quỹ đạo đầu chi trong 48 tư thế. 20380 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 352 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV071.json) cho độ chói trung bình trên chủ thể 126.69–134.10, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.576 từ tâm tới biên chuẩn hóa.
-
-```sh
-CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV071 --out out/deep3
-node engine/cine3d/tools/test-assets.mjs PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018
-node engine/cine3d/ocean/test-ocean.mjs
-```
-
 ### QA BC018
 
 Đối chiếu ảnh đáy phải trên của Alan J. Jamieson trong IUGS, site 296, và đường xanh Hình 7E của Greenaway và cộng sự. Đoạn giữa mặt cắt 22/6 dao động dưới khoảng 1 m so với chênh khoảng 10 m tính cả rìa. Mô hình có biên độ vùng giữa (x từ −3 đến 3 tại z=0) bằng 8,32% toàn đoạn (−10 đến 10), đo 81 điểm trên lưới. Tỉ lệ chỉ xét tương quan độ gồ vùng giữa và rìa. Trục ngang của công bố là thời gian, không thể dùng để suy tỉ lệ chiều dài. Màu nền xám be có hạt mịn dưới vệt đèn. Máy đi qua 24 vị trí cách nền ít nhất 1,313 đơn vị, không lộ mép lưới. 114.608 tam giác. Đã mở ảnh ba góc cả ba vòng, xem trọn 24 khung liên tiếp giải mã từ H.264 ở chiều rộng 290 px và kiểm PNG gốc 0/12/23. [Số đo](../previews/BC018.json).
@@ -376,5 +366,17 @@ node engine/cine3d/ocean/test-ocean.mjs
 ```sh
 CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --clip BC018 --out out/basin3
 node engine/cine3d/tools/test-assets.mjs BC018 BC003 BC004 BC005 BC030 BC031 SV070 SV071 PT011
+node engine/cine3d/ocean/test-ocean.mjs
+```
+
+Kiểm hồi quy BC018 khi đồng bộ main e4a264a. Chạy lại đúng lệnh preview ở trên với đầu ra `out/sync17` trong 5,481 s, ảnh JPG ba góc và cả 24 PNG đều trùng từng byte với lượt 3. Không có thay đổi tạo hình. Khoảng hở máy thấp nhất 1,313 đơn vị trong phép thử.
+
+### QA SV071
+
+Vòng 1 (3,650 s) đối chiếu dáng lưng cong và phần sau thuôn khoảng một phần ba thân ở Hình 1 của Kobayashi và cộng sự (PLOS ONE, 2019). Dựng hai đôi chân xúc vệ, bảy đôi tấm coxa, ba đôi chân đuôi. Vòng 2 (4,504 s) sửa gốc râu, màu và đốt bụng. Kiểm quỹ đạo đầu chi trong 48 tư thế. 20380 tam giác. Đã xem đoạn thử liên tiếp 24 khung ở chiều rộng 352 px và soi PNG gốc 0/12/23. [Đo riêng 48 khung](../previews/SV071.json) cho độ chói trung bình trên chủ thể 126.69–134.10, tỉ lệ kênh từ 250 tối đa 0.00000. Khi khóa tâm camera, hộp bao tới 0.576 từ tâm tới biên chuẩn hóa.
+
+```sh
+CINE3D_CHROMIUM=/usr/bin/chromium node engine/cine3d/tools/asset_preview.mjs --motion --clip SV071 --out out/deep3
+node engine/cine3d/tools/test-assets.mjs PT011 PT012 PT018 SV068 SV069 SV070 SV071 SV072 BC018
 node engine/cine3d/ocean/test-ocean.mjs
 ```
