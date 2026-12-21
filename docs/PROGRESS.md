@@ -720,3 +720,17 @@ Thứ tự 08, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 09 — BD-L005, hình đã render và đang phối/dựng
 - Voice run 50807534334. Render 50807747351: 37 plate gốc; sau QA ảnh, 50808360133 chạy lại 26 plate eel/macro/mouth, màu da tối hơn, thêm màng mềm nối sau hàm; dùng 26 plate sửa (trừ 4 góc eel4 eel6 eel11 mouth7), 11 plate gốc tail/context, 33 plate chấp nhận bản nháp; 17 bảng minh họa kiểm bố cục. Không sửa engine chung. Artifact gốc 17439829008 eel-a, 17441425178 eel-b, 17440068541 macro, 17440832458 mouth-a, 17441305308 mouth-b, 17438954752 tail, 17441515036 context. Artifact sửa 17441630358 eel-a, 17441196797 eel-b, 17441151914 macro, 17441151869 mouth-a, 17441380488 mouth-b. Kiểm hạn trước phục hồi. Code dựng/mix/metadata và REPRODUCE.md đã ghi. Chưa master/giao, không sửa Excel, không công bố.
+
+
+## Lô 02 — 4/5 phim đã dựng bản xem
+# BD-L005 — Cá lươn bồ nông và chiếc miệng như túi khổng lồ
+
+Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Không duyệt đăng.
+- Matrix 14:00, thực tế 14:00; 25.200 frame 1920×1080/30 fps H.264/AAC. Nguồn motion plate 960×540/15 fps upscale và duplication, không native 1080p30. 115 cảnh dựng, 33 plate chọn từ 37 plate ban đầu và 26 plate render sửa; bỏ eel4 eel6 eel11 mouth7 từ bản sửa; 17 bảng minh họa, 11 chương. Sơ đồ và CGI Eurypharynx pelecanoides, mô mềm phía sau hàm đã cải thiện nhưng vẫn xấp xỉ hình thái và chuyển động; không mô phỏng dòng chảy hay phổ ánh sáng, không tái dựng hành vi săn thực tế. Khoang miệng/họng không phải dạ dày; phân biệt dữ kiện và giả thuyết. Nguồn Australian Museum, Fishes of Australia, Acta Zoologica 1989, FAO, Nautilus Live 2018, NOAA; research/BD-L005.md.
+- VieNeu-TTS v3 Turbo / Thiện Minh 141 câu, tempo 1.0829; 282 cue SRT đúng thứ tự không chồng; -14.4 LUFS, -2.7 dBTP. Nhạc nền tổng hợp gốc, ducking, 5 SFX underwater_rumble, suspense_drone, bubble_drift, sonar_ping, reveal_sting. Master/mobile full decode PASS; kiểm ảnh 11 chương master, 11 mẫu phụ đề mobile, thumbnail.
+- Render run 50807747351 (7 job, 37 plate), refined 50808360133 (5 job, 26 plate); tổng thời lượng render theo log plate 463.1 s (không phải wall time). Voice run 50807534334 artifact 17439644460, 510.80 s; phối âm 61.16 s; dựng/encode/QA 101.15 s không gồm preencode. API USD 0.
+- Master 216506289 bytes SHA256 191a626808678e6e4b2d153e178f188601c4214a21b6dacf68672d83ebf72854, mobile 17479942 bytes 960×540 H.264/AAC 840.000 s SHA256 ae32e7ca9c5744f959675183f870b366dc784c77a6aa878e2bcec47474d4567a. Cả hai bản đã lưu riêng và size/receipt xác minh; bản nhẹ giao trong chat. Chưa có xác nhận tải/xem từ chủ dự án. Không MP4 trong Drive/GitHub.
+- Drive riêng phim 09: đã upload và list xác minh đúng 5 tệp SEO TXT, SEO JSON, SRT, thumbnail, QA JSON; không video. Không công bố. CGI cách điệu, có lặp plate, nguồn 540p15, chưa nghe/xem trọn phim theo thời gian thực, cần duyệt phát âm, hình thái, tính chính xác và âm thanh. Không tuyên bố qua đủ 15 cổng QA.
+- Xem films/BD-L005/REPRODUCE.md, films/BD-L005/master-qa.json, storyboards/BD-L005-rendered.json; artifact gốc và sửa theo mục ở trên. Kiểm hạn trước phục hồi; không dựng lại nếu còn hai bản đã lưu.
+
+- Lô 02: 4/5, thực tế 50:00; tổng 9/100 phim dài đã dựng bản xem. Workbook cập nhật sau phim 10, giữ nguyên 150 Shorts. Tiếp phim 10 BD-L006, 9:00 — Mực ma cà rồng: Sinh vật sống giữa vùng nước ít oxy. HOLD biên tập, không công bố, chưa có D7/D14.

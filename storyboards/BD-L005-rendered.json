@@ -1,0 +1,945 @@
+{
+  "id": "BD-L005",
+  "title": "Cá lươn bồ nông và chiếc miệng như túi khổng lồ",
+  "duration": 840,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0828776214494293,
+  "srt_cues": 282,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Chiếc miệng thay đổi hình dạng",
+      "start": 0.0,
+      "end": 75.53333333333333,
+      "start_frame": 0,
+      "end_frame": 2266
+    },
+    {
+      "id": "c01",
+      "title": "Một loài cá có chiếc đuôi rất dài",
+      "start": 75.53333333333333,
+      "end": 151.6,
+      "start_frame": 2266,
+      "end_frame": 4548
+    },
+    {
+      "id": "c02",
+      "title": "Kích thước thật và nơi sống",
+      "start": 151.6,
+      "end": 226.3,
+      "start_frame": 4548,
+      "end_frame": 6789
+    },
+    {
+      "id": "c03",
+      "title": "Hai chiếc hàm dài và một khoang lớn",
+      "start": 226.3,
+      "end": 300.8666666666667,
+      "start_frame": 6789,
+      "end_frame": 9026
+    },
+    {
+      "id": "c04",
+      "title": "Từ dáng thon đến chiếc túi phồng lên",
+      "start": 300.8666666666667,
+      "end": 374.4,
+      "start_frame": 9026,
+      "end_frame": 11232
+    },
+    {
+      "id": "c05",
+      "title": "Con mồi không nhất thiết phải khổng lồ",
+      "start": 374.4,
+      "end": 449.56666666666666,
+      "start_frame": 11232,
+      "end_frame": 13487
+    },
+    {
+      "id": "c06",
+      "title": "Nước đi đâu sau khi cá thu nhận thức ăn",
+      "start": 449.56666666666666,
+      "end": 523.7666666666667,
+      "start_frame": 13487,
+      "end_frame": 15713
+    },
+    {
+      "id": "c07",
+      "title": "Điểm sáng ở tận cuối chiếc đuôi",
+      "start": 523.7666666666667,
+      "end": 600.4,
+      "start_frame": 15713,
+      "end_frame": 18012
+    },
+    {
+      "id": "c08",
+      "title": "Cơ thể thay đổi khi trưởng thành",
+      "start": 600.4,
+      "end": 679.1333333333333,
+      "start_frame": 18012,
+      "end_frame": 20374
+    },
+    {
+      "id": "c09",
+      "title": "Cuộc gặp dưới vùng biển Hawaii",
+      "start": 679.1333333333333,
+      "end": 760.2,
+      "start_frame": 20374,
+      "end_frame": 22806
+    },
+    {
+      "id": "c10",
+      "title": "Vì sao chiếc miệng lớn có giá trị",
+      "start": 760.2,
+      "end": 840.0,
+      "start_frame": 22806,
+      "end_frame": 25200
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.7,
+  "audio_seconds": 61.161167626000065,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "mouth4",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "mouth2",
+      "source": "mouth2",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "eel0",
+      "source": "eel0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "mouth0",
+      "source": "mouth0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "expansion",
+      "source": "expansion",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "eel2",
+      "source": "eel2",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "mouth1",
+      "source": "mouth1",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2266
+    },
+    {
+      "name": "chapter1",
+      "source": "eel0",
+      "chapter": "c01",
+      "start_frame": 2266,
+      "end_frame": 2386
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 2386,
+      "end_frame": 2626
+    },
+    {
+      "name": "eel1",
+      "source": "eel1",
+      "chapter": "c01",
+      "start_frame": 2626,
+      "end_frame": 2866
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c01",
+      "start_frame": 2866,
+      "end_frame": 3106
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c01",
+      "start_frame": 3106,
+      "end_frame": 3346
+    },
+    {
+      "name": "eel3",
+      "source": "eel3",
+      "chapter": "c01",
+      "start_frame": 3346,
+      "end_frame": 3586
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 3586,
+      "end_frame": 3826
+    },
+    {
+      "name": "eel5",
+      "source": "eel5",
+      "chapter": "c01",
+      "start_frame": 3826,
+      "end_frame": 4066
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c01",
+      "start_frame": 4066,
+      "end_frame": 4306
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c01",
+      "start_frame": 4306,
+      "end_frame": 4488
+    },
+    {
+      "name": "eel8",
+      "source": "eel8",
+      "chapter": "c01",
+      "start_frame": 4488,
+      "end_frame": 4548
+    },
+    {
+      "name": "chapter2",
+      "source": "eel2",
+      "chapter": "c02",
+      "start_frame": 4548,
+      "end_frame": 4668
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c02",
+      "start_frame": 4668,
+      "end_frame": 4908
+    },
+    {
+      "name": "eel2",
+      "source": "eel2",
+      "chapter": "c02",
+      "start_frame": 4908,
+      "end_frame": 5148
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5148,
+      "end_frame": 5388
+    },
+    {
+      "name": "eel3",
+      "source": "eel3",
+      "chapter": "c02",
+      "start_frame": 5388,
+      "end_frame": 5628
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c02",
+      "start_frame": 5628,
+      "end_frame": 5868
+    },
+    {
+      "name": "eel7",
+      "source": "eel7",
+      "chapter": "c02",
+      "start_frame": 5868,
+      "end_frame": 6108
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 6108,
+      "end_frame": 6348
+    },
+    {
+      "name": "eel9",
+      "source": "eel9",
+      "chapter": "c02",
+      "start_frame": 6348,
+      "end_frame": 6588
+    },
+    {
+      "name": "eel10",
+      "source": "eel10",
+      "chapter": "c02",
+      "start_frame": 6588,
+      "end_frame": 6789
+    },
+    {
+      "name": "chapter3",
+      "source": "macro0",
+      "chapter": "c03",
+      "start_frame": 6789,
+      "end_frame": 6909
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 6909,
+      "end_frame": 7149
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c03",
+      "start_frame": 7149,
+      "end_frame": 7389
+    },
+    {
+      "name": "jawratio",
+      "source": "jawratio",
+      "chapter": "c03",
+      "start_frame": 7389,
+      "end_frame": 7629
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 7629,
+      "end_frame": 7869
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c03",
+      "start_frame": 7869,
+      "end_frame": 8109
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 8109,
+      "end_frame": 8349
+    },
+    {
+      "name": "mouth2",
+      "source": "mouth2",
+      "chapter": "c03",
+      "start_frame": 8349,
+      "end_frame": 8589
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c03",
+      "start_frame": 8589,
+      "end_frame": 8829
+    },
+    {
+      "name": "jawratio",
+      "source": "jawratio",
+      "chapter": "c03",
+      "start_frame": 8829,
+      "end_frame": 9026
+    },
+    {
+      "name": "chapter4",
+      "source": "mouth1",
+      "chapter": "c04",
+      "start_frame": 9026,
+      "end_frame": 9146
+    },
+    {
+      "name": "expansion",
+      "source": "expansion",
+      "chapter": "c04",
+      "start_frame": 9146,
+      "end_frame": 9386
+    },
+    {
+      "name": "mouth0",
+      "source": "mouth0",
+      "chapter": "c04",
+      "start_frame": 9386,
+      "end_frame": 9626
+    },
+    {
+      "name": "mouth1",
+      "source": "mouth1",
+      "chapter": "c04",
+      "start_frame": 9626,
+      "end_frame": 9866
+    },
+    {
+      "name": "mechanism",
+      "source": "mechanism",
+      "chapter": "c04",
+      "start_frame": 9866,
+      "end_frame": 10106
+    },
+    {
+      "name": "mouth2",
+      "source": "mouth2",
+      "chapter": "c04",
+      "start_frame": 10106,
+      "end_frame": 10346
+    },
+    {
+      "name": "mouth3",
+      "source": "mouth3",
+      "chapter": "c04",
+      "start_frame": 10346,
+      "end_frame": 10586
+    },
+    {
+      "name": "expansion",
+      "source": "expansion",
+      "chapter": "c04",
+      "start_frame": 10586,
+      "end_frame": 10826
+    },
+    {
+      "name": "mouth4",
+      "source": "mouth4",
+      "chapter": "c04",
+      "start_frame": 10826,
+      "end_frame": 11066
+    },
+    {
+      "name": "mouth5",
+      "source": "mouth5",
+      "chapter": "c04",
+      "start_frame": 11066,
+      "end_frame": 11232
+    },
+    {
+      "name": "chapter5",
+      "source": "prey0",
+      "chapter": "c05",
+      "start_frame": 11232,
+      "end_frame": 11352
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c05",
+      "start_frame": 11352,
+      "end_frame": 11592
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c05",
+      "start_frame": 11592,
+      "end_frame": 11832
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 11832,
+      "end_frame": 12072
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c05",
+      "start_frame": 12072,
+      "end_frame": 12312
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c05",
+      "start_frame": 12312,
+      "end_frame": 12552
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c05",
+      "start_frame": 12552,
+      "end_frame": 12792
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 12792,
+      "end_frame": 13032
+    },
+    {
+      "name": "mouth0",
+      "source": "mouth0",
+      "chapter": "c05",
+      "start_frame": 13032,
+      "end_frame": 13272
+    },
+    {
+      "name": "prey3",
+      "source": "prey3",
+      "chapter": "c05",
+      "start_frame": 13272,
+      "end_frame": 13487
+    },
+    {
+      "name": "chapter6",
+      "source": "mouth3",
+      "chapter": "c06",
+      "start_frame": 13487,
+      "end_frame": 13607
+    },
+    {
+      "name": "flow",
+      "source": "flow",
+      "chapter": "c06",
+      "start_frame": 13607,
+      "end_frame": 13847
+    },
+    {
+      "name": "mouth3",
+      "source": "mouth3",
+      "chapter": "c06",
+      "start_frame": 13847,
+      "end_frame": 14087
+    },
+    {
+      "name": "stomach",
+      "source": "stomach",
+      "chapter": "c06",
+      "start_frame": 14087,
+      "end_frame": 14327
+    },
+    {
+      "name": "mouth4",
+      "source": "mouth4",
+      "chapter": "c06",
+      "start_frame": 14327,
+      "end_frame": 14567
+    },
+    {
+      "name": "mechanism",
+      "source": "mechanism",
+      "chapter": "c06",
+      "start_frame": 14567,
+      "end_frame": 14807
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c06",
+      "start_frame": 14807,
+      "end_frame": 15047
+    },
+    {
+      "name": "flow",
+      "source": "flow",
+      "chapter": "c06",
+      "start_frame": 15047,
+      "end_frame": 15287
+    },
+    {
+      "name": "mouth5",
+      "source": "mouth5",
+      "chapter": "c06",
+      "start_frame": 15287,
+      "end_frame": 15527
+    },
+    {
+      "name": "stomach",
+      "source": "stomach",
+      "chapter": "c06",
+      "start_frame": 15527,
+      "end_frame": 15713
+    },
+    {
+      "name": "chapter7",
+      "source": "tail1",
+      "chapter": "c07",
+      "start_frame": 15713,
+      "end_frame": 15833
+    },
+    {
+      "name": "tail",
+      "source": "tail",
+      "chapter": "c07",
+      "start_frame": 15833,
+      "end_frame": 16073
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c07",
+      "start_frame": 16073,
+      "end_frame": 16313
+    },
+    {
+      "name": "eel7",
+      "source": "eel7",
+      "chapter": "c07",
+      "start_frame": 16313,
+      "end_frame": 16553
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c07",
+      "start_frame": 16553,
+      "end_frame": 16793
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c07",
+      "start_frame": 16793,
+      "end_frame": 17033
+    },
+    {
+      "name": "tail",
+      "source": "tail",
+      "chapter": "c07",
+      "start_frame": 17033,
+      "end_frame": 17273
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c07",
+      "start_frame": 17273,
+      "end_frame": 17513
+    },
+    {
+      "name": "eel8",
+      "source": "eel8",
+      "chapter": "c07",
+      "start_frame": 17513,
+      "end_frame": 17753
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c07",
+      "start_frame": 17753,
+      "end_frame": 17952
+    },
+    {
+      "name": "eel0",
+      "source": "eel0",
+      "chapter": "c07",
+      "start_frame": 17952,
+      "end_frame": 18012
+    },
+    {
+      "name": "chapter8",
+      "source": "eel9",
+      "chapter": "c08",
+      "start_frame": 18012,
+      "end_frame": 18132
+    },
+    {
+      "name": "life",
+      "source": "life",
+      "chapter": "c08",
+      "start_frame": 18132,
+      "end_frame": 18372
+    },
+    {
+      "name": "eel9",
+      "source": "eel9",
+      "chapter": "c08",
+      "start_frame": 18372,
+      "end_frame": 18612
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c08",
+      "start_frame": 18612,
+      "end_frame": 18852
+    },
+    {
+      "name": "eel10",
+      "source": "eel10",
+      "chapter": "c08",
+      "start_frame": 18852,
+      "end_frame": 19092
+    },
+    {
+      "name": "life",
+      "source": "life",
+      "chapter": "c08",
+      "start_frame": 19092,
+      "end_frame": 19332
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c08",
+      "start_frame": 19332,
+      "end_frame": 19572
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c08",
+      "start_frame": 19572,
+      "end_frame": 19812
+    },
+    {
+      "name": "eel2",
+      "source": "eel2",
+      "chapter": "c08",
+      "start_frame": 19812,
+      "end_frame": 20052
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c08",
+      "start_frame": 20052,
+      "end_frame": 20292
+    },
+    {
+      "name": "life",
+      "source": "life",
+      "chapter": "c08",
+      "start_frame": 20292,
+      "end_frame": 20374
+    },
+    {
+      "name": "chapter9",
+      "source": "rov0",
+      "chapter": "c09",
+      "start_frame": 20374,
+      "end_frame": 20494
+    },
+    {
+      "name": "encounter",
+      "source": "encounter",
+      "chapter": "c09",
+      "start_frame": 20494,
+      "end_frame": 20734
+    },
+    {
+      "name": "rov1",
+      "source": "rov1",
+      "chapter": "c09",
+      "start_frame": 20734,
+      "end_frame": 20974
+    },
+    {
+      "name": "mouth0",
+      "source": "mouth0",
+      "chapter": "c09",
+      "start_frame": 20974,
+      "end_frame": 21214
+    },
+    {
+      "name": "rov2",
+      "source": "rov2",
+      "chapter": "c09",
+      "start_frame": 21214,
+      "end_frame": 21454
+    },
+    {
+      "name": "encounter",
+      "source": "encounter",
+      "chapter": "c09",
+      "start_frame": 21454,
+      "end_frame": 21694
+    },
+    {
+      "name": "mouth1",
+      "source": "mouth1",
+      "chapter": "c09",
+      "start_frame": 21694,
+      "end_frame": 21934
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c09",
+      "start_frame": 21934,
+      "end_frame": 22174
+    },
+    {
+      "name": "rov0",
+      "source": "rov0",
+      "chapter": "c09",
+      "start_frame": 22174,
+      "end_frame": 22414
+    },
+    {
+      "name": "mouth4",
+      "source": "mouth4",
+      "chapter": "c09",
+      "start_frame": 22414,
+      "end_frame": 22654
+    },
+    {
+      "name": "macro5",
+      "source": "macro5",
+      "chapter": "c09",
+      "start_frame": 22654,
+      "end_frame": 22806
+    },
+    {
+      "name": "chapter10",
+      "source": "mouth4",
+      "chapter": "c10",
+      "start_frame": 22806,
+      "end_frame": 22926
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c10",
+      "start_frame": 22926,
+      "end_frame": 23166
+    },
+    {
+      "name": "mouth4",
+      "source": "mouth4",
+      "chapter": "c10",
+      "start_frame": 23166,
+      "end_frame": 23406
+    },
+    {
+      "name": "study",
+      "source": "study",
+      "chapter": "c10",
+      "start_frame": 23406,
+      "end_frame": 23646
+    },
+    {
+      "name": "mouth2",
+      "source": "mouth2",
+      "chapter": "c10",
+      "start_frame": 23646,
+      "end_frame": 23886
+    },
+    {
+      "name": "flow",
+      "source": "flow",
+      "chapter": "c10",
+      "start_frame": 23886,
+      "end_frame": 24126
+    },
+    {
+      "name": "eel8",
+      "source": "eel8",
+      "chapter": "c10",
+      "start_frame": 24126,
+      "end_frame": 24366
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c10",
+      "start_frame": 24366,
+      "end_frame": 24606
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c10",
+      "start_frame": 24606,
+      "end_frame": 24846
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c10",
+      "start_frame": 24846,
+      "end_frame": 25086
+    },
+    {
+      "name": "mouth5",
+      "source": "mouth5",
+      "chapter": "c10",
+      "start_frame": 25086,
+      "end_frame": 25200
+    }
+  ],
+  "source_plates": [
+    "eel0",
+    "eel1",
+    "eel10",
+    "eel2",
+    "eel3",
+    "eel5",
+    "eel7",
+    "eel8",
+    "eel9",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "macro4",
+    "macro5",
+    "mouth0",
+    "mouth1",
+    "mouth2",
+    "mouth3",
+    "mouth4",
+    "mouth5",
+    "mouth6",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "rov0",
+    "rov1",
+    "rov2",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
