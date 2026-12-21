@@ -1,0 +1,52 @@
+name: BD-L006 CGI production plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-10.yml','films/BD-L006/stage.html','films/BD-L006/render-plates.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pilot-long-10-plates
+  cancel-in-progress: true
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: squid-a, shots: 'squid0 squid1 squid2 squid3'}
+          - {part: squid-b, shots: 'squid4 squid5 squid6 squid7'}
+          - {part: macro, shots: 'macro0 macro1 macro2 macro3'}
+          - {part: feed, shots: 'feed0 feed1 feed2 feed3'}
+          - {part: cloak, shots: 'cloak0 cloak1 cloak2 cloak3'}
+          - {part: glow, shots: 'glow0 glow1 glow2'}
+          - {part: context, shots: 'snow0 snow1 snow2 rov0 rov1'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install CPU Three.js rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y ffmpeg
+      - name: Render real camera and creature motion
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L006/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L006-plates-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
