@@ -1,7 +1,23 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#05121c;overflow:hidden}canvas{display:block}</style>
 <script type="module">
 import * as T from 'three';
-import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+// Film-specific revision of the repository SV008 rig. Shared engine remains unchanged.
+const sourceURL=location.origin+'/engine/cine3d/engine/draft-living.js';
+let raw=await(await fetch(sourceURL)).text();
+const i0=raw.indexOf('function veiledSwimmer('),i1=raw.indexOf('function glassSquid(',i0);
+if(i0<0||i1<i0)throw Error('SV008 rig source changed; review adaptation');
+let version=raw.slice(i0,i1);
+const edits=[
+ [":'#a18e9c'",":'#b88788'"],[":'#ad9ead'",":'#c09294'"],[":'#b7a6ab'",":'#cdaba9'"],
+ ["(vampire?.13:.17)","(vampire?.13:.22)"],["(vampire?.312:.425)","(vampire?.312:.48)"],
+ [":.097+.111*pulse",":.205+.205*pulse"],
+ [":1.11+.074*Math.sin(3*a+1.1*t)",":.84+.055*Math.sin(3*a+1.1*t)"],
+ [":.644-.118*valley",":.90-.10*valley"],
+ [":-.295*u**3+.08*u*Math.sin(t*3+2*a)",":-.14*u**3+.042*u*Math.sin(t*3+2*a)"]
+];
+for(const [a,b] of edits){if(!version.includes(a))throw Error('Missing film-specific patch '+a);version=version.replace(a,b)}
+raw=(raw.slice(0,i0)+version+raw.slice(i1)).replaceAll("from './","from '"+location.origin+"/engine/cine3d/engine/").replaceAll("from 'three'","from '"+location.origin+"/three/three.module.js'");
+const {buildLivingDraft}=await import(URL.createObjectURL(new Blob([raw],{type:'text/javascript'})));
 const def=await(await fetch('/engine/assets/SV008.json')).json();
 const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;document.body.append(R.domElement);
 const V=(x,y,z)=>new T.Vector3(x,y,z);
@@ -10,7 +26,7 @@ const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4
 const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.8,...opt});
 const sphere=(p,c,pos,sc)=>{const m=new T.Mesh(new T.SphereGeometry(1,22,16),mat(c));m.position.set(...pos);m.scale.set(...sc);p.add(m);return m};
 const modes={
- hero:{a:.98,d:3.6,e:.05},fin:{a:1.46,d:2.50,e:.45},web:{a:.35,d:3.12,e:-.55},deep:{a:1.43,d:5.0,e:.15},feed:{a:1.22,d:3.6,e:.38},young:{a:.85,d:2.3,e:.06},side:{a:2.6,d:3.45,e:.25},drift:{a:-1.10,d:4.1,e:-.15}
+ hero:{a:.98,d:2.85,e:.14},fin:{a:1.46,d:2.50,e:.45},web:{a:.62,d:2.98,e:-.35},deep:{a:1.43,d:5.0,e:.15},feed:{a:1.22,d:3.6,e:.38},young:{a:.85,d:2.3,e:.06},side:{a:2.6,d:3.15,e:.25},drift:{a:-1.10,d:3.35,e:-.15}
 };
 function init(m,v){
  if(scene){scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){for(const a of (Array.isArray(o.material)?o.material:[o.material]))a.dispose()}})}
@@ -27,7 +43,7 @@ function init(m,v){
  if(m==='young')pivot.scale.setScalar(.58);if(m==='deep')pivot.scale.setScalar(.85);
  const n=850,buf=new Float32Array(n*3);for(let i=0;i<n;i++){buf[i*3]=(r()-.5)*17;buf[i*3+1]=(r()-.5)*10;buf[i*3+2]=(r()-.5)*16;}
  const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));
- particles=new T.Points(g,new T.PointsMaterial({color:0xa0c6d3,size:.014,transparent:true,opacity:.36,depthWrite:false}));scene.add(particles);
+ particles=new T.Points(g,new T.PointsMaterial({color:0xa0c6d3,size:.025,transparent:true,opacity:.48,depthWrite:false}));scene.add(particles);
  if(['deep','feed','young'].includes(m)){
   const geo=new T.PlaneGeometry(40,40,75,75),a=geo.attributes.position;for(let i=0;i<a.count;i++)a.setZ(i,(r()-.5)*.13+Math.sin(a.getX(i)*1.6)*Math.cos(a.getY(i)*1.2)*.07);geo.computeVertexNormals();
   const floor=new T.Mesh(geo,mat('#3c4441'));floor.rotation.x=-Math.PI/2;floor.position.y=-1.4;scene.add(floor);rocks=new T.Group();scene.add(rocks);
