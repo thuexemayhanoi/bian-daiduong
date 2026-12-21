@@ -592,3 +592,9 @@ Technical PASS / editorial review HOLD.
 - Master delivered separately; thumbnail/SRT/SEO/QA JSON stored privately, no private storage links in Git. No MP4 committed and not published.
 - BD-L036 voice complete (100 lines), 11:00 audio at −14.5 LUFS, −2.8 dBTP; motion plates running in workflow 50734124795. Other pilot voices measured; no masters yet.
 - Lot 01: 2/5 masters, Matrix remains unchanged until 5 deliverables.
+
+
+## 2026-12-21 — quy tắc bàn giao phim dài và khôi phục qua phiên mới
+- Áp dụng AGENTS.md mới: chỉ phim dài, từng phim, MP4 riêng trong chat; Drive chỉ SEO/SRT/thumbnail/JSON, không MP4. Bản mobile 01 (17,14 MB) và 02 (18,09 MB) đã render/full decode và gửi lại trong chat, lưu riêng Library. Bản master 1080p vẫn giữ; chưa xác minh phản hồi người xem/QA biên tập.
+- BD-L036: 4 job render plate run 50734124795 success, voice và audio 11:00 đã tạo; chưa master. Đọc docs/LONG_FORM_CHECKPOINT.md để bắt đầu đúng checkpoint. Đợi lệnh tiếp theo, không tạo phim đồng thời.
+- Lô 01: 2/5 master đã giao, Excel chưa đánh dấu hoàn thành. Không đăng YouTube.
