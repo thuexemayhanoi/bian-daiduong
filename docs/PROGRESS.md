@@ -225,3 +225,6 @@
 
 ### Dot 22/12, lượt 01:30 · BC028 dòng tỉ trọng
 - Lõi điểm theo lưới đáy và biên tỏa dần; 575 mẫu không chìm. 184 lần qua biên vòng lặp, alpha tối đa 0,000175; vẫn 6.080 tam giác/góc. Đã mở ba góc và dãy 24 khung FAST CPU. Góc cao vẫn khó đọc hướng và chưa có tỷ lệ/ghép cảnh kiểm chứng. [Bằng chứng](assets/BC028.md). Chưa đạt, không dùng API trả phí.
+
+### Dot 22/12, lượt 02:30 · BC029 vỏ ammonite minh họa
+- Đổi 14 ống xoắn sang vỏ cuộn có sườn; 14/14 lưới kín, 1.876 mẫu tia xác minh cả 14 vỏ có phần bị vùi. Tổng 38.600 → 48.736 tam giác/góc. Đã xem ba góc và 24 khung mỗi bản. Khẩu độ, vật liệu, địa tầng và tỷ lệ phim chưa đạt. [Bằng chứng](assets/BC029.md). API trả phí 0.

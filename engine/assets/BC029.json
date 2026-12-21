@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TÁI DỰNG CGI · cảnh thềm biển chung, không gán loài",
   "classification": "TÁI DỰNG CGI",
-  "version": "draft-qa-b4-r3",
+  "version": "draft-dot-ribbed-shells",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "mesozoic",
+    "shellStyle": "ribbed-whorls",
     "seed": 71985,
     "background": "#4a7880",
     "colors": [

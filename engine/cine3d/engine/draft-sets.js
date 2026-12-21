@@ -1297,10 +1297,67 @@ export function buildSetDraft(def) {
       }else{
         // BC029: generalized shelf, with extinct cephalopod silhouettes as corroborating context.
         // No index fossil/species attribution or conflation of two ages.
+        const compact=d.shellStyle==='ribbed-whorls';
+        function ribbedShell(K,index){
+          // Closed paired flanks with a shared rounded rim. External spiral relief
+          // and ribs are illustrative: no cutaway chambers or taxonomic claim.
+          const angular=64,steps=12,pos=[],rgb=[],tri=[],top=[],bottom=[];
+          const face=new T.Color(index%2?'#9a8263':'#826c53'), groove=new T.Color('#49392f'),
+                lip=new T.Color(index%2?'#d2b388':'#b59468'), color=new T.Color(), spin=index*.71;
+          function add(x,y,z,c){
+            const i=pos.length/3;pos.push(x,y,z);c.toArray(rgb,i*3);return i;
+          }
+          function ring(k,sign){
+            const u=k/steps,out=[];
+            for(let j=0;j<angular;j++){
+              const a=j/angular*Math.PI*2, outer=Math.cos(a+spin-.42);
+              const shoulder=(.5+.5*outer)**16;
+              const rounded=1+.043*Math.cos(2*a+spin)+u**5*(.100*outer-.13*shoulder);
+              const rib=(.5+.5*Math.cos((18+index%3)*a-4.2*u+1.2*Math.sin(a+spin)))**4;
+              const swirl=6.8*u+2.9*u*u-a+spin;
+              const seam=(.5+.5*Math.cos(swirl))**6;
+              const flank=Math.sqrt(Math.max(0,1-u*u));
+              const envelope=T.MathUtils.smoothstep(u,.04,.23)*(1-T.MathUtils.smoothstep(u,.82,1));
+              const height=K*flank*(.10+.153*Math.sin(u*Math.PI*.77)+envelope*(.025*rib-.138*seam));
+              const r=K*.75*u*rounded*(1+.012*rib*u);
+              color.copy(face).lerp(lip,.36+.35*rib*envelope+.17*u)
+                   .lerp(groove,.92*seam*envelope);
+              out.push(add(r*Math.cos(a),sign*height,r*Math.sin(a),color));
+            }
+            return out;
+          }
+          const apexTop=add(0,.10*K,0,face),apexBottom=add(0,-.10*K,0,face);
+          for(let k=1;k<steps;k++){top.push(ring(k,1));bottom.push(ring(k,-1));}
+          const rim=ring(steps,0);top.push(rim);bottom.push(rim);
+          function faces(rings,apex,flip){
+            const emit=(a,b,c)=>flip?tri.push(a,c,b):tri.push(a,b,c);
+            for(let j=0;j<angular;j++){
+              const j1=(j+1)%angular;
+              emit(apex,rings[0][j1],rings[0][j]);
+              for(let k=1;k<rings.length;k++){
+                const inner=rings[k-1],outer=rings[k];
+                emit(inner[j],outer[j1],outer[j]);emit(inner[j],inner[j1],outer[j1]);
+              }
+            }
+          }
+          faces(top,apexTop,false);faces(bottom,apexBottom,true);
+          const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));
+          geo.setAttribute('color',new T.Float32BufferAttribute(rgb,3));geo.setIndex(tri);geo.computeVertexNormals();
+          return geo;
+        }
         for(let i=0;i<14;i++){
           const x=i<4?-2.7+i*1.6:jitter(19),z=i<4?3.9+(i%2)*1.2:jitter(18),ground=-.40+.22*Math.sin(x*.18)+.39*Math.cos(z*.24),g=group(x,ground+.081+R()*.066,z);
           g.rotation.set(1.49,jitter(.28),R()*6.28);
           const K=.60+R()*.66,n=39,pts=[];
+          if(compact){
+            const skew=g.rotation.y,spin=g.rotation.z;
+            g.rotation.set(.08*Math.cos(z*.24),spin,skew*.23);
+            // The compact shells are partly buried in soft sediment.
+            g.position.y=ground+.11*K;
+            const m=new T.Mesh(ribbedShell(K,i),new T.MeshStandardMaterial({vertexColors:true,roughness:.86}));
+            m.name="BC029 shell";m.castShadow=m.receiveShadow=true;g.add(m);
+            continue;
+          }
           for(let j=0;j<n;j++){
             const u=j/(n-1),a=u*Math.PI*3.8,r=K*(.08+.61*u*u);
             pts.push([Math.sin(a)*r,Math.cos(a)*r,0]);
