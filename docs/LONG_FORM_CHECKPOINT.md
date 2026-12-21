@@ -101,3 +101,18 @@ Thứ tự 07, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 08 — BD-L004 (đang sản xuất)
 - Lô giao 02, 11:00 theo Matrix: Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào? Đã soạn 108 câu/9 chương, nghiên cứu MBARI, NOAA và bài báo thị giác; TTS CPU run 50777055816. Render run 50777169541 đủ 29 plate, đã xem ảnh đại diện, bỏ dragon6 và dragon11 (góc nhỏ/tối), 27 plate chấp nhận bản nháp; 14 card đã kiểm bố cục. Artifact 17426519108 (dragon-a), 17428295156 (dragon-b), 17427254107 (macro), 17426358845 (glow), 17426519194 (context); kiểm hạn trước khi phục hồi. Script dựng, mix, metadata, và REPRODUCE.md đã bổ sung. Chưa master/giao, chưa cập nhật workbook. Giữ HOLD biên tập và không công bố.
+
+
+## Lô 02 — 3/5 phim đã giao bản xem
+# BD-L004 — Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào?
+
+Thứ tự 08, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Không duyệt đăng.
+- Matrix 11:00; thực tế 11:00, 19.800 frame 1920×1080/30 fps H.264/AAC; nguồn plate 960×540/15 fps upscale và duplication, không phải native 1080p30.
+- 92 shot, 27/29 plate được dùng (bỏ dragon6 và dragon11 vì góc nhỏ/tối), 14 thẻ đồ họa. SV004 là mô hình họ Stomiidae, không định danh loài; đỏ xa chỉ ở một số chi, màu và độ sáng mô phỏng không phải phổ đo. Đặc điểm cơ quan phát sáng dưới mắt, râu cằm và chấm thân phân biệt trong sơ đồ. Không khẳng định mọi con mồi không thấy đỏ hoặc đã quan sát cuộc săn. SV066/SV067 và PT012 tham chiếu. Nguồn MBARI, NOAA và các bài báo Douglas/Kenaley; research/BD-L004.md.
+- VieNeu-TTS v3 Turbo Thiện Minh 108 câu, tempo 1.0356, 215 cue SRT đúng thứ tự không chồng; -14.4 LUFS, -2.8 dBTP. Nhạc nền tổng hợp gốc, ducking và 5 SFX underwater_rumble, suspense_drone, bubble_drift, sonar_ping, reveal_sting. Master/mobile full decode PASS, kiểm ảnh 9 chương, 6 mẫu subtitle mobile, thumbnail. Mobile FontSize 17 MarginV 24.
+- Render run 50777169541, 5 job, 29 plate, tổng thời lượng render theo log từng plate 232.0 s (không phải wall time); voice run 50777055816, artifact 17427487392, 298.51 s. Phối âm 48.23 s; dựng/encode/QA 88.19 s không gồm preencode. API USD 0.
+- Master 179645153 bytes SHA256 6490f1e9c6dab85947844f822ac79ec91365021cb3713f15b6a5e733b8f703a1, mobile 14959579 bytes 960×540 H.264/AAC 660.01 s SHA256 2169a86f1641d8afb185c580c9ec3b6567c29f20d1eaf875d4676fe30f5a6213. Hai bản lưu riêng đã xác minh receipt/bytes; bản mobile đã giao trong chat. Chưa có xác nhận tải/xem từ chủ dự án. Không MP4 trong Drive hoặc GitHub.
+- 5 tệp SEO TXT/JSON, SRT, thumbnail và QA JSON đã upload và list xác minh trong thư mục riêng 08; không video trong Drive. Hạn chế: CGI cách điệu, plate ngắn lặp, nguồn 540p15; chưa nghe/xem trọn phim theo thời gian thực, cần duyệt phát âm tên khoa học, hình thái, nội dung và âm thanh. Không gọi đạt toàn bộ 15 cổng QA; chưa công bố.
+- Workflow pilot-render-08.yml, pilot-voice-08.yml; artifact 17426519108 dragon-a, 17428295156 dragon-b, 17427254107 macro, 17426358845 glow, 17426519194 context. Kiểm hạn artifact trước phục hồi. Xem films/BD-L004/REPRODUCE.md, films/BD-L004/master-qa.json, storyboards/BD-L004-rendered.json. Không dựng lại nếu còn bản đã lưu.
+
+- Lô 02: 3/5, thực tế 36:00; tổng 8/100 phim dài dựng/giao bản xem. Chưa sửa workbook trước đủ 5 phim lô 02, giữ nguyên 150 Shorts. Tiếp phim 09 BD-L005, 14:00 (Cá lươn bồ nông và chiếc miệng như túi khổng lồ) khi được chỉ thị. HOLD biên tập, không công bố, chưa có D7/D14.

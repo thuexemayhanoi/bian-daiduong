@@ -1,0 +1,762 @@
+{
+  "id": "BD-L004",
+  "title": "Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào?",
+  "duration": 660,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0356017750076216,
+  "srt_cues": 215,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một ngọn đèn trong bóng tối",
+      "start": 0.0,
+      "end": 72.6,
+      "start_frame": 0,
+      "end_frame": 2178
+    },
+    {
+      "id": "c01",
+      "title": "Một họ cá với nhiều hình dạng",
+      "start": 72.6,
+      "end": 142.7,
+      "start_frame": 2178,
+      "end_frame": 4281
+    },
+    {
+      "id": "c02",
+      "title": "Màu sắc biến mất cùng độ sâu",
+      "start": 142.7,
+      "end": 212.36666666666667,
+      "start_frame": 4281,
+      "end_frame": 6371
+    },
+    {
+      "id": "c03",
+      "title": "Ba loại chi tiết không giống nhau",
+      "start": 212.36666666666667,
+      "end": 282.26666666666665,
+      "start_frame": 6371,
+      "end_frame": 8468
+    },
+    {
+      "id": "c04",
+      "title": "Một vùng quang phổ khác thường",
+      "start": 282.26666666666665,
+      "end": 352.3666666666667,
+      "start_frame": 8468,
+      "end_frame": 10571
+    },
+    {
+      "id": "c05",
+      "title": "Đôi mắt đọc được tín hiệu đỏ",
+      "start": 352.3666666666667,
+      "end": 427.8333333333333,
+      "start_frame": 10571,
+      "end_frame": 12835
+    },
+    {
+      "id": "c06",
+      "title": "Lợi thế có thể có khi săn mồi",
+      "start": 427.8333333333333,
+      "end": 500.73333333333335,
+      "start_frame": 12835,
+      "end_frame": 15022
+    },
+    {
+      "id": "c07",
+      "title": "Từ phép đo đến những chuyến lặn",
+      "start": 500.73333333333335,
+      "end": 577.6666666666666,
+      "start_frame": 15022,
+      "end_frame": 17330
+    },
+    {
+      "id": "c08",
+      "title": "Đáp án nằm ở ánh sáng và đôi mắt",
+      "start": 577.6666666666666,
+      "end": 660.0,
+      "start_frame": 17330,
+      "end_frame": 19800
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 48.22524981599963,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "glow1",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "glow0",
+      "source": "glow0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "dragon3",
+      "source": "dragon3",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "spectrum",
+      "source": "spectrum",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "dragon8",
+      "source": "dragon8",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "dragon1",
+      "source": "dragon1",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2178
+    },
+    {
+      "name": "chapter1",
+      "source": "dragon1",
+      "chapter": "c01",
+      "start_frame": 2178,
+      "end_frame": 2298
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 2298,
+      "end_frame": 2538
+    },
+    {
+      "name": "dragon2",
+      "source": "dragon2",
+      "chapter": "c01",
+      "start_frame": 2538,
+      "end_frame": 2778
+    },
+    {
+      "name": "identity",
+      "source": "identity",
+      "chapter": "c01",
+      "start_frame": 2778,
+      "end_frame": 3018
+    },
+    {
+      "name": "dragon4",
+      "source": "dragon4",
+      "chapter": "c01",
+      "start_frame": 3018,
+      "end_frame": 3258
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 3258,
+      "end_frame": 3498
+    },
+    {
+      "name": "dragon4",
+      "source": "dragon4",
+      "chapter": "c01",
+      "start_frame": 3498,
+      "end_frame": 3738
+    },
+    {
+      "name": "size",
+      "source": "size",
+      "chapter": "c01",
+      "start_frame": 3738,
+      "end_frame": 3978
+    },
+    {
+      "name": "dragon10",
+      "source": "dragon10",
+      "chapter": "c01",
+      "start_frame": 3978,
+      "end_frame": 4218
+    },
+    {
+      "name": "dragon7",
+      "source": "dragon7",
+      "chapter": "c01",
+      "start_frame": 4218,
+      "end_frame": 4281
+    },
+    {
+      "name": "chapter2",
+      "source": "dragon2",
+      "chapter": "c02",
+      "start_frame": 4281,
+      "end_frame": 4401
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 4401,
+      "end_frame": 4641
+    },
+    {
+      "name": "dragon1",
+      "source": "dragon1",
+      "chapter": "c02",
+      "start_frame": 4641,
+      "end_frame": 4881
+    },
+    {
+      "name": "spectrum",
+      "source": "spectrum",
+      "chapter": "c02",
+      "start_frame": 4881,
+      "end_frame": 5121
+    },
+    {
+      "name": "dragon2",
+      "source": "dragon2",
+      "chapter": "c02",
+      "start_frame": 5121,
+      "end_frame": 5361
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c02",
+      "start_frame": 5361,
+      "end_frame": 5601
+    },
+    {
+      "name": "dragon5",
+      "source": "dragon5",
+      "chapter": "c02",
+      "start_frame": 5601,
+      "end_frame": 5841
+    },
+    {
+      "name": "glow1",
+      "source": "glow1",
+      "chapter": "c02",
+      "start_frame": 5841,
+      "end_frame": 6081
+    },
+    {
+      "name": "dragon8",
+      "source": "dragon8",
+      "chapter": "c02",
+      "start_frame": 6081,
+      "end_frame": 6311
+    },
+    {
+      "name": "macro5",
+      "source": "macro5",
+      "chapter": "c02",
+      "start_frame": 6311,
+      "end_frame": 6371
+    },
+    {
+      "name": "chapter3",
+      "source": "macro1",
+      "chapter": "c03",
+      "start_frame": 6371,
+      "end_frame": 6491
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 6491,
+      "end_frame": 6731
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c03",
+      "start_frame": 6731,
+      "end_frame": 6971
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 6971,
+      "end_frame": 7211
+    },
+    {
+      "name": "barbel",
+      "source": "barbel",
+      "chapter": "c03",
+      "start_frame": 7211,
+      "end_frame": 7451
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c03",
+      "start_frame": 7451,
+      "end_frame": 7691
+    },
+    {
+      "name": "anatomy",
+      "source": "anatomy",
+      "chapter": "c03",
+      "start_frame": 7691,
+      "end_frame": 7931
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c03",
+      "start_frame": 7931,
+      "end_frame": 8171
+    },
+    {
+      "name": "macro5",
+      "source": "macro5",
+      "chapter": "c03",
+      "start_frame": 8171,
+      "end_frame": 8408
+    },
+    {
+      "name": "barbel",
+      "source": "barbel",
+      "chapter": "c03",
+      "start_frame": 8408,
+      "end_frame": 8468
+    },
+    {
+      "name": "chapter4",
+      "source": "glow0",
+      "chapter": "c04",
+      "start_frame": 8468,
+      "end_frame": 8588
+    },
+    {
+      "name": "spectrum",
+      "source": "spectrum",
+      "chapter": "c04",
+      "start_frame": 8588,
+      "end_frame": 8828
+    },
+    {
+      "name": "glow0",
+      "source": "glow0",
+      "chapter": "c04",
+      "start_frame": 8828,
+      "end_frame": 9068
+    },
+    {
+      "name": "genera",
+      "source": "genera",
+      "chapter": "c04",
+      "start_frame": 9068,
+      "end_frame": 9308
+    },
+    {
+      "name": "glow2",
+      "source": "glow2",
+      "chapter": "c04",
+      "start_frame": 9308,
+      "end_frame": 9548
+    },
+    {
+      "name": "spectrum",
+      "source": "spectrum",
+      "chapter": "c04",
+      "start_frame": 9548,
+      "end_frame": 9788
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c04",
+      "start_frame": 9788,
+      "end_frame": 10028
+    },
+    {
+      "name": "glow3",
+      "source": "glow3",
+      "chapter": "c04",
+      "start_frame": 10028,
+      "end_frame": 10268
+    },
+    {
+      "name": "genera",
+      "source": "genera",
+      "chapter": "c04",
+      "start_frame": 10268,
+      "end_frame": 10508
+    },
+    {
+      "name": "dragon4",
+      "source": "dragon4",
+      "chapter": "c04",
+      "start_frame": 10508,
+      "end_frame": 10571
+    },
+    {
+      "name": "chapter5",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 10571,
+      "end_frame": 10691
+    },
+    {
+      "name": "retina",
+      "source": "retina",
+      "chapter": "c05",
+      "start_frame": 10691,
+      "end_frame": 10931
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c05",
+      "start_frame": 10931,
+      "end_frame": 11171
+    },
+    {
+      "name": "genera",
+      "source": "genera",
+      "chapter": "c05",
+      "start_frame": 11171,
+      "end_frame": 11411
+    },
+    {
+      "name": "retina",
+      "source": "retina",
+      "chapter": "c05",
+      "start_frame": 11411,
+      "end_frame": 11651
+    },
+    {
+      "name": "glow1",
+      "source": "glow1",
+      "chapter": "c05",
+      "start_frame": 11651,
+      "end_frame": 11891
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c05",
+      "start_frame": 11891,
+      "end_frame": 12131
+    },
+    {
+      "name": "glow2",
+      "source": "glow2",
+      "chapter": "c05",
+      "start_frame": 12131,
+      "end_frame": 12371
+    },
+    {
+      "name": "retina",
+      "source": "retina",
+      "chapter": "c05",
+      "start_frame": 12371,
+      "end_frame": 12611
+    },
+    {
+      "name": "dragon5",
+      "source": "dragon5",
+      "chapter": "c05",
+      "start_frame": 12611,
+      "end_frame": 12835
+    },
+    {
+      "name": "chapter6",
+      "source": "dragon7",
+      "chapter": "c06",
+      "start_frame": 12835,
+      "end_frame": 12955
+    },
+    {
+      "name": "channel",
+      "source": "channel",
+      "chapter": "c06",
+      "start_frame": 12955,
+      "end_frame": 13195
+    },
+    {
+      "name": "dragon7",
+      "source": "dragon7",
+      "chapter": "c06",
+      "start_frame": 13195,
+      "end_frame": 13435
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c06",
+      "start_frame": 13435,
+      "end_frame": 13675
+    },
+    {
+      "name": "preycard",
+      "source": "preycard",
+      "chapter": "c06",
+      "start_frame": 13675,
+      "end_frame": 13915
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c06",
+      "start_frame": 13915,
+      "end_frame": 14155
+    },
+    {
+      "name": "glow2",
+      "source": "glow2",
+      "chapter": "c06",
+      "start_frame": 14155,
+      "end_frame": 14395
+    },
+    {
+      "name": "channel",
+      "source": "channel",
+      "chapter": "c06",
+      "start_frame": 14395,
+      "end_frame": 14635
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c06",
+      "start_frame": 14635,
+      "end_frame": 14875
+    },
+    {
+      "name": "dragon10",
+      "source": "dragon10",
+      "chapter": "c06",
+      "start_frame": 14875,
+      "end_frame": 15022
+    },
+    {
+      "name": "chapter7",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 15022,
+      "end_frame": 15142
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 15142,
+      "end_frame": 15382
+    },
+    {
+      "name": "rov1",
+      "source": "rov1",
+      "chapter": "c07",
+      "start_frame": 15382,
+      "end_frame": 15622
+    },
+    {
+      "name": "spectrum",
+      "source": "spectrum",
+      "chapter": "c07",
+      "start_frame": 15622,
+      "end_frame": 15862
+    },
+    {
+      "name": "rov2",
+      "source": "rov2",
+      "chapter": "c07",
+      "start_frame": 15862,
+      "end_frame": 16102
+    },
+    {
+      "name": "macro3",
+      "source": "macro3",
+      "chapter": "c07",
+      "start_frame": 16102,
+      "end_frame": 16342
+    },
+    {
+      "name": "evidence",
+      "source": "evidence",
+      "chapter": "c07",
+      "start_frame": 16342,
+      "end_frame": 16582
+    },
+    {
+      "name": "dragon4",
+      "source": "dragon4",
+      "chapter": "c07",
+      "start_frame": 16582,
+      "end_frame": 16822
+    },
+    {
+      "name": "rov0",
+      "source": "rov0",
+      "chapter": "c07",
+      "start_frame": 16822,
+      "end_frame": 17062
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c07",
+      "start_frame": 17062,
+      "end_frame": 17270
+    },
+    {
+      "name": "dragon5",
+      "source": "dragon5",
+      "chapter": "c07",
+      "start_frame": 17270,
+      "end_frame": 17330
+    },
+    {
+      "name": "chapter8",
+      "source": "dragon9",
+      "chapter": "c08",
+      "start_frame": 17330,
+      "end_frame": 17450
+    },
+    {
+      "name": "limits",
+      "source": "limits",
+      "chapter": "c08",
+      "start_frame": 17450,
+      "end_frame": 17690
+    },
+    {
+      "name": "dragon2",
+      "source": "dragon2",
+      "chapter": "c08",
+      "start_frame": 17690,
+      "end_frame": 17930
+    },
+    {
+      "name": "retina",
+      "source": "retina",
+      "chapter": "c08",
+      "start_frame": 17930,
+      "end_frame": 18170
+    },
+    {
+      "name": "macro4",
+      "source": "macro4",
+      "chapter": "c08",
+      "start_frame": 18170,
+      "end_frame": 18410
+    },
+    {
+      "name": "channel",
+      "source": "channel",
+      "chapter": "c08",
+      "start_frame": 18410,
+      "end_frame": 18650
+    },
+    {
+      "name": "dragon9",
+      "source": "dragon9",
+      "chapter": "c08",
+      "start_frame": 18650,
+      "end_frame": 18890
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 18890,
+      "end_frame": 19130
+    },
+    {
+      "name": "dragon1",
+      "source": "dragon1",
+      "chapter": "c08",
+      "start_frame": 19130,
+      "end_frame": 19370
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c08",
+      "start_frame": 19370,
+      "end_frame": 19610
+    },
+    {
+      "name": "dragon7",
+      "source": "dragon7",
+      "chapter": "c08",
+      "start_frame": 19610,
+      "end_frame": 19800
+    }
+  ],
+  "source_plates": [
+    "dragon0",
+    "dragon1",
+    "dragon10",
+    "dragon2",
+    "dragon3",
+    "dragon4",
+    "dragon5",
+    "dragon7",
+    "dragon8",
+    "dragon9",
+    "glow0",
+    "glow1",
+    "glow2",
+    "glow3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "macro4",
+    "macro5",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "rov0",
+    "rov1",
+    "rov2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
