@@ -1,0 +1,647 @@
+{
+  "id": "BD-L011",
+  "title": "Cá mập yêu tinh và bộ hàm phóng về phía trước",
+  "voice": "Thiện Minh",
+  "status": "DRAFT / EDITORIAL HOLD",
+  "chapters": {
+    "c00": "Bộ hàm có thể lao về trước",
+    "c01": "Nhận diện một loài cá mập lạ",
+    "c02": "Nơi chiếc mõm biến mất trong bóng tối",
+    "c03": "Một chiếc mõm giàu cảm giác",
+    "c04": "Răng, sụn và chiếc miệng chuyển động",
+    "c05": "Những thước phim tốc độ cao",
+    "c06": "Diễn biến của cú đớp",
+    "c07": "Tốc độ và khoảng nhô hàm",
+    "c08": "Một cơ thể không cần đua tốc độ",
+    "c09": "Thực đơn nơi sườn dốc",
+    "c10": "Lịch sử của một dòng dõi",
+    "c11": "Những câu hỏi chưa được giải đáp",
+    "c12": "Bộ hàm và bài học từ đại dương"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Giữa làn nước tối, một con cá mập bơi chậm rãi tới gần. Chiếc mõm dẹt nhô xa phía trước, còn miệng nằm lùi vào bên dưới.",
+      "sub": "Giữa làn nước tối, một con cá mập bơi chậm rãi tới gần. Chiếc mõm dẹt nhô xa phía trước, còn miệng nằm lùi vào bên dưới."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Bỗng nhiên, chỉ trong một phần nhỏ của giây, hai hàm của nó lao về phía trước. Con mồi có thể bị chộp khi cơ thể cá chưa kịp tiến xa.",
+      "sub": "Bỗng nhiên, chỉ trong một phần nhỏ của giây, hai hàm của nó lao về phía trước. Con mồi có thể bị chộp khi cơ thể cá chưa kịp tiến xa."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Đó là cá mập yêu tinh, một sinh vật có thật với tên khoa học Mitsukurina owstoni, sống chủ yếu trong những vùng nước sâu của đại dương.",
+      "sub": "Đó là cá mập yêu tinh, một sinh vật có thật với tên khoa học Mitsukurina owstoni, sống chủ yếu trong những vùng nước sâu của đại dương."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Các hình ảnh ba chiều trong phim là tái dựng minh họa, không phải cảnh quay thực địa. Một số chuyển động hàm được trình bày chậm để dễ quan sát.",
+      "sub": "Các hình ảnh ba chiều trong phim là tái dựng minh họa, không phải cảnh quay thực địa. Một số chuyển động hàm được trình bày chậm để dễ quan sát."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Điều khiến cá mập yêu tinh đặc biệt không chỉ là chiếc mõm có hình dạng lạ mắt, mà còn là sự phối hợp giữa các cấu trúc bên trong đầu.",
+      "sub": "Điều khiến cá mập yêu tinh đặc biệt không chỉ là chiếc mõm có hình dạng lạ mắt, mà còn là sự phối hợp giữa các cấu trúc bên trong đầu."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Những chiếc răng nhọn giữ mồi, các khớp và mô mềm chuyển động, trong khi cả cơ thể không nhất thiết phải lao tới với tốc độ tương đương.",
+      "sub": "Những chiếc răng nhọn giữ mồi, các khớp và mô mềm chuyển động, trong khi cả cơ thể không nhất thiết phải lao tới với tốc độ tương đương."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Nhờ các thước phim tốc độ cao, giới sinh học đã đo được từng giai đoạn của cú đớp. Kết quả cho thấy một chiến thuật săn mồi rất khác biệt.",
+      "sub": "Nhờ các thước phim tốc độ cao, giới sinh học đã đo được từng giai đoạn của cú đớp. Kết quả cho thấy một chiến thuật săn mồi rất khác biệt."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Trong mười ba phút tới, chúng ta sẽ khám phá bằng chứng về chiếc hàm này, môi trường sống, cảm giác điện và những bí mật sinh học chưa được giải đáp.",
+      "sub": "Trong mười ba phút tới, chúng ta sẽ khám phá bằng chứng về chiếc hàm này, môi trường sống, cảm giác điện và những bí mật sinh học chưa được giải đáp."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Cá mập yêu tinh thuộc bộ cá mập thu, có họ hàng xa với những loài như cá mập trắng, nhưng ngoại hình và lối sống khác nhau rất rõ.",
+      "sub": "Cá mập yêu tinh thuộc bộ cá mập thu, có họ hàng xa với những loài như cá mập trắng, nhưng ngoại hình và lối sống khác nhau rất rõ."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Đầu của cá có một phần mõm dài, dẹt, hơi thuôn nhọn ra phía trước. Hai mắt nhỏ nằm lùi về phía sau gốc của phần mõm ấy.",
+      "sub": "Đầu của cá có một phần mõm dài, dẹt, hơi thuôn nhọn ra phía trước. Hai mắt nhỏ nằm lùi về phía sau gốc của phần mõm ấy."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Khi hàm ở trạng thái thu lại, miệng nằm dưới phần đầu. Trong lúc bắt mồi, vị trí của miệng có thể thay đổi rất rõ so với đầu.",
+      "sub": "Khi hàm ở trạng thái thu lại, miệng nằm dưới phần đầu. Trong lúc bắt mồi, vị trí của miệng có thể thay đổi rất rõ so với đầu."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Thân cá thon dài, các vây lưng tương đối nhỏ, còn thùy trên của vây đuôi dài hơn nhiều so với phần dưới, tạo một hình dáng bất đối xứng.",
+      "sub": "Thân cá thon dài, các vây lưng tương đối nhỏ, còn thùy trên của vây đuôi dài hơn nhiều so với phần dưới, tạo một hình dáng bất đối xứng."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Mỗi bên đầu có năm khe mang. Như những cá mập khác, bộ xương chủ yếu cấu tạo từ sụn, chứ không phải một bộ xương hóa khoáng như người.",
+      "sub": "Mỗi bên đầu có năm khe mang. Như những cá mập khác, bộ xương chủ yếu cấu tạo từ sụn, chứ không phải một bộ xương hóa khoáng như người."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Bảo tàng Australia mô tả thân cá khá mềm và đuôi có thùy dưới kém phát triển. Những đặc điểm đó giúp nhận diện loài ngay cả khi hàm thu lại.",
+      "sub": "Bảo tàng Australia mô tả thân cá khá mềm và đuôi có thùy dưới kém phát triển. Những đặc điểm đó giúp nhận diện loài ngay cả khi hàm thu lại."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Màu hồng nhạt hay xám nhạt thường xuất hiện trong các hình chụp loài này. Màu quan sát được cũng phụ thuộc ánh sáng, tình trạng mẫu và góc nhìn.",
+      "sub": "Màu hồng nhạt hay xám nhạt thường xuất hiện trong các hình chụp loài này. Màu quan sát được cũng phụ thuộc ánh sáng, tình trạng mẫu và góc nhìn."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Mô hình trong phim sử dụng tỉ lệ minh họa, không đại diện chính xác cho một mẫu đã đo. Những đặc điểm chính được đối chiếu với tài liệu hình thái.",
+      "sub": "Mô hình trong phim sử dụng tỉ lệ minh họa, không đại diện chính xác cho một mẫu đã đo. Những đặc điểm chính được đối chiếu với tài liệu hình thái."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Cá mập yêu tinh thường được ghi nhận ở vùng nước sâu bên ngoài thềm lục địa, quanh sườn dốc và những hẻm núi ngầm dưới biển.",
+      "sub": "Cá mập yêu tinh thường được ghi nhận ở vùng nước sâu bên ngoài thềm lục địa, quanh sườn dốc và những hẻm núi ngầm dưới biển."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Không phải toàn bộ đại dương sâu đều tối đến mức giống nhau. Ánh sáng giảm dần theo độ sâu, và điều kiện tại mỗi địa điểm cũng thay đổi.",
+      "sub": "Không phải toàn bộ đại dương sâu đều tối đến mức giống nhau. Ánh sáng giảm dần theo độ sâu, và điều kiện tại mỗi địa điểm cũng thay đổi."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Hẻm núi ngầm Tokyo là một trong những khu vực cung cấp nhiều mẫu cá mập yêu tinh cho nghiên cứu khoa học, đặc biệt là những cá thể còn tương đối nhỏ.",
+      "sub": "Hẻm núi ngầm Tokyo là một trong những khu vực cung cấp nhiều mẫu cá mập yêu tinh cho nghiên cứu khoa học, đặc biệt là những cá thể còn tương đối nhỏ."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Trong nghiên cứu công bố năm hai nghìn lẻ bảy, Yano và cộng sự khảo sát tổng cộng một trăm bốn mươi tám mẫu của loài này từ vùng biển Nhật Bản.",
+      "sub": "Trong nghiên cứu công bố năm hai nghìn lẻ bảy, Yano và cộng sự khảo sát tổng cộng một trăm bốn mươi tám mẫu của loài này từ vùng biển Nhật Bản."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Một phần mẫu được thu bằng lưới đặt đáy trên sườn dốc hẻm núi Tokyo, từ khoảng một trăm đến ba trăm năm mươi mét dưới mặt nước.",
+      "sub": "Một phần mẫu được thu bằng lưới đặt đáy trên sườn dốc hẻm núi Tokyo, từ khoảng một trăm đến ba trăm năm mươi mét dưới mặt nước."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Các con số ấy mô tả phạm vi của cuộc khảo sát cụ thể. Chúng không phải giới hạn độ sâu sống của tất cả cá thể trên thế giới.",
+      "sub": "Các con số ấy mô tả phạm vi của cuộc khảo sát cụ thể. Chúng không phải giới hạn độ sâu sống của tất cả cá thể trên thế giới."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Loài này cũng được ghi nhận ngoài vùng biển Nhật Bản, trong nhiều đại dương. Dữ liệu thường đến từ việc thu được cá tình cờ khi đánh bắt.",
+      "sub": "Loài này cũng được ghi nhận ngoài vùng biển Nhật Bản, trong nhiều đại dương. Dữ liệu thường đến từ việc thu được cá tình cờ khi đánh bắt."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Cảnh đáy dốc và các hạt trôi trong phim chỉ minh họa không gian sống có thể gặp. Đèn trong cảnh là nguồn sáng nhân tạo, không phải nắng ở đáy.",
+      "sub": "Cảnh đáy dốc và các hạt trôi trong phim chỉ minh họa không gian sống có thể gặp. Đèn trong cảnh là nguồn sáng nhân tạo, không phải nắng ở đáy."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Chiếc mõm dài có vẻ như bộ phận dùng để đâm mồi. Tuy nhiên, cá không cần dùng nó như một lưỡi kiếm trong cú săn được quan sát.",
+      "sub": "Chiếc mõm dài có vẻ như bộ phận dùng để đâm mồi. Tuy nhiên, cá không cần dùng nó như một lưỡi kiếm trong cú săn được quan sát."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Giống nhiều loài cá mập, cá mập yêu tinh có các cơ quan cảm nhận điện gọi là bóng Lorenzini, gồm những lỗ nhỏ nối với các cấu trúc cảm giác.",
+      "sub": "Giống nhiều loài cá mập, cá mập yêu tinh có các cơ quan cảm nhận điện gọi là bóng Lorenzini, gồm những lỗ nhỏ nối với các cấu trúc cảm giác."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Chúng có thể giúp phát hiện những trường điện yếu sinh ra từ hoạt động của sinh vật khác ở khoảng cách gần, ngay cả khi ánh sáng rất ít.",
+      "sub": "Chúng có thể giúp phát hiện những trường điện yếu sinh ra từ hoạt động của sinh vật khác ở khoảng cách gần, ngay cả khi ánh sáng rất ít."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Các cơ quan cảm giác trên đầu thường được minh họa bằng các chấm và đường tín hiệu. Những đường ấy không phát sáng thật và không thể thấy bằng mắt thường.",
+      "sub": "Các cơ quan cảm giác trên đầu thường được minh họa bằng các chấm và đường tín hiệu. Những đường ấy không phát sáng thật và không thể thấy bằng mắt thường."
+    },
+    {
+      "id": "l028",
+      "ch": "c03",
+      "vo": "Cá mập còn có nhiều hệ cảm giác khác, như khứu giác, đường bên nhận biết chuyển động của nước và khả năng nhìn trong những điều kiện nhất định.",
+      "sub": "Cá mập còn có nhiều hệ cảm giác khác, như khứu giác, đường bên nhận biết chuyển động của nước và khả năng nhìn trong những điều kiện nhất định."
+    },
+    {
+      "id": "l029",
+      "ch": "c03",
+      "vo": "Không nên giả định nó chỉ dựa vào một cơ quan duy nhất trong mỗi lần đi săn. Vai trò tương đối của từng giác quan còn phụ thuộc hoàn cảnh.",
+      "sub": "Không nên giả định nó chỉ dựa vào một cơ quan duy nhất trong mỗi lần đi săn. Vai trò tương đối của từng giác quan còn phụ thuộc hoàn cảnh."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Mõm kéo dài có thể mở rộng vùng cảm giác phía trước miệng, một cách giải thích hợp lý về khả năng phát hiện mồi trước khi hàm lao tới.",
+      "sub": "Mõm kéo dài có thể mở rộng vùng cảm giác phía trước miệng, một cách giải thích hợp lý về khả năng phát hiện mồi trước khi hàm lao tới."
+    },
+    {
+      "id": "l031",
+      "ch": "c03",
+      "vo": "Tuy nhiên, việc đo chính xác độ nhạy và khoảng cách phát hiện ở loài này trong tự nhiên vẫn không dễ, bởi số lượng quan sát trực tiếp còn hạn chế.",
+      "sub": "Tuy nhiên, việc đo chính xác độ nhạy và khoảng cách phát hiện ở loài này trong tự nhiên vẫn không dễ, bởi số lượng quan sát trực tiếp còn hạn chế."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Bên dưới mõm là hai hàm mang nhiều hàng răng. Những răng phía trước thường dài, mảnh và nhọn, thích hợp để chộp giữ cơ thể con mồi.",
+      "sub": "Bên dưới mõm là hai hàm mang nhiều hàng răng. Những răng phía trước thường dài, mảnh và nhọn, thích hợp để chộp giữ cơ thể con mồi."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Những răng ở các vị trí khác có thể khác hình dạng. Không phải mọi chiếc răng trong hàm đều giống nhau về kích thước và chức năng.",
+      "sub": "Những răng ở các vị trí khác có thể khác hình dạng. Không phải mọi chiếc răng trong hàm đều giống nhau về kích thước và chức năng."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Ở cá mập, bộ hàm không gắn cứng với hộp sọ theo cách giống hàm trên của người. Các cấu trúc sụn, dây chằng và cơ cho phép những chuyển động phức tạp.",
+      "sub": "Ở cá mập, bộ hàm không gắn cứng với hộp sọ theo cách giống hàm trên của người. Các cấu trúc sụn, dây chằng và cơ cho phép những chuyển động phức tạp."
+    },
+    {
+      "id": "l035",
+      "ch": "c04",
+      "vo": "Cơ chế hàm nhô ra không phải riêng cá mập yêu tinh mới có. Điều đặc biệt là biên độ và tốc độ nhô hàm rất lớn ở loài này.",
+      "sub": "Cơ chế hàm nhô ra không phải riêng cá mập yêu tinh mới có. Điều đặc biệt là biên độ và tốc độ nhô hàm rất lớn ở loài này."
+    },
+    {
+      "id": "l036",
+      "ch": "c04",
+      "vo": "Trong cú đớp, cả hàm trên lẫn hàm dưới chuyển về phía trước. Đây không đơn thuần là việc hạ hàm dưới xuống rồi khép lại tại chỗ.",
+      "sub": "Trong cú đớp, cả hàm trên lẫn hàm dưới chuyển về phía trước. Đây không đơn thuần là việc hạ hàm dưới xuống rồi khép lại tại chỗ."
+    },
+    {
+      "id": "l037",
+      "ch": "c04",
+      "vo": "Có thể hình dung một cụm khớp chuyển động phối hợp, trong đó mô mềm vẫn nối bộ hàm với đầu. Không có phần nào tách rời cơ thể như một vật bắn.",
+      "sub": "Có thể hình dung một cụm khớp chuyển động phối hợp, trong đó mô mềm vẫn nối bộ hàm với đầu. Không có phần nào tách rời cơ thể như một vật bắn."
+    },
+    {
+      "id": "l038",
+      "ch": "c04",
+      "vo": "Sơ đồ này giản lược giải phẫu để làm rõ hướng chuyển động. Nó không nhằm vẽ chính xác từng sợi cơ, từng dây chằng hay lực tác động trong mô.",
+      "sub": "Sơ đồ này giản lược giải phẫu để làm rõ hướng chuyển động. Nó không nhằm vẽ chính xác từng sợi cơ, từng dây chằng hay lực tác động trong mô."
+    },
+    {
+      "id": "l039",
+      "ch": "c04",
+      "vo": "Để hiểu động tác thật, cần phân tích hình ảnh theo thời gian và đặt vị trí của hàm trong tương quan với phần đầu và chiều dài thân cá.",
+      "sub": "Để hiểu động tác thật, cần phân tích hình ảnh theo thời gian và đặt vị trí của hàm trong tương quan với phần đầu và chiều dài thân cá."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Một bước tiến quan trọng đến từ công trình của Nakaya và các cộng sự, công bố trên tạp chí Scientific Reports năm hai nghìn không trăm mười sáu.",
+      "sub": "Một bước tiến quan trọng đến từ công trình của Nakaya và các cộng sự, công bố trên tạp chí Scientific Reports năm hai nghìn không trăm mười sáu."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Nhóm nghiên cứu đã phân tích năm đoạn ghi hình sự kiện chộp mồi, từ hai cá thể dài khoảng một mét ba, thu được tại vùng biển Tokyo.",
+      "sub": "Nhóm nghiên cứu đã phân tích năm đoạn ghi hình sự kiện chộp mồi, từ hai cá thể dài khoảng một mét ba, thu được tại vùng biển Tokyo."
+    },
+    {
+      "id": "l042",
+      "ch": "c05",
+      "vo": "Cá được ghi hình trong các điều kiện quan sát sau khi thu bắt. Ít nhất một cá thể được thả và quay tại vùng nước nông gần cảng.",
+      "sub": "Cá được ghi hình trong các điều kiện quan sát sau khi thu bắt. Ít nhất một cá thể được thả và quay tại vùng nước nông gần cảng."
+    },
+    {
+      "id": "l043",
+      "ch": "c05",
+      "vo": "Đó là bằng chứng rất hữu ích về động học hàm, nhưng không nên coi hoàn cảnh quay là bản sao chính xác của mọi cuộc săn diễn ra ngoài biển sâu.",
+      "sub": "Đó là bằng chứng rất hữu ích về động học hàm, nhưng không nên coi hoàn cảnh quay là bản sao chính xác của mọi cuộc săn diễn ra ngoài biển sâu."
+    },
+    {
+      "id": "l044",
+      "ch": "c05",
+      "vo": "Một đoạn phim được quay với tốc độ hơn bảy mươi hình mỗi giây, còn các đoạn khác sử dụng camera tốc độ ba trăm hình một giây.",
+      "sub": "Một đoạn phim được quay với tốc độ hơn bảy mươi hình mỗi giây, còn các đoạn khác sử dụng camera tốc độ ba trăm hình một giây."
+    },
+    {
+      "id": "l045",
+      "ch": "c05",
+      "vo": "Nhờ lấy nhiều hình ảnh trong mỗi giây, nhà nghiên cứu có thể đọc từng vị trí hàm và theo dõi những thay đổi mà mắt thường rất khó nhận biết.",
+      "sub": "Nhờ lấy nhiều hình ảnh trong mỗi giây, nhà nghiên cứu có thể đọc từng vị trí hàm và theo dõi những thay đổi mà mắt thường rất khó nhận biết."
+    },
+    {
+      "id": "l046",
+      "ch": "c05",
+      "vo": "Khi so sánh nhiều đoạn ghi, họ nhận ra một chuỗi giai đoạn tương đối nhất quán, bao gồm mở miệng, phóng hàm, bắt mồi và đưa hàm trở về.",
+      "sub": "Khi so sánh nhiều đoạn ghi, họ nhận ra một chuỗi giai đoạn tương đối nhất quán, bao gồm mở miệng, phóng hàm, bắt mồi và đưa hàm trở về."
+    },
+    {
+      "id": "l047",
+      "ch": "c05",
+      "vo": "Họ gọi hành vi này là kiểu bắt mồi giống ná cao su, một cách đặt tên so sánh với chuyển động nhanh và biên độ lớn, không phải một cơ chế giống hệt chiếc ná.",
+      "sub": "Họ gọi hành vi này là kiểu bắt mồi giống ná cao su, một cách đặt tên so sánh với chuyển động nhanh và biên độ lớn, không phải một cơ chế giống hệt chiếc ná."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Ở giai đoạn đầu, miệng mở rộng. Hàm dưới xoay xuống và ra sau, tạo ra một khoảng mở lớn trước khi cả hai hàm chuyển động về phía trước.",
+      "sub": "Ở giai đoạn đầu, miệng mở rộng. Hàm dưới xoay xuống và ra sau, tạo ra một khoảng mở lớn trước khi cả hai hàm chuyển động về phía trước."
+    },
+    {
+      "id": "l049",
+      "ch": "c06",
+      "vo": "Sau đó, đầu hàm trên và đầu hàm dưới được đưa tới gần con mồi. Hàm dưới vừa tiến vừa xoay lên, làm cho miệng bắt đầu khép.",
+      "sub": "Sau đó, đầu hàm trên và đầu hàm dưới được đưa tới gần con mồi. Hàm dưới vừa tiến vừa xoay lên, làm cho miệng bắt đầu khép."
+    },
+    {
+      "id": "l050",
+      "ch": "c06",
+      "vo": "Đây là khoảnh khắc nổi bật nhất khi xem chậm: khoảng cách giữa phần miệng đang nhô ra và vị trí nghỉ của nó thay đổi một cách rất nhanh.",
+      "sub": "Đây là khoảnh khắc nổi bật nhất khi xem chậm: khoảng cách giữa phần miệng đang nhô ra và vị trí nghỉ của nó thay đổi một cách rất nhanh."
+    },
+    {
+      "id": "l051",
+      "ch": "c06",
+      "vo": "Khi hai hàm khép lại quanh con mồi, những chiếc răng dài có thể giữ chặt mồi. Sau đó, bộ hàm bắt đầu được kéo trở lại gần đầu.",
+      "sub": "Khi hai hàm khép lại quanh con mồi, những chiếc răng dài có thể giữ chặt mồi. Sau đó, bộ hàm bắt đầu được kéo trở lại gần đầu."
+    },
+    {
+      "id": "l052",
+      "ch": "c06",
+      "vo": "Trong các đoạn phim được phân tích, còn có một động tác đáng chú ý: miệng mở lại trong giai đoạn hồi phục, trước khi khép về trạng thái nghỉ.",
+      "sub": "Trong các đoạn phim được phân tích, còn có một động tác đáng chú ý: miệng mở lại trong giai đoạn hồi phục, trước khi khép về trạng thái nghỉ."
+    },
+    {
+      "id": "l053",
+      "ch": "c06",
+      "vo": "Nhà nghiên cứu mô tả chuyển động mở lại ấy, đồng thời thảo luận khả năng liên quan tới các cấu trúc sụn hỗ trợ việc đưa hàm về đúng vị trí.",
+      "sub": "Nhà nghiên cứu mô tả chuyển động mở lại ấy, đồng thời thảo luận khả năng liên quan tới các cấu trúc sụn hỗ trợ việc đưa hàm về đúng vị trí."
+    },
+    {
+      "id": "l054",
+      "ch": "c06",
+      "vo": "Mô hình ba chiều ở đây chỉ biểu diễn chuyển động nhô và thu hàm chậm, không đo được lực thực tế, không tái hiện chính xác toàn bộ động tác.",
+      "sub": "Mô hình ba chiều ở đây chỉ biểu diễn chuyển động nhô và thu hàm chậm, không đo được lực thực tế, không tái hiện chính xác toàn bộ động tác."
+    },
+    {
+      "id": "l055",
+      "ch": "c06",
+      "vo": "Thẻ đồ họa tách các giai đoạn để bạn thấy rõ điều mà hình ảnh chuyển động nhanh khó bộc lộ: sự phối hợp giữa mở, nhô, khép và thu lại.",
+      "sub": "Thẻ đồ họa tách các giai đoạn để bạn thấy rõ điều mà hình ảnh chuyển động nhanh khó bộc lộ: sự phối hợp giữa mở, nhô, khép và thu lại."
+    },
+    {
+      "id": "l056",
+      "ch": "c07",
+      "vo": "Trong một phân tích chi tiết, nhóm nghiên cứu đo khoảng di chuyển của đầu hàm trên đạt tám phẩy sáu phần trăm tổng chiều dài cá.",
+      "sub": "Trong một phân tích chi tiết, nhóm nghiên cứu đo khoảng di chuyển của đầu hàm trên đạt tám phẩy sáu phần trăm tổng chiều dài cá."
+    },
+    {
+      "id": "l057",
+      "ch": "c07",
+      "vo": "Đối với đầu hàm dưới, con số tương ứng là chín phẩy bốn phần trăm. Đây là khoảng di chuyển trực tiếp từ vị trí nghỉ đến điểm nhô xa nhất.",
+      "sub": "Đối với đầu hàm dưới, con số tương ứng là chín phẩy bốn phần trăm. Đây là khoảng di chuyển trực tiếp từ vị trí nghỉ đến điểm nhô xa nhất."
+    },
+    {
+      "id": "l058",
+      "ch": "c07",
+      "vo": "Ở cá thể dài một mét ba, chín phẩy bốn phần trăm tương đương khoảng mười hai xăng ti mét, một ví dụ gần đúng để hình dung quy mô.",
+      "sub": "Ở cá thể dài một mét ba, chín phẩy bốn phần trăm tương đương khoảng mười hai xăng ti mét, một ví dụ gần đúng để hình dung quy mô."
+    },
+    {
+      "id": "l059",
+      "ch": "c07",
+      "vo": "Tốc độ cực đại của hàm dưới được báo cáo khoảng ba phẩy một mét mỗi giây. Con số này là tốc độ bộ hàm, không phải tốc độ bơi.",
+      "sub": "Tốc độ cực đại của hàm dưới được báo cáo khoảng ba phẩy một mét mỗi giây. Con số này là tốc độ bộ hàm, không phải tốc độ bơi."
+    },
+    {
+      "id": "l060",
+      "ch": "c07",
+      "vo": "Các nhà nghiên cứu so sánh vận động hàm với những loài cá mập khác đã có dữ liệu. Khoảng nhô của cá mập yêu tinh lớn hơn rõ rệt.",
+      "sub": "Các nhà nghiên cứu so sánh vận động hàm với những loài cá mập khác đã có dữ liệu. Khoảng nhô của cá mập yêu tinh lớn hơn rõ rệt."
+    },
+    {
+      "id": "l061",
+      "ch": "c07",
+      "vo": "Không nên biến con số cực đại của mẫu quan sát thành tốc độ cố định của toàn bộ loài. Cú đớp khác nhau có thể đạt các giá trị khác nhau.",
+      "sub": "Không nên biến con số cực đại của mẫu quan sát thành tốc độ cố định của toàn bộ loài. Cú đớp khác nhau có thể đạt các giá trị khác nhau."
+    },
+    {
+      "id": "l062",
+      "ch": "c07",
+      "vo": "Các phép đo phụ thuộc hình ảnh, mốc giải phẫu, phép hiệu chỉnh và mẫu nghiên cứu. Đó là lý do tài liệu khoa học ghi rõ cách đo cũng như điều kiện quan sát.",
+      "sub": "Các phép đo phụ thuộc hình ảnh, mốc giải phẫu, phép hiệu chỉnh và mẫu nghiên cứu. Đó là lý do tài liệu khoa học ghi rõ cách đo cũng như điều kiện quan sát."
+    },
+    {
+      "id": "l063",
+      "ch": "c07",
+      "vo": "Khi nói bộ hàm có thể lao tới với tốc độ đáng kinh ngạc, điều ta đang nhấn mạnh là một đặc điểm đã được quan sát, chứ không phải sức mạnh thần thoại.",
+      "sub": "Khi nói bộ hàm có thể lao tới với tốc độ đáng kinh ngạc, điều ta đang nhấn mạnh là một đặc điểm đã được quan sát, chứ không phải sức mạnh thần thoại."
+    },
+    {
+      "id": "l064",
+      "ch": "c08",
+      "vo": "Nhiều cá mập săn mồi ở vùng nước mở có thân hình và hệ vây thích hợp cho việc tăng tốc mạnh. Cá mập yêu tinh không có cùng dáng dấp ấy.",
+      "sub": "Nhiều cá mập săn mồi ở vùng nước mở có thân hình và hệ vây thích hợp cho việc tăng tốc mạnh. Cá mập yêu tinh không có cùng dáng dấp ấy."
+    },
+    {
+      "id": "l065",
+      "ch": "c08",
+      "vo": "Thân mềm, đuôi dài với thùy dưới kém phát triển và các vây tương đối nhỏ gợi ý một kiểu vận động khác với những cá mập chuyên bơi nhanh.",
+      "sub": "Thân mềm, đuôi dài với thùy dưới kém phát triển và các vây tương đối nhỏ gợi ý một kiểu vận động khác với những cá mập chuyên bơi nhanh."
+    },
+    {
+      "id": "l066",
+      "ch": "c08",
+      "vo": "Nakaya và cộng sự đề xuất rằng khả năng phóng hàm rất nhanh có thể bù cho hạn chế tăng tốc của cơ thể trong lúc tiến đến gần con mồi.",
+      "sub": "Nakaya và cộng sự đề xuất rằng khả năng phóng hàm rất nhanh có thể bù cho hạn chế tăng tốc của cơ thể trong lúc tiến đến gần con mồi."
+    },
+    {
+      "id": "l067",
+      "ch": "c08",
+      "vo": "Nếu cá di chuyển chậm, việc thu hẹp khoảng cách cuối cùng bằng bộ hàm có thể mang lại lợi thế. Lợi thế ấy là một giả thuyết chức năng phù hợp.",
+      "sub": "Nếu cá di chuyển chậm, việc thu hẹp khoảng cách cuối cùng bằng bộ hàm có thể mang lại lợi thế. Lợi thế ấy là một giả thuyết chức năng phù hợp."
+    },
+    {
+      "id": "l068",
+      "ch": "c08",
+      "vo": "Trong vùng nước ít ánh sáng, một con mồi không nhất thiết nhận ra nguy hiểm từ xa. Dù vậy, mồi vẫn có các giác quan của riêng nó.",
+      "sub": "Trong vùng nước ít ánh sáng, một con mồi không nhất thiết nhận ra nguy hiểm từ xa. Dù vậy, mồi vẫn có các giác quan của riêng nó."
+    },
+    {
+      "id": "l069",
+      "ch": "c08",
+      "vo": "Không có nghĩa cá mập yêu tinh luôn bất động chờ đợi, hoặc mọi lần tấn công đều thành công. Tỷ lệ thành công trong tự nhiên chưa được đo đầy đủ.",
+      "sub": "Không có nghĩa cá mập yêu tinh luôn bất động chờ đợi, hoặc mọi lần tấn công đều thành công. Tỷ lệ thành công trong tự nhiên chưa được đo đầy đủ."
+    },
+    {
+      "id": "l070",
+      "ch": "c08",
+      "vo": "CGI mô tả một con cá bơi, một mục tiêu nhỏ phía trước và chuyển động của hàm. Chúng là minh họa nguyên lý, không phải tái dựng một sự kiện có thật.",
+      "sub": "CGI mô tả một con cá bơi, một mục tiêu nhỏ phía trước và chuyển động của hàm. Chúng là minh họa nguyên lý, không phải tái dựng một sự kiện có thật."
+    },
+    {
+      "id": "l071",
+      "ch": "c08",
+      "vo": "Nghiên cứu vận động liên tục, đo lực và theo dõi cá ở môi trường tự nhiên sẽ giúp kiểm tra thêm những ý tưởng giải thích về chiến thuật này.",
+      "sub": "Nghiên cứu vận động liên tục, đo lực và theo dõi cá ở môi trường tự nhiên sẽ giúp kiểm tra thêm những ý tưởng giải thích về chiến thuật này."
+    },
+    {
+      "id": "l072",
+      "ch": "c09",
+      "vo": "Những chiếc răng và chiếc hàm khiến ta nghĩ tới một kẻ săn cá, nhưng để xác định thức ăn cần có bằng chứng từ chính cá thể được khảo sát.",
+      "sub": "Những chiếc răng và chiếc hàm khiến ta nghĩ tới một kẻ săn cá, nhưng để xác định thức ăn cần có bằng chứng từ chính cá thể được khảo sát."
+    },
+    {
+      "id": "l073",
+      "ch": "c09",
+      "vo": "Nghiên cứu Yano và cộng sự phân tích các dạ dày từ cá mập yêu tinh ở hẻm núi Tokyo và cho thấy không phải dạ dày nào cũng chứa thức ăn.",
+      "sub": "Nghiên cứu Yano và cộng sự phân tích các dạ dày từ cá mập yêu tinh ở hẻm núi Tokyo và cho thấy không phải dạ dày nào cũng chứa thức ăn."
+    },
+    {
+      "id": "l074",
+      "ch": "c09",
+      "vo": "Trong một trăm mười mẫu dạ dày, ba mươi hai mẫu trống. Những mẫu còn lại có các nhóm như cá xương, mực, giáp xác và vật chất đã tiêu hóa.",
+      "sub": "Trong một trăm mười mẫu dạ dày, ba mươi hai mẫu trống. Những mẫu còn lại có các nhóm như cá xương, mực, giáp xác và vật chất đã tiêu hóa."
+    },
+    {
+      "id": "l075",
+      "ch": "c09",
+      "vo": "Trong những con mồi xác định được, cá xương là một nhóm quan trọng. Các nhà nghiên cứu nhận ra cá thuộc những họ sống ở vùng nước sâu.",
+      "sub": "Trong những con mồi xác định được, cá xương là một nhóm quan trọng. Các nhà nghiên cứu nhận ra cá thuộc những họ sống ở vùng nước sâu."
+    },
+    {
+      "id": "l076",
+      "ch": "c09",
+      "vo": "Các mẩu mực và động vật giáp xác cũng được ghi nhận. Điều đó gợi ý rằng nguồn thức ăn có thể đa dạng, không giới hạn vào một loài mồi.",
+      "sub": "Các mẩu mực và động vật giáp xác cũng được ghi nhận. Điều đó gợi ý rằng nguồn thức ăn có thể đa dạng, không giới hạn vào một loài mồi."
+    },
+    {
+      "id": "l077",
+      "ch": "c09",
+      "vo": "Phân tích dạ dày có hạn chế: những phần mềm dễ tiêu hóa có thể mất dấu, còn răng, vỏ hoặc cấu trúc cứng có thể tồn tại trong thời gian dài hơn.",
+      "sub": "Phân tích dạ dày có hạn chế: những phần mềm dễ tiêu hóa có thể mất dấu, còn răng, vỏ hoặc cấu trúc cứng có thể tồn tại trong thời gian dài hơn."
+    },
+    {
+      "id": "l078",
+      "ch": "c09",
+      "vo": "Một lần bắt được cá với dạ dày trống không chứng minh nó không kiếm ăn trong khu vực. Kết quả cần được nhìn trong bối cảnh số mẫu và thời gian.",
+      "sub": "Một lần bắt được cá với dạ dày trống không chứng minh nó không kiếm ăn trong khu vực. Kết quả cần được nhìn trong bối cảnh số mẫu và thời gian."
+    },
+    {
+      "id": "l079",
+      "ch": "c09",
+      "vo": "Kết hợp dữ liệu thức ăn với nghiên cứu vận động hàm giúp ta có được một hình dung đầy đủ hơn về vai trò của cá mập yêu tinh trong lưới thức ăn.",
+      "sub": "Kết hợp dữ liệu thức ăn với nghiên cứu vận động hàm giúp ta có được một hình dung đầy đủ hơn về vai trò của cá mập yêu tinh trong lưới thức ăn."
+    },
+    {
+      "id": "l080",
+      "ch": "c10",
+      "vo": "Cá mập yêu tinh được mô tả khoa học lần đầu vào năm một nghìn tám trăm chín mươi tám, từ mẫu được thu ở vùng biển Nhật Bản.",
+      "sub": "Cá mập yêu tinh được mô tả khoa học lần đầu vào năm một nghìn tám trăm chín mươi tám, từ mẫu được thu ở vùng biển Nhật Bản."
+    },
+    {
+      "id": "l081",
+      "ch": "c10",
+      "vo": "Tên loài được đặt để vinh danh Alan Owston, một người sưu tầm sinh vật ở châu Á. Đây là câu chuyện về lịch sử phân loại, không phải một truyền thuyết.",
+      "sub": "Tên loài được đặt để vinh danh Alan Owston, một người sưu tầm sinh vật ở châu Á. Đây là câu chuyện về lịch sử phân loại, không phải một truyền thuyết."
+    },
+    {
+      "id": "l082",
+      "ch": "c10",
+      "vo": "Đến ngày nay, cá mập yêu tinh là thành viên còn sống của họ Mitsukurinidae. Họ này có những đại diện đã tuyệt chủng được biết thông qua hóa thạch.",
+      "sub": "Đến ngày nay, cá mập yêu tinh là thành viên còn sống của họ Mitsukurinidae. Họ này có những đại diện đã tuyệt chủng được biết thông qua hóa thạch."
+    },
+    {
+      "id": "l083",
+      "ch": "c10",
+      "vo": "Các nhà cổ sinh vật học có thể so sánh răng hóa thạch với các loài hiện đại để tìm hiểu quan hệ họ hàng, nhưng không phải mọi chi tiết đều được bảo tồn.",
+      "sub": "Các nhà cổ sinh vật học có thể so sánh răng hóa thạch với các loài hiện đại để tìm hiểu quan hệ họ hàng, nhưng không phải mọi chi tiết đều được bảo tồn."
+    },
+    {
+      "id": "l084",
+      "ch": "c10",
+      "vo": "Tên gọi hóa thạch sống đôi khi được dùng trong truyền thông. Đây là một cách nói gợi sự cổ xưa của dòng dõi, chứ không có nghĩa loài đã ngừng tiến hóa.",
+      "sub": "Tên gọi hóa thạch sống đôi khi được dùng trong truyền thông. Đây là một cách nói gợi sự cổ xưa của dòng dõi, chứ không có nghĩa loài đã ngừng tiến hóa."
+    },
+    {
+      "id": "l085",
+      "ch": "c10",
+      "vo": "Một sinh vật hiện đại vẫn mang những đặc điểm được chọn lọc và thay đổi qua nhiều thế hệ, trong khi môi trường xung quanh cũng không đứng yên.",
+      "sub": "Một sinh vật hiện đại vẫn mang những đặc điểm được chọn lọc và thay đổi qua nhiều thế hệ, trong khi môi trường xung quanh cũng không đứng yên."
+    },
+    {
+      "id": "l086",
+      "ch": "c10",
+      "vo": "Không có bằng chứng để kết luận những cá mập hóa thạch đều có động học hàm giống hệt loài còn sống ngày nay. Hàm mềm hiếm khi được bảo tồn đầy đủ.",
+      "sub": "Không có bằng chứng để kết luận những cá mập hóa thạch đều có động học hàm giống hệt loài còn sống ngày nay. Hàm mềm hiếm khi được bảo tồn đầy đủ."
+    },
+    {
+      "id": "l087",
+      "ch": "c10",
+      "vo": "Chính việc có một đại diện còn sống cho phép các nhà sinh học kết hợp mô tả răng và sụn, dữ liệu hình ảnh và nghiên cứu tiến hóa theo cách mới.",
+      "sub": "Chính việc có một đại diện còn sống cho phép các nhà sinh học kết hợp mô tả răng và sụn, dữ liệu hình ảnh và nghiên cứu tiến hóa theo cách mới."
+    },
+    {
+      "id": "l088",
+      "ch": "c11",
+      "vo": "Các mẫu thu được ngoài biển thường tập trung vào khu vực có hoạt động đánh bắt hoặc nghiên cứu. Bản đồ ghi nhận vì thế không hoàn toàn là bản đồ mật độ cá.",
+      "sub": "Các mẫu thu được ngoài biển thường tập trung vào khu vực có hoạt động đánh bắt hoặc nghiên cứu. Bản đồ ghi nhận vì thế không hoàn toàn là bản đồ mật độ cá."
+    },
+    {
+      "id": "l089",
+      "ch": "c11",
+      "vo": "Những nghiên cứu ở Tokyo cung cấp nhiều hiểu biết, nhưng các mẫu trong công trình năm hai nghìn lẻ bảy chưa cho thấy cá thể đã trưởng thành về sinh dục.",
+      "sub": "Những nghiên cứu ở Tokyo cung cấp nhiều hiểu biết, nhưng các mẫu trong công trình năm hai nghìn lẻ bảy chưa cho thấy cá thể đã trưởng thành về sinh dục."
+    },
+    {
+      "id": "l090",
+      "ch": "c11",
+      "vo": "Điều ấy cho thấy cần có thêm thông tin ở các giai đoạn khác của vòng đời. Chưa thể suy ra toàn bộ sinh học sinh sản chỉ từ những mẫu tương đối nhỏ.",
+      "sub": "Điều ấy cho thấy cần có thêm thông tin ở các giai đoạn khác của vòng đời. Chưa thể suy ra toàn bộ sinh học sinh sản chỉ từ những mẫu tương đối nhỏ."
+    },
+    {
+      "id": "l091",
+      "ch": "c11",
+      "vo": "Nơi cá sinh con, tốc độ sinh trưởng, thành phần thức ăn theo tuổi và tần suất săn mồi trong môi trường tự nhiên đều là những câu hỏi cần dữ liệu.",
+      "sub": "Nơi cá sinh con, tốc độ sinh trưởng, thành phần thức ăn theo tuổi và tần suất săn mồi trong môi trường tự nhiên đều là những câu hỏi cần dữ liệu."
+    },
+    {
+      "id": "l092",
+      "ch": "c11",
+      "vo": "Việc cá mập bị thu tình cờ trong ngư cụ cũng nhắc chúng ta rằng sinh vật biển sâu tương tác với hoạt động của con người, dù hiếm khi gặp trên mặt nước.",
+      "sub": "Việc cá mập bị thu tình cờ trong ngư cụ cũng nhắc chúng ta rằng sinh vật biển sâu tương tác với hoạt động của con người, dù hiếm khi gặp trên mặt nước."
+    },
+    {
+      "id": "l093",
+      "ch": "c11",
+      "vo": "Các biện pháp khảo sát có camera, cảm biến và dữ liệu độ sâu có thể giảm dần khoảng trống về hành vi, nếu thiết bị phù hợp và có đủ cơ hội quan sát.",
+      "sub": "Các biện pháp khảo sát có camera, cảm biến và dữ liệu độ sâu có thể giảm dần khoảng trống về hành vi, nếu thiết bị phù hợp và có đủ cơ hội quan sát."
+    },
+    {
+      "id": "l094",
+      "ch": "c11",
+      "vo": "Những nhà nghiên cứu cũng cần phân biệt sự vắng mặt trong một lần khảo sát với bằng chứng tốt về sự vắng mặt của loài ở một vùng biển.",
+      "sub": "Những nhà nghiên cứu cũng cần phân biệt sự vắng mặt trong một lần khảo sát với bằng chứng tốt về sự vắng mặt của loài ở một vùng biển."
+    },
+    {
+      "id": "l095",
+      "ch": "c11",
+      "vo": "Khoa học tiến bộ bằng cách nêu rõ giới hạn của dữ liệu. Một câu chuyện hấp dẫn không cần phải biến mọi điều chưa biết thành một khẳng định chắc chắn.",
+      "sub": "Khoa học tiến bộ bằng cách nêu rõ giới hạn của dữ liệu. Một câu chuyện hấp dẫn không cần phải biến mọi điều chưa biết thành một khẳng định chắc chắn."
+    },
+    {
+      "id": "l096",
+      "ch": "c12",
+      "vo": "Khi nhìn cá mập yêu tinh bơi qua khung hình một lần nữa, hãy chú ý tới chiếc mõm dài, vị trí dưới đầu của miệng và đuôi bất đối xứng.",
+      "sub": "Khi nhìn cá mập yêu tinh bơi qua khung hình một lần nữa, hãy chú ý tới chiếc mõm dài, vị trí dưới đầu của miệng và đuôi bất đối xứng."
+    },
+    {
+      "id": "l097",
+      "ch": "c12",
+      "vo": "Những đặc điểm ấy liên kết thành một câu chuyện giữa cảm giác, cơ chế giải phẫu và cách di chuyển, không phải tập hợp của những bộ phận ngẫu nhiên.",
+      "sub": "Những đặc điểm ấy liên kết thành một câu chuyện giữa cảm giác, cơ chế giải phẫu và cách di chuyển, không phải tập hợp của những bộ phận ngẫu nhiên."
+    },
+    {
+      "id": "l098",
+      "ch": "c12",
+      "vo": "Các đoạn phim tốc độ cao cho thấy bộ hàm thực sự nhô nhanh về phía trước. Nghiên cứu hình thái và thức ăn cung cấp những mảnh ghép bổ sung quan trọng.",
+      "sub": "Các đoạn phim tốc độ cao cho thấy bộ hàm thực sự nhô nhanh về phía trước. Nghiên cứu hình thái và thức ăn cung cấp những mảnh ghép bổ sung quan trọng."
+    },
+    {
+      "id": "l099",
+      "ch": "c12",
+      "vo": "Những con số chúng ta vừa xem là phép đo trong các điều kiện cụ thể. Chúng không phải phép đo trực tiếp từ các cảnh đồ họa hoặc từ mọi cá thể.",
+      "sub": "Những con số chúng ta vừa xem là phép đo trong các điều kiện cụ thể. Chúng không phải phép đo trực tiếp từ các cảnh đồ họa hoặc từ mọi cá thể."
+    },
+    {
+      "id": "l100",
+      "ch": "c12",
+      "vo": "Mọi cảnh cá bơi và cú nhô hàm trong phim đều là tái dựng minh họa. Đồ họa giản lược, chưa phải mô phỏng cơ sinh học đã kiểm chứng.",
+      "sub": "Mọi cảnh cá bơi và cú nhô hàm trong phim đều là tái dựng minh họa. Đồ họa giản lược, chưa phải mô phỏng cơ sinh học đã kiểm chứng."
+    },
+    {
+      "id": "l101",
+      "ch": "c12",
+      "vo": "Trong thế giới đại dương, có những đặc điểm khiến ta kinh ngạc không phải vì chúng vượt khỏi tự nhiên, mà vì tự nhiên có nhiều cách giải cùng một bài toán.",
+      "sub": "Trong thế giới đại dương, có những đặc điểm khiến ta kinh ngạc không phải vì chúng vượt khỏi tự nhiên, mà vì tự nhiên có nhiều cách giải cùng một bài toán."
+    },
+    {
+      "id": "l102",
+      "ch": "c12",
+      "vo": "Cá mập yêu tinh là một ví dụ rõ ràng. Thay vì chỉ tăng tốc toàn thân, sự thay đổi vị trí của hàm có thể giúp rút ngắn khoảng cách cuối cùng.",
+      "sub": "Cá mập yêu tinh là một ví dụ rõ ràng. Thay vì chỉ tăng tốc toàn thân, sự thay đổi vị trí của hàm có thể giúp rút ngắn khoảng cách cuối cùng."
+    },
+    {
+      "id": "l103",
+      "ch": "c12",
+      "vo": "Bí Ẩn Đại Dương tiếp tục khám phá những sinh vật ấy bằng bằng chứng khoa học, tôn trọng điều đã biết và để ngỏ những câu hỏi mà đại dương chưa trả lời.",
+      "sub": "Bí Ẩn Đại Dương tiếp tục khám phá những sinh vật ấy bằng bằng chứng khoa học, tôn trọng điều đã biết và để ngỏ những câu hỏi mà đại dương chưa trả lời."
+    }
+  ]
+}

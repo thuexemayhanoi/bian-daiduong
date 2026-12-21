@@ -1,2 +1,2 @@
 # BD-L011 IN PROGRESS
-22/12/2026 ICT. Film 15 lock, previous #14 handoff verified, no other job active. Research/production not yet started. 14/100 delivered, batch 03 4/5. Matrix unchanged until actual five-film handoff. No MP4 on GitHub/Drive.
+Film 15 lock, 22/12/2026 ICT. Research, 104 lines/13 chapters, stage and workflow source prepared. Check actual voice/render workflow runs triggered by this commit before recovery. 14/100, batch 03 4/5; Matrix unchanged. No final MP4 yet. No MP4 on GitHub/Drive.

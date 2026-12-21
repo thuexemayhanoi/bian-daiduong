@@ -1,0 +1,73 @@
+{
+  "id": "BD-L011",
+  "title": "Cá mập yêu tinh và bộ hàm phóng về phía trước",
+  "target_seconds": 780,
+  "source": "SV011 / living-draft deepShark rig / CGI illustration 960x540 15fps",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bộ hàm có thể lao về trước",
+      "mode": "hero"
+    },
+    {
+      "id": "c01",
+      "title": "Nhận diện một loài cá mập lạ",
+      "mode": "side"
+    },
+    {
+      "id": "c02",
+      "title": "Nơi chiếc mõm biến mất trong bóng tối",
+      "mode": "deep"
+    },
+    {
+      "id": "c03",
+      "title": "Một chiếc mõm giàu cảm giác",
+      "mode": "sense"
+    },
+    {
+      "id": "c04",
+      "title": "Răng, sụn và chiếc miệng chuyển động",
+      "mode": "macro"
+    },
+    {
+      "id": "c05",
+      "title": "Những thước phim tốc độ cao",
+      "mode": "macro"
+    },
+    {
+      "id": "c06",
+      "title": "Diễn biến của cú đớp",
+      "mode": "strike"
+    },
+    {
+      "id": "c07",
+      "title": "Tốc độ và khoảng nhô hàm",
+      "mode": "strike"
+    },
+    {
+      "id": "c08",
+      "title": "Một cơ thể không cần đua tốc độ",
+      "mode": "swim"
+    },
+    {
+      "id": "c09",
+      "title": "Thực đơn nơi sườn dốc",
+      "mode": "feed"
+    },
+    {
+      "id": "c10",
+      "title": "Lịch sử của một dòng dõi",
+      "mode": "side"
+    },
+    {
+      "id": "c11",
+      "title": "Những câu hỏi chưa được giải đáp",
+      "mode": "deep"
+    },
+    {
+      "id": "c12",
+      "title": "Bộ hàm và bài học từ đại dương",
+      "mode": "hero"
+    }
+  ]
+}

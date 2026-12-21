@@ -1,0 +1,66 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#05121c;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV011.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.82,...opt});
+const sphere=(p,c,pos,sc,detail=16)=>{const m=new T.Mesh(new T.SphereGeometry(1,detail,Math.max(8,detail/2)),mat(c));m.position.set(...pos);m.scale.set(...sc);p.add(m);return m};
+const modes={
+ hero:{a:1.08,d:5.3,e:.12,focus:[0,0,.14]},side:{a:1.57,d:5.5,e:.09,focus:[0,0,.04]},macro:{a:1.17,d:2.72,e:.04,focus:[0,-.01,1.10]},
+ deep:{a:1.43,d:7.6,e:.17,focus:[0,-.18,.0]},swim:{a:1.72,d:5.8,e:.08,focus:[0,0,0]},sense:{a:1.12,d:2.65,e:.20,focus:[0,.03,1.17]},feed:{a:1.55,d:5.7,e:.10,focus:[0,0,.64]},strike:{a:1.49,d:2.80,e:.02,focus:[0,-.055,1.18]}
+};
+let scene,cam,rig,pivot,particles,mode,variant,prey;
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;prey=null;scene=new T.Scene();scene.background=new T.Color('#06141c');scene.fog=new T.FogExp2('#071923',m==='deep'?.075:.060);cam=new T.PerspectiveCamera(36,960/540,.03,65);
+ const r=rng(512+v+Object.keys(modes).indexOf(m)*113);
+ scene.add(new T.HemisphereLight(0xb7c9cb,0x494448,1.32));
+ const key=new T.DirectionalLight(0xffe1c7,3.4);key.position.set(-3,4,5);scene.add(key);
+ const fill=new T.DirectionalLight(0x93bfd9,.85);fill.position.set(4,1,2);scene.add(fill);
+ const rim=new T.DirectionalLight(0x75c3cc,2.25);rim.position.set(1,2,-4);scene.add(rim);
+ const spot=new T.SpotLight(0xe3eee9,13,16,Math.PI/5,.75,1.5);spot.position.set(-3,4,4);spot.target.position.set(0,-.30,0);scene.add(spot,spot.target);
+ pivot=new T.Group();scene.add(pivot);rig=buildLivingDraft(def);pivot.add(rig.group);
+ // SV011 deepShark rig, body +Z toward head. Model units are illustrative, not a specimen measurement.
+ rig.group.rotation.set(0,0,0);
+ 
+ const floorGeo=new T.PlaneGeometry(35,35,98,98),fa=floorGeo.attributes.position,cols=[];
+ for(let i=0;i<fa.count;i++){const x=fa.getX(i),y=fa.getY(i);fa.setZ(i,(r()-.5)*.07+.12*Math.sin(x*.85)*Math.cos(y*.64)+.08*Math.sin(x*3.1)*Math.cos(y*2.8));const h=.55+.32*r();cols.push(h,h*.96,h*.84)}
+ floorGeo.setAttribute('color',new T.Float32BufferAttribute(cols,3));floorGeo.computeVertexNormals();
+ const floor=new T.Mesh(floorGeo,mat('#656159',{vertexColors:true}));floor.rotation.x=-Math.PI/2;floor.position.y=-1.02;scene.add(floor);
+ const rocks=new T.Group();scene.add(rocks);
+ for(let i=0;i<95;i++){let x=(r()-.5)*14,z=(r()-.5)*14;if(Math.hypot(x,z)<1.7)continue;let s=.045+r()*.23;let a=sphere(rocks,['#515451','#5e5d53','#393e40','#66635b'][i%4],[x,-.97,z],[s,s*.55,s*.87],9);a.rotation.set(r(),r()*3,r())}
+ const n=1100,buf=new Float32Array(n*3);for(let i=0;i<n;i++){buf[i*3]=(r()-.5)*18;buf[i*3+1]=r()*8-.4;buf[i*3+2]=(r()-.5)*18}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(buf,3));particles=new T.Points(g,new T.PointsMaterial({color:0xc4d9d7,size:.018,transparent:true,opacity:.39,depthWrite:false}));scene.add(particles);
+ if(m==='feed'||m==='strike'){
+   prey=new T.Group();scene.add(prey);
+   // Small teleost silhouettes, no species identification or measured prey size.
+   const n=m==='feed'?4:1;
+   for(let j=0;j<n;j++){
+     const f=new T.Group();f.position.set(.16+j*.18,-.025+j*.055,1.94+j*.28);f.rotation.y=-1.12-j*.10;prey.add(f);
+     sphere(f,'#7d9095',[0,0,0],[.045,.058,.13],14);sphere(f,'#c4cfca',[0,-.016,.01],[.040,.035,.114],14);
+     for(let side of [-1,1])sphere(f,'#152b31',[side*.038,.012,.075],[.010,.010,.011],10);
+     const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute([0,0,-.105,0,.077,-.212,0,-.073,-.212],3));geo.computeVertexNormals();f.add(new T.Mesh(geo,mat('#7d9699',{side:T.DoubleSide})));
+   }
+ }
+
+}
+function frame(t){
+ const u=t/8,v=variant,c=modes[mode],ang=c.a+(v-1.5)*.18+.16*Math.sin(u*Math.PI*1.05),d=c.d*(1+(v%2)*.10-.065*u),e=c.e+(v-1.5)*.055;
+ const swim=mode==='swim',close=['macro','sense','strike'].includes(mode),feeding=mode==='feed'||mode==='strike';
+ // Slow demonstration of existing jaw rig, not measured kinematics or actual predation.
+ rig.update(t*(mode==='strike'?.42:swim?.72:close?.33:.52)+v*.36,mode==='strike'?'attack_surge':swim?'cruise':'idle_swim');
+ pivot.rotation.y=(close?.025:.08)*Math.sin(t*.52+v)+(swim?.13*u:0);
+ pivot.rotation.x=.014*Math.sin(t*.68+v);
+ const y=mode==='deep'?-.16:-.05;
+ pivot.position.set((swim?.21:close?.018:.085)*Math.sin(t*.48+v),y+.045*Math.sin(t*.57+v),swim?.20*(u-.5):0);
+ if(prey){prey.position.x=.06*Math.sin(t*.7);prey.position.y=.04*Math.sin(t*1.1);prey.position.z=.05*Math.cos(t*.6);for(let i=0;i<prey.children.length;i++)prey.children[i].rotation.y=-1.12-i*.10+.15*Math.sin(t*2.2+i);}
+ particles.position.set(-.045*t,.008*t,.018*t);
+ cam.position.set(Math.sin(ang)*d,e*d,Math.cos(ang)*d);
+ cam.lookAt(c.focus[0]+pivot.position.x*.26,c.focus[1],c.focus[2]);R.render(scene,cam);
+ return R.domElement.toDataURL('image/jpeg',.88).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
+
