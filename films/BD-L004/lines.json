@@ -1,0 +1,667 @@
+{
+  "id": "BD-L004",
+  "title": "Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào?",
+  "voice": "Thiện Minh",
+  "status": "DRAFT; editorial review required",
+  "chapters": {
+    "c00": "01. Một ngọn đèn trong bóng tối",
+    "c01": "02. Một họ cá với nhiều hình dạng",
+    "c02": "03. Màu sắc biến mất cùng độ sâu",
+    "c03": "04. Ba loại chi tiết không giống nhau",
+    "c04": "05. Một vùng quang phổ khác thường",
+    "c05": "06. Đôi mắt đọc được tín hiệu đỏ",
+    "c06": "07. Lợi thế có thể có khi săn mồi",
+    "c07": "08. Từ phép đo đến những chuyến lặn",
+    "c08": "09. Đáp án nằm ở ánh sáng và đôi mắt"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Ở vùng biển mà ánh nắng chẳng thể chiếu tới, một con cá dài và đen có thể tự tạo ra ánh sáng.",
+      "sub": "Ở vùng biển mà ánh nắng chẳng thể chiếu tới, một con cá dài và đen có thể tự tạo ra ánh sáng."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Những chiếc răng nhọn khiến nó trông như một sinh vật trong truyện cổ, nhưng khả năng đáng kinh ngạc lại nằm ở đôi mắt.",
+      "sub": "Những chiếc răng nhọn khiến nó trông như một sinh vật trong truyện cổ, nhưng khả năng đáng kinh ngạc lại nằm ở đôi mắt."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Với nhiều động vật biển sâu, ánh sáng màu xanh là dấu hiệu rất quan trọng về sự sống ở xung quanh.",
+      "sub": "Với nhiều động vật biển sâu, ánh sáng màu xanh là dấu hiệu rất quan trọng về sự sống ở xung quanh."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Tuy nhiên, một vài nhóm cá rồng biển sâu có khả năng tạo ra thứ ánh sáng nằm ở đầu đỏ của quang phổ.",
+      "sub": "Tuy nhiên, một vài nhóm cá rồng biển sâu có khả năng tạo ra thứ ánh sáng nằm ở đầu đỏ của quang phổ."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Tại sao một màu sắc ít phổ biến trong đại dương lại có thể mang đến lợi thế cho những kẻ đi săn này?",
+      "sub": "Tại sao một màu sắc ít phổ biến trong đại dương lại có thể mang đến lợi thế cho những kẻ đi săn này?"
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Câu trả lời không chỉ nằm ở cơ quan phát sáng, mà còn ở cách võng mạc của chúng tiếp nhận ánh sáng.",
+      "sub": "Câu trả lời không chỉ nằm ở cơ quan phát sáng, mà còn ở cách võng mạc của chúng tiếp nhận ánh sáng."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Có những cá rồng nhìn thấy được vùng ánh sáng mà hệ thị giác của rất nhiều loài cá khác ít nhạy cảm hơn.",
+      "sub": "Có những cá rồng nhìn thấy được vùng ánh sáng mà hệ thị giác của rất nhiều loài cá khác ít nhạy cảm hơn."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Hãy hình dung một vùng nước tối, nơi việc tìm kiếm thức ăn và việc để lộ bản thân luôn có sự đánh đổi.",
+      "sub": "Hãy hình dung một vùng nước tối, nơi việc tìm kiếm thức ăn và việc để lộ bản thân luôn có sự đánh đổi."
+    },
+    {
+      "id": "l008",
+      "ch": "c00",
+      "vo": "Nếu có thể chiếu sáng một vật thể mà ít bị những sinh vật khác phát hiện, con cá có thể được hưởng lợi.",
+      "sub": "Nếu có thể chiếu sáng một vật thể mà ít bị những sinh vật khác phát hiện, con cá có thể được hưởng lợi."
+    },
+    {
+      "id": "l009",
+      "ch": "c00",
+      "vo": "Nhưng liệu chúng ta đã thực sự nhìn thấy mọi giai đoạn của cuộc săn bằng ánh sáng đỏ ở ngoài tự nhiên hay chưa?",
+      "sub": "Nhưng liệu chúng ta đã thực sự nhìn thấy mọi giai đoạn của cuộc săn bằng ánh sáng đỏ ở ngoài tự nhiên hay chưa?"
+    },
+    {
+      "id": "l010",
+      "ch": "c00",
+      "vo": "Trong chuyến khám phá hôm nay, mọi cảnh động vật là hình ảnh mô phỏng, còn các sơ đồ được dùng để giải thích nghiên cứu.",
+      "sub": "Trong chuyến khám phá hôm nay, mọi cảnh động vật là hình ảnh mô phỏng, còn các sơ đồ được dùng để giải thích nghiên cứu."
+    },
+    {
+      "id": "l011",
+      "ch": "c00",
+      "vo": "Chúng ta sẽ phân biệt những phát hiện đã được đo đạc với giả thuyết về hành vi vẫn cần thêm bằng chứng thực địa.",
+      "sub": "Chúng ta sẽ phân biệt những phát hiện đã được đo đạc với giả thuyết về hành vi vẫn cần thêm bằng chứng thực địa."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Cái tên cá rồng biển sâu được dùng ở đây cho một họ cá có tên khoa học là Stomiidae.",
+      "sub": "Cái tên cá rồng biển sâu được dùng ở đây cho một họ cá có tên khoa học là Stomiidae."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Đây không phải một loài duy nhất, vì vậy chúng ta không thể gán mọi đặc điểm của một loài cho cả họ.",
+      "sub": "Đây không phải một loài duy nhất, vì vậy chúng ta không thể gán mọi đặc điểm của một loài cho cả họ."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Các cá rồng thường có thân thuôn dài, hàm với nhiều răng sắc, và một vẻ ngoài rất khác cá ở vùng rạn san hô.",
+      "sub": "Các cá rồng thường có thân thuôn dài, hàm với nhiều răng sắc, và một vẻ ngoài rất khác cá ở vùng rạn san hô."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Theo hồ sơ của Viện nghiên cứu Hải dương Monterey, những thành viên lớn của họ có thể dài khoảng năm mươi xen ti mét.",
+      "sub": "Theo hồ sơ của Viện nghiên cứu Hải dương Monterey, những thành viên lớn của họ có thể dài khoảng năm mươi xen ti mét."
+    },
+    {
+      "id": "l016",
+      "ch": "c01",
+      "vo": "Loài cá rồng vây cao được viện ghi nhận có thể dài mười sáu phẩy năm xen ti mét, với những tia vây dài mảnh.",
+      "sub": "Loài cá rồng vây cao được viện ghi nhận có thể dài mười sáu phẩy năm xen ti mét, với những tia vây dài mảnh."
+    },
+    {
+      "id": "l017",
+      "ch": "c01",
+      "vo": "Những khác biệt như thế nhắc chúng ta rằng hình ảnh cận cảnh không thể tự cho biết kích thước thật của một sinh vật.",
+      "sub": "Những khác biệt như thế nhắc chúng ta rằng hình ảnh cận cảnh không thể tự cho biết kích thước thật của một sinh vật."
+    },
+    {
+      "id": "l018",
+      "ch": "c01",
+      "vo": "Các nhà nghiên cứu tại vùng vịnh Monterey đã gặp nhiều loại cá rồng, nhưng một số loài rất hiếm khi được quan sát.",
+      "sub": "Các nhà nghiên cứu tại vùng vịnh Monterey đã gặp nhiều loại cá rồng, nhưng một số loài rất hiếm khi được quan sát."
+    },
+    {
+      "id": "l019",
+      "ch": "c01",
+      "vo": "Có những thành viên sống ở tầng nước giữa đại dương, thay vì luôn bò hoặc nằm sát đáy như ta có thể tưởng tượng.",
+      "sub": "Có những thành viên sống ở tầng nước giữa đại dương, thay vì luôn bò hoặc nằm sát đáy như ta có thể tưởng tượng."
+    },
+    {
+      "id": "l020",
+      "ch": "c01",
+      "vo": "Họ cá này có phân bố rộng, và một số thành viên có thể di chuyển về vùng nước nông hơn vào ban đêm.",
+      "sub": "Họ cá này có phân bố rộng, và một số thành viên có thể di chuyển về vùng nước nông hơn vào ban đêm."
+    },
+    {
+      "id": "l021",
+      "ch": "c01",
+      "vo": "Thức ăn gồm những sinh vật như cá nhỏ và giáp xác, tùy vào loài, môi trường và cơ hội gặp được con mồi.",
+      "sub": "Thức ăn gồm những sinh vật như cá nhỏ và giáp xác, tùy vào loài, môi trường và cơ hội gặp được con mồi."
+    },
+    {
+      "id": "l022",
+      "ch": "c01",
+      "vo": "Cơ thể sẫm màu của nhiều cá rồng giúp giảm sự nổi bật của chúng khi đứng gần các sinh vật phát sáng khác.",
+      "sub": "Cơ thể sẫm màu của nhiều cá rồng giúp giảm sự nổi bật của chúng khi đứng gần các sinh vật phát sáng khác."
+    },
+    {
+      "id": "l023",
+      "ch": "c01",
+      "vo": "Ở đây, mô hình chỉ đại diện cho hình dáng chung, không phải bản đo chính xác của một loài cá rồng riêng biệt.",
+      "sub": "Ở đây, mô hình chỉ đại diện cho hình dáng chung, không phải bản đo chính xác của một loài cá rồng riêng biệt."
+    },
+    {
+      "id": "l024",
+      "ch": "c02",
+      "vo": "Khi nhìn xuống một vùng nước trong từ mặt biển, bạn vẫn có thể thấy nhiều màu sắc do ánh sáng mặt trời mang theo.",
+      "sub": "Khi nhìn xuống một vùng nước trong từ mặt biển, bạn vẫn có thể thấy nhiều màu sắc do ánh sáng mặt trời mang theo."
+    },
+    {
+      "id": "l025",
+      "ch": "c02",
+      "vo": "Nhưng các thành phần của ánh sáng không đi qua nước với hiệu quả như nhau, và cường độ giảm dần khi xuống sâu.",
+      "sub": "Nhưng các thành phần của ánh sáng không đi qua nước với hiệu quả như nhau, và cường độ giảm dần khi xuống sâu."
+    },
+    {
+      "id": "l026",
+      "ch": "c02",
+      "vo": "Ánh sáng đỏ bị nước biển hấp thụ khá mạnh, còn nhiều bước sóng xanh có thể truyền đi xa hơn trong vùng nước trong.",
+      "sub": "Ánh sáng đỏ bị nước biển hấp thụ khá mạnh, còn nhiều bước sóng xanh có thể truyền đi xa hơn trong vùng nước trong."
+    },
+    {
+      "id": "l027",
+      "ch": "c02",
+      "vo": "Vì thế, ánh sáng mặt trời còn sót lại dưới sâu có màu sắc và cường độ rất khác với những gì ở trên bờ.",
+      "sub": "Vì thế, ánh sáng mặt trời còn sót lại dưới sâu có màu sắc và cường độ rất khác với những gì ở trên bờ."
+    },
+    {
+      "id": "l028",
+      "ch": "c02",
+      "vo": "Theo cách phân tầng của cơ quan nghiên cứu đại dương Hoa Kỳ, tầng chạng vạng kéo dài từ khoảng hai trăm đến một nghìn mét.",
+      "sub": "Theo cách phân tầng của cơ quan nghiên cứu đại dương Hoa Kỳ, tầng chạng vạng kéo dài từ khoảng hai trăm đến một nghìn mét."
+    },
+    {
+      "id": "l029",
+      "ch": "c02",
+      "vo": "Ánh sáng ở tầng này rất yếu, và phần dưới của tầng càng khiến việc nhìn bằng mắt trở nên khó khăn.",
+      "sub": "Ánh sáng ở tầng này rất yếu, và phần dưới của tầng càng khiến việc nhìn bằng mắt trở nên khó khăn."
+    },
+    {
+      "id": "l030",
+      "ch": "c02",
+      "vo": "Sâu hơn khoảng một nghìn mét là vùng không còn ánh nắng có ý nghĩa đối với đời sống hàng ngày của các sinh vật.",
+      "sub": "Sâu hơn khoảng một nghìn mét là vùng không còn ánh nắng có ý nghĩa đối với đời sống hàng ngày của các sinh vật."
+    },
+    {
+      "id": "l031",
+      "ch": "c02",
+      "vo": "Thế nhưng bóng tối ấy không đồng nghĩa với việc mọi điểm trong khối nước đều vĩnh viễn không có ánh sáng.",
+      "sub": "Thế nhưng bóng tối ấy không đồng nghĩa với việc mọi điểm trong khối nước đều vĩnh viễn không có ánh sáng."
+    },
+    {
+      "id": "l032",
+      "ch": "c02",
+      "vo": "Nhiều sinh vật có thể tạo ánh sáng sinh học để phục vụ việc kiếm ăn, giao tiếp hoặc tránh bị kẻ săn mồi phát hiện.",
+      "sub": "Nhiều sinh vật có thể tạo ánh sáng sinh học để phục vụ việc kiếm ăn, giao tiếp hoặc tránh bị kẻ săn mồi phát hiện."
+    },
+    {
+      "id": "l033",
+      "ch": "c02",
+      "vo": "Khi một điểm phát sáng xuất hiện, nó tạo nên sự tương phản rất lớn với phần nước tối bao quanh nguồn sáng.",
+      "sub": "Khi một điểm phát sáng xuất hiện, nó tạo nên sự tương phản rất lớn với phần nước tối bao quanh nguồn sáng."
+    },
+    {
+      "id": "l034",
+      "ch": "c02",
+      "vo": "Hệ thị giác trở nên hữu ích nếu nó được điều chỉnh phù hợp với phổ ánh sáng mà động vật có khả năng gặp phải.",
+      "sub": "Hệ thị giác trở nên hữu ích nếu nó được điều chỉnh phù hợp với phổ ánh sáng mà động vật có khả năng gặp phải."
+    },
+    {
+      "id": "l035",
+      "ch": "c02",
+      "vo": "Đấy chính là bối cảnh để hiểu tại sao cá rồng có một ngoại lệ màu đỏ đặc biệt đáng nghiên cứu.",
+      "sub": "Đấy chính là bối cảnh để hiểu tại sao cá rồng có một ngoại lệ màu đỏ đặc biệt đáng nghiên cứu."
+    },
+    {
+      "id": "l036",
+      "ch": "c03",
+      "vo": "Nhìn gần đầu một cá rồng, chúng ta có thể thấy nhiều bộ phận nhỏ dễ bị nhầm với nhau nếu chỉ nhìn ảnh tĩnh.",
+      "sub": "Nhìn gần đầu một cá rồng, chúng ta có thể thấy nhiều bộ phận nhỏ dễ bị nhầm với nhau nếu chỉ nhìn ảnh tĩnh."
+    },
+    {
+      "id": "l037",
+      "ch": "c03",
+      "vo": "Đôi mắt tiếp nhận ánh sáng, hàm và răng giữ thức ăn, còn các cơ quan phát sáng là những cấu trúc có chức năng khác.",
+      "sub": "Đôi mắt tiếp nhận ánh sáng, hàm và răng giữ thức ăn, còn các cơ quan phát sáng là những cấu trúc có chức năng khác."
+    },
+    {
+      "id": "l038",
+      "ch": "c03",
+      "vo": "Một số cá rồng có cơ quan phát sáng ở phía dưới mắt, vị trí thuận lợi để phát ánh sáng về phía không gian trước đầu.",
+      "sub": "Một số cá rồng có cơ quan phát sáng ở phía dưới mắt, vị trí thuận lợi để phát ánh sáng về phía không gian trước đầu."
+    },
+    {
+      "id": "l039",
+      "ch": "c03",
+      "vo": "Trên thân của nhiều loài còn có các điểm phát sáng nhỏ, sắp xếp theo những kiểu hình khác nhau giữa các thành viên trong họ.",
+      "sub": "Trên thân của nhiều loài còn có các điểm phát sáng nhỏ, sắp xếp theo những kiểu hình khác nhau giữa các thành viên trong họ."
+    },
+    {
+      "id": "l040",
+      "ch": "c03",
+      "vo": "Một chi tiết nổi bật ở một số loài là phần râu mọc dưới cằm, với cấu trúc phát sáng ở đoạn xa.",
+      "sub": "Một chi tiết nổi bật ở một số loài là phần râu mọc dưới cằm, với cấu trúc phát sáng ở đoạn xa."
+    },
+    {
+      "id": "l041",
+      "ch": "c03",
+      "vo": "Các nhà sinh học giải thích rằng chiếc râu có thể đóng vai trò giống như một mồi nhử, thu hút những con vật tò mò.",
+      "sub": "Các nhà sinh học giải thích rằng chiếc râu có thể đóng vai trò giống như một mồi nhử, thu hút những con vật tò mò."
+    },
+    {
+      "id": "l042",
+      "ch": "c03",
+      "vo": "Điều đó không có nghĩa là mọi chiếc râu đều phát ánh sáng đỏ, hoặc mọi cá rồng đều có râu giống hệt nhau.",
+      "sub": "Điều đó không có nghĩa là mọi chiếc râu đều phát ánh sáng đỏ, hoặc mọi cá rồng đều có râu giống hệt nhau."
+    },
+    {
+      "id": "l043",
+      "ch": "c03",
+      "vo": "Chúng ta cũng không nên nhầm cơ quan phát sáng dưới mắt với chiếc râu kéo dài xuống khỏi phần hàm.",
+      "sub": "Chúng ta cũng không nên nhầm cơ quan phát sáng dưới mắt với chiếc râu kéo dài xuống khỏi phần hàm."
+    },
+    {
+      "id": "l044",
+      "ch": "c03",
+      "vo": "Trong cách minh họa ở đây, những chấm màu được làm rõ lên để dễ phân biệt vị trí của từng bộ phận.",
+      "sub": "Trong cách minh họa ở đây, những chấm màu được làm rõ lên để dễ phân biệt vị trí của từng bộ phận."
+    },
+    {
+      "id": "l045",
+      "ch": "c03",
+      "vo": "Màu sắc hoặc độ sáng nhìn thấy trên mô hình không phải số liệu đã đo trực tiếp trên một cá thể sống.",
+      "sub": "Màu sắc hoặc độ sáng nhìn thấy trên mô hình không phải số liệu đã đo trực tiếp trên một cá thể sống."
+    },
+    {
+      "id": "l046",
+      "ch": "c03",
+      "vo": "Nếu chỉ nhìn một chấm sáng bằng mắt thường, ta chưa đủ căn cứ để kết luận nó có bước sóng bao nhiêu nanô mét.",
+      "sub": "Nếu chỉ nhìn một chấm sáng bằng mắt thường, ta chưa đủ căn cứ để kết luận nó có bước sóng bao nhiêu nanô mét."
+    },
+    {
+      "id": "l047",
+      "ch": "c03",
+      "vo": "Muốn trả lời câu hỏi về ánh sáng đỏ, các nhà khoa học cần đo ánh sáng bằng thiết bị chuyên dụng.",
+      "sub": "Muốn trả lời câu hỏi về ánh sáng đỏ, các nhà khoa học cần đo ánh sáng bằng thiết bị chuyên dụng."
+    },
+    {
+      "id": "l048",
+      "ch": "c04",
+      "vo": "Ánh sáng không chỉ có cường độ, mà còn có bước sóng, một đại lượng liên quan đến cách chúng ta phân biệt các màu.",
+      "sub": "Ánh sáng không chỉ có cường độ, mà còn có bước sóng, một đại lượng liên quan đến cách chúng ta phân biệt các màu."
+    },
+    {
+      "id": "l049",
+      "ch": "c04",
+      "vo": "Những nghiên cứu thị giác của cá biển sâu thường tìm thấy độ nhạy lớn ở vùng bước sóng khoảng bốn trăm năm mươi đến năm trăm nanô mét.",
+      "sub": "Những nghiên cứu thị giác của cá biển sâu thường tìm thấy độ nhạy lớn ở vùng bước sóng khoảng bốn trăm năm mươi đến năm trăm nanô mét."
+    },
+    {
+      "id": "l050",
+      "ch": "c04",
+      "vo": "Đó là vùng xanh lam đến xanh lục lam, tương ứng với một phần ánh sáng rất phổ biến ở vùng nước sâu.",
+      "sub": "Đó là vùng xanh lam đến xanh lục lam, tương ứng với một phần ánh sáng rất phổ biến ở vùng nước sâu."
+    },
+    {
+      "id": "l051",
+      "ch": "c04",
+      "vo": "Các nghiên cứu công bố vào cuối thế kỷ hai mươi cho thấy một số cá rồng có thể tạo cả ánh sáng đỏ xa.",
+      "sub": "Các nghiên cứu công bố vào cuối thế kỷ hai mươi cho thấy một số cá rồng có thể tạo cả ánh sáng đỏ xa."
+    },
+    {
+      "id": "l052",
+      "ch": "c04",
+      "vo": "Những nhóm được nhắc đến trong các công trình này gồm ba chi cá có cơ quan phát sáng đặc biệt ở khu vực dưới mắt.",
+      "sub": "Những nhóm được nhắc đến trong các công trình này gồm ba chi cá có cơ quan phát sáng đặc biệt ở khu vực dưới mắt."
+    },
+    {
+      "id": "l053",
+      "ch": "c04",
+      "vo": "Phổ của ánh sáng đỏ xa ở những trường hợp được mô tả có cực đại vượt quá bảy trăm nanô mét.",
+      "sub": "Phổ của ánh sáng đỏ xa ở những trường hợp được mô tả có cực đại vượt quá bảy trăm nanô mét."
+    },
+    {
+      "id": "l054",
+      "ch": "c04",
+      "vo": "Vùng bước sóng đó rất khác vùng xanh mà hệ thị giác của nhiều loài cá biển sâu thích ứng tốt nhất.",
+      "sub": "Vùng bước sóng đó rất khác vùng xanh mà hệ thị giác của nhiều loài cá biển sâu thích ứng tốt nhất."
+    },
+    {
+      "id": "l055",
+      "ch": "c04",
+      "vo": "Nó cũng không phải một loại tia bí ẩn có thể đi xuyên vô hạn qua nước biển, bất chấp các quy luật hấp thụ ánh sáng.",
+      "sub": "Nó cũng không phải một loại tia bí ẩn có thể đi xuyên vô hạn qua nước biển, bất chấp các quy luật hấp thụ ánh sáng."
+    },
+    {
+      "id": "l056",
+      "ch": "c04",
+      "vo": "Vì chúng ta nhìn màu trên màn hình bằng mắt người, màu đỏ trong mô phỏng chỉ là cách diễn đạt khái niệm mà thôi.",
+      "sub": "Vì chúng ta nhìn màu trên màn hình bằng mắt người, màu đỏ trong mô phỏng chỉ là cách diễn đạt khái niệm mà thôi."
+    },
+    {
+      "id": "l057",
+      "ch": "c04",
+      "vo": "Sơ đồ so sánh giúp phân biệt hai vùng bước sóng, nhưng không tái tạo chính xác hình dạng phổ phát xạ của từng loài.",
+      "sub": "Sơ đồ so sánh giúp phân biệt hai vùng bước sóng, nhưng không tái tạo chính xác hình dạng phổ phát xạ của từng loài."
+    },
+    {
+      "id": "l058",
+      "ch": "c04",
+      "vo": "Phát ánh sáng đỏ chỉ là một nửa của vấn đề, vì điều quan trọng không kém là phải nhận được ánh sáng phản xạ trở lại.",
+      "sub": "Phát ánh sáng đỏ chỉ là một nửa của vấn đề, vì điều quan trọng không kém là phải nhận được ánh sáng phản xạ trở lại."
+    },
+    {
+      "id": "l059",
+      "ch": "c04",
+      "vo": "Để hiểu phần còn lại, hãy đi sâu hơn vào hệ thị giác của các cá rồng này.",
+      "sub": "Để hiểu phần còn lại, hãy đi sâu hơn vào hệ thị giác của các cá rồng này."
+    },
+    {
+      "id": "l060",
+      "ch": "c05",
+      "vo": "Trong mắt cá, các sắc tố thị giác góp phần biến sự hấp thụ ánh sáng thành tín hiệu mà hệ thần kinh có thể xử lý.",
+      "sub": "Trong mắt cá, các sắc tố thị giác góp phần biến sự hấp thụ ánh sáng thành tín hiệu mà hệ thần kinh có thể xử lý."
+    },
+    {
+      "id": "l061",
+      "ch": "c05",
+      "vo": "Mỗi hệ sắc tố có độ nhạy khác nhau đối với các bước sóng, do đó không phải mọi ánh sáng đều được nhận biết hiệu quả như nhau.",
+      "sub": "Mỗi hệ sắc tố có độ nhạy khác nhau đối với các bước sóng, do đó không phải mọi ánh sáng đều được nhận biết hiệu quả như nhau."
+    },
+    {
+      "id": "l062",
+      "ch": "c05",
+      "vo": "Một nhóm cá rồng được nghiên cứu có những sắc tố với độ nhạy chuyển dịch về phía bước sóng dài hơn.",
+      "sub": "Một nhóm cá rồng được nghiên cứu có những sắc tố với độ nhạy chuyển dịch về phía bước sóng dài hơn."
+    },
+    {
+      "id": "l063",
+      "ch": "c05",
+      "vo": "Cơ chế ấy xuất hiện trong hai chi có khả năng phát ánh sáng đỏ xa, theo những nghiên cứu so sánh hệ thị giác.",
+      "sub": "Cơ chế ấy xuất hiện trong hai chi có khả năng phát ánh sáng đỏ xa, theo những nghiên cứu so sánh hệ thị giác."
+    },
+    {
+      "id": "l064",
+      "ch": "c05",
+      "vo": "Nhưng ở một thành viên khác có tên khoa học là Malacosteus niger, các nhà nghiên cứu phát hiện một cơ chế đáng chú ý hơn nữa.",
+      "sub": "Nhưng ở một thành viên khác có tên khoa học là Malacosteus niger, các nhà nghiên cứu phát hiện một cơ chế đáng chú ý hơn nữa."
+    },
+    {
+      "id": "l065",
+      "ch": "c05",
+      "vo": "Võng mạc của cá có chất tăng nhạy sáng liên quan đến những dẫn xuất của diệp lục, góp phần tăng khả năng sử dụng ánh sáng đỏ.",
+      "sub": "Võng mạc của cá có chất tăng nhạy sáng liên quan đến những dẫn xuất của diệp lục, góp phần tăng khả năng sử dụng ánh sáng đỏ."
+    },
+    {
+      "id": "l066",
+      "ch": "c05",
+      "vo": "Điều này không biến con cá thành một thực vật, và không có nghĩa là nó dùng ánh sáng để tạo thức ăn bằng quang hợp.",
+      "sub": "Điều này không biến con cá thành một thực vật, và không có nghĩa là nó dùng ánh sáng để tạo thức ăn bằng quang hợp."
+    },
+    {
+      "id": "l067",
+      "ch": "c05",
+      "vo": "Chất tăng nhạy hỗ trợ quá trình tiếp nhận ánh sáng của hệ thị giác, khác với việc cây xanh tích lũy năng lượng từ nắng.",
+      "sub": "Chất tăng nhạy hỗ trợ quá trình tiếp nhận ánh sáng của hệ thị giác, khác với việc cây xanh tích lũy năng lượng từ nắng."
+    },
+    {
+      "id": "l068",
+      "ch": "c05",
+      "vo": "Một giả thuyết được đưa ra trong nghiên cứu là những chất liên quan có thể có nguồn gốc từ khẩu phần ăn của cá.",
+      "sub": "Một giả thuyết được đưa ra trong nghiên cứu là những chất liên quan có thể có nguồn gốc từ khẩu phần ăn của cá."
+    },
+    {
+      "id": "l069",
+      "ch": "c05",
+      "vo": "Tuy vậy, nguồn gốc từ thức ăn không nên được kể như một quá trình đã được xác nhận hoàn toàn ở mọi cá thể.",
+      "sub": "Tuy vậy, nguồn gốc từ thức ăn không nên được kể như một quá trình đã được xác nhận hoàn toàn ở mọi cá thể."
+    },
+    {
+      "id": "l070",
+      "ch": "c05",
+      "vo": "Đặc biệt, không thể áp dụng lời giải thích về chất tăng nhạy liên quan đến diệp lục cho mọi loài có khả năng phát ánh sáng đỏ.",
+      "sub": "Đặc biệt, không thể áp dụng lời giải thích về chất tăng nhạy liên quan đến diệp lục cho mọi loài có khả năng phát ánh sáng đỏ."
+    },
+    {
+      "id": "l071",
+      "ch": "c05",
+      "vo": "Các con đường sinh học khác nhau có thể dẫn đến một kết quả tương tự, là tăng khả năng tiếp nhận những bước sóng dài.",
+      "sub": "Các con đường sinh học khác nhau có thể dẫn đến một kết quả tương tự, là tăng khả năng tiếp nhận những bước sóng dài."
+    },
+    {
+      "id": "l072",
+      "ch": "c06",
+      "vo": "Bây giờ chúng ta hãy nối hai nửa của câu chuyện lại, một cơ quan phát sáng đỏ và một đôi mắt có thể tận dụng ánh sáng đó.",
+      "sub": "Bây giờ chúng ta hãy nối hai nửa của câu chuyện lại, một cơ quan phát sáng đỏ và một đôi mắt có thể tận dụng ánh sáng đó."
+    },
+    {
+      "id": "l073",
+      "ch": "c06",
+      "vo": "Nếu một sinh vật nhỏ đi qua vùng nước gần cá rồng, ánh sáng phát ra có thể phản xạ từ bề mặt của nó.",
+      "sub": "Nếu một sinh vật nhỏ đi qua vùng nước gần cá rồng, ánh sáng phát ra có thể phản xạ từ bề mặt của nó."
+    },
+    {
+      "id": "l074",
+      "ch": "c06",
+      "vo": "Con cá sẽ nhận được một phần tín hiệu phản xạ nếu lượng ánh sáng và độ nhạy của mắt đủ để phát hiện.",
+      "sub": "Con cá sẽ nhận được một phần tín hiệu phản xạ nếu lượng ánh sáng và độ nhạy của mắt đủ để phát hiện."
+    },
+    {
+      "id": "l075",
+      "ch": "c06",
+      "vo": "Trong khi ấy, một động vật có thị giác ít nhạy với bước sóng đỏ xa có thể khó nhận ra chính nguồn sáng này hơn.",
+      "sub": "Trong khi ấy, một động vật có thị giác ít nhạy với bước sóng đỏ xa có thể khó nhận ra chính nguồn sáng này hơn."
+    },
+    {
+      "id": "l076",
+      "ch": "c06",
+      "vo": "Như vậy, việc phát ánh sáng đỏ có khả năng tạo ra một kênh quan sát tương đối kín đáo trong môi trường đặc biệt của biển sâu.",
+      "sub": "Như vậy, việc phát ánh sáng đỏ có khả năng tạo ra một kênh quan sát tương đối kín đáo trong môi trường đặc biệt của biển sâu."
+    },
+    {
+      "id": "l077",
+      "ch": "c06",
+      "vo": "Nhưng từ tương đối rất quan trọng, vì không phải mọi động vật dưới nước đều có hệ thị giác giống hệt nhau.",
+      "sub": "Nhưng từ tương đối rất quan trọng, vì không phải mọi động vật dưới nước đều có hệ thị giác giống hệt nhau."
+    },
+    {
+      "id": "l078",
+      "ch": "c06",
+      "vo": "Chúng ta không thể kết luận rằng ánh sáng của cá rồng hoàn toàn vô hình đối với tất cả những sinh vật sống xung quanh.",
+      "sub": "Chúng ta không thể kết luận rằng ánh sáng của cá rồng hoàn toàn vô hình đối với tất cả những sinh vật sống xung quanh."
+    },
+    {
+      "id": "l079",
+      "ch": "c06",
+      "vo": "Ánh sáng đỏ cũng bị hấp thụ trong nước, nên lợi thế giả định phải được hiểu cùng với khoảng cách và điều kiện môi trường.",
+      "sub": "Ánh sáng đỏ cũng bị hấp thụ trong nước, nên lợi thế giả định phải được hiểu cùng với khoảng cách và điều kiện môi trường."
+    },
+    {
+      "id": "l080",
+      "ch": "c06",
+      "vo": "Cá rồng còn có nhiều cách tìm kiếm thức ăn, từ chờ trong vùng nước tối cho đến tận dụng cơ hội khi con mồi tới gần.",
+      "sub": "Cá rồng còn có nhiều cách tìm kiếm thức ăn, từ chờ trong vùng nước tối cho đến tận dụng cơ hội khi con mồi tới gần."
+    },
+    {
+      "id": "l081",
+      "ch": "c06",
+      "vo": "Mô hình cá nhỏ và giáp xác trong phim biểu thị những nhóm thức ăn, không mô tả một vụ săn mồi đã được ghi hình.",
+      "sub": "Mô hình cá nhỏ và giáp xác trong phim biểu thị những nhóm thức ăn, không mô tả một vụ săn mồi đã được ghi hình."
+    },
+    {
+      "id": "l082",
+      "ch": "c06",
+      "vo": "Muốn biết hiệu quả thực tế, các nhà nghiên cứu sẽ còn phải quan sát cách cả kẻ săn lẫn con mồi phản ứng trong tự nhiên.",
+      "sub": "Muốn biết hiệu quả thực tế, các nhà nghiên cứu sẽ còn phải quan sát cách cả kẻ săn lẫn con mồi phản ứng trong tự nhiên."
+    },
+    {
+      "id": "l083",
+      "ch": "c06",
+      "vo": "Một khả năng sinh lý tuyệt vời chưa tự động chứng minh tất cả những hành vi mà nó có thể cho phép.",
+      "sub": "Một khả năng sinh lý tuyệt vời chưa tự động chứng minh tất cả những hành vi mà nó có thể cho phép."
+    },
+    {
+      "id": "l084",
+      "ch": "c07",
+      "vo": "Để học về một thế giới gần như không có nắng, chúng ta phải dùng nhiều phương pháp khác nhau thay vì chỉ dựa vào camera.",
+      "sub": "Để học về một thế giới gần như không có nắng, chúng ta phải dùng nhiều phương pháp khác nhau thay vì chỉ dựa vào camera."
+    },
+    {
+      "id": "l085",
+      "ch": "c07",
+      "vo": "Các robot thám hiểm giúp ghi nhận sinh vật đang ở môi trường sống tự nhiên mà con người không thể trực tiếp tiếp cận dễ dàng.",
+      "sub": "Các robot thám hiểm giúp ghi nhận sinh vật đang ở môi trường sống tự nhiên mà con người không thể trực tiếp tiếp cận dễ dàng."
+    },
+    {
+      "id": "l086",
+      "ch": "c07",
+      "vo": "Một camera có thể cho thấy hình dạng cơ thể, vị trí của các cơ quan, và đôi khi là cách con vật chuyển động.",
+      "sub": "Một camera có thể cho thấy hình dạng cơ thể, vị trí của các cơ quan, và đôi khi là cách con vật chuyển động."
+    },
+    {
+      "id": "l087",
+      "ch": "c07",
+      "vo": "Tuy nhiên, ánh sáng của robot hay độ nhạy của camera có thể ảnh hưởng đến màu sắc ghi nhận và hành vi của động vật.",
+      "sub": "Tuy nhiên, ánh sáng của robot hay độ nhạy của camera có thể ảnh hưởng đến màu sắc ghi nhận và hành vi của động vật."
+    },
+    {
+      "id": "l088",
+      "ch": "c07",
+      "vo": "Với câu hỏi về ánh sáng đỏ xa, việc đo phổ phát sáng cung cấp một kiểu bằng chứng khác với video thông thường.",
+      "sub": "Với câu hỏi về ánh sáng đỏ xa, việc đo phổ phát sáng cung cấp một kiểu bằng chứng khác với video thông thường."
+    },
+    {
+      "id": "l089",
+      "ch": "c07",
+      "vo": "Các thí nghiệm nghiên cứu sắc tố thị giác và độ nhạy của võng mạc cung cấp những mảnh ghép bổ sung về khả năng tiếp nhận ánh sáng.",
+      "sub": "Các thí nghiệm nghiên cứu sắc tố thị giác và độ nhạy của võng mạc cung cấp những mảnh ghép bổ sung về khả năng tiếp nhận ánh sáng."
+    },
+    {
+      "id": "l090",
+      "ch": "c07",
+      "vo": "Khi các kết quả ấy phù hợp với nhau, giả thuyết về lợi thế thị giác của cá rồng trở nên đáng tin cậy hơn.",
+      "sub": "Khi các kết quả ấy phù hợp với nhau, giả thuyết về lợi thế thị giác của cá rồng trở nên đáng tin cậy hơn."
+    },
+    {
+      "id": "l091",
+      "ch": "c07",
+      "vo": "Nhưng việc ghi lại và đo chính xác một tình huống săn mồi cụ thể ngoài đại dương vẫn rất khó, nhất là với những loài hiếm gặp.",
+      "sub": "Nhưng việc ghi lại và đo chính xác một tình huống săn mồi cụ thể ngoài đại dương vẫn rất khó, nhất là với những loài hiếm gặp."
+    },
+    {
+      "id": "l092",
+      "ch": "c07",
+      "vo": "Hình ảnh robot trong chương này chỉ giúp hình dung phương pháp khảo sát, không phải tư liệu gốc từ một chuyến lặn của viện nghiên cứu.",
+      "sub": "Hình ảnh robot trong chương này chỉ giúp hình dung phương pháp khảo sát, không phải tư liệu gốc từ một chuyến lặn của viện nghiên cứu."
+    },
+    {
+      "id": "l093",
+      "ch": "c07",
+      "vo": "Các kết luận sinh học trong tập phim được đối chiếu từ hồ sơ của Viện nghiên cứu Hải dương Monterey và các bài báo khoa học.",
+      "sub": "Các kết luận sinh học trong tập phim được đối chiếu từ hồ sơ của Viện nghiên cứu Hải dương Monterey và các bài báo khoa học."
+    },
+    {
+      "id": "l094",
+      "ch": "c07",
+      "vo": "Chúng ta cần giữ sự phân biệt rõ ràng giữa một cấu trúc đã quan sát được, một tính chất đã đo được và một cách giải thích hành vi.",
+      "sub": "Chúng ta cần giữ sự phân biệt rõ ràng giữa một cấu trúc đã quan sát được, một tính chất đã đo được và một cách giải thích hành vi."
+    },
+    {
+      "id": "l095",
+      "ch": "c07",
+      "vo": "Đó cũng là cách phim tài liệu khoa học có thể kể một câu chuyện hấp dẫn mà vẫn tôn trọng những điều chưa biết.",
+      "sub": "Đó cũng là cách phim tài liệu khoa học có thể kể một câu chuyện hấp dẫn mà vẫn tôn trọng những điều chưa biết."
+    },
+    {
+      "id": "l096",
+      "ch": "c08",
+      "vo": "Vậy cá rồng biển sâu săn mồi bằng thứ ánh sáng nào, và vì sao câu hỏi này lại không có một câu trả lời duy nhất?",
+      "sub": "Vậy cá rồng biển sâu săn mồi bằng thứ ánh sáng nào, và vì sao câu hỏi này lại không có một câu trả lời duy nhất?"
+    },
+    {
+      "id": "l097",
+      "ch": "c08",
+      "vo": "Nhiều cá rồng có các cơ quan phát sáng sinh học, và một số nhóm đặc biệt còn tạo được ánh sáng ở vùng đỏ xa.",
+      "sub": "Nhiều cá rồng có các cơ quan phát sáng sinh học, và một số nhóm đặc biệt còn tạo được ánh sáng ở vùng đỏ xa."
+    },
+    {
+      "id": "l098",
+      "ch": "c08",
+      "vo": "Chúng có thể sử dụng hệ thị giác chuyên biệt để tiếp nhận bước sóng dài, thông qua các cơ chế không hoàn toàn giống nhau.",
+      "sub": "Chúng có thể sử dụng hệ thị giác chuyên biệt để tiếp nhận bước sóng dài, thông qua các cơ chế không hoàn toàn giống nhau."
+    },
+    {
+      "id": "l099",
+      "ch": "c08",
+      "vo": "Sự kết hợp này cho phép đặt ra giả thuyết rằng ánh sáng đỏ mang đến lợi thế nhìn kiếm mồi tương đối kín đáo.",
+      "sub": "Sự kết hợp này cho phép đặt ra giả thuyết rằng ánh sáng đỏ mang đến lợi thế nhìn kiếm mồi tương đối kín đáo."
+    },
+    {
+      "id": "l100",
+      "ch": "c08",
+      "vo": "Chính vì ánh sáng xanh phổ biến hơn ở dưới sâu, sự thích nghi với vùng đỏ trở thành một ví dụ đặc biệt về đa dạng thị giác.",
+      "sub": "Chính vì ánh sáng xanh phổ biến hơn ở dưới sâu, sự thích nghi với vùng đỏ trở thành một ví dụ đặc biệt về đa dạng thị giác."
+    },
+    {
+      "id": "l101",
+      "ch": "c08",
+      "vo": "Chiếc râu phát sáng của một số loài cũng gợi ý một cách khác để đưa những sinh vật nhỏ đến gần hàm răng của chúng.",
+      "sub": "Chiếc râu phát sáng của một số loài cũng gợi ý một cách khác để đưa những sinh vật nhỏ đến gần hàm răng của chúng."
+    },
+    {
+      "id": "l102",
+      "ch": "c08",
+      "vo": "Từ một đốm sáng nhỏ, câu chuyện mở rộng thành sự tương tác giữa nước biển, ánh sáng, võng mạc và hành vi của động vật.",
+      "sub": "Từ một đốm sáng nhỏ, câu chuyện mở rộng thành sự tương tác giữa nước biển, ánh sáng, võng mạc và hành vi của động vật."
+    },
+    {
+      "id": "l103",
+      "ch": "c08",
+      "vo": "Không có con cá nào cần phải là quái vật khổng lồ mới có thể khiến chúng ta kinh ngạc trước khả năng thích nghi của sự sống.",
+      "sub": "Không có con cá nào cần phải là quái vật khổng lồ mới có thể khiến chúng ta kinh ngạc trước khả năng thích nghi của sự sống."
+    },
+    {
+      "id": "l104",
+      "ch": "c08",
+      "vo": "Ngay cả vùng biển rất sâu và tối vẫn có những hệ sinh thái phức tạp, nơi tín hiệu ánh sáng mang nhiều ý nghĩa khác nhau.",
+      "sub": "Ngay cả vùng biển rất sâu và tối vẫn có những hệ sinh thái phức tạp, nơi tín hiệu ánh sáng mang nhiều ý nghĩa khác nhau."
+    },
+    {
+      "id": "l105",
+      "ch": "c08",
+      "vo": "Nhiều câu hỏi về cách những cá rồng hiếm gặp sử dụng ánh sáng trong các cuộc gặp với con mồi vẫn còn mở.",
+      "sub": "Nhiều câu hỏi về cách những cá rồng hiếm gặp sử dụng ánh sáng trong các cuộc gặp với con mồi vẫn còn mở."
+    },
+    {
+      "id": "l106",
+      "ch": "c08",
+      "vo": "Trong tập tiếp theo, chúng ta sẽ tìm hiểu chiếc miệng hình túi của cá lươn bồ nông, một hình thái đặc biệt khác của biển sâu.",
+      "sub": "Trong tập tiếp theo, chúng ta sẽ tìm hiểu chiếc miệng hình túi của cá lươn bồ nông, một hình thái đặc biệt khác của biển sâu."
+    },
+    {
+      "id": "l107",
+      "ch": "c08",
+      "vo": "Cảm ơn bạn đã đồng hành cùng Bí ẩn đại dương trong chuyến khám phá thế giới nằm ngoài tầm chiếu sáng của mặt trời.",
+      "sub": "Cảm ơn bạn đã đồng hành cùng Bí ẩn đại dương trong chuyến khám phá thế giới nằm ngoài tầm chiếu sáng của mặt trời."
+    }
+  ]
+}

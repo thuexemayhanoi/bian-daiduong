@@ -1,0 +1,125 @@
+{
+  "id": "BD-L004",
+  "title": "Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào?",
+  "target_seconds": 660,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    {
+      "title": "Một ngọn đèn trong bóng tối",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một họ cá với nhiều hình dạng",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Màu sắc biến mất cùng độ sâu",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Ba loại chi tiết không giống nhau",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "SV066",
+        "SV067"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Một vùng quang phổ khác thường",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Đôi mắt đọc được tín hiệu đỏ",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Lợi thế có thể có khi săn mồi",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "SV066",
+        "SV067"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Từ phép đo đến những chuyến lặn",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002",
+        "PT012"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    },
+    {
+      "title": "Đáp án nằm ở ánh sáng và đôi mắt",
+      "asset_ids": [
+        "SV004",
+        "BC004",
+        "BC027",
+        "DH005",
+        "DH002"
+      ],
+      "camera_notes": "CGI minh họa họ Stomiidae; phân biệt cơ quan dưới mắt, râu cằm; không biểu diễn phổ đo, không khẳng định quan sát săn mồi.",
+      "voice": "Thiện Minh"
+    }
+  ]
+}

@@ -97,3 +97,7 @@ Thứ tự 07, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Workflow `.github/workflows/pilot-render-07.yml`, `.github/workflows/pilot-voice-07.yml`. Artifact render 17424044509 (barrel-a), 17425630659 (barrel-b), 17423614696 (macro), 17425665605 (eyemotion), 17424839832 (context). Kiểm hạn trước khi phục hồi. Xem `films/BD-L003/REPRODUCE.md`, `films/BD-L003/master-qa.json`, `storyboards/BD-L003-rendered.json`. Không dựng lại phim đã giao nếu vẫn tìm được Library đúng tên.
 
 - Tiến độ lô 02: 2/5, thực tế 25:00; tổng 7/100 phim dài dựng/giao bản xem. Chưa sửa workbook trước khi đủ 5 phim lô 02, giữ nguyên Shorts. Tiếp theo phim 08 BD-L004 (11:00) khi có chỉ thị. HOLD biên tập, chưa công bố và chưa có D7/D14.
+
+
+## Phim 08 — BD-L004 (đang sản xuất)
+- Lô giao 02, 11:00 theo Matrix: Cá rồng biển sâu săn mồi bằng thứ ánh sáng nào? Đã soạn 108 câu/9 chương, nghiên cứu MBARI, NOAA và bài báo thị giác, chạy TTS CPU. Chưa render/giao, chưa cập nhật workbook (chỉ sau phim 10).
