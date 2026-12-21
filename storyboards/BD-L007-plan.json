@@ -1,0 +1,19 @@
+{
+ "id":"BD-L007",
+ "duration":900,
+ "format":"1920x1080 H264/AAC 30fps; source motion plates 960x540 15fps",
+ "chapters":[
+  {"title":"Bóng ma giữa cột nước","visuals":["squid0","macro0","squid1","identity","shell0"]},
+  {"title":"Một thế giới không có chỗ trú","visuals":["deep0","depth","drift0","deep1","lightfield"]},
+  {"title":"Họ mực kính, không chỉ một loài","visuals":["types0","types1","anatomy","types2","types3"]},
+  {"title":"Cơ thể trong suốt hoạt động ra sao","visuals":["shell0","transparency","shell1","shell2","pigment","shell3"]},
+  {"title":"Đôi mắt là điểm dễ bị lộ","visuals":["macro0","macro1","eye","macro2","macro3"]},
+  {"title":"Phát sáng để che giấu bóng","visuals":["light0","counter","light1","lightfield","light2","light3"]},
+  {"title":"Một thí nghiệm về những sợi dẫn sáng","visuals":["fiber","macro2","fiber2","study","light3"]},
+  {"title":"Giữ mình lơ lửng mà không tốn sức liên tục","visuals":["drift0","buoyancy","drift1","drift2","jet","drift3"]},
+  {"title":"Bữa ăn và khoảnh khắc ngụy trang thất bại","visuals":["feed0","food","feed1","feed2","limitations","feed3"]},
+  {"title":"Khi cần chuyển từ ẩn mình sang chạy trốn","visuals":["defense0","defense1","defense","defense2","escape0","escape1","escape2"]},
+  {"title":"Từ mực non đến cơ thể trưởng thành","visuals":["young0","young1","growth","young2","young3","observation"]},
+  {"title":"Điều còn lại sau ánh sáng","visuals":["squid4","summary","squid5","deep3","sources1","sources2"]}
+ ]
+}

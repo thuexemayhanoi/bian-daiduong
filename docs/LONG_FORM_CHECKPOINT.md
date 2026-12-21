@@ -169,3 +169,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Voice run 50824159533 đã khởi chạy, chia 4 phần trong cùng phim. Stage SV007 minh họa họ Cranchiidae, 8 tay + 2 xúc tu, thân trong mờ (Fresnel giả lập không khúc xạ vật lý), cơ quan sáng dưới mắt, pigment, vây, mực non có cuống mắt, prey và đám mực phòng thủ. Render CPU 960×540 15fps, 8 job/44 plate dự kiến; cần kiểm từng plate. Chưa QA, chưa giao.
 
 - Render đầu 50824445527 FAIL (tất cả job): ReferenceError trong hàm tissue, biến opa không định nghĩa; đã sửa binding opa:opacity, chạy lại workflow; không sử dụng artifact lỗi.
+
+- Voice 50824159533: 4 artifact đủ 122 WAV, 765,44 s nguyên bản, 415,866 s CPU đo theo log; conform atempo 0,933691, khoảng nghỉ 0,433 s; audio 900s, 244 cue SRT không chồng, AAC -14,3 LUFS/-2,6 dBTP trước khi ghép. Render sửa 50825003764 thành công cả 8 job, 44 plate × 8 s 960×540 15 fps, 474,8 s tổng CPU đo theo log; chọn 42 plate, 21 đồ họa. Sơ đồ và CGI cách điệu, không phải mô phỏng quang học vật lý; bản master đang encode. Đã upload 3 tệp SEO TXT/JSON/SRT; chưa đủ QA/thumbnail, chưa giao MP4. Excel chưa chốt lô 03.

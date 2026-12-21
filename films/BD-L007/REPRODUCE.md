@@ -1,0 +1,6 @@
+# BD-L007 — phục hồi phim 11
+Chỉ phục hồi nếu không tìm được MP4 đã lưu. HOLD biên tập; không đưa MP4 lên Drive/GitHub.
+- Branch production/pilot-long-01. Voice run 50824159533, 4 artifact: voice-0 17447359499, voice-1 17446678536, voice-2 17447996561, voice-3 17446729856. Lưu ZIP và hợp nhất WAV, dur.json (không trùng ID), voice-report.json bằng merge_voice.py.
+- Render run sửa 50825003764 (8 artifact ID trong render-artifacts.json), tải vào BD-L007-plate-<part>.zip và giải nén vào plates. Run 50824445527 lỗi ReferenceError, không dùng. Kiểm hạn trước tải; nếu hết hạn chạy workflow pilot-voice-11.yml và pilot-render-11.yml. Ghi lại thời gian thực đo khi tái dựng; không dùng số liệu cũ.
+- Python, numpy/scipy/Pillow, FFmpeg, DejaVu Sans. Từ films/BD-L007: mkdir -p master/clips master/graphics seo delivery; python merge_voice.py; python mix_audio.py; RENDER_RUN=<run ID thành công> DELIVERY_DIR=delivery python edit_master.py; python finish_metadata.py. Giữ tất cả ZIP cho QA render logs. accepted.json chọn 42/44 plate; thumb-source.txt chọn drift1. Phụ đề burn-in bản mobile, master có track subtitle.
+- Original CGI cách điệu theo SV007, không định danh đến loài, không mô phỏng khúc xạ/ánh sáng thật, chuyển động và hình thái xấp xỉ. Nguồn 540p15 nâng lên 1080p30. Cần kiểm duyệt đầy đủ nội dung và nghe/xem; không tự công bố.
