@@ -1,2 +1,2 @@
-# BD-L014 — IN_PROGRESS / source prepared
-Run 07/10, research/63 lines/9 chapters/SV014/BC005 variant. Commit triggers two workflows via path filter, one film only. Check actual runs by commit and workflow name before recovery. No MP4 artifact. Do not repeat SUCCESS jobs. Local mix/edit/QA still pending.
+# BD-L014 — IN_PROGRESS / workflow running
+Run 07/10. Source e1a209ac5afa01993be0525e8ac8c9c507e0f063. Render 50913766020, voice 50913766006. Check run/job/artifacts before resuming; do not duplicate successful jobs. Scripts compiled; follow REPRODUCE.md. No final MP4 yet.
