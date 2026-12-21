@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "MÔ PHỎNG DÒNG TỈ TRỌNG · không phải thác lộ thiên",
   "classification": "CGI MINH HỌA",
-  "version": "draft-qa-b4-r3",
+  "version": "draft-dot-layered-overflow",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "overflow",
+    "tracerStyle": "layered-overflow",
     "seed": 71888,
     "background": "#29465e",
     "colors": [

@@ -1,0 +1,16 @@
+{
+  "id": "BC028",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 0.622,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    6080,
+    6080,
+    6080
+  ],
+  "visual_review": "PENDING"
+}

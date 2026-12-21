@@ -222,3 +222,6 @@
 
 ### Dot 22/12, lượt 00:30 · BC026 biển phát sáng ban đêm
 - Cụm sáng bám mặt lưới và thay đổi cường độ; 16/624 → 0/624 mẫu chìm, 556/624 → 0/624 ngoài khoảng cao độ kiểm thử. Vẫn 3.000 điểm, 22.050 tam giác/góc; đã xem ba góc và 24 khung mỗi bản. Bọt, tỷ lệ và tích hợp phim chưa đạt. [Bằng chứng](assets/BC026.md). Không đổi trạng thái; API trả phí 0.
+
+### Dot 22/12, lượt 01:30 · BC028 dòng tỉ trọng
+- Lõi điểm theo lưới đáy và biên tỏa dần; 575 mẫu không chìm. 184 lần qua biên vòng lặp, alpha tối đa 0,000175; vẫn 6.080 tam giác/góc. Đã mở ba góc và dãy 24 khung FAST CPU. Góc cao vẫn khó đọc hướng và chưa có tỷ lệ/ghép cảnh kiểm chứng. [Bằng chứng](assets/BC028.md). Chưa đạt, không dùng API trả phí.

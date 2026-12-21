@@ -1238,20 +1238,47 @@ export function buildSetDraft(def) {
       }
       ground.geometry.setAttribute('color',new T.BufferAttribute(rgb,3));
       ground.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide});
-      const n=2100,bases=[],pA=new Float32Array(3*n),cA=new Float32Array(3*n),c=new T.Color();
+      const layered=d.tracerStyle==='layered-overflow';
+      const groundY=(x,z)=>{
+        const n=ground.geometry.parameters.widthSegments, side=ground.geometry.parameters.width;
+        const u0=(x/side+.5)*n,v0=(z/side+.5)*n;
+        const ix=Math.floor(u0),iz=Math.floor(v0),u=u0-ix,v=v0-iz,i=ix+iz*(n+1);
+        const a=attr.getY(i),b=attr.getY(i+1),c=attr.getY(i+n+1),e=attr.getY(i+n+2);
+        return ground.position.y+(u+v<=1?a*(1-u-v)+b*u+c*v:e*(u+v-1)+b*(1-v)+c*(1-u));
+      };
+      const n=2100,bases=[],pA=new Float32Array(3*n),stride=layered?4:3,cA=new Float32Array(stride*n),c=new T.Color();
+      const midInk=new T.Color(tone(2)),edgeInk=new T.Color('#7f9ca9');
       for(let i=0;i<n;i++){
         const v=R(),x=(R()+R()+R()-1.5)*5.3;
         bases.push(x,v,.14+R()*.72,R()*.32+.05);
-        c.set('#687f87').lerp(new T.Color(tone(2)),R()*.66).toArray(cA,i*3);
+        const colorSeed=R();
+        const cross=Math.min(1,Math.abs(x)/3.45);
+        if(layered)c.copy(edgeInk).lerp(midInk,(1-cross)*(.67+.33*colorSeed)).toArray(cA,i*stride);
+        else c.set('#687f87').lerp(midInk,colorSeed*.66).toArray(cA,i*stride);
       }
-      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,3));
-      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,size:.104,transparent:true,opacity:.68,depthWrite:false}));pts.frustumCulled=false;root.add(pts);
+      const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(pA,3));geo.setAttribute('color',new T.BufferAttribute(cA,stride));
+      const pts=new T.Points(geo,new T.PointsMaterial({vertexColors:true,size:layered?.112:.104,transparent:true,opacity:layered?.86:.68,depthWrite:false}));pts.frustumCulled=false;root.add(pts);
       updates.push(t=>{for(let i=0;i<n;i++){
-        const [x,a,y,s0]=bases.slice(i*4,i*4+4);
-        const z=-12+26*(((a+t*s0*.19)%1+1)%1);
-        const X=x*(1+.34*Math.tanh(z*.22))+.49*Math.sin(z*.43+i*.08);
-        pA[3*i]=X;pA[3*i+1]=H(X,z)+y-.18;pA[3*i+2]=z;
-      }geo.attributes.position.needsUpdate=true;});
+        const at=i*4,x=bases[at],a=bases[at+1],y=bases[at+2],s0=bases[at+3];
+        const motion=(a+t*s0*.19)%1;
+        const phase=(motion+1)%1,z=-12+26*phase;
+        if(layered){
+          // Schematic tracer motion: a confined bottom core with a wider, fainter
+          // margin downstream. No measured current speed or mixing coefficient.
+          const lateral=Math.min(1,Math.abs(x)/3.45);
+          const downstream=T.MathUtils.smoothstep(z,-1,9);
+          const X=x*(.64+(.24+.45*lateral)*downstream)+(.14+.38*downstream*lateral)*Math.sin(z*.64+i*.22);
+          pA[3*i]=X;
+          pA[3*i+1]=groundY(X,z)+.057+(y-.14)*(.30+.51*lateral*downstream);
+          pA[3*i+2]=z;
+          const envelope=T.MathUtils.smoothstep(phase,0,.11)*(1-T.MathUtils.smoothstep(phase,.84,1));
+          const packet=.81+.19*Math.sin(z*.64+i*.31-.42*t);
+          cA[i*stride+3]=envelope*packet*(.35+.65*(1-lateral)**1.4);
+        }else{
+          const X=x*(1+.34*Math.tanh(z*.22))+.49*Math.sin(z*.43+i*.08);
+          pA[3*i]=X;pA[3*i+1]=H(X,z)+y-.18;pA[3*i+2]=z;
+        }
+      }geo.attributes.position.needsUpdate=true;if(layered)geo.attributes.color.needsUpdate=true;});
       for(let i=0;i<36;i++){
         const x=(i%2?1:-1)*(4+R()*8),z=jitter(25),r=.32+R();
         rock(tone(i%3),x,H(x,z)-.27,z,r,r*.36,r*.89);
