@@ -566,3 +566,8 @@ PR [#26](https://github.com/thuexemayhanoi/bian-daiduong/pull/26) đã gộp. Đ
 - Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
 
 Các phân vị trên dùng Y′ Rec.709 thang 0–255, tổng chênh RGB với góc nền ≥12, 24 PNG. Đỉnh kênh 228/231/228/232/232 theo thứ tự mã. Lô 16 đạt tại máy, sau gộp dự kiến 88 đạt (gồm 8 DH đã có), 68 cần xử lý, 5 chờ nghe. Tiếp SV072–SV076.
+
+## Lô 01 — phim dài (21/12/2026)
+- Các ID BD-L001, BD-L021, BD-L036, BD-L051, BD-L086. Chỉ phim dài, giữ ID và Matrix; không đăng YouTube.
+- BD-L001: 3 đoạn hình 1080p/30fps đã kiểm và 57 câu giọng Thiện Minh đã tổng hợp. Run 50731266343 thất bại tại cú pháp fade=d=.5; sửa 0.5, thử filtergraph cục bộ thành công, chạy lại. Chưa có MP4 cuối/QA.
+- Cập nhật Matrix sau khi có kết quả lô. Không lưu liên kết hoặc nội dung Drive riêng tư trong repo công khai.

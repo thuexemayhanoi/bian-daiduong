@@ -1,0 +1,47 @@
+name: Pilot long film 01 private master
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-long-01.yml', 'films/BD-L001/finish_private.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pilot-long-01-private
+  cancel-in-progress: true
+jobs:
+  master:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve existing render
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/segs" "$RUNNER_TEMP/review"
+          gh release download bd-l001-render --pattern '[ABC].mp4' --dir "$RUNNER_TEMP/segs"
+          ls -lh "$RUNNER_TEMP/segs"
+          command -v ffmpeg || { sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg; }
+      - name: CPU narrator and private post-production
+        run: |
+          set -o pipefail
+          python -m pip install --disable-pip-version-check "vieneu==3.9.0" "tokenizers==0.22.2" "huggingface_hub==0.36.0" scipy pillow
+          python films/BD-L001/finish_private.py "$RUNNER_TEMP/review" "$RUNNER_TEMP/segs" 2>&1 | tee "$RUNNER_TEMP/review/master.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot-01-BD-L001-private
+          path: |
+            ${{ runner.temp }}/review/01-*
+            ${{ runner.temp }}/review/still-*.jpg
+            ${{ runner.temp }}/review/master.log
+            ${{ runner.temp }}/review/voice_timing.json
+          retention-days: 7
+          if-no-files-found: warn
