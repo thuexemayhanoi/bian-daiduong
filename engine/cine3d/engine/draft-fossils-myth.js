@@ -327,13 +327,6 @@ function myth(d,r,anim,m){
 }
 // QA v1 controls: front/head transition is part of the primary surface, not an attached ellipsoid.
 // Rows are [longitudinal z, horizontal radius, vertical radius, vertical center].
-const QA_FOSSIL={
- SV046:{ring:[[-2.19,0,0,0],[-1.81,.107,.086,.019],[-1.20,.266,.223,.036],[-.89,.421,.319,.046],[-.28,.520,.388,.062],[.34,.507,.378,.072],[.77,.372,.300,.070],[1.10,.340,.310,.084],[1.49,.391,.315,.078],[1.73,.349,.211,.011],[2.05,.270,.165,-.006],[2.23,.203,.104,-.007],[2.52,0,0,-.017]],tails:'taper',tailz:-2.17,flips:[[-.74,.415,-.118,1.14],[.41,.458,-.140,1.18]],eye:[.344,.173,1.52,.072],jaw:[.123,1.05,.231,1.40,.131,.128],skin:'#516b76',bottom:'#b6bfad',fin:'#41636e',freq:1.81,roll:.031},
- SV047:{ring:[[-2.34,.015,.051,0],[-2.00,.056,.098,.016],[-1.49,.132,.197,.041],[-1.01,.252,.306,.040],[-.30,.343,.439,.032],[.30,.360,.441,.041],[.79,.309,.359,.080],[1.21,.256,.294,.075],[1.46,.228,.253,.047],[1.76,.166,.149,.027],[1.96,0,0,.021]],tails:'fish',tailz:-2.32,flips:[[.36,.308,-.143,.88]],eye:[.243,.183,1.26,.063],jaw:[.159,.98,.140,.87,.109,.023],whorl:true,skin:'#66736a',bottom:'#b4b8a0',fin:'#526a68',freq:1.99,roll:.032,dorsal:.52},
- SV048:{ring:[[-2.20,.011,.037,0],[-1.86,.065,.114,0],[-1.34,.143,.262,0],[-.70,.242,.433,.010],[-.13,.326,.497,.028],[.51,.357,.457,.026],[.97,.302,.366,.047],[1.31,.306,.339,.019],[1.67,.231,.248,.016],[1.96,.175,.191,.065],[2.10,0,0,.129]],tails:'fish',tailz:-2.17,flips:[[.42,.289,-.125,.64]],eye:[.302,.180,1.27,.106],jaw:[.242,1.06,.185,1.0,.151,.116],skin:'#526d7b',bottom:'#b4c8ba',fin:'#4a6270',freq:2.31,roll:.054,dorsal:.45,fang:true},
- SV049:{ring:[[-1.83,0,0,.005],[-1.64,.106,.082,0],[-1.27,.380,.150,.031],[-.86,.680,.232,.030],[-.23,.793,.256,.048],[.39,.714,.222,.069],[.71,.509,.176,.072],[.92,.269,.177,.079],[1.13,.227,.171,.091],[1.38,.271,.208,.097],[1.58,.218,.157,.075],[1.76,.143,.103,.045],[1.85,0,0,.015]],tails:'taper',tailz:-1.53,flips:[[-.90,.551,-.100,.76],[.57,.571,-.111,1.49]],eye:[.219,.192,1.47,.072],jaw:[.092,1.31,.148,.56,.052,.0],skin:'#817e59',bottom:'#b5aa81',fin:'#7a7856',freq:1.82,roll:.037,shell:true},
- SV050:{ring:[[-2.31,.021,.055,.008],[-2.0,.068,.098,.013],[-1.54,.171,.199,.028],[-1.04,.302,.290,.029],[-.31,.442,.417,.042],[.34,.459,.378,.051],[.81,.362,.299,.069],[1.16,.346,.298,.075],[1.43,.399,.310,.064],[1.75,.369,.223,.025],[2.04,.281,.157,.018],[2.16,0,0,0]],tails:'mosasaur',tailz:-2.29,flips:[[-.73,.348,-.156,.84],[.41,.410,-.157,.81]],eye:[.319,.173,1.50,.067],jaw:[.169,1.09,.257,1.01,.154,.145],skin:'#6b7154',bottom:'#b6b292',fin:'#616a54',freq:1.98,roll:.044},
-};
 function contourSkin(root,rows,c0,c1,option={}){
  const pos=[],colors=[],ix=[],R=38,S=34;
  const a=new THREE.Color(c0),b=new THREE.Color(c1),shellColor=new THREE.Color('#565335');
@@ -536,92 +529,13 @@ function qaMyth(d,r,anim,m){
  }
  anim.push((t,q)=>{r.rotation.x=(umi?.04:.20)*Math.sin(t*1.16)+(q?.088:0);r.position.y=.038*Math.sin(t*1.36);});
 }
-function qaFossil(d,r,anim,m,p){
- const finskin=surface(p.fin,{side:THREE.DoubleSide,roughness:.47}),face=surface(p.skin,{roughness:p.armored?.51:.52}),palate=surface('#382b2d',{roughness:.56});
- const skin=contourSkin(r,p.ring,p.skin,p.bottom,p);
- const facePart=p.neckFlex?group(r):r;
- const [x,y,z,e]=p.eye;eyes(facePart,m.eye,x,y,z,e);
- for(const k of [-1,1]){
-   const small=['SV042','SV043','SV044','SV045','SV046','SV047','SV048','SV049','SV050'].includes(d.id);
-   const nostril=ell(facePart,surface('#23363a',{roughness:.67}),[k*x*(small?.30:.635),y*(small?.395:.67),z+(small?.18:p.armored?.37:.50)],[e*.41,e*.34,e*.67]);nostril.rotation.y=k*-.42;
- }
- const [h,jz,w,reach,thick,ts]=p.jaw;
- const jaw=group(facePart,[0,-h,jz]),tip=reach;
- contourSkin(jaw,[[-.13,0,0,0],[.02,w*.72,thick*.80,-.015],[tip*.32,w,thick,-.073],[tip*.72,w*.83,thick*.77,-.097],[tip*.93,w*.52,thick*.52,-.090],[tip,0,0,-.070]],p.skin,p.bottom);
- ell(jaw,palate,[0,-.014,tip*.53],[w*.78,thick*.32,tip*.40]);
- if(p.whorl){
-   const j=group(jaw,[0,.022,tip*.80]), pp=[];
-   for(let k=0;k<=60;k++){
-     const u=k/60,th=u*Math.PI*4.21,rr=.027+.195*u;pp.push(new THREE.Vector3(0,Math.sin(th)*rr,Math.cos(th)*rr));
-   }
-   mesh(j,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pp),44,.017,6,false),surface('#8d795d'));
-   for(let k=15;k<60;k+=2){const p0=pp[k],tooth=mesh(j,new THREE.ConeGeometry(.018,.045+.034*k/60,7),m.bone,p0.toArray());tooth.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p0.clone().normalize());}
- }else if(p.shell){
-   for(const k of [-1,1])for(let i=0;i<4;i++){
-     const a=ell(r,surface('#767351',{roughness:.77}),[k*(.29+.066*(i%2)),.278-.019*i,.36-i*.34],[.071,.025,.18]);a.rotation.y=k*.33;
-   }
-   ell(facePart,surface('#817859'),[0,.013,1.64],[.146,.108,.148]);
- }else if(p.armored){
-   for(const k of [-1,1]){
-     const rail=ell(r,surface('#66513c',{roughness:.6}),[k*.425,.142,.53],[.085,.180,.394]);rail.rotation.y=k*.084;
-     for(let j=0;j<3;j++){
-       const zz=.42+.21*j,b=.355-.027*j;
-       const plate=mesh(r,new THREE.BoxGeometry(.10,.016,.37,2,1,3),surface('#8c7253'),[k*b,.368-.065*j,zz]);plate.rotation.z=-k*.53;plate.rotation.y=k*.29;
-     }
-     const bladeG=new THREE.ConeGeometry(.092,.23,4);
-     mesh(jaw,bladeG,surface('#b39d78'),[k*.120,-.009,.64],[1.12,.70,.84]).rotation.z=k*.10;
-   }
- }else{
-   teeth(facePart,m.bone,w*.97,jz+tip*.74,-h*.72,d.id==='SV038'?10:12,ts);
-   teeth(jaw,m.bone,w*.88,tip*.70,.010,d.id==='SV038'?11:12,ts*.75,true);
- }
- anim.push((t,q)=>{jaw.rotation.x=(q?(p.whorl?.51:p.shell?.09:.244):(p.whorl?.20:.048))+.025*Math.sin(t*2.7);});
- for(const k of [-1,1])for(let i=0;i<p.flips.length;i++){
-   const [fZ,fX,fY,span]=p.flips[i],fl=group(r,[k*fX,fY,fZ]);
-   foil(fl,finskin,[[0,0,.315,.064],[k*span*.20,-.02,.276,.054,-.017],[k*span*.53,-.188,.186,.041,-.054],[k*span*.80,-.35,.111,.025,-.095],[k*span,-.535,0,0,-.07]]);
-   anim.push((t,q)=>{fl.rotation.z=k*(.12+.24*Math.sin(t*p.freq+i*.98))*(q?1.24:1);fl.rotation.y=k*.18*Math.sin(t*p.freq+i*.98+.30);});
- }
- if(p.dorsal){
-   const dorsal=group(r,[0,.43,-.37]);foil(dorsal,finskin,[[0,-.04,.39,.075],[p.dorsal*.38,-.135,.28,.061],[p.dorsal*.72,-.26,.17,.037],[p.dorsal,-.43,0,0]],'y');
- }
- const root=group(r,[0,0,p.tailz]);
- if(p.tails==='whale'){
-   for(const k of [-1,1]){const u=p.smallfluke?.68:1;foil(root,finskin,[[0,-.163,.292,.05],[k*.31*u,-.20,.31,.052],[k*.66*u,-.34,.18,.034],[k*1.07*u,-.58,0,0]]);}
-   anim.push((t,q)=>{root.rotation.x=.31*Math.sin(t*p.freq)*(q?1.23:1);});
- }else if(p.tails==='mosasaur'||p.tails==='fish'){
-   const mos=p.tails==='mosasaur';
-   for(const k of [-1,1]){
-    const tall=mos?(k===1?.66:.83):(k===1?.64:.39);
-    foil(root,finskin,[[0,-.105,.177,.044],[k*tall*.29,-.18,.203,.040],[k*tall*.60,-.34,.140,.029],[k*tall,-.56,0,0]],'y');
-   }
-   anim.push((t,q)=>{root.rotation.y=.23*Math.sin(t*p.freq)*(q?1.40:1);});
- }else{
-   const tip=ell(root,face,[0,0,-.14],[.05,.052,.18]);anim.push((t)=>{tip.rotation.y=.16*Math.sin(t*p.freq);});
- }
- if(p.neckFlex||p.spineFlex){
-   const attr=skin.geometry.getAttribute('position'), rest=attr.array.slice();
-   const ease=(u)=>Math.min(1,Math.max(0,u))**2;
-   const delta=(z,t,q)=>p.neckFlex?ease((z-.65)/2.87)*.28*Math.sin(t*1.25)*(q?1.35:1):ease((-z-.34)/3.06)*.48*Math.sin(t*1.67+z*.56)*(q?1.24:1);
-   anim.push((t,q)=>{
-     if(p.neckFlex)facePart.position.x=delta(3.56,t,q);
-     if(p.spineFlex)root.position.y=delta(p.tailz,t,q);
-     for(let k=0;k<attr.count;k++){
-       const n=k*3,off=delta(rest[n+2],t,q);
-       attr.setXYZ(k,rest[n]+(p.neckFlex?off:0),rest[n+1]+(p.spineFlex?off:0),rest[n+2]);
-     }
-     attr.needsUpdate=true;skin.geometry.computeVertexNormals();skin.geometry.computeBoundingBox();skin.geometry.computeBoundingSphere();
-   });
- }
- anim.push((t,q)=>{r.rotation.z=p.roll*Math.sin(t*p.freq)*(q?1.35:1);r.rotation.x=.021*Math.cos(t*1.25);});
-}
 export function buildFossilsMythDraft(d){
  const swimmer=d&&ancientSwimmer(d);
  if(swimmer)return swimmer;
  if(!d||!d.form)throw Error('Thiếu hồ sơ tạo hình hóa thạch/truyền thuyết');
  const g=new THREE.Group(),r=group(g),anim=[];
  const m={skin:surface(d.color),fin:surface(d.fin,{side:THREE.DoubleSide}),ink:surface('#132026'),bone:surface(d.bone??'#d8ccae'),eye:surface(d.eye??'#ac8450')};
- if(QA_FOSSIL[d.id])qaFossil(d,r,anim,m,QA_FOSSIL[d.id]);
- else if(['SV053','SV054','SV055','SV056','SV057','SV058','SV059','SV060'].includes(d.id))qaMyth(d,r,anim,m);
+ if(['SV053','SV054','SV055','SV056','SV057','SV058','SV059','SV060'].includes(d.id))qaMyth(d,r,anim,m);
  else if(d.evidence==='Truyền thuyết')myth(d,r,anim,m);else fossil(d,r,anim,m);
  g.userData={id:d.id,label:d.label,status:'draft_pending_visual_review',sourceTags:[d.evidence],shape:d.form};
  return {group:g,update(t,act){const surge=act==='attack_surge';r.rotation.z=.028*Math.sin(t*1.6)*(surge?1.45:1);r.rotation.x=.025*Math.sin(t*1.15);for(const f of anim)f(t,surge);}};

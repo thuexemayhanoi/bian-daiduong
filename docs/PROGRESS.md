@@ -458,3 +458,30 @@
 
 - 8,084 s kéo dài thân, tạo đuôi ngang nhỏ, chân sau gập có ngón, lỗ mũi và răng má có múi phụ. Basilosaurus isis 17 m. Hai chi sau tiêu giảm, mỗi bên minh họa ba ngón rõ, không đạp bơi. 44 chân răng nằm trong hàm, thêm 48 múi nhỏ. Qua 96 tư thế, khe giữa chóp chính từ 0,00739 đơn vị, đuôi quét đứng tổng 0,44409. Khe giữa hai cặp vây N/A vì chỉ có cặp vây trước. FAST CPU 8.084 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv045). Sóng dọc bụng chạy ra đuôi ngang, lưng có dải sáng, bụng đổ bóng mềm, miệng rõ trên nền xanh. Chân sau đi theo thân, cần cận cảnh riêng để thấy ngón.
 - Đã qua test-assets SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV046 SV047 SV048 SV049 SV050 SV051 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 68 đạt, 88 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV046 SV047 SV048 SV049 SV050. API 0.
+
+PR [#25](https://github.com/thuexemayhanoi/bian-daiduong/pull/25) đã gộp. Đã fetch và so cây main dea3e41 với bản kiểm. SV051 đã đạt, giữ nguyên.
+
+### Lô 13 · SV046
+
+- 6,839 s mở rộng hộp sọ, hạ cổ, làm mặt ngoài răng dẹt, quạt hai cặp chi lệch pha và dời thước. Pliosaurus, mốc 10 m, tham chiếu hộp sọ dài khoảng 2,4 m. Chọn 27 răng mỗi bên hàm dưới để minh họa, không suy ra đầy đủ số răng sống từ ổ răng. 112 chân răng nằm trong hàm ở tư thế kiểm cuối. Trong 96 tư thế, khe chóp từ 0,03873 đơn vị, hai cặp chi cách dọc thân từ 0,49042. Đuôi quét ngang tổng 0,12041. FAST CPU 6.839 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv046). Mõm và hai dải răng tách rõ trên nền miệng tối. Ánh xiên trên cổ, bụng chuyển màu dưới vây. Cặp sau quạt trễ, che một phần đuôi khi nhìn ngang. Răng nhỏ ở góc xa.
+- Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Chi phí API 0.
+
+### Lô 13 · SV047
+
+- 5,957 s đưa 117 chóp về một hàng giữa hàm dưới, vây đuôi trên dài hơn dưới · 8,788 s nối các chóp lộ bằng chân xoắn để tránh cảm giác răng rời. Helicoprion, mốc 5 m. Đối chiếu CT IMNH 37899 có vòng đường kính 23 cm với 117 chóp trên 3¼ vòng. Dựng đường xoắn tăng dần, phần lớn nằm khuất. Kích thước tương đối, thân và vây là diễn giải. Trong 96 tư thế, khe dọc tới vòm miệng từ các chóp cao hơn y = −0,17 tối thiểu 0,05827 đơn vị, hai cặp vây cách dọc thân từ 0,95584. Đuôi quét ngang tổng 0,25658. FAST CPU 8.788 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv047). Nhìn nghiêng thấy cung răng sáng trong vùng miệng sẫm. Ánh lưng dịu và bóng dưới vây giữ sắc xanh. Hàm và cung răng cùng quay, cần cận cảnh nếu muốn chỉ từng răng.
+- Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Chi phí API 0.
+
+### Lô 13 · SV048
+
+- 6,375 s ghép mắt sát sọ, dựng nắp mang, dịch vây lưng ra sau và thêm răng nanh. Phép đo khe chóp âm −0,00301 · 7,825 s mở góc hàm tối thiểu lên 0,369 rad và kiểm lại. Xiphactinus audax, mốc 5 m, thân thoi đuôi chẻ. Cặp nanh nổi bật và hàm chếch lên. 62 chân răng nằm trong hàm ở tư thế kiểm cuối. Qua 96 tư thế, khe chóp từ 0,01414 đơn vị, hai cặp vây cách dọc thân từ 0,57141. Đuôi quét ngang tổng 0,35782. FAST CPU 7.825 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv048). Miệng hướng lên, răng trước nổi trên khoang miệng tối. Vệt sáng hông liên tục tới đuôi, dưới nắp mang vẫn rõ bóng. Đuôi đảo ngang trong khung. Tia vây mảnh khó thấy ở cỡ nhỏ.
+- Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Chi phí API 0.
+
+### Lô 13 · SV049
+
+- 6,177 s thêm gờ mai mềm, mỏ quặp, chi trước có tiết diện dày và biên độ quạt lớn hơn chi sau. Archelon, mốc 4 m, sải danh định xấp xỉ 3,7 m ở tư thế duỗi. Bề mặt da là diễn giải. Khe giữa răng N/A do mỏ không răng. Qua 96 tư thế, mỏ dưới cách mặt phẳng z = 2,446 ở gốc móc từ 0,03446 đơn vị. Hai cặp chi cách dọc thân từ 0,93284. Đuôi quét ngang tổng 0,05713. FAST CPU 6.177 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv049). Viền mỏ sáng tách khỏi họng, mai có gờ thấp bắt sáng, bóng chi trước đổi dần trên bụng. Lúc nhìn đúng ngang chi gần trùng đường mai rồi quạt xuống.
+- Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Chi phí API 0.
+
+### Lô 13 · SV050
+
+- 5,95 s làm mõm tù, răng hình nón có chóp mòn, thêm hàng trong và đuôi đứng thùy dưới dài. Thalassotitan atrox, mốc 9 m, tham chiếu sọ khoảng 1,4 m. Mức mòn minh họa. 70 chân răng trong hàm ở tư thế kiểm cuối. Qua 96 tư thế, khe chóp từ 0,02608 đơn vị, hai cặp chi cách dọc thân từ 0,97430. Đuôi quét ngang tổng 0,38018. FAST CPU 5.95 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv050). Mõm rộng và ngắn, răng nổi trên miệng tối, bụng sáng hơn vây. Viền lưng ổn định tới khi đuôi đảo chiều, không mất đầu hoặc đuôi. Vết mòn chỉ đọc rõ ở cỡ gần.
+- Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 73 đạt, 83 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV052 SV053 SV054 SV055 SV056. API 0.

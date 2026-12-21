@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.943,
+  "elapsed_sec": 7.825,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9128,
-    9128,
-    9128,
-    9128,
-    9128,
-    9128
+    66512,
+    66512,
+    66512,
+    66512,
+    66512,
+    66512
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.506412523678836,
+      0.5453902113574697
+    ],
+    "area": [
+      2208,
+      5677
+    ],
+    "meanEncodedLuma": [
+      126.36807173913041,
+      138.9086247349825
+    ],
+    "maxFrameLumaStep": 0.996727558357577,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.7987397921439545
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Đầu liền thân sâu, hàm và hàng răng nhìn rõ hơn. Dáng vây đuôi còn cứng và thiếu đốt tia, tỉ lệ mắt chưa so với mẫu. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 5,
-    "measured_reference_m": 5,
-    "bounds_xyz": [
-      1.923,
-      1.402,
-      5
+  "notes": "Miệng hướng lên, răng trước nổi trên khoang miệng tối. Vệt sáng hông liên tục tới đuôi, dưới nắp mang vẫn rõ bóng. Đuôi đảo ngang trong khung. Tia vây mảnh khó thấy ở cỡ nhỏ.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV048.jpg",
+  "rounds": [
+    "6,375 s ghép mắt sát sọ, dựng nắp mang, dịch vây lưng ra sau và thêm răng nanh. Phép đo khe chóp âm −0,00301",
+    "7,825 s mở góc hàm tối thiểu lên 0,369 rad và kiểm lại"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "d3f03a48533e9e1790a93dd04c1578b929dd1cef29ffc37b7cb5345b992fb8ee",
+    "mean_luma_0_12_23": [
+      71.166,
+      73.829,
+      74.554
     ],
-    "bound_units": "m",
-    "sampled_length_projection": [
-      4.991,
-      5.01
-    ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.2988,
+    "pixels_luma_lt_3": 58,
+    "pixels_any_channel_ge_250": 0
+  }
 }

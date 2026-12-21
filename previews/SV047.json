@@ -3,44 +3,77 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 1.054,
+  "elapsed_sec": 8.788,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9642,
-    9642,
-    9642,
-    9642,
-    9642,
-    9642
+    65606,
+    65606,
+    65606,
+    65606,
+    65606,
+    65606
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5005356369345813,
+      0.5513898615915926
+    ],
+    "area": [
+      2108,
+      4409
+    ],
+    "meanEncodedLuma": [
+      121.68691020599302,
+      131.69227259802733
+    ],
+    "maxFrameLumaStep": 0.6813952742531626,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8157977986605732
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 6,
-    "Tỉ lệ quy ước": 6,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Đưa cuộn răng vào khớp hàm dưới thay cuộn lộ dưới mõm; nhìn hông vẫn chưa đọc đủ đường xoắn, dáng thân và vây là ngoại suy. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 5,
-    "measured_reference_m": 5,
-    "bounds_xyz": [
-      2.455,
-      1.415,
-      5
+  "notes": "Nhìn nghiêng thấy cung răng sáng trong vùng miệng sẫm. Ánh lưng dịu và bóng dưới vây giữ sắc xanh. Hàm và cung răng cùng quay, cần cận cảnh nếu muốn chỉ từng răng.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV047.jpg",
+  "rounds": [
+    "5,957 s đưa 117 chóp về một hàng giữa hàm dưới, vây đuôi trên dài hơn dưới",
+    "8,788 s nối các chóp lộ bằng chân xoắn để tránh cảm giác răng rời"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "54687ae0ac82952573bd1c12b8f5449f1aaf2beddeff2858ffed6a2b0d2ce325",
+    "mean_luma_0_12_23": [
+      70.315,
+      71.771,
+      72.162
     ],
-    "bound_units": "m",
-    "sampled_length_projection": [
-      4.989,
-      5.008
-    ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.1718,
+    "pixels_luma_lt_3": 3,
+    "pixels_any_channel_ge_250": 0
+  }
 }

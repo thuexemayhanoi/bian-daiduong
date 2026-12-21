@@ -3,40 +3,76 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.631,
+  "elapsed_sec": 6.839,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    9536,
-    9536,
-    9536,
-    9536,
-    9536,
-    9536
+    61040,
+    61040,
+    61040,
+    61040,
+    61040,
+    61040
   ],
-  "visual_review": "Chưa đạt",
-  "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
-  },
-  "notes": "Đầu/hàm liền với cổ và thân, bốn vây có độ dày. Khoang hàm còn đơn giản, nền và bóng chưa tự nhiên; hình dạng phần mềm ngoại suy. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": 10,
-    "measured_reference_m": 10,
-    "reference_x_m": 6.539,
-    "reference_y_m": 1.587,
-    "sampled_length_projection_m": [
-      9.994,
-      10
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
     ],
-    "validation": "Vật thể dựng được chuẩn hóa tới mốc danh định; không phải số đo của mẫu hóa thạch."
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.4806198570165537,
+      0.5636476722970747
+    ],
+    "area": [
+      2248,
+      4439
+    ],
+    "meanEncodedLuma": [
+      104.88907976782762,
+      115.77750805320409
+    ],
+    "maxFrameLumaStep": 1.0538930037522078,
+    "highlightFraction": [
+      0,
+      0
+    ]
   },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8194184461446069
+  },
+  "visual_review": "Đạt",
+  "scores": {
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
+  },
+  "notes": "Mõm và hai dải răng tách rõ trên nền miệng tối. Ánh xiên trên cổ, bụng chuyển màu dưới vây. Cặp sau quạt trễ, che một phần đuôi khi nhìn ngang. Răng nhỏ ở góc xa.",
+  "not_applicable": "Kiến trúc và bóng tiếp xúc đáy N/A vì đang bơi trong cột nước. CGI tái dựng, màu và mô mềm giả định.",
+  "before": "../docs/qa/before/SV046.jpg",
+  "rounds": [
+    "6,839 s mở rộng hộp sọ, hạ cổ, làm mặt ngoài răng dẹt, quạt hai cặp chi lệch pha và dời thước"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "b441655e3c70c05cb7a17a773da669ee7f450a6076e1cc0f8cbe49a3cc476f78",
+    "mean_luma_0_12_23": [
+      69.23,
+      69.931,
+      70.967
+    ],
+    "max_mean_luma_step": 0.1504,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }
