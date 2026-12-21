@@ -1,0 +1,1392 @@
+{
+  "id": "BD-L012",
+  "title": "Cá mập mang xếp: Dáng vẻ như sinh vật thời cổ đại",
+  "duration": 660,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.1496491286975792,
+  "srt_cues": 181,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một bóng dáng khác thường",
+      "start": 0.0,
+      "end": 64.53333333333333,
+      "start_frame": 0,
+      "end_frame": 1936
+    },
+    {
+      "id": "c01",
+      "title": "Nhận dạng qua đường nét cơ thể",
+      "start": 64.53333333333333,
+      "end": 123.26666666666667,
+      "start_frame": 1936,
+      "end_frame": 3698
+    },
+    {
+      "id": "c02",
+      "title": "Sáu nếp mang và tên gọi",
+      "start": 123.26666666666667,
+      "end": 180.3,
+      "start_frame": 3698,
+      "end_frame": 5409
+    },
+    {
+      "id": "c03",
+      "title": "Chiếc miệng và bộ răng ba chóp",
+      "start": 180.3,
+      "end": 239.6,
+      "start_frame": 5409,
+      "end_frame": 7188
+    },
+    {
+      "id": "c04",
+      "title": "Sườn dốc dưới vùng sáng",
+      "start": 239.6,
+      "end": 299.6666666666667,
+      "start_frame": 7188,
+      "end_frame": 8990
+    },
+    {
+      "id": "c05",
+      "title": "Chuyển động của một cơ thể thuôn dài",
+      "start": 299.6666666666667,
+      "end": 358.6,
+      "start_frame": 8990,
+      "end_frame": 10758
+    },
+    {
+      "id": "c06",
+      "title": "Những dấu vết trong dạ dày",
+      "start": 358.6,
+      "end": 416.46666666666664,
+      "start_frame": 10758,
+      "end_frame": 12494
+    },
+    {
+      "id": "c07",
+      "title": "Từ chiếc răng đến giả thuyết săn mồi",
+      "start": 416.46666666666664,
+      "end": 474.3333333333333,
+      "start_frame": 12494,
+      "end_frame": 14230
+    },
+    {
+      "id": "c08",
+      "title": "Vòng đời chậm và dữ liệu sinh sản",
+      "start": 474.3333333333333,
+      "end": 534.2666666666667,
+      "start_frame": 14230,
+      "end_frame": 16028
+    },
+    {
+      "id": "c09",
+      "title": "Một dòng dõi mang nhiều nét cổ",
+      "start": 534.2666666666667,
+      "end": 592.5666666666667,
+      "start_frame": 16028,
+      "end_frame": 17777
+    },
+    {
+      "id": "c10",
+      "title": "Điều đã biết và điều chưa biết",
+      "start": 592.5666666666667,
+      "end": 660.0,
+      "start_frame": 17777,
+      "end_frame": 19800
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 10.825375,
+      "text": "Trong vùng nước mà ánh sáng mặt trời đã yếu đi, một sinh vật dài như lươn bơi ngang qua màn đêm. Thoạt nhìn, nó giống một con rắn biển hơn một con cá mập."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 11.237354166666666,
+      "end": 17.643729166666667,
+      "text": "Nhưng khi quan sát chiếc đầu, chúng ta bắt gặp một bộ miệng rộng, nhiều chiếc răng nhỏ sắc và những nếp mang nổi rõ bao quanh phần cổ của con vật."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 18.05570833333333,
+      "end": 27.17139583333333,
+      "text": "Đó là cá mập mang xếp, một cá mập đang tồn tại trong đại dương ngày nay. Nó có tên khoa học là Chlamydoselachus anguineus, được mô tả từ năm một nghìn tám trăm tám mươi tư."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 27.583375,
+      "end": 34.27372916666667,
+      "text": "Vì hình dáng khác lạ, loài này đôi khi được gọi là hóa thạch sống. Cách gọi ấy có thể gợi tò mò, nhưng không đồng nghĩa với một sinh vật không hề tiến hóa."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 34.68570833333333,
+      "end": 41.79452083333333,
+      "text": "Trong phim, chúng ta sẽ khám phá đặc điểm nhận dạng của cá, ý nghĩa của những nếp mang, bộ răng đặc biệt và những dữ kiện nghiên cứu về đời sống của nó."
+    },
+    {
+      "id": "l005",
+      "chapter": "c00",
+      "start": 42.2065,
+      "end": 49.17610416666667,
+      "text": "Tất cả cảnh động vật ở đây là hình dựng ba chiều minh họa. Đó không phải hình ghi tại môi trường tự nhiên, và chuyển động chưa được hiệu chỉnh theo từng cá thể thực."
+    },
+    {
+      "id": "l006",
+      "chapter": "c00",
+      "start": 49.58808333333333,
+      "end": 56.768875,
+      "text": "Bên cạnh hình ảnh mô phỏng, những thẻ thông tin sẽ chỉ rõ nguồn từ bảo tàng và các nghiên cứu khoa học. Chúng ta sẽ phân biệt dữ kiện, suy luận và những khoảng trống."
+    },
+    {
+      "id": "l007",
+      "chapter": "c00",
+      "start": 57.18085416666667,
+      "end": 63.525125,
+      "text": "Câu hỏi đầu tiên rất đơn giản. Vì sao một thành viên của nhóm cá mập lại mang một cơ thể dài, nhỏ và một cái miệng đặt ở ngay phía trước như vậy?"
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 65.525125,
+      "end": 71.65185416666667,
+      "text": "Hãy nhìn con cá từ bên cạnh. Khác với hình bóng cá mập trắng quen thuộc, phần thân ở đây thuôn dài, bề ngang nhỏ và uốn dần về phía đuôi."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 72.06383333333333,
+      "end": 79.23210416666667,
+      "text": "Bảo tàng Australia mô tả con trưởng thành có thể đạt chiều dài khoảng hai mét. Kích thước bản dựng chỉ để minh họa, không đại diện cho tất cả cá thể ngoài tự nhiên."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 79.64408333333333,
+      "end": 85.97341666666667,
+      "text": "Da có màu nâu hoặc xám sẫm. Với môi trường thiếu ánh sáng, màu sắc mà máy quay ghi được còn phụ thuộc vào nguồn đèn và khoảng cách đến con vật."
+    },
+    {
+      "id": "l011",
+      "chapter": "c01",
+      "start": 86.38539583333333,
+      "end": 93.07558333333333,
+      "text": "Cá mập mang xếp chỉ có một vây lưng nằm lùi về phần sau cơ thể. Hai vây ngực khá nhỏ, cùng các vây khác tạo nên đường nét đặc trưng khi nhìn nghiêng."
+    },
+    {
+      "id": "l012",
+      "chapter": "c01",
+      "start": 93.4875625,
+      "end": 100.5964375,
+      "text": "Vây hậu môn cũng nằm gần phía sau, còn đuôi có phần thùy dưới rất yếu. Những dấu hiệu này giúp nhận ra nó, chứ không chỉ dựa vào cảm giác giống con lươn."
+    },
+    {
+      "id": "l013",
+      "chapter": "c01",
+      "start": 101.00841666666666,
+      "end": 107.55629166666667,
+      "text": "Chiếc miệng nằm ở cuối đầu và mở được rộng. Điều đó khác với vị trí miệng lùi dưới mõm ở nhiều cá mập khác, mặc dù vẫn có nhiều ngoại lệ trong nhóm."
+    },
+    {
+      "id": "l014",
+      "chapter": "c01",
+      "start": 107.96827083333334,
+      "end": 114.45097916666667,
+      "text": "Cá mập là động vật có xương sống thuộc nhóm cá sụn. Hình dáng dài và chuyển động uốn thân không biến loài này thành rắn hay một loài lươn thực sự."
+    },
+    {
+      "id": "l015",
+      "chapter": "c01",
+      "start": 114.86295833333334,
+      "end": 122.25547916666666,
+      "text": "Khi các đặc điểm được xem cùng nhau, hình thái trở thành một bộ nhận diện. Chỉ một chi tiết riêng lẻ, như hình dáng thân dài, không đủ để xác định chính xác loài."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 124.25547916666666,
+      "end": 130.3205,
+      "text": "Tên cá mập mang xếp xuất phát từ bộ mang nổi bật. Ở mỗi bên đầu, có sáu khe mang với phần mô bao quanh trông như những dải xếp nếp."
+    },
+    {
+      "id": "l017",
+      "chapter": "c02",
+      "start": 130.73247916666668,
+      "end": 136.854375,
+      "text": "Nhiều cá mập quen thuộc có năm cặp khe mang. Nhưng không phải tất cả đều như vậy, và việc đếm khe mang cần được kết hợp với những đặc điểm khác."
+    },
+    {
+      "id": "l018",
+      "chapter": "c02",
+      "start": 137.26635416666667,
+      "end": 144.0255625,
+      "text": "Ở cá mập mang xếp, đầu dưới của cặp khe mang đầu tiên nối qua bên dưới cổ. Đặc điểm này khiến viền mang trông như một chiếc cổ áo có nếp gấp."
+    },
+    {
+      "id": "l019",
+      "chapter": "c02",
+      "start": 144.43754166666668,
+      "end": 150.63885416666668,
+      "text": "Trên hình cận cảnh, hãy chú ý vùng đầu và chỗ tiếp nối giữa thân với vây ngực. Các nếp mang nằm phía trước vây ngực, chứ không trải trên toàn bộ thân."
+    },
+    {
+      "id": "l020",
+      "chapter": "c02",
+      "start": 151.05083333333334,
+      "end": 157.59860416666666,
+      "text": "Mang đảm nhiệm trao đổi khí giữa cơ thể và nước. Các dải xếp mà chúng ta nhìn từ ngoài không cho phép đánh giá chính xác cấu trúc nhỏ bên trong mang."
+    },
+    {
+      "id": "l021",
+      "chapter": "c02",
+      "start": 158.01058333333333,
+      "end": 164.48789583333334,
+      "text": "Mô hình ba chiều chỉ thể hiện vị trí tương đối và sáu cặp khe. Màu viền và độ dày mang được cách điệu để người xem dễ nhận thấy trong ánh sáng yếu."
+    },
+    {
+      "id": "l022",
+      "chapter": "c02",
+      "start": 164.899875,
+      "end": 171.5781875,
+      "text": "Một loài cá mập khác cũng có sáu khe mang không nhất thiết có quan hệ gần đến mức thuộc cùng loài. Số khe chỉ là một trong nhiều dấu hiệu giải phẫu."
+    },
+    {
+      "id": "l023",
+      "chapter": "c02",
+      "start": 171.99016666666665,
+      "end": 179.31125,
+      "text": "Khi một con vật được đưa từ độ sâu lên, hình dáng mô mềm và màu sắc cũng có thể khác đi. Việc đối chiếu mẫu bảo tàng với quan sát sống vì thế rất quan trọng."
+    },
+    {
+      "id": "l024",
+      "chapter": "c03",
+      "start": 181.31125,
+      "end": 187.51377083333333,
+      "text": "Bây giờ máy quay tiến gần hơn vào đầu cá. Miệng của nó có thể mở rộng và các hàng răng nhỏ tạo ra hình ảnh rất khác một hàm cá mập lớn."
+    },
+    {
+      "id": "l025",
+      "chapter": "c03",
+      "start": 187.92575,
+      "end": 194.5405,
+      "text": "Theo Bảo tàng Australia, những chiếc răng có ba chóp dài. Giữa các chóp lớn còn có những chóp rất nhỏ ở đáy, tạo nên một cấu trúc đặc biệt."
+    },
+    {
+      "id": "l026",
+      "chapter": "c03",
+      "start": 194.95247916666668,
+      "end": 201.77779166666667,
+      "text": "Đây là dấu hiệu quan trọng để phân biệt cá mập mang xếp. Khi quan sát hình răng, hãy nhớ rằng các chóp thuộc cùng một chiếc răng, không phải ba chiếc tách rời."
+    },
+    {
+      "id": "l027",
+      "chapter": "c03",
+      "start": 202.18977083333334,
+      "end": 209.36395833333333,
+      "text": "Các răng dọc mép hàm dần được thay bằng những răng ở phía sau. Sự thay thế răng là một phần của đời sống cá mập và cần phân biệt với hành vi cắn mồi."
+    },
+    {
+      "id": "l028",
+      "chapter": "c03",
+      "start": 209.7759375,
+      "end": 216.53420833333334,
+      "text": "Một hàm rộng cùng nhiều chóp nhọn gợi khả năng giữ con mồi mềm hoặc trơn. Tuy nhiên, hình dạng răng không thể cho biết toàn bộ cách thức săn mồi ngoài tự nhiên."
+    },
+    {
+      "id": "l029",
+      "chapter": "c03",
+      "start": 216.9461875,
+      "end": 223.7041875,
+      "text": "Chẳng hạn, một vết vỡ hay mòn trên răng của mẫu vật có thể mang nhiều nguyên nhân. Muốn giải thích hành vi cần thêm dữ liệu quan sát và thành phần thức ăn."
+    },
+    {
+      "id": "l030",
+      "chapter": "c03",
+      "start": 224.11616666666666,
+      "end": 231.2199375,
+      "text": "Trong sơ đồ, ba chóp lớn được tách rõ bằng màu sáng. Chúng ta không dùng sơ đồ để mô tả số răng chính xác, lực cắn hay độ mở hàm đo trên mẫu thật."
+    },
+    {
+      "id": "l031",
+      "chapter": "c03",
+      "start": 231.63191666666665,
+      "end": 238.59827083333334,
+      "text": "Có một khác biệt cần nhớ với cá mập yêu tinh ở phim trước. Bộ răng ba chóp và miệng đầu mút của cá mập mang xếp không chứng minh một cú phóng hàm tương tự."
+    },
+    {
+      "id": "l032",
+      "chapter": "c04",
+      "start": 240.59827083333334,
+      "end": 247.4996875,
+      "text": "Cá mập mang xếp xuất hiện rải rác ở nhiều vùng đại dương. Bảo tàng Australia ghi nhận nước ngoài thềm lục địa và sườn lục địa là những môi trường quan trọng."
+    },
+    {
+      "id": "l033",
+      "chapter": "c04",
+      "start": 247.91166666666666,
+      "end": 255.08729166666666,
+      "text": "Các tài liệu mô tả phạm vi sâu khác nhau, một phần do nguồn dữ liệu và vùng khảo sát không giống nhau. Không nên coi một con số là ranh giới tuyệt đối."
+    },
+    {
+      "id": "l034",
+      "chapter": "c04",
+      "start": 255.49927083333333,
+      "end": 263.2276875,
+      "text": "Theo trang tổng hợp của Bảo tàng Australia, phần lớn ghi nhận thường ở khoảng năm trăm đến một nghìn mét, trong phạm vi rộng hơn từ khoảng một trăm hai mươi đến một nghìn năm trăm mét."
+    },
+    {
+      "id": "l035",
+      "chapter": "c04",
+      "start": 263.63966666666664,
+      "end": 270.11847916666665,
+      "text": "Ở những độ sâu ấy, môi trường không giống mặt biển sáng. Ánh sáng tự nhiên suy giảm mạnh, còn ánh sáng từ thiết bị quan sát chỉ làm lộ một vùng nhỏ."
+    },
+    {
+      "id": "l036",
+      "chapter": "c04",
+      "start": 270.53045833333334,
+      "end": 276.87427083333336,
+      "text": "Mẫu cá do bảo tàng lưu giữ được thu ngoài khơi Eden, bang New South Wales, ở độ sâu bốn trăm mét vào năm một nghìn chín trăm chín mươi tám."
+    },
+    {
+      "id": "l037",
+      "chapter": "c04",
+      "start": 277.28625,
+      "end": 284.17941666666667,
+      "text": "Đó là thông tin của một cá thể cụ thể, không phải dấu hiệu tất cả cá mập mang xếp sống đúng ở độ sâu ấy. Những ghi nhận khác nhau bổ sung bức tranh chung."
+    },
+    {
+      "id": "l038",
+      "chapter": "c04",
+      "start": 284.5913958333333,
+      "end": 291.2161875,
+      "text": "Những sườn dốc có đá, khe và khoảng nước phía trên đáy. Phim minh họa môi trường như vậy, nhưng địa hình không dựa trên bản đồ một điểm thu mẫu đã đo."
+    },
+    {
+      "id": "l039",
+      "chapter": "c04",
+      "start": 291.6281666666667,
+      "end": 298.65264583333334,
+      "text": "Sự phân bố rải rác của các ghi nhận không trực tiếp cho biết mật độ cá. Khi nơi nào ít được khảo sát, khoảng trống trên bản đồ có thể phản ánh thiếu quan sát."
+    },
+    {
+      "id": "l040",
+      "chapter": "c05",
+      "start": 300.65264583333334,
+      "end": 306.9248125,
+      "text": "Khi máy quay đi theo bên cạnh, thân cá uốn nhẹ, và phần đuôi thay đổi hướng. Các vây giúp tạo ổn định hình ảnh trong lúc cơ thể tiến qua làn nước."
+    },
+    {
+      "id": "l041",
+      "chapter": "c05",
+      "start": 307.33679166666667,
+      "end": 313.7446458333333,
+      "text": "Dạng thân kéo dài có thể tạo điều kiện cho các chuyển động uốn khác với cá mập thân dày. Nhưng đây là suy luận từ hình thái chứ không phải tốc độ đo được."
+    },
+    {
+      "id": "l042",
+      "chapter": "c05",
+      "start": 314.156625,
+      "end": 320.8400833333333,
+      "text": "Ở các cảnh minh họa, biên độ chuyển động được giảm để làm rõ đường nét và nếp mang. Không nên dùng nhịp bơi trong phim để đo vận tốc thật của loài."
+    },
+    {
+      "id": "l043",
+      "chapter": "c05",
+      "start": 321.2520625,
+      "end": 328.56547916666665,
+      "text": "Động vật sống có thể thay đổi tư thế theo môi trường, sức khỏe và tương tác với thiết bị quan sát. Một cá thể vừa bị bắt không nhất thiết bơi như khi kiếm ăn."
+    },
+    {
+      "id": "l044",
+      "chapter": "c05",
+      "start": 328.97745833333335,
+      "end": 336.0137916666667,
+      "text": "Việc thu hình trực tiếp ở biển sâu là một thách thức. Máy quay phải hoạt động dưới áp lực lớn, ánh sáng có giới hạn, còn con vật có thể nhanh chóng rời khung."
+    },
+    {
+      "id": "l045",
+      "chapter": "c05",
+      "start": 336.42577083333333,
+      "end": 343.0420833333333,
+      "text": "Một cảnh quay dài từ một góc giúp quan sát quan hệ giữa đầu, thân, vây và đuôi. Nhiều ảnh chụp riêng lẻ có thể bỏ lỡ những thay đổi trong tư thế."
+    },
+    {
+      "id": "l046",
+      "chapter": "c05",
+      "start": 343.4540625,
+      "end": 350.145375,
+      "text": "Chính vì thế, mô hình này gồm nhiều góc nhìn và các chuyển động thực trong không gian ba chiều. Nó hỗ trợ hình dung nhưng không thay cho dữ liệu định lượng."
+    },
+    {
+      "id": "l047",
+      "chapter": "c05",
+      "start": 350.55735416666664,
+      "end": 357.5893125,
+      "text": "Loài cá có thể kiếm ăn ở phần nước gần đáy hoặc những nơi có con mồi phù hợp. Muốn biết cách nó di chuyển khi săn, cần thêm quan sát tự nhiên có hệ thống."
+    },
+    {
+      "id": "l048",
+      "chapter": "c06",
+      "start": 359.5893125,
+      "end": 366.4124375,
+      "text": "Một nghiên cứu của Kubota và cộng sự công bố năm một nghìn chín trăm chín mươi mốt phân tích thức ăn của cá mập mang xếp ở vịnh Suruga, Nhật Bản."
+    },
+    {
+      "id": "l049",
+      "chapter": "c06",
+      "start": 366.82441666666665,
+      "end": 373.08535416666666,
+      "text": "Tổng cộng một trăm ba mươi chín mẫu vật được thu từ các đợt đánh bắt không chủ đích trong khoảng năm một nghìn chín trăm tám mươi tư đến tám mươi tám."
+    },
+    {
+      "id": "l050",
+      "chapter": "c06",
+      "start": 373.49733333333336,
+      "end": 380.11477083333335,
+      "text": "Trong các dạ dày có thức ăn, nhóm động vật chân đầu mười tay xuất hiện với tần suất sáu mươi phẩy năm phần trăm, còn cá là mười phẩy năm phần trăm."
+    },
+    {
+      "id": "l051",
+      "chapter": "c06",
+      "start": 380.52675,
+      "end": 387.3503125,
+      "text": "Hai con số đó là tần suất xuất hiện trong nhóm dạ dày có thức ăn, không phải tỷ trọng khối lượng bữa ăn, cũng không phải tỷ lệ thành công khi đi săn."
+    },
+    {
+      "id": "l052",
+      "chapter": "c06",
+      "start": 387.76229166666667,
+      "end": 394.378125,
+      "text": "Các nhà nghiên cứu nhận thấy nhiều phần con mồi đã tiêu hóa đến mức khó nhận dạng bằng hình dạng. Với động vật chân đầu, những chiếc mỏ còn lại hỗ trợ nhận diện."
+    },
+    {
+      "id": "l053",
+      "chapter": "c06",
+      "start": 394.79010416666665,
+      "end": 400.35785416666664,
+      "text": "Nghiên cứu ghi nhận mồi thuộc các môi trường nước khác nhau, gồm cả nhóm thường ở tầng sâu và nhóm thường sống trong vùng nước phía trên."
+    },
+    {
+      "id": "l054",
+      "chapter": "c06",
+      "start": 400.76983333333334,
+      "end": 407.8115625,
+      "text": "Kết quả cho thấy việc lấy mẫu nhiều cá thể có thể tiết lộ điều mà một đoạn phim đơn lẻ không cho biết. Tuy nhiên, nghiên cứu vẫn chỉ đại diện cho mẫu thu."
+    },
+    {
+      "id": "l055",
+      "chapter": "c06",
+      "start": 408.2235416666667,
+      "end": 415.4613125,
+      "text": "Trong cảnh con mồi xuất hiện, những con mực nhỏ là mô hình không định danh. Chúng chỉ giúp hình dung nhóm thức ăn đã ghi nhận, không phải tái hiện một lần săn thực."
+    },
+    {
+      "id": "l056",
+      "chapter": "c07",
+      "start": 417.4613125,
+      "end": 423.9390625,
+      "text": "Khi con mồi ở gần, một cái miệng lớn và răng nhiều chóp có thể hỗ trợ giữ nó lại. Đây là một cách giải thích hợp lý dựa vào hình dạng bộ hàm."
+    },
+    {
+      "id": "l057",
+      "chapter": "c07",
+      "start": 424.3510416666667,
+      "end": 431.1840208333333,
+      "text": "Điều này không có nghĩa cá mập mang xếp chỉ dùng một chiến thuật duy nhất. Thành phần thức ăn và điều kiện sống có thể thay đổi giữa các vùng và cá thể."
+    },
+    {
+      "id": "l058",
+      "chapter": "c07",
+      "start": 431.596,
+      "end": 438.3435,
+      "text": "Có giả thuyết hình ảnh loài cá dài này có thể uốn thân và lao về phía con mồi. Nhưng các giả thuyết đó không tự biến thành hành vi đã được ghi hình."
+    },
+    {
+      "id": "l059",
+      "chapter": "c07",
+      "start": 438.75547916666665,
+      "end": 444.87952083333334,
+      "text": "Để đánh giá một chiến thuật săn, người nghiên cứu cần nhìn thấy giai đoạn tìm mồi, tiếp cận, bắt giữ và xử lý con mồi, trong hoàn cảnh phù hợp."
+    },
+    {
+      "id": "l060",
+      "chapter": "c07",
+      "start": 445.2915,
+      "end": 451.5666875,
+      "text": "Một mẫu dạ dày có mực chỉ cho thấy con cá đã ăn mực. Nó không chứng minh mực bị truy đuổi, phục kích, hay bắt ở tình huống đặc biệt nào."
+    },
+    {
+      "id": "l061",
+      "chapter": "c07",
+      "start": 451.97866666666664,
+      "end": 458.4534791666667,
+      "text": "Vì vậy đoạn phim chỉ mô tả cá và con mồi trong cùng môi trường minh họa, không trình bày một cú đớp chính xác hoặc khẳng định cách săn đã được chứng minh."
+    },
+    {
+      "id": "l062",
+      "chapter": "c07",
+      "start": 458.8654583333333,
+      "end": 466.03877083333333,
+      "text": "Chúng ta nên phân biệt bằng chứng về thức ăn với bằng chứng về phương thức săn. Khoảng cách giữa hai điều đó là phần thú vị của nghiên cứu sinh vật biển sâu."
+    },
+    {
+      "id": "l063",
+      "chapter": "c07",
+      "start": 466.45075,
+      "end": 473.3495833333333,
+      "text": "Những câu hỏi còn bỏ ngỏ có thể dẫn đến cách thiết kế chuyến khảo sát sau, chẳng hạn lựa chọn góc quay ít gây xáo trộn để theo dõi lâu hơn một cá thể."
+    },
+    {
+      "id": "l064",
+      "chapter": "c08",
+      "start": 475.3495833333333,
+      "end": 482.45952083333333,
+      "text": "Một nghiên cứu khác tại vịnh Suruga do Tanaka và cộng sự công bố năm một nghìn chín trăm chín mươi phân tích hai trăm sáu mươi tư mẫu cá mập mang xếp."
+    },
+    {
+      "id": "l065",
+      "chapter": "c08",
+      "start": 482.8715,
+      "end": 489.49145833333336,
+      "text": "Nhiều mẫu trong nghiên cứu đã trưởng thành. Kết quả cho thấy chiều dài thành thục ở cá đực và cá cái có sự khác nhau trong nhóm cá thể được khảo sát."
+    },
+    {
+      "id": "l066",
+      "chapter": "c08",
+      "start": 489.9034375,
+      "end": 496.9398541666667,
+      "text": "Cá con phát triển bên trong cơ thể mẹ. Nghiên cứu ghi nhận số con mỗi lứa từ hai đến mười, trung bình sáu, và chiều dài sơ sinh khoảng năm mươi lăm xen ti mét."
+    },
+    {
+      "id": "l067",
+      "chapter": "c08",
+      "start": 497.35183333333333,
+      "end": 503.68983333333335,
+      "text": "Những số liệu này nói về mẫu nghiên cứu ở Nhật Bản. Các nơi khác có thể cho kết quả khác vì cách thu mẫu, kích thước cá và điều kiện môi trường."
+    },
+    {
+      "id": "l068",
+      "chapter": "c08",
+      "start": 504.1018125,
+      "end": 511.0675,
+      "text": "Các tác giả nhận thấy phôi phát triển chậm. Họ ước tính thời gian mang thai có thể kéo dài ít nhất ba năm rưỡi dựa trên các chỉ dấu mà họ khảo sát."
+    },
+    {
+      "id": "l069",
+      "chapter": "c08",
+      "start": 511.4794791666667,
+      "end": 518.0287291666667,
+      "text": "Cụm từ ước tính có ý nghĩa quan trọng. Đây không phải đồng hồ ghi trọn một lần mang thai trong môi trường tự nhiên, càng không phải thời hạn cố định mọi cá mẹ."
+    },
+    {
+      "id": "l070",
+      "chapter": "c08",
+      "start": 518.4407083333333,
+      "end": 525.9705625,
+      "text": "Sinh sản chậm có thể làm cho quá trình phục hồi quần thể sau tác động kéo dài trở nên khó khăn hơn. Để đánh giá chính xác vẫn cần dữ liệu về sống sót và sinh sản."
+    },
+    {
+      "id": "l071",
+      "chapter": "c08",
+      "start": 526.3825416666666,
+      "end": 533.277875,
+      "text": "Đó là lý do những mẫu vật được ghi chép cẩn thận mang giá trị lâu dài. Chúng không chỉ giúp nhận diện loài mà còn cho phép đặt những câu hỏi về vòng đời."
+    },
+    {
+      "id": "l072",
+      "chapter": "c09",
+      "start": 535.277875,
+      "end": 542.0994375,
+      "text": "Tên khoa học của cá mập mang xếp được gắn với mô tả của Garman năm một nghìn tám trăm tám mươi tư. Nhưng thời điểm mô tả không phải thời điểm loài xuất hiện."
+    },
+    {
+      "id": "l073",
+      "chapter": "c09",
+      "start": 542.5114166666667,
+      "end": 548.8511041666667,
+      "text": "Các đặc điểm như sáu cặp khe mang, đuôi và bộ răng khác biệt khiến cá thường được dùng để minh họa sự đa dạng hình thái trong lịch sử của cá mập."
+    },
+    {
+      "id": "l074",
+      "chapter": "c09",
+      "start": 549.2630833333334,
+      "end": 555.0516458333333,
+      "text": "Gọi nó là hóa thạch sống chỉ là một cách nói gợi hình. Loài đang sống không phải bản sao bất biến của cá thể sống cách đây hàng triệu năm."
+    },
+    {
+      "id": "l075",
+      "chapter": "c09",
+      "start": 555.463625,
+      "end": 562.6275833333333,
+      "text": "Mọi dòng dõi đều tiếp tục trải qua biến đổi di truyền và chịu những tác động của môi trường. Một số đặc điểm có thể được giữ lại, những đặc điểm khác thay đổi."
+    },
+    {
+      "id": "l076",
+      "chapter": "c09",
+      "start": 563.0395625,
+      "end": 569.1679791666667,
+      "text": "Bảo tàng Australia cũng ghi nhận một loài cá mập mang xếp khác được mô tả vào năm hai nghìn không trăm linh chín ngoài vùng biển miền nam châu Phi."
+    },
+    {
+      "id": "l077",
+      "chapter": "c09",
+      "start": 569.5799583333334,
+      "end": 576.265875,
+      "text": "Điều ấy nhắc rằng nhóm cá mập mang xếp không chỉ có một dạng duy nhất. Cần xét phân loại và dữ liệu của từng loài trước khi chuyển một kết luận sang loài khác."
+    },
+    {
+      "id": "l078",
+      "chapter": "c09",
+      "start": 576.6778541666666,
+      "end": 583.8522291666667,
+      "text": "Một chiếc răng hóa thạch, dù có hình dạng phù hợp, không cho chúng ta thấy toàn bộ màu da, đường bơi hay hành vi sinh sản của động vật đã sống trong quá khứ."
+    },
+    {
+      "id": "l079",
+      "chapter": "c09",
+      "start": 584.2642083333334,
+      "end": 591.5768541666666,
+      "text": "Do đó, phim không gán niên đại cổ đại cố định cho cá thể hiện đại. Sự kết hợp giữa nghiên cứu mẫu vật, phân loại và hóa thạch mới làm rõ lịch sử dòng dõi."
+    },
+    {
+      "id": "l080",
+      "chapter": "c10",
+      "start": 593.5768541666666,
+      "end": 600.4134166666666,
+      "text": "Cá mập mang xếp là một minh chứng cho sự đa dạng của đại dương. Một cơ thể không giống hình ảnh cá mập phổ biến vẫn mang những đặc điểm thích hợp để nhận diện."
+    },
+    {
+      "id": "l081",
+      "chapter": "c10",
+      "start": 600.8253958333333,
+      "end": 607.5127083333333,
+      "text": "Sáu cặp khe mang, miệng ở đầu mút và răng ba chóp là những dấu hiệu đáng nhớ. Chúng được mô tả qua mẫu vật và các nguồn chuyên môn về cá."
+    },
+    {
+      "id": "l082",
+      "chapter": "c10",
+      "start": 607.9246875,
+      "end": 614.0585,
+      "text": "Môi trường sườn lục địa, thức ăn gồm động vật chân đầu và cá, cùng kết quả nghiên cứu sinh sản giúp ta hình dung rõ hơn cuộc sống của loài."
+    },
+    {
+      "id": "l083",
+      "chapter": "c10",
+      "start": 614.4704791666667,
+      "end": 621.785875,
+      "text": "Nhưng cách cá săn mồi trong tự nhiên và sự thay đổi quần thể ở những nơi ít được khảo sát vẫn còn nhiều khoảng trống. Không nên lấp chúng bằng các chuyện giật gân."
+    },
+    {
+      "id": "l084",
+      "chapter": "c10",
+      "start": 622.1978541666666,
+      "end": 629.3710208333333,
+      "text": "Bảo tàng lưu giữ mẫu vật để người nghiên cứu có thể đối chiếu lại. Các công trình về thức ăn và sinh sản tại Nhật Bản đóng góp những dữ kiện có phạm vi rõ."
+    },
+    {
+      "id": "l085",
+      "chapter": "c10",
+      "start": 629.783,
+      "end": 636.6795416666666,
+      "text": "Các cảnh dựng trong phim đưa ta qua nhiều góc nhìn để hiểu hình thái. Chúng không phải dữ liệu thực địa, không dùng để đo vận tốc, lực cắn hoặc quy mô quần thể."
+    },
+    {
+      "id": "l086",
+      "chapter": "c10",
+      "start": 637.0915208333333,
+      "end": 643.9251666666667,
+      "text": "Nếu gặp một thông tin nói rằng cá này hoàn toàn không thay đổi qua thời gian, hãy hỏi bằng chứng là gì và đang nói về một đặc điểm hay cả dòng dõi."
+    },
+    {
+      "id": "l087",
+      "chapter": "c10",
+      "start": 644.3371458333334,
+      "end": 651.99975,
+      "text": "Khi bóng cá dần khuất trong làn nước tối, câu chuyện vẫn mở. Đại dương không cần quái vật huyền thoại để trở nên kỳ lạ; những sinh vật thật đã đủ để chúng ta khám phá."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.9,
+  "audio_seconds": 44.76083697699994,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "swim0",
+      "source": "swim0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 1936
+    },
+    {
+      "name": "chapter1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 1936,
+      "end_frame": 2056
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 2056,
+      "end_frame": 2296
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c01",
+      "start_frame": 2296,
+      "end_frame": 2536
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c01",
+      "start_frame": 2536,
+      "end_frame": 2776
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 2776,
+      "end_frame": 3016
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c01",
+      "start_frame": 3016,
+      "end_frame": 3256
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 3256,
+      "end_frame": 3496
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c01",
+      "start_frame": 3496,
+      "end_frame": 3698
+    },
+    {
+      "name": "chapter2",
+      "source": "gills0",
+      "chapter": "c02",
+      "start_frame": 3698,
+      "end_frame": 3818
+    },
+    {
+      "name": "gills1",
+      "source": "gills1",
+      "chapter": "c02",
+      "start_frame": 3818,
+      "end_frame": 4058
+    },
+    {
+      "name": "gills",
+      "source": "gills",
+      "chapter": "c02",
+      "start_frame": 4058,
+      "end_frame": 4298
+    },
+    {
+      "name": "gills2",
+      "source": "gills2",
+      "chapter": "c02",
+      "start_frame": 4298,
+      "end_frame": 4538
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c02",
+      "start_frame": 4538,
+      "end_frame": 4778
+    },
+    {
+      "name": "gills3",
+      "source": "gills3",
+      "chapter": "c02",
+      "start_frame": 4778,
+      "end_frame": 5018
+    },
+    {
+      "name": "gills",
+      "source": "gills",
+      "chapter": "c02",
+      "start_frame": 5018,
+      "end_frame": 5258
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c02",
+      "start_frame": 5258,
+      "end_frame": 5409
+    },
+    {
+      "name": "chapter3",
+      "source": "teeth0",
+      "chapter": "c03",
+      "start_frame": 5409,
+      "end_frame": 5529
+    },
+    {
+      "name": "teeth1",
+      "source": "teeth1",
+      "chapter": "c03",
+      "start_frame": 5529,
+      "end_frame": 5769
+    },
+    {
+      "name": "teeth",
+      "source": "teeth",
+      "chapter": "c03",
+      "start_frame": 5769,
+      "end_frame": 6009
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c03",
+      "start_frame": 6009,
+      "end_frame": 6249
+    },
+    {
+      "name": "teeth2",
+      "source": "teeth2",
+      "chapter": "c03",
+      "start_frame": 6249,
+      "end_frame": 6489
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c03",
+      "start_frame": 6489,
+      "end_frame": 6729
+    },
+    {
+      "name": "teeth3",
+      "source": "teeth3",
+      "chapter": "c03",
+      "start_frame": 6729,
+      "end_frame": 6969
+    },
+    {
+      "name": "teeth",
+      "source": "teeth",
+      "chapter": "c03",
+      "start_frame": 6969,
+      "end_frame": 7188
+    },
+    {
+      "name": "chapter4",
+      "source": "deep0",
+      "chapter": "c04",
+      "start_frame": 7188,
+      "end_frame": 7308
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c04",
+      "start_frame": 7308,
+      "end_frame": 7548
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c04",
+      "start_frame": 7548,
+      "end_frame": 7788
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c04",
+      "start_frame": 7788,
+      "end_frame": 8028
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c04",
+      "start_frame": 8028,
+      "end_frame": 8268
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c04",
+      "start_frame": 8268,
+      "end_frame": 8508
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c04",
+      "start_frame": 8508,
+      "end_frame": 8748
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c04",
+      "start_frame": 8748,
+      "end_frame": 8930
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c04",
+      "start_frame": 8930,
+      "end_frame": 8990
+    },
+    {
+      "name": "chapter5",
+      "source": "swim0",
+      "chapter": "c05",
+      "start_frame": 8990,
+      "end_frame": 9110
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c05",
+      "start_frame": 9110,
+      "end_frame": 9350
+    },
+    {
+      "name": "motion",
+      "source": "motion",
+      "chapter": "c05",
+      "start_frame": 9350,
+      "end_frame": 9590
+    },
+    {
+      "name": "swim2",
+      "source": "swim2",
+      "chapter": "c05",
+      "start_frame": 9590,
+      "end_frame": 9830
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c05",
+      "start_frame": 9830,
+      "end_frame": 10070
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c05",
+      "start_frame": 10070,
+      "end_frame": 10310
+    },
+    {
+      "name": "motion",
+      "source": "motion",
+      "chapter": "c05",
+      "start_frame": 10310,
+      "end_frame": 10550
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c05",
+      "start_frame": 10550,
+      "end_frame": 10758
+    },
+    {
+      "name": "chapter6",
+      "source": "feed0",
+      "chapter": "c06",
+      "start_frame": 10758,
+      "end_frame": 10878
+    },
+    {
+      "name": "feed1",
+      "source": "feed1",
+      "chapter": "c06",
+      "start_frame": 10878,
+      "end_frame": 11118
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c06",
+      "start_frame": 11118,
+      "end_frame": 11358
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c06",
+      "start_frame": 11358,
+      "end_frame": 11598
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c06",
+      "start_frame": 11598,
+      "end_frame": 11838
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c06",
+      "start_frame": 11838,
+      "end_frame": 12078
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c06",
+      "start_frame": 12078,
+      "end_frame": 12318
+    },
+    {
+      "name": "diet",
+      "source": "diet",
+      "chapter": "c06",
+      "start_frame": 12318,
+      "end_frame": 12494
+    },
+    {
+      "name": "chapter7",
+      "source": "feed1",
+      "chapter": "c07",
+      "start_frame": 12494,
+      "end_frame": 12614
+    },
+    {
+      "name": "hypothesis",
+      "source": "hypothesis",
+      "chapter": "c07",
+      "start_frame": 12614,
+      "end_frame": 12854
+    },
+    {
+      "name": "feed2",
+      "source": "feed2",
+      "chapter": "c07",
+      "start_frame": 12854,
+      "end_frame": 13094
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c07",
+      "start_frame": 13094,
+      "end_frame": 13334
+    },
+    {
+      "name": "hypothesis",
+      "source": "hypothesis",
+      "chapter": "c07",
+      "start_frame": 13334,
+      "end_frame": 13574
+    },
+    {
+      "name": "feed3",
+      "source": "feed3",
+      "chapter": "c07",
+      "start_frame": 13574,
+      "end_frame": 13814
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c07",
+      "start_frame": 13814,
+      "end_frame": 14054
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c07",
+      "start_frame": 14054,
+      "end_frame": 14230
+    },
+    {
+      "name": "chapter8",
+      "source": "side2",
+      "chapter": "c08",
+      "start_frame": 14230,
+      "end_frame": 14350
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c08",
+      "start_frame": 14350,
+      "end_frame": 14590
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c08",
+      "start_frame": 14590,
+      "end_frame": 14830
+    },
+    {
+      "name": "repro",
+      "source": "repro",
+      "chapter": "c08",
+      "start_frame": 14830,
+      "end_frame": 15070
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c08",
+      "start_frame": 15070,
+      "end_frame": 15310
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c08",
+      "start_frame": 15310,
+      "end_frame": 15550
+    },
+    {
+      "name": "swim3",
+      "source": "swim3",
+      "chapter": "c08",
+      "start_frame": 15550,
+      "end_frame": 15790
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c08",
+      "start_frame": 15790,
+      "end_frame": 16028
+    },
+    {
+      "name": "chapter9",
+      "source": "side3",
+      "chapter": "c09",
+      "start_frame": 16028,
+      "end_frame": 16148
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c09",
+      "start_frame": 16148,
+      "end_frame": 16388
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c09",
+      "start_frame": 16388,
+      "end_frame": 16628
+    },
+    {
+      "name": "history",
+      "source": "history",
+      "chapter": "c09",
+      "start_frame": 16628,
+      "end_frame": 16868
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c09",
+      "start_frame": 16868,
+      "end_frame": 17108
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c09",
+      "start_frame": 17108,
+      "end_frame": 17348
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c09",
+      "start_frame": 17348,
+      "end_frame": 17588
+    },
+    {
+      "name": "swim1",
+      "source": "swim1",
+      "chapter": "c09",
+      "start_frame": 17588,
+      "end_frame": 17777
+    },
+    {
+      "name": "chapter10",
+      "source": "hero2",
+      "chapter": "c10",
+      "start_frame": 17777,
+      "end_frame": 17897
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c10",
+      "start_frame": 17897,
+      "end_frame": 18137
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c10",
+      "start_frame": 18137,
+      "end_frame": 18377
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c10",
+      "start_frame": 18377,
+      "end_frame": 18617
+    },
+    {
+      "name": "gills1",
+      "source": "gills1",
+      "chapter": "c10",
+      "start_frame": 18617,
+      "end_frame": 18857
+    },
+    {
+      "name": "teeth0",
+      "source": "teeth0",
+      "chapter": "c10",
+      "start_frame": 18857,
+      "end_frame": 19097
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c10",
+      "start_frame": 19097,
+      "end_frame": 19337
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c10",
+      "start_frame": 19337,
+      "end_frame": 19577
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c10",
+      "start_frame": 19577,
+      "end_frame": 19800
+    }
+  ],
+  "source_plates": [
+    "deep0",
+    "deep2",
+    "feed0",
+    "feed1",
+    "feed2",
+    "feed3",
+    "gills0",
+    "gills1",
+    "gills2",
+    "gills3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "swim0",
+    "swim1",
+    "swim2",
+    "swim3",
+    "teeth0",
+    "teeth1",
+    "teeth2",
+    "teeth3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

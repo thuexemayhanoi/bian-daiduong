@@ -1,0 +1,95 @@
+{
+  "id": "BD-L012",
+  "sequence": 16,
+  "delivery_batch": 4,
+  "title": "Cá mập mang xếp: Dáng vẻ như sinh vật thời cổ đại",
+  "duration_seconds": 660,
+  "description": "Cá mập mang xếp có thân dài, sáu cặp khe mang và bộ răng ba chóp. Khám phá cá mập mang xếp Chlamydoselachus anguineus, hình thái, môi trường sườn lục địa, nghiên cứu thức ăn và sinh sản tại vịnh Suruga, cùng ý nghĩa và giới hạn của cách gọi hóa thạch sống. CGI minh họa, không phải tư liệu thực địa. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "cá mập mang xếp",
+    "frilled shark",
+    "Chlamydoselachus anguineus",
+    "cá mập biển sâu",
+    "răng ba chóp",
+    "sáu khe mang",
+    "vịnh Suruga",
+    "sinh vật biển sâu",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#CaMapMangXep",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Một bóng dáng khác thường"
+    },
+    {
+      "timestamp": "01:04",
+      "title": "Nhận dạng qua đường nét cơ thể"
+    },
+    {
+      "timestamp": "02:03",
+      "title": "Sáu nếp mang và tên gọi"
+    },
+    {
+      "timestamp": "03:00",
+      "title": "Chiếc miệng và bộ răng ba chóp"
+    },
+    {
+      "timestamp": "03:59",
+      "title": "Sườn dốc dưới vùng sáng"
+    },
+    {
+      "timestamp": "04:59",
+      "title": "Chuyển động của một cơ thể thuôn dài"
+    },
+    {
+      "timestamp": "05:58",
+      "title": "Những dấu vết trong dạ dày"
+    },
+    {
+      "timestamp": "06:56",
+      "title": "Từ chiếc răng đến giả thuyết săn mồi"
+    },
+    {
+      "timestamp": "07:54",
+      "title": "Vòng đời chậm và dữ liệu sinh sản"
+    },
+    {
+      "timestamp": "08:54",
+      "title": "Một dòng dõi mang nhiều nét cổ"
+    },
+    {
+      "timestamp": "09:52",
+      "title": "Điều đã biết và điều chưa biết"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kubota et al. (1991), Nippon Suisan Gakkaishi 57:15–20",
+      "url": "https://doi.org/10.2331/suisan.57.15"
+    },
+    {
+      "name": "Tanaka et al. (1990), Japanese Journal of Ichthyology 37:273–291",
+      "url": "https://doi.org/10.11369/jji1950.37.273"
+    },
+    {
+      "name": "Australian Museum, Frill Shark (updated 2023)",
+      "url": "https://australian.museum/learn/animals/fishes/frill-shark-chlamydoselachus-anguineus-garman-1884/"
+    },
+    {
+      "name": "FishBase, Chlamydoselachus anguineus",
+      "url": "https://www.fishbase.se/summary/635"
+    },
+    {
+      "name": "Shark-References, Chlamydoselachus africana (Ebert & Compagno, 2009)",
+      "url": "https://www.shark-references.com/species/view/Chlamydoselachus-africana"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}
