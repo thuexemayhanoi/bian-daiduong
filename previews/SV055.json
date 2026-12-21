@@ -3,44 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.81,
+  "elapsed_sec": 11.034,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    42454,
-    42454,
-    42454,
-    42454,
-    42454,
-    42454
+    112592,
+    112592,
+    112592,
+    112592,
+    112592,
+    112592
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5649154326915828,
+      0.7641275672628305
+    ],
+    "area": [
+      4151,
+      4374
+    ],
+    "meanEncodedLuma": [
+      131.01206771145414,
+      134.15695819768817
+    ],
+    "maxFrameLumaStep": 0.6400008265445081,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.829870801806323
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 7,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Vòng thân cong không xuyên nền ở các tư thế đã xem, bớt đầu/đuôi kiểu cá. Phiến vảy và nối đốt vẫn lặp đều; tỷ lệ không phải phép đo của sinh vật. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      0.697,
-      0.627,
-      8.92
+  "notes": "Lớp giáp bắt sáng dọc vòng uốn, mặt bụng chuyển bóng. Miệng giữ đuôi khi thân nhấp nhô, góc cao thấy trọn vòng. Đuôi mảnh ở sát miệng.",
+  "not_applicable": "Kích thước sinh học N/A vì đây là truyền thuyết. Chấm tỉ lệ nội tại. Kiến trúc và bóng chạm đáy N/A ở góc thử trong nước.",
+  "before": "../docs/qa/before/SV055.jpg",
+  "rounds": [
+    "10,118 s khép vòng rắn với đầu mút ở giữa hai hàm",
+    "9,331 s đưa trục đuôi về giữa mõm",
+    "11,034 s làm trơn đoạn chuyển hướng sau miệng và đo thêm tám tiết diện"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "93f7339615255288856152eb5b3a1a69dfa46073cb583e092286259253af8f42",
+    "mean_luma_0_12_23": [
+      62.745,
+      63.356,
+      63.781
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      3.477,
-      3.979
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.0626,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

@@ -485,3 +485,30 @@ PR [#25](https://github.com/thuexemayhanoi/bian-daiduong/pull/25) đã gộp. Đ
 
 - 5,95 s làm mõm tù, răng hình nón có chóp mòn, thêm hàng trong và đuôi đứng thùy dưới dài. Thalassotitan atrox, mốc 9 m, tham chiếu sọ khoảng 1,4 m. Mức mòn minh họa. 70 chân răng trong hàm ở tư thế kiểm cuối. Qua 96 tư thế, khe chóp từ 0,02608 đơn vị, hai cặp chi cách dọc thân từ 0,97430. Đuôi quét ngang tổng 0,38018. FAST CPU 5.95 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv050). Mõm rộng và ngắn, răng nổi trên miệng tối, bụng sáng hơn vây. Viền lưng ổn định tới khi đuôi đảo chiều, không mất đầu hoặc đuôi. Vết mòn chỉ đọc rõ ở cỡ gần.
 - Đã qua test-assets SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 SV051 SV052 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 73 đạt, 83 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV052 SV053 SV054 SV055 SV056. API 0.
+
+PR [#26](https://github.com/thuexemayhanoi/bian-daiduong/pull/26) đã gộp. Đã so cây main aca27e9 với bản kiểm. Lô 14 dùng đơn vị sân khấu, nhãn truyền thuyết. Độ chói P1–P99 đo trên 24 khung gốc sau khi loại nền theo tổng độ lệch RGB so với góc trái trên, ngưỡng 12.
+
+### Lô 14 · SV052
+
+- 8,592 s dựng da và giáp liền dọc trục uốn, mở hàm riêng, bỏ bóng nền giả · 8,25 s thu thân, thay nhịp giáp xen kẽ, giảm phản sáng trên vảy. Leviathan theo Job 41, hàm có răng và các hàng vảy áp sát. Biên độ và màu minh họa. 96 tư thế cho hành trình ngang chóp đuôi 1,91879 đơn vị, khe chóp răng từ 0,03152. Độ chói P1–P99 trong khoảng 29,4–177,2. FAST CPU 8.25 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv052). Bóng các phiến chuyển liên tục khi đuôi quét ngang. Răng sáng tách nền miệng tối, không cắt đuôi. Đầu che một phần thân khi nhìn dọc.
+- Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 14 · SV053
+
+- 9,5 s dựng sáu cổ uốn, 12 chân, 3 cung răng mỗi đầu · 10,945 s tạo lớp đá xói, vân thân và chỉnh đèn bù · 13,513 s chỉnh gờ mắt và chiều dài răng để đọc được viền hàm. Scylla theo Odyssey XII. 18 cung với 234 răng minh họa. Qua 96 tư thế, tâm vòng cuối mỗi cổ khớp đầu trong sai số 0,00001. Khoảng cách các tâm đầu và mõm sau khi trừ đường kính bao riêng còn ít nhất 0,10013 đơn vị. Đầu thứ nhất rướn 0,33190. Độ chói P1–P99 từ 27,3 đến 178,4. FAST CPU 13.513 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv053). Góc chính diện đọc đủ sáu đầu, bóng cổ di chuyển trên thân, chân còn tách khỏi đá. Hướng chéo có che khuất tự nhiên. Cần cận cảnh để đếm hàng răng.
+- Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 14 · SV054
+
+- 4,546 s tạo mặt nước có độ sâu và biên mờ, đo vị trí đỉnh lưới thay cho ma trận tĩnh · 4,629 s giảm ánh gương và nhiễu dọc vách xoáy · 7,492 s phá nhịp dải bọt, thêm 387 giọt theo pha trào. Charybdis theo Odyssey XII, nén thời gian để thử hình. Qua 96 tư thế, y ở tâm đổi từ −1,27120 tới −0,24006 đơn vị. Kiểm bán kính tăng trên các tia lấy mẫu và độ trong suốt toàn mép. Độ chói P1–P99 từ 60,9 đến 215,7. FAST CPU 7.492 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv054). Đỉnh sóng và bọt sáng quanh lõi sẫm, mép chuyển mềm. Nhìn từ cao không lộ mặt dưới. Chu kỳ trào rồi hút đọc được, vẫn còn tính lặp.
+- Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 14 · SV055
+
+- 10,118 s khép vòng rắn với đầu mút ở giữa hai hàm · 9,331 s đưa trục đuôi về giữa mõm · 11,034 s làm trơn đoạn chuyển hướng sau miệng và đo thêm tám tiết diện. Jörmungandr cuộn vòng theo Gylfaginning. Qua 96 tư thế, điểm lưng mẫu thay đổi độ cao 0,77428 đơn vị. Tia dọc từ mút đuôi chạm hai hàm ở mọi tư thế. Khe hẹp nhất kể cả mẫu quanh đầu đuôi 0,03149. Độ chói P1–P99 từ 75,8 đến 178,7. FAST CPU 11.034 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv055). Lớp giáp bắt sáng dọc vòng uốn, mặt bụng chuyển bóng. Miệng giữ đuôi khi thân nhấp nhô, góc cao thấy trọn vòng. Đuôi mảnh ở sát miệng.
+- Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Chi phí API 0.
+
+### Lô 14 · SV056
+
+- 2,904 s dựng thân liền và hai tay bơi, dùng biến thể đuôi chẻ, lùi máy · 3,058 s bo đỉnh đầu, hạ đèn bù và đổi cung máy qua chính diện. Ningen, truyền thuyết mạng. Chọn biến thể vây đuôi theo ghi chép trên web. Qua 96 tư thế, đầu vây đuôi dịch 0,45551 đơn vị theo trục z, khoảng cách hộp bao hai tay từ 0,48089. Độ chói P1–P99 từ 82,2 đến 205,3. FAST CPU 3.058 s. [Trước/sau, điểm và lệnh](ASSETS.md#qa-sv056). Đã có khoảng trống trên đầu. Mặt trắng giữ sắc lam trong bóng, đọc được hai mắt và miệng. Tay quạt nhẹ, đuôi gập theo thân. Nét mặt nhỏ khi nhìn nghiêng.
+- Đã qua test-assets SV052 SV053 SV054 SV055 SV056 SV051 SV057 SV058 SV059 SV060 SV046 SV047 SV048 SV049 SV050 SV041 SV042 SV043 SV044 SV045 SV035 SV037 SV038 SV039 SV040 và test-ocean. Test-assets đủ 161 đã qua. Tính cả lô này 78 đạt, 78 cần sửa hoặc kiểm, 5 chờ nghe. Kế tiếp SV057 SV058 SV059 SV060 SV061. API 0.

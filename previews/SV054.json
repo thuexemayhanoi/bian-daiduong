@@ -3,44 +3,78 @@
   "width": 1280,
   "height": 870,
   "profile": "FAST/CPU",
-  "elapsed_sec": 0.995,
+  "elapsed_sec": 7.492,
   "category": "Sinh vật",
   "views": 6,
   "renderer": "WebGL",
   "triangles": [
-    33520,
-    33520,
-    33520,
-    33520,
-    33520,
-    33520
+    53868,
+    53868,
+    53868,
+    53868,
+    53868,
+    53868
   ],
-  "visual_review": "Chưa đạt",
+  "motionDiagnostic": {
+    "size": [
+      384,
+      216
+    ],
+    "fps": 24,
+    "frames": 48,
+    "coverageThresholdRGB": 12,
+    "extent": [
+      0.5965861692210631,
+      0.8368123467291944
+    ],
+    "area": [
+      8786,
+      9256
+    ],
+    "meanEncodedLuma": [
+      91.56472363716139,
+      110.86807555505331
+    ],
+    "maxFrameLumaStep": 1.4093203101156604,
+    "highlightFraction": [
+      0,
+      0
+    ]
+  },
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8559393004977767
+  },
+  "visual_review": "Đạt",
   "scores": {
-    "Hình thể": 7,
-    "Tỉ lệ quy ước": 7,
-    "Màu/chất liệu": 6,
-    "Chuyển động": null,
-    "Ánh sáng": 7
+    "Hình thể": 8,
+    "Tỉ lệ": 8,
+    "Màu/chất liệu": 8,
+    "Máy quay": 8,
+    "Chuyển động": 7,
+    "Ánh sáng/bóng": 9
   },
-  "notes": "Thay lò xo lơ lửng bằng bề mặt phễu có dòng bọt, nhưng vẫn là lớp nước đĩa mỏng, mép cắt và vân bọt giản lược; cần môi trường mặt biển. Là hiện tượng truyền thuyết, không chấm giải phẫu sinh vật. Chuyển động còn PENDING: mới xác minh rig và tư thế tĩnh, chưa duyệt video chuyển động.",
-  "scale_qa": {
-    "axis": "z",
-    "nominal_m": null,
-    "measured_reference_m": null,
-    "bounds_xyz": [
-      3.7,
-      0.748,
-      3.7
+  "notes": "Đỉnh sóng và bọt sáng quanh lõi sẫm, mép chuyển mềm. Nhìn từ cao không lộ mặt dưới. Chu kỳ trào rồi hút đọc được, vẫn còn tính lặp.",
+  "not_applicable": "Minh họa xoáy mặt biển, chấm hình phễu và tỉ lệ lõi so với vùng bọt. Giải phẫu, kích thước sinh học, bóng vật rắn và kiến trúc N/A.",
+  "before": "../docs/qa/before/SV054.jpg",
+  "rounds": [
+    "4,546 s tạo mặt nước có độ sâu và biên mờ, đo vị trí đỉnh lưới thay cho ma trận tĩnh",
+    "4,629 s giảm ánh gương và nhiễu dọc vách xoáy",
+    "7,492 s phá nhịp dải bọt, thêm 387 giọt theo pha trào"
+  ],
+  "continuous_motion": "Đã duyệt lần lượt toàn bộ 24 khung của đoạn thử H.264, 12 fps. Phạm vi chỉ gồm chuyển động thử.",
+  "measurements": {
+    "sha256_concatenated_png": "7c3bb214246ef600aab0b5172df9969c58019cec02141f321c9461af4dc9dd28",
+    "mean_luma_0_12_23": [
+      61.97,
+      66.023,
+      64.011
     ],
-    "bound_units": "unitless",
-    "sampled_length_projection": [
-      3.696,
-      3.7
-    ],
-    "validation": "Tỉ lệ tạo hình; không quy kích thước sinh học cho đối tượng truyền thuyết."
-  },
-  "baseline_viewed": true,
-  "final_viewed": true,
-  "continuous_motion": "PENDING"
+    "max_mean_luma_step": 0.5309,
+    "pixels_luma_lt_3": 0,
+    "pixels_any_channel_ge_250": 0
+  }
 }

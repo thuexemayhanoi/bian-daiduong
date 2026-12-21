@@ -1,3 +1,4 @@
+import {legend} from './asset-legends.js';
 import {ancientSwimmer} from './asset-swimmers.js';
 // Original low-poly visual hypotheses. All lengths on these rigs are composition dimensions, not specimen measurements.
 import * as THREE from 'three';
@@ -115,108 +116,6 @@ function fossil(d,r,anim,m){
  if(!['turtle','plesio','pliosaur'].includes(q))
     fluke(tail,fin,w*(q==='sperm'?2.3:1.7),h*(q==='bonyfish'?1.53:1.0),!['sperm','basilosaurus'].includes(q));
 }
-function curlingArms(r,m,d,anim,n=8){
- const span=d.span??1.8;
- for(let i=0;i<n;i++){
-  const ang=(i/n)*Math.PI*2, arm=group(r,[Math.cos(ang)*.41,-.26,Math.sin(ang)*.41]);
-  arm.rotation.y=-ang;
-  let node=arm;
-  for(let k=0;k<6;k++){
-   const h=k/6,len=span*(.20-.055*h),rad=(d.form==='lusca'?.16:.12)*(1-.86*h),s=Math.sin(ang*2+k);
-   const a=node;
-   taper(a,m.skin,[0,0,0],[len,-.10+s*.038,.045],rad,rad*.85);
-   ell(a,m.skin,[0,0,0],[rad,rad,rad]);
-   if(k<5)for(const f of [.27,.70]){
-     const cup=mesh(a,new THREE.TorusGeometry(rad*.47,rad*.12,5,10),m.bone,[len*f,-.10*f-rad*.75,rad*.25]);cup.rotation.x=Math.PI/2;
-   }
-   anim.push((t,act)=>{a.rotation.z=.13*Math.sin(t*2.3+ang-.64*k)+.078*k+(act?.072:0);a.rotation.y=.15*Math.sin(t*2.1+ang-.58*k);});
-   node=group(a,[len,-.10+s*.038,.045]);
-  }
- }
-}
-function serpent(r,m,d,anim){
- const n=d.form==='jormungandr'?18:d.form==='bakunawa'?13:12;
- let prev=group(r,[0,0,.55]);
- for(let k=0;k<n;k++){
-  const u=k/n,dt=.33+(1-u)*.13;
-  const rad=(d.form==='leviathan'?.43:.29)*(1-u*.88),c=prev;
-  taper(prev,m.skin,[0,0,0],[0,0,-dt],rad,rad*.93);ell(prev,m.skin,[0,0,0],[rad,rad*.93,rad]);
-  if(d.id==='SV052'){
-   const sc=surface(k%2?'#6d837b':'#587973',{roughness:.62});
-   for(const angle of [-.92,-.46,0,.46,.92]){
-    const a=ell(prev,sc,[Math.sin(angle)*rad*.86,Math.cos(angle)*rad*.86,-dt*.44],[rad*.26,rad*.20,dt*.39]);a.rotation.z=-angle;
-   }
- }else if(k%2===0&&d.form!=='jormungandr')mesh(prev,new THREE.ConeGeometry(rad*.44,rad*.93,4),m.fin,[0,rad*.99,-dt*.33]).rotation.x=.17;
-  anim.push((t,act)=>{c.rotation.y=Math.sin(t*1.57-.38*k)*(.11+.012*k)*(act?1.17:1);c.rotation.x=.073*Math.sin(t*1.5-.49*k);});
-  prev=group(prev,[0,0,-dt]);
- }
- fluke(prev,m.fin,.34,.42,true);
- const f=group(r,[0,.055,.59]),tall=d.form==='leviathan'?.47:.35;
- if(d.id==='SV052'){
-  contourSkin(f,[[-.51,.19,.174,.011],[-.30,.35,.295,.040],[.013,.428,.365,.067],[.37,.40,.325,.066],[.68,.315,.237,.026],[.926,.263,.159,.022],[1.11,0,0,.026]],'#536d68','#a5ae8c',{armored:true});
-  eyes(f,m.eye,.338,.257,.407,.071);
- }else{ell(f,m.skin,[0,.08,.32],[.51,tall,.71]);ell(f,m.skin,[0,-.058,.74],[.35,.23,.43]);eyes(f,m.eye,.40,.26,.56,.083);}
- const jaw=group(f,[0,-.32,.20]);ell(jaw,m.skin,[0,.02,.48],[.34,.13,.55]);ell(jaw,m.ink,[0,.11,.49],[.28,.064,.49]);
- teeth(f,m.bone,.29,.84,-.24,11,.107);
- if(d.form==='bakunawa'){
-   for(const k of [-1,1]){
-     taper(f,m.fin,[k*.23,.29,.18],[k*.44,.64,-.32],.088,.005);
-     const j=group(f,[k*.31,-.039,.67]),curve=new THREE.CatmullRomCurve3([[0,0,0],[k*.31,-.16,.22],[k*.57,-.07,.09]].map(V));
-     mesh(j,new THREE.TubeGeometry(curve,12,.018,6,false),m.fin);
-   }
- }
- if(d.form==='leviathan'){
-  for(let i=0;i<4;i++)for(const k of [-1,1])ell(f,m.fin,[k*(.43-i*.025),.21+i*.068,-.20+i*.102],[.066,.058,.083]);
- }
- anim.push((t,q)=>{jaw.rotation.x=(q?.42:.08)+.06*Math.sin(t*2);f.rotation.x=.09*Math.sin(t*1.7);});
-}
-function sixNecks(r,m,anim){
- const rock=mesh(r,new THREE.IcosahedronGeometry(1,1),m.fin,[0,-.31,-.25],[1.14,1.12,.91]);rock.rotation.y=.16;
- ell(r,m.skin,[0,.40,.23],[.74,.50,.60]);
- for(let i=0;i<6;i++){
-  const j=group(r,[(i-2.5)*.26,.63,.29]);j.rotation.y=(i-2.5)*.24;
-  const ww=.14+.015*(i%2),head=chain(j,m.skin,[0,0,0],[0,.17,.29],[ww,ww*.83,ww*.73,ww*.67],i,.17,anim,'x');
-  ell(head,m.skin,[0,.04,.19],[.16,.13,.28]);eyes(head,m.eye,.127,.09,.27,.041);
-  const jaw=group(head,[0,-.089,.11]);ell(jaw,m.ink,[0,0,.17],[.13,.044,.18]);teeth(head,m.bone,.116,.31,-.045,7,.048);
-  anim.push((t,q)=>{jaw.rotation.x=.08*Math.sin(t*2+i)+(q?.36:.06);});
- }
- for(let i=0;i<6;i++)for(const k of [-1,1])taper(r,m.skin,[k*.48,.08,(i-2.5)*.18],[k*(.81+.082*(i%2)),-.59,(i-2.5)*.23],.059,.024);
-}
-function vortex(r,m,anim){
- for(let j=0;j<8;j++){
-  const layers=j/7,root=group(r,[0,-layers*1.37,0]),p=[];
-  const n=60;
-  for(let i=0;i<=n;i++){
-   const u=i/n,ang=u*Math.PI*2.0+j*.78,rr=(1.6-layers*1.44)*(1-.25*u);
-   p.push(new THREE.Vector3(Math.cos(ang)*rr,Math.sin(ang*3)*.04,Math.sin(ang)*rr));
-  }
-  const tide=surface(j%2===0?'#3ba9ae':'#b0dfd6',{transparent:true,opacity:.80,metalness:.08,depthWrite:false});
-  mesh(root,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p),n,.039*(1-layers*.48),8,false),tide);
-  anim.push((t,q)=>{root.rotation.y=(1.05+layers*.62)*t*(q?1.18:1);});
- }
- ell(r,m.ink,[0,-1.4,0],[.21,.065,.21]);
-}
-function figure(r,m,d,anim){
- const um=d.form==='umibozu';
- ell(r,m.skin,[0,.30,0],[um?.81:.67,.83,um?.49:.35]);
- const head=group(r,[0,1.06,.14]);ell(head,m.skin,[0,.14,0],[um?.43:.34,um?.47:.31,.31]);
- if(um)eyes(head,m.eye,.20,.17,.24,.062);
- else{
-  for(const k of [-1,1])ell(head,m.ink,[k*.12,.15,.296],[.035,.025,.012]);
-  for(const k of [-1,1]){
-   const j=group(r,[k*.23,-.34,-.03]);ell(j,m.skin,[k*.14,-.45,-.24],[.17,.63,.19]);ell(j,m.skin,[k*.25,-.91,-.20],[.16,.23,.28]);
-   anim.push((t,q)=>{j.rotation.x=k*.22*Math.sin(t*2.2)*(q?1.2:.8);});
-  }
- }
- for(const k of [-1,1]){
-  const p=group(r,[k*.51,.75,.005]);
-  ell(p,m.skin,[k*.29,-.34,.05],[.26,.66,.20]).rotation.z=k*.52;
-  ell(p,m.skin,[k*.58,-.71,.16],[.19,.33,.17]).rotation.z=k*.58;
-  anim.push((t,q)=>{p.rotation.z=k*(.10+.16*Math.sin(t*2.2)+(q?.25:0));});
- }
- anim.push((t)=>{head.rotation.x=.08*Math.sin(t);});
-}
-// An island-like back and heaving branches from the legend. Stage units only.
 function kraken(r,anim,m){
  const dome=new THREE.SphereGeometry(1,112,56),pos=dome.attributes.position,colors=[];
  const peak=(x,z,a,b,w)=>Math.exp(-((x-a)**2+(z-b)**2)/w);
@@ -307,24 +206,6 @@ function kraken(r,anim,m){
    anim.push(t=>{drop.position.y=.04+.035*Math.sin(4*t+8*a)+.16*Math.max(0,Math.cos(4*t-i))**8;});
  }
 }
-function myth(d,r,anim,m){
- if(['leviathan','jormungandr','bakunawa'].includes(d.form)){serpent(r,m,d,anim);return;}
- if(d.form==='scylla'){sixNecks(r,m,anim);return;}
- if(d.form==='charybdis'){vortex(r,m,anim);return;}
- if(['ningen','umibozu'].includes(d.form)){figure(r,m,d,anim);return;}
- const clean=d.form==='akkorokamui';
- if(d.form==='kraken')return kraken(r,anim,m);
- if(d.form==='lusca'){
-  fusiform(r,d.color,d.belly,[[-1.63,0,0],[-1.24,.22,.21],[-.7,.37,.42],[0,.56,.61],[.65,.47,.48],[.96,.38,.28],[1.22,0,0]]);
-  const tail=group(r,[0,0,-1.4]);fluke(tail,m.fin,.65,.51,true);
-  blade(r,m.fin,[0,.4,-.23],[[0,0,.48],[.015,.67,-.25],[.02,.32,-.56],[0,0,-.72]]);
-  ell(r,m.ink,[0,-.22,.89],[.36,.15,.40]);eyes(r,m.eye,.42,.21,.75,.056);
-  anim.push((t,q)=>{tail.rotation.y=.24*Math.sin(t*2.5)*(q?1.2:1);});
- } else {
-  ell(r,m.skin,[0,.43,-.33],[.68,.76,.78]);ell(r,m.skin,[0,-.10,.38],[.64,.44,.55]);eyes(r,m.eye,.50,.10,.66,clean?.108:.085);
- }
- curlingArms(r,m,d,anim,8);
-}
 // QA v1 controls: front/head transition is part of the primary surface, not an attached ellipsoid.
 // Rows are [longitudinal z, horizontal radius, vertical radius, vertical center].
 function contourSkin(root,rows,c0,c1,option={}){
@@ -367,71 +248,6 @@ function foil(root,m,rows,axis='x'){
 }
 function qaMyth(d,r,anim,m){
  const id=d.id;
- if(id==='SV053'){
-  const rock=surface('#434f4f',{roughness:1,flatShading:true}), wet=surface('#617172',{roughness:.77,flatShading:true}),body=surface('#665c55',{roughness:.62});
-  for(let j=0;j<11;j++){
-   const u=j*2.399963,rr=.3+(j%5)*.153,o=mesh(r,new THREE.DodecahedronGeometry(1,0),j%3?rock:wet,[Math.sin(u)*rr,-.78+(j%4)*.238,-.68+Math.cos(u)*rr],[.41+(j%3)*.15,.47+(j%4)*.14,.37+(j%4)*.14]);o.rotation.set(.17*j,u,.2*j);
-  }
-  ell(r,body,[0,.27,-.21],[.64,.44,.62]);
-  for(let i=0;i<6;i++){
-   const v=(i-2.5)*.255,j=group(r,[v,.48+(i%3)*.087,.13]);j.rotation.y=v*.35;
-   const h=chain(j,body,[0,0,0],[v*.088,.137+.024*(i%2),.285],[.15,.121,.105,.098],i,.20,anim,'x');
-   contourSkin(h,[[-.18,.084,.067,0],[.02,.137,.129,.033],[.15,.149,.125,.058],[.25,.096,.070,.027],[.40,.102,.058,.001],[.46,0,0,.014]],'#796e5e','#a2987e');
-   eyes(h,surface('#ac9b7f'),.114,.103,.218,.033);
-   const jaw=group(h,[0,-.048,.15]);ell(jaw,body,[0,0,.18],[.089,.050,.161]);teeth(h,m.bone,.079,.338,-.030,7,.038);teeth(jaw,m.bone,.077,.18,.014,6,.033,true);
-   anim.push((t,q)=>{jaw.rotation.x=.07*Math.sin(t*2+i)+(q?.49:.10);});
-   for(const k of [-1,1]){
-    const p=group(r,[k*(.38+(i%2)*.10),.004,-.09-i*.11]);
-    taper(p,body,[0,0,0],[k*.23,-.16,.29],.045,.033);taper(p,body,[k*.23,-.16,.29],[k*.39,-.38,.35],.033,.018);
-    anim.push(t=>{p.rotation.x=.11*Math.sin(t*2+i);});
-   }
-  }
-  return;
- }
- if(id==='SV054'){
-  const g=new THREE.BufferGeometry(),ps=[],col=[],ix=[],S=80,N=23;
-  const rim=new THREE.Color('#4b948f'),abyss=new THREE.Color('#09252c'),foam=surface('#cee8d6',{roughness:.51,transparent:true,opacity:.78,depthWrite:false});
-  for(let j=0;j<=N;j++){
-   const v=.045+.955*j/N;
-   for(let k=0;k<S;k++){
-    const a=k/S*Math.PI*2,water=-.80*Math.exp(-v*4.5)-.060*(1-v)*Math.sin(a*5+v*11);
-    ps.push(v*1.85*Math.cos(a),water,v*1.85*Math.sin(a));
-    col.push(...abyss.clone().lerp(rim,Math.max(0,Math.min(1,v+.12*Math.cos(a*5+v*19)))).toArray());
-   }
-  }
-  for(let j=0;j<N;j++)for(let k=0;k<S;k++){const a=j*S+k,b=j*S+(k+1)%S;ix.push(a,a+S,b,b,a+S,b+S);}
-  g.setAttribute('position',new THREE.Float32BufferAttribute(ps,3));g.setAttribute('color',new THREE.Float32BufferAttribute(col,3));g.setIndex(ix);g.computeVertexNormals();
-  const sw=group(r);const m0=mesh(sw,g,surface('#fff',{vertexColors:true,side:THREE.DoubleSide,roughness:.32,metalness:.12}));m0.castShadow=false;
-  for(let j=0;j<7;j++){
-   const a=(j/7)*Math.PI*2,ps0=[];
-   for(let k=0;k<=23;k++){
-    const u=k/23,v=.87-.64*u+.016*Math.sin(u*34+j),b=a+u*Math.PI*1.63;
-    ps0.push(new THREE.Vector3(v*1.85*Math.cos(b),-.80*Math.exp(-v*4.5)+.018+.010*Math.sin(j+k),v*1.85*Math.sin(b)));
-   }
-   const line=mesh(sw,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ps0),24,.014+.004*(j%3),5,false),foam);line.castShadow=false;
-  }
-  for(let j=0;j<64;j++){const a=j*2.399963,v=.30+.64*((j%23)/23),spr=ell(sw,foam,[v*1.85*Math.cos(a),-.80*Math.exp(-v*4.5)+.04,v*1.85*Math.sin(a)],[.014+(j%3)*.006,.011,.020+(j%4)*.006]);spr.castShadow=false;}
-  anim.push((t,q)=>{sw.rotation.y=(q?1.05:.76)*t;sw.scale.y=1+.23*Math.sin(t*2.8);});
-  return;
- }
- if(id==='SV055'){
-  let prev=group(r,[0,0,.25]);
-  for(let j=0;j<26;j++){
-   const u=j/26,dt=.295,rad=.31*(1-.78*u),a=prev;
-   taper(a,m.skin,[0,0,0],[0,0,-dt],rad,rad*.969);ell(a,m.skin,[0,0,-.008],[rad*.998,rad*.912,rad*.44]);
-   for(const k of [-1,1]){
-    const sc=ell(a,surface(k===1?'#64867b':'#557267',{roughness:.66}),[k*rad*.54,rad*.56,-.142],[rad*.29,rad*.158,.126]);sc.rotation.z=k*.37;
-   }
-   anim.push((t,q)=>{a.rotation.y=.139+.095*Math.sin(t*1.62-j*.37)+(q?.04:0);a.rotation.x=.010+.008*Math.sin(t*1.19-j*.27);});
-   prev=group(a,[0,0,-dt]);
-  }
-  taper(prev,m.skin,[0,0,0],[0,.03,-.35],.073,.004);
-  const f=group(r,[0,.019,.17]);contourSkin(f,[[-.25,.263,.225,.025],[0,.314,.272,.026],[.29,.345,.239,.018],[.62,.227,.155,-.038],[.84,.142,.099,-.073],[.98,0,0,-.09]],'#4a7165','#98a887');
-  eyes(f,m.eye,.271,.151,.456,.051);
-  const jaw=group(f,[0,-.17,.14]);contourSkin(jaw,[[0,.138,.066,-.007],[.26,.196,.096,-.018],[.55,.157,.091,-.024],[.74,0,0,-.027]],'#43675d','#a5ad84');teeth(f,m.bone,.168,.64,-.18,9,.055);
-  anim.push((t,q)=>{jaw.rotation.x=(q?.36:.059)+.035*Math.sin(t*2.7);});
-  return;
- }
  if(id==='SV058'||id==='SV060'){
   const oct=id==='SV058';
   const skin=surface(oct?'#a15446':'#5a7882',{roughness:oct?.64:.52});
@@ -530,13 +346,13 @@ function qaMyth(d,r,anim,m){
  anim.push((t,q)=>{r.rotation.x=(umi?.04:.20)*Math.sin(t*1.16)+(q?.088:0);r.position.y=.038*Math.sin(t*1.36);});
 }
 export function buildFossilsMythDraft(d){
- const swimmer=d&&ancientSwimmer(d);
+ const swimmer=d&&(ancientSwimmer(d)||legend(d));
  if(swimmer)return swimmer;
  if(!d||!d.form)throw Error('Thiếu hồ sơ tạo hình hóa thạch/truyền thuyết');
  const g=new THREE.Group(),r=group(g),anim=[];
  const m={skin:surface(d.color),fin:surface(d.fin,{side:THREE.DoubleSide}),ink:surface('#132026'),bone:surface(d.bone??'#d8ccae'),eye:surface(d.eye??'#ac8450')};
- if(['SV053','SV054','SV055','SV056','SV057','SV058','SV059','SV060'].includes(d.id))qaMyth(d,r,anim,m);
- else if(d.evidence==='Truyền thuyết')myth(d,r,anim,m);else fossil(d,r,anim,m);
+ if(['SV057','SV058','SV059','SV060'].includes(d.id))qaMyth(d,r,anim,m);
+ else if(d.form==='kraken')kraken(r,anim,m);else fossil(d,r,anim,m);
  g.userData={id:d.id,label:d.label,status:'draft_pending_visual_review',sourceTags:[d.evidence],shape:d.form};
  return {group:g,update(t,act){const surge=act==='attack_surge';r.rotation.z=.028*Math.sin(t*1.6)*(surge?1.45:1);r.rotation.x=.025*Math.sin(t*1.15);for(const f of anim)f(t,surge);}};
 }
