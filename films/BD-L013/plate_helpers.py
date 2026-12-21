@@ -39,7 +39,7 @@ def encode(name,src,overlay_path=None,static=False):
   inp=['-i',str(src),'-i',str(overlay_path)]
   grade='eq=gamma=1.40:contrast=1.035,' if name.startswith('deep') else 'eq=gamma=1.18:contrast=1.025,'
   filters+=['-filter_complex',f'[0:v]fps=30,scale=1920:1080:flags=lanczos,{grade}setsar=1[base];[base][1:v]overlay=0:0:format=auto,format=yuv420p[v]','-map','[v]']
- ff(*inp,*filters,'-t','8','-an','-c:v','libx264','-preset','ultrafast','-crf','22','-maxrate','2200k','-bufsize','4400k','-threads','2','-g','30','-keyint_min','30','-sc_threshold','0','-bf','0','-pix_fmt','yuv420p','-video_track_timescale','30000','-r','30',dest)
+ ff(*inp,*filters,'-t','8','-an','-c:v','libx264','-preset','veryfast','-crf','18','-maxrate','4200k','-bufsize','8400k','-threads','2','-g','30','-keyint_min','30','-sc_threshold','0','-bf','0','-pix_fmt','yuv420p','-video_track_timescale','30000','-r','30',dest)
  v=probe(dest)['streams'][0];assert int(v['nb_frames'])==240,(name,v['nb_frames'])
  print('ENCODED',name,dest.stat().st_size,flush=True)
 def measure(f):

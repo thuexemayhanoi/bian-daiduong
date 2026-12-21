@@ -17,7 +17,7 @@ content={
 'larva':('Mối cộng sinh hình thành','retract0',['Ấu trùng giun ống ban đầu chưa có cộng sinh.','Vi khuẩn xâm nhập qua da sau định cư.','Trophosome phát triển; hệ tiêu hóa mất dần.'],'Nussbaumer, Fisher & Bright (2006) · Nature 441'),
 'time':('Dòng thủy nhiệt biến đổi','colony1',['Nguồn chất lưu có thể suy giảm.','Cá thể trưởng thành bám cố định.','Ấu trùng có thể định cư tại khu vực mới.'],'MBARI · NOAA Ocean Today'),
 'web':('Cộng đồng quanh miệng phun','deep1',['Vi khuẩn hỗ trợ sản xuất vật chất hữu cơ.','Nhiều loài kiếm ăn bằng cơ chế khác nhau.','Không phải mọi loài đều nội cộng sinh.'],'NOAA Ocean Today · Vent food web'),
-'history':('Hai mốc nghiên cứu','vent1',['1977: phát hiện miệng phun vùng Galápagos.','1981: bằng chứng mô học và enzyme.','2006: nghiên cứu tiếp nhận vi khuẩn.'],'NOAA · Science (1981) · Nature (2006)'),
+'history':('Từ phát hiện đến nghiên cứu','vent1',['1977: phát hiện miệng phun vùng Galápagos.','1981: bằng chứng mô học và enzyme.','2006: nghiên cứu tiếp nhận vi khuẩn.'],'NOAA · Science (1981) · Nature (2006)'),
 'evidence':('Quan sát không phải số đo','macro1',['Camera: hình thái và vị trí.','Thiết bị đo: nhiệt độ, thành phần hóa học.','Mẫu mô: cấu trúc, vi khuẩn và trao đổi chất.'],'Phương pháp nghiên cứu · Minh họa'),
 'limits':('Giới hạn môi trường sống','mix1',['Không sống trong tia chất lưu nóng nhất.','Phụ thuộc cân bằng hóa chất và ôxy.','Biến đổi dòng phun có thể làm cụm suy giảm.'],'MBARI · NOAA Ocean Service'),
 'sources':('Nguồn khoa học và giới hạn','hero2',['Cavanaugh et al. · Science (1981)','Nussbaumer et al. · Nature (2006)','NOAA Ocean Service · Hydrothermal vents','NOAA Ocean Exploration · Vent food web'],'CGI minh họa · Không phải tư liệu thực địa')
@@ -161,7 +161,9 @@ def main():
  d.rounded_rectangle((982,646,1248,699),radius=10,fill=(3,20,30,215));text(d,(996,658),'CGI MINH HỌA',24,(238,247,243,255),True)
  Image.alpha_composite(im,ov).convert('RGB').save(O/'17-BD-L013-thumbnail.jpg',quality=94)
  def mobile():
-  b.ff('-threads','3','-i',out,'-map','0:v','-map','0:a','-vf',f"scale=960:540:flags=lanczos,subtitles={srt}:force_style='FontName=DejaVu Sans,FontSize=16,Outline=2,Shadow=1,MarginV=12'",'-c:v','libx264','-preset','veryfast','-crf','25','-maxrate','225k','-bufsize','450k','-profile:v','main','-level:v','3.1','-pix_fmt','yuv420p','-threads','3','-af','alimiter=limit=0.61:attack=3:release=70:level=false,volume=0.55dB','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-movflags','+faststart',mob)
+  video_args=['-threads','3','-i',str(out),'-map','0:v','-vf',f"scale=960:540:flags=lanczos,subtitles={srt}:force_style='FontName=DejaVu Sans,FontSize=16,Outline=2,Shadow=1,MarginV=12'",'-c:v','libx264','-preset','medium','-b:v','145k','-maxrate','245k','-bufsize','490k','-profile:v','main','-level:v','3.1','-pix_fmt','yuv420p','-threads','3','-passlogfile',str(O/'mobile-2pass')]
+  b.ff(*video_args,'-pass','1','-an','-f','null','/dev/null')
+  b.ff(*video_args,'-pass','2','-map','0:a','-af','volume=0.55dB,alimiter=limit=0.61:attack=3:release=70:level=false,volume=0.55dB','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-movflags','+faststart',mob)
   mp=b.probe(mob);mv=next(s for s in mp['streams'] if s['codec_type']=='video');ma=next(s for s in mp['streams'] if s['codec_type']=='audio')
   assert abs(float(mp['format']['duration'])-840)<.1 and (mv['width'],mv['height'],int(mv['nb_frames']),mv['codec_name'],ma['codec_name'])==(960,540,25200,'h264','aac')
   b.ff('-xerror','-err_detect','explode','-threads','2','-i',mob,'-map','0:v','-map','0:a','-f','null','-')

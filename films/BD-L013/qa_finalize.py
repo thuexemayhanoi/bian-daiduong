@@ -35,7 +35,7 @@ if abs(mI+14)>.5 or mpk>-1.5:
  revised=d/'revised.mp4'
  gain=0.5
  for _ in range(6):
-  b.ff('-i',mobile,'-i',master,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={gain:.3f}dB,alimiter=limit=0.59:attack=3:release=70:level=false,volume=0.55dB','-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',revised)
+  b.ff('-i',mobile,'-i',master,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={gain:.3f}dB,alimiter=limit=0.59:attack=3:release=70:level=false,volume=0.55dB','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-movflags','+faststart',revised)
   mI,mpk=b.measure(revised);print('mobile retry',mI,mpk,flush=True)
   if abs(mI+14)<=.5 and mpk<=-1.5:break
   gain+=-14-mI
