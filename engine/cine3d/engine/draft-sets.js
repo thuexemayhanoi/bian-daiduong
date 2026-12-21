@@ -608,6 +608,7 @@ export function buildSetDraft(def) {
     }
     if(p==='kelp'){
       // BC002: holdfast to fronds, tapered wavy blades, repeated in broken clusters.
+      const anchored=d.kelpStyle==='anchored-fronds';
       const ground=(x,z)=>-.43+.11*Math.sin(.4*x+.19*z)+.08*Math.sin(.44*z);
       plane(tone(0),0,root,ground);
       for(let j=0;j<35;j++){
@@ -637,17 +638,52 @@ export function buildSetDraft(def) {
         const g=group(x,ground(x,z),z),phase=R()*6.3;
         g.rotation.y=R()*6.3;
         const f=.34+R()*.52;
-        line(tone(1),[[0,0,0],[-f*.5,h*.31,0],[f*.37,h*.66,0],[f,h,.11]],.034+R()*.018,g);
+        const stem=line(tone(1),[[0,0,0],[-f*.5,h*.31,0],[f*.37,h*.66,0],[f,h,.11]],.034+R()*.018,g);
+        const attachments=[];
+        const geom=stem.geometry;
+        // TubeGeometry uses equidistant rings; interpolate those rendered centers, not the unsampled spline.
+        const rings=anchored?Array.from({length:geom.parameters.tubularSegments+1},(_,i)=>
+          geom.parameters.path.getPointAt(i/geom.parameters.tubularSegments)):[];
+        function atHeight(y){
+          const i=rings.findIndex(v=>v.y>=y);
+          if(i<1)return rings[i<0?rings.length-1:0].clone();
+          const a=rings[i-1],b=rings[i];
+          return a.clone().lerp(b,(y-a.y)/(b.y-a.y));
+        }
         for(let k=0;k<7;k++){
           const a=k*6.28/7;line('#7a7247',[[0,.20,0],[Math.cos(a)*.22,.093,Math.sin(a)*.22],[Math.cos(a)*.44,0,Math.sin(a)*.41]],.027,g);
         }
         for(let k=1;k<12;k++){
           const u=k/12,y=u*h,sgn=k%2===0?1:-1,x0=f*(u*.85-.31*Math.sin(u*5)),col=['#788645','#9d884f','#626c3e','#555c38'][k%4];
           const len=.43+(.48+R()*.67)*Math.sin(u*Math.PI*.74);
-          blade(len,.16+R()*.105,col,x0,y,sgn,g,phase);
-          if(k%2===0)ell('#a49255',x0+sgn*.08,y,0,.079,.067,.063,g);
+          if(anchored){
+            const p0=atHeight(y), branch=group(p0.x,p0.y,p0.z,g);
+            attachments.push([branch,p0]);
+            blade(len,.16+R()*.105,col,0,0,sgn,branch,phase);
+            if(k%2===0)ell('#a49255',sgn*.07,0,0,.079,.067,.063,branch);
+          }else{
+            blade(len,.16+R()*.105,col,x0,y,sgn,g,phase);
+            if(k%2===0)ell('#a49255',x0+sgn*.08,y,0,.079,.067,.063,g);
+          }
         }
-        updates.push(t=>{g.rotation.z=.081*Math.sin(t*.75+phase);g.rotation.x=.044*Math.cos(t*.54+phase);});
+        if(anchored){
+          const attr=geom.attributes.position,orig=attr.array.slice();
+          const bow=y=>Math.max(0,Math.min(1,y/h))**2;
+          updates.push(t=>{
+            // Weight the flex above the holdfast. Blades and stipe use the same offset.
+            const gust=.52*Math.sin(t*.77+phase*.35)+.11*Math.sin(t*1.13+j*.29);
+            const dx=h*.092*gust,dz=h*.047*Math.cos(t*.51+phase*.42);
+            for(let i=0;i<orig.length;i+=3){
+              const w=bow(orig[i+1]);attr.array[i]=orig[i]+dx*w;attr.array[i+2]=orig[i+2]+dz*w;
+            }
+            attr.needsUpdate=true;geom.computeVertexNormals();stem.frustumCulled=false;
+            for(const [branch,p0] of attachments){
+              const w=bow(p0.y);
+              branch.position.set(p0.x+dx*w,p0.y,p0.z+dz*w);
+              branch.rotation.z=.11*w*Math.cos(t*.83+phase);
+            }
+          });
+        }else updates.push(t=>{g.rotation.z=.081*Math.sin(t*.75+phase);g.rotation.x=.044*Math.cos(t*.54+phase);});
       }
       dust(133,13,.36,.052);
     }

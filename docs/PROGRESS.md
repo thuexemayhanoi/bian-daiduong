@@ -213,3 +213,6 @@
 
 ### Dot 21/12, lượt 21:30 · BC023 vòng tiếp
 - Rãnh nhẹ ở thành trên và định vị đá trên lưới thật. Qua tia tâm, hở vượt 0,004 giảm 2/34 → 0/34, giữ 38.098 tam giác/góc. Ba ảnh so và 24 khung FAST CPU; test-assets BC023/BC024 trên Dot, BC023/BC018 trên main thử nghiệm và 27 preset Ocean PASS kỹ thuật. Cảnh sâu, tỷ lệ và ghép phim chưa được duyệt; giữ Chưa đạt, không tính mã mới. [Bằng chứng](assets/BC023.md). API 0.
+
+### Dot 21/12, lượt 22:30 · BC002 vòng tiếp
+- Neo chân tảo khi thân uốn và giữ lá/phao bám thân. 10.272 → 0/10.296 mẫu cuống cách trục thân quá 0,04. Giữ 81.192 tam giác/góc; xem ba góc và 24 khung. Test-assets BC002/BC001 trên Dot, BC002/BC018 trên main thử nghiệm, 27 preset Ocean PASS kỹ thuật. Bóng, độ lặp tán và tích hợp vẫn chưa đạt; không tính mã mới. [Bằng chứng](assets/BC002.md). API 0.

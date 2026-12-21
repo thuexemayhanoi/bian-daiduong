@@ -1,0 +1,18 @@
+{
+  "legacy": {
+    "plants": 39,
+    "frames": 24,
+    "bladeSamples": 10296,
+    "bladeAxisDistanceOver0p04": 10272,
+    "maxBladeAxisDistance": 0.3837725940821032,
+    "maxHoldfastTravel": 0.03407427201356988
+  },
+  "anchored-fronds": {
+    "plants": 39,
+    "frames": 24,
+    "bladeSamples": 10296,
+    "bladeAxisDistanceOver0p04": 0,
+    "maxBladeAxisDistance": 0.00024617276371824166,
+    "maxHoldfastTravel": 0
+  }
+}
