@@ -1,2 +1,2 @@
-# BD-L015 — IN_PROGRESS: launch inputs
-Lượt 08/10; sequence 19; 900s. Research, lines, plan, SV015 stage prepared; push-trigger workflows render/voice expected. Locate actual run IDs by commit and workflow names. Intermediate MKV/JPG/WAV/log only, no master/mobile yet. Keep lock; never duplicate successful jobs. No #20, no MP4 Drive/GitHub, no YouTube.
+# BD-L015 — IN_PROGRESS render and voice
+Lượt 08/10, sequence 19. Source 4b655417bf322ea2581b0ad7c69349abedac8109; render 50923399492, voice 50923399544 in_progress. All code and REPRODUCE.md prepared; wait for actual artifacts, verify before editing. No MP4 yet, no #20, no MP4 Drive/GitHub or YouTube. Keep lock until verified delivery.
