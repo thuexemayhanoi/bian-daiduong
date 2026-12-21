@@ -175,3 +175,7 @@
 ### 21/12 — Lô nhánh Dot, khung 07:30 ICT: BC002
 - **BC002**: chỉ sửa JSON xem trước. Toàn cảnh nhìn vào lối giữa các cụm, máy thấp thấy gốc bám và phao khí, góc cao nhìn rõ cụm lá thay vì khoảng đáy trống. Sương tiệp màu xanh và tách lớp rõ hơn. Không đổi hình học, giống loài, ánh sáng hay chuyển động. Vẫn còn đáy trơn, bóng cứng và tỷ lệ không theo khảo sát; **chưa đạt**, không nâng điểm phim.
 - Mở đủ ba ảnh trước/sau, test-assets BC002/BC001/BC003, test-ocean 27 cấu hình PASS. FAST/CPU 1,178 s, 81.192 tam giác/góc. Kiểm riêng JSON trên bản main e4a264a ở máy cục bộ: PASS, ảnh ra cùng bố cục; không ghi main. [Ảnh/JSON](../previews/dot-20261221-0730). Một cải thiện, 0 mã mới đạt.
+
+### 21/12 — Lô nhánh Dot, khung 08:30 ICT: BC001
+- **BC001**: đổi riêng camera và khoảng sương trong JSON xem trước. Góc toàn cảnh chuyển từ nhìn gần thẳng xuống sang nhìn chéo qua nhiều cụm rạn, không còn trùng góc cao; góc sát đáy giảm vật tiền cảnh che hình. Không đổi hình học, vật liệu hay chiếu sáng.
+- Mở ba ảnh trước/sau; test-assets BC001/BC002/BC003 và test-ocean 27 cấu hình PASS. FAST/CPU 1,537 s, 69.322 tam giác/góc; áp riêng JSON cho bản main cục bộ e4a264a, test BC001 và render lại cho cùng hình. [Ảnh và JSON](../previews/dot-20261221-0830). Cụm vẫn rời, san hô còn cách điệu, chưa duyệt động; **chưa đạt**, không sửa phim hay main.
