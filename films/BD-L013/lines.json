@@ -1,0 +1,696 @@
+{
+  "id": "BD-L013",
+  "title": "Giun ống khổng lồ sống quanh miệng phun thủy nhiệt",
+  "voice": "Thiện Minh",
+  "status": "research verified; editorial HOLD",
+  "chapters": {
+    "c00": "Rừng đỏ trong bóng tối",
+    "c01": "Bản đồ của những suối nóng",
+    "c02": "Ống khói đen không phải khói cháy",
+    "c03": "Một con giun trong căn nhà trắng",
+    "c04": "Tán đỏ và hệ vận chuyển",
+    "c05": "Nhà máy vi khuẩn bên trong",
+    "c06": "Hóa tổng hợp thay ánh sáng",
+    "c07": "Sống cùng nhau qua từng thế hệ",
+    "c08": "Khi dòng nóng thay đổi",
+    "c09": "Một khu rừng có hàng xóm",
+    "c10": "Phát hiện làm thay đổi đại dương học",
+    "c11": "Quan sát và những điều chưa thể đoán",
+    "c12": "Môi trường mong manh, sự sống bền bỉ",
+    "c13": "Bí mật nằm trong mối cộng sinh"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Ở đáy Thái Bình Dương, một cảnh tượng dường như không thuộc về thế giới này xuất hiện trong ánh đèn của tàu lặn: hàng trăm chiếc ống trắng vươn lên giữa đá tối.",
+      "sub": "Ở đáy Thái Bình Dương, một cảnh tượng dường như không thuộc về thế giới này xuất hiện trong ánh đèn của tàu lặn: hàng trăm chiếc ống trắng vươn lên giữa đá tối."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Trên đầu mỗi chiếc ống là một tán đỏ thẫm, mềm mại như một bông hoa dưới nước. Nhưng đây không phải thực vật, cũng không phải san hô đang bắt mồi.",
+      "sub": "Trên đầu mỗi chiếc ống là một tán đỏ thẫm, mềm mại như một bông hoa dưới nước. Nhưng đây không phải thực vật, cũng không phải san hô đang bắt mồi."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Chủ nhân của những chiếc ống ấy là giun ống khổng lồ, tên khoa học Ríp-ti-a pa-ki-ti-la. Chúng thuộc nhóm giun đốt, có họ hàng xa với những con giun quen thuộc.",
+      "sub": "Chủ nhân của những chiếc ống ấy là giun ống khổng lồ, tên khoa học Riftia pachyptila. Chúng thuộc nhóm giun đốt, có họ hàng xa với những con giun quen thuộc."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Điều đáng ngạc nhiên không chỉ là kích thước. Khi trưởng thành, con vật không có miệng, không có ruột và không ăn theo cách mà chúng ta thường hình dung ở động vật.",
+      "sub": "Điều đáng ngạc nhiên không chỉ là kích thước. Khi trưởng thành, con vật không có miệng, không có ruột và không ăn theo cách mà chúng ta thường hình dung ở động vật."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Thế nhưng nó có thể sinh trưởng giữa một cộng đồng đông đúc, ngay bên nơi nước nóng chứa các chất hòa tan trào ra từ những khe nứt của đáy biển.",
+      "sub": "Thế nhưng nó có thể sinh trưởng giữa một cộng đồng đông đúc, ngay bên nơi nước nóng chứa các chất hòa tan trào ra từ những khe nứt của đáy biển."
+    },
+    {
+      "id": "l005",
+      "ch": "c00",
+      "vo": "Câu chuyện hôm nay sẽ đi từ cảnh quan ấy, tới cấu tạo của con vật, rồi tới thế giới vô hình của những vi khuẩn mà nó nuôi dưỡng bên trong cơ thể.",
+      "sub": "Câu chuyện hôm nay sẽ đi từ cảnh quan ấy, tới cấu tạo của con vật, rồi tới thế giới vô hình của những vi khuẩn mà nó nuôi dưỡng bên trong cơ thể."
+    },
+    {
+      "id": "l006",
+      "ch": "c00",
+      "vo": "Các cảnh chuyển động là minh họa ba chiều, được xây dựng từ đặc điểm sinh học của loài. Chúng không phải hình ảnh ghi lại một cá thể hay một chuyến lặn có thật.",
+      "sub": "Các cảnh chuyển động là minh họa ba chiều, được xây dựng từ đặc điểm sinh học của loài. Chúng không phải hình ảnh ghi lại một cá thể hay một chuyến lặn có thật."
+    },
+    {
+      "id": "l007",
+      "ch": "c00",
+      "vo": "Hãy bắt đầu bằng câu hỏi quan trọng nhất: nếu một con vật không có đường tiêu hóa, điều gì cung cấp vật chất và năng lượng để nuôi cả cơ thể của nó?",
+      "sub": "Hãy bắt đầu bằng câu hỏi quan trọng nhất: nếu một con vật không có đường tiêu hóa, điều gì cung cấp vật chất và năng lượng để nuôi cả cơ thể của nó?"
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Ở những vùng hai mảng kiến tạo tách nhau, nước biển có thể len vào các khe của lớp vỏ đại dương, đi xuống những vùng đá được nung nóng từ sâu bên dưới.",
+      "sub": "Ở những vùng hai mảng kiến tạo tách nhau, nước biển có thể len vào các khe của lớp vỏ đại dương, đi xuống những vùng đá được nung nóng từ sâu bên dưới."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Trên đường di chuyển, nước nóng phản ứng với khoáng vật trong đá. Thành phần hóa học của nó thay đổi, và khi gặp đường thoát, chất lưu trồi lên trở lại đáy biển.",
+      "sub": "Trên đường di chuyển, nước nóng phản ứng với khoáng vật trong đá. Thành phần hóa học của nó thay đổi, và khi gặp đường thoát, chất lưu trồi lên trở lại đáy biển."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Các hệ thống thủy nhiệt tập trung ở nhiều khu vực khác nhau, không chỉ tại một đại dương. Tuy nhiên, không phải mọi khu vực đó đều có giun ống Ríp-ti-a khổng lồ.",
+      "sub": "Các hệ thống thủy nhiệt tập trung ở nhiều khu vực khác nhau, không chỉ tại một đại dương. Tuy nhiên, không phải mọi khu vực đó đều có giun ống Riftia khổng lồ."
+    },
+    {
+      "id": "l011",
+      "ch": "c01",
+      "vo": "Loài trong tập phim này đặc biệt gắn với các hệ sinh thái thủy nhiệt ở phía đông Thái Bình Dương, trong đó có vùng sống núi Đông Thái Bình Dương và vùng Ga-la-pa-gốt.",
+      "sub": "Loài trong tập phim này đặc biệt gắn với các hệ sinh thái thủy nhiệt ở phía đông Thái Bình Dương, trong đó có vùng sống núi Đông Thái Bình Dương và vùng Galápagos."
+    },
+    {
+      "id": "l012",
+      "ch": "c01",
+      "vo": "Ở độ sâu ấy, ánh sáng hữu ích cho quang hợp đã biến mất từ rất lâu. Nước quanh đáy thường lạnh, còn chất lưu mới thoát ra có thể nóng hơn rất nhiều.",
+      "sub": "Ở độ sâu ấy, ánh sáng hữu ích cho quang hợp đã biến mất từ rất lâu. Nước quanh đáy thường lạnh, còn chất lưu mới thoát ra có thể nóng hơn rất nhiều."
+    },
+    {
+      "id": "l013",
+      "ch": "c01",
+      "vo": "Sự chênh lệch giữa nước xung quanh và chất lưu thủy nhiệt không đồng đều. Một đường nứt nhỏ đôi khi cung cấp một dòng nước chỉ ấm lên vừa phải quanh các sinh vật.",
+      "sub": "Sự chênh lệch giữa nước xung quanh và chất lưu thủy nhiệt không đồng đều. Một đường nứt nhỏ đôi khi cung cấp một dòng nước chỉ ấm lên vừa phải quanh các sinh vật."
+    },
+    {
+      "id": "l014",
+      "ch": "c01",
+      "vo": "Chính các vùng chuyển tiếp đó mới là trọng tâm của câu chuyện. Giun ống không chọn phần nóng nhất của một vòi phun để sinh sống, như một số hình dung phổ biến.",
+      "sub": "Chính các vùng chuyển tiếp đó mới là trọng tâm của câu chuyện. Giun ống không chọn phần nóng nhất của một vòi phun để sinh sống, như một số hình dung phổ biến."
+    },
+    {
+      "id": "l015",
+      "ch": "c01",
+      "vo": "Một cụm giun bám trên đá cần nguồn hóa chất được bổ sung, đồng thời cần nước biển xung quanh. Nếu các yếu tố này tách rời, hệ cộng sinh khó hoạt động lâu dài.",
+      "sub": "Một cụm giun bám trên đá cần nguồn hóa chất được bổ sung, đồng thời cần nước biển xung quanh. Nếu các yếu tố này tách rời, hệ cộng sinh khó hoạt động lâu dài."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Khi nhìn một miệng phun có màu đen, chúng ta dễ liên tưởng tới khói bốc lên từ một ngọn lửa. Dưới biển sâu, hình ảnh tương tự có nguồn gốc hoàn toàn khác.",
+      "sub": "Khi nhìn một miệng phun có màu đen, chúng ta dễ liên tưởng tới khói bốc lên từ một ngọn lửa. Dưới biển sâu, hình ảnh tương tự có nguồn gốc hoàn toàn khác."
+    },
+    {
+      "id": "l017",
+      "ch": "c02",
+      "vo": "Chất lưu thủy nhiệt nóng mang theo các chất hòa tan. Khi nó tiếp xúc với nước biển lạnh, khoáng vật kết tủa thành những hạt rất nhỏ mà ánh đèn có thể chiếu thấy.",
+      "sub": "Chất lưu thủy nhiệt nóng mang theo các chất hòa tan. Khi nó tiếp xúc với nước biển lạnh, khoáng vật kết tủa thành những hạt rất nhỏ mà ánh đèn có thể chiếu thấy."
+    },
+    {
+      "id": "l018",
+      "ch": "c02",
+      "vo": "Những hạt khoáng lơ lửng tạo ra cột chất lưu tối màu của nhiều ống khói đen; các chất khoáng cũng có thể tích tụ quanh lỗ thoát, dần xây dựng những vách đá.",
+      "sub": "Những hạt khoáng lơ lửng tạo ra cột chất lưu tối màu của nhiều ống khói đen; các chất khoáng cũng có thể tích tụ quanh lỗ thoát, dần xây dựng những vách đá."
+    },
+    {
+      "id": "l019",
+      "ch": "c02",
+      "vo": "Không có một ngọn lửa nào cần cháy tại đó. Dòng vật chất đi lên, hòa với nước xung quanh, có thể bị đẩy lệch bởi dòng chảy và tạo thành những cấu trúc lớn.",
+      "sub": "Không có một ngọn lửa nào cần cháy tại đó. Dòng vật chất đi lên, hòa với nước xung quanh, có thể bị đẩy lệch bởi dòng chảy và tạo thành những cấu trúc lớn."
+    },
+    {
+      "id": "l020",
+      "ch": "c02",
+      "vo": "Nhiệt độ chất lưu ở một số miệng phun vượt ba trăm độ C, nhưng con số này không mô tả nhiệt độ cơ thể giun, cũng không phải nhiệt độ của toàn bộ sinh cảnh.",
+      "sub": "Nhiệt độ chất lưu ở một số miệng phun vượt ba trăm độ C, nhưng con số này không mô tả nhiệt độ cơ thể giun, cũng không phải nhiệt độ của toàn bộ sinh cảnh."
+    },
+    {
+      "id": "l021",
+      "ch": "c02",
+      "vo": "Áp lực lớn ở biển sâu góp phần làm nước nóng tồn tại dưới dạng chất lưu mà không sôi giống như nước trong nồi trên mặt đất, trong những điều kiện nhất định.",
+      "sub": "Áp lực lớn ở biển sâu góp phần làm nước nóng tồn tại dưới dạng chất lưu mà không sôi giống như nước trong nồi trên mặt đất, trong những điều kiện nhất định."
+    },
+    {
+      "id": "l022",
+      "ch": "c02",
+      "vo": "Trong minh họa bên cạnh, cột tối chỉ đại diện cho các hạt khoáng. Màu sắc, tốc độ hay kích thước của nó không phải kết quả đo từ một địa điểm cụ thể.",
+      "sub": "Trong minh họa bên cạnh, cột tối chỉ đại diện cho các hạt khoáng. Màu sắc, tốc độ hay kích thước của nó không phải kết quả đo từ một địa điểm cụ thể."
+    },
+    {
+      "id": "l023",
+      "ch": "c02",
+      "vo": "Điều cần ghi nhớ là sự khác biệt giữa nơi chất lưu thoát mạnh, và nơi nó đã hòa trộn với nước biển. Những sinh vật lớn thường khai thác môi trường đã hòa trộn.",
+      "sub": "Điều cần ghi nhớ là sự khác biệt giữa nơi chất lưu thoát mạnh, và nơi nó đã hòa trộn với nước biển. Những sinh vật lớn thường khai thác môi trường đã hòa trộn."
+    },
+    {
+      "id": "l024",
+      "ch": "c03",
+      "vo": "Mỗi chiếc ống dài màu trắng trong cụm giun là một cấu trúc bảo vệ do con vật tạo ra. Khi quan sát từ ngoài, phần lớn cơ thể bị che khuất bên trong.",
+      "sub": "Mỗi chiếc ống dài màu trắng trong cụm giun là một cấu trúc bảo vệ do con vật tạo ra. Khi quan sát từ ngoài, phần lớn cơ thể bị che khuất bên trong."
+    },
+    {
+      "id": "l025",
+      "ch": "c03",
+      "vo": "Ống không phải bộ xương hóa thạch của một sinh vật đã chết, nếu còn chủ nhân đang sống trong đó. Nó là nơi giun cư trú, giúp chống lại tác động cơ học.",
+      "sub": "Ống không phải bộ xương hóa thạch của một sinh vật đã chết, nếu còn chủ nhân đang sống trong đó. Nó là nơi giun cư trú, giúp chống lại tác động cơ học."
+    },
+    {
+      "id": "l026",
+      "ch": "c03",
+      "vo": "Những cá thể trưởng thành có thể có ống dài hơn một mét. Kích cỡ quan sát được khác nhau tùy cá thể và điều kiện sống, vì vậy một hình dựng không đại diện tất cả.",
+      "sub": "Những cá thể trưởng thành có thể có ống dài hơn một mét. Kích cỡ quan sát được khác nhau tùy cá thể và điều kiện sống, vì vậy một hình dựng không đại diện tất cả."
+    },
+    {
+      "id": "l027",
+      "ch": "c03",
+      "vo": "Bên trên là tán có nhiều cấu trúc nhỏ như lông, tạo một diện tích tiếp xúc rộng với nước. Phần đỏ đặc trưng là bộ phận của động vật, không phải cánh hoa.",
+      "sub": "Bên trên là tán có nhiều cấu trúc nhỏ như lông, tạo một diện tích tiếp xúc rộng với nước. Phần đỏ đặc trưng là bộ phận của động vật, không phải cánh hoa."
+    },
+    {
+      "id": "l028",
+      "ch": "c03",
+      "vo": "Khi bị quấy nhiễu, giun có thể thu phần tán vào trong ống. Nó không bơi ra khỏi ống để tìm nơi khác; cá thể trưởng thành sống bám, khác nhiều giun sống tự do.",
+      "sub": "Khi bị quấy nhiễu, giun có thể thu phần tán vào trong ống. Nó không bơi ra khỏi ống để tìm nơi khác; cá thể trưởng thành sống bám, khác nhiều giun sống tự do."
+    },
+    {
+      "id": "l029",
+      "ch": "c03",
+      "vo": "Nhìn cả cụm, các tán đỏ có thể nghiêng theo những hướng khác nhau, cao thấp khác nhau. Những chiếc ống chen nhau quanh đá tạo ra một dạng kiến trúc sinh học.",
+      "sub": "Nhìn cả cụm, các tán đỏ có thể nghiêng theo những hướng khác nhau, cao thấp khác nhau. Những chiếc ống chen nhau quanh đá tạo ra một dạng kiến trúc sinh học."
+    },
+    {
+      "id": "l030",
+      "ch": "c03",
+      "vo": "Nằm trong ống, giun có các vùng cơ thể chuyên hóa. Phần cơ thể dài chứa cơ quan cho vi khuẩn cộng sinh trú ngụ; đó là bộ phận có vai trò đặc biệt quan trọng.",
+      "sub": "Nằm trong ống, giun có các vùng cơ thể chuyên hóa. Phần cơ thể dài chứa cơ quan cho vi khuẩn cộng sinh trú ngụ; đó là bộ phận có vai trò đặc biệt quan trọng."
+    },
+    {
+      "id": "l031",
+      "ch": "c03",
+      "vo": "Vẻ ngoài chỉ cho thấy một phần câu chuyện. Để hiểu sự sống của giun, chúng ta phải nhìn từ tán đỏ, đi theo những chất mà nó lấy từ nước vào cơ thể.",
+      "sub": "Vẻ ngoài chỉ cho thấy một phần câu chuyện. Để hiểu sự sống của giun, chúng ta phải nhìn từ tán đỏ, đi theo những chất mà nó lấy từ nước vào cơ thể."
+    },
+    {
+      "id": "l032",
+      "ch": "c04",
+      "vo": "Tán đỏ của Ríp-ti-a không chỉ giúp phân biệt con vật trong một thước phim biển sâu. Đây là bề mặt trao đổi với môi trường, nơi các chất cần thiết có thể đi vào.",
+      "sub": "Tán đỏ của Riftia không chỉ giúp phân biệt con vật trong một thước phim biển sâu. Đây là bề mặt trao đổi với môi trường, nơi các chất cần thiết có thể đi vào."
+    },
+    {
+      "id": "l033",
+      "ch": "c04",
+      "vo": "Máu lưu thông trong tán mang lại màu đỏ nổi bật. Các phân tử hê-mô-glô-bin trong hệ tuần hoàn của giun có khả năng liên quan đến vận chuyển ôxy và lưu huỳnh dạng sun-phua.",
+      "sub": "Máu lưu thông trong tán mang lại màu đỏ nổi bật. Các phân tử hemoglobin trong hệ tuần hoàn của giun có khả năng liên quan đến vận chuyển ôxy và lưu huỳnh dạng sulfide."
+    },
+    {
+      "id": "l034",
+      "ch": "c04",
+      "vo": "Đối với đa số động vật, sun-phua gây trở ngại cho hoạt động tế bào. Tuy vậy, trong mối cộng sinh của Ríp-ti-a, nó lại là một nguyên liệu quan trọng của vi khuẩn.",
+      "sub": "Đối với đa số động vật, sulfide gây trở ngại cho hoạt động tế bào. Tuy vậy, trong mối cộng sinh của Riftia, nó lại là một nguyên liệu quan trọng của vi khuẩn."
+    },
+    {
+      "id": "l035",
+      "ch": "c04",
+      "vo": "Vấn đề không phải là để mọi tế bào tiếp xúc với sun-phua tùy ý. Giun cần vận chuyển các chất tới nơi sử dụng bằng những cơ chế sinh lý chuyên biệt.",
+      "sub": "Vấn đề không phải là để mọi tế bào tiếp xúc với sulfide tùy ý. Giun cần vận chuyển các chất tới nơi sử dụng bằng những cơ chế sinh lý chuyên biệt."
+    },
+    {
+      "id": "l036",
+      "ch": "c04",
+      "vo": "Ôxy thường được bổ sung từ nước biển xung quanh, còn các chất khử có nguồn từ dòng thủy nhiệt. Hai nguồn này có thể gặp nhau trong môi trường nơi giun cư trú.",
+      "sub": "Ôxy thường được bổ sung từ nước biển xung quanh, còn các chất khử có nguồn từ dòng thủy nhiệt. Hai nguồn này có thể gặp nhau trong môi trường nơi giun cư trú."
+    },
+    {
+      "id": "l037",
+      "ch": "c04",
+      "vo": "Tán tiếp xúc với nước, rồi hệ tuần hoàn đưa các chất tới cơ quan bên trong. Nhìn trên sơ đồ, đây là một con đường cung ứng chứ không phải cách giun nuốt thức ăn.",
+      "sub": "Tán tiếp xúc với nước, rồi hệ tuần hoàn đưa các chất tới cơ quan bên trong. Nhìn trên sơ đồ, đây là một con đường cung ứng chứ không phải cách giun nuốt thức ăn."
+    },
+    {
+      "id": "l038",
+      "ch": "c04",
+      "vo": "Thành công của cơ chế đó còn phụ thuộc tốc độ chất lưu, nhiệt độ, hàm lượng chất hòa tan và hoạt động của chính sinh vật. Không thể suy ra chỉ bằng độ đỏ của tán.",
+      "sub": "Thành công của cơ chế đó còn phụ thuộc tốc độ chất lưu, nhiệt độ, hàm lượng chất hòa tan và hoạt động của chính sinh vật. Không thể suy ra chỉ bằng độ đỏ của tán."
+    },
+    {
+      "id": "l039",
+      "ch": "c04",
+      "vo": "Trong cảnh tái dựng, động tác của các tán được giản lược để minh họa sự dao động và khả năng thu lại. Chúng không phải dữ liệu đo vận động tại hiện trường.",
+      "sub": "Trong cảnh tái dựng, động tác của các tán được giản lược để minh họa sự dao động và khả năng thu lại. Chúng không phải dữ liệu đo vận động tại hiện trường."
+    },
+    {
+      "id": "l040",
+      "ch": "c05",
+      "vo": "Nếu có thể quan sát cơ thể một con Ríp-ti-a từ bên trong, chúng ta sẽ gặp một cơ quan thường được gọi là trô-phô-xôm, chứa những tế bào mang vi khuẩn cộng sinh.",
+      "sub": "Nếu có thể quan sát cơ thể một con Riftia từ bên trong, chúng ta sẽ gặp một cơ quan thường được gọi là trophosome, chứa những tế bào mang vi khuẩn cộng sinh."
+    },
+    {
+      "id": "l041",
+      "ch": "c05",
+      "vo": "Đây không phải dạ dày chứa thức ăn đang tiêu hóa. Đây là nơi diễn ra một sự hợp tác hóa học giữa hai dạng sống khác nhau, một động vật và các vi khuẩn.",
+      "sub": "Đây không phải dạ dày chứa thức ăn đang tiêu hóa. Đây là nơi diễn ra một sự hợp tác hóa học giữa hai dạng sống khác nhau, một động vật và các vi khuẩn."
+    },
+    {
+      "id": "l042",
+      "ch": "c05",
+      "vo": "Các nhà khoa học từ lâu đã biết những động vật có cơ thể phức tạp cần các chất hữu cơ. Câu hỏi là những chất ấy được tạo ra và chuyển tới bằng cách nào.",
+      "sub": "Các nhà khoa học từ lâu đã biết những động vật có cơ thể phức tạp cần các chất hữu cơ. Câu hỏi là những chất ấy được tạo ra và chuyển tới bằng cách nào."
+    },
+    {
+      "id": "l043",
+      "ch": "c05",
+      "vo": "Năm một nghìn chín trăm tám mươi mốt, Ca-va-no và các cộng sự công bố bằng chứng mô học và en-zim gợi ý mối cộng sinh với vi sinh vật oxy hóa lưu huỳnh.",
+      "sub": "Năm một nghìn chín trăm tám mươi mốt, Cavanaugh và các cộng sự công bố bằng chứng mô học và enzyme gợi ý mối cộng sinh với vi sinh vật oxy hóa lưu huỳnh."
+    },
+    {
+      "id": "l044",
+      "ch": "c05",
+      "vo": "Phát hiện ấy giúp giải thích điều tưởng như nghịch lý: một động vật trưởng thành không còn hệ tiêu hóa vẫn có nguồn vật chất hữu cơ ngay bên trong cơ thể mình.",
+      "sub": "Phát hiện ấy giúp giải thích điều tưởng như nghịch lý: một động vật trưởng thành không còn hệ tiêu hóa vẫn có nguồn vật chất hữu cơ ngay bên trong cơ thể mình."
+    },
+    {
+      "id": "l045",
+      "ch": "c05",
+      "vo": "Vi khuẩn sử dụng năng lượng thu được từ các phản ứng hóa học để hỗ trợ quá trình cố định carbon vô cơ thành chất hữu cơ. Giun phụ thuộc vào sản phẩm của chúng.",
+      "sub": "Vi khuẩn sử dụng năng lượng thu được từ các phản ứng hóa học để hỗ trợ quá trình cố định carbon vô cơ thành chất hữu cơ. Giun phụ thuộc vào sản phẩm của chúng."
+    },
+    {
+      "id": "l046",
+      "ch": "c05",
+      "vo": "Đổi lại, cơ thể giun cung cấp nơi ở và vận chuyển nguồn nguyên liệu cho vi khuẩn. Mối quan hệ đó không phải hai sinh vật chỉ tình cờ sống cạnh nhau trên đá.",
+      "sub": "Đổi lại, cơ thể giun cung cấp nơi ở và vận chuyển nguồn nguyên liệu cho vi khuẩn. Mối quan hệ đó không phải hai sinh vật chỉ tình cờ sống cạnh nhau trên đá."
+    },
+    {
+      "id": "l047",
+      "ch": "c05",
+      "vo": "Sơ đồ minh họa các vùng cơ thể chỉ trình bày nguyên lý này, không thể hiện đầy đủ kích thước cơ quan, cấu trúc tế bào hay các con đường trao đổi chất chi tiết.",
+      "sub": "Sơ đồ minh họa các vùng cơ thể chỉ trình bày nguyên lý này, không thể hiện đầy đủ kích thước cơ quan, cấu trúc tế bào hay các con đường trao đổi chất chi tiết."
+    },
+    {
+      "id": "l048",
+      "ch": "c06",
+      "vo": "Trên mặt đất, cây xanh dùng năng lượng ánh sáng để tạo chất hữu cơ từ các-bon đi-ô-xít và nước. Đó là một cơ chế rất quen thuộc trong chuỗi thức ăn của chúng ta.",
+      "sub": "Trên mặt đất, cây xanh dùng năng lượng ánh sáng để tạo chất hữu cơ từ carbon dioxide và nước. Đó là một cơ chế rất quen thuộc trong chuỗi thức ăn của chúng ta."
+    },
+    {
+      "id": "l049",
+      "ch": "c06",
+      "vo": "Tại nhiều cộng đồng thủy nhiệt, vi sinh vật thực hiện một vai trò tương tự về mặt cung cấp chất hữu cơ, nhưng nguồn năng lượng mà chúng sử dụng là các phản ứng hóa học.",
+      "sub": "Tại nhiều cộng đồng thủy nhiệt, vi sinh vật thực hiện một vai trò tương tự về mặt cung cấp chất hữu cơ, nhưng nguồn năng lượng mà chúng sử dụng là các phản ứng hóa học."
+    },
+    {
+      "id": "l050",
+      "ch": "c06",
+      "vo": "Chúng ta gọi một hình thức của quá trình này là hóa tổng hợp. Nói đơn giản, vi khuẩn khai thác năng lượng từ việc biến đổi chất hóa học, thay vì thu năng lượng mặt trời.",
+      "sub": "Chúng ta gọi một hình thức của quá trình này là hóa tổng hợp. Nói đơn giản, vi khuẩn khai thác năng lượng từ việc biến đổi chất hóa học, thay vì thu năng lượng mặt trời."
+    },
+    {
+      "id": "l051",
+      "ch": "c06",
+      "vo": "Ở hệ cộng sinh Ríp-ti-a, vi khuẩn oxy hóa sun-phua sử dụng nguồn năng lượng này cho quá trình cố định carbon. Chất hữu cơ được tạo thành có thể đóng góp vào sinh trưởng của vật chủ.",
+      "sub": "Ở hệ cộng sinh Riftia, vi khuẩn oxy hóa sulfide sử dụng nguồn năng lượng này cho quá trình cố định carbon. Chất hữu cơ được tạo thành có thể đóng góp vào sinh trưởng của vật chủ."
+    },
+    {
+      "id": "l052",
+      "ch": "c06",
+      "vo": "Điều đó không có nghĩa là giun ăn đá, uống khói, hay sống chỉ nhờ nước nóng. Phản ứng cần những chất thích hợp, và hệ trao đổi của động vật vẫn phải hoạt động.",
+      "sub": "Điều đó không có nghĩa là giun ăn đá, uống khói, hay sống chỉ nhờ nước nóng. Phản ứng cần những chất thích hợp, và hệ trao đổi của động vật vẫn phải hoạt động."
+    },
+    {
+      "id": "l053",
+      "ch": "c06",
+      "vo": "Carbon dioxide là nguồn carbon vô cơ, sun-phua là một nguồn năng lượng hóa học, còn ôxy có thể đóng vai trò trong chuỗi phản ứng. Ba yếu tố không đồng nghĩa với nhau.",
+      "sub": "Carbon dioxide là nguồn carbon vô cơ, sulfide là một nguồn năng lượng hóa học, còn ôxy có thể đóng vai trò trong chuỗi phản ứng. Ba yếu tố không đồng nghĩa với nhau."
+    },
+    {
+      "id": "l054",
+      "ch": "c06",
+      "vo": "Hệ sinh thái này cũng không hoàn toàn tách khỏi mọi tác động của mặt biển: ôxy trong nước đại dương chịu ảnh hưởng của các quá trình ở vùng có ánh sáng và sự lưu thông.",
+      "sub": "Hệ sinh thái này cũng không hoàn toàn tách khỏi mọi tác động của mặt biển: ôxy trong nước đại dương chịu ảnh hưởng của các quá trình ở vùng có ánh sáng và sự lưu thông."
+    },
+    {
+      "id": "l055",
+      "ch": "c06",
+      "vo": "Điểm khác biệt quan trọng là nguồn sản xuất chất hữu cơ tại chính nơi này. Sức sống của rừng giun được nâng đỡ bởi hoạt động vi sinh vật trong môi trường không có ánh sáng.",
+      "sub": "Điểm khác biệt quan trọng là nguồn sản xuất chất hữu cơ tại chính nơi này. Sức sống của rừng giun được nâng đỡ bởi hoạt động vi sinh vật trong môi trường không có ánh sáng."
+    },
+    {
+      "id": "l056",
+      "ch": "c07",
+      "vo": "Một mối cộng sinh bắt buộc đặt ra câu hỏi nữa: nếu giun con sinh ra mà chưa có vi khuẩn thích hợp, nó lấy đối tác của mình từ đâu để trưởng thành?",
+      "sub": "Một mối cộng sinh bắt buộc đặt ra câu hỏi nữa: nếu giun con sinh ra mà chưa có vi khuẩn thích hợp, nó lấy đối tác của mình từ đâu để trưởng thành?"
+    },
+    {
+      "id": "l057",
+      "ch": "c07",
+      "vo": "Nghiên cứu đăng trên Nây-chơ năm hai nghìn không trăm lẻ sáu của Nút-xbao-mơ, Phi-sơ và Brai-tơ đã cung cấp dữ liệu về quá trình truyền vi khuẩn cộng sinh ở giun ống thủy nhiệt.",
+      "sub": "Nghiên cứu đăng trên Nature năm hai nghìn không trăm lẻ sáu của Nussbaumer, Fisher và Bright đã cung cấp dữ liệu về quá trình truyền vi khuẩn cộng sinh ở giun ống thủy nhiệt."
+    },
+    {
+      "id": "l058",
+      "ch": "c07",
+      "vo": "Ở những giun ống được nghiên cứu, ấu trùng ban đầu không mang vi khuẩn cộng sinh. Chúng có hệ tiêu hóa tạm thời, khác rõ rệt với cơ thể khi đã phát triển trưởng thành.",
+      "sub": "Ở những giun ống được nghiên cứu, ấu trùng ban đầu không mang vi khuẩn cộng sinh. Chúng có hệ tiêu hóa tạm thời, khác rõ rệt với cơ thể khi đã phát triển trưởng thành."
+    },
+    {
+      "id": "l059",
+      "ch": "c07",
+      "vo": "Sau khi ấu trùng định cư, các vi khuẩn đặc hiệu có thể xâm nhập qua vùng da. Qua các giai đoạn phát triển, cơ quan mang vi khuẩn được thiết lập bên trong vật chủ.",
+      "sub": "Sau khi ấu trùng định cư, các vi khuẩn đặc hiệu có thể xâm nhập qua vùng da. Qua các giai đoạn phát triển, cơ quan mang vi khuẩn được thiết lập bên trong vật chủ."
+    },
+    {
+      "id": "l060",
+      "ch": "c07",
+      "vo": "Nghiên cứu cũng mô tả sự thay đổi của các mô trong quá trình này. Một phần cơ thể từng có nhiệm vụ ban đầu không còn giữ vai trò cũ khi con giun lớn lên.",
+      "sub": "Nghiên cứu cũng mô tả sự thay đổi của các mô trong quá trình này. Một phần cơ thể từng có nhiệm vụ ban đầu không còn giữ vai trò cũ khi con giun lớn lên."
+    },
+    {
+      "id": "l061",
+      "ch": "c07",
+      "vo": "Vì thế, hình ảnh giun trưởng thành không có ruột không nên được dùng để tuyên bố mọi giai đoạn sống của giun đều giống như nhau. Sự thay đổi phát triển chính là điểm đáng chú ý.",
+      "sub": "Vì thế, hình ảnh giun trưởng thành không có ruột không nên được dùng để tuyên bố mọi giai đoạn sống của giun đều giống như nhau. Sự thay đổi phát triển chính là điểm đáng chú ý."
+    },
+    {
+      "id": "l062",
+      "ch": "c07",
+      "vo": "Để duy trì một quần thể, thế hệ mới phải gặp được một nơi định cư phù hợp cùng các vi khuẩn cần thiết. Việc đó phụ thuộc vào quá trình phát tán và sinh thái của từng nơi.",
+      "sub": "Để duy trì một quần thể, thế hệ mới phải gặp được một nơi định cư phù hợp cùng các vi khuẩn cần thiết. Việc đó phụ thuộc vào quá trình phát tán và sinh thái của từng nơi."
+    },
+    {
+      "id": "l063",
+      "ch": "c07",
+      "vo": "Sơ đồ trên màn hình mô tả các bước khái quát từ ấu trùng đến cộng sinh. Đây là giải thích dựa trên nghiên cứu, không phải ảnh hiển vi của một cá thể được theo dõi.",
+      "sub": "Sơ đồ trên màn hình mô tả các bước khái quát từ ấu trùng đến cộng sinh. Đây là giải thích dựa trên nghiên cứu, không phải ảnh hiển vi của một cá thể được theo dõi."
+    },
+    {
+      "id": "l064",
+      "ch": "c08",
+      "vo": "Miệng phun thủy nhiệt không phải một nguồn nước có cường độ cố định qua hàng thế kỷ. Dòng chất lưu có thể biến đổi theo hoạt động địa chất và đường đi trong đá.",
+      "sub": "Miệng phun thủy nhiệt không phải một nguồn nước có cường độ cố định qua hàng thế kỷ. Dòng chất lưu có thể biến đổi theo hoạt động địa chất và đường đi trong đá."
+    },
+    {
+      "id": "l065",
+      "ch": "c08",
+      "vo": "Một số khe thoát suy yếu; những khe khác có thể xuất hiện. Nhiệt độ và thành phần hóa học quanh một cụm động vật vì vậy có thể thay đổi ngay cả khi các ống vẫn còn.",
+      "sub": "Một số khe thoát suy yếu; những khe khác có thể xuất hiện. Nhiệt độ và thành phần hóa học quanh một cụm động vật vì vậy có thể thay đổi ngay cả khi các ống vẫn còn."
+    },
+    {
+      "id": "l066",
+      "ch": "c08",
+      "vo": "Nếu dòng cung cấp sun-phua bị giảm mạnh và kéo dài, vi khuẩn cần nguồn năng lượng đó sẽ gặp khó khăn. Giun trưởng thành không thể đơn giản rời ống để đi tìm bữa ăn mới.",
+      "sub": "Nếu dòng cung cấp sulfide bị giảm mạnh và kéo dài, vi khuẩn cần nguồn năng lượng đó sẽ gặp khó khăn. Giun trưởng thành không thể đơn giản rời ống để đi tìm bữa ăn mới."
+    },
+    {
+      "id": "l067",
+      "ch": "c08",
+      "vo": "Tuy nhiên, một khu vực mới có dòng thủy nhiệt thuận lợi có thể được định cư bởi ấu trùng phát tán trong nước. Những cộng đồng mới dần hình thành trên nền đá còn trống.",
+      "sub": "Tuy nhiên, một khu vực mới có dòng thủy nhiệt thuận lợi có thể được định cư bởi ấu trùng phát tán trong nước. Những cộng đồng mới dần hình thành trên nền đá còn trống."
+    },
+    {
+      "id": "l068",
+      "ch": "c08",
+      "vo": "Tốc độ sinh trưởng của giun ống trong điều kiện thuận lợi có thể rất nhanh, điều được các nhà khoa học ghi nhận ở những vùng thủy nhiệt mới. Không nên dùng một tốc độ cho mọi nơi.",
+      "sub": "Tốc độ sinh trưởng của giun ống trong điều kiện thuận lợi có thể rất nhanh, điều được các nhà khoa học ghi nhận ở những vùng thủy nhiệt mới. Không nên dùng một tốc độ cho mọi nơi."
+    },
+    {
+      "id": "l069",
+      "ch": "c08",
+      "vo": "Những quan sát theo thời gian giúp phân biệt giữa một cụm chỉ tăng trưởng và cả hệ sinh thái đang chuyển đổi. Số lượng, kích thước, loài xuất hiện và dòng chất lưu đều cần được theo dõi.",
+      "sub": "Những quan sát theo thời gian giúp phân biệt giữa một cụm chỉ tăng trưởng và cả hệ sinh thái đang chuyển đổi. Số lượng, kích thước, loài xuất hiện và dòng chất lưu đều cần được theo dõi."
+    },
+    {
+      "id": "l070",
+      "ch": "c08",
+      "vo": "Trong minh họa này, các cụm có độ cao khác nhau cho thấy ý tưởng về sự định cư và phát triển. Chúng không phải chuỗi thời gian đã đo của một đợt phun trào cụ thể.",
+      "sub": "Trong minh họa này, các cụm có độ cao khác nhau cho thấy ý tưởng về sự định cư và phát triển. Chúng không phải chuỗi thời gian đã đo của một đợt phun trào cụ thể."
+    },
+    {
+      "id": "l071",
+      "ch": "c08",
+      "vo": "Đáy đại dương có thể thay đổi chậm với mắt người, nhưng đối với cộng đồng sống phụ thuộc suối nóng, sự dịch chuyển của các dòng chất lưu có thể quyết định toàn bộ tương lai.",
+      "sub": "Đáy đại dương có thể thay đổi chậm với mắt người, nhưng đối với cộng đồng sống phụ thuộc suối nóng, sự dịch chuyển của các dòng chất lưu có thể quyết định toàn bộ tương lai."
+    },
+    {
+      "id": "l072",
+      "ch": "c09",
+      "vo": "Giun ống là một trong các biểu tượng dễ nhận thấy nhất của miệng phun phía đông Thái Bình Dương, nhưng nó chỉ là một phần của mạng lưới sinh vật phức tạp tại đó.",
+      "sub": "Giun ống là một trong các biểu tượng dễ nhận thấy nhất của miệng phun phía đông Thái Bình Dương, nhưng nó chỉ là một phần của mạng lưới sinh vật phức tạp tại đó."
+    },
+    {
+      "id": "l073",
+      "ch": "c09",
+      "vo": "Có những loài hai mảnh vỏ, động vật chân bụng, giáp xác và các nhóm giun khác. Thành phần cộng đồng phụ thuộc vùng địa lý, độ sâu, chất lưu và lịch sử của miệng phun.",
+      "sub": "Có những loài hai mảnh vỏ, động vật chân bụng, giáp xác và các nhóm giun khác. Thành phần cộng đồng phụ thuộc vùng địa lý, độ sâu, chất lưu và lịch sử của miệng phun."
+    },
+    {
+      "id": "l074",
+      "ch": "c09",
+      "vo": "Một số loài có mối quan hệ với vi khuẩn cộng sinh theo cách riêng. Những loài khác kiếm ăn bằng cách thu thập vi sinh vật, ăn chất hữu cơ, săn mồi hoặc ăn xác.",
+      "sub": "Một số loài có mối quan hệ với vi khuẩn cộng sinh theo cách riêng. Những loài khác kiếm ăn bằng cách thu thập vi sinh vật, ăn chất hữu cơ, săn mồi hoặc ăn xác."
+    },
+    {
+      "id": "l075",
+      "ch": "c09",
+      "vo": "Vì thế, không nên áp dụng cơ chế sinh sống của Ríp-ti-a cho mọi động vật tại miệng phun. Vi khuẩn có thể nuôi một vật chủ, hoặc trở thành nguồn thức ăn của sinh vật khác.",
+      "sub": "Vì thế, không nên áp dụng cơ chế sinh sống của Riftia cho mọi động vật tại miệng phun. Vi khuẩn có thể nuôi một vật chủ, hoặc trở thành nguồn thức ăn của sinh vật khác."
+    },
+    {
+      "id": "l076",
+      "ch": "c09",
+      "vo": "Các ống giun tạo thêm bề mặt và những khoảng trống, làm cho cảnh quan quanh đá trở nên phức tạp. Một nơi có nhiều ống chưa chắc có cùng thành phần loài ở mọi độ cao.",
+      "sub": "Các ống giun tạo thêm bề mặt và những khoảng trống, làm cho cảnh quan quanh đá trở nên phức tạp. Một nơi có nhiều ống chưa chắc có cùng thành phần loài ở mọi độ cao."
+    },
+    {
+      "id": "l077",
+      "ch": "c09",
+      "vo": "Chất lưu, vi sinh vật và các loài động vật liên kết với nhau thành một mạng trao đổi vật chất. Những loài săn mồi vẫn phụ thuộc gián tiếp vào nguồn sản xuất chất hữu cơ ở đáy.",
+      "sub": "Chất lưu, vi sinh vật và các loài động vật liên kết với nhau thành một mạng trao đổi vật chất. Những loài săn mồi vẫn phụ thuộc gián tiếp vào nguồn sản xuất chất hữu cơ ở đáy."
+    },
+    {
+      "id": "l078",
+      "ch": "c09",
+      "vo": "Giữa các địa điểm khác nhau, mô hình cộng đồng cũng có thể khác biệt rõ rệt. Mỗi miệng phun giống một hòn đảo sinh thái nhỏ, nhưng không nhất thiết tách biệt hoàn toàn.",
+      "sub": "Giữa các địa điểm khác nhau, mô hình cộng đồng cũng có thể khác biệt rõ rệt. Mỗi miệng phun giống một hòn đảo sinh thái nhỏ, nhưng không nhất thiết tách biệt hoàn toàn."
+    },
+    {
+      "id": "l079",
+      "ch": "c09",
+      "vo": "Muốn hiểu một mạng lưới như vậy, nhà khoa học không chỉ đếm sinh vật. Họ còn khảo sát môi trường, phân tích mẫu vật và tìm hiểu nguồn carbon của các thành viên trong cộng đồng.",
+      "sub": "Muốn hiểu một mạng lưới như vậy, nhà khoa học không chỉ đếm sinh vật. Họ còn khảo sát môi trường, phân tích mẫu vật và tìm hiểu nguồn carbon của các thành viên trong cộng đồng."
+    },
+    {
+      "id": "l080",
+      "ch": "c10",
+      "vo": "Năm một nghìn chín trăm bảy mươi bảy, những chuyến thám hiểm ở vùng nứt Ga-la-pa-gốt phát hiện các miệng phun thủy nhiệt cùng cộng đồng động vật đông đúc ở biển sâu.",
+      "sub": "Năm một nghìn chín trăm bảy mươi bảy, những chuyến thám hiểm ở vùng nứt Galápagos phát hiện các miệng phun thủy nhiệt cùng cộng đồng động vật đông đúc ở biển sâu."
+    },
+    {
+      "id": "l081",
+      "ch": "c10",
+      "vo": "Các nhà nghiên cứu từng kỳ vọng đáy biển xa ánh sáng và xa bờ có lượng thức ăn hạn chế. Sự tồn tại của những cộng đồng này đã mở ra một hướng nghiên cứu lớn.",
+      "sub": "Các nhà nghiên cứu từng kỳ vọng đáy biển xa ánh sáng và xa bờ có lượng thức ăn hạn chế. Sự tồn tại của những cộng đồng này đã mở ra một hướng nghiên cứu lớn."
+    },
+    {
+      "id": "l082",
+      "ch": "c10",
+      "vo": "Điều mới mẻ không phải sự tồn tại của động vật dưới biển sâu, vốn đã được biết tới, mà là một hệ thống sản xuất chất hữu cơ liên quan trực tiếp tới các nguồn hóa học.",
+      "sub": "Điều mới mẻ không phải sự tồn tại của động vật dưới biển sâu, vốn đã được biết tới, mà là một hệ thống sản xuất chất hữu cơ liên quan trực tiếp tới các nguồn hóa học."
+    },
+    {
+      "id": "l083",
+      "ch": "c10",
+      "vo": "Để giải thích nó, quan sát hình ảnh thôi không đủ. Các nhà địa chất, sinh vật học và hóa sinh phải liên kết dữ liệu về cấu trúc đá, chất lưu, cơ thể và vi sinh vật.",
+      "sub": "Để giải thích nó, quan sát hình ảnh thôi không đủ. Các nhà địa chất, sinh vật học và hóa sinh phải liên kết dữ liệu về cấu trúc đá, chất lưu, cơ thể và vi sinh vật."
+    },
+    {
+      "id": "l084",
+      "ch": "c10",
+      "vo": "Bài báo của Ca-va-no và đồng nghiệp năm một nghìn chín trăm tám mươi mốt là một bước quan trọng, từ quan sát những tế bào bất thường tới giả thuyết cộng sinh hóa tự dưỡng.",
+      "sub": "Bài báo của Cavanaugh và đồng nghiệp năm một nghìn chín trăm tám mươi mốt là một bước quan trọng, từ quan sát những tế bào bất thường tới giả thuyết cộng sinh hóa tự dưỡng."
+    },
+    {
+      "id": "l085",
+      "ch": "c10",
+      "vo": "Những nghiên cứu tiếp theo mới giúp hiểu cụ thể hơn về quá trình trao đổi các chất và cơ chế hình thành mối liên kết giữa giun với vi khuẩn ở từng giai đoạn sống.",
+      "sub": "Những nghiên cứu tiếp theo mới giúp hiểu cụ thể hơn về quá trình trao đổi các chất và cơ chế hình thành mối liên kết giữa giun với vi khuẩn ở từng giai đoạn sống."
+    },
+    {
+      "id": "l086",
+      "ch": "c10",
+      "vo": "Cũng nên phân biệt thời điểm phát hiện một hệ sinh thái với thời điểm hình thành hiểu biết khoa học về nó. Kiến thức hiện tại là kết quả của nhiều công trình, không phải một sự kiện duy nhất.",
+      "sub": "Cũng nên phân biệt thời điểm phát hiện một hệ sinh thái với thời điểm hình thành hiểu biết khoa học về nó. Kiến thức hiện tại là kết quả của nhiều công trình, không phải một sự kiện duy nhất."
+    },
+    {
+      "id": "l087",
+      "ch": "c10",
+      "vo": "Chính vì vậy, vùng thủy nhiệt vẫn hấp dẫn. Nó nối địa chất của hành tinh với sự sống theo một cách trực quan mà trước đó khó có thể quan sát bằng mắt thường.",
+      "sub": "Chính vì vậy, vùng thủy nhiệt vẫn hấp dẫn. Nó nối địa chất của hành tinh với sự sống theo một cách trực quan mà trước đó khó có thể quan sát bằng mắt thường."
+    },
+    {
+      "id": "l088",
+      "ch": "c11",
+      "vo": "Để ghi nhận đời sống ở đáy biển, robot lặn hoặc tàu lặn nghiên cứu có thể mang camera, thiết bị chiếu sáng và dụng cụ lấy mẫu trở lại nơi con người không thể trực tiếp sống.",
+      "sub": "Để ghi nhận đời sống ở đáy biển, robot lặn hoặc tàu lặn nghiên cứu có thể mang camera, thiết bị chiếu sáng và dụng cụ lấy mẫu trở lại nơi con người không thể trực tiếp sống."
+    },
+    {
+      "id": "l089",
+      "ch": "c11",
+      "vo": "Hình ảnh cho biết ống giun ở đâu, tán mở hay thu lại, và các cụm nằm gần vùng chất lưu như thế nào. Một lát cắt thời gian không cho biết toàn bộ tuổi đời.",
+      "sub": "Hình ảnh cho biết ống giun ở đâu, tán mở hay thu lại, và các cụm nằm gần vùng chất lưu như thế nào. Một lát cắt thời gian không cho biết toàn bộ tuổi đời."
+    },
+    {
+      "id": "l090",
+      "ch": "c11",
+      "vo": "Thiết bị đo nhiệt độ và hóa học có thể cho biết điều kiện quanh sinh vật tại các vị trí cụ thể. Điều kiện chỉ cách đó vài centimet có thể khác, nên cách lấy mẫu rất quan trọng.",
+      "sub": "Thiết bị đo nhiệt độ và hóa học có thể cho biết điều kiện quanh sinh vật tại các vị trí cụ thể. Điều kiện chỉ cách đó vài centimet có thể khác, nên cách lấy mẫu rất quan trọng."
+    },
+    {
+      "id": "l091",
+      "ch": "c11",
+      "vo": "Mẫu mô giúp kiểm tra cấu trúc tế bào, thành phần vi khuẩn và hoạt động trao đổi chất. Các phương pháp khác nhau kiểm chứng hoặc bổ sung những điều đã suy ra từ hình ảnh.",
+      "sub": "Mẫu mô giúp kiểm tra cấu trúc tế bào, thành phần vi khuẩn và hoạt động trao đổi chất. Các phương pháp khác nhau kiểm chứng hoặc bổ sung những điều đã suy ra từ hình ảnh."
+    },
+    {
+      "id": "l092",
+      "ch": "c11",
+      "vo": "Một ống dài nhìn thấy trên màn hình không cho biết chính xác kích cỡ nếu chưa có thang đo đáng tin cậy. Tương tự, màu đỏ không trực tiếp cho biết nồng độ các chất hòa tan.",
+      "sub": "Một ống dài nhìn thấy trên màn hình không cho biết chính xác kích cỡ nếu chưa có thang đo đáng tin cậy. Tương tự, màu đỏ không trực tiếp cho biết nồng độ các chất hòa tan."
+    },
+    {
+      "id": "l093",
+      "ch": "c11",
+      "vo": "Cảnh quay trong tập phim thể hiện tán, ống và dòng hạt dựa trên nguồn tham khảo. Không có số đo hiện trường nào về tốc độ dao động, độ dày khoáng hay vị trí của từng giun được tái hiện.",
+      "sub": "Cảnh quay trong tập phim thể hiện tán, ống và dòng hạt dựa trên nguồn tham khảo. Không có số đo hiện trường nào về tốc độ dao động, độ dày khoáng hay vị trí của từng giun được tái hiện."
+    },
+    {
+      "id": "l094",
+      "ch": "c11",
+      "vo": "Khi còn thiếu chứng cứ về biến số cụ thể, điều tốt nhất là ghi rõ giới hạn. Một mô hình đẹp không thay thế được dữ liệu, dù nó có thể giúp hình dung nguyên lý.",
+      "sub": "Khi còn thiếu chứng cứ về biến số cụ thể, điều tốt nhất là ghi rõ giới hạn. Một mô hình đẹp không thay thế được dữ liệu, dù nó có thể giúp hình dung nguyên lý."
+    },
+    {
+      "id": "l095",
+      "ch": "c11",
+      "vo": "Trong khoa học biển sâu, nhận ra điều chưa biết cũng quan trọng như tìm ra một lời giải. Đó là cách các chuyến khảo sát tiếp theo được đặt câu hỏi rõ ràng hơn.",
+      "sub": "Trong khoa học biển sâu, nhận ra điều chưa biết cũng quan trọng như tìm ra một lời giải. Đó là cách các chuyến khảo sát tiếp theo được đặt câu hỏi rõ ràng hơn."
+    },
+    {
+      "id": "l096",
+      "ch": "c12",
+      "vo": "Những gì xảy ra tại miệng phun nhắc chúng ta rằng sinh vật có thể thích nghi với một phạm vi điều kiện rất khác so với nơi con người sinh sống trên mặt đất.",
+      "sub": "Những gì xảy ra tại miệng phun nhắc chúng ta rằng sinh vật có thể thích nghi với một phạm vi điều kiện rất khác so với nơi con người sinh sống trên mặt đất."
+    },
+    {
+      "id": "l097",
+      "ch": "c12",
+      "vo": "Tuy vậy, thích nghi không đồng nghĩa chịu đựng được mọi nhiệt độ hoặc mọi chất hóa học. Giun ống vẫn có những giới hạn sinh lý, cần cân bằng nước biển và nguồn nguyên liệu.",
+      "sub": "Tuy vậy, thích nghi không đồng nghĩa chịu đựng được mọi nhiệt độ hoặc mọi chất hóa học. Giun ống vẫn có những giới hạn sinh lý, cần cân bằng nước biển và nguồn nguyên liệu."
+    },
+    {
+      "id": "l098",
+      "ch": "c12",
+      "vo": "Một cụm nhìn khỏe mạnh lúc này có thể suy giảm khi vị trí dòng phun thay đổi. Những giun đã định cư khó dịch chuyển, nên sự tồn tại của quần thể còn dựa vào thế hệ mới.",
+      "sub": "Một cụm nhìn khỏe mạnh lúc này có thể suy giảm khi vị trí dòng phun thay đổi. Những giun đã định cư khó dịch chuyển, nên sự tồn tại của quần thể còn dựa vào thế hệ mới."
+    },
+    {
+      "id": "l099",
+      "ch": "c12",
+      "vo": "Sự phân tán của ấu trùng, những nơi có thể định cư và sự hiện diện của vi khuẩn phù hợp liên quan tới khả năng tái lập cộng đồng. Không phải mọi nơi mới đều được định cư.",
+      "sub": "Sự phân tán của ấu trùng, những nơi có thể định cư và sự hiện diện của vi khuẩn phù hợp liên quan tới khả năng tái lập cộng đồng. Không phải mọi nơi mới đều được định cư."
+    },
+    {
+      "id": "l100",
+      "ch": "c12",
+      "vo": "Các nhà khoa học quan tâm tới việc quan sát lâu dài, bởi các miệng phun là nơi kiểm tra mối liên hệ giữa biến đổi địa chất, hoạt động vi sinh vật và đáp ứng của động vật.",
+      "sub": "Các nhà khoa học quan tâm tới việc quan sát lâu dài, bởi các miệng phun là nơi kiểm tra mối liên hệ giữa biến đổi địa chất, hoạt động vi sinh vật và đáp ứng của động vật."
+    },
+    {
+      "id": "l101",
+      "ch": "c12",
+      "vo": "Khảo sát thận trọng giúp hạn chế tác động trực tiếp tới các cộng đồng nhỏ. Việc đo và ghi lại điều kiện trước khi môi trường thay đổi là một phần quan trọng của việc tìm hiểu chúng.",
+      "sub": "Khảo sát thận trọng giúp hạn chế tác động trực tiếp tới các cộng đồng nhỏ. Việc đo và ghi lại điều kiện trước khi môi trường thay đổi là một phần quan trọng của việc tìm hiểu chúng."
+    },
+    {
+      "id": "l102",
+      "ch": "c12",
+      "vo": "Hình dung một rừng giun như một hệ thống sống thay vì tập hợp vật trang trí kỳ lạ, ta thấy mỗi phần đều phụ thuộc vào những quá trình đang diễn ra ở phía dưới.",
+      "sub": "Hình dung một rừng giun như một hệ thống sống thay vì tập hợp vật trang trí kỳ lạ, ta thấy mỗi phần đều phụ thuộc vào những quá trình đang diễn ra ở phía dưới."
+    },
+    {
+      "id": "l103",
+      "ch": "c12",
+      "vo": "Sự bền bỉ của những sinh vật này nằm ở cách chúng tận dụng được nguồn năng lượng phù hợp và hợp tác với đối tác vi sinh vật, chứ không phải ở năng lực chống lại mọi biến động.",
+      "sub": "Sự bền bỉ của những sinh vật này nằm ở cách chúng tận dụng được nguồn năng lượng phù hợp và hợp tác với đối tác vi sinh vật, chứ không phải ở năng lực chống lại mọi biến động."
+    },
+    {
+      "id": "l104",
+      "ch": "c13",
+      "vo": "Chúng ta quay trở lại nơi bắt đầu, với những ống trắng và tán đỏ vươn khỏi nền đá. Hình ảnh đó giờ đây không còn giống một khu rừng kỳ lạ thiếu lời giải.",
+      "sub": "Chúng ta quay trở lại nơi bắt đầu, với những ống trắng và tán đỏ vươn khỏi nền đá. Hình ảnh đó giờ đây không còn giống một khu rừng kỳ lạ thiếu lời giải."
+    },
+    {
+      "id": "l105",
+      "ch": "c13",
+      "vo": "Ríp-ti-a là một động vật sống bám. Cơ thể trưởng thành không có hệ tiêu hóa, nhưng có một hệ tuần hoàn vận chuyển nguyên liệu và cơ quan chứa những vi khuẩn cộng sinh chuyên biệt.",
+      "sub": "Riftia là một động vật sống bám. Cơ thể trưởng thành không có hệ tiêu hóa, nhưng có một hệ tuần hoàn vận chuyển nguyên liệu và cơ quan chứa những vi khuẩn cộng sinh chuyên biệt."
+    },
+    {
+      "id": "l106",
+      "ch": "c13",
+      "vo": "Năng lượng của những phản ứng hóa học hỗ trợ vi khuẩn tạo chất hữu cơ. Những chất đó nuôi vật chủ, trong khi vật chủ cung cấp một môi trường và nguồn nguyên liệu cho chúng.",
+      "sub": "Năng lượng của những phản ứng hóa học hỗ trợ vi khuẩn tạo chất hữu cơ. Những chất đó nuôi vật chủ, trong khi vật chủ cung cấp một môi trường và nguồn nguyên liệu cho chúng."
+    },
+    {
+      "id": "l107",
+      "ch": "c13",
+      "vo": "Mỗi chiếc ống cho thấy kết quả của sự kết hợp giữa sinh lý động vật, hoạt động vi khuẩn và dòng chất lưu của đáy biển. Nếu thiếu một mắt xích, sự sống trở nên khó duy trì.",
+      "sub": "Mỗi chiếc ống cho thấy kết quả của sự kết hợp giữa sinh lý động vật, hoạt động vi khuẩn và dòng chất lưu của đáy biển. Nếu thiếu một mắt xích, sự sống trở nên khó duy trì."
+    },
+    {
+      "id": "l108",
+      "ch": "c13",
+      "vo": "Các nghiên cứu của Ca-va-no và cộng sự, của Nút-xbao-mơ, Phi-sơ và Brai-tơ, cùng tài liệu của Nô-a giúp chúng ta phân biệt dữ kiện có cơ sở với những hình ảnh chỉ mang tính minh họa.",
+      "sub": "Các nghiên cứu của Cavanaugh và cộng sự, của Nussbaumer, Fisher và Bright, cùng tài liệu của NOAA giúp chúng ta phân biệt dữ kiện có cơ sở với những hình ảnh chỉ mang tính minh họa."
+    },
+    {
+      "id": "l109",
+      "ch": "c13",
+      "vo": "Kích thước cá thể, sự dịch chuyển tán và cấu trúc miệng phun trên màn hình vẫn là tái dựng giản lược. Chúng không chứng minh các tốc độ sinh trưởng, vận động hoặc hóa học cụ thể.",
+      "sub": "Kích thước cá thể, sự dịch chuyển tán và cấu trúc miệng phun trên màn hình vẫn là tái dựng giản lược. Chúng không chứng minh các tốc độ sinh trưởng, vận động hoặc hóa học cụ thể."
+    },
+    {
+      "id": "l110",
+      "ch": "c13",
+      "vo": "Điều kỳ diệu nhất không nằm ở sức nóng dữ dội của vòi phun, mà ở phần nước trộn nơi các sinh vật lớn và vi sinh vật có thể khai thác nguồn năng lượng hóa học.",
+      "sub": "Điều kỳ diệu nhất không nằm ở sức nóng dữ dội của vòi phun, mà ở phần nước trộn nơi các sinh vật lớn và vi sinh vật có thể khai thác nguồn năng lượng hóa học."
+    },
+    {
+      "id": "l111",
+      "ch": "c13",
+      "vo": "Trong bóng tối của đại dương, sự sống không cần đi theo những hình thức quen thuộc của chúng ta. Giun ống khổng lồ là một lời nhắc sống động về khả năng đó.",
+      "sub": "Trong bóng tối của đại dương, sự sống không cần đi theo những hình thức quen thuộc của chúng ta. Giun ống khổng lồ là một lời nhắc sống động về khả năng đó."
+    }
+  ]
+}

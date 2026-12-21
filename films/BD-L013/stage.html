@@ -1,0 +1,67 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#07171c;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildLivingDraft} from '/engine/cine3d/engine/draft-living.js';
+const def=await(await fetch('/engine/assets/SV013.json')).json(),bc=await(await fetch('/engine/assets/BC006.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.07;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const mat=(c,opt={})=>new T.MeshStandardMaterial({color:c,roughness:.85,...opt});
+const modes={
+ hero:{a:.24,d:2.75,y:1.4,focus:[.03,.82,-.06]},colony:{a:1.0,d:2.40,y:1.45,focus:[.02,.77,0]},macro:{a:.9,d:1.12,y:1.37,focus:[.12,1.18,0]},
+ deep:{a:.28,d:5.8,y:2.35,focus:[-.16,1.05,-.42]},vent:{a:-.4,d:4.1,y:2.2,focus:[-1.46,1.63,-1.42]},plume:{a:.45,d:1.02,y:1.45,focus:[.16,1.28,.07]},mix:{a:.08,d:4.35,y:1.75,focus:[-.56,1.20,-.55]},retract:{a:1.05,d:1.24,y:1.50,focus:[.12,1.15,0]}
+};
+let scene,cam,rig,particles,cloud,mode,variant,cloudSeeds,baseParticles;
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;scene=new T.Scene();scene.background=new T.Color('#07161c');scene.fog=new T.FogExp2('#10242b',m==='deep'?.12:.075);cam=new T.PerspectiveCamera(38,960/540,.025,50);
+ const r=rng(bc.scene.seed+v+Object.keys(modes).indexOf(m)*113);
+ scene.add(new T.HemisphereLight(0xc3dddf,0x4b4140,1.37));
+ const key=new T.DirectionalLight(0xffecd4,3.1);key.position.set(-2.8,4.2,4);scene.add(key);
+ const fill=new T.DirectionalLight(0x8abec8,1.2);fill.position.set(4,1.4,2);scene.add(fill);
+ const rim=new T.DirectionalLight(0x77c5d0,2.9);rim.position.set(-1,4,-3);scene.add(rim);
+ const spot=new T.SpotLight(0xe5ede5,12,17,Math.PI/4,.58,1.3);spot.position.set(-.8,3.8,4);spot.target.position.set(0,.5,0);scene.add(spot,spot.target);
+ rig=buildLivingDraft(def);scene.add(rig.group);rig.group.rotation.y=(v-1.5)*.25;
+ const floorGeo=new T.PlaneGeometry(27,27,74,74),fa=floorGeo.attributes.position,cols=[];
+ for(let i=0;i<fa.count;i++){const x=fa.getX(i),y=fa.getY(i);fa.setZ(i,(r()-.5)*.06+.11*Math.sin(x*.91)*Math.cos(y*.78)+.06*Math.sin(x*3.1)*Math.cos(y*2.8));const h=.51+.34*r();cols.push(h,h*.95,h*.85)}
+ floorGeo.setAttribute('color',new T.Float32BufferAttribute(cols,3));floorGeo.computeVertexNormals();
+ const floor=new T.Mesh(floorGeo,mat('#535850',{vertexColors:true}));floor.rotation.x=-Math.PI/2;floor.position.y=-.12;scene.add(floor);
+ const rocky=[mat('#474f50'),mat('#807461'),mat('#343b3d'),mat('#66665c')];
+ const rockgeo=new T.IcosahedronGeometry(1,1),dummy=new T.Object3D();
+ for(let j=0;j<4;j++){const rocks=new T.InstancedMesh(rockgeo,rocky[j],44),c=new T.Color();let k=0;while(k<44){let x=(r()-.5)*14,z=(r()-.5)*14;if(Math.hypot(x,z)<.83)continue;let s=.07+r()*.36;dummy.position.set(x,-.02,z);dummy.scale.set(s,s*(.4+.4*r()),s*(.7+.4*r()));dummy.rotation.set(r(),r()*6,r());dummy.updateMatrix();rocks.setMatrixAt(k,dummy.matrix);c.setScalar(.67+.30*r());rocks.setColorAt(k,c);k++}scene.add(rocks);}
+ // Mineral chimney with irregular open bore, based on BC006 vent scene, not physical or measured flow.
+ const chimney=new T.Group();chimney.position.set(-1.43,0,-1.38);scene.add(chimney);
+ const chimneyMat=mat('#52524b',{vertexColors:true});const n=28,L=23,h=2.15,V=[],I=[],C=[];
+ for(let j=0;j<=L;j++)for(let k=0;k<n;k++){const u=j/L,a=k/n*2*Math.PI;let radius=.37-.13*u+.055*Math.sin(a*5+u*14)+.038*Math.cos(a*9-u*8)+.08*(1-u)**3;V.push(Math.cos(a)*radius+.08*u*u,u*h+.045*Math.sin(a*6)*u**6,Math.sin(a)*radius);let c=.52+.27*r();C.push(c,c*(.92+.08*Math.cos(u*15)),c*.82);}
+ for(let j=0;j<L;j++)for(let k=0;k<n;k++){let a=j*n+k,b=j*n+(k+1)%n;I.push(a,b,a+n,b,b+n,a+n)}
+ const geom=new T.BufferGeometry();geom.setAttribute('position',new T.Float32BufferAttribute(V,3));geom.setAttribute('color',new T.Float32BufferAttribute(C,3));geom.setIndex(I);geom.computeVertexNormals();chimney.add(new T.Mesh(geom,chimneyMat));
+ const ring=new T.Mesh(new T.TorusGeometry(.19,.067,9,25),mat('#766e58'));ring.rotation.x=-Math.PI/2;ring.position.set(.08,2.12,0);chimney.add(ring);
+ const bore=new T.Mesh(new T.CylinderGeometry(.15,.15,.018,25),mat('#12181a'));bore.position.set(.08,2.04,0);chimney.add(bore);
+ for(let i=0;i<48;i++){const a=r()*6.28,u=r(),rad=.39-.13*u;const s=.04+r()*.10;const o=new T.Mesh(rockgeo,rocky[i%4]);o.position.set(Math.cos(a)*rad,u*2.05,Math.sin(a)*rad);o.scale.set(s,s*1.5,s);chimney.add(o)}
+ // Distant planted tubes, simplified colony silhouettes. Only main SV013 detailed rig for close shots.
+ const tubeM=mat('#c4b599'),redM=mat('#b53040');const tubeGeo=new T.CylinderGeometry(.025,.035,1,9),plumeGeo=new T.SphereGeometry(1,10,8);
+ const tubeInst=new T.InstancedMesh(tubeGeo,tubeM,43),plumeInst=new T.InstancedMesh(plumeGeo,redM,43);
+ for(let i=0;i<43;i++){let group=i<21?0:1,a=i*2.39996,rad=.44*Math.sqrt((i%21)/21),x=(group===0?.84:-.65)+Math.cos(a)*rad,z=(group===0?-1.21:-2.0)+Math.sin(a)*rad,h=.35+.6*r();
+ dummy.position.set(x,h/2-.05,z);dummy.rotation.set(.04*Math.cos(a),0,.04*Math.sin(a));dummy.scale.set(1,h,1);dummy.updateMatrix();tubeInst.setMatrixAt(i,dummy.matrix);
+ dummy.position.set(x,h+.035,z);dummy.rotation.set(.45*Math.sin(a),a,.32*Math.cos(a));dummy.scale.set(.035,.115,.048);dummy.updateMatrix();plumeInst.setMatrixAt(i,dummy.matrix);}
+ scene.add(tubeInst,plumeInst);
+ // Fine mineral particles, not smoke from combustion. Points seeded deterministically, rise and disperse.
+ const N=2200;cloudSeeds=Array.from({length:N},()=>[r(),r(),r(),r()]);const cg=new T.BufferGeometry();cg.setAttribute('position',new T.BufferAttribute(new Float32Array(N*3),3));
+ const canvas=document.createElement('canvas');canvas.width=64;canvas.height=64;const ct=canvas.getContext('2d'),g=ct.createRadialGradient(32,32,2,32,32,31);g.addColorStop(0,'rgba(20,27,30,0.84)');g.addColorStop(.55,'rgba(24,32,35,0.42)');g.addColorStop(1,'rgba(26,32,34,0)');ct.fillStyle=g;ct.fillRect(0,0,64,64);
+ cloud=new T.Points(cg,new T.PointsMaterial({color:0x617177,map:new T.CanvasTexture(canvas),size:.16,transparent:true,opacity:.66,depthWrite:false}));scene.add(cloud);
+ const nP=650,buf=new Float32Array(nP*3);for(let i=0;i<nP;i++){buf[i*3]=(r()-.5)*13;buf[i*3+1]=r()*5;buf[i*3+2]=(r()-.5)*14}baseParticles=buf;
+ const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(buf,3));particles=new T.Points(pg,new T.PointsMaterial({color:0xc0dbd5,size:.012,transparent:true,opacity:.29,depthWrite:false}));scene.add(particles);
+}
+function frame(t){
+ const u=t/8,v=variant,c=modes[mode],a=c.a+(v-1.5)*.13+.10*Math.sin(u*Math.PI),d=c.d*(1+(v%2)*.06-.08*u);
+ rig.update(t*(mode==='retract'?.64:.36)+v*.52,mode==='retract'?'attack_surge':'idle_swim');
+ // Roots are fixed, only plume animation; no swimming. Retraction is simplified mesh scale.
+ const attr=cloud.geometry.attributes.position;
+ for(let i=0;i<cloudSeeds.length;i++){const [a,b,c,e]=cloudSeeds[i],p=(a+t*(.19+.035*b))%1,w=.045+.41*p;attr.setXYZ(i,-1.35+.72*p*p+Math.cos(b*6.283+p*3)*w*(.4+.6*c),2.15+p*3.3,-1.38+Math.sin(b*6.283+p*3)*w+e*.18*p);}
+ attr.needsUpdate=true;cloud.geometry.computeBoundingSphere();
+ particles.position.set(-.026*t,.003*t,.014*t);
+ cam.position.set(c.focus[0]+Math.sin(a)*d,c.y+(v-1.5)*.045+.055*Math.sin(Math.PI*u),c.focus[2]+Math.cos(a)*d);
+ cam.lookAt(...c.focus);R.render(scene,cam);
+ return R.domElement.toDataURL('image/jpeg',.88).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
