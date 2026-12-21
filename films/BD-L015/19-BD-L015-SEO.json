@@ -1,0 +1,118 @@
+{
+  "id": "BD-L015",
+  "sequence": 19,
+  "delivery_batch": 4,
+  "title": "Sứa vương miện và những tín hiệu ánh sáng trong đêm",
+  "duration_seconds": 900,
+  "description": "Khám phá sứa mũ sắt Periphylla periphylla: chiếc chuông có rãnh vương miện, 12 xúc tu, 16 thùy, phát quang xanh, phản ứng hóa học, sóng ánh sáng và hạt sáng ở mép chuông. Theo dõi tư thế bơi, con mồi, di cư ngày đêm và vòng đời trong cột nước. Phân biệt dữ kiện quan sát với giả thuyết phòng vệ. CGI minh họa, không phải tư liệu thực địa; HOLD biên tập, chưa công bố.",
+  "tags": [
+    "sứa vương miện",
+    "sứa mũ sắt",
+    "Periphylla periphylla",
+    "helmet jelly",
+    "phát quang sinh học",
+    "sứa biển sâu",
+    "sinh vật biển sâu",
+    "phim tài liệu khoa học",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#SuaVuongMien",
+    "#PhatQuangSinhHoc",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Ánh sáng bật lên giữa biển tối"
+    },
+    {
+      "timestamp": "01:10",
+      "title": "Đại dương chuyển từ xanh sang đen"
+    },
+    {
+      "timestamp": "02:15",
+      "title": "Một chiếc chuông có vành vương miện"
+    },
+    {
+      "timestamp": "03:30",
+      "title": "Màu đỏ trong một thế giới ít ánh đỏ"
+    },
+    {
+      "timestamp": "04:39",
+      "title": "Bơi bằng nhịp co của chiếc chuông"
+    },
+    {
+      "timestamp": "05:42",
+      "title": "Bữa ăn trong cột nước"
+    },
+    {
+      "timestamp": "06:52",
+      "title": "Hóa học đằng sau màu xanh"
+    },
+    {
+      "timestamp": "08:06",
+      "title": "Khi tín hiệu lan quanh chiếc mũ"
+    },
+    {
+      "timestamp": "09:15",
+      "title": "Những hạt sáng rời khỏi mép chuông"
+    },
+    {
+      "timestamp": "10:20",
+      "title": "Phát sáng để làm gì?"
+    },
+    {
+      "timestamp": "11:30",
+      "title": "Đêm ở một vịnh hẹp của Na Uy"
+    },
+    {
+      "timestamp": "12:37",
+      "title": "Một vòng đời không cần bám đáy"
+    },
+    {
+      "timestamp": "13:45",
+      "title": "Điều còn lại sau ánh chớp"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Herring & Widder (2004 online), Marine Biology 146:39–51",
+      "url": "https://doi.org/10.1007/s00227-004-1430-7"
+    },
+    {
+      "name": "Shimomura & Flood (1998), Biological Bulletin 194:244–252",
+      "url": "https://doi.org/10.2307/1543094"
+    },
+    {
+      "name": "Shimomura et al. (2001), Biological Bulletin 201:339–347",
+      "url": "https://doi.org/10.2307/1543612"
+    },
+    {
+      "name": "Sørnes et al. (2008), Marine Biology 153:653–659",
+      "url": "https://doi.org/10.1007/s00227-007-0839-1"
+    },
+    {
+      "name": "Bozman et al. (2017), Journal of Plankton Research 39:280–289",
+      "url": "https://doi.org/10.1093/plankt/fbw097"
+    },
+    {
+      "name": "Jarms et al. (1999), Sarsia 84:55–65",
+      "url": "https://doi.org/10.1080/00364827.1999.10420451"
+    },
+    {
+      "name": "NOAA Ocean Exploration, Twirling Jelly (2019-06-25)",
+      "url": "https://prod-01-alb-www-oe.woc.noaa.gov/expedition-feature/okeanos-ex1903-dailyupdates-june25-media-jelly-log/"
+    },
+    {
+      "name": "Naturalis, Zooplankton of the South Atlantic Ocean",
+      "url": "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25672"
+    },
+    {
+      "name": "Monterey Bay Aquarium, Helmet jelly",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/helmet-jelly"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

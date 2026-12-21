@@ -1,0 +1,123 @@
+{
+  "id": "BD-L015",
+  "title": "Sứa vương miện và những tín hiệu ánh sáng trong đêm",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 900,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 27000,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.087600202209865,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.4,
+  "srt_cues": 272,
+  "srt_no_overlap": true,
+  "sha256": "7707a3b7359f42f65d9546d0c0c66b8bd628f571662be204197029952000d5f9",
+  "bytes": 214695030,
+  "mobile_sha256": "df903f285df7acc64b11a870f79617b1a0e5ce57065dd5a4cf5368782c7582ba",
+  "mobile_bytes": 27564086,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 900.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 50923399492,
+  "voice_run": 50923399544,
+  "edit_seconds": 283.344862003,
+  "shots": 125,
+  "distinct_motion_plates": 40,
+  "limitations": "SV015 repository helmet-jelly rig with 16 lappets and 12 tentacles; four stylized sensory markers; aboral/oral posture approximated via mirrored arm mesh. Model dimensions, internal anatomy, swimming dynamics, light propagation amplitude, spectra, particle secretion and prey interactions not quantitatively validated. Non-strobe CGI conceptual slow light patterns, not field footage; plates repeated. Full editorial anatomy, listening, pronunciation and motion review pending; no publication. Subtitle timing aligned per narration segment; splits proportional to text length, not word-level alignment.",
+  "srt_min_cue_seconds": 2.451,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.1,
+  "mobile_true_peak_dbtp": -2.0,
+  "master_duration": 900.0,
+  "srt_sha256": "d6c264716fb7ce51402d7cbc31326fb70d88922825082de5bfdfeb9521946545",
+  "srt_bytes": 32689,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "507b9929d3f3fea7a7f11aca0c368f3ad89a0b111933879368fa397a0b404dc8",
+  "thumbnail_bytes": 96121,
+  "render_measured": {
+    "plates_rendered": 52,
+    "selected": 40,
+    "elapsed_sum_seconds": 592.8,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "voice_raw_seconds": 903.6,
+  "voice_worker_elapsed_sum_seconds": 597.258916501,
+  "audio_seconds": 60.92058525599998,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "render_runs": [
+    {
+      "run": 50923399492,
+      "source": "4b655417bf322ea2581b0ad7c69349abedac8109",
+      "plates": 40,
+      "wall_seconds": 116,
+      "worker_elapsed_sum_seconds": 469.2,
+      "disposition": "28 non-signal plates retained; 12 signal plates rejected for low signal readability"
+    },
+    {
+      "run": 50924556777,
+      "source": "3470d500cddef6bd30484eb905f9bde00013858b",
+      "plates": 12,
+      "wall_seconds": 105,
+      "worker_elapsed_sum_seconds": 123.6,
+      "disposition": "12 signal fixes accepted"
+    }
+  ],
+  "render_workflow_wall_sum_seconds": 221,
+  "render_worker_elapsed_sum_seconds": 592.8,
+  "voice_workflow_wall_seconds": 242,
+  "voice_wavs_verified": 92,
+  "source_artifacts_sha_verified": 17,
+  "mix_time": {
+    "wall_s": 61.975,
+    "user_s": 69.516,
+    "sys_s": 8.079
+  },
+  "edit_time": {
+    "wall_s": 283.49,
+    "user_s": 1420.473,
+    "sys_s": 53.042
+  },
+  "final_qa_time": {
+    "wall_s": 55.616,
+    "user_s": 120.563,
+    "sys_s": 12.252
+  },
+  "visual_review": {
+    "original_stills": 80,
+    "original_signal_samples": 24,
+    "fix_stills": 36,
+    "source_cards": 13,
+    "master_stills": 13,
+    "mobile_chapter_openers": 13,
+    "mobile_card_stills": 6,
+    "thumbnail": "PASS; wave1 at 2.2s, labels CGI"
+  },
+  "representative_still": {
+    "file": "c00-still.jpg",
+    "size": 9785,
+    "dimensions": [
+      640,
+      360
+    ],
+    "sha256": "dc542d9143580a8e75a7c21f49446c5920b532e5568994361a30f47342653516"
+  },
+  "iphone_playback_tested": false,
+  "full_realtime_listen_view": false,
+  "editorial_note": "No end-to-end human audio/visual review or iPhone hardware playback. 40 distinct 8s motion plates reused in 125 shots, stylized CGI; macro compositions sometimes crop tentacle tips. Signal patterns exaggerated for legibility and not photometric measurements. Vietnamese subtitle burn-in sampled on chapter opener and card stills; 272 cues checked mechanically. No publication authorization.",
+  "mobile_size_reason": "27.56 MB decimal for full 900s; retained 960x540 and 96k AAC rather than reducing to teaser or lower resolution."
+}
