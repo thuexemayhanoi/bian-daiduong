@@ -566,3 +566,20 @@ PR [#26](https://github.com/thuexemayhanoi/bian-daiduong/pull/26) đã gộp. Đ
 - Đã qua test-assets SV062 SV063 SV064 SV065 SV066 SV061 SV057 SV058 SV059 SV060 SV052 SV053 SV054 SV055 SV056 SV051 SV067 SV068 SV069 SV070 SV071 SV072 SV073 SV074 SV075 SV076 SV077 SV078 SV079 SV080 và test-ocean. Chi phí API 0.
 
 Các phân vị trên dùng Y′ Rec.709 thang 0–255, tổng chênh RGB với góc nền ≥12, 24 PNG. Đỉnh kênh 228/231/228/232/232 theo thứ tự mã. Lô 16 đạt tại máy, sau gộp dự kiến 88 đạt (gồm 8 DH đã có), 68 cần xử lý, 5 chờ nghe. Tiếp SV072–SV076.
+
+
+## Checkpoint lô 17 · 21/12/2026 — bản sửa, CHƯA duyệt hình
+
+Mốc gốc main: `b586f2c0` (PR #29). Đã đếm lại 161 dòng: 88 Đạt, 68 Chưa đạt, 5 Chờ duyệt nghe. Giữ nguyên mọi trạng thái và điểm đã ghi.
+
+- Đã chạy `node engine/cine3d/tools/test-assets.mjs <68 mã Chưa đạt>` tại mốc gốc: 68/68 PASS kỹ thuật. `node engine/cine3d/ocean/test-ocean.mjs`: PASS. Test kỹ thuật không thay thế duyệt hình/âm thanh.
+- Lô 17 sửa đúng năm mã SV072–076. Không gọi bản sửa đã đạt khi chưa xem ảnh và chuyển động. `node engine/cine3d/tools/test-lot17.mjs` PASS các ràng buộc mẫu 96 tư thế/mã (hai action, 48 mẫu/action).
+- SV072: tách hai nhóm, tạo sắc biến thiên nhẹ trên vỏ, bổ sung mười phần phụ bơi minh họa. Khoảng hở tối thiểu hộp bao 0,30978 đơn vị mô hình; không định loài hoặc gán tỉ lệ sinh học thật.
+- SV073: 5 tấm trung tâm, 8 tấm sườn, tăng đường viền tấm, 2 vây trước + 2 vây sau, biên độ góc vây trước mẫu −0,6864 đến 0,4460 rad. Chưa xác nhận tỉ lệ mẫu theo cá thể.
+- SV074: đồng bộ điểm ghép vây đuôi với trường uốn thân; sai lệch tâm vòng nội suy tối đa 0,002764 đơn vị mô hình, chuyển vị y −0,1710 đến 0,1087. [Nguồn NOAA](https://www.fisheries.noaa.gov/s3/2021-07/Southwest-Region-Observer-Program-Field-Manual.pdf#page=136) dùng đối chiếu tạo hình, không phải số đo mới.
+- SV075: 3 mô hình, mỗi con 64 tua ngắn minh họa; góc mẫu tua −0,1611 đến 0,1609 rad. Số tua là quyết định dựng, không phải số lượng tự nhiên đo được.
+- SV076: 10 vây mềm (2 mỗi con), cạnh vây biến dạng theo sóng, chân gắn trong áo giữ y cố định trong mẫu (sai lệch 0); biên y cạnh −0,0814 đến 0,0754 đơn vị mô hình. [Nguồn MBL](https://www.mbl.edu/news/untangling-mysteries-brain-biology-squid-national-geographic) đối chiếu cấu trúc tay/xúc tu.
+- Preview: bổ sung đèn, bóng và camera kiểm tra riêng lô 17, không có thước đo đối với nhóm minh họa không có length_m. Bối cảnh trung tính, không dùng để chứng minh tầng sâu hoặc môi trường thật.
+- Môi trường local: Node 24, Three.js r170, Playwright-core 1.62.1. Chromium wrapper tồn tại nhưng executable không có (exit 127). Thử cài Chrome headless shell qua Playwright gặp HTTP 403 từ CDN. Không có still/clip render mới tại local; không sửa biên bản `previews/*.json` hoặc điểm trong ASSETS.md.
+- Runner QA riêng, chi phí API 0: workflow `asset-qa-remaining.yml` trên nhánh `qa/remaining68-lot17`, standard CPU runner, chỉ cấp contents: read, không đăng video hay ghi vào main. Phân 68 mã thành 7 nhóm, xuất JPG/JSON cho 68; thêm 24 PNG/clip chẩn đoán 12 fps và motion diagnostic cho 5 mã sửa. Đây là thu thập bằng chứng, không phải phê duyệt chất lượng.
+- Bước tiếp: xem artifact lô SV072–076, đối chiếu các tiêu chí và nguồn, tối đa 3 vòng/mã; chỉ khi đủ bằng chứng mới cập nhật sổ tài sản. 63 mã còn lại tiếp tục từng lô từ SV077–080, PT, BC, NG, AT006; giữ 5 mã nghe ngoài phạm vi.

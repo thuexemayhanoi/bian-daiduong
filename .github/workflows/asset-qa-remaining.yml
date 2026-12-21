@@ -1,0 +1,97 @@
+name: Asset QA remaining 68 (preview only)
+on:
+  push:
+    branches: ['qa/remaining68-lot17']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: asset-qa-remaining-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - group: SV072-076
+            mode: motion
+            ids: 'SV072 SV073 SV074 SV075 SV076'
+          - group: SV077-080
+            mode: still
+            ids: 'SV077 SV078 SV079 SV080'
+          - group: PT001-014
+            mode: still
+            ids: 'PT001 PT002 PT003 PT004 PT005 PT006 PT007 PT008 PT009 PT010 PT012 PT013 PT014'
+          - group: PT015-026
+            mode: still
+            ids: 'PT015 PT016 PT017 PT019 PT020 PT021 PT022 PT023 PT024 PT025 PT026'
+          - group: BC001-016
+            mode: still
+            ids: 'BC001 BC002 BC006 BC007 BC008 BC009 BC010 BC011 BC012 BC013 BC014 BC015 BC016'
+          - group: BC017-029
+            mode: still
+            ids: 'BC017 BC019 BC020 BC021 BC022 BC023 BC024 BC025 BC026 BC027 BC028 BC029'
+          - group: NG-AT
+            mode: still
+            ids: 'NG001 NG002 NG004 NG005 NG006 NG007 NG008 NG009 NG010 AT006'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Isolated pinned renderer (standard CPU runner)
+        run: |
+          set -euo pipefail
+          runtime="$RUNNER_TEMP/asset-qa"
+          npm install --prefix "$runtime" --no-save --ignore-scripts --no-audit --no-fund three@0.170.0 playwright-core@1.62.1
+          "$runtime/node_modules/.bin/playwright-core" install --with-deps chromium --only-shell
+          ln -s "$runtime/node_modules" engine/cine3d/node_modules
+          echo "LEMO_ROOT=$runtime" >> "$GITHUB_ENV"
+      - name: Run unit tests, render real previews
+        env:
+          ASSET_IDS: ${{ matrix.ids }}
+          QA_MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          mkdir -p out/asset-qa
+          printf '%s\n' "$GITHUB_SHA" > out/asset-qa/commit.txt
+          printf '%s\n' "$ASSET_IDS" > out/asset-qa/ids.txt
+          read -ra ids <<< "$ASSET_IDS"
+          node engine/cine3d/tools/test-assets.mjs "${ids[@]}" | tee out/asset-qa/unit.log
+          if [ "$QA_MODE" = motion ]; then
+            node engine/cine3d/tools/test-lot17.mjs | tee out/asset-qa/engineering.log
+            node engine/cine3d/tools/asset_preview.mjs "${ids[@]}" --out out/asset-qa --motion --clip 2>&1 | tee out/asset-qa/render.log
+          else
+            node engine/cine3d/tools/asset_preview.mjs "${ids[@]}" --out out/asset-qa 2>&1 | tee out/asset-qa/render.log
+          fi
+          # Confirm evidence exists for every ID without awarding any visual QA score.
+          for id in "${ids[@]}"; do
+            test -s "out/asset-qa/$id.jpg"
+            test -s "out/asset-qa/$id.json"
+          done
+      - name: Encode review takes without publishing
+        if: always() && matrix.mode == 'motion'
+        env:
+          ASSET_IDS: ${{ matrix.ids }}
+        run: |
+          set -euo pipefail
+          command -v ffmpeg
+          for id in $ASSET_IDS; do
+            [ -f "out/asset-qa/$id-023.png" ] || continue
+            ffmpeg -hide_banner -loglevel error -y -framerate 12 -i "out/asset-qa/$id-%03d.png" -frames:v 24 -c:v libx264 -pix_fmt yuv420p "out/asset-qa/$id-review.mp4"
+            ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate -of json "out/asset-qa/$id-review.mp4" > "out/asset-qa/$id-clip-info.json"
+          done
+      - name: Upload only QA evidence (never mark assets approved)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: asset-qa-${{ matrix.group }}
+          path: out/asset-qa/
+          if-no-files-found: warn
+          retention-days: 7
