@@ -1,0 +1,48 @@
+{
+  "batch": 5,
+  "films": [
+    "BD-L017",
+    "BD-L018",
+    "BD-L019",
+    "BD-L020",
+    "BD-L022"
+  ],
+  "delivered": 5,
+  "planned_seconds": 3300,
+  "actual_master_seconds": 3300,
+  "library_names_sizes_verified": 10,
+  "drive_sidecars_verified": 25,
+  "drive_25_sha256_match": 5,
+  "previous_blob": "b2f6aeef26ab605acccefc44c67c7ffc09a47a59",
+  "previous_sha256": "57a228732b1c56497da0fc87d0ac4073e0b66841c24efbc4c1c55c47677d12b1",
+  "new_blob": "a2ce92d84de6292522e4197a76b5178d1d3abc20",
+  "new_sha256": "76732248e45385eb28f240e98ef4fb8e324356e13d34ebb3f3c8aad0bc9390a2",
+  "changed_xlsx_members": [
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet6.xml"
+  ],
+  "long_rows": [
+    21,
+    22,
+    23,
+    24,
+    26
+  ],
+  "long_columns": [
+    "M",
+    "N",
+    "O",
+    "P",
+    "V",
+    "W",
+    "X"
+  ],
+  "checkpoint_cells": [
+    "A2",
+    "A38:D41"
+  ],
+  "verification": "ZIP CRC PASS; opened by openpyxl; tabs, prior cell styles/values except intended, validation, other ZIP members exact; sheet3 150 Shorts byte identical; no private URLs or IDs; D7/D14 unchanged",
+  "render_elapsed_sum_minutes": 50.74833333333333,
+  "api_usd": 0,
+  "editorial_status": "HOLD / no publication"
+}
