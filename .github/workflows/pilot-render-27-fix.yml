@@ -1,0 +1,55 @@
+name: BD-L024 Dunkleosteus corrected far plane intermediates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-27-fix.yml','films/BD-L024/stage-fix.html','films/BD-L024/render-fix.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L024-render-fix
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: angle, shots: 'angle0 angle1 angle2 angle3 angle4'}
+          - {part: side, shots: 'side0 side1 side2 side3 side4'}
+          - {part: anatomy, shots: 'anatomy0 anatomy1 anatomy2 anatomy3 anatomy4'}
+          - {part: shelf, shots: 'shelf0 shelf1 shelf2 shelf3 shelf4'}
+          - {part: reverse, shots: 'reverse0 reverse1 reverse2 reverse3 reverse4'}
+          - {part: tail, shots: 'tail1 tail3 tail4'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV039 with corrected camera clipping plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L024/render-fix.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L024-fix-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
+
+
