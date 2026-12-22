@@ -1,0 +1,134 @@
+{
+  "id": "BD-L016",
+  "title": "Sứa Atolla: Tín hiệu báo động giữa biển sâu",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 480,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 14400,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.1242986817497604,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "srt_cues": 136,
+  "srt_no_overlap": true,
+  "sha256": "4ec10d35a8f1b8b23f8e19645a091502b4456ee8e7a288885138b5a90ea65c73",
+  "bytes": 100952421,
+  "mobile_sha256": "2c094418afd3e0d1f1deab9b448a21d629024600c310210c22f0d9846a90f939",
+  "mobile_bytes": 20708854,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 480.0,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 50933821372,
+  "voice_run": 50933821368,
+  "edit_seconds": 198.01072039500002,
+  "shots": 70,
+  "distinct_motion_plates": 36,
+  "accepted_motion_plates": 40,
+  "limitations": "SV016 repository Atolla wyvillei-type rig corrected to 22 tentacles (one elongated), 44 lappets and 22 stylized sensory markers. Central disk stays non-emitting; conceptual slow outer-rim waves at groove, tentacle bases and lappets. Not quantitative anatomy, hydrodynamics, measured light intensity/rate or actual filmed attack. 8s plates reused; no strobe. Full editorial anatomy, listening, pronunciation and motion review pending; no publication. Subtitle timing aligned per narration segment; splits proportional to text length, not word-level alignment. 4 hero plates replaced after checking framing of elongated tentacle. The simplified 3D model and signal are illustrative, not a specimen measurement. No full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.591,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.1,
+  "mobile_true_peak_dbtp": -2.3,
+  "master_duration": 480.0,
+  "srt_sha256": "1f26c2b57855f3189fbf2cac519c07e4d1ed685ea8f22054a20d2b28abb779b9",
+  "srt_bytes": 17123,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "f4fe4fa37ed4d8bd15bf3a961d221ea428629635dff7b614d8602ba0f56bb39f",
+  "thumbnail_bytes": 92125,
+  "render_measured": {
+    "plates_rendered": 44,
+    "selected": 40,
+    "elapsed_sum_seconds": 547.8,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 547.8,
+  "voice_raw_seconds": 492.96,
+  "voice_worker_elapsed_sum_seconds": 287.0664962369998,
+  "audio_seconds": 35.84045089900002,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "render_fix_run": 50934536313,
+  "workflow_runs": {
+    "render": {
+      "id": 50933821372,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7ceae840548ac8977a33579fef2a72e5263fcd15",
+      "started": "2026-12-22T00:19:25Z",
+      "updated": "2026-12-22T00:21:37Z",
+      "wall_seconds": 132
+    },
+    "voice": {
+      "id": 50933821368,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7ceae840548ac8977a33579fef2a72e5263fcd15",
+      "started": "2026-12-22T00:19:25Z",
+      "updated": "2026-12-22T00:21:39Z",
+      "wall_seconds": 134
+    },
+    "fix": {
+      "id": 50934536313,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7bbc668a3214529827d94d5af24673817b7e87e2",
+      "started": "2026-12-22T00:23:44Z",
+      "updated": "2026-12-22T00:25:06Z",
+      "wall_seconds": 82
+    }
+  },
+  "render_worker_elapsed_sum_seconds": 547.8,
+  "render_rejected_hero_plates": 4,
+  "render_repaired_hero_plates": 4,
+  "artifacts_size_sha256_crc_verified": 15,
+  "local_mix_measured": {
+    "real": 37.076,
+    "user": 41.386,
+    "sys": 6.009
+  },
+  "local_edit_measured": {
+    "real": 198.213,
+    "user": 1002.191,
+    "sys": 40.55
+  },
+  "local_final_qa_measured": {
+    "real": 32.649,
+    "user": 68.209,
+    "sys": 7.849
+  },
+  "raw_voice_pcm_nonsilent_lines": 45,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 7942,
+    "sha256": "a482fb47fde5b733bcca2af5070f7b80df8c7007e8acac9316bbd31b2465ecb8"
+  },
+  "thumbnail_source": "wave1 at 2.0 s",
+  "sampled_visual_review": {
+    "initial_source_stills": 120,
+    "repair_stills": 12,
+    "extra_signal_checks": 2,
+    "master_stills": 8,
+    "mobile_stills": 14,
+    "thumbnail": 1,
+    "cards": 10,
+    "note": "Sampled; full playback/phonetic listening not verified."
+  }
+}

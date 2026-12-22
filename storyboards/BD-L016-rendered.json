@@ -1,0 +1,930 @@
+{
+  "id": "BD-L016",
+  "title": "Sứa Atolla: Tín hiệu báo động giữa biển sâu",
+  "duration": 480,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.1242986817497604,
+  "srt_cues": 136,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Vòng sáng trong bóng tối",
+      "start": 0.0,
+      "end": 53.43333333333333,
+      "start_frame": 0,
+      "end_frame": 1603
+    },
+    {
+      "id": "c01",
+      "title": "Vùng nước không có nắng",
+      "start": 53.43333333333333,
+      "end": 105.9,
+      "start_frame": 1603,
+      "end_frame": 3177
+    },
+    {
+      "id": "c02",
+      "title": "Một chiếc đĩa sống",
+      "start": 105.9,
+      "end": 166.36666666666667,
+      "start_frame": 3177,
+      "end_frame": 4991
+    },
+    {
+      "id": "c03",
+      "title": "Xúc tu dài và con mồi",
+      "start": 166.36666666666667,
+      "end": 230.5,
+      "start_frame": 4991,
+      "end_frame": 6915
+    },
+    {
+      "id": "c04",
+      "title": "Nơi ánh sáng khởi phát",
+      "start": 230.5,
+      "end": 292.53333333333336,
+      "start_frame": 6915,
+      "end_frame": 8776
+    },
+    {
+      "id": "c05",
+      "title": "Làn sóng chạy quanh vành",
+      "start": 292.53333333333336,
+      "end": 355.0,
+      "start_frame": 8776,
+      "end_frame": 10650
+    },
+    {
+      "id": "c06",
+      "title": "Giả thuyết chuông báo động",
+      "start": 355.0,
+      "end": 407.43333333333334,
+      "start_frame": 10650,
+      "end_frame": 12223
+    },
+    {
+      "id": "c07",
+      "title": "Tín hiệu nhân tạo và giới hạn khoa học",
+      "start": 407.43333333333334,
+      "end": 480.0,
+      "start_frame": 12223,
+      "end_frame": 14400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 13.3971875,
+      "text": "Một vòng sáng xanh xoay quanh chiếc chuông đỏ giữa biển sâu. Nó không bắt nguồn từ một chiếc đèn lặn. Một sinh vật nhỏ bé đang tự tạo ra ánh sáng. Liệu ánh sáng ấy có phải lời cầu cứu khi gặp nguy hiểm?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 13.807895833333333,
+      "end": 22.7136875,
+      "text": "Sinh vật trong phim là sứa Atolla, thuộc nhóm sứa vương miện. Chúng ta sẽ tập trung vào dạng sứa có tên khoa học Atolla wyvillei, một trong những thành viên đã được nghiên cứu về phát quang."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 23.124395833333335,
+      "end": 32.01679166666667,
+      "text": "Có hai điều cần phân biệt ngay từ đầu. Các nhà khoa học đã ghi được những kiểu phát sáng phức tạp. Còn việc tín hiệu có giúp sứa thoát khỏi kẻ săn mồi hay không là một câu hỏi về chức năng của hành vi."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 32.4275,
+      "end": 42.6095625,
+      "text": "Nhìn từ phía trên, chiếc chuông giống một đĩa tròn, với vùng trung tâm sẫm màu và một rãnh bao quanh nó. Khi ánh sáng xuất hiện, nó không nhất thiết phủ cả thân sứa. Vùng ngoài rãnh mới là nơi những làn sáng biểu hiện rõ."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 43.020270833333335,
+      "end": 52.41875,
+      "text": "Những cảnh phát quang mà bạn sắp xem là mô phỏng chậm bằng đồ họa ba chiều. Chúng ta không sử dụng hình ảnh của một sự kiện tấn công có thật. Hãy tìm hiểu vì sao một con sứa lại mang vẻ tối màu như thế."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 54.41875,
+      "end": 64.87625,
+      "text": "Ánh sáng mặt trời giảm dần khi truyền qua nước, do sự hấp thụ và tán xạ. Ở vùng sâu vài trăm mét, ánh sáng ban ngày yếu đi rõ rệt. Xuống sâu hơn, ánh sáng do sinh vật tạo ra có thể nổi bật trong nền tối."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 65.28695833333333,
+      "end": 74.7498125,
+      "text": "Theo viện nghiên cứu MBARI, các loài trong chi Atolla được ghi nhận trong cột nước, ở khoảng năm trăm đến năm nghìn mét. Chúng thường gặp ở tầng nửa đêm, nhưng khoảng này không phải ranh giới cố định của mọi loài."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 75.16052083333334,
+      "end": 85.05885416666666,
+      "text": "Không có một mặt đáy ngay dưới chiếc chuông trong tất cả lần quan sát. Sứa là động vật sống trong cột nước mở. Những hạt nhỏ trôi lơ lửng trong cảnh mô phỏng giúp chúng ta nhận biết chuyển động tương đối của nước và máy quay."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 85.4695625,
+      "end": 94.657,
+      "text": "Dưới đèn quan sát, nhiều cá thể có màu đỏ sẫm. Trong vùng nước thiếu ánh đỏ, màu đó không hiện lên rực rỡ như ở mặt biển. Chiếc chuông có thể trở nên rất khó nhìn nếu không có nguồn sáng chiếu tới."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 95.06770833333333,
+      "end": 104.89835416666666,
+      "text": "Một bức ảnh dưới đèn không luôn phản ánh màu mà một kẻ săn mồi nhìn thấy trong môi trường này. Do đó, phim chuyển giữa ánh sáng quan sát giả lập và cảnh tối để giải thích sự khác nhau giữa phản xạ và phát quang."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 106.89835416666666,
+      "end": 116.86985416666667,
+      "text": "Đặc trưng của Atolla wyvillei là chuông khá dẹt, với vùng mô keo dày ở trung tâm và một rãnh vòng rõ ràng. Khác với chiếc mũ cao của sứa Periphylla, mẫu minh họa của chúng ta có dáng đĩa thấp."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 117.2805625,
+      "end": 127.17595833333333,
+      "text": "Theo mô tả phân loại của Naturalis, cá thể trưởng thành thường có bốn mươi bốn thùy nhỏ ở vành chuông. Xen giữa các chỗ gắn xúc tu là những cơ quan cảm giác. Số lượng và hình dạng có thể thay đổi giữa mẫu vật."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 127.58666666666667,
+      "end": 137.13085416666667,
+      "text": "Một dạng thường được mô tả có hai mươi hai xúc tu và hai mươi hai cơ quan cảm giác xen kẽ. Trong số xúc tu đó, một chiếc dài nổi bật hơn những chiếc còn lại. Mô hình trong phim chọn đúng kiểu bố trí này."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 137.5415625,
+      "end": 147.012,
+      "text": "Phần trung tâm có khoang tiêu hóa sẫm màu, bên ngoài là mô keo. Các đường gờ và cấu trúc quanh vành tạo nên hình dáng vương miện. Sơ đồ giải phẫu chỉ giúp định vị, không thể hiện mọi lớp mô hoặc tỷ lệ mẫu thật."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 147.42270833333333,
+      "end": 156.39591666666666,
+      "text": "Con sứa di chuyển bằng những nhịp co của chuông. Những xúc tu không hoạt động giống các chân chèo độc lập. Nhịp co làm nước chuyển động, còn xúc tu uốn theo chuyển động của thân và dòng nước bao quanh."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 156.806625,
+      "end": 165.35064583333335,
+      "text": "Máy quay ảo tiến gần vùng rãnh, đi vòng qua mặt bên rồi nhìn vào mặt dưới. Nhờ đó, chúng ta thấy chiếc xúc tu dài xuất phát từ vành chuông, không phải một phần đuôi hình thành ở chính giữa thân."
+    },
+    {
+      "id": "l016",
+      "chapter": "c03",
+      "start": 167.35064583333335,
+      "end": 177.67570833333335,
+      "text": "Với nhiều loài Atolla, xúc tu kéo dài có thể vươn xa gấp nhiều lần đường kính chuông. MBARI mô tả mức tới sáu lần trong tài liệu tổng quan về chi. Điều đó không có nghĩa mọi cá thể đều có đúng tỷ lệ ấy."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 178.08641666666668,
+      "end": 187.41925,
+      "text": "Các nhà nghiên cứu cho rằng xúc tu đặc biệt có thể tham gia vào việc bắt thức ăn. Thực đơn bao gồm những động vật nhỏ sống cùng cột nước như giáp xác và sinh vật phù du dạng keo, tùy điều kiện và loài."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 187.82995833333334,
+      "end": 198.37395833333332,
+      "text": "Hãy hình dung một vật nhỏ chạm phải xúc tu giữa dòng nước. Các tế bào chích ở xúc tu có thể giúp động vật thuộc ngành sứa giữ mồi. Tất nhiên, ta không thể dựa vào một cảnh mô phỏng để xác nhận một lần bắt mồi trong tự nhiên."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 198.78466666666668,
+      "end": 209.4675625,
+      "text": "Các tập tính liên quan đến xúc tu dài vẫn còn những câu hỏi. Cấu trúc này cũng không phải đặc điểm có mặt trên mọi con sứa thuộc chi Atolla. Năm hai nghìn không trăm hai mươi hai, một nghiên cứu đã chỉ ra một ngoại lệ đáng chú ý."
+    },
+    {
+      "id": "l020",
+      "chapter": "c03",
+      "start": 209.87827083333335,
+      "end": 220.20277083333335,
+      "text": "Các nhà khoa học MBARI mô tả loài Atolla reynoldsi từ những mẫu vật ở Bắc Thái Bình Dương. Chúng khác về đặc điểm hình thái và phân tử, và không có chiếc xúc tu kéo dài điển hình thường dùng để nhận ra Atolla."
+    },
+    {
+      "id": "l021",
+      "chapter": "c03",
+      "start": 220.61347916666668,
+      "end": 229.51597916666665,
+      "text": "Điều đó nhắc chúng ta rằng vẻ ngoài giống nhau không đủ để nhận diện loài. Phim chọn một dạng Atolla wyvillei, không trình bày hình ảnh đang xem như mẫu đại diện cho tất cả họ hàng của nó."
+    },
+    {
+      "id": "l022",
+      "chapter": "c04",
+      "start": 231.51597916666665,
+      "end": 240.85014583333333,
+      "text": "Phát quang sinh học là cách một cơ thể sống tạo ánh sáng nhờ phản ứng hóa học. Nó khác ánh sáng chiếu vào bề mặt rồi phản xạ lại mắt hoặc máy quay. Trong biển sâu, sự khác biệt này rất quan trọng."
+    },
+    {
+      "id": "l023",
+      "chapter": "c04",
+      "start": 241.26085416666666,
+      "end": 250.72983333333335,
+      "text": "Trong công trình công bố trực tuyến năm hai nghìn không trăm lẻ bốn, Herring và Widder đã so sánh các phản ứng phát quang ở bảy loài sứa vương miện. Trong nhóm ấy, họ khảo sát mười bảy mẫu Atolla wyvillei."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 251.14054166666668,
+      "end": 261.744625,
+      "text": "Nghiên cứu ghi nhận những điểm sáng xuất hiện tại chỗ và các sóng ánh sáng lan trên bề mặt mô. Đối với kích thích nhẹ, đôi khi vùng phát sáng ban đầu chỉ nhỏ và ngắn. Mức phản ứng thay đổi giữa từng mẫu và từng lần kích thích."
+    },
+    {
+      "id": "l025",
+      "chapter": "c04",
+      "start": 262.1553333333333,
+      "end": 271.41320833333333,
+      "text": "Một điểm đặc biệt là vùng nằm bên trong rãnh vòng của Atolla không có các tế bào phát quang như vùng ngoài. Dù vậy, kích thích vùng ấy vẫn có thể làm ánh sáng xuất hiện ở những nơi khác trên chuông."
+    },
+    {
+      "id": "l026",
+      "chapter": "c04",
+      "start": 271.82391666666666,
+      "end": 281.372875,
+      "text": "Hãy quan sát hình mô phỏng nhìn từ phía trên. Những điểm sáng xanh được tăng kích thước để đọc rõ trên điện thoại. Chúng chạy phía ngoài rãnh, gần chân xúc tu và thùy, trong khi vùng trung tâm vẫn tối."
+    },
+    {
+      "id": "l027",
+      "chapter": "c04",
+      "start": 281.78358333333335,
+      "end": 291.53445833333336,
+      "text": "Đó không phải phép đo cường độ hay màu chính xác của một cá thể. Hình dựng cố ý kéo chậm diễn tiến để người xem phân biệt vị trí phát sáng. Chúng ta cũng không mô phỏng một chiếc xúc tu sáng như sợi đèn."
+    },
+    {
+      "id": "l028",
+      "chapter": "c05",
+      "start": 293.53445833333336,
+      "end": 303.2183125,
+      "text": "Hãy bắt đầu với một vùng nhỏ ở mép chuông. Trong thí nghiệm, khi vùng thùy chịu tác động, sóng sáng có thể lan vào phía rãnh và chân xúc tu. Tại đây, nó có thể chia ra thành hai hướng chạy quanh chuông."
+    },
+    {
+      "id": "l029",
+      "chapter": "c05",
+      "start": 303.62902083333336,
+      "end": 313.8156666666667,
+      "text": "Nhìn từ trên cao, hai dải sáng có thể đi vòng theo hai chiều ngược nhau. Trong những trường hợp khác, ánh sáng đi theo một hướng hoặc xuất hiện nhiều sóng phức tạp. Kiểu phản ứng không giống một vòng đèn được bật tuần tự bằng máy."
+    },
+    {
+      "id": "l030",
+      "chapter": "c05",
+      "start": 314.226375,
+      "end": 324.41225,
+      "text": "Các tác giả ghi nhận rằng qua chuỗi kích thích lặp lại, tốc độ lan của sóng thường giảm. Khi nghỉ, phản ứng có thể phục hồi phần nào. Đây là kết quả về động học của đáp ứng phát quang, không phải một quy luật đơn giản cho mọi cá thể."
+    },
+    {
+      "id": "l031",
+      "chapter": "c05",
+      "start": 324.82295833333336,
+      "end": 335.7853958333333,
+      "text": "Nhịp co cơ thể và sự lan truyền ánh sáng cũng là hai quá trình khác nhau. Có thể thấy chúng xảy ra đồng thời, nhưng không thể kết luận mỗi nhịp bơi phải tạo ra một vòng sáng giống nhau. Cảnh bơi bình thường trong phim không bật tín hiệu liên tục."
+    },
+    {
+      "id": "l032",
+      "chapter": "c05",
+      "start": 336.19610416666666,
+      "end": 345.6711666666667,
+      "text": "Sự phối hợp giữa một điểm kích thích và một dải ánh sáng rộng hơn khiến Atolla trở thành đối tượng rất thú vị. Chỉ một vùng nhỏ trên chiếc chuông có thể làm thay đổi hình ảnh của cả động vật trong bóng tối."
+    },
+    {
+      "id": "l033",
+      "chapter": "c05",
+      "start": 346.081875,
+      "end": 353.9937708333333,
+      "text": "Vậy điều gì xảy ra khi con sứa bị một sinh vật khác tiếp cận? Chúng ta sẽ chuyển từ những đáp ứng đã quan sát được sang một giả thuyết về lợi ích tiến hóa của tín hiệu sáng."
+    },
+    {
+      "id": "l034",
+      "chapter": "c06",
+      "start": 355.9937708333333,
+      "end": 364.96914583333336,
+      "text": "Hãy xét một tình huống có ba thành phần. Một con sứa bị sinh vật săn mồi phát hiện. Ánh sáng bất ngờ khiến sự kiện vốn diễn ra trong bóng tối trở nên đáng chú ý với những sinh vật khác ở gần đó."
+    },
+    {
+      "id": "l035",
+      "chapter": "c06",
+      "start": 365.3798541666667,
+      "end": 375.5617916666667,
+      "text": "Nếu một kẻ săn mồi lớn hơn đến kiểm tra tín hiệu, sinh vật đang tấn công sứa có thể bị phân tâm hoặc phải rời đi. Con sứa khi ấy có thể có thêm một cơ hội thoát. Ý tưởng này thường được gọi là giả thuyết chuông báo động."
+    },
+    {
+      "id": "l036",
+      "chapter": "c06",
+      "start": 375.9725,
+      "end": 386.7283125,
+      "text": "Đó là một cách giải thích có sức hấp dẫn, nhưng không phải mọi tín hiệu đều đưa đến kết quả có lợi. Kẻ săn mồi lớn hơn cũng có thể ăn sứa. Một tín hiệu có thể không thu hút ai, hoặc ảnh hưởng đến sinh vật theo một cách khác."
+    },
+    {
+      "id": "l037",
+      "chapter": "c06",
+      "start": 387.13902083333335,
+      "end": 397.3262291666667,
+      "text": "Vì vậy, sơ đồ ba thành phần trên màn hình dùng dấu hỏi ở kết quả cuối. Nó không tái hiện một cuộc tấn công được ghi hình. Cần những quan sát về phản ứng của sinh vật nhận tín hiệu, chứ không chỉ một hình ảnh chiếc chuông sáng."
+    },
+    {
+      "id": "l038",
+      "chapter": "c06",
+      "start": 397.7369375,
+      "end": 406.42383333333333,
+      "text": "Một lợi ích khác được đề xuất cho ánh chớp là làm kẻ săn mồi bất ngờ hoặc gián đoạn hành động. Các chức năng này không nhất thiết loại trừ lẫn nhau, nhưng vẫn cần kiểm chứng trong điều kiện tự nhiên."
+    },
+    {
+      "id": "l039",
+      "chapter": "c07",
+      "start": 408.42383333333333,
+      "end": 418.53489583333334,
+      "text": "Để quan sát động vật trong bóng tối, nhà nghiên cứu Edith Widder và các đồng nghiệp phát triển hệ thống Eye in the Sea. Họ dùng một mồi đèn mô phỏng phát sáng, được gọi là sứa điện tử, thay vì chỉ dựa vào mồi thức ăn."
+    },
+    {
+      "id": "l040",
+      "chapter": "c07",
+      "start": 418.94560416666667,
+      "end": 430.6275,
+      "text": "Trong báo cáo trên tạp chí Oceanography năm hai nghìn không trăm lẻ bảy, Widder trình bày một quan sát ở vịnh Mexico năm hai nghìn không trăm lẻ bốn. Một con mực chưa được định danh xuất hiện sau khi kích hoạt kiểu đèn mô phỏng vòng sáng."
+    },
+    {
+      "id": "l041",
+      "chapter": "c07",
+      "start": 431.03820833333333,
+      "end": 442.21327083333335,
+      "text": "Theo chú thích ảnh của báo cáo, khoảng thời gian từ lần bật đầu tiên của kiểu tín hiệu ấy đến khi ghi hình con mực là tám mươi sáu giây. Đây là một quan sát cụ thể đối với thiết bị, không phải thí nghiệm chứng minh mọi con sứa gọi được một con mực."
+    },
+    {
+      "id": "l042",
+      "chapter": "c07",
+      "start": 442.6239791666667,
+      "end": 452.592125,
+      "text": "Cũng không thể dựa vào hình ảnh ấy để kết luận con mực là loài mới đã được đặt tên. Nó cho thấy cách sử dụng ánh sáng nhân tạo đặt câu hỏi và giúp máy quay phát hiện những sinh vật mà trước đó khó nhìn thấy."
+    },
+    {
+      "id": "l043",
+      "chapter": "c07",
+      "start": 453.00283333333334,
+      "end": 462.61710416666665,
+      "text": "Trở lại chiếc chuông Atolla. Một bộ phận nhỏ trong cột nước đã tạo ra điều mà con người có thể bắt chước bằng thiết bị. Nhưng khả năng bắt chước tín hiệu chưa đồng nghĩa với việc con người hiểu hết vai trò của nó."
+    },
+    {
+      "id": "l044",
+      "chapter": "c07",
+      "start": 463.0278125,
+      "end": 471.99983333333336,
+      "text": "Câu chuyện này là một ví dụ về khoa học biển sâu: tách hình ảnh đã thấy, số liệu đã đo và lời giải thích còn cần thử nghiệm. Một vòng ánh sáng có thể là đầu mối quý giá, không phải đáp án duy nhất."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 35.84045089900002,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "wave0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "ident",
+      "source": "ident",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "dark0",
+      "source": "dark0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "wave1",
+      "source": "wave1",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1543
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c00",
+      "start_frame": 1543,
+      "end_frame": 1603
+    },
+    {
+      "name": "chapter1",
+      "source": "drift0",
+      "chapter": "c01",
+      "start_frame": 1603,
+      "end_frame": 1723
+    },
+    {
+      "name": "dark0",
+      "source": "dark0",
+      "chapter": "c01",
+      "start_frame": 1723,
+      "end_frame": 1963
+    },
+    {
+      "name": "depth",
+      "source": "depth",
+      "chapter": "c01",
+      "start_frame": 1963,
+      "end_frame": 2203
+    },
+    {
+      "name": "dark1",
+      "source": "dark1",
+      "chapter": "c01",
+      "start_frame": 2203,
+      "end_frame": 2443
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c01",
+      "start_frame": 2443,
+      "end_frame": 2683
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2683,
+      "end_frame": 2923
+    },
+    {
+      "name": "dark2",
+      "source": "dark2",
+      "chapter": "c01",
+      "start_frame": 2923,
+      "end_frame": 3117
+    },
+    {
+      "name": "drift3",
+      "source": "drift3",
+      "chapter": "c01",
+      "start_frame": 3117,
+      "end_frame": 3177
+    },
+    {
+      "name": "chapter2",
+      "source": "top0",
+      "chapter": "c02",
+      "start_frame": 3177,
+      "end_frame": 3297
+    },
+    {
+      "name": "body",
+      "source": "body",
+      "chapter": "c02",
+      "start_frame": 3297,
+      "end_frame": 3537
+    },
+    {
+      "name": "macro0",
+      "source": "macro0",
+      "chapter": "c02",
+      "start_frame": 3537,
+      "end_frame": 3777
+    },
+    {
+      "name": "oral0",
+      "source": "oral0",
+      "chapter": "c02",
+      "start_frame": 3777,
+      "end_frame": 4017
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c02",
+      "start_frame": 4017,
+      "end_frame": 4257
+    },
+    {
+      "name": "macro1",
+      "source": "macro1",
+      "chapter": "c02",
+      "start_frame": 4257,
+      "end_frame": 4497
+    },
+    {
+      "name": "top1",
+      "source": "top1",
+      "chapter": "c02",
+      "start_frame": 4497,
+      "end_frame": 4737
+    },
+    {
+      "name": "oral1",
+      "source": "oral1",
+      "chapter": "c02",
+      "start_frame": 4737,
+      "end_frame": 4931
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c02",
+      "start_frame": 4931,
+      "end_frame": 4991
+    },
+    {
+      "name": "chapter3",
+      "source": "hero1",
+      "chapter": "c03",
+      "start_frame": 4991,
+      "end_frame": 5111
+    },
+    {
+      "name": "trailer",
+      "source": "trailer",
+      "chapter": "c03",
+      "start_frame": 5111,
+      "end_frame": 5351
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c03",
+      "start_frame": 5351,
+      "end_frame": 5591
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c03",
+      "start_frame": 5591,
+      "end_frame": 5831
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c03",
+      "start_frame": 5831,
+      "end_frame": 6071
+    },
+    {
+      "name": "species",
+      "source": "species",
+      "chapter": "c03",
+      "start_frame": 6071,
+      "end_frame": 6311
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c03",
+      "start_frame": 6311,
+      "end_frame": 6551
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c03",
+      "start_frame": 6551,
+      "end_frame": 6791
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c03",
+      "start_frame": 6791,
+      "end_frame": 6915
+    },
+    {
+      "name": "chapter4",
+      "source": "flash0",
+      "chapter": "c04",
+      "start_frame": 6915,
+      "end_frame": 7035
+    },
+    {
+      "name": "light",
+      "source": "light",
+      "chapter": "c04",
+      "start_frame": 7035,
+      "end_frame": 7275
+    },
+    {
+      "name": "flash1",
+      "source": "flash1",
+      "chapter": "c04",
+      "start_frame": 7275,
+      "end_frame": 7515
+    },
+    {
+      "name": "top2",
+      "source": "top2",
+      "chapter": "c04",
+      "start_frame": 7515,
+      "end_frame": 7755
+    },
+    {
+      "name": "flash2",
+      "source": "flash2",
+      "chapter": "c04",
+      "start_frame": 7755,
+      "end_frame": 7995
+    },
+    {
+      "name": "wave2",
+      "source": "wave2",
+      "chapter": "c04",
+      "start_frame": 7995,
+      "end_frame": 8235
+    },
+    {
+      "name": "macro2",
+      "source": "macro2",
+      "chapter": "c04",
+      "start_frame": 8235,
+      "end_frame": 8475
+    },
+    {
+      "name": "dark3",
+      "source": "dark3",
+      "chapter": "c04",
+      "start_frame": 8475,
+      "end_frame": 8715
+    },
+    {
+      "name": "flash0",
+      "source": "flash0",
+      "chapter": "c04",
+      "start_frame": 8715,
+      "end_frame": 8776
+    },
+    {
+      "name": "chapter5",
+      "source": "wave0",
+      "chapter": "c05",
+      "start_frame": 8776,
+      "end_frame": 8896
+    },
+    {
+      "name": "wave1",
+      "source": "wave1",
+      "chapter": "c05",
+      "start_frame": 8896,
+      "end_frame": 9136
+    },
+    {
+      "name": "wavecard",
+      "source": "wavecard",
+      "chapter": "c05",
+      "start_frame": 9136,
+      "end_frame": 9376
+    },
+    {
+      "name": "wave2",
+      "source": "wave2",
+      "chapter": "c05",
+      "start_frame": 9376,
+      "end_frame": 9616
+    },
+    {
+      "name": "multi0",
+      "source": "multi0",
+      "chapter": "c05",
+      "start_frame": 9616,
+      "end_frame": 9856
+    },
+    {
+      "name": "multi1",
+      "source": "multi1",
+      "chapter": "c05",
+      "start_frame": 9856,
+      "end_frame": 10096
+    },
+    {
+      "name": "top3",
+      "source": "top3",
+      "chapter": "c05",
+      "start_frame": 10096,
+      "end_frame": 10336
+    },
+    {
+      "name": "multi2",
+      "source": "multi2",
+      "chapter": "c05",
+      "start_frame": 10336,
+      "end_frame": 10576
+    },
+    {
+      "name": "wave0",
+      "source": "wave0",
+      "chapter": "c05",
+      "start_frame": 10576,
+      "end_frame": 10650
+    },
+    {
+      "name": "chapter6",
+      "source": "multi3",
+      "chapter": "c06",
+      "start_frame": 10650,
+      "end_frame": 10770
+    },
+    {
+      "name": "alarm",
+      "source": "alarm",
+      "chapter": "c06",
+      "start_frame": 10770,
+      "end_frame": 11010
+    },
+    {
+      "name": "wave3",
+      "source": "wave3",
+      "chapter": "c06",
+      "start_frame": 11010,
+      "end_frame": 11250
+    },
+    {
+      "name": "dark2",
+      "source": "dark2",
+      "chapter": "c06",
+      "start_frame": 11250,
+      "end_frame": 11490
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c06",
+      "start_frame": 11490,
+      "end_frame": 11730
+    },
+    {
+      "name": "alarm",
+      "source": "alarm",
+      "chapter": "c06",
+      "start_frame": 11730,
+      "end_frame": 11970
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c06",
+      "start_frame": 11970,
+      "end_frame": 12163
+    },
+    {
+      "name": "flash3",
+      "source": "flash3",
+      "chapter": "c06",
+      "start_frame": 12163,
+      "end_frame": 12223
+    },
+    {
+      "name": "chapter7",
+      "source": "wave2",
+      "chapter": "c07",
+      "start_frame": 12223,
+      "end_frame": 12343
+    },
+    {
+      "name": "ejelly",
+      "source": "ejelly",
+      "chapter": "c07",
+      "start_frame": 12343,
+      "end_frame": 12583
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c07",
+      "start_frame": 12583,
+      "end_frame": 12823
+    },
+    {
+      "name": "multi2",
+      "source": "multi2",
+      "chapter": "c07",
+      "start_frame": 12823,
+      "end_frame": 13063
+    },
+    {
+      "name": "sources",
+      "source": "sources",
+      "chapter": "c07",
+      "start_frame": 13063,
+      "end_frame": 13303
+    },
+    {
+      "name": "top1",
+      "source": "top1",
+      "chapter": "c07",
+      "start_frame": 13303,
+      "end_frame": 13543
+    },
+    {
+      "name": "wave3",
+      "source": "wave3",
+      "chapter": "c07",
+      "start_frame": 13543,
+      "end_frame": 13783
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c07",
+      "start_frame": 13783,
+      "end_frame": 14023
+    },
+    {
+      "name": "wave2",
+      "source": "wave2",
+      "chapter": "c07",
+      "start_frame": 14023,
+      "end_frame": 14263
+    },
+    {
+      "name": "ejelly",
+      "source": "ejelly",
+      "chapter": "c07",
+      "start_frame": 14263,
+      "end_frame": 14400
+    }
+  ],
+  "source_plates": [
+    "dark0",
+    "dark1",
+    "dark2",
+    "dark3",
+    "drift0",
+    "drift1",
+    "drift2",
+    "drift3",
+    "flash0",
+    "flash1",
+    "flash2",
+    "flash3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "macro0",
+    "macro1",
+    "macro2",
+    "macro3",
+    "multi0",
+    "multi1",
+    "multi2",
+    "multi3",
+    "oral0",
+    "oral1",
+    "oral2",
+    "oral3",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "top0",
+    "top1",
+    "top2",
+    "top3",
+    "wave0",
+    "wave1",
+    "wave2",
+    "wave3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
