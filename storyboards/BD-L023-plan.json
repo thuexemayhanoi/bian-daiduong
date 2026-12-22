@@ -1,0 +1,205 @@
+{
+  "id": "BD-L023",
+  "film": 26,
+  "duration": 900,
+  "assets": [
+    "SV038",
+    "BC030"
+  ],
+  "source": "CGI 960x540 15fps, 8s plates; upscale/frame repetition to1080p30; original annotated diagrams",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một bộ hàm kể chuyện từ biển cổ",
+      "source_sequence": [
+        "angle0",
+        "side0",
+        "card_intro",
+        "head0",
+        "glide0",
+        "card_evidence",
+        "wide0",
+        "dive0",
+        "angle1",
+        "tail0"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Từ sa mạc Peru đến một đại dương đã mất",
+      "source_sequence": [
+        "shelf0",
+        "card_site",
+        "shelf1",
+        "card_holotype",
+        "wide1",
+        "card_fossils",
+        "angle2",
+        "surface0",
+        "shelf2",
+        "side1"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Một niên đại được cập nhật bằng chứng mới",
+      "source_sequence": [
+        "shelf3",
+        "card_ageold",
+        "wide2",
+        "card_newage",
+        "head1",
+        "card_dating",
+        "shelf4",
+        "glide1",
+        "anatomy0",
+        "side2"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Tên gọi gợi quái vật nhưng hóa thạch có thật",
+      "source_sequence": [
+        "angle3",
+        "card_name",
+        "head2",
+        "card_taxonomy",
+        "side3",
+        "dive1",
+        "card_myth",
+        "surface1",
+        "wide3",
+        "angle4"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Một bộ sọ lớn và những gì còn thiếu",
+      "source_sequence": [
+        "head3",
+        "card_skull",
+        "jaw0",
+        "head4",
+        "card_soft",
+        "anatomy1",
+        "jaw1",
+        "side4",
+        "card_gap",
+        "anatomy2",
+        "belly0"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Những chiếc răng không giống cá nhà táng ngày nay",
+      "source_sequence": [
+        "jaw2",
+        "card_tooth",
+        "jaw3",
+        "card_root",
+        "jaw4",
+        "anatomy3",
+        "card_dentition",
+        "belly1",
+        "tail1",
+        "glide2"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Bộ máy cắn và giả thuyết săn cá voi",
+      "source_sequence": [
+        "jaw0",
+        "card_muscle",
+        "head0",
+        "card_diet",
+        "dive2",
+        "card_force",
+        "glide3",
+        "wide4",
+        "belly2",
+        "angle0"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "So sánh với cá nhà táng đang sống",
+      "source_sequence": [
+        "side1",
+        "card_compare",
+        "head1",
+        "card_suction",
+        "angle1",
+        "card_lineage",
+        "surface2",
+        "belly3",
+        "tail2",
+        "dive3"
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "Chiều dài, tỉ lệ và chuyển động tái dựng",
+      "source_sequence": [
+        "anatomy4",
+        "card_scale",
+        "card_range",
+        "tail3",
+        "belly4",
+        "card_motion",
+        "surface3",
+        "dive4",
+        "glide4",
+        "tail4"
+      ]
+    },
+    {
+      "id": "c09",
+      "title": "Biển Miocen và một mạng lưới thức ăn đa dạng",
+      "source_sequence": [
+        "shelf1",
+        "card_food",
+        "shelf2",
+        "card_upwelling",
+        "shelf3",
+        "card_web",
+        "surface4",
+        "wide0",
+        "glide1",
+        "shelf0"
+      ]
+    },
+    {
+      "id": "c10",
+      "title": "Megalodon, những chiếc răng rời và câu hỏi tuyệt chủng",
+      "source_sequence": [
+        "wide1",
+        "card_meg",
+        "angle2",
+        "card_teeth",
+        "wide2",
+        "card_extinct",
+        "head2",
+        "side2",
+        "card_survival",
+        "surface0"
+      ]
+    },
+    {
+      "id": "c11",
+      "title": "Điều còn lại từ một kẻ săn mồi khổng lồ",
+      "source_sequence": [
+        "angle3",
+        "card_fact",
+        "jaw2",
+        "card_uncertainty",
+        "anatomy3",
+        "wide3",
+        "card_sources",
+        "tail4",
+        "surface4",
+        "angle4"
+      ]
+    }
+  ]
+}
