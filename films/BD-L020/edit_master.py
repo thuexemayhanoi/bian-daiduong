@@ -79,7 +79,7 @@ def main():
  assert (v['width'],v['height'],v['r_frame_rate'],v['codec_name'],a['codec_name'])==(1920,1080,'30/1','h264','aac') and abs(float(p['format']['duration'])-660)<.1 and int(v['nb_frames'])==19800
  thumb=fallback('hero1');tf=P/'thumb-source.txt'
  if tf.exists():thumb=tf.read_text().strip()
- im=ImageOps.fit(Image.open(still(thumb)).convert('RGB'),(1280,720),bleed=.135);im=ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.20)).enhance(1.08).convert('RGBA')
+ im=ImageOps.fit(Image.open(still(thumb)).convert('RGB'),(1280,720),bleed=.015);im=ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.20)).enhance(1.08).convert('RGBA')
  ov=Image.new('RGBA',(1280,720),(0,0,0,0));d=ImageDraw.Draw(ov)
  for y in range(720):
   a=int(190*max(0,1-y/230)+220*max(0,(y-420)/300));d.line((0,y,1280,y),fill=(2,15,22,min(235,a)))

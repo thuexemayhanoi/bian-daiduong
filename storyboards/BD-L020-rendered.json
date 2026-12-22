@@ -1,0 +1,1099 @@
+{
+  "id": "BD-L020",
+  "title": "Cá quỷ đen: Bí mật sinh sản dưới biển sâu",
+  "duration": 660,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.107176459137657,
+  "srt_cues": 185,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một chiếc đèn, hai cuộc tìm kiếm",
+      "start": 0.0,
+      "end": 73.7,
+      "start_frame": 0,
+      "end_frame": 2211
+    },
+    {
+      "id": "c01",
+      "title": "Cùng một loài, hai hình dạng",
+      "start": 73.7,
+      "end": 141.33333333333334,
+      "start_frame": 2211,
+      "end_frame": 4240
+    },
+    {
+      "id": "c02",
+      "title": "Cột nước không có đường biên",
+      "start": 141.33333333333334,
+      "end": 212.16666666666666,
+      "start_frame": 4240,
+      "end_frame": 6365
+    },
+    {
+      "id": "c03",
+      "title": "Chiếc đèn của con cái",
+      "start": 212.16666666666666,
+      "end": 283.3,
+      "start_frame": 6365,
+      "end_frame": 8499
+    },
+    {
+      "id": "c04",
+      "title": "Hành trình riêng của con đực",
+      "start": 283.3,
+      "end": 353.4,
+      "start_frame": 8499,
+      "end_frame": 10602
+    },
+    {
+      "id": "c05",
+      "title": "Cuộc gặp giữa hai cá thể",
+      "start": 353.4,
+      "end": 437.7,
+      "start_frame": 10602,
+      "end_frame": 13131
+    },
+    {
+      "id": "c06",
+      "title": "Vì sao không phải mọi cá cần câu đều hợp nhất?",
+      "start": 437.7,
+      "end": 524.2,
+      "start_frame": 13131,
+      "end_frame": 15726
+    },
+    {
+      "id": "c07",
+      "title": "Từ mẫu vật đến quan sát sống",
+      "start": 524.2,
+      "end": 595.1333333333333,
+      "start_frame": 15726,
+      "end_frame": 17854
+    },
+    {
+      "id": "c08",
+      "title": "Điều bí ẩn vẫn còn",
+      "start": 595.1333333333333,
+      "end": 660.0,
+      "start_frame": 17854,
+      "end_frame": 19800
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 16.462145833333334,
+      "text": "Giữa cột nước tối, một con cá cái chậm rãi chuyển động. Trên đầu nó là một điểm phát sáng nhỏ. Cách đó có thể là một con đực cùng loài, nhỏ đến mức khó nhận ra. Nó không có chiếc đèn như con cái. Làm thế nào hai sinh vật rất khác nhau có cơ hội tìm thấy nhau?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 16.872916666666665,
+      "end": 30.322583333333334,
+      "text": "Cá quỷ đen có hình dáng khiến nhiều người liên tưởng đến quái vật. Nhưng nếu nhìn kỹ, chiếc miệng lớn, thân ngắn và vây mỏng đều liên quan đến cách sống trong vùng nước sâu. Trong tập phim này, chúng ta sẽ chuyển từ câu hỏi kiếm ăn sang một nhiệm vụ khác: sinh sản trong đại dương rộng và tối."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 30.73335416666667,
+      "end": 43.98577083333333,
+      "text": "Có một câu chuyện thường được kể về cá cần câu biển sâu: con đực cắn con cái, rồi hòa cơ thể với bạn đời suốt đời. Điều đó có thật ở một số họ cá. Nhưng nó không đúng cho tất cả. Với loài cá quỷ đen mà chúng ta đang khám phá, câu chuyện chính xác còn thú vị hơn lời đồn."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 44.396541666666664,
+      "end": 58.68177083333333,
+      "text": "Đối tượng ở đây là loài Melanocetus johnsonii. Các nhà phân loại ghi nhận nó trong họ cá quỷ đen. Hình ảnh ba chiều thể hiện mẫu cái dài mười hai xen ti mét và mẫu đực dài hai phẩy năm xen ti mét, chỉ là hai cỡ minh họa được chọn. Chúng không phải cặp cá từng được ghi hình trong tự nhiên."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 59.09254166666667,
+      "end": 72.6933125,
+      "text": "Không có cảnh giao phối thật nào được dùng ở đây. Khi hai con cá xuất hiện trong cùng khung hình, đó là mô hình để so sánh hình dáng hoặc minh họa bài toán gặp nhau. Ta sẽ tách những gì đo được trên mẫu vật, những điều suy ra từ cấu tạo, và câu hỏi mà camera biển sâu vẫn chưa trả lời."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 74.6933125,
+      "end": 87.057875,
+      "text": "Hãy bắt đầu với con cái. Đầu nó chiếm phần lớn hình ảnh, thân tròn về phía trước rồi thu hẹp dần tới cuống đuôi. Miệng rộng với những chiếc răng dài và nhọn; vây ngực ở hai bên thân, vây lưng và vây hậu môn ở phần sau. Cơ thể mềm, không có vảy và không có vây bụng."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 87.46864583333333,
+      "end": 100.89575,
+      "text": "Theo hồ sơ nhận dạng của Bảo tàng Úc, con cái có thể dài tới khoảng mười tám xen ti mét, trong khi con đực chỉ tới khoảng hai phẩy chín xen ti mét. Đó là những cỡ cực đại được công bố, không phải chiều dài trung bình của mọi cá thể. Tỷ lệ của từng cặp trong tự nhiên có thể khác."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 101.30652083333334,
+      "end": 112.72954166666666,
+      "text": "Con đực không đơn giản là một con cái bị thu nhỏ. Nhìn nghiêng, thân của nó thon hơn, phần đầu và miệng không chiếm tỷ lệ giống con cái. Nó có mắt và cơ quan khứu giác riêng. Đặc biệt, trên đầu không có cần câu phát sáng như mẫu cái trưởng thành."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 113.1403125,
+      "end": 126.21991666666666,
+      "text": "Các chuyên gia còn phân biệt loài trong chi này qua các chi tiết mà mô hình ba chiều không thể xác nhận chính xác. Ví dụ răng nhỏ chuyên hóa ở mõm, số tia vây và hình dạng phần xương bên trong miệng. Một con cá đen nhỏ trong ảnh không đủ để kết luận chắc chắn về loài."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 126.6306875,
+      "end": 140.34583333333333,
+      "text": "Trong cảnh so sánh, hai mẫu được đặt cùng một tỷ lệ chiều dài. Mẫu đực trông rất nhỏ bên cạnh mẫu cái, và sau đó được phóng lớn riêng để ta quan sát hình thể. Sự khác biệt giữa hai giới gọi là dị hình giới tính. Nó có nhiều mức độ ở các loài động vật, chứ không chỉ xuất hiện ở biển sâu."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 142.34583333333333,
+      "end": 154.73170833333333,
+      "text": "Để hiểu vấn đề, hãy tưởng tượng một vùng biển không có hình dáng của đường phố hay rạn đá. Trên cao ánh sáng giảm dần. Phía dưới, cột nước còn kéo dài hàng nghìn mét. Các cá thể có thể nằm ở những độ sâu khác nhau, di chuyển giữa lớp nước, và bị dòng chảy đưa đi."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 155.14247916666667,
+      "end": 168.32497916666668,
+      "text": "Tại vùng chạng vạng, ánh sáng từ mặt trời yếu dần theo độ sâu. Tầng nước sâu hơn gần như không nhận ánh sáng mặt trời có ý nghĩa cho thị giác. Những giới hạn hai trăm và một nghìn mét thường được dùng để mô tả các tầng đại dương, nhưng không phải ranh giới cứng như các tầng của một tòa nhà."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 168.73575,
+      "end": 182.27647916666666,
+      "text": "Tháng mười một năm hai nghìn không trăm mười bốn, nhóm nghiên cứu của viện hải dương Monterey đã quan sát cá quỷ đen ngoài tự nhiên ở hẻm núi Monterey. Robot lặn ghi hình một cá thể ở khoảng năm trăm tám mươi mét dưới mặt biển. Cảnh đó quý giá vì việc bắt gặp loài này bằng camera rất hiếm."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 182.68725,
+      "end": 195.3155,
+      "text": "Con số năm trăm tám mươi mét không phải độ sâu cố định của loài. Tài liệu nhận dạng nêu sự hiện diện của nó trong vùng nước giữa và vùng nước sâu; những tổng hợp khác có phạm vi theo mẫu vật khác nhau. Không thể lấy một lần quan sát làm giới hạn phân bố tuyệt đối."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 195.72627083333333,
+      "end": 211.15875,
+      "text": "Độ tối cũng không có nghĩa là nước không chứa gì. Những động vật nhỏ, mảnh hữu cơ và các loài săn mồi khác có mặt ở các lớp nước khác nhau. Mỗi cá thể phải duy trì hoạt động với lượng năng lượng có hạn. Trong không gian như thế, việc tìm kiếm một đối tượng rất cụ thể có thể khó hơn nhiều so với bắt gặp bất kỳ con mồi nào."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 213.15875,
+      "end": 226.82577083333334,
+      "text": "Trên đầu con cái, chiếc cần là một phần cấu trúc vây đã biến đổi. Đầu cần mang một bầu mồi phát sáng. Màu và cường độ của đốm sáng trong phim được tạo để nhìn rõ vị trí, không phải thông số được đo của một cá thể. Vật thể phát sáng này nằm trước miệng chứ không ở khắp cơ thể."
+    },
+    {
+      "id": "l016",
+      "chapter": "c03",
+      "start": 227.23654166666665,
+      "end": 241.45047916666667,
+      "text": "Một nghiên cứu về vi khuẩn cộng sinh phát sáng ở nhóm cá cần câu biển sâu công bố năm hai nghìn không trăm mười tám cho thấy bộ gen của những vi khuẩn này đã trải qua quá trình thu gọn đáng kể. Đây là quan hệ cộng sinh đặc biệt. Bầu mồi và nguồn sáng sinh học không phải thiết bị điện của con cá."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 241.86125,
+      "end": 256.0097083333333,
+      "text": "Một con vật nhỏ tiếp cận vùng sáng có thể đi vào tầm miệng. Trong vùng nước rộng, chiến thuật chờ đợi có thể tiết kiệm năng lượng hơn việc bơi đuổi liên tục. Tuy nhiên, không nên nói mọi đốm sáng đều chắc chắn kéo con mồi tới. Hiệu quả còn phụ thuộc khoảng cách, giác quan của con mồi và môi trường."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 256.42047916666667,
+      "end": 268.6723125,
+      "text": "Miệng rộng và những chiếc răng nhọn tạo nên một hệ thống giữ mồi. Con cá không cần có thân hình dài hàng mét để trông đáng sợ. Hãy đặt kích thước của nó vào đúng tỷ lệ: một sinh vật nhỏ trong một môi trường khổng lồ, nơi một bữa ăn hiếm hoi có thể rất quan trọng."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 269.0830833333333,
+      "end": 282.3055,
+      "text": "Liệu chiếc đèn còn giúp con đực tìm con cái? Đây là câu hỏi khác với chức năng thu hút con mồi. Hiện chúng ta không có cơ sở đủ mạnh để biến chiếc cần thành tín hiệu giao phối chắc chắn của loài này. Những tín hiệu thực sự dẫn một con đực đến bạn đời vẫn cần được làm sáng tỏ."
+    },
+    {
+      "id": "l020",
+      "chapter": "c04",
+      "start": 284.3055,
+      "end": 296.31210416666664,
+      "text": "Con đực thường ít xuất hiện trong những hình ảnh nổi tiếng về cá quỷ đen, một phần vì nó không có chiếc đèn và chiếc đầu khổng lồ của con cái. Mẫu được phóng đại trong cảnh này cho thấy mắt, vùng mũi và thân thon dài, với vây đuôi hỗ trợ bơi giữa cột nước."
+    },
+    {
+      "id": "l021",
+      "chapter": "c04",
+      "start": 296.722875,
+      "end": 309.56339583333335,
+      "text": "Các chuyên khảo nhận dạng của nhóm cá quỷ đen mô tả cơ quan khứu giác của con đực phát triển. Nước biển có thể mang các phân tử hóa học từ sinh vật khác và dòng chảy có thể kéo chúng đi. Đây là một lý do hợp lý để các nhà sinh học quan tâm đến vai trò của khứu giác."
+    },
+    {
+      "id": "l022",
+      "chapter": "c04",
+      "start": 309.9741666666667,
+      "end": 324.65947916666664,
+      "text": "Tuy vậy, một cơ quan lớn không tự động chứng minh chính xác tín hiệu mà nó phát hiện. Chúng ta chưa biết đầy đủ loại chất nào được con đực loài này dùng, khoảng cách phát hiện trong tự nhiên, hay cách nó chọn hướng trong dòng nước. Các mũi tên trong sơ đồ chỉ minh họa nguyên lý vận chuyển, không phải dấu vết hóa học đo được."
+    },
+    {
+      "id": "l023",
+      "chapter": "c04",
+      "start": 325.07025,
+      "end": 338.3376666666667,
+      "text": "Tài liệu về các giai đoạn sớm của cá ở Tây Bắc Đại Tây Dương còn ghi nhận con đực cá quỷ đen sống tự do, có cơ quan sinh sản phát triển và chủ động ăn mồi. Cấu tạo hàm của nó phù hợp việc kiếm thức ăn. Nó không phải một túi tinh trùng mất hết khả năng tự sống."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 338.7484375,
+      "end": 352.41525,
+      "text": "Khả năng tự ăn là đầu mối rất quan trọng. Một con đực phải tiếp tục tồn tại ngay cả trước khi gặp con cái. Nó có thể kiếm ăn độc lập, tránh kẻ săn mồi và đi qua những lớp nước khác nhau. Nhưng chúng ta chưa có hành trình theo dõi từng cá thể đủ dài để định lượng thời gian nó tìm kiếm."
+    },
+    {
+      "id": "l025",
+      "chapter": "c05",
+      "start": 354.41525,
+      "end": 366.7396458333333,
+      "text": "Bây giờ đặt hai mẫu vào cùng một vùng nước. Con cái dài mười hai xen ti mét trong mô hình, con đực dài hai phẩy năm xen ti mét. Khoảng cách này chỉ được dựng để ta thấy cỡ tương đối. Cặp cá không chạm nhau, vì không có dữ liệu về một cuộc gặp cụ thể để tái hiện chính xác."
+    },
+    {
+      "id": "l026",
+      "chapter": "c05",
+      "start": 367.1504166666667,
+      "end": 380.9584791666667,
+      "text": "Một công trình tổng quan của nhà nghiên cứu Pietsch năm hai nghìn không trăm lẻ năm mô tả ba kiểu sinh sản trong nhóm cá cần câu biển sâu. Đó là bám tạm thời không ký sinh, ký sinh tùy trường hợp, và ký sinh bắt buộc. Sự khác biệt nằm ở những gì xảy ra sau khi con đực tiếp cận con cái."
+    },
+    {
+      "id": "l027",
+      "chapter": "c05",
+      "start": 381.36925,
+      "end": 395.6665625,
+      "text": "Công trình phân loại và phát sinh chủng loài công bố năm hai nghìn không trăm lẻ bảy đặt họ cá quỷ đen vào nhóm được cho là bám tạm thời, không ký sinh lâu dài. Nguồn nhận dạng chuyên ngành cũng mô tả con đực của loài này sống độc lập. Do đó ta không thể gán sự hợp nhất cơ thể vĩnh viễn cho cá quỷ đen này."
+    },
+    {
+      "id": "l028",
+      "chapter": "c05",
+      "start": 396.07733333333334,
+      "end": 408.4930625,
+      "text": "Sự bám tạm thời có thể giúp hai cá thể duy trì tiếp xúc khi sinh sản, nhưng cơ chế cụ thể, thời điểm và thời lượng ở từng loài không nhất thiết đã được quan sát đầy đủ. Việc mô tả kiểu bám không cho phép ta vẽ một cảnh tự nhiên chính xác từng chuyển động của chúng."
+    },
+    {
+      "id": "l029",
+      "chapter": "c05",
+      "start": 408.90383333333335,
+      "end": 422.8147916666667,
+      "text": "Hãy phân biệt tiếp xúc tạm thời và hợp nhất giải phẫu. Ở kiểu đầu, không có bằng chứng chúng trở thành một cơ thể chung vĩnh viễn. Ở kiểu thứ hai, chỉ ở những nhóm thích hợp, các mô và đường tuần hoàn có thể nối với nhau. Đây là hai chiến lược khác nhau, không phải hai bước bắt buộc của một quá trình chung."
+    },
+    {
+      "id": "l030",
+      "chapter": "c05",
+      "start": 423.2255625,
+      "end": 436.7008333333333,
+      "text": "Mỗi lần bắt gặp một mẫu, các nhà khoa học có thể ghi kích thước, giới tính và trạng thái cơ quan sinh sản. Những dữ kiện này giúp kiểm tra giả thuyết. Tuy nhiên, để xác nhận hành vi từ đầu đến cuối, cần những quan sát dài hơn nhiều so với một hình ảnh con cá đực ở cạnh con cá cái."
+    },
+    {
+      "id": "l031",
+      "chapter": "c06",
+      "start": 438.7008333333333,
+      "end": 451.7541875,
+      "text": "Trong một số họ cá cần câu khác, sự gắn kết có thể trở thành lâu dài. Khi đó con đực có thể phụ thuộc dữ dội vào cơ thể con cái; tuần hoàn của hai cá thể nối với nhau. Ta chỉ dùng sơ đồ so sánh với nhóm họ khác, không dựng cảnh cá quỷ đen của tập phim bị hợp nhất."
+    },
+    {
+      "id": "l032",
+      "chapter": "c06",
+      "start": 452.16495833333335,
+      "end": 466.5184375,
+      "text": "Hợp nhất mô giữa hai cá thể có bộ gen khác nhau đặt ra thách thức miễn dịch. Bình thường, hệ miễn dịch thích nghi ở động vật có xương sống giúp nhận diện các dấu hiệu lạ. Sự kết nối lâu dài đòi hỏi điều kiện sinh học rất khác. Điều này đã thúc đẩy các nhà nghiên cứu giải trình tự bộ gen ở những nhóm cá cần câu."
+    },
+    {
+      "id": "l033",
+      "chapter": "c06",
+      "start": 466.92920833333335,
+      "end": 481.68597916666664,
+      "text": "Một nghiên cứu của Swann và cộng sự công bố năm hai nghìn không trăm hai mươi phát hiện sự thay đổi của các gen liên quan miễn dịch ở nhiều nhóm cá cần câu có các kiểu gắn kết khác nhau. Những kết quả này gợi ý sự biến đổi miễn dịch liên quan tới sinh sản, chứ không phải toàn bộ cá cần câu không có hệ miễn dịch."
+    },
+    {
+      "id": "l034",
+      "chapter": "c06",
+      "start": 482.09675,
+      "end": 495.916625,
+      "text": "Nghiên cứu tiếp theo năm hai nghìn không trăm hai mươi tư dùng dữ liệu phát sinh tiến hóa và gen để tìm hiểu sự đa dạng của cá cần câu vùng nước sâu. Kết quả cho rằng nhiều đặc điểm, gồm sự chênh lệch kích thước giữa hai giới và các biến đổi miễn dịch, có thể đã phối hợp trong quá trình thích nghi."
+    },
+    {
+      "id": "l035",
+      "chapter": "c06",
+      "start": 496.32739583333336,
+      "end": 508.86735416666664,
+      "text": "Nhóm nghiên cứu suy ra sự dịch chuyển lớn vào cột nước sâu diễn ra trong giai đoạn khoảng năm mươi đến ba mươi lăm triệu năm trước. Đây là kết quả dựng lại lịch sử tiến hóa bằng dữ liệu và mô hình, không phải cảnh phim được ghi lại. Khoảng thời gian dài ấy còn nhiều độ bất định."
+    },
+    {
+      "id": "l036",
+      "chapter": "c06",
+      "start": 509.278125,
+      "end": 523.2081041666667,
+      "text": "Một chiến lược giúp tăng cơ hội sinh sản khi hiếm gặp bạn đời có thể được chọn lọc trong điều kiện nhất định. Nhưng đó không phải quy luật rằng mọi loài đều phải hợp nhất, hoặc phải nhỏ theo một tỷ lệ duy nhất. Cá quỷ đen là ví dụ giúp ta nhận ra sự đa dạng của các cách giải quyết cùng một bài toán."
+    },
+    {
+      "id": "l037",
+      "chapter": "c07",
+      "start": 525.2081041666667,
+      "end": 537.9401666666666,
+      "text": "Làm sao biết một con cá sâu tới đâu, làm gì, hoặc liệu nó đang săn mồi? Tàu nghiên cứu có thể dùng robot điều khiển từ xa với camera, đèn và cảm biến. Mỗi đoạn hình ảnh có giá trị hơn khi được đồng bộ với vị trí, độ sâu và điều kiện của nước tại nơi ghi."
+    },
+    {
+      "id": "l038",
+      "chapter": "c07",
+      "start": 538.3509375,
+      "end": 551.8313333333333,
+      "text": "Tháng mười hai năm hai nghìn không trăm hai mươi sáu, nghiên cứu của Bergman và các cộng sự tổng hợp bốn mươi chín quan sát cá cần câu giữa biển thuộc chín họ. Họ kết hợp dữ liệu từ các đại dương và nhiều tổ chức nghiên cứu. Đó là một bước để mở rộng hiểu biết về những cá thể khó gặp."
+    },
+    {
+      "id": "l039",
+      "chapter": "c07",
+      "start": 552.2421041666666,
+      "end": 565.8907916666667,
+      "text": "Theo bản tin của viện hải dương Monterey ngày mười tháng mười hai, trong khoảng bốn thập kỷ thám hiểm, kho hình của viện có hơn bốn mươi nghìn giờ video nhưng chỉ mười chín quan sát xác nhận là cá cần câu sống giữa cột nước. Con số này mô tả kho dữ liệu cụ thể, không phải mật độ toàn thế giới."
+    },
+    {
+      "id": "l040",
+      "chapter": "c07",
+      "start": 566.3015625,
+      "end": 579.8185416666666,
+      "text": "Nghiên cứu tổng hợp ghi nhận nhiều kiểu bơi và tư thế của các nhóm cá. Các quan sát không đồng nhất; một loài có thể khác hẳn loài khác. Nhóm tác giả cũng không ghi được cảnh kiếm ăn trong chính bộ quan sát ấy. Điều đó không có nghĩa loài cá không ăn, mà chỉ là kho bằng chứng có giới hạn."
+    },
+    {
+      "id": "l041",
+      "chapter": "c07",
+      "start": 580.2293125,
+      "end": 594.1220833333333,
+      "text": "Với sinh sản, thách thức còn lớn hơn. Muốn ghi một cuộc gặp của đúng hai cá thể, camera phải đến gần đúng nơi vào đúng thời điểm. Ánh đèn và sự xuất hiện của thiết bị còn có thể làm thay đổi hành vi. Vì thế, cách nhìn khoa học cần kết hợp video, mẫu vật, giải phẫu và phân tích di truyền."
+    },
+    {
+      "id": "l042",
+      "chapter": "c08",
+      "start": 596.1220833333333,
+      "end": 610.1742916666667,
+      "text": "Từ những bằng chứng hiện có, ta có thể khẳng định rằng cá quỷ đen cái và đực khác biệt về hình dáng, con đực không mang cần phát sáng như con cái, và các dữ kiện chuyên ngành mô tả con đực sống độc lập. Họ cá này được cho là có kiểu tiếp xúc tạm thời chứ không hợp nhất vĩnh viễn như một số họ khác."
+    },
+    {
+      "id": "l043",
+      "chapter": "c08",
+      "start": 610.5850625,
+      "end": 622.8392291666667,
+      "text": "Ta còn chưa biết rõ tín hiệu chính xác mà con đực bắt được, quãng đường nó đi trong nước, thời gian một cặp ở cạnh nhau, hoặc xác suất bắt gặp bạn đời của các cá thể. Những câu hỏi ấy không thể được giải bằng cách lấy một mô hình minh họa làm dữ liệu quan sát."
+    },
+    {
+      "id": "l044",
+      "chapter": "c08",
+      "start": 623.25,
+      "end": 635.4913125,
+      "text": "Cá quỷ đen cũng nhắc ta rằng hai điều tưởng như đối lập có thể cùng đúng. Hình dáng của nó thật kỳ lạ, nhưng không phải quái vật tưởng tượng. Và mặc dù nhiều cá cần câu biển sâu có cách sinh sản đặc biệt, không nên gom toàn bộ nhóm cá ấy vào một câu chuyện duy nhất."
+    },
+    {
+      "id": "l045",
+      "chapter": "c08",
+      "start": 635.9020833333333,
+      "end": 652.0002083333334,
+      "text": "Đằng sau hình ảnh hàm răng đáng sợ, một vấn đề bình dị vẫn tồn tại: tìm được bạn đời và tiếp tục thế hệ mới. Đại dương rộng khiến công việc ấy đặc biệt khó quan sát. Càng khám phá sâu hơn, ta càng hiểu rằng chính sự đa dạng của sự sống là một bí ẩn đáng tôn trọng, và mỗi bằng chứng mới lại giúp ta đặt câu hỏi tốt hơn."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.7,
+  "audio_seconds": 49.854652797000085,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "card_ident",
+      "source": "card_ident",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "male0",
+      "source": "male0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "lure0",
+      "source": "lure0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "card_size",
+      "source": "card_size",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2211
+    },
+    {
+      "name": "chapter1",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2211,
+      "end_frame": 2331
+    },
+    {
+      "name": "card_female",
+      "source": "card_female",
+      "chapter": "c01",
+      "start_frame": 2331,
+      "end_frame": 2571
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c01",
+      "start_frame": 2571,
+      "end_frame": 2811
+    },
+    {
+      "name": "male1",
+      "source": "male1",
+      "chapter": "c01",
+      "start_frame": 2811,
+      "end_frame": 3051
+    },
+    {
+      "name": "card_male",
+      "source": "card_male",
+      "chapter": "c01",
+      "start_frame": 3051,
+      "end_frame": 3291
+    },
+    {
+      "name": "sense0",
+      "source": "sense0",
+      "chapter": "c01",
+      "start_frame": 3291,
+      "end_frame": 3531
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c01",
+      "start_frame": 3531,
+      "end_frame": 3771
+    },
+    {
+      "name": "card_size",
+      "source": "card_size",
+      "chapter": "c01",
+      "start_frame": 3771,
+      "end_frame": 4011
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c01",
+      "start_frame": 4011,
+      "end_frame": 4240
+    },
+    {
+      "name": "chapter2",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 4240,
+      "end_frame": 4360
+    },
+    {
+      "name": "card_depth",
+      "source": "card_depth",
+      "chapter": "c02",
+      "start_frame": 4360,
+      "end_frame": 4600
+    },
+    {
+      "name": "drift1",
+      "source": "drift1",
+      "chapter": "c02",
+      "start_frame": 4600,
+      "end_frame": 4840
+    },
+    {
+      "name": "card_light",
+      "source": "card_light",
+      "chapter": "c02",
+      "start_frame": 4840,
+      "end_frame": 5080
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c02",
+      "start_frame": 5080,
+      "end_frame": 5320
+    },
+    {
+      "name": "drift2",
+      "source": "drift2",
+      "chapter": "c02",
+      "start_frame": 5320,
+      "end_frame": 5560
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c02",
+      "start_frame": 5560,
+      "end_frame": 5800
+    },
+    {
+      "name": "apart0",
+      "source": "apart0",
+      "chapter": "c02",
+      "start_frame": 5800,
+      "end_frame": 6040
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c02",
+      "start_frame": 6040,
+      "end_frame": 6280
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 6280,
+      "end_frame": 6365
+    },
+    {
+      "name": "chapter3",
+      "source": "lure1",
+      "chapter": "c03",
+      "start_frame": 6365,
+      "end_frame": 6485
+    },
+    {
+      "name": "card_lure",
+      "source": "card_lure",
+      "chapter": "c03",
+      "start_frame": 6485,
+      "end_frame": 6725
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c03",
+      "start_frame": 6725,
+      "end_frame": 6965
+    },
+    {
+      "name": "card_symbiont",
+      "source": "card_symbiont",
+      "chapter": "c03",
+      "start_frame": 6965,
+      "end_frame": 7205
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c03",
+      "start_frame": 7205,
+      "end_frame": 7445
+    },
+    {
+      "name": "lure2",
+      "source": "lure2",
+      "chapter": "c03",
+      "start_frame": 7445,
+      "end_frame": 7685
+    },
+    {
+      "name": "card_prey",
+      "source": "card_prey",
+      "chapter": "c03",
+      "start_frame": 7685,
+      "end_frame": 7925
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c03",
+      "start_frame": 7925,
+      "end_frame": 8165
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c03",
+      "start_frame": 8165,
+      "end_frame": 8405
+    },
+    {
+      "name": "lure3",
+      "source": "lure3",
+      "chapter": "c03",
+      "start_frame": 8405,
+      "end_frame": 8499
+    },
+    {
+      "name": "chapter4",
+      "source": "male2",
+      "chapter": "c04",
+      "start_frame": 8499,
+      "end_frame": 8619
+    },
+    {
+      "name": "card_sense",
+      "source": "card_sense",
+      "chapter": "c04",
+      "start_frame": 8619,
+      "end_frame": 8859
+    },
+    {
+      "name": "sense1",
+      "source": "sense1",
+      "chapter": "c04",
+      "start_frame": 8859,
+      "end_frame": 9099
+    },
+    {
+      "name": "card_cues",
+      "source": "card_cues",
+      "chapter": "c04",
+      "start_frame": 9099,
+      "end_frame": 9339
+    },
+    {
+      "name": "sense2",
+      "source": "sense2",
+      "chapter": "c04",
+      "start_frame": 9339,
+      "end_frame": 9579
+    },
+    {
+      "name": "male3",
+      "source": "male3",
+      "chapter": "c04",
+      "start_frame": 9579,
+      "end_frame": 9819
+    },
+    {
+      "name": "card_independent",
+      "source": "card_independent",
+      "chapter": "c04",
+      "start_frame": 9819,
+      "end_frame": 10059
+    },
+    {
+      "name": "sense3",
+      "source": "sense3",
+      "chapter": "c04",
+      "start_frame": 10059,
+      "end_frame": 10299
+    },
+    {
+      "name": "drift3",
+      "source": "drift3",
+      "chapter": "c04",
+      "start_frame": 10299,
+      "end_frame": 10539
+    },
+    {
+      "name": "male2",
+      "source": "male2",
+      "chapter": "c04",
+      "start_frame": 10539,
+      "end_frame": 10602
+    },
+    {
+      "name": "chapter5",
+      "source": "pair2",
+      "chapter": "c05",
+      "start_frame": 10602,
+      "end_frame": 10722
+    },
+    {
+      "name": "card_pair",
+      "source": "card_pair",
+      "chapter": "c05",
+      "start_frame": 10722,
+      "end_frame": 10962
+    },
+    {
+      "name": "apart1",
+      "source": "apart1",
+      "chapter": "c05",
+      "start_frame": 10962,
+      "end_frame": 11202
+    },
+    {
+      "name": "card_temp",
+      "source": "card_temp",
+      "chapter": "c05",
+      "start_frame": 11202,
+      "end_frame": 11442
+    },
+    {
+      "name": "pair3",
+      "source": "pair3",
+      "chapter": "c05",
+      "start_frame": 11442,
+      "end_frame": 11682
+    },
+    {
+      "name": "card_modes",
+      "source": "card_modes",
+      "chapter": "c05",
+      "start_frame": 11682,
+      "end_frame": 11922
+    },
+    {
+      "name": "apart2",
+      "source": "apart2",
+      "chapter": "c05",
+      "start_frame": 11922,
+      "end_frame": 12162
+    },
+    {
+      "name": "male1",
+      "source": "male1",
+      "chapter": "c05",
+      "start_frame": 12162,
+      "end_frame": 12402
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c05",
+      "start_frame": 12402,
+      "end_frame": 12642
+    },
+    {
+      "name": "pair2",
+      "source": "pair2",
+      "chapter": "c05",
+      "start_frame": 12642,
+      "end_frame": 12882
+    },
+    {
+      "name": "card_pair",
+      "source": "card_pair",
+      "chapter": "c05",
+      "start_frame": 12882,
+      "end_frame": 13071
+    },
+    {
+      "name": "apart1",
+      "source": "apart1",
+      "chapter": "c05",
+      "start_frame": 13071,
+      "end_frame": 13131
+    },
+    {
+      "name": "chapter6",
+      "source": "apart3",
+      "chapter": "c06",
+      "start_frame": 13131,
+      "end_frame": 13251
+    },
+    {
+      "name": "card_diversity",
+      "source": "card_diversity",
+      "chapter": "c06",
+      "start_frame": 13251,
+      "end_frame": 13491
+    },
+    {
+      "name": "card_immune",
+      "source": "card_immune",
+      "chapter": "c06",
+      "start_frame": 13491,
+      "end_frame": 13731
+    },
+    {
+      "name": "pair0",
+      "source": "pair0",
+      "chapter": "c06",
+      "start_frame": 13731,
+      "end_frame": 13971
+    },
+    {
+      "name": "card_evolution",
+      "source": "card_evolution",
+      "chapter": "c06",
+      "start_frame": 13971,
+      "end_frame": 14211
+    },
+    {
+      "name": "card_modes",
+      "source": "card_modes",
+      "chapter": "c06",
+      "start_frame": 14211,
+      "end_frame": 14451
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c06",
+      "start_frame": 14451,
+      "end_frame": 14691
+    },
+    {
+      "name": "male3",
+      "source": "male3",
+      "chapter": "c06",
+      "start_frame": 14691,
+      "end_frame": 14931
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c06",
+      "start_frame": 14931,
+      "end_frame": 15171
+    },
+    {
+      "name": "apart3",
+      "source": "apart3",
+      "chapter": "c06",
+      "start_frame": 15171,
+      "end_frame": 15411
+    },
+    {
+      "name": "card_diversity",
+      "source": "card_diversity",
+      "chapter": "c06",
+      "start_frame": 15411,
+      "end_frame": 15651
+    },
+    {
+      "name": "card_immune",
+      "source": "card_immune",
+      "chapter": "c06",
+      "start_frame": 15651,
+      "end_frame": 15726
+    },
+    {
+      "name": "chapter7",
+      "source": "deep3",
+      "chapter": "c07",
+      "start_frame": 15726,
+      "end_frame": 15846
+    },
+    {
+      "name": "card_survey",
+      "source": "card_survey",
+      "chapter": "c07",
+      "start_frame": 15846,
+      "end_frame": 16086
+    },
+    {
+      "name": "drift0",
+      "source": "drift0",
+      "chapter": "c07",
+      "start_frame": 16086,
+      "end_frame": 16326
+    },
+    {
+      "name": "card_archive",
+      "source": "card_archive",
+      "chapter": "c07",
+      "start_frame": 16326,
+      "end_frame": 16566
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c07",
+      "start_frame": 16566,
+      "end_frame": 16806
+    },
+    {
+      "name": "card_limits",
+      "source": "card_limits",
+      "chapter": "c07",
+      "start_frame": 16806,
+      "end_frame": 17046
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c07",
+      "start_frame": 17046,
+      "end_frame": 17286
+    },
+    {
+      "name": "prey3",
+      "source": "prey3",
+      "chapter": "c07",
+      "start_frame": 17286,
+      "end_frame": 17526
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c07",
+      "start_frame": 17526,
+      "end_frame": 17766
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c07",
+      "start_frame": 17766,
+      "end_frame": 17854
+    },
+    {
+      "name": "chapter8",
+      "source": "apart1",
+      "chapter": "c08",
+      "start_frame": 17854,
+      "end_frame": 17974
+    },
+    {
+      "name": "card_question",
+      "source": "card_question",
+      "chapter": "c08",
+      "start_frame": 17974,
+      "end_frame": 18214
+    },
+    {
+      "name": "lure3",
+      "source": "lure3",
+      "chapter": "c08",
+      "start_frame": 18214,
+      "end_frame": 18454
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c08",
+      "start_frame": 18454,
+      "end_frame": 18694
+    },
+    {
+      "name": "pair1",
+      "source": "pair1",
+      "chapter": "c08",
+      "start_frame": 18694,
+      "end_frame": 18934
+    },
+    {
+      "name": "card_limits",
+      "source": "card_limits",
+      "chapter": "c08",
+      "start_frame": 18934,
+      "end_frame": 19174
+    },
+    {
+      "name": "drift3",
+      "source": "drift3",
+      "chapter": "c08",
+      "start_frame": 19174,
+      "end_frame": 19414
+    },
+    {
+      "name": "card_temp",
+      "source": "card_temp",
+      "chapter": "c08",
+      "start_frame": 19414,
+      "end_frame": 19654
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c08",
+      "start_frame": 19654,
+      "end_frame": 19800
+    }
+  ],
+  "source_plates": [
+    "apart0",
+    "apart1",
+    "apart2",
+    "apart3",
+    "deep0",
+    "deep1",
+    "deep2",
+    "deep3",
+    "drift0",
+    "drift1",
+    "drift2",
+    "drift3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "lure0",
+    "lure1",
+    "lure2",
+    "lure3",
+    "male0",
+    "male1",
+    "male2",
+    "male3",
+    "pair0",
+    "pair1",
+    "pair2",
+    "pair3",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3",
+    "sense0",
+    "sense1",
+    "sense2",
+    "sense3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

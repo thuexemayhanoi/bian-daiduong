@@ -1,0 +1,15 @@
+{
+  "source_plates_sampled": 40,
+  "source_stills_reviewed": 120,
+  "source_full_frame_count": 4800,
+  "source_probe": "40/40 MKV 960x540 H.264 @15fps 120 frames; all accepted",
+  "representative_master_stills_reviewed": 9,
+  "master_chapter_title_extra_samples": 2,
+  "mobile_chapter_openers_reviewed": 9,
+  "mobile_unique_card_samples_reviewed": 23,
+  "graphics_source_cards_reviewed": 23,
+  "thumbnail_reviewed": "JPEG 1280x720 actual jaw2 at 2 s; revised crop from 13.5% to 1.5% bleed to preserve lure; no obvious text collision; CGI label",
+  "subtitle_review": "Sampled real mobile opener and all 23 unique card midpoints; legible and unobstructed in samples, opening 4s no narration; no collision with card footer in reviewed frames",
+  "morphology_review": "SV001 dark round-headed female, luminous esca, teeth, dorsal/pectoral/caudal fins; SV020 slender small male, no lure, enlarged separate views, same-scale illustrative pair no physical contact; wide scenes small subject intentionally, crop head in lure/sense views; SV067 magnified plankton separately. Procedural anatomy stylized, not diagnostic; exact sensory anatomy/denticles, timing and motion not measured.",
+  "editorial_limits": "Sampled frames only, not continuous real-time viewing; no audible review or iPhone hardware test. Research checked 13 scientific/museum sources; release remains editorial HOLD."
+}
