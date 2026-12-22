@@ -530,3 +530,6 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 
 - Recovery run 51058788317 at b2651521ca88d86d8f74a3c795a0198c3313ed48 now active: 9 failure-only partitions; seven reached actual render, 2 installing; original side remains active in install. Do not rerender or dispatch already active names. Voice artifacts retained (4/4) and local audio mix ready. Recovery guide records exact run. Lock retained.
+
+
+- At 19:40 ICT eight recovery groups verified (angle, anatomy, reverse, tail, shelf, approach, dorsal, jaw): 8 ZIPs exact bytes/digests/CRC, 40 distinct MKVs and 120 JPGs; all 120 images sampled visually, no former horizon black polygon seen; four flippers visible in dorsal view, jaw closeups intentionally crop rear body. Original side and recovery fin remain in dependency-install step; do not rerender either active group. Preencoded 40 received plates locally with consistent output settings; measured real 54.571s, user 384.513s, sys 18.956s, no final master/mobile yet. Reuse these clips; await exact two other groups; no next film. Lock retained, unchanged release count 27/100.

@@ -21,3 +21,5 @@ Requirements: CPU FFmpeg/ffprobe, Python numpy/scipy/Pillow, DejaVu fonts. 600s,
 ## Dependency recovery
 Original render 51056600544 failed nine partitions at stale APT libsndfile1 404 before first frame; side partition left live (never duplicate). Recovery source b2651521ca88d86d8f74a3c795a0198c3313ed48, run 51058788317, only the nine terminal groups: angle, approach, dorsal, shelf, reverse, fin, tail, jaw, anatomy. Check jobs. Retrieve only successful artifacts. Restore valid sources and voice without rerender. If side also fails, recover ONLY side after terminal, with exact new run documented. 
 Preencode 14 diagram cards (including quantitative-chart label fixes) from current source, then reuse. Measured logs are stored in QA; original preencode-card-fix.log is only the actual label-fix elapsed time; do not invent these timings in a later fresh recovery.
+
+Optional at partial recovery: `python films/BD-L025/preencode_motion.py angle anatomy reverse tail shelf approach dorsal jaw` once those exact groups are verified and visual samples reviewed. Local actual 40-source preencode logged in preencode-motion.log; never fabricate timing on later recovery.
