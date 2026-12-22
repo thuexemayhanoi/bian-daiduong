@@ -189,6 +189,9 @@ export function buildSetDraft(def) {
       const start=root.children.length;
       scatter(25,33,.53,-.14);
       if(p==='kekova')shoreGravel.push(...root.children.slice(start));
+      if(p==='doggerland' && d.exposeChannel===true){
+        root.remove(sediment,...root.children.slice(start));
+      }
     }
     if(p==='thonis'){
       // BC008: reveal fragments instead of presenting a complete, asserted sanctuary plan.
@@ -612,25 +615,37 @@ export function buildSetDraft(def) {
     }
     if(p==='doggerland'){
       // A visibly incised palaeochannel, not a surveyed bathymetry or intact trees.
+      const exposed=d.exposeChannel===true;
       const trace=x=>1.9*Math.sin(x*.14)-x*.14;
       const relief=(x,z)=>.55+.25*Math.sin(x*.12)+.13*Math.cos(z*.31)-2.10*Math.exp(-((z-trace(x))**2)/5.1)+.58*Math.exp(-((z-trace(x)-4.7)**2)/43)+.14*Math.sin(1.2*x+z)*Math.cos(.86*z);
-      const terrain=plane(tone(0),-.24,root,relief,63);
+      const terrain=plane(tone(0),-.24,root,relief,exposed?68:63,exposed?64:40);
+      terrain.name='Doggerland palaeochannel surface';
+      terrain.updateMatrixWorld(true);
+      const bedRay=new T.Raycaster(undefined,new T.Vector3(0,-1,0),0,12);
+      const yAt=(x,z)=>{
+        bedRay.ray.origin.set(x,6,z);
+        return bedRay.intersectObject(terrain,false)[0]?.point.y??(relief(x,z)-.24);
+      };
       const a=terrain.geometry.attributes.position,c0=new T.Color('#645b49'),c1=new T.Color('#8d805d'),c2=new T.Color('#566355'),car=new Float32Array(a.count*3);
       for(let i=0;i<a.count;i++){
         const x=a.getX(i),z=a.getZ(i),u=.5+.15*Math.sin(.53*x+.39*z)+.2*Math.cos(.74*x-.32*z);
-        c1.clone().lerp(c0,u+.055*Math.sin(2.2*x+z)).lerp(c2,.41*Math.exp(-((z-trace(x))**2)/5.4)).toArray(car,3*i);
+        const channelTint=exposed?.23:.41;
+        const incision=(z-trace(x))**2;
+        c1.clone().lerp(c0,u+.055*Math.sin(2.2*x+z)).lerp(c2,channelTint*Math.exp(-incision/5.4)).toArray(car,3*i);
       }
       terrain.geometry.setAttribute('color',new T.BufferAttribute(car,3));
       terrain.material=new T.MeshStandardMaterial({vertexColors:true,roughness:1,side:T.DoubleSide});
       for(let i=0;i<32;i++){
-        const x=jitter(31),z=trace(x)+(R()>.5?-1:1)*(2.55+R()*4.5),y=relief(x,z)-.27,h=.18+R()*.52;
-        const b=group(x,y,z);b.rotation.y=R()*6.28;
+        const x=jitter(31),z=trace(x)+(R()>.5?-1:1)*(2.55+R()*4.5),y=exposed?yAt(x,z)-.035:relief(x,z)-.27,h=.18+R()*.52;
+        const b=group(x,y,z);b.name='Doggerland schematic vegetation';b.rotation.y=R()*6.28;
         line('#514b38',[[0,0,0],[.05,h*.6,.04],[.05,h,.11]],.027,b);
         for(let j=0;j<3;j++)line('#555542',[[0,0,0],[jitter(.33),h*.4,jitter(.23)],[jitter(.78),h*.56,jitter(.56)]],.014,b);
       }
       for(let i=0;i<31;i++){
         const x=jitter(32),z=trace(x)+jitter(9);
-        rock(tone(i%3),x,relief(x,z)-.28,z,.22+R()*.77,.07+R()*.17,.19+R()*.62);
+        const pebble=rock(tone(i%3),x,relief(x,z)-.28,z,.22+R()*.77,.07+R()*.17,.19+R()*.62);
+        pebble.name='Doggerland sediment clast';
+        if(exposed)pebble.position.y=yAt(x,z)+.61*pebble.scale.y;
       }
     }
     dust(140,12,.34,.055);

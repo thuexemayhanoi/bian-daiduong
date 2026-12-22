@@ -264,3 +264,7 @@ Hạ thềm trước sườn và bám đá vào nền tại tâm: 14/14 chân t�
 ### 22/12/2026 · Nhánh Dot · BC015 Yonaguni
 
 Thử mép gãy và chiều dày địa tầng khác nhau, kéo sườn phụ về gần khối chính. [So sánh và kiểm tra](assets/BC015.md). Giữ nhãn nguồn gốc đang tranh luận và Chưa đạt: góc cao, chất đá, ánh sáng và ghép phim chưa đạt.
+
+### 22/12/2026 · Nhánh Dot · BC016 Doggerland
+
+Bỏ lớp nền che lòng dẫn và sửa tên hiển thị từ “thành phố” sang “cảnh quan cổ ngập nước”. [Bản xem và kiểm tra](assets/BC016.md): 25/25 điểm tim lộ đáy. Góc cao, vật liệu và ghép phim vẫn Chưa đạt.
