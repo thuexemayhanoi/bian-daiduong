@@ -539,8 +539,28 @@ function divePropFinish(g,d){
     ell(g,k,side*.059,.954,.147,.055,.051,.028);
     const a=[side*.21,.648,.006],b=[side*.31,.349,.013],c1=[side*.32,.142,.084];
     tube(g,skin,a,b,.061,.051);ell(g,skin,...b,.052,.055,.052);tube(g,skin,b,c1,.051,.038);ell(g,soft,...c1,.035,.051,.039);
-    const q=[side*.116,.15,-.010],r=[side*.151,-.168,-.033],t=[side*.179,-.451,.006];
-    tube(g,skin,q,r,.086,.066);ell(g,skin,...r,.069,.075,.067);tube(g,skin,r,t,.064,.045);
+    // Continuous outer trouser silhouette for the static display figure.
+    const leg=[[.116,.176,-.010,.089,.083],[.130,.083,-.011,.086,.081],
+     [.142,-.050,-.023,.074,.073],[.151,-.168,-.033,.062,.062],
+     [.163,-.260,-.025,.069,.065],[.174,-.366,-.009,.054,.051],
+     [.178,-.467,.012,.044,.046]];
+    const positions=[],indices=[],n=16;
+    for(const [cx,y,z,rx,rz] of leg)for(let k=0;k<n;k++){
+     const a=2*Math.PI*k/n;
+     positions.push(side*cx+rx*Math.cos(a),y,z+rz*Math.sin(a));
+    }
+    for(let j=0;j<leg.length-1;j++)for(let k=0;k<n;k++){
+     const a=j*n+k,b=j*n+(k+1)%n;
+     indices.push(a,b,a+n,b,b+n,a+n);
+    }
+    for(const [j,invert] of [[0,true],[leg.length-1,false]]){
+     const [cx,y,z]=leg[j],p=positions.length/3;positions.push(side*cx,y,z);
+     for(let k=0;k<n;k++){const a=j*n+k,b=j*n+(k+1)%n;indices.push(p,invert?b:a,invert?a:b);}
+    }
+    const panel=new T.BufferGeometry();
+    panel.setAttribute('position',new T.Float32BufferAttribute(positions,3));
+    panel.setIndex(indices);panel.computeVertexNormals();
+    mesh(g,panel,skin).name='PT015-trouser-shell';
     const fin=ell(g,c.gold,side*.178,-.501,.115,.09,.025,.208);
     for(const f of [-1,1])tube(g,c.dark,[side*.179+f*.043,-.478,.067],[side*.179+f*.062,-.494,.29],.0045);
     tube(g,c.gold,[side*.095,.23,-.188],[side*.095,.68,-.182],.072,.066);
