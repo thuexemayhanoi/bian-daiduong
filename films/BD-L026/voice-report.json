@@ -1,0 +1,41 @@
+{
+  "id": "BD-L026",
+  "voice": "VieNeu-TTS v3 Turbo / Thi\u1ec7n Minh",
+  "lines": 48,
+  "total_read_seconds": 707.46,
+  "elapsed_seconds": 333.4854462300002,
+  "parts": [
+    {
+      "id": "BD-L026",
+      "voice": "VieNeu-TTS v3 Turbo / Thi\u1ec7n Minh",
+      "total_read_seconds": 166.69,
+      "lines": 12,
+      "elapsed_seconds": 59.98642662500015,
+      "status": "MEASURED, editorial listening pending"
+    },
+    {
+      "id": "BD-L026",
+      "voice": "VieNeu-TTS v3 Turbo / Thi\u1ec7n Minh",
+      "total_read_seconds": 176.46,
+      "lines": 12,
+      "elapsed_seconds": 116.13554806500008,
+      "status": "MEASURED, editorial listening pending"
+    },
+    {
+      "id": "BD-L026",
+      "voice": "VieNeu-TTS v3 Turbo / Thi\u1ec7n Minh",
+      "total_read_seconds": 184.67000000000002,
+      "lines": 12,
+      "elapsed_seconds": 91.87712406699998,
+      "status": "MEASURED, editorial listening pending"
+    },
+    {
+      "id": "BD-L026",
+      "voice": "VieNeu-TTS v3 Turbo / Thi\u1ec7n Minh",
+      "total_read_seconds": 179.64000000000001,
+      "lines": 12,
+      "elapsed_seconds": 65.48634747300002,
+      "status": "MEASURED, editorial listening pending"
+    }
+  ]
+}

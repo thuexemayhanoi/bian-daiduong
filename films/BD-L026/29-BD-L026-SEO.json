@@ -1,0 +1,97 @@
+{
+  "id": "BD-L026",
+  "sequence": 29,
+  "delivery_batch": 6,
+  "title": "Kronosaurus và chiếc đầu của một pliosaur",
+  "duration_seconds": 720,
+  "description": "Kronosaurus: đầu lớn, hàm có răng hình nón và bốn chân chèo. Cùng lần theo mẫu hàm QM F1609, bộ trưng bày Harvard, những ước tính kích thước lịch sử và tranh luận phân loại năm 2022–2023. Cảnh 3D SV041 là tái dựng minh họa danh định 9 m, không phải số đo hóa thạch hay cảnh quay thật. Không suy ra lực cắn hoặc một cuộc săn cụ thể. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "Kronosaurus",
+    "pliosaur",
+    "bò sát biển tiền sử",
+    "biển Eromanga",
+    "hóa thạch Australia",
+    "bộ hàm",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#Kronosaurus",
+    "#Pliosaur",
+    "#BienTienSu",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Quái vật biển",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Chiếc đầu khổng lồ trong biển cổ"
+    },
+    {
+      "timestamp": "01:01",
+      "title": "Biển Eromanga thời Phấn Trắng"
+    },
+    {
+      "timestamp": "01:54",
+      "title": "Một mảnh hàm đặt tên"
+    },
+    {
+      "timestamp": "02:50",
+      "title": "Giải phẫu của pliosaur"
+    },
+    {
+      "timestamp": "03:48",
+      "title": "Hàm và bộ răng"
+    },
+    {
+      "timestamp": "04:49",
+      "title": "Một bộ xương tại Harvard"
+    },
+    {
+      "timestamp": "05:48",
+      "title": "Tên khoa học và cuộc tranh luận mới"
+    },
+    {
+      "timestamp": "07:01",
+      "title": "Đo chiều dài như thế nào?"
+    },
+    {
+      "timestamp": "07:53",
+      "title": "Bốn chân chèo hoạt động ra sao?"
+    },
+    {
+      "timestamp": "08:52",
+      "title": "Những dấu vết về thức ăn"
+    },
+    {
+      "timestamp": "09:55",
+      "title": "Bảo tàng và những mảnh thật"
+    },
+    {
+      "timestamp": "10:53",
+      "title": "Điều chiếc đầu thực sự kể lại"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Noè & Gómez-Pérez (2022) · Cretaceous Research",
+      "url": "https://doi.org/10.1016/j.cretres.2021.105122"
+    },
+    {
+      "name": "Poropat và cs. (2023) · Alcheringa",
+      "url": "https://doi.org/10.1080/03115518.2023.2228367"
+    },
+    {
+      "name": "Australian Museum · Kronosaurus queenslandicus (2026)",
+      "url": "https://australian.museum/learn/australia-over-time/extinct-animals/kronosaurus-queenslandicus/"
+    },
+    {
+      "name": "Queensland Museum · Reconstructing the Kronosaurus (2018)",
+      "url": "https://blog.qm.qld.gov.au/2018/12/12/reconstructing-the-kronosaurus/"
+    },
+    {
+      "name": "Muscutt và cs. (2017) · chuyển động chân chèo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28855360/"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

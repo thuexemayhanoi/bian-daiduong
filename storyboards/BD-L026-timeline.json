@@ -1,0 +1,1227 @@
+{
+  "id": "BD-L026",
+  "title": "Kronosaurus và chiếc đầu của một pliosaur",
+  "duration": 720,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.054525399475316,
+  "srt_cues": 183,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Chiếc đầu khổng lồ trong biển cổ",
+      "start": 0.0,
+      "end": 61.96666666666667,
+      "start_frame": 0,
+      "end_frame": 1859
+    },
+    {
+      "id": "c01",
+      "title": "Biển Eromanga thời Phấn Trắng",
+      "start": 61.96666666666667,
+      "end": 114.7,
+      "start_frame": 1859,
+      "end_frame": 3441
+    },
+    {
+      "id": "c02",
+      "title": "Một mảnh hàm đặt tên",
+      "start": 114.7,
+      "end": 170.86666666666667,
+      "start_frame": 3441,
+      "end_frame": 5126
+    },
+    {
+      "id": "c03",
+      "title": "Giải phẫu của pliosaur",
+      "start": 170.86666666666667,
+      "end": 228.7,
+      "start_frame": 5126,
+      "end_frame": 6861
+    },
+    {
+      "id": "c04",
+      "title": "Hàm và bộ răng",
+      "start": 228.7,
+      "end": 289.1666666666667,
+      "start_frame": 6861,
+      "end_frame": 8675
+    },
+    {
+      "id": "c05",
+      "title": "Một bộ xương tại Harvard",
+      "start": 289.1666666666667,
+      "end": 348.0,
+      "start_frame": 8675,
+      "end_frame": 10440
+    },
+    {
+      "id": "c06",
+      "title": "Tên khoa học và cuộc tranh luận mới",
+      "start": 348.0,
+      "end": 421.06666666666666,
+      "start_frame": 10440,
+      "end_frame": 12632
+    },
+    {
+      "id": "c07",
+      "title": "Đo chiều dài như thế nào?",
+      "start": 421.06666666666666,
+      "end": 473.8,
+      "start_frame": 12632,
+      "end_frame": 14214
+    },
+    {
+      "id": "c08",
+      "title": "Bốn chân chèo hoạt động ra sao?",
+      "start": 473.8,
+      "end": 532.8666666666667,
+      "start_frame": 14214,
+      "end_frame": 15986
+    },
+    {
+      "id": "c09",
+      "title": "Những dấu vết về thức ăn",
+      "start": 532.8666666666667,
+      "end": 595.4,
+      "start_frame": 15986,
+      "end_frame": 17862
+    },
+    {
+      "id": "c10",
+      "title": "Bảo tàng và những mảnh thật",
+      "start": 595.4,
+      "end": 653.6333333333333,
+      "start_frame": 17862,
+      "end_frame": 19609
+    },
+    {
+      "id": "c11",
+      "title": "Điều chiếc đầu thực sự kể lại",
+      "start": 653.6333333333333,
+      "end": 720.0,
+      "start_frame": 19609,
+      "end_frame": 21600
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 15.989229166666666,
+      "text": "Hãy tưởng tượng một bóng đen trườn qua biển cổ đại. Nó không có vây lưng của cá mập, cũng không mang chiếc cổ dài như nhiều loài bò sát biển khác. Liệu một cái đầu như thế có đủ để xác định một con vật dài bao nhiêu, và nó đã săn mồi ra sao?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 16.404625,
+      "end": 32.52775,
+      "text": "Tên gọi Kronosaurus gắn với những hóa thạch khổng lồ của nước Úc, từ một mảnh hàm tới các bộ xương được phục dựng ở bảo tàng. Nhưng tên trên bảng trưng bày không phải lúc nào cũng trùng với kết luận của những nghiên cứu mới. Hôm nay chúng ta truy tìm bí mật của chiếc đầu lớn ấy qua các mẫu xương, răng và tranh luận khoa học."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 32.94314583333333,
+      "end": 45.623083333333334,
+      "text": "Những hình ảnh con vật đang bơi trong phim là tái dựng bằng máy tính, không phải thước phim ghi lại sinh vật sống. Mô hình quy ước chín mét để minh họa tỷ lệ của một pliosaur lớn. Màu da, mô mềm, số răng cụ thể và chuyển động đều có phần giả định."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 46.03847916666667,
+      "end": 60.97447916666667,
+      "text": "Câu chuyện không chỉ là tìm ra con quái vật lớn nhất. Điều quan trọng hơn là nhận biết ba lớp thông tin. Thứ nhất, phần xương thực sự tồn tại trong đá. Thứ hai, những đặc điểm suy ra từ so sánh hóa thạch. Thứ ba, phần nghệ sĩ thêm vào để chúng ta hình dung hình dạng sống của một sinh vật đã biến mất."
+    },
+    {
+      "id": "l004",
+      "chapter": "c01",
+      "start": 62.97447916666667,
+      "end": 71.630625,
+      "text": "Nếu đứng giữa miền tây Queensland ngày nay, chúng ta sẽ khó hình dung một vùng biển từng bao phủ nhiều phần đất liền. Vào đầu kỷ Phấn Trắng, biển Eromanga mở rộng trong nội địa Úc."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 72.04602083333333,
+      "end": 88.42875,
+      "text": "Bảo tàng Queensland mô tả các trầm tích chứa hóa thạch được gắn với Kronosaurus có tuổi khoảng một trăm mười hai đến một trăm triệu năm. Khoảng tuổi ấy thuộc đầu kỷ Phấn Trắng. Nó là tuổi của các lớp đá được nghiên cứu, không có nghĩa một cá thể sống trong suốt mười hai triệu năm, cũng không giới hạn mọi nơi có họ hàng của nó."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 88.84414583333333,
+      "end": 100.82785416666667,
+      "text": "Trong vùng biển cổ ấy có các nhóm động vật khác nhau, từ những sinh vật không xương sống có vỏ đến cá và bò sát biển. Hình ảnh cát, đá và hạt lơ lửng ở đây chỉ gợi bối cảnh chung, chứ không tái hiện chính xác một đáy biển đã được đo đạc."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 101.24325,
+      "end": 113.691625,
+      "text": "Vùng biển ở vĩ độ cao có lịch sử khí hậu và dòng nước riêng. Bảo tàng Australia đề cập dấu hiệu môi trường lạnh của biển Eromanga, nhưng việc đó không cho biết một con pliosaur đã bơi tại nhiệt độ chính xác bao nhiêu vào một ngày cụ thể."
+    },
+    {
+      "id": "l008",
+      "chapter": "c02",
+      "start": 115.691625,
+      "end": 133.69858333333335,
+      "text": "Năm một nghìn chín trăm hai mươi bốn, nhà cổ sinh vật học Heber Longman đặt tên Kronosaurus queenslandicus từ hóa thạch vùng Hughenden. Danh sách hóa thạch Australia năm hai nghìn không trăm hai mươi ba ghi nhận mẫu gốc mang mã QM F1609. Đó là các mảnh xương hàm đã phong hóa, trong đó còn dấu tích của sáu chiếc răng."
+    },
+    {
+      "id": "l009",
+      "chapter": "c02",
+      "start": 134.11397916666667,
+      "end": 142.6861875,
+      "text": "Tên khoa học được gắn với một mẫu vật định danh. Một phần hàm có thể đủ để đặt tên theo hiểu biết của thời kỳ đó, nhưng việc nhận dạng những mẫu vật khác vẫn cần đặc điểm phân biệt."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 143.10158333333334,
+      "end": 158.36529166666668,
+      "text": "Hãy nhìn sơ đồ hai mảnh hàm. Đây là hình minh họa nguyên lý, không sao chép hình dạng mẫu vật trong bảo tàng. Một hóa thạch có thể giữ được hốc răng hoặc phần chân răng trong khi chóp đã gãy. Bề mặt có thể bị mòn hoặc biến dạng. Những thay đổi đó ảnh hưởng đến khả năng so sánh với các loài có họ hàng."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 158.7806875,
+      "end": 169.86635416666667,
+      "text": "Hai con vật ở những lớp đá gần nhau có thể rất giống về hình dạng hàm nhưng vẫn khác nhau ở những đặc điểm tinh tế. Vì thế một chiếc tên nổi tiếng cần được thử lại khi tìm được mẫu sọ mới hoặc khi phương pháp phân loại thay đổi."
+    },
+    {
+      "id": "l012",
+      "chapter": "c03",
+      "start": 171.86635416666667,
+      "end": 185.72910416666667,
+      "text": "Pliosaur là một nhóm trong bộ Plesiosauria. Khác với hình tượng bò sát biển có cổ dài và đầu nhỏ, nhiều pliosaur có đầu lớn, cổ tương đối ngắn và thân hình chắc. Chúng là động vật có bốn chi thích nghi với nước, không phải cá, cũng không phải khủng long sống dưới biển."
+    },
+    {
+      "id": "l013",
+      "chapter": "c03",
+      "start": 186.1445,
+      "end": 198.9945,
+      "text": "Nhìn theo chiều từ mõm về phía sau, ta thấy vùng hàm kéo dài nối với phần sọ chứa mắt và các cơ quan. Sau đầu là đoạn cổ ngắn nối vào khối thân. Bên trong một chiếc sọ thật còn nhiều khoang và xương khác mà lớp da bên ngoài trong mô hình không thể hiện được."
+    },
+    {
+      "id": "l014",
+      "chapter": "c03",
+      "start": 199.40989583333334,
+      "end": 213.3808125,
+      "text": "Bốn chân chèo là một dấu hiệu nổi bật. Hai chi trước gần vùng vai, hai chi sau gần vùng hông. Cả hai cặp có hình dạng thuôn dẹt giống cánh dưới nước. Phía cuối thân là đuôi thuôn ngắn, không có bộ vây đuôi thẳng đứng lớn giống cá mập. Bò sát này cần lên mặt nước để hít không khí."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 213.79620833333334,
+      "end": 227.7075625,
+      "text": "Các nhà cổ sinh vật học so sánh hộp sọ, xương khớp, hình dạng chân chèo và cột sống để tìm ra các mối quan hệ tiến hóa. Hai loài có thể mang dáng chung giống nhau mà khác cấu trúc bên trong. Đó là lý do mô hình phim mang nhãn tái dựng, không dùng để định danh mẫu vật."
+    },
+    {
+      "id": "l016",
+      "chapter": "c04",
+      "start": 229.7075625,
+      "end": 246.64533333333333,
+      "text": "Hãy tiến lại gần chiếc mõm. Một hàng răng hình nón có thể xuyên giữ con mồi trơn trượt. Bảo tàng Queensland mô tả những chiếc răng rất lớn, có chiếc dài gần ba mươi centimet trong các mẫu từng được quy cho Kronosaurus. Chiều dài một chiếc răng có thể bao gồm phần nằm trong hàm, không nên coi đó là toàn bộ phần nhô ra ngoài lợi."
+    },
+    {
+      "id": "l017",
+      "chapter": "c04",
+      "start": 247.06072916666668,
+      "end": 258.9753333333333,
+      "text": "Kích thước, vị trí, cách cắm vào xương hàm và hình dáng giữa các răng đều có thể khác. Khi một chiếc răng rơi ra hoặc chỉ còn mảnh vỡ, nhà nghiên cứu cần tìm thông tin từ phần xương mang răng để xác định nó thuộc vị trí nào trong bộ hàm."
+    },
+    {
+      "id": "l018",
+      "chapter": "c04",
+      "start": 259.3907291666667,
+      "end": 274.373375,
+      "text": "Chiếc hàm còn là một bộ đòn bẩy. Khớp nằm phía sau, cơ co kéo làm hàm dưới chuyển động. Lực tác dụng tại một vị trí gần khớp không nhất thiết bằng lực tại đầu mõm. Muốn tính các lực ấy cần hình học sọ, hướng cơ, tiết diện cơ và một mô hình vật liệu phù hợp. Những yếu tố này không được bảo tồn đầy đủ."
+    },
+    {
+      "id": "l019",
+      "chapter": "c04",
+      "start": 274.78877083333333,
+      "end": 288.17364583333335,
+      "text": "Nếu chỉ lấy chiều dài của một chiếc răng để quy ra lực cắn, ta sẽ bỏ qua rất nhiều điều. Phim không đưa ra con số lực cắn cụ thể cho Kronosaurus. Cảnh hàm mở chỉ biểu diễn nguyên lý chuyển động, không phải thí nghiệm cơ học hay một cuộc tấn công có chứng cứ."
+    },
+    {
+      "id": "l020",
+      "chapter": "c05",
+      "start": 290.17364583333335,
+      "end": 302.0175,
+      "text": "Trong những năm một nghìn chín trăm ba mươi và một nghìn chín trăm ba mươi mốt, đoàn khảo sát của Đại học Harvard tìm được những hóa thạch bò sát biển lớn tại miền bắc Queensland. Một bộ xương nổi tiếng được đưa về Bảo tàng Động vật học So sánh của trường."
+    },
+    {
+      "id": "l021",
+      "chapter": "c05",
+      "start": 302.43289583333336,
+      "end": 317.74941666666666,
+      "text": "Nhưng bộ xương trưng bày trông hoàn chỉnh hơn phần hóa thạch bảo tồn. Theo Bảo tàng Australia, phần phục dựng có khoảng một phần ba là thạch cao và chiều dài trưng bày đạt mười hai phẩy tám mét. Đó là chiều dài của mô hình triển lãm, không phải phép đo trực tiếp từ một bộ xương nguyên vẹn được phát hiện trong đá."
+    },
+    {
+      "id": "l022",
+      "chapter": "c05",
+      "start": 318.1648125,
+      "end": 334.22239583333334,
+      "text": "Người thực hiện bộ xương trưng bày phải quyết định hình dáng của những vùng không còn hóa thạch. Nếu khoảng cách giữa các đốt sống được thêm quá lớn, hoặc số đốt sống giả định khác thực tế, toàn bộ chiều dài sẽ thay đổi. Việc dựng cho khách tham quan nhìn thấy cùng lúc nhiều bộ phận đem lại giá trị giáo dục, song không thay thế dữ liệu gốc."
+    },
+    {
+      "id": "l023",
+      "chapter": "c05",
+      "start": 334.63779166666666,
+      "end": 347.00564583333335,
+      "text": "Các phần bổ sung có thể khiến việc đánh giá đặc điểm phân loại trở nên khó khăn. Khi trích dẫn kích thước, cần nói rõ đang nhắc tới chiều dài trưng bày, ước tính dựa trên hóa thạch hay chiều dài của phần xương bảo tồn. Ba đại lượng ấy không được đánh đồng."
+    },
+    {
+      "id": "l024",
+      "chapter": "c06",
+      "start": 349.00564583333335,
+      "end": 367.45229166666667,
+      "text": "Một nghiên cứu năm hai nghìn không trăm hai mươi hai của Noè và Gómez Pérez xem lại các pliosaur lớn từ Colombia và Australia. Họ nhận định mẫu định danh Kronosaurus queenslandicus quá thiếu đặc điểm để phân biệt ở cấp chi và loài. Trong cách phân loại đó, cái tên được giới hạn vào mẫu gốc, thay vì áp dụng cho mọi hóa thạch lớn khác."
+    },
+    {
+      "id": "l025",
+      "chapter": "c06",
+      "start": 367.8676875,
+      "end": 383.68064583333336,
+      "text": "Các tác giả đề xuất tên Eiectus longmani cho những mẫu Harvard, đồng thời tạm đưa cả những tài liệu Australia khác từng được gán Kronosaurus vào nhóm đó. Họ cũng xem lại mẫu nổi tiếng trước kia mang tên Kronosaurus boyacensis ở Colombia, và đặt nó vào chi Monquirasaurus."
+    },
+    {
+      "id": "l026",
+      "chapter": "c06",
+      "start": 384.0960416666667,
+      "end": 402.11252083333335,
+      "text": "Năm sau, danh sách có chú giải về động vật bốn chi đại Trung Sinh Australia của Poropat và đồng nghiệp bàn lại cách phân loại này. Họ lưu ý mẫu Harvard có phần tái dựng khó kiểm chứng, nên giới hạn Eiectus longmani ở hai mẫu Harvard trong khi chờ đánh giá kỹ hơn. Các hóa thạch trẻ hơn ở Australia có thể cần được phân biệt."
+    },
+    {
+      "id": "l027",
+      "chapter": "c06",
+      "start": 402.52791666666667,
+      "end": 420.05241666666666,
+      "text": "Danh sách đó cũng nhắc đến mẫu QM F18827, có sọ và hàm dưới còn liên kết, kèm một số phần xương khác. Đây là ứng viên mẫu định danh thay thế cho Kronosaurus được đề xuất, chứ chưa phải mẫu thay thế được chính thức xác lập vào thời điểm bài báo. Không nên tự đổi một tên đang tranh luận thành sự thật không còn bất đồng."
+    },
+    {
+      "id": "l028",
+      "chapter": "c07",
+      "start": 422.05241666666666,
+      "end": 433.27785416666666,
+      "text": "Có nhiều con số được nhắc đến khi tìm hiểu Kronosaurus. Bảo tàng Australia đưa khoảng ước tính tám đến mười mét; một bài của Bảo tàng Queensland năm hai nghìn không trăm mười tám mô tả khả năng đạt tới mười một mét."
+    },
+    {
+      "id": "l029",
+      "chapter": "c07",
+      "start": 433.69325,
+      "end": 446.68477083333335,
+      "text": "Còn mười hai phẩy tám mét là độ dài của một bộ trưng bày có thêm vật liệu phục dựng. Nó không thể được đặt ngang với hai ước tính trên như một mẫu hóa thạch nguyên vẹn lớn hơn. Việc xác định con vật mang tên nào còn có thể tác động đến phép tổng hợp dữ liệu kích thước."
+    },
+    {
+      "id": "l030",
+      "chapter": "c07",
+      "start": 447.10016666666667,
+      "end": 463.03391666666664,
+      "text": "Giả sử bạn có một chiếc sọ lớn nhưng không còn toàn bộ cột sống. Để suy ra tổng chiều dài, cần biết phần đầu chiếm bao nhiêu phần của cơ thể trong các mẫu có thể so sánh. Nếu tỷ lệ đó thay đổi giữa loài, nhóm tuổi hoặc giữa các cách tái dựng, kết quả ước tính sẽ thay đổi theo. Đó là một phép tính có giả định."
+    },
+    {
+      "id": "l031",
+      "chapter": "c07",
+      "start": 463.4493125,
+      "end": 472.78710416666667,
+      "text": "Trong các cảnh quay, mốc chín mét chỉ là tỷ lệ danh định dùng để thiết kế mô hình. Nó không chứng minh cá thể nào có đúng kích thước đó. Điều đáng tin hơn là nói rõ giới hạn của con số."
+    },
+    {
+      "id": "l032",
+      "chapter": "c08",
+      "start": 474.78710416666667,
+      "end": 489.597125,
+      "text": "Quan sát từ phía trên, bạn sẽ thấy hai cặp chân chèo của một pliosaur. Các chi không đơn giản quạt nước như những chiếc mái chèo cứng. Sự thay đổi góc, pha chuyển động và dòng nước quanh cánh có thể tạo ra lực nâng và lực đẩy. Bốn chi có khả năng tương tác với dòng nước do những chi khác tạo ra."
+    },
+    {
+      "id": "l033",
+      "chapter": "c08",
+      "start": 490.0125208333333,
+      "end": 505.3672916666667,
+      "text": "Một thí nghiệm công bố năm hai nghìn không trăm mười bảy của Muscutt cùng đồng nghiệp sử dụng mô hình chân chèo để nghiên cứu cách bơi của plesiosaur. Nhóm nghiên cứu cho thấy sự phối hợp đúng pha có thể đem lại lợi ích cho chuyển động của cặp chi phía sau, thay vì coi bốn chân chèo là những bộ phận độc lập."
+    },
+    {
+      "id": "l034",
+      "chapter": "c08",
+      "start": 505.7826875,
+      "end": 515.5688958333334,
+      "text": "Kết quả thí nghiệm ấy giúp giải thích tại sao bốn chi có thể là một hệ thống vận động hiệu quả. Nó không cung cấp thước phim thật về Kronosaurus, cũng không xác lập tốc độ bơi tối đa của sinh vật."
+    },
+    {
+      "id": "l035",
+      "chapter": "c08",
+      "start": 515.9842916666666,
+      "end": 531.8819791666666,
+      "text": "Cảnh quay trong phim sử dụng chuyển động theo pha khác nhau của hai cặp chân chèo, thân uốn nhẹ và đuôi thuôn. Đó là một giả thuyết động học đơn giản, không phải kết quả mô phỏng thủy động lực riêng cho loài. Khi nhìn thấy con vật lượn, hãy chú ý cách thân đổi hướng và phân biệt hiệu ứng camera với tốc độ thật trong môi trường cổ."
+    },
+    {
+      "id": "l036",
+      "chapter": "c09",
+      "start": 533.8819791666666,
+      "end": 549.1185416666667,
+      "text": "Một chiếc đầu lớn và răng hình nón gợi ý khả năng bắt giữ con mồi. Bảo tàng Queensland đề cập những hóa thạch ở miền tây Queensland từng được giải thích là chứa tàn tích bữa ăn của rùa biển và bò sát biển cổ dài. Đây là một dạng chứng cứ thú vị về thức ăn, nhưng còn cần xác định mẫu và cách gán tên."
+    },
+    {
+      "id": "l037",
+      "chapter": "c09",
+      "start": 549.5339375,
+      "end": 563.6095625,
+      "text": "Khi tìm thấy xương của hai sinh vật ở gần nhau, không thể ngay lập tức kết luận một con đã ăn con kia. Vị trí tương đối, tình trạng mảnh xương, sự lắng đọng và dấu vết bề mặt đều cung cấp thông tin. Một số bằng chứng có thể phù hợp với việc ăn xác hơn là một cuộc săn chủ động."
+    },
+    {
+      "id": "l038",
+      "chapter": "c09",
+      "start": 564.0249583333333,
+      "end": 578.9364583333333,
+      "text": "Trong biển cổ có cá, động vật có vỏ và nhiều dạng bò sát. Hình thái răng lớn của pliosaur cho phép đặt giả thuyết về cách giữ hoặc làm tổn thương con mồi, nhưng không chứng minh thực đơn cố định. Nơi sinh sống, nguồn thức ăn sẵn có và kích cỡ cơ thể cũng ảnh hưởng tới cơ hội kiếm ăn."
+    },
+    {
+      "id": "l039",
+      "chapter": "c09",
+      "start": 579.3518541666666,
+      "end": 594.3902083333334,
+      "text": "Vì không có dữ kiện trực tiếp về một lần săn cụ thể, bộ phim không tái hiện cảnh con vật tiêu diệt một loài nhất định như một sự kiện có thật. Âm thanh nước, nhạc và hình dáng bơi đều là sản phẩm tạo riêng cho phim. Ta có thể hình dung một hệ sinh thái mà vẫn giữ rõ ranh giới giữa bằng chứng và trí tưởng tượng."
+    },
+    {
+      "id": "l040",
+      "chapter": "c10",
+      "start": 596.3902083333334,
+      "end": 607.62575,
+      "text": "Một phát hiện về xương hàm ở vùng Boulia từng được Bảo tàng Queensland tiếp nhận để bổ sung bộ sưu tập. Các mảnh hàm cần bảo quản và tạo giá đỡ, nhằm vừa bảo vệ vật gốc vừa giúp người xem hiểu vị trí của những phần bị mất."
+    },
+    {
+      "id": "l041",
+      "chapter": "c10",
+      "start": 608.0411458333333,
+      "end": 623.5484166666666,
+      "text": "Trước một bộ xương trưng bày, hãy thử đặt ba câu hỏi. Phần nào là hóa thạch nguyên gốc? Phần nào là vật liệu hỗ trợ hoặc được bổ sung theo suy luận? Thông tin về mẫu và tuổi đá đến từ đâu? Những câu hỏi ấy giúp người xem thưởng thức hình ảnh sống động mà không nhầm lẫn giữa nghệ thuật trưng bày với dữ liệu nghiên cứu."
+    },
+    {
+      "id": "l042",
+      "chapter": "c10",
+      "start": 623.9638125,
+      "end": 636.7103125,
+      "text": "Các nhà nghiên cứu có thể dùng hình thái xương và các tài liệu lưu trữ để đối chiếu mẫu. Khi hai cách mô tả khác nhau, cần quay lại bản mô tả gốc, mẫu vật và lịch sử chỉnh sửa. Thường thì thông tin được bảo tồn không đủ để giải quyết câu hỏi ngay lập tức."
+    },
+    {
+      "id": "l043",
+      "chapter": "c10",
+      "start": 637.1257083333334,
+      "end": 652.6347708333333,
+      "text": "Mô hình ba chiều trong phim không sao chụp hiện vật bảo tàng. Nó sử dụng dáng pliosaur từ bộ tài sản minh họa của dự án. Mặt da, mắt, đường gân và các chi tiết răng được tạo bằng hình học thủ tục. Muốn phục dựng đến mức giải phẫu chính xác cần đối chiếu thêm mẫu, chuyên gia, các vùng khớp và tỷ lệ xương."
+    },
+    {
+      "id": "l044",
+      "chapter": "c11",
+      "start": 654.6347708333333,
+      "end": 667.9871458333333,
+      "text": "Chiếc đầu của một pliosaur mang nhiều thông tin hơn dáng vẻ đáng sợ của nó. Răng và hàm có thể giúp nghiên cứu chức năng ăn uống. Kết hợp các chi tiết ấy với tuổi của lớp đá, ta có thể hiểu rõ hơn về lịch sử các bò sát biển lớn từng sống ở Australia."
+    },
+    {
+      "id": "l045",
+      "chapter": "c11",
+      "start": 668.4025416666667,
+      "end": 683.6442916666666,
+      "text": "Song chiếc đầu không tự nói toàn bộ chiều dài, lực cắn hay tốc độ bơi của cơ thể. Đó là những câu hỏi cần thêm mẫu và phương pháp phù hợp. Mẫu gốc gắn với cái tên Kronosaurus không cung cấp tất cả đặc điểm cần thiết, vì vậy việc gán các mẫu hoàn chỉnh hơn vẫn là một câu chuyện khoa học cần theo dõi."
+    },
+    {
+      "id": "l046",
+      "chapter": "c11",
+      "start": 684.0596875,
+      "end": 695.445,
+      "text": "Các nghiên cứu năm hai nghìn không trăm hai mươi hai và hai nghìn không trăm hai mươi ba cho thấy tên gọi có thể được xem xét lại trong khi các hiện vật vẫn giữ nguyên. Mỗi cách phân loại cần lý lẽ và dữ liệu để người khác có thể kiểm tra."
+    },
+    {
+      "id": "l047",
+      "chapter": "c11",
+      "start": 695.8603958333333,
+      "end": 712.0000208333333,
+      "text": "Khi rời vùng biển tái dựng, hãy nhớ hình ảnh vô cùng lớn trên màn hình chỉ là minh họa. Những mảnh xương được lưu giữ ở bảo tàng mới là nơi câu chuyện bắt đầu. Chúng ta sẽ còn biết thêm nhiều điều khi tìm được hóa thạch mới, mô tả lại dữ liệu cũ và thử nghiệm những giả thuyết mới. Cảm ơn bạn đã cùng Bí Ẩn Đại Dương khám phá."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 61.63099166300003,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "card_00a",
+      "source": "card_00a",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "card_00b",
+      "source": "card_00b",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "dorsal0",
+      "source": "dorsal0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1799
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 1799,
+      "end_frame": 1859
+    },
+    {
+      "name": "chapter1",
+      "source": "shelf0",
+      "chapter": "c01",
+      "start_frame": 1859,
+      "end_frame": 1979
+    },
+    {
+      "name": "card_01a",
+      "source": "card_01a",
+      "chapter": "c01",
+      "start_frame": 1979,
+      "end_frame": 2219
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 2219,
+      "end_frame": 2459
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c01",
+      "start_frame": 2459,
+      "end_frame": 2699
+    },
+    {
+      "name": "card_01b",
+      "source": "card_01b",
+      "chapter": "c01",
+      "start_frame": 2699,
+      "end_frame": 2939
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c01",
+      "start_frame": 2939,
+      "end_frame": 3179
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 3179,
+      "end_frame": 3381
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 3381,
+      "end_frame": 3441
+    },
+    {
+      "name": "chapter2",
+      "source": "jaw1",
+      "chapter": "c02",
+      "start_frame": 3441,
+      "end_frame": 3561
+    },
+    {
+      "name": "card_02a",
+      "source": "card_02a",
+      "chapter": "c02",
+      "start_frame": 3561,
+      "end_frame": 3801
+    },
+    {
+      "name": "anatomy0",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 3801,
+      "end_frame": 4041
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c02",
+      "start_frame": 4041,
+      "end_frame": 4281
+    },
+    {
+      "name": "card_02b",
+      "source": "card_02b",
+      "chapter": "c02",
+      "start_frame": 4281,
+      "end_frame": 4521
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c02",
+      "start_frame": 4521,
+      "end_frame": 4761
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c02",
+      "start_frame": 4761,
+      "end_frame": 5001
+    },
+    {
+      "name": "anatomy0",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 5001,
+      "end_frame": 5126
+    },
+    {
+      "name": "chapter3",
+      "source": "anatomy1",
+      "chapter": "c03",
+      "start_frame": 5126,
+      "end_frame": 5246
+    },
+    {
+      "name": "card_03a",
+      "source": "card_03a",
+      "chapter": "c03",
+      "start_frame": 5246,
+      "end_frame": 5486
+    },
+    {
+      "name": "dorsal1",
+      "source": "dorsal1",
+      "chapter": "c03",
+      "start_frame": 5486,
+      "end_frame": 5726
+    },
+    {
+      "name": "fin0",
+      "source": "fin0",
+      "chapter": "c03",
+      "start_frame": 5726,
+      "end_frame": 5966
+    },
+    {
+      "name": "card_03b",
+      "source": "card_03b",
+      "chapter": "c03",
+      "start_frame": 5966,
+      "end_frame": 6206
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c03",
+      "start_frame": 6206,
+      "end_frame": 6446
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c03",
+      "start_frame": 6446,
+      "end_frame": 6686
+    },
+    {
+      "name": "dorsal1",
+      "source": "dorsal1",
+      "chapter": "c03",
+      "start_frame": 6686,
+      "end_frame": 6861
+    },
+    {
+      "name": "chapter4",
+      "source": "jaw3",
+      "chapter": "c04",
+      "start_frame": 6861,
+      "end_frame": 6981
+    },
+    {
+      "name": "card_04a",
+      "source": "card_04a",
+      "chapter": "c04",
+      "start_frame": 6981,
+      "end_frame": 7221
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c04",
+      "start_frame": 7221,
+      "end_frame": 7461
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c04",
+      "start_frame": 7461,
+      "end_frame": 7701
+    },
+    {
+      "name": "card_04b",
+      "source": "card_04b",
+      "chapter": "c04",
+      "start_frame": 7701,
+      "end_frame": 7941
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c04",
+      "start_frame": 7941,
+      "end_frame": 8181
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c04",
+      "start_frame": 8181,
+      "end_frame": 8421
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c04",
+      "start_frame": 8421,
+      "end_frame": 8615
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c04",
+      "start_frame": 8615,
+      "end_frame": 8675
+    },
+    {
+      "name": "chapter5",
+      "source": "side4",
+      "chapter": "c05",
+      "start_frame": 8675,
+      "end_frame": 8795
+    },
+    {
+      "name": "card_05a",
+      "source": "card_05a",
+      "chapter": "c05",
+      "start_frame": 8795,
+      "end_frame": 9035
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c05",
+      "start_frame": 9035,
+      "end_frame": 9275
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c05",
+      "start_frame": 9275,
+      "end_frame": 9515
+    },
+    {
+      "name": "card_05b",
+      "source": "card_05b",
+      "chapter": "c05",
+      "start_frame": 9515,
+      "end_frame": 9755
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c05",
+      "start_frame": 9755,
+      "end_frame": 9995
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c05",
+      "start_frame": 9995,
+      "end_frame": 10235
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c05",
+      "start_frame": 10235,
+      "end_frame": 10440
+    },
+    {
+      "name": "chapter6",
+      "source": "jaw5",
+      "chapter": "c06",
+      "start_frame": 10440,
+      "end_frame": 10560
+    },
+    {
+      "name": "card_06a",
+      "source": "card_06a",
+      "chapter": "c06",
+      "start_frame": 10560,
+      "end_frame": 10800
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c06",
+      "start_frame": 10800,
+      "end_frame": 11040
+    },
+    {
+      "name": "approach3",
+      "source": "approach3",
+      "chapter": "c06",
+      "start_frame": 11040,
+      "end_frame": 11280
+    },
+    {
+      "name": "card_06b",
+      "source": "card_06b",
+      "chapter": "c06",
+      "start_frame": 11280,
+      "end_frame": 11520
+    },
+    {
+      "name": "dorsal2",
+      "source": "dorsal2",
+      "chapter": "c06",
+      "start_frame": 11520,
+      "end_frame": 11760
+    },
+    {
+      "name": "reverse3",
+      "source": "reverse3",
+      "chapter": "c06",
+      "start_frame": 11760,
+      "end_frame": 12000
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c06",
+      "start_frame": 12000,
+      "end_frame": 12240
+    },
+    {
+      "name": "dorsal2",
+      "source": "dorsal2",
+      "chapter": "c06",
+      "start_frame": 12240,
+      "end_frame": 12480
+    },
+    {
+      "name": "jaw5",
+      "source": "jaw5",
+      "chapter": "c06",
+      "start_frame": 12480,
+      "end_frame": 12632
+    },
+    {
+      "name": "chapter7",
+      "source": "angle3",
+      "chapter": "c07",
+      "start_frame": 12632,
+      "end_frame": 12752
+    },
+    {
+      "name": "card_07a",
+      "source": "card_07a",
+      "chapter": "c07",
+      "start_frame": 12752,
+      "end_frame": 12992
+    },
+    {
+      "name": "side5",
+      "source": "side5",
+      "chapter": "c07",
+      "start_frame": 12992,
+      "end_frame": 13232
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c07",
+      "start_frame": 13232,
+      "end_frame": 13472
+    },
+    {
+      "name": "card_07b",
+      "source": "card_07b",
+      "chapter": "c07",
+      "start_frame": 13472,
+      "end_frame": 13712
+    },
+    {
+      "name": "anatomy4",
+      "source": "anatomy4",
+      "chapter": "c07",
+      "start_frame": 13712,
+      "end_frame": 13952
+    },
+    {
+      "name": "approach4",
+      "source": "approach4",
+      "chapter": "c07",
+      "start_frame": 13952,
+      "end_frame": 14154
+    },
+    {
+      "name": "side5",
+      "source": "side5",
+      "chapter": "c07",
+      "start_frame": 14154,
+      "end_frame": 14214
+    },
+    {
+      "name": "chapter8",
+      "source": "fin1",
+      "chapter": "c08",
+      "start_frame": 14214,
+      "end_frame": 14334
+    },
+    {
+      "name": "card_08a",
+      "source": "card_08a",
+      "chapter": "c08",
+      "start_frame": 14334,
+      "end_frame": 14574
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c08",
+      "start_frame": 14574,
+      "end_frame": 14814
+    },
+    {
+      "name": "dorsal3",
+      "source": "dorsal3",
+      "chapter": "c08",
+      "start_frame": 14814,
+      "end_frame": 15054
+    },
+    {
+      "name": "card_08b",
+      "source": "card_08b",
+      "chapter": "c08",
+      "start_frame": 15054,
+      "end_frame": 15294
+    },
+    {
+      "name": "fin3",
+      "source": "fin3",
+      "chapter": "c08",
+      "start_frame": 15294,
+      "end_frame": 15534
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c08",
+      "start_frame": 15534,
+      "end_frame": 15774
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c08",
+      "start_frame": 15774,
+      "end_frame": 15986
+    },
+    {
+      "name": "chapter9",
+      "source": "approach5",
+      "chapter": "c09",
+      "start_frame": 15986,
+      "end_frame": 16106
+    },
+    {
+      "name": "card_09a",
+      "source": "card_09a",
+      "chapter": "c09",
+      "start_frame": 16106,
+      "end_frame": 16346
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c09",
+      "start_frame": 16346,
+      "end_frame": 16586
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c09",
+      "start_frame": 16586,
+      "end_frame": 16826
+    },
+    {
+      "name": "card_09b",
+      "source": "card_09b",
+      "chapter": "c09",
+      "start_frame": 16826,
+      "end_frame": 17066
+    },
+    {
+      "name": "reverse4",
+      "source": "reverse4",
+      "chapter": "c09",
+      "start_frame": 17066,
+      "end_frame": 17306
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c09",
+      "start_frame": 17306,
+      "end_frame": 17546
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c09",
+      "start_frame": 17546,
+      "end_frame": 17786
+    },
+    {
+      "name": "reverse4",
+      "source": "reverse4",
+      "chapter": "c09",
+      "start_frame": 17786,
+      "end_frame": 17862
+    },
+    {
+      "name": "chapter10",
+      "source": "shelf4",
+      "chapter": "c10",
+      "start_frame": 17862,
+      "end_frame": 17982
+    },
+    {
+      "name": "card_10a",
+      "source": "card_10a",
+      "chapter": "c10",
+      "start_frame": 17982,
+      "end_frame": 18222
+    },
+    {
+      "name": "anatomy5",
+      "source": "anatomy5",
+      "chapter": "c10",
+      "start_frame": 18222,
+      "end_frame": 18462
+    },
+    {
+      "name": "shelf5",
+      "source": "shelf5",
+      "chapter": "c10",
+      "start_frame": 18462,
+      "end_frame": 18702
+    },
+    {
+      "name": "card_10b",
+      "source": "card_10b",
+      "chapter": "c10",
+      "start_frame": 18702,
+      "end_frame": 18942
+    },
+    {
+      "name": "dorsal4",
+      "source": "dorsal4",
+      "chapter": "c10",
+      "start_frame": 18942,
+      "end_frame": 19182
+    },
+    {
+      "name": "fin4",
+      "source": "fin4",
+      "chapter": "c10",
+      "start_frame": 19182,
+      "end_frame": 19422
+    },
+    {
+      "name": "anatomy5",
+      "source": "anatomy5",
+      "chapter": "c10",
+      "start_frame": 19422,
+      "end_frame": 19609
+    },
+    {
+      "name": "chapter11",
+      "source": "angle5",
+      "chapter": "c11",
+      "start_frame": 19609,
+      "end_frame": 19729
+    },
+    {
+      "name": "card_11a",
+      "source": "card_11a",
+      "chapter": "c11",
+      "start_frame": 19729,
+      "end_frame": 19969
+    },
+    {
+      "name": "reverse5",
+      "source": "reverse5",
+      "chapter": "c11",
+      "start_frame": 19969,
+      "end_frame": 20209
+    },
+    {
+      "name": "dorsal5",
+      "source": "dorsal5",
+      "chapter": "c11",
+      "start_frame": 20209,
+      "end_frame": 20449
+    },
+    {
+      "name": "card_11b",
+      "source": "card_11b",
+      "chapter": "c11",
+      "start_frame": 20449,
+      "end_frame": 20689
+    },
+    {
+      "name": "fin5",
+      "source": "fin5",
+      "chapter": "c11",
+      "start_frame": 20689,
+      "end_frame": 20929
+    },
+    {
+      "name": "tail5",
+      "source": "tail5",
+      "chapter": "c11",
+      "start_frame": 20929,
+      "end_frame": 21169
+    },
+    {
+      "name": "reverse5",
+      "source": "reverse5",
+      "chapter": "c11",
+      "start_frame": 21169,
+      "end_frame": 21409
+    },
+    {
+      "name": "fin5",
+      "source": "fin5",
+      "chapter": "c11",
+      "start_frame": 21409,
+      "end_frame": 21600
+    }
+  ],
+  "source_plates": [
+    "anatomy0",
+    "anatomy1",
+    "anatomy2",
+    "anatomy3",
+    "anatomy4",
+    "anatomy5",
+    "angle0",
+    "angle1",
+    "angle2",
+    "angle3",
+    "angle4",
+    "angle5",
+    "approach0",
+    "approach1",
+    "approach2",
+    "approach3",
+    "approach4",
+    "approach5",
+    "dorsal0",
+    "dorsal1",
+    "dorsal2",
+    "dorsal3",
+    "dorsal4",
+    "dorsal5",
+    "fin0",
+    "fin1",
+    "fin2",
+    "fin3",
+    "fin4",
+    "fin5",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "jaw5",
+    "reverse0",
+    "reverse1",
+    "reverse2",
+    "reverse3",
+    "reverse4",
+    "reverse5",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelf3",
+    "shelf4",
+    "shelf5",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "side4",
+    "side5",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "tail5"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

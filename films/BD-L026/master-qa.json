@@ -1,0 +1,138 @@
+{
+  "id": "BD-L026",
+  "title": "Kronosaurus và chiếc đầu của một pliosaur",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 720,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 21600,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.054525399475316,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "srt_cues": 183,
+  "srt_no_overlap": true,
+  "sha256": "394d8151eeb8dc0b6bbfe8e411972862b5c2ec4273750a1357c8a60708b88e9c",
+  "bytes": 187471566,
+  "mobile_sha256": "2fe7478965df631cf50475d19133a867cc68729ead308ab30ff8064d5d682912",
+  "mobile_bytes": 25916806,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 720.0,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51075319002,
+  "voice_run": 51075319222,
+  "edit_seconds": 344.71250984999995,
+  "shots": 102,
+  "distinct_motion_plates": 60,
+  "accepted_motion_plates": 60,
+  "limitations": "SV041 procedural hypothesis, nominal 9 m illustrative, not measured; elongated skull, short neck, two pairs of hydrofoil-like flippers with phase-shifted strokes, short tapering tail. Color, skin, exact teeth, proportions and biomechanics remain draft. Generalized Cretaceous water column/sediment, not measured habitat. No fossil scan or actual prey event. 8s plates may recur; Q06/editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.73,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.5,
+  "mobile_true_peak_dbtp": -2.1,
+  "master_duration": 720.0,
+  "srt_sha256": "5ea13c98ca2eb0c67c9de7e6c2ee50ef5165098d8a934ff6c7abe087db25b5a4",
+  "srt_bytes": 23919,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "3e78f1f4aa50ab81333334d229444f1c9dab62405160b2112a596083a18d57da",
+  "thumbnail_bytes": 127442,
+  "render_measured": {
+    "plates_rendered": 60,
+    "selected": 60,
+    "elapsed_sum_seconds": 657.3,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 657.3,
+  "voice_raw_seconds": 707.46,
+  "voice_worker_elapsed_sum_seconds": 333.4854462300002,
+  "audio_seconds": 720.0,
+  "audio_mix_internal_elapsed_seconds": 61.63099166300003,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10592118957976626,
+  "raw_voice_pcm_max_peak": 0.999969482421875,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.7963306051587301,
+  "workflow_runs": [
+    {
+      "id": 51075319002,
+      "name": "BD-L026 Kronosaurus CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "26fefd5ad5b0edbdd400bbfb6f560f0f833284f4",
+      "wall_seconds": null,
+      "timing_note": "Connector lacks actual workflow elapsed timing"
+    },
+    {
+      "id": 51075319222,
+      "name": "BD-L026 narration film 29",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "26fefd5ad5b0edbdd400bbfb6f560f0f833284f4",
+      "wall_seconds": null,
+      "timing_note": "Sum of measured voice worker elapsed 333.485 s; not workflow wall"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 657.3,
+  "artifacts_size_sha256_crc_verified": 14,
+  "local_qa_history": null,
+  "local_preencoded_motion": 0,
+  "local_preencode_motion_measured": null,
+  "local_preencoded_cards": 18,
+  "local_preencode_cards_measured": {
+    "real": 27.646,
+    "user": 195.209,
+    "sys": 7.63
+  },
+  "local_preencode_cards_label_fix_measured": null,
+  "local_mix_measured": {
+    "real": 63.606,
+    "user": 67.711,
+    "sys": 10.775
+  },
+  "local_edit_measured": {
+    "real": 344.928,
+    "user": 1689.296,
+    "sys": 75.734
+  },
+  "local_final_qa_measured": {
+    "real": 86.621,
+    "user": 151.08,
+    "sys": 18.182
+  },
+  "raw_voice_pcm_nonsilent_lines": 48,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 15435,
+    "sha256": "bf87ee61ab881ea8110751b454a2b96578f86739d7bd6712fb789448bebbf447"
+  },
+  "thumbnail_source": "jaw0 at 2.0 s",
+  "sampled_visual_review": {
+    "source_qa": "60/60 MKV source plates full error-fatal FFmpeg decode, 120 frames each at 960x540 15fps; 180 still samples (three per plate) reviewed across 10 shot families, all accepted for technical edit.",
+    "dark_luma_check": "Maximum 37/32640 pixels with luma <=19 at jaw3 frame 8: inspected actual frame, dark mouth/teeth not black horizon corruption; no sampled black-plane leak.",
+    "morphology": "General pliosaur procedural silhouette with large elongate head, short neck, stout trunk, two pairs of flippers (four visible in dorsal shots), tapered short tail. Teeth too uniform and gape sustained; skin, color, tooth count, exact proportions, biomechanics and species attribution remain illustrative; Q06/editorial HOLD.",
+    "content": "Research and narration distinguish historic referred fossils and estimates from 2022 proposal and 2023 reassessment; the named type and provisional neotype proposal are not treated as complete or formally settled. Original diagrams label hypothetical, not fossil scans. Five real sources in research/BD-L026.md.",
+    "graphics": "All 24 graphic card designs sampled, 18 original explainer diagrams plus 6 annotated CGI stills; all 24 cards appear in final timeline, no text clipping in samples. Small source footnotes on mobile require zoom on some devices.",
+    "master_visual": "12 representative chapter stills reviewed; 24 source graphics reviewed, 102 edit shots use all 60 unique plates and all 24 cards; motion plate durations <=8 seconds and some recur; master soft subtitle stream text matches SRT.",
+    "mobile_visual": "12 chapter-opening and 24 card stills (36 total) sampled from final 960x540 mobile; Vietnamese two-line-or-less subtitles visibly burn in bottom safe area when cues active, no title/footer collision in samples. Initial opening intentionally instrumental with no subtitle; compact type in some card source notes.",
+    "thumbnail": "Inspected JPEG preview at 720px, title and CGI label legible, open jaw clearly shown; final JPEG 1280x720 verified.",
+    "audio": "48 actual VieNeu TTS WAVs, non-silent signal checked; measured atempo 1.0545254, original synthesized ocean bed/SFX and ducking. Mobile loudness/true peak corrected via one audio-only remux and both final streams re-decoded. No audible listening, word-level sync review or physical iPhone playback/download test.",
+    "disposition": "TECHNICAL PASS / EDITORIAL HOLD: coarse procedural models, repeated 8s source plates, provisional taxonomy/shape, phonetics and full editorial playback pending. Not approved for publication."
+  }
+}

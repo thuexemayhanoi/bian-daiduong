@@ -1,0 +1,12 @@
+{
+  "source_qa": "60/60 MKV source plates full error-fatal FFmpeg decode, 120 frames each at 960x540 15fps; 180 still samples (three per plate) reviewed across 10 shot families, all accepted for technical edit.",
+  "dark_luma_check": "Maximum 37/32640 pixels with luma <=19 at jaw3 frame 8: inspected actual frame, dark mouth/teeth not black horizon corruption; no sampled black-plane leak.",
+  "morphology": "General pliosaur procedural silhouette with large elongate head, short neck, stout trunk, two pairs of flippers (four visible in dorsal shots), tapered short tail. Teeth too uniform and gape sustained; skin, color, tooth count, exact proportions, biomechanics and species attribution remain illustrative; Q06/editorial HOLD.",
+  "content": "Research and narration distinguish historic referred fossils and estimates from 2022 proposal and 2023 reassessment; the named type and provisional neotype proposal are not treated as complete or formally settled. Original diagrams label hypothetical, not fossil scans. Five real sources in research/BD-L026.md.",
+  "graphics": "All 24 graphic card designs sampled, 18 original explainer diagrams plus 6 annotated CGI stills; all 24 cards appear in final timeline, no text clipping in samples. Small source footnotes on mobile require zoom on some devices.",
+  "master_visual": "12 representative chapter stills reviewed; 24 source graphics reviewed, 102 edit shots use all 60 unique plates and all 24 cards; motion plate durations <=8 seconds and some recur; master soft subtitle stream text matches SRT.",
+  "mobile_visual": "12 chapter-opening and 24 card stills (36 total) sampled from final 960x540 mobile; Vietnamese two-line-or-less subtitles visibly burn in bottom safe area when cues active, no title/footer collision in samples. Initial opening intentionally instrumental with no subtitle; compact type in some card source notes.",
+  "thumbnail": "Inspected JPEG preview at 720px, title and CGI label legible, open jaw clearly shown; final JPEG 1280x720 verified.",
+  "audio": "48 actual VieNeu TTS WAVs, non-silent signal checked; measured atempo 1.0545254, original synthesized ocean bed/SFX and ducking. Mobile loudness/true peak corrected via one audio-only remux and both final streams re-decoded. No audible listening, word-level sync review or physical iPhone playback/download test.",
+  "disposition": "TECHNICAL PASS / EDITORIAL HOLD: coarse procedural models, repeated 8s source plates, provisional taxonomy/shape, phonetics and full editorial playback pending. Not approved for publication."
+}
