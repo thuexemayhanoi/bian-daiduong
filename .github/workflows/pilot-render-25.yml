@@ -1,0 +1,58 @@
+name: BD-L022 Mosasaurus CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-25.yml','films/BD-L022/stage.html','films/BD-L022/render-plates.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L022-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: hero, shots: 'hero0 hero1 hero2 hero3'}
+          - {part: side, shots: 'side0 side1 side2 side3'}
+          - {part: jaw, shots: 'jaw0 jaw1 jaw2 jaw3'}
+          - {part: tail, shots: 'tail0 tail1 tail2 tail3'}
+          - {part: fins, shots: 'fins0 fins1 fins2 fins3'}
+          - {part: dive, shots: 'dive0 dive1 dive2 dive3'}
+          - {part: glide, shots: 'glide0 glide1 glide2 glide3'}
+          - {part: shelf, shots: 'shelf0 shelf1 shelf2 shelf3'}
+          - {part: surface, shots: 'surface0 surface1 surface2 surface3'}
+          - {part: wide, shots: 'wide0 wide1 wide2 wide3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV037 and BC029 plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L022/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L022-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
+

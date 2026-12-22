@@ -1,0 +1,121 @@
+{
+  "id": "BD-L022",
+  "title": "Mosasaurus: Kẻ săn mồi của đại dương cuối kỷ Phấn Trắng",
+  "duration_seconds": 540,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bóng dài trong đại dương cổ",
+      "source_sequence": [
+        "hero0",
+        "side0",
+        "card_intro",
+        "glide0",
+        "hero1",
+        "card_recon",
+        "wide0",
+        "dive0"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Bò sát biển, không phải khủng long",
+      "source_sequence": [
+        "side1",
+        "card_taxonomy",
+        "jaw0",
+        "card_species",
+        "hero2",
+        "fins0",
+        "side2",
+        "card_revision"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Hóa thạch kể câu chuyện nào?",
+      "source_sequence": [
+        "jaw1",
+        "card_fossils",
+        "jaw2",
+        "card_evidence",
+        "fins1",
+        "side3",
+        "card_recon",
+        "shelf0"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Đuôi và bốn chiếc vây",
+      "source_sequence": [
+        "tail0",
+        "card_tail",
+        "fins2",
+        "tail1",
+        "card_locomotion",
+        "dive1",
+        "surface0",
+        "tail2",
+        "fins3"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Kích thước: phép đo hay ước lượng?",
+      "source_sequence": [
+        "hero3",
+        "card_scale",
+        "glide1",
+        "card_estimate",
+        "wide1",
+        "card_ratio",
+        "wide2",
+        "tail3"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Hàm răng và bằng chứng về thức ăn",
+      "source_sequence": [
+        "jaw3",
+        "card_jaw",
+        "card_wear",
+        "glide2",
+        "card_diet",
+        "dive2",
+        "shelf1",
+        "surface1"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Biển Phấn Trắng không chỉ có một kẻ săn mồi",
+      "source_sequence": [
+        "shelf2",
+        "card_sea",
+        "wide3",
+        "card_groups",
+        "shelf3",
+        "glide3",
+        "surface2",
+        "card_ecology"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Ranh giới sáu mươi sáu triệu năm",
+      "source_sequence": [
+        "surface3",
+        "card_boundary",
+        "dive3",
+        "card_impact",
+        "card_acid",
+        "hero0",
+        "card_sources",
+        "wide0"
+      ]
+    }
+  ],
+  "visuals": "SV037 + BC029, 40 original CPU CGI plates at 960x540 15fps. Nominal 10m, proportions, soft tissue and movement illustrative. No footage, no observed attack. Original diagrams distinguish evidence and inference. HOLD."
+}

@@ -1,0 +1,222 @@
+{
+  "id": "BD-L022",
+  "title": "Mosasaurus: Kẻ săn mồi của đại dương cuối kỷ Phấn Trắng",
+  "voice": "Thiện Minh",
+  "status": "HOLD biên tập",
+  "chapters": {
+    "c00": "Bóng dài trong đại dương cổ",
+    "c01": "Bò sát biển, không phải khủng long",
+    "c02": "Hóa thạch kể câu chuyện nào?",
+    "c03": "Đuôi và bốn chiếc vây",
+    "c04": "Kích thước: phép đo hay ước lượng?",
+    "c05": "Hàm răng và bằng chứng về thức ăn",
+    "c06": "Biển Phấn Trắng không chỉ có một kẻ săn mồi",
+    "c07": "Ranh giới sáu mươi sáu triệu năm"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Hãy tưởng tượng một vùng biển tồn tại trước khi loài người xuất hiện hàng chục triệu năm. Một thân hình dài lướt qua vùng nước xanh, với bốn chiếc vây và một chiếc đuôi khỏe. Phía trước là hàm răng nhọn nằm trong chiếc sọ thuôn dài. Sinh vật này không phải cá mập, cũng không phải cá voi.",
+      "sub": "Hãy tưởng tượng một vùng biển tồn tại trước khi loài người xuất hiện hàng chục triệu năm. Một thân hình dài lướt qua vùng nước xanh, với bốn chiếc vây và một chiếc đuôi khỏe. Phía trước là hàm răng nhọn nằm trong chiếc sọ thuôn dài. Sinh vật này không phải cá mập, cũng không phải cá voi."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Đó là hình ảnh tái dựng của mô za xa rút, một chi bò sát biển đã tuyệt chủng. Những hóa thạch của nó đặt ra một câu hỏi rất thú vị. Điều gì có thể biến một dòng họ bò sát có tổ tiên sống trên cạn thành những kẻ săn mồi đáng gờm trong lòng đại dương?",
+      "sub": "Đó là hình ảnh tái dựng của Mosasaurus, một chi bò sát biển đã tuyệt chủng. Những hóa thạch của nó đặt ra một câu hỏi rất thú vị. Điều gì có thể biến một dòng họ bò sát có tổ tiên sống trên cạn thành những kẻ săn mồi đáng gờm trong lòng đại dương?"
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Trong tập phim này, chúng ta sẽ tìm hiểu xương sọ và răng, cách cơ thể thích nghi với nước, những bằng chứng về thức ăn và sự kiện làm biến mất dòng bò sát biển ấy. Hình ba chiều chỉ là minh họa dựa trên các đặc điểm đã nghiên cứu, không phải thước phim thực địa.",
+      "sub": "Trong tập phim này, chúng ta sẽ tìm hiểu xương sọ và răng, cách cơ thể thích nghi với nước, những bằng chứng về thức ăn và sự kiện làm biến mất dòng bò sát biển ấy. Hình ba chiều chỉ là minh họa dựa trên các đặc điểm đã nghiên cứu, không phải thước phim thực địa."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Một điểm quan trọng cần nhớ ngay từ đầu: mẫu tái dựng dài mười mét là mốc trình bày do người dựng chọn. Không có nghĩa mọi cá thể đều dài như thế. Khoa học phải làm việc từ những mảnh hóa thạch, và đôi khi câu trả lời tốt nhất là một khoảng ước lượng.",
+      "sub": "Một điểm quan trọng cần nhớ ngay từ đầu: mẫu tái dựng dài mười mét là mốc trình bày do người dựng chọn. Không có nghĩa mọi cá thể đều dài như thế. Khoa học phải làm việc từ những mảnh hóa thạch, và đôi khi câu trả lời tốt nhất là một khoảng ước lượng."
+    },
+    {
+      "id": "l004",
+      "ch": "c01",
+      "vo": "Tên mô za xa rút có nghĩa liên quan đến sông Mơ nơi phát hiện hóa thạch nổi tiếng tại châu Âu. Cái tên gợi lên hình ảnh quái vật biển. Tuy vậy, nó thuộc nhóm bò sát có vảy, cùng nhánh lớn với thằn lằn và rắn hiện đại, không nằm trong nhóm khủng long.",
+      "sub": "Tên Mosasaurus có nghĩa liên quan đến sông Meuse nơi phát hiện hóa thạch nổi tiếng tại châu Âu. Cái tên gợi lên hình ảnh quái vật biển. Tuy vậy, nó thuộc nhóm bò sát có vảy, cùng nhánh lớn với thằn lằn và rắn hiện đại, không nằm trong nhóm khủng long."
+    },
+    {
+      "id": "l005",
+      "ch": "c01",
+      "vo": "Cần phân biệt tên của một chi với tên của cả một họ. Mô za xa rút là tên chi, còn họ mô za xau bao gồm nhiều chi và loài khác nhau. Chúng khác nhau về kích thước, hình dáng mõm, cấu trúc răng và các cách khai thác thức ăn trong nước.",
+      "sub": "Cần phân biệt tên của một chi với tên của cả một họ. Mosasaurus là tên chi, còn họ mosasaur bao gồm nhiều chi và loài khác nhau. Chúng khác nhau về kích thước, hình dáng mõm, cấu trúc răng và các cách khai thác thức ăn trong nước."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Loài được dùng làm ví dụ trong tập là mô za xa rút hốp man ni ai. Các nhà cổ sinh học đã phải kiểm tra lại cách phân loại chi này, vì trong lịch sử nhiều hóa thạch từng được gán vào cùng một tên rộng mặc dù không có đủ đặc điểm chung.",
+      "sub": "Loài được dùng làm ví dụ trong tập là Mosasaurus hoffmannii. Các nhà cổ sinh học đã phải kiểm tra lại cách phân loại chi này, vì trong lịch sử nhiều hóa thạch từng được gán vào cùng một tên rộng mặc dù không có đủ đặc điểm chung."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Một công trình của Sờ trít và Côn đu eo, công bố trực tuyến năm hai nghìn không trăm mười sáu, xem xét mẫu chuẩn và nhiều mẫu khác để mô tả lại loài. Nghiên cứu này nhấn mạnh rằng một chiếc răng lớn không tự động chứng minh nó thuộc về mô za xa rút.",
+      "sub": "Một công trình của Street và Caldwell, công bố trực tuyến năm hai nghìn không trăm mười sáu, xem xét mẫu chuẩn và nhiều mẫu khác để mô tả lại loài. Nghiên cứu này nhấn mạnh rằng một chiếc răng lớn không tự động chứng minh nó thuộc về Mosasaurus."
+    },
+    {
+      "id": "l008",
+      "ch": "c02",
+      "vo": "Hãy nhìn vào phần đầu của mô hình. Hình dạng xương sọ, cấu tạo hàm và vị trí những răng được bảo tồn là những đầu mối đặc biệt quan trọng. Mô mềm biến mất trong phần lớn quá trình hóa thạch, nên màu da, hình mắt và vẻ bên ngoài chỉ có thể được tái dựng có điều kiện.",
+      "sub": "Hãy nhìn vào phần đầu của mô hình. Hình dạng xương sọ, cấu tạo hàm và vị trí những răng được bảo tồn là những đầu mối đặc biệt quan trọng. Mô mềm biến mất trong phần lớn quá trình hóa thạch, nên màu da, hình mắt và vẻ bên ngoài chỉ có thể được tái dựng có điều kiện."
+    },
+    {
+      "id": "l009",
+      "ch": "c02",
+      "vo": "Bộ sưu tập trực tuyến của Viện Khoa học Tự nhiên Hoàng gia Bỉ lưu một nhóm mẫu vật từ tầng đá cuối kỷ Phấn Trắng ở vùng núi Xanh Pi e. Trong hồ sơ có sọ và hàm, một số đốt sống, xương sườn và những phần khác của bộ xương.",
+      "sub": "Bộ sưu tập trực tuyến của Viện Khoa học Tự nhiên Hoàng gia Bỉ lưu một nhóm mẫu vật từ tầng đá cuối kỷ Phấn Trắng ở vùng núi Saint Pierre. Trong hồ sơ có sọ và hàm, một số đốt sống, xương sườn và những phần khác của bộ xương."
+    },
+    {
+      "id": "l010",
+      "ch": "c02",
+      "vo": "Để nhận dạng một cá thể, các chuyên gia không chỉ nhìn kích thước. Họ so sánh cấu trúc chi tiết của xương, răng, các đường tiếp giáp giữa xương sọ và vị trí của nhiều bộ phận. Nếu mẫu không đủ hoàn chỉnh, mức độ chắc chắn của việc định danh cũng phải giảm theo.",
+      "sub": "Để nhận dạng một cá thể, các chuyên gia không chỉ nhìn kích thước. Họ so sánh cấu trúc chi tiết của xương, răng, các đường tiếp giáp giữa xương sọ và vị trí của nhiều bộ phận. Nếu mẫu không đủ hoàn chỉnh, mức độ chắc chắn của việc định danh cũng phải giảm theo."
+    },
+    {
+      "id": "l011",
+      "ch": "c02",
+      "vo": "Từ những phần cứng ấy, người dựng hình xây khối cơ thể có thể phù hợp. Nhưng giữa một xương thật và một bề mặt da có rất nhiều giả định. Chúng ta không biết chính xác màu của cá thể đã sống, vết sẹo trên da nó, hay từng cử động của nó trong suốt cuộc đời.",
+      "sub": "Từ những phần cứng ấy, người dựng hình xây khối cơ thể có thể phù hợp. Nhưng giữa một xương thật và một bề mặt da có rất nhiều giả định. Chúng ta không biết chính xác màu của cá thể đã sống, vết sẹo trên da nó, hay từng cử động của nó trong suốt cuộc đời."
+    },
+    {
+      "id": "l012",
+      "ch": "c03",
+      "vo": "Nhìn mô za xa rút từ phía bên, ta có thể thấy hình thể dài, phần thân thuôn và hai cặp chi đã biến đổi thành vây. Đó là thiết kế phù hợp với đời sống trong nước hơn chân đi bộ. Các chi có thể góp phần điều khiển hướng và giữ ổn định cơ thể khi bơi.",
+      "sub": "Nhìn Mosasaurus từ phía bên, ta có thể thấy hình thể dài, phần thân thuôn và hai cặp chi đã biến đổi thành vây. Đó là thiết kế phù hợp với đời sống trong nước hơn chân đi bộ. Các chi có thể góp phần điều khiển hướng và giữ ổn định cơ thể khi bơi."
+    },
+    {
+      "id": "l013",
+      "ch": "c03",
+      "vo": "Một phát hiện đặc biệt được công bố năm hai nghìn không trăm mười ba bởi Lin grên và cộng sự. Tại Gioóc Đan, một hóa thạch bò sát biển họ hàng thuộc giai đoạn cuối kỷ Phấn Trắng bảo tồn cả đường nét mô mềm của các vây và vây đuôi.",
+      "sub": "Một phát hiện đặc biệt được công bố năm hai nghìn không trăm mười ba bởi Lindgren và cộng sự. Tại Jordan, một hóa thạch bò sát biển họ hàng thuộc giai đoạn cuối kỷ Phấn Trắng bảo tồn cả đường nét mô mềm của các vây và vây đuôi."
+    },
+    {
+      "id": "l014",
+      "ch": "c03",
+      "vo": "Bằng chứng ấy cho thấy các mô za xau tiến hóa muộn có cấu trúc vây đuôi hai thùy, với vùng cuối cột sống cong về phía dưới. Chiếc đuôi không phải chỉ là một sợi dài không vây như nhiều hình minh họa cũ. Chúng có sự chuyên hóa đáng kể cho việc bơi trong nước.",
+      "sub": "Bằng chứng ấy cho thấy các mosasaur tiến hóa muộn có cấu trúc vây đuôi hai thùy, với vùng cuối cột sống cong về phía dưới. Chiếc đuôi không phải chỉ là một sợi dài không vây như nhiều hình minh họa cũ. Chúng có sự chuyên hóa đáng kể cho việc bơi trong nước."
+    },
+    {
+      "id": "l015",
+      "ch": "c03",
+      "vo": "Mẫu vật này thuộc một họ hàng, chứ không phải một mẫu mô za xa rút hốp man ni ai có mô mềm nguyên vẹn. Bởi vậy hình đuôi hai thùy trong phim là suy luận so sánh. Biên độ quẫy đuôi, nhịp vây và tốc độ bơi cũng chỉ là minh họa, không phải số đo thực tế.",
+      "sub": "Mẫu vật này thuộc một họ hàng, chứ không phải một mẫu Mosasaurus hoffmannii có mô mềm nguyên vẹn. Bởi vậy hình đuôi hai thùy trong phim là suy luận so sánh. Biên độ quẫy đuôi, nhịp vây và tốc độ bơi cũng chỉ là minh họa, không phải số đo thực tế."
+    },
+    {
+      "id": "l016",
+      "ch": "c03",
+      "vo": "Bò sát biển hít thở bằng phổi, khác với cá có mang. Việc thích nghi với nước không xóa nguồn gốc bò sát của chúng. Chúng cần tiếp cận không khí, nhưng từ bộ xương không thể suy ra chính xác một cá thể mất bao lâu cho mỗi lần bơi lặn.",
+      "sub": "Bò sát biển hít thở bằng phổi, khác với cá có mang. Việc thích nghi với nước không xóa nguồn gốc bò sát của chúng. Chúng cần tiếp cận không khí, nhưng từ bộ xương không thể suy ra chính xác một cá thể mất bao lâu cho mỗi lần bơi lặn."
+    },
+    {
+      "id": "l017",
+      "ch": "c04",
+      "vo": "Một trong những câu hỏi phổ biến nhất là mô za xa rút dài bao nhiêu. Câu trả lời phụ thuộc vào loài, tuổi của cá thể và mức độ hoàn chỉnh của mẫu hóa thạch. Một chiếc sọ hóa thạch không cung cấp trực tiếp chiều dài của phần thân và đuôi đã mất.",
+      "sub": "Một trong những câu hỏi phổ biến nhất là Mosasaurus dài bao nhiêu. Câu trả lời phụ thuộc vào loài, tuổi của cá thể và mức độ hoàn chỉnh của mẫu hóa thạch. Một chiếc sọ hóa thạch không cung cấp trực tiếp chiều dài của phần thân và đuôi đã mất."
+    },
+    {
+      "id": "l018",
+      "ch": "c04",
+      "vo": "Nghiên cứu do Gri gô ri ép công bố năm hai nghìn không trăm mười bốn mô tả một sọ không hoàn chỉnh tìm thấy tại Pen za, nước Nga. Chiều dài sọ phục dựng trên một phẩy bảy mét được dùng để ước tính cả cơ thể, dựa trên giả định về tỷ lệ giữa đầu và thân.",
+      "sub": "Nghiên cứu do Grigoriev công bố năm hai nghìn không trăm mười bốn mô tả một sọ không hoàn chỉnh tìm thấy tại Penza, nước Nga. Chiều dài sọ phục dựng trên một phẩy bảy mét được dùng để ước tính cả cơ thể, dựa trên giả định về tỷ lệ giữa đầu và thân."
+    },
+    {
+      "id": "l019",
+      "ch": "c04",
+      "vo": "Một phép ước tính khoảng mười bảy mét dựa trên tỷ lệ mười lần chiều dài sọ. Nhưng tỷ lệ giải phẫu không cố định cho mọi loài, và những nghiên cứu so sánh khác cũng xem xét tỷ lệ thấp hơn. Nếu hệ số thay đổi, kết quả của phép tính cũng đổi theo đáng kể.",
+      "sub": "Một phép ước tính khoảng mười bảy mét dựa trên tỷ lệ mười lần chiều dài sọ. Nhưng tỷ lệ giải phẫu không cố định cho mọi loài, và những nghiên cứu so sánh khác cũng xem xét tỷ lệ thấp hơn. Nếu hệ số thay đổi, kết quả của phép tính cũng đổi theo đáng kể."
+    },
+    {
+      "id": "l020",
+      "ch": "c04",
+      "vo": "Đó là lý do chúng tôi dùng thước minh họa mười mét cho mô hình, không dựng một cá thể dài mười bảy mét rồi tuyên bố nó chính là cá thể Pen za. Số đo trên mẫu vật, độ dài được phục dựng, và giới hạn lớn nhất của một loài là ba khái niệm khác nhau.",
+      "sub": "Đó là lý do chúng tôi dùng thước minh họa mười mét cho mô hình, không dựng một cá thể dài mười bảy mét rồi tuyên bố nó chính là cá thể Penza. Số đo trên mẫu vật, độ dài được phục dựng, và giới hạn lớn nhất của một loài là ba khái niệm khác nhau."
+    },
+    {
+      "id": "l021",
+      "ch": "c05",
+      "vo": "Một hàm khỏe với các răng nhọn có thể giúp giữ và xử lý con mồi. Những phần hàm và răng hóa thạch cho thấy các mô za xau lớn có cấu tạo phù hợp với vai trò săn mồi. Nhưng nếu chỉ nhìn vào một hàm răng thì không thể viết chính xác thực đơn của một cá thể.",
+      "sub": "Một hàm khỏe với các răng nhọn có thể giúp giữ và xử lý con mồi. Những phần hàm và răng hóa thạch cho thấy các mosasaur lớn có cấu tạo phù hợp với vai trò săn mồi. Nhưng nếu chỉ nhìn vào một hàm răng thì không thể viết chính xác thực đơn của một cá thể."
+    },
+    {
+      "id": "l022",
+      "ch": "c05",
+      "vo": "Năm hai nghìn không trăm hai mươi ba, một nhóm nghiên cứu công bố phân tích ba chiều các vết mòn cực nhỏ trên răng mô za xau từ vùng Hà Lan và Bỉ ngày nay. Những vết mòn được so sánh với dấu vết trên răng các bò sát sống hiện đại có chế độ ăn đã biết.",
+      "sub": "Năm hai nghìn không trăm hai mươi ba, một nhóm nghiên cứu công bố phân tích ba chiều các vết mòn cực nhỏ trên răng mosasaur từ vùng Hà Lan và Bỉ ngày nay. Những vết mòn được so sánh với dấu vết trên răng các bò sát sống hiện đại có chế độ ăn đã biết."
+    },
+    {
+      "id": "l023",
+      "ch": "c05",
+      "vo": "Kết quả cho thấy có sự khác biệt về kiểu thức ăn khả dĩ giữa các nhóm, nhưng không chia chúng thành những thực đơn hoàn toàn tách biệt. Mô za xa rút hốp man ni ai phân bố khá rộng trong không gian so sánh của nghiên cứu. Số lượng mẫu còn nhỏ, nên cần thêm dữ liệu.",
+      "sub": "Kết quả cho thấy có sự khác biệt về kiểu thức ăn khả dĩ giữa các nhóm, nhưng không chia chúng thành những thực đơn hoàn toàn tách biệt. Mosasaurus hoffmannii phân bố khá rộng trong không gian so sánh của nghiên cứu. Số lượng mẫu còn nhỏ, nên cần thêm dữ liệu."
+    },
+    {
+      "id": "l024",
+      "ch": "c05",
+      "vo": "Vì vậy khả năng ăn cá lớn hoặc động vật biển khác là hợp lý với hình thái và sinh thái của chúng. Không thể kể rằng mọi cá thể luôn săn một loài mồi nhất định, hay dựng một cảnh cắn cụ thể rồi khẳng định đó là hành vi đã được chứng kiến. Cảnh hàm ở đây chỉ minh họa giải phẫu.",
+      "sub": "Vì vậy khả năng ăn cá lớn hoặc động vật biển khác là hợp lý với hình thái và sinh thái của chúng. Không thể kể rằng mọi cá thể luôn săn một loài mồi nhất định, hay dựng một cảnh cắn cụ thể rồi khẳng định đó là hành vi đã được chứng kiến. Cảnh hàm ở đây chỉ minh họa giải phẫu."
+    },
+    {
+      "id": "l025",
+      "ch": "c06",
+      "vo": "Vào cuối kỷ Phấn Trắng, các biển nông và vùng nước khơi tạo nên nhiều môi trường sống khác nhau. Những tầng đá ở vùng Ma xtrích ngày nay bảo tồn số lượng lớn dấu tích động vật biển. Có cả những mô za xau kích thước khác nhau, không phải chỉ một dạng khổng lồ duy nhất.",
+      "sub": "Vào cuối kỷ Phấn Trắng, các biển nông và vùng nước khơi tạo nên nhiều môi trường sống khác nhau. Những tầng đá ở vùng Maastricht ngày nay bảo tồn số lượng lớn dấu tích động vật biển. Có cả những mosasaur kích thước khác nhau, không phải chỉ một dạng khổng lồ duy nhất."
+    },
+    {
+      "id": "l026",
+      "ch": "c06",
+      "vo": "Nghiên cứu vết mòn răng vừa nhắc đến xem xét năm nhóm loài từ các tầng đá khoảng sáu mươi tám đến sáu mươi sáu triệu năm trước. Một nhóm có kích thước chỉ vài mét, trong khi nhóm khác lớn hơn nhiều. Điều đó cho thấy sự đa dạng đáng kể trong cùng hệ sinh thái cổ.",
+      "sub": "Nghiên cứu vết mòn răng vừa nhắc đến xem xét năm nhóm loài từ các tầng đá khoảng sáu mươi tám đến sáu mươi sáu triệu năm trước. Một nhóm có kích thước chỉ vài mét, trong khi nhóm khác lớn hơn nhiều. Điều đó cho thấy sự đa dạng đáng kể trong cùng hệ sinh thái cổ."
+    },
+    {
+      "id": "l027",
+      "ch": "c06",
+      "vo": "Hình biển trong phim là bối cảnh tái dựng chung, có nền đá và hình xoắn đại diện cho vỏ động vật biển thời đó. Đó không phải ảnh chính xác của một vùng biển cụ thể, không có phép đo độ sâu, và không khẳng định mọi sinh vật đã sống cạnh nhau tại một thời điểm.",
+      "sub": "Hình biển trong phim là bối cảnh tái dựng chung, có nền đá và hình xoắn đại diện cho vỏ động vật biển thời đó. Đó không phải ảnh chính xác của một vùng biển cụ thể, không có phép đo độ sâu, và không khẳng định mọi sinh vật đã sống cạnh nhau tại một thời điểm."
+    },
+    {
+      "id": "l028",
+      "ch": "c06",
+      "vo": "Một kẻ săn mồi lớn không thể tồn tại nếu không có một hệ sinh thái cung cấp thức ăn. Sinh vật nhỏ, cá và các động vật biển khác đều là một phần của mạng lưới năng lượng. Những hóa thạch khác nhau giúp ta ghép lại từng phần của bức tranh ấy, dù không bao giờ đầy đủ.",
+      "sub": "Một kẻ săn mồi lớn không thể tồn tại nếu không có một hệ sinh thái cung cấp thức ăn. Sinh vật nhỏ, cá và các động vật biển khác đều là một phần của mạng lưới năng lượng. Những hóa thạch khác nhau giúp ta ghép lại từng phần của bức tranh ấy, dù không bao giờ đầy đủ."
+    },
+    {
+      "id": "l029",
+      "ch": "c07",
+      "vo": "Đến khoảng sáu mươi sáu triệu năm trước, lịch sử Trái Đất bước qua ranh giới Phấn Trắng và Cổ Cận. Dấu vết địa chất và hố va chạm Chích xu lúc ở Mê hi cô cho thấy một vụ va chạm tiểu hành tinh cực lớn liên quan đến sự kiện tuyệt chủng hàng loạt.",
+      "sub": "Đến khoảng sáu mươi sáu triệu năm trước, lịch sử Trái Đất bước qua ranh giới Phấn Trắng và Cổ Cận. Dấu vết địa chất và hố va chạm Chicxulub ở Mexico cho thấy một vụ va chạm tiểu hành tinh cực lớn liên quan đến sự kiện tuyệt chủng hàng loạt."
+    },
+    {
+      "id": "l030",
+      "ch": "c07",
+      "vo": "Ánh sáng suy giảm, biến đổi môi trường và những xáo trộn trong chuỗi thức ăn có thể tác động mạnh đến các hệ sinh thái biển. Phân tích đồng vị bo được công bố năm hai nghìn không trăm mười chín còn hỗ trợ bằng chứng về sự axit hóa đại dương nhanh sau vụ va chạm.",
+      "sub": "Ánh sáng suy giảm, biến đổi môi trường và những xáo trộn trong chuỗi thức ăn có thể tác động mạnh đến các hệ sinh thái biển. Phân tích đồng vị bo được công bố năm hai nghìn không trăm mười chín còn hỗ trợ bằng chứng về sự axit hóa đại dương nhanh sau vụ va chạm."
+    },
+    {
+      "id": "l031",
+      "ch": "c07",
+      "vo": "Điều đó không có nghĩa mọi cá thể mô za xa rút cùng chết trong một giờ, hoặc ta biết chính xác nguyên nhân trực tiếp của từng cái chết. Hồ sơ địa chất thể hiện sự biến mất của dòng bò sát biển này vào cuối kỷ Phấn Trắng, trong một quá trình khủng hoảng sinh thái quy mô toàn cầu.",
+      "sub": "Điều đó không có nghĩa mọi cá thể Mosasaurus cùng chết trong một giờ, hoặc ta biết chính xác nguyên nhân trực tiếp của từng cái chết. Hồ sơ địa chất thể hiện sự biến mất của dòng bò sát biển này vào cuối kỷ Phấn Trắng, trong một quá trình khủng hoảng sinh thái quy mô toàn cầu."
+    },
+    {
+      "id": "l032",
+      "ch": "c07",
+      "vo": "Những bộ sọ từng khiến người xem ngỡ ngàng ở châu Âu đã giúp định hình nhận thức rằng thế giới sinh vật có thể thay đổi sâu sắc qua thời gian. Chúng là bằng chứng của những sinh vật có thật, không phải quái vật trong truyện kể hay những nhân vật do điện ảnh sáng tạo.",
+      "sub": "Những bộ sọ từng khiến người xem ngỡ ngàng ở châu Âu đã giúp định hình nhận thức rằng thế giới sinh vật có thể thay đổi sâu sắc qua thời gian. Chúng là bằng chứng của những sinh vật có thật, không phải quái vật trong truyện kể hay những nhân vật do điện ảnh sáng tạo."
+    },
+    {
+      "id": "l033",
+      "ch": "c07",
+      "vo": "Mô za xa rút có thể không bao giờ được nhìn thấy đang bơi trong một đại dương sống nữa. Nhưng từ răng, đốt sống, hình dạng vây của họ hàng và đá trầm tích, khoa học vẫn có thể tìm hiểu thế giới của nó. Mỗi phát hiện mới giúp thay đổi bức tranh, đồng thời cũng nhắc ta giữ sự khiêm tốn trước những điều chưa biết.",
+      "sub": "Mosasaurus có thể không bao giờ được nhìn thấy đang bơi trong một đại dương sống nữa. Nhưng từ răng, đốt sống, hình dạng vây của họ hàng và đá trầm tích, khoa học vẫn có thể tìm hiểu thế giới của nó. Mỗi phát hiện mới giúp thay đổi bức tranh, đồng thời cũng nhắc ta giữ sự khiêm tốn trước những điều chưa biết."
+    }
+  ]
+}
