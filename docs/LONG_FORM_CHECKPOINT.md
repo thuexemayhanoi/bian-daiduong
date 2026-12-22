@@ -533,3 +533,6 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 
 - At 19:40 ICT eight recovery groups verified (angle, anatomy, reverse, tail, shelf, approach, dorsal, jaw): 8 ZIPs exact bytes/digests/CRC, 40 distinct MKVs and 120 JPGs; all 120 images sampled visually, no former horizon black polygon seen; four flippers visible in dorsal view, jaw closeups intentionally crop rear body. Original side and recovery fin remain in dependency-install step; do not rerender either active group. Preencoded 40 received plates locally with consistent output settings; measured real 54.571s, user 384.513s, sys 18.956s, no final master/mobile yet. Reuse these clips; await exact two other groups; no next film. Lock retained, unchanged release count 27/100.
+
+
+- At 19:45 ICT original job 157641921674 (side) is terminal CANCELLED during dependency installation, before render step (skipped), run 51056600544 terminal FAILURE, exact artifact list empty. Recovery fin is now rendering in run 51058788317 (do not touch). Atomic side-only recovery permitted after verified terminal status and absent artifact. New push workflow `.github/workflows/pilot-render-28-side.yml`, only side0..4 MKVs/JPGs, refreshed dependencies, independent concurrency; no MP4. No rerender of any previously validated group; retain lock.

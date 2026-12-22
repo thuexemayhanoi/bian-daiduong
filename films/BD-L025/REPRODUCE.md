@@ -23,3 +23,6 @@ Original render 51056600544 failed nine partitions at stale APT libsndfile1 404 
 Preencode 14 diagram cards (including quantitative-chart label fixes) from current source, then reuse. Measured logs are stored in QA; original preencode-card-fix.log is only the actual label-fix elapsed time; do not invent these timings in a later fresh recovery.
 
 Optional at partial recovery: `python films/BD-L025/preencode_motion.py angle anatomy reverse tail shelf approach dorsal jaw` once those exact groups are verified and visual samples reviewed. Local actual 40-source preencode logged in preencode-motion.log; never fabricate timing on later recovery.
+
+
+- At 19:45 ICT original job 157641921674 (side) is terminal CANCELLED during dependency installation, before render step (skipped), run 51056600544 terminal FAILURE, exact artifact list empty. Recovery fin is now rendering in run 51058788317 (do not touch). Atomic side-only recovery permitted after verified terminal status and absent artifact. New push workflow `.github/workflows/pilot-render-28-side.yml`, only side0..4 MKVs/JPGs, refreshed dependencies, independent concurrency; no MP4. No rerender of any previously validated group; retain lock.
