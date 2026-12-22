@@ -1,0 +1,150 @@
+{
+  "runs": [
+    {
+      "id": 51088061897,
+      "name": "BD-L027 plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cf6330b14e5ade4aea393e0731c64404fa441c32",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing; per plate logs supply measured elapsed"
+    },
+    {
+      "id": 51088062077,
+      "name": "BD-L027 voice",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cf6330b14e5ade4aea393e0731c64404fa441c32",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing; voice-part logs supply measured elapsed"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L027-jaw",
+      "id": 17559985916,
+      "run_id": 51088061897,
+      "size_bytes": 9145620,
+      "sha256": "95a126b914304bb0ea5b62009f96b0016e8c077259c0615b0561288bd5d64c8e",
+      "expires_at": "2026-12-29T14:55:03Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-fin",
+      "id": 17559947121,
+      "run_id": 51088061897,
+      "size_bytes": 10239664,
+      "sha256": "6306d8021da0389b7cbfbb417332f62266d9e0da8671a3e8be7103d4a06f8045",
+      "expires_at": "2026-12-29T14:55:09Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-side",
+      "id": 17560505443,
+      "run_id": 51088061897,
+      "size_bytes": 7594001,
+      "sha256": "f940efc72e053c45736a2e5b1f23fbb5f37fff0d604d9c5d2919cba134cce822",
+      "expires_at": "2026-12-29T14:55:29Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-tail",
+      "id": 17559766537,
+      "run_id": 51088061897,
+      "size_bytes": 8943635,
+      "sha256": "a1c2eb2ddd3d02698141f2c5e9d485592fe9748fa80ca0bb392f8d57b7dee703",
+      "expires_at": "2026-12-29T14:55:26Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-dorsal",
+      "id": 17558378432,
+      "run_id": 51088061897,
+      "size_bytes": 9805866,
+      "sha256": "5b04261ee6e29cae206e5bc3e2fa58c463a5c30f82e46aa380f3f0b0ff83effa",
+      "expires_at": "2026-12-29T14:55:32Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-anatomy",
+      "id": 17557959173,
+      "run_id": 51088061897,
+      "size_bytes": 9437773,
+      "sha256": "6a31deaec1f62bbfe99617610a5fcbf3a7725d81e99056ed3d8dae00a99eb49c",
+      "expires_at": "2026-12-29T14:55:18Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-reverse",
+      "id": 17557789258,
+      "run_id": 51088061897,
+      "size_bytes": 7813474,
+      "sha256": "9e12bf66f5abc2ccfa8157c8cdb7a73be9f787414dc1270d4badff8d31caeded",
+      "expires_at": "2026-12-29T14:55:29Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-shelf",
+      "id": 17559551900,
+      "run_id": 51088061897,
+      "size_bytes": 15438259,
+      "sha256": "a0b54cc68e7b09e44f077defeb6b36f4c0b87b443fe5bbf70dfe582e63c46fff",
+      "expires_at": "2026-12-29T14:56:16Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-angle",
+      "id": 17558098930,
+      "run_id": 51088061897,
+      "size_bytes": 8195827,
+      "sha256": "2e9acf3959c07ae999f3b03824372517aa7adce89db11a350ba6549bb3495a95",
+      "expires_at": "2026-12-29T14:55:40Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-voice-1",
+      "id": 17560320414,
+      "run_id": 51088062077,
+      "size_bytes": 13924750,
+      "sha256": "95b6b6b8870aa6f2ef0774e9926e04d62a16df5f8310544e12ed14f2a17098b7",
+      "expires_at": "2026-12-29T14:56:09Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-voice-0",
+      "id": 17560275574,
+      "run_id": 51088062077,
+      "size_bytes": 14342037,
+      "sha256": "b05af407632ffac2bd23a4d018a76a99f48662791232f3386c5c6a257eb10a68",
+      "expires_at": "2026-12-29T14:56:19Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-voice-2",
+      "id": 17558927708,
+      "run_id": 51088062077,
+      "size_bytes": 14278441,
+      "sha256": "31284de302245954eab0618a3c02e26fa2afaab8c0eaf8a1137c42a780a6ec05",
+      "expires_at": "2026-12-29T14:56:07Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-voice-3",
+      "id": 17558778006,
+      "run_id": 51088062077,
+      "size_bytes": 14523940,
+      "sha256": "2607f74f45783a99ff1fbd33c0ccae480876af08ed22a376ba235452d2c79053",
+      "expires_at": "2026-12-29T14:56:33Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L027-approach",
+      "id": 17558948095,
+      "run_id": 51088061897,
+      "size_bytes": 7078620,
+      "sha256": "ed259f9dc2f802cf2cd06156dee70eb2a5a33e4999067e509759242853634223",
+      "expires_at": "2026-12-29T14:59:07Z",
+      "verified": true
+    }
+  ]
+}

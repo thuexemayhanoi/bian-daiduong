@@ -1,0 +1,362 @@
+[
+  {
+    "name": "anatomy0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "anatomy1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "anatomy2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "anatomy3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "anatomy4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "anatomy5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "angle5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "approach5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "dorsal5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "fin5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "jaw0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "jaw1",
+    "frames": 120,
+    "black_luma_pixels_max": 1,
+    "frame_at_max": 79
+  },
+  {
+    "name": "jaw2",
+    "frames": 120,
+    "black_luma_pixels_max": 1,
+    "frame_at_max": 9
+  },
+  {
+    "name": "jaw3",
+    "frames": 120,
+    "black_luma_pixels_max": 1,
+    "frame_at_max": 0
+  },
+  {
+    "name": "jaw4",
+    "frames": 120,
+    "black_luma_pixels_max": 1,
+    "frame_at_max": 0
+  },
+  {
+    "name": "jaw5",
+    "frames": 120,
+    "black_luma_pixels_max": 1,
+    "frame_at_max": 5
+  },
+  {
+    "name": "reverse0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "reverse1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "reverse2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "reverse3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "reverse4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "reverse5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "shelf5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "side5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail0",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail1",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail2",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail3",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail4",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  },
+  {
+    "name": "tail5",
+    "frames": 120,
+    "black_luma_pixels_max": 0,
+    "frame_at_max": 0
+  }
+]
