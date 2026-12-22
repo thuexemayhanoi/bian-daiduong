@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TÁI DỰNG CGI · không phải sơ đồ khai quật",
   "classification": "TÁI DỰNG CGI",
-  "version": "qa-3",
+  "version": "qa-dot-foundation-contact",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "pavlopetri",
+    "foundationStyle": "seated-stones",
     "seed": 70045,
     "background": "#388483",
     "colors": [

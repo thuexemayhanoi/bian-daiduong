@@ -226,6 +226,23 @@ export function buildSetDraft(def) {
     if(p==='pavlopetri'){
       const shades=['#9e9675','#86866c','#a4a089','#999277'];
       const footprints=[[-5,-4,5.8,4.2,.082],[3,-5,5.6,4.6,.05],[-5.8,3,4.4,5,.14],[4.1,3,5.5,4.0,.09],[1.6,8.1,3.4,3.3,.17]];
+      const seated=d.foundationStyle==='seated-stones';
+      sediment.name='BC009 sediment';
+      const ray=new T.Raycaster(),at=new T.Vector3(),origin=new T.Vector3();
+      const up=new T.Vector3(0,1,0),down=new T.Vector3(0,-1,0);
+      function anchor(stone,name,sink){
+        stone.name=name;
+        if(!seated)return;
+        stone.updateWorldMatrix(true,false);sediment.updateWorldMatrix(true,false);
+        at.setFromMatrixPosition(stone.matrixWorld);
+        ray.set(origin.set(at.x,2,at.z),down);
+        const surface=ray.intersectObject(sediment,false)[0];
+        ray.set(origin.set(at.x,-2,at.z),up);
+        const foot=ray.intersectObject(stone,false)[0];
+        if(!surface||!foot)throw Error('BC009 missing contact ray');
+        // Parents have yaw only; the vertical correction is valid in local space.
+        stone.position.y+=surface.point.y-foot.point.y-sink;
+      }
       function wall(x,z,len,a,g,omit){
         const n=Math.ceil(len/.74), d0=len/n;
         for(let i=0;i<n;i++){
@@ -236,6 +253,7 @@ export function buildSetDraft(def) {
             const xx=x+d*Math.cos(a)-ofs*Math.sin(a)+jitter(.12),yy=h*.34+jitter(.06),zz=z+d*Math.sin(a)+ofs*Math.cos(a)+jitter(.102), w=d0*(.49+R()*.111), depth=.182+R()*.083;
             const deb=(i+k*3)%5===0?box(shades[(i+k)%shades.length],xx,yy,zz,w*1.48,h*1.24,depth*1.54,g):rock(shades[(i+k)%shades.length],xx,yy,zz,w,h*.77,depth,g);
             deb.rotation.set(jitter(.092),a+jitter(.22),jitter(.135));
+            anchor(deb,'BC009 wall stone',.038);
           }
         }
       }
@@ -244,7 +262,11 @@ export function buildSetDraft(def) {
         wall(0,-l*.5,w,0,g,false);wall(0,l*.5,w,0,g,true);wall(-w*.5,0,l,Math.PI*.5,g,false);wall(w*.5,0,l,Math.PI*.5,g,false);
         if(x>0)wall(0,.15,w*.97,0,g,true);
       }
-      for(let i=0;i<48;i++){const d=-13+i*.5;rock(shades[i%4],Math.sin(d*.23)*.46+jitter(1.05),-.014,d,.11+R()*.27,.043+R()*.055,.19+R()*.22);}
+      for(let i=0;i<48;i++){
+        const d=-13+i*.5;
+        const step=rock(shades[i%4],Math.sin(d*.23)*.46+jitter(1.05),-.014,d,.11+R()*.27,.043+R()*.055,.19+R()*.22);
+        anchor(step,'BC009 path stone',.018);
+      }
     }
     if(p==='baiae'){
       // BC010: generic geometric tessellation, chipped border; not the surviving Baiae mosaic pattern.
