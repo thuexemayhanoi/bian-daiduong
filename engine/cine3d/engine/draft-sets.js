@@ -381,19 +381,36 @@ export function buildSetDraft(def) {
         let z=-10.4+k*.81,h=.33+R()*.29;const u=box(stone[k%4],x+jitter(.41),.11+h*.28,z,.89,.37,.77);u.rotation.set(jitter(.16),jitter(.32),jitter(.12));
         if(k%3!==0)rock(stone[(k+2)%4],x+jitter(.19),h*.73,z,.49,.15+R()*.15,.39+R()*.12);
       }
+      const weathered=d.anchorFinish==='weathered-rims';
+      const holes=[[0,.54,.16],[-.29,-.32,.126],[.31,-.29,.125]];
       function anchor(x,z,a,s){
         const pts=[[0,1.14],[.29,.77],[.85,-.40],[.65,-.64],[-.67,-.67],[-.78,-.43],[-.32,.81]];
         const sh=new T.Shape();pts.forEach((j,i)=>i?sh.lineTo(...j):sh.moveTo(...j));sh.closePath();
-        for(const [u,v,r] of [[0,.54,.16],[-.29,-.32,.126],[.31,-.29,.125]]){
+        for(const [u,v,r] of holes){
           const slot=new T.Path();slot.absellipse(u,v,r,r*.83,0,Math.PI*2,true);sh.holes.push(slot);
         }
-        const geo=new T.ExtrudeGeometry(sh,{depth:.18,steps:1,bevelEnabled:true,bevelSize:.035,bevelThickness:.025,bevelSegments:1,curveSegments:9});
+        const geo=new T.ExtrudeGeometry(sh,{depth:.18,steps:1,bevelEnabled:true,bevelSize:weathered?.052:.035,bevelThickness:weathered?.041:.025,bevelSegments:weathered?3:1,curveSegments:9});
         geo.rotateX(-Math.PI/2);const g=group(x,.026,z);g.rotation.y=a;g.scale.setScalar(s);
         const a0=geo.attributes.position;
+        const rgb=weathered?new Float32Array(a0.count*3):null;
+        const gray=new T.Color(stone[0]), ochre=new T.Color('#9a8264'), c=new T.Color();
         for(let i=0;i<a0.count;i++){
-          const x=a0.getX(i),z=a0.getZ(i);a0.setY(i,a0.getY(i)+.022*Math.sin(4.3*x+z)*Math.sin(3*z));
+          const u=a0.getX(i),v=a0.getZ(i),h=a0.getY(i);
+          const scuff=weathered?.013*Math.sin(9.2*u+v*3.5+a)*Math.sin(7.9*v-u):0;
+          a0.setY(i,h+.022*Math.sin(4.3*u+v)*Math.sin(3*v)+scuff);
+          if(weathered){
+            // Muted patches and darker aperture walls; no material or age attribution.
+            const rough=.5+.30*Math.sin(11*u+3*v+a)+.19*Math.cos(8*v-2.1*u);
+            const rim=Math.min(...holes.map(([x0,z0,r])=>Math.abs(Math.hypot(u-x0,(v+z0)/.83)-r)));
+            const darken=.22*Math.exp(-rim*rim/.004)*(1-T.MathUtils.smoothstep(h,.05,.17));
+            c.copy(gray).lerp(ochre,.13+.44*rough).multiplyScalar(1-.19*rough-darken).toArray(rgb,3*i);
+          }
         }
-        geo.computeVertexNormals();mesh(geo,stone[0],0,.01,0,1,1,1,g);
+        if(rgb)geo.setAttribute('color',new T.BufferAttribute(rgb,3));
+        geo.computeVertexNormals();
+        const anchor=mesh(geo,stone[0],0,.01,0,1,1,1,g);
+        anchor.name='BC012 stone anchor';
+        if(weathered)anchor.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.97,side:T.DoubleSide});
       }
       for(const [x,z,a,s] of [[-.8,1.5,.34,1.15],[1.65,3.7,-.52,.84],[-2.05,5.1,1.41,.77]])anchor(x,z,a,s);
       for(let i=0;i<21;i++)rock(stone[i%4],jitter(13),.075,jitter(15)+1,.12+R()*.51,.07+R()*.18,.10+R()*.31);

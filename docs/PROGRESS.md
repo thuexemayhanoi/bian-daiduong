@@ -249,3 +249,6 @@
 
 ### Dot 22/12, lượt 09:30 · BC008 phiến lát
 - 85 phiến có góc sứt và gồ khác nhau, 85/85 lưới kín; giữ bố cục. 16.656 → 18.016 tam giác/góc. Xem ba góc và hai dãy 24 khung; lớp nền, tượng và ánh sáng còn nháp. [Bằng chứng](assets/BC008.md). API trả phí 0.
+
+### Dot 22/12, lượt 10:30 · BC012 neo đá
+- Bo mép và vành lỗ ba neo; 45/45 tia qua chín lỗ và ba tia đối chứng vẫn bị chắn. 10.968 → 12.432 tam giác/góc. Đã xem ba góc và hai dãy 24 khung; góc rộng, nền và bóng chưa đạt. [Bằng chứng](assets/BC012.md). API trả phí 0.
