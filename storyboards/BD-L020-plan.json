@@ -1,0 +1,151 @@
+{
+  "id": "BD-L020",
+  "title": "Cá quỷ đen: Bí mật sinh sản dưới biển sâu",
+  "duration_seconds": 660,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một chiếc đèn, hai cuộc tìm kiếm",
+      "source_sequence": [
+        "hero0",
+        "pair0",
+        "card_ident",
+        "male0",
+        "hero1",
+        "drift0",
+        "lure0",
+        "card_size",
+        "deep0"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Cùng một loài, hai hình dạng",
+      "source_sequence": [
+        "hero2",
+        "card_female",
+        "jaw0",
+        "male1",
+        "card_male",
+        "sense0",
+        "pair1",
+        "card_size",
+        "hero3"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Cột nước không có đường biên",
+      "source_sequence": [
+        "deep1",
+        "card_depth",
+        "drift1",
+        "card_light",
+        "deep2",
+        "drift2",
+        "hero0",
+        "apart0",
+        "deep3"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Chiếc đèn của con cái",
+      "source_sequence": [
+        "lure1",
+        "card_lure",
+        "jaw1",
+        "card_symbiont",
+        "prey0",
+        "lure2",
+        "card_prey",
+        "prey1",
+        "jaw2",
+        "lure3"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Hành trình riêng của con đực",
+      "source_sequence": [
+        "male2",
+        "card_sense",
+        "sense1",
+        "card_cues",
+        "sense2",
+        "male3",
+        "card_independent",
+        "sense3",
+        "drift3"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Cuộc gặp giữa hai cá thể",
+      "source_sequence": [
+        "pair2",
+        "card_pair",
+        "apart1",
+        "card_temp",
+        "pair3",
+        "card_modes",
+        "apart2",
+        "male1",
+        "hero1"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Vì sao không phải mọi cá cần câu đều hợp nhất?",
+      "source_sequence": [
+        "apart3",
+        "card_diversity",
+        "card_immune",
+        "pair0",
+        "card_evolution",
+        "card_modes",
+        "deep1",
+        "male3",
+        "hero2"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Từ mẫu vật đến quan sát sống",
+      "source_sequence": [
+        "deep3",
+        "card_survey",
+        "drift0",
+        "card_archive",
+        "hero3",
+        "card_limits",
+        "prey2",
+        "prey3",
+        "jaw3"
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "Điều bí ẩn vẫn còn",
+      "source_sequence": [
+        "apart1",
+        "card_question",
+        "lure3",
+        "card_sources",
+        "pair1",
+        "card_limits",
+        "drift3",
+        "card_temp",
+        "hero0"
+      ]
+    }
+  ],
+  "source_resolution": "540p15 CPU, 40 8-second MKV plates; exact edit from timeline",
+  "asset_bible": [
+    "SV001",
+    "SV020",
+    "BC004",
+    "SV067"
+  ],
+  "limitations": "Illustration, not measured behavior. Same-scale pair 12:2.5; no mating or attachment reenactment."
+}

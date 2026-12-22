@@ -1019,3 +1019,7 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 
 ## Phim 24 — BD-L020 — IN_PROGRESS (lượt 04/10, 22/12/2026 ICT)
 - Recovered preflight from HEAD 0e81b06ddc72dad570a248783c387b1b25e48c74. Drive list/create-folder/upload tools available again; #23 exact 5/5 verified same names/sizes, batch folders #21–23 only; #24 Library search no exact result. Prior run #23 render/voice SUCCESS, 14/14 artifacts valid, QA TECHNICAL PASS / HOLD, 0 queued/in_progress. Matrix blob b2f6aeef26ab605acccefc44c67c7ffc09a47a59 (workbook opened with identical Git blob), delivery JSON #24 BD-L020 — Cá quỷ đen: Bí mật sinh sản dưới biển sâu, 660s. Current 23/100, lô05 3/5. Acquire atomic lock #24 before production; no MP4 yet. No #25, workbook/150 Shorts unchanged, no MP4 Drive/GitHub, no YouTube.
+
+## 22/12/2026 ICT — AUTOPILOT lượt 04/10: BD-L020 in progress
+
+- IN_PROGRESS source 993d0f28f25082103b2fcddd206c374562bc1d50, film 24 only: render workflow 51015758340 / voice 51015758384 started. Source files, research, plan and recovery code now committed. Await completion, verify artifacts, inspect CGI, assemble & QA locally, Library master/mobile only, Drive sidecars exact 5. No completion increment, Matrix untouched. No duplicate render. API paid costs $0; render time pending measurement.
