@@ -1,0 +1,136 @@
+{
+  "runs": [
+    {
+      "id": 50994665408,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "269e3d1433a839b287f55182f6778d5f699eda36",
+      "started": "2026-12-22T06:53:43Z",
+      "updated": "2026-12-22T06:55:59Z",
+      "wall_seconds": 136
+    },
+    {
+      "id": 50994665342,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "269e3d1433a839b287f55182f6778d5f699eda36",
+      "started": "2026-12-22T06:53:43Z",
+      "updated": "2026-12-22T06:57:18Z",
+      "wall_seconds": 215
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L019-deep",
+      "id": 17520735083,
+      "size": 5882319,
+      "digest": "sha256:667521339db0405c5d1513864e4bdb55fa92890f21922617099afe769934edea",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-up",
+      "id": 17520675683,
+      "size": 10107444,
+      "digest": "sha256:d2728c241df46ea82fe13698280bf0939e0923f7194ca3228d14ffbf39ff34fd",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-prey",
+      "id": 17520610349,
+      "size": 5415682,
+      "digest": "sha256:b1d426555d39bef4c85c9fb70aa7aeace2ec0d9ee525eade5b4e5ab2d4addb3e",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-hero",
+      "id": 17520531480,
+      "size": 8051162,
+      "digest": "sha256:f60a953a89109a1dff04ed458fc9607dc0d97cefde251557d5e72773861ba0cd",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-night",
+      "id": 17520141597,
+      "size": 8038491,
+      "digest": "sha256:b6a7ed75c3f37c5c7c1cbb9feb78adbfdd68dea6d7d8d8846eb9db3364c27002",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-flank",
+      "id": 17520022446,
+      "size": 10546559,
+      "digest": "sha256:4f2aa59685d441db7867ae001c0a95d28025ac26264d905a09d1504830eeac10",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-belly",
+      "id": 17519799651,
+      "size": 7570308,
+      "digest": "sha256:59e499b4b1b31fe93c09adf7b6c9bf15b3320e2cb06ba92cc4eec2f0ee5254af",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-school",
+      "id": 17519758366,
+      "size": 9000643,
+      "digest": "sha256:8ea24de25ad74fdd203a1c6b5a9eb742aecfd6ef55c652f9474cf7494e7bb015",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-down",
+      "id": 17519633130,
+      "size": 10406262,
+      "digest": "sha256:cf435d530590bc5e0704941380c6e523ddd389f6df093bfd7c02102a03a3e2c6",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-eye",
+      "id": 17518689713,
+      "size": 10109494,
+      "digest": "sha256:7986fb158fc1d197965a106443cf626ac2ce180843128f5047869e236d2ec08a",
+      "run": 50994665408,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-voice-0",
+      "id": 17520492618,
+      "size": 14991232,
+      "digest": "sha256:dc34b4fd96545acce534c8c7315133174686c8d134212172571e5d57dcefe1dc",
+      "run": 50994665342,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-voice-2",
+      "id": 17519849272,
+      "size": 15544108,
+      "digest": "sha256:0482022ce68604e5e514ae9a80f3236e70d3ec3c7325f4fb0a55942b21c6a847",
+      "run": 50994665342,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-voice-1",
+      "id": 17519054581,
+      "size": 16753813,
+      "digest": "sha256:7c11957be5cf5c7daa27981a37d28f81a4a5cfa6b9605a63d6558acb3f7e5551",
+      "run": 50994665342,
+      "verified": true
+    },
+    {
+      "name": "BD-L019-voice-3",
+      "id": 17518724926,
+      "size": 16984511,
+      "digest": "sha256:86a3b99daab78a5df11cda3697eb0ec53682643e8e4cc7abcd4026702c4d6cc4",
+      "run": 50994665342,
+      "verified": true
+    }
+  ]
+}
