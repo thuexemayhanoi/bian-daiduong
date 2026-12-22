@@ -1,0 +1,163 @@
+{
+  "id": "BD-L025",
+  "film": 28,
+  "duration": 600,
+  "assets": [
+    "SV040",
+    "engine diffuse water column",
+    "generalized Jurassic sediment"
+  ],
+  "source": "CGI 960x540 15fps 8s MKV plates; master upscale and duplicate to 1080p30; 6m nominal illustrative rig, not specimen",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một con quái vật lớn đến đâu?",
+      "source_sequence": [
+        "angle0",
+        "card_intro",
+        "approach0",
+        "side0",
+        "card_evidence",
+        "dorsal0",
+        "jaw0",
+        "reverse0",
+        "angle1"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Biển Jura và dấu vết trong đá",
+      "source_sequence": [
+        "shelf0",
+        "card_site",
+        "shelf1",
+        "reverse1",
+        "card_clay",
+        "shelf2",
+        "side1",
+        "angle2",
+        "shelf3"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Một chiếc răng và tên khoa học",
+      "source_sequence": [
+        "anatomy0",
+        "card_tooth",
+        "jaw1",
+        "dorsal1",
+        "card_group",
+        "anatomy1",
+        "approach1",
+        "side2",
+        "jaw2"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Đọc bộ xương chưa nguyên vẹn",
+      "source_sequence": [
+        "side3",
+        "card_old",
+        "anatomy2",
+        "tail0",
+        "card_french",
+        "tail1",
+        "dorsal2",
+        "reverse2",
+        "shelf4"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Vì sao con số 25 mét nổi tiếng?",
+      "source_sequence": [
+        "angle3",
+        "card_tv",
+        "approach2",
+        "reverse3",
+        "card_identify",
+        "angle4",
+        "side4",
+        "jaw3",
+        "anatomy3"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Phép tính mới của năm 2026",
+      "source_sequence": [
+        "reverse4",
+        "card_2026",
+        "dorsal3",
+        "approach3",
+        "card_skull",
+        "anatomy4",
+        "jaw4",
+        "tail2",
+        "dorsal4"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Bốn chân chèo và một chiếc đuôi ngắn",
+      "source_sequence": [
+        "fin0",
+        "card_flippers",
+        "fin1",
+        "tail3",
+        "card_tank",
+        "fin2",
+        "fin3",
+        "tail4",
+        "fin4"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Chiếc đầu của một kẻ săn mồi",
+      "source_sequence": [
+        "jaw1",
+        "card_head",
+        "jaw0",
+        "angle3",
+        "card_bite",
+        "approach4",
+        "jaw3",
+        "jaw4",
+        "reverse4"
+      ]
+    },
+    {
+      "id": "c08",
+      "title": "Vị trí trong hệ sinh thái Oxford Clay",
+      "source_sequence": [
+        "shelf2",
+        "card_ecology",
+        "shelf4",
+        "side3",
+        "card_family",
+        "angle2",
+        "fin1",
+        "dorsal0",
+        "approach4"
+      ]
+    },
+    {
+      "id": "c09",
+      "title": "Khoa học thay đổi khi có thêm chứng cứ",
+      "source_sequence": [
+        "angle4",
+        "card_uncertain",
+        "anatomy3",
+        "tail2",
+        "card_sources",
+        "fin4",
+        "side4",
+        "dorsal4",
+        "reverse3"
+      ]
+    }
+  ]
+}

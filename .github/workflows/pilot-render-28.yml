@@ -1,0 +1,59 @@
+name: BD-L025 Liopleurodon CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-28.yml','films/BD-L025/stage.html','films/BD-L025/render.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L025-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: angle, shots: 'angle0 angle1 angle2 angle3 angle4'}
+          - {part: side, shots: 'side0 side1 side2 side3 side4'}
+          - {part: jaw, shots: 'jaw0 jaw1 jaw2 jaw3 jaw4'}
+          - {part: tail, shots: 'tail0 tail1 tail2 tail3 tail4'}
+          - {part: anatomy, shots: 'anatomy0 anatomy1 anatomy2 anatomy3 anatomy4'}
+          - {part: shelf, shots: 'shelf0 shelf1 shelf2 shelf3 shelf4'}
+          - {part: reverse, shots: 'reverse0 reverse1 reverse2 reverse3 reverse4'}
+          - {part: approach, shots: 'approach0 approach1 approach2 approach3 approach4'}
+          - {part: dorsal, shots: 'dorsal0 dorsal1 dorsal2 dorsal3 dorsal4'}
+          - {part: fin, shots: 'fin0 fin1 fin2 fin3 fin4'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV040 and generalized Jurassic sediment plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L025/render.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L025-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
+
+
