@@ -445,3 +445,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Research (13 sources), VO script 34 sections, storyboard and CGI stage ready. This source commit triggers 10 render workers (40 MKV 540p15 plates) and 4 offline CPU voice workers; recover from exact commit's workflow runs/artifacts, verify before edit. No MP4 artifacts. Local postproduction pending.
 
 - Workflow source 24b1b7adc145c235f12eb87c6ab6be28fc460990, render run 51027007284, voice run 51027007184; at latest status queued/in_progress, no duplicate launch. Recovery scripts and original diagrams/edit/metadata code saved; actual QA, delivery and Matrix updates pending.
+
+- Sampled initial source stills show small wide full-body composition, repeated side angles and limited visibility of far flippers. Add 8 genuinely new shot names (angle0–3/anatomy0–3) closer, oblique/overhead, gentler gape, using SV037; no duplicate renders or replacement of live jobs. Keep only visually accepted plates after review. All intermediate MKV, JPEG only.
