@@ -1,0 +1,288 @@
+{
+  "id": "BD-L016",
+  "title": "Sứa Atolla: Tín hiệu báo động giữa biển sâu",
+  "voice": "Thiện Minh",
+  "status": "research verified / editorial HOLD",
+  "chapters": {
+    "c00": "Vòng sáng trong bóng tối",
+    "c01": "Vùng nước không có nắng",
+    "c02": "Một chiếc đĩa sống",
+    "c03": "Xúc tu dài và con mồi",
+    "c04": "Nơi ánh sáng khởi phát",
+    "c05": "Làn sóng chạy quanh vành",
+    "c06": "Giả thuyết chuông báo động",
+    "c07": "Tín hiệu nhân tạo và giới hạn khoa học"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Một vòng sáng xanh xoay quanh chiếc chuông đỏ giữa biển sâu. Nó không bắt nguồn từ một chiếc đèn lặn. Một sinh vật nhỏ bé đang tự tạo ra ánh sáng. Liệu ánh sáng ấy có phải lời cầu cứu khi gặp nguy hiểm?",
+      "sub": "Một vòng sáng xanh xoay quanh chiếc chuông đỏ giữa biển sâu. Nó không bắt nguồn từ một chiếc đèn lặn. Một sinh vật nhỏ bé đang tự tạo ra ánh sáng. Liệu ánh sáng ấy có phải lời cầu cứu khi gặp nguy hiểm?"
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Sinh vật trong phim là sứa A-tô-la, thuộc nhóm sứa vương miện. Chúng ta sẽ tập trung vào dạng sứa có tên khoa học A-tô-la vy-vin-li, một trong những thành viên đã được nghiên cứu về phát quang.",
+      "sub": "Sinh vật trong phim là sứa Atolla, thuộc nhóm sứa vương miện. Chúng ta sẽ tập trung vào dạng sứa có tên khoa học Atolla wyvillei, một trong những thành viên đã được nghiên cứu về phát quang."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Có hai điều cần phân biệt ngay từ đầu. Các nhà khoa học đã ghi được những kiểu phát sáng phức tạp. Còn việc tín hiệu có giúp sứa thoát khỏi kẻ săn mồi hay không là một câu hỏi về chức năng của hành vi.",
+      "sub": "Có hai điều cần phân biệt ngay từ đầu. Các nhà khoa học đã ghi được những kiểu phát sáng phức tạp. Còn việc tín hiệu có giúp sứa thoát khỏi kẻ săn mồi hay không là một câu hỏi về chức năng của hành vi."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Nhìn từ phía trên, chiếc chuông giống một đĩa tròn, với vùng trung tâm sẫm màu và một rãnh bao quanh nó. Khi ánh sáng xuất hiện, nó không nhất thiết phủ cả thân sứa. Vùng ngoài rãnh mới là nơi những làn sáng biểu hiện rõ.",
+      "sub": "Nhìn từ phía trên, chiếc chuông giống một đĩa tròn, với vùng trung tâm sẫm màu và một rãnh bao quanh nó. Khi ánh sáng xuất hiện, nó không nhất thiết phủ cả thân sứa. Vùng ngoài rãnh mới là nơi những làn sáng biểu hiện rõ."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Những cảnh phát quang mà bạn sắp xem là mô phỏng chậm bằng đồ họa ba chiều. Chúng ta không sử dụng hình ảnh của một sự kiện tấn công có thật. Hãy tìm hiểu vì sao một con sứa lại mang vẻ tối màu như thế.",
+      "sub": "Những cảnh phát quang mà bạn sắp xem là mô phỏng chậm bằng đồ họa ba chiều. Chúng ta không sử dụng hình ảnh của một sự kiện tấn công có thật. Hãy tìm hiểu vì sao một con sứa lại mang vẻ tối màu như thế."
+    },
+    {
+      "id": "l005",
+      "ch": "c01",
+      "vo": "Ánh sáng mặt trời giảm dần khi truyền qua nước, do sự hấp thụ và tán xạ. Ở vùng sâu vài trăm mét, ánh sáng ban ngày yếu đi rõ rệt. Xuống sâu hơn, ánh sáng do sinh vật tạo ra có thể nổi bật trong nền tối.",
+      "sub": "Ánh sáng mặt trời giảm dần khi truyền qua nước, do sự hấp thụ và tán xạ. Ở vùng sâu vài trăm mét, ánh sáng ban ngày yếu đi rõ rệt. Xuống sâu hơn, ánh sáng do sinh vật tạo ra có thể nổi bật trong nền tối."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Theo viện nghiên cứu Em-ba-ri, các loài trong chi A-tô-la được ghi nhận trong cột nước, ở khoảng năm trăm đến năm nghìn mét. Chúng thường gặp ở tầng nửa đêm, nhưng khoảng này không phải ranh giới cố định của mọi loài.",
+      "sub": "Theo viện nghiên cứu MBARI, các loài trong chi Atolla được ghi nhận trong cột nước, ở khoảng năm trăm đến năm nghìn mét. Chúng thường gặp ở tầng nửa đêm, nhưng khoảng này không phải ranh giới cố định của mọi loài."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Không có một mặt đáy ngay dưới chiếc chuông trong tất cả lần quan sát. Sứa là động vật sống trong cột nước mở. Những hạt nhỏ trôi lơ lửng trong cảnh mô phỏng giúp chúng ta nhận biết chuyển động tương đối của nước và máy quay.",
+      "sub": "Không có một mặt đáy ngay dưới chiếc chuông trong tất cả lần quan sát. Sứa là động vật sống trong cột nước mở. Những hạt nhỏ trôi lơ lửng trong cảnh mô phỏng giúp chúng ta nhận biết chuyển động tương đối của nước và máy quay."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Dưới đèn quan sát, nhiều cá thể có màu đỏ sẫm. Trong vùng nước thiếu ánh đỏ, màu đó không hiện lên rực rỡ như ở mặt biển. Chiếc chuông có thể trở nên rất khó nhìn nếu không có nguồn sáng chiếu tới.",
+      "sub": "Dưới đèn quan sát, nhiều cá thể có màu đỏ sẫm. Trong vùng nước thiếu ánh đỏ, màu đó không hiện lên rực rỡ như ở mặt biển. Chiếc chuông có thể trở nên rất khó nhìn nếu không có nguồn sáng chiếu tới."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Một bức ảnh dưới đèn không luôn phản ánh màu mà một kẻ săn mồi nhìn thấy trong môi trường này. Do đó, phim chuyển giữa ánh sáng quan sát giả lập và cảnh tối để giải thích sự khác nhau giữa phản xạ và phát quang.",
+      "sub": "Một bức ảnh dưới đèn không luôn phản ánh màu mà một kẻ săn mồi nhìn thấy trong môi trường này. Do đó, phim chuyển giữa ánh sáng quan sát giả lập và cảnh tối để giải thích sự khác nhau giữa phản xạ và phát quang."
+    },
+    {
+      "id": "l010",
+      "ch": "c02",
+      "vo": "Đặc trưng của A-tô-la vy-vin-li là chuông khá dẹt, với vùng mô keo dày ở trung tâm và một rãnh vòng rõ ràng. Khác với chiếc mũ cao của sứa Pe-ri-fi-la, mẫu minh họa của chúng ta có dáng đĩa thấp.",
+      "sub": "Đặc trưng của Atolla wyvillei là chuông khá dẹt, với vùng mô keo dày ở trung tâm và một rãnh vòng rõ ràng. Khác với chiếc mũ cao của sứa Periphylla, mẫu minh họa của chúng ta có dáng đĩa thấp."
+    },
+    {
+      "id": "l011",
+      "ch": "c02",
+      "vo": "Theo mô tả phân loại của Na-tu-ra-lít, cá thể trưởng thành thường có bốn mươi bốn thùy nhỏ ở vành chuông. Xen giữa các chỗ gắn xúc tu là những cơ quan cảm giác. Số lượng và hình dạng có thể thay đổi giữa mẫu vật.",
+      "sub": "Theo mô tả phân loại của Naturalis, cá thể trưởng thành thường có bốn mươi bốn thùy nhỏ ở vành chuông. Xen giữa các chỗ gắn xúc tu là những cơ quan cảm giác. Số lượng và hình dạng có thể thay đổi giữa mẫu vật."
+    },
+    {
+      "id": "l012",
+      "ch": "c02",
+      "vo": "Một dạng thường được mô tả có hai mươi hai xúc tu và hai mươi hai cơ quan cảm giác xen kẽ. Trong số xúc tu đó, một chiếc dài nổi bật hơn những chiếc còn lại. Mô hình trong phim chọn đúng kiểu bố trí này.",
+      "sub": "Một dạng thường được mô tả có hai mươi hai xúc tu và hai mươi hai cơ quan cảm giác xen kẽ. Trong số xúc tu đó, một chiếc dài nổi bật hơn những chiếc còn lại. Mô hình trong phim chọn đúng kiểu bố trí này."
+    },
+    {
+      "id": "l013",
+      "ch": "c02",
+      "vo": "Phần trung tâm có khoang tiêu hóa sẫm màu, bên ngoài là mô keo. Các đường gờ và cấu trúc quanh vành tạo nên hình dáng vương miện. Sơ đồ giải phẫu chỉ giúp định vị, không thể hiện mọi lớp mô hoặc tỷ lệ mẫu thật.",
+      "sub": "Phần trung tâm có khoang tiêu hóa sẫm màu, bên ngoài là mô keo. Các đường gờ và cấu trúc quanh vành tạo nên hình dáng vương miện. Sơ đồ giải phẫu chỉ giúp định vị, không thể hiện mọi lớp mô hoặc tỷ lệ mẫu thật."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Con sứa di chuyển bằng những nhịp co của chuông. Những xúc tu không hoạt động giống các chân chèo độc lập. Nhịp co làm nước chuyển động, còn xúc tu uốn theo chuyển động của thân và dòng nước bao quanh.",
+      "sub": "Con sứa di chuyển bằng những nhịp co của chuông. Những xúc tu không hoạt động giống các chân chèo độc lập. Nhịp co làm nước chuyển động, còn xúc tu uốn theo chuyển động của thân và dòng nước bao quanh."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Máy quay ảo tiến gần vùng rãnh, đi vòng qua mặt bên rồi nhìn vào mặt dưới. Nhờ đó, chúng ta thấy chiếc xúc tu dài xuất phát từ vành chuông, không phải một phần đuôi hình thành ở chính giữa thân.",
+      "sub": "Máy quay ảo tiến gần vùng rãnh, đi vòng qua mặt bên rồi nhìn vào mặt dưới. Nhờ đó, chúng ta thấy chiếc xúc tu dài xuất phát từ vành chuông, không phải một phần đuôi hình thành ở chính giữa thân."
+    },
+    {
+      "id": "l016",
+      "ch": "c03",
+      "vo": "Với nhiều loài A-tô-la, xúc tu kéo dài có thể vươn xa gấp nhiều lần đường kính chuông. Em-ba-ri mô tả mức tới sáu lần trong tài liệu tổng quan về chi. Điều đó không có nghĩa mọi cá thể đều có đúng tỷ lệ ấy.",
+      "sub": "Với nhiều loài Atolla, xúc tu kéo dài có thể vươn xa gấp nhiều lần đường kính chuông. MBARI mô tả mức tới sáu lần trong tài liệu tổng quan về chi. Điều đó không có nghĩa mọi cá thể đều có đúng tỷ lệ ấy."
+    },
+    {
+      "id": "l017",
+      "ch": "c03",
+      "vo": "Các nhà nghiên cứu cho rằng xúc tu đặc biệt có thể tham gia vào việc bắt thức ăn. Thực đơn bao gồm những động vật nhỏ sống cùng cột nước như giáp xác và sinh vật phù du dạng keo, tùy điều kiện và loài.",
+      "sub": "Các nhà nghiên cứu cho rằng xúc tu đặc biệt có thể tham gia vào việc bắt thức ăn. Thực đơn bao gồm những động vật nhỏ sống cùng cột nước như giáp xác và sinh vật phù du dạng keo, tùy điều kiện và loài."
+    },
+    {
+      "id": "l018",
+      "ch": "c03",
+      "vo": "Hãy hình dung một vật nhỏ chạm phải xúc tu giữa dòng nước. Các tế bào chích ở xúc tu có thể giúp động vật thuộc ngành sứa giữ mồi. Tất nhiên, ta không thể dựa vào một cảnh mô phỏng để xác nhận một lần bắt mồi trong tự nhiên.",
+      "sub": "Hãy hình dung một vật nhỏ chạm phải xúc tu giữa dòng nước. Các tế bào chích ở xúc tu có thể giúp động vật thuộc ngành sứa giữ mồi. Tất nhiên, ta không thể dựa vào một cảnh mô phỏng để xác nhận một lần bắt mồi trong tự nhiên."
+    },
+    {
+      "id": "l019",
+      "ch": "c03",
+      "vo": "Các tập tính liên quan đến xúc tu dài vẫn còn những câu hỏi. Cấu trúc này cũng không phải đặc điểm có mặt trên mọi con sứa thuộc chi A-tô-la. Năm hai nghìn không trăm hai mươi hai, một nghiên cứu đã chỉ ra một ngoại lệ đáng chú ý.",
+      "sub": "Các tập tính liên quan đến xúc tu dài vẫn còn những câu hỏi. Cấu trúc này cũng không phải đặc điểm có mặt trên mọi con sứa thuộc chi Atolla. Năm hai nghìn không trăm hai mươi hai, một nghiên cứu đã chỉ ra một ngoại lệ đáng chú ý."
+    },
+    {
+      "id": "l020",
+      "ch": "c03",
+      "vo": "Các nhà khoa học Em-ba-ri mô tả loài A-tô-la rây-nôn-zi từ những mẫu vật ở Bắc Thái Bình Dương. Chúng khác về đặc điểm hình thái và phân tử, và không có chiếc xúc tu kéo dài điển hình thường dùng để nhận ra A-tô-la.",
+      "sub": "Các nhà khoa học MBARI mô tả loài Atolla reynoldsi từ những mẫu vật ở Bắc Thái Bình Dương. Chúng khác về đặc điểm hình thái và phân tử, và không có chiếc xúc tu kéo dài điển hình thường dùng để nhận ra Atolla."
+    },
+    {
+      "id": "l021",
+      "ch": "c03",
+      "vo": "Điều đó nhắc chúng ta rằng vẻ ngoài giống nhau không đủ để nhận diện loài. Phim chọn một dạng A-tô-la vy-vin-li, không trình bày hình ảnh đang xem như mẫu đại diện cho tất cả họ hàng của nó.",
+      "sub": "Điều đó nhắc chúng ta rằng vẻ ngoài giống nhau không đủ để nhận diện loài. Phim chọn một dạng Atolla wyvillei, không trình bày hình ảnh đang xem như mẫu đại diện cho tất cả họ hàng của nó."
+    },
+    {
+      "id": "l022",
+      "ch": "c04",
+      "vo": "Phát quang sinh học là cách một cơ thể sống tạo ánh sáng nhờ phản ứng hóa học. Nó khác ánh sáng chiếu vào bề mặt rồi phản xạ lại mắt hoặc máy quay. Trong biển sâu, sự khác biệt này rất quan trọng.",
+      "sub": "Phát quang sinh học là cách một cơ thể sống tạo ánh sáng nhờ phản ứng hóa học. Nó khác ánh sáng chiếu vào bề mặt rồi phản xạ lại mắt hoặc máy quay. Trong biển sâu, sự khác biệt này rất quan trọng."
+    },
+    {
+      "id": "l023",
+      "ch": "c04",
+      "vo": "Trong công trình công bố trực tuyến năm hai nghìn không trăm lẻ bốn, He-ring và Uy-đơ đã so sánh các phản ứng phát quang ở bảy loài sứa vương miện. Trong nhóm ấy, họ khảo sát mười bảy mẫu A-tô-la vy-vin-li.",
+      "sub": "Trong công trình công bố trực tuyến năm hai nghìn không trăm lẻ bốn, Herring và Widder đã so sánh các phản ứng phát quang ở bảy loài sứa vương miện. Trong nhóm ấy, họ khảo sát mười bảy mẫu Atolla wyvillei."
+    },
+    {
+      "id": "l024",
+      "ch": "c04",
+      "vo": "Nghiên cứu ghi nhận những điểm sáng xuất hiện tại chỗ và các sóng ánh sáng lan trên bề mặt mô. Đối với kích thích nhẹ, đôi khi vùng phát sáng ban đầu chỉ nhỏ và ngắn. Mức phản ứng thay đổi giữa từng mẫu và từng lần kích thích.",
+      "sub": "Nghiên cứu ghi nhận những điểm sáng xuất hiện tại chỗ và các sóng ánh sáng lan trên bề mặt mô. Đối với kích thích nhẹ, đôi khi vùng phát sáng ban đầu chỉ nhỏ và ngắn. Mức phản ứng thay đổi giữa từng mẫu và từng lần kích thích."
+    },
+    {
+      "id": "l025",
+      "ch": "c04",
+      "vo": "Một điểm đặc biệt là vùng nằm bên trong rãnh vòng của A-tô-la không có các tế bào phát quang như vùng ngoài. Dù vậy, kích thích vùng ấy vẫn có thể làm ánh sáng xuất hiện ở những nơi khác trên chuông.",
+      "sub": "Một điểm đặc biệt là vùng nằm bên trong rãnh vòng của Atolla không có các tế bào phát quang như vùng ngoài. Dù vậy, kích thích vùng ấy vẫn có thể làm ánh sáng xuất hiện ở những nơi khác trên chuông."
+    },
+    {
+      "id": "l026",
+      "ch": "c04",
+      "vo": "Hãy quan sát hình mô phỏng nhìn từ phía trên. Những điểm sáng xanh được tăng kích thước để đọc rõ trên điện thoại. Chúng chạy phía ngoài rãnh, gần chân xúc tu và thùy, trong khi vùng trung tâm vẫn tối.",
+      "sub": "Hãy quan sát hình mô phỏng nhìn từ phía trên. Những điểm sáng xanh được tăng kích thước để đọc rõ trên điện thoại. Chúng chạy phía ngoài rãnh, gần chân xúc tu và thùy, trong khi vùng trung tâm vẫn tối."
+    },
+    {
+      "id": "l027",
+      "ch": "c04",
+      "vo": "Đó không phải phép đo cường độ hay màu chính xác của một cá thể. Hình dựng cố ý kéo chậm diễn tiến để người xem phân biệt vị trí phát sáng. Chúng ta cũng không mô phỏng một chiếc xúc tu sáng như sợi đèn.",
+      "sub": "Đó không phải phép đo cường độ hay màu chính xác của một cá thể. Hình dựng cố ý kéo chậm diễn tiến để người xem phân biệt vị trí phát sáng. Chúng ta cũng không mô phỏng một chiếc xúc tu sáng như sợi đèn."
+    },
+    {
+      "id": "l028",
+      "ch": "c05",
+      "vo": "Hãy bắt đầu với một vùng nhỏ ở mép chuông. Trong thí nghiệm, khi vùng thùy chịu tác động, sóng sáng có thể lan vào phía rãnh và chân xúc tu. Tại đây, nó có thể chia ra thành hai hướng chạy quanh chuông.",
+      "sub": "Hãy bắt đầu với một vùng nhỏ ở mép chuông. Trong thí nghiệm, khi vùng thùy chịu tác động, sóng sáng có thể lan vào phía rãnh và chân xúc tu. Tại đây, nó có thể chia ra thành hai hướng chạy quanh chuông."
+    },
+    {
+      "id": "l029",
+      "ch": "c05",
+      "vo": "Nhìn từ trên cao, hai dải sáng có thể đi vòng theo hai chiều ngược nhau. Trong những trường hợp khác, ánh sáng đi theo một hướng hoặc xuất hiện nhiều sóng phức tạp. Kiểu phản ứng không giống một vòng đèn được bật tuần tự bằng máy.",
+      "sub": "Nhìn từ trên cao, hai dải sáng có thể đi vòng theo hai chiều ngược nhau. Trong những trường hợp khác, ánh sáng đi theo một hướng hoặc xuất hiện nhiều sóng phức tạp. Kiểu phản ứng không giống một vòng đèn được bật tuần tự bằng máy."
+    },
+    {
+      "id": "l030",
+      "ch": "c05",
+      "vo": "Các tác giả ghi nhận rằng qua chuỗi kích thích lặp lại, tốc độ lan của sóng thường giảm. Khi nghỉ, phản ứng có thể phục hồi phần nào. Đây là kết quả về động học của đáp ứng phát quang, không phải một quy luật đơn giản cho mọi cá thể.",
+      "sub": "Các tác giả ghi nhận rằng qua chuỗi kích thích lặp lại, tốc độ lan của sóng thường giảm. Khi nghỉ, phản ứng có thể phục hồi phần nào. Đây là kết quả về động học của đáp ứng phát quang, không phải một quy luật đơn giản cho mọi cá thể."
+    },
+    {
+      "id": "l031",
+      "ch": "c05",
+      "vo": "Nhịp co cơ thể và sự lan truyền ánh sáng cũng là hai quá trình khác nhau. Có thể thấy chúng xảy ra đồng thời, nhưng không thể kết luận mỗi nhịp bơi phải tạo ra một vòng sáng giống nhau. Cảnh bơi bình thường trong phim không bật tín hiệu liên tục.",
+      "sub": "Nhịp co cơ thể và sự lan truyền ánh sáng cũng là hai quá trình khác nhau. Có thể thấy chúng xảy ra đồng thời, nhưng không thể kết luận mỗi nhịp bơi phải tạo ra một vòng sáng giống nhau. Cảnh bơi bình thường trong phim không bật tín hiệu liên tục."
+    },
+    {
+      "id": "l032",
+      "ch": "c05",
+      "vo": "Sự phối hợp giữa một điểm kích thích và một dải ánh sáng rộng hơn khiến A-tô-la trở thành đối tượng rất thú vị. Chỉ một vùng nhỏ trên chiếc chuông có thể làm thay đổi hình ảnh của cả động vật trong bóng tối.",
+      "sub": "Sự phối hợp giữa một điểm kích thích và một dải ánh sáng rộng hơn khiến Atolla trở thành đối tượng rất thú vị. Chỉ một vùng nhỏ trên chiếc chuông có thể làm thay đổi hình ảnh của cả động vật trong bóng tối."
+    },
+    {
+      "id": "l033",
+      "ch": "c05",
+      "vo": "Vậy điều gì xảy ra khi con sứa bị một sinh vật khác tiếp cận? Chúng ta sẽ chuyển từ những đáp ứng đã quan sát được sang một giả thuyết về lợi ích tiến hóa của tín hiệu sáng.",
+      "sub": "Vậy điều gì xảy ra khi con sứa bị một sinh vật khác tiếp cận? Chúng ta sẽ chuyển từ những đáp ứng đã quan sát được sang một giả thuyết về lợi ích tiến hóa của tín hiệu sáng."
+    },
+    {
+      "id": "l034",
+      "ch": "c06",
+      "vo": "Hãy xét một tình huống có ba thành phần. Một con sứa bị sinh vật săn mồi phát hiện. Ánh sáng bất ngờ khiến sự kiện vốn diễn ra trong bóng tối trở nên đáng chú ý với những sinh vật khác ở gần đó.",
+      "sub": "Hãy xét một tình huống có ba thành phần. Một con sứa bị sinh vật săn mồi phát hiện. Ánh sáng bất ngờ khiến sự kiện vốn diễn ra trong bóng tối trở nên đáng chú ý với những sinh vật khác ở gần đó."
+    },
+    {
+      "id": "l035",
+      "ch": "c06",
+      "vo": "Nếu một kẻ săn mồi lớn hơn đến kiểm tra tín hiệu, sinh vật đang tấn công sứa có thể bị phân tâm hoặc phải rời đi. Con sứa khi ấy có thể có thêm một cơ hội thoát. Ý tưởng này thường được gọi là giả thuyết chuông báo động.",
+      "sub": "Nếu một kẻ săn mồi lớn hơn đến kiểm tra tín hiệu, sinh vật đang tấn công sứa có thể bị phân tâm hoặc phải rời đi. Con sứa khi ấy có thể có thêm một cơ hội thoát. Ý tưởng này thường được gọi là giả thuyết chuông báo động."
+    },
+    {
+      "id": "l036",
+      "ch": "c06",
+      "vo": "Đó là một cách giải thích có sức hấp dẫn, nhưng không phải mọi tín hiệu đều đưa đến kết quả có lợi. Kẻ săn mồi lớn hơn cũng có thể ăn sứa. Một tín hiệu có thể không thu hút ai, hoặc ảnh hưởng đến sinh vật theo một cách khác.",
+      "sub": "Đó là một cách giải thích có sức hấp dẫn, nhưng không phải mọi tín hiệu đều đưa đến kết quả có lợi. Kẻ săn mồi lớn hơn cũng có thể ăn sứa. Một tín hiệu có thể không thu hút ai, hoặc ảnh hưởng đến sinh vật theo một cách khác."
+    },
+    {
+      "id": "l037",
+      "ch": "c06",
+      "vo": "Vì vậy, sơ đồ ba thành phần trên màn hình dùng dấu hỏi ở kết quả cuối. Nó không tái hiện một cuộc tấn công được ghi hình. Cần những quan sát về phản ứng của sinh vật nhận tín hiệu, chứ không chỉ một hình ảnh chiếc chuông sáng.",
+      "sub": "Vì vậy, sơ đồ ba thành phần trên màn hình dùng dấu hỏi ở kết quả cuối. Nó không tái hiện một cuộc tấn công được ghi hình. Cần những quan sát về phản ứng của sinh vật nhận tín hiệu, chứ không chỉ một hình ảnh chiếc chuông sáng."
+    },
+    {
+      "id": "l038",
+      "ch": "c06",
+      "vo": "Một lợi ích khác được đề xuất cho ánh chớp là làm kẻ săn mồi bất ngờ hoặc gián đoạn hành động. Các chức năng này không nhất thiết loại trừ lẫn nhau, nhưng vẫn cần kiểm chứng trong điều kiện tự nhiên.",
+      "sub": "Một lợi ích khác được đề xuất cho ánh chớp là làm kẻ săn mồi bất ngờ hoặc gián đoạn hành động. Các chức năng này không nhất thiết loại trừ lẫn nhau, nhưng vẫn cần kiểm chứng trong điều kiện tự nhiên."
+    },
+    {
+      "id": "l039",
+      "ch": "c07",
+      "vo": "Để quan sát động vật trong bóng tối, nhà nghiên cứu Ê-đít Uy-đơ và các đồng nghiệp phát triển hệ thống Ai in đờ si. Họ dùng một mồi đèn mô phỏng phát sáng, được gọi là sứa điện tử, thay vì chỉ dựa vào mồi thức ăn.",
+      "sub": "Để quan sát động vật trong bóng tối, nhà nghiên cứu Edith Widder và các đồng nghiệp phát triển hệ thống Eye in the Sea. Họ dùng một mồi đèn mô phỏng phát sáng, được gọi là sứa điện tử, thay vì chỉ dựa vào mồi thức ăn."
+    },
+    {
+      "id": "l040",
+      "ch": "c07",
+      "vo": "Trong báo cáo trên tạp chí Ô-xi-a-no-gra-fi năm hai nghìn không trăm lẻ bảy, Uy-đơ trình bày một quan sát ở vịnh Mexico năm hai nghìn không trăm lẻ bốn. Một con mực chưa được định danh xuất hiện sau khi kích hoạt kiểu đèn mô phỏng vòng sáng.",
+      "sub": "Trong báo cáo trên tạp chí Oceanography năm hai nghìn không trăm lẻ bảy, Widder trình bày một quan sát ở vịnh Mexico năm hai nghìn không trăm lẻ bốn. Một con mực chưa được định danh xuất hiện sau khi kích hoạt kiểu đèn mô phỏng vòng sáng."
+    },
+    {
+      "id": "l041",
+      "ch": "c07",
+      "vo": "Theo chú thích ảnh của báo cáo, khoảng thời gian từ lần bật đầu tiên của kiểu tín hiệu ấy đến khi ghi hình con mực là tám mươi sáu giây. Đây là một quan sát cụ thể đối với thiết bị, không phải thí nghiệm chứng minh mọi con sứa gọi được một con mực.",
+      "sub": "Theo chú thích ảnh của báo cáo, khoảng thời gian từ lần bật đầu tiên của kiểu tín hiệu ấy đến khi ghi hình con mực là tám mươi sáu giây. Đây là một quan sát cụ thể đối với thiết bị, không phải thí nghiệm chứng minh mọi con sứa gọi được một con mực."
+    },
+    {
+      "id": "l042",
+      "ch": "c07",
+      "vo": "Cũng không thể dựa vào hình ảnh ấy để kết luận con mực là loài mới đã được đặt tên. Nó cho thấy cách sử dụng ánh sáng nhân tạo đặt câu hỏi và giúp máy quay phát hiện những sinh vật mà trước đó khó nhìn thấy.",
+      "sub": "Cũng không thể dựa vào hình ảnh ấy để kết luận con mực là loài mới đã được đặt tên. Nó cho thấy cách sử dụng ánh sáng nhân tạo đặt câu hỏi và giúp máy quay phát hiện những sinh vật mà trước đó khó nhìn thấy."
+    },
+    {
+      "id": "l043",
+      "ch": "c07",
+      "vo": "Trở lại chiếc chuông A-tô-la. Một bộ phận nhỏ trong cột nước đã tạo ra điều mà con người có thể bắt chước bằng thiết bị. Nhưng khả năng bắt chước tín hiệu chưa đồng nghĩa với việc con người hiểu hết vai trò của nó.",
+      "sub": "Trở lại chiếc chuông Atolla. Một bộ phận nhỏ trong cột nước đã tạo ra điều mà con người có thể bắt chước bằng thiết bị. Nhưng khả năng bắt chước tín hiệu chưa đồng nghĩa với việc con người hiểu hết vai trò của nó."
+    },
+    {
+      "id": "l044",
+      "ch": "c07",
+      "vo": "Câu chuyện này là một ví dụ về khoa học biển sâu: tách hình ảnh đã thấy, số liệu đã đo và lời giải thích còn cần thử nghiệm. Một vòng ánh sáng có thể là đầu mối quý giá, không phải đáp án duy nhất.",
+      "sub": "Câu chuyện này là một ví dụ về khoa học biển sâu: tách hình ảnh đã thấy, số liệu đã đo và lời giải thích còn cần thử nghiệm. Một vòng ánh sáng có thể là đầu mối quý giá, không phải đáp án duy nhất."
+    }
+  ]
+}

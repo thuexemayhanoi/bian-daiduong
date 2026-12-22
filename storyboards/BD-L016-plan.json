@@ -1,0 +1,236 @@
+{
+  "id": "BD-L016",
+  "sequence": 20,
+  "title": "Sứa Atolla: Tín hiệu báo động giữa biển sâu",
+  "target_seconds": 480,
+  "voice": "Thiện Minh",
+  "assets": [
+    "SV016",
+    "BC004",
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT006",
+    "DH002",
+    "DH005",
+    "DH006",
+    "DH007"
+  ],
+  "source_resolution": "960x540 15fps; upscale/repeat to 1080p30",
+  "visuals": "3D moving plates and cards; no field footage, no simulated attacks claimed real.",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Vòng sáng trong bóng tối",
+      "approx_start_seconds": 0,
+      "approx_end_seconds": 60,
+      "source_sequence": [
+        "wave0",
+        "hero0",
+        "ident",
+        "dark0",
+        "wave1",
+        "top0",
+        "hero1",
+        "drift0"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Vùng nước không có nắng",
+      "approx_start_seconds": 60,
+      "approx_end_seconds": 120,
+      "source_sequence": [
+        "drift0",
+        "dark0",
+        "depth",
+        "dark1",
+        "drift1",
+        "hero2",
+        "dark2",
+        "drift3"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l005",
+        "l006",
+        "l007",
+        "l008",
+        "l009"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Một chiếc đĩa sống",
+      "approx_start_seconds": 120,
+      "approx_end_seconds": 180,
+      "source_sequence": [
+        "top0",
+        "body",
+        "macro0",
+        "oral0",
+        "hero0",
+        "macro1",
+        "top1",
+        "oral1"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l010",
+        "l011",
+        "l012",
+        "l013",
+        "l014",
+        "l015"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Xúc tu dài và con mồi",
+      "approx_start_seconds": 180,
+      "approx_end_seconds": 240,
+      "source_sequence": [
+        "hero1",
+        "trailer",
+        "drift2",
+        "prey0",
+        "prey1",
+        "species",
+        "prey2",
+        "hero3"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l016",
+        "l017",
+        "l018",
+        "l019",
+        "l020",
+        "l021"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Nơi ánh sáng khởi phát",
+      "approx_start_seconds": 240,
+      "approx_end_seconds": 300,
+      "source_sequence": [
+        "flash0",
+        "light",
+        "flash1",
+        "top2",
+        "flash2",
+        "wave2",
+        "macro2",
+        "dark3"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l022",
+        "l023",
+        "l024",
+        "l025",
+        "l026",
+        "l027"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Làn sóng chạy quanh vành",
+      "approx_start_seconds": 300,
+      "approx_end_seconds": 360,
+      "source_sequence": [
+        "wave0",
+        "wave1",
+        "wavecard",
+        "wave2",
+        "multi0",
+        "multi1",
+        "top3",
+        "multi2"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l028",
+        "l029",
+        "l030",
+        "l031",
+        "l032",
+        "l033"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Giả thuyết chuông báo động",
+      "approx_start_seconds": 360,
+      "approx_end_seconds": 420,
+      "source_sequence": [
+        "multi3",
+        "alarm",
+        "wave3",
+        "dark2",
+        "hero2",
+        "alarm",
+        "drift1",
+        "flash3"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l034",
+        "l035",
+        "l036",
+        "l037",
+        "l038"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Tín hiệu nhân tạo và giới hạn khoa học",
+      "approx_start_seconds": 420,
+      "approx_end_seconds": 480,
+      "source_sequence": [
+        "wave2",
+        "ejelly",
+        "hero3",
+        "multi2",
+        "sources",
+        "top1",
+        "wave3",
+        "hero0"
+      ],
+      "camera": "orbit/dolly + top/side/underside; slow pulse; midpoint 8s",
+      "light": "ROV-style observation or dim midwater; outer ring only, slow symbolic light",
+      "audio": "original ambient + ducked BGM + Thiện Minh",
+      "voice_lines": [
+        "l039",
+        "l040",
+        "l041",
+        "l042",
+        "l043",
+        "l044"
+      ]
+    }
+  ]
+}

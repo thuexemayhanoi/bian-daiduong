@@ -1,0 +1,57 @@
+name: BD-L016 Atolla outer-ring signal CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-20.yml','films/BD-L016/stage.html','films/BD-L016/render-plates.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L016-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: hero, shots: 'hero0 hero1 hero2 hero3'}
+          - {part: top, shots: 'top0 top1 top2 top3'}
+          - {part: oral, shots: 'oral0 oral1 oral2 oral3'}
+          - {part: macro, shots: 'macro0 macro1 macro2 macro3'}
+          - {part: drift, shots: 'drift0 drift1 drift2 drift3'}
+          - {part: dark, shots: 'dark0 dark1 dark2 dark3'}
+          - {part: flash, shots: 'flash0 flash1 flash2 flash3'}
+          - {part: wave, shots: 'wave0 wave1 wave2 wave3'}
+          - {part: multi, shots: 'multi0 multi1 multi2 multi3'}
+          - {part: prey, shots: 'prey0 prey1 prey2 prey3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV016 and midwater plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L016/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L016-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+

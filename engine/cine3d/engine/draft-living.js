@@ -945,7 +945,7 @@ function helmetJelly(d,g,upd){
  });
 }
 function livingCoronates(d,g,upd){
- const dome=joint(g),bell=joint(dome);
+ const dome=joint(g),bell=joint(dome);bell.name="atolla-pulsing-bell";
  const gel=(color,opacity)=>mat(color,{transparent:true,opacity,depthWrite:false,side:T.DoubleSide,roughness:.38});
  const scarlet=gel('#b83924',.55),tissue=gel('#de6941',.53),rib=mat('#ab4128'),core=mat('#731c1e');
  const outline=[[.001,-.054],[.19,-.042],[.313,.014],[.437,.036],[.535,.02],[.53,.062],[.431,.135],
@@ -954,12 +954,18 @@ function livingCoronates(d,g,upd){
  ell(bell,core,[0,.048,0],[.276,.165,.276]);
  const ring=make(bell,new T.TorusGeometry(.296,.022,12,66),rib,[0,.117,0]);ring.rotation.x=Math.PI/2;
  const arms=[];
- for(let i=0;i<21;i++){
-  const a=2*Math.PI*i/21,s=Math.sin(a),c=Math.cos(a);
-  const lobe=ell(bell,tissue,[.477*c,.018,.477*s],[.084,.057,.077]);lobe.rotation.y=-a;
+ const n=22; // A. wyvillei typical adult: 22 tentacles, 44 lappets, 22 rhopalia.
+ for(let i=0;i<n;i++){
+  const a=2*Math.PI*i/n,s=Math.sin(a),c=Math.cos(a);
+  for(const side of [-1,1]){
+   const b=a+side*Math.PI/(2*n),lobe=ell(bell,tissue,[.507*Math.cos(b),.015,.507*Math.sin(b)],[.062,.052,.036]);
+   lobe.name='atolla-lappet';lobe.rotation.y=-b;
+  }
+  const b=a+Math.PI/n;
+  const sense=ell(bell,rib,[.5*Math.cos(b),.045,.5*Math.sin(b)],[.013,.024,.013]);sense.name='atolla-rhopalium';
   line(bell,rib,[[.315*c,.12,.315*s],[.428*c,.129,.428*s],[.519*c,.047,.519*s],[.508*c,.016,.508*s]],.011,12);
   const animal=ell(bell,core,[.353*c,.04,.353*s],[.063,.027,.042]);animal.rotation.y=-a;
-  const length=i===0?1.76:.39+.32*Math.cos(i*2.49)**2;
+  const length=i===0?2.24:.34+.27*Math.cos(i*2.49)**2;
   const arm=taperedSkin(bell,mat(i===0?'#d66d45':i%2?'#c85c34':'#b84c31'),(u,b,t,q)=>{
    const r=(i===0?.013:.009)+.015*(1-u)**1.86;
    const off=q*u*Math.sin(3.56*t+a*2-7*u);
