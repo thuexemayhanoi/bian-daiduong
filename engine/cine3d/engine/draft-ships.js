@@ -51,6 +51,15 @@ function mast(g,z,y,w,design='square',sails=1,soft=false,skiffEdge=null){
   curve(g,fiber,[[0,y*.84,z],[x*.48,y*.37,z-.17],[x,h+.024,stern]],.006);
  }
  if(!sails)return;
+ if(design==='gaff-display'){
+  // Civilian brigantine silhouette only; no historic rigging reconstruction.
+  const foreAft=new T.Group();g.add(foreAft);foreAft.position.z=z;foreAft.rotation.y=Math.PI/2;
+  const p=[[.012,y*.29,0],[w*.91,y*.31,0],[w*.65,y*.93,0],[.025,y*.77,0]];
+  sail(foreAft,p,true);
+  tube(foreAft,baseM.wood,[0,y*.77,0],[w*.71,y*.947,0],.014,.010);
+  tube(foreAft,baseM.wood,[0,y*.283,0],[w*.99,y*.312,0],.016,.012);
+  return;
+ }
  if(design==='lug'){
   const p=[[0,y*.22,z+.04],[-w*.67,y*.58,z-.07],[-w*.43,y*.92,z], [w*.68,y*.96,z], [w*.5,y*.42,z+.03]];
   sail(g,p,soft,!!skiffEdge);tube(g,baseM.wood,p[2],p[3],.016);return;

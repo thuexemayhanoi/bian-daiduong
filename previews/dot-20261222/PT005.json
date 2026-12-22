@@ -1,0 +1,23 @@
+{
+  "id": "PT005",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.149,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    7502,
+    7502,
+    7502
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.5092265285701679
+  },
+  "visual_review": "PENDING"
+}
