@@ -32,7 +32,7 @@ def card(name,fields,available):
  text(d,(65,116),wrap(d,title,55,1790,True),55,WHITE,True)
  d.line((65,218,1855,218),fill='#41636f',width=3)
  img=draw_diagram(src) if src.startswith('diagram_') else ImageOps.fit(Image.open(still(src)).convert('RGB'),(840,480));im.paste(img,(66,262));d=ImageDraw.Draw(im)
- d.rectangle((66,262,905,741),outline='#75979d',width=3);text(d,(67,760),'Sơ đồ nguyên lý · không theo tỷ lệ' if src.startswith('diagram_') else 'CGI minh họa · không theo tỷ lệ mẫu thật',28,MUTED)
+ d.rectangle((66,262,905,741),outline='#75979d',width=3);text(d,(67,760),'Sơ đồ nguyên lý · không theo tỷ lệ' if src.startswith('diagram_') else 'CGI · cùng tỷ lệ mẫu minh họa' if src.startswith(('pair','apart')) else 'CGI minh họa · không theo tỷ lệ mẫu thật',28,MUTED)
  x=964;y=280
  for i,p in enumerate(points):
   d.ellipse((x,y+6,x+18,y+24),fill=GOLD)

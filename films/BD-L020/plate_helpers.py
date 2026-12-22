@@ -37,7 +37,7 @@ def encode(name,src,overlay_path=None,static=False):
  if static: inp=['-loop','1','-framerate','30','-i',str(src)]; filters+=['-vf','format=yuv420p,setsar=1']
  else:
   inp=['-i',str(src),'-i',str(overlay_path)]
-  grade='eq=gamma=1.24:contrast=1.03,' if src.stem.startswith(('night','deep')) else 'eq=gamma=1.10:contrast=1.03,'
+  grade='eq=gamma=1.33:contrast=1.03,' if src.stem.startswith(('deep','drift','pair','apart')) else 'eq=gamma=1.17:contrast=1.03,'
   filters+=['-filter_complex',f'[0:v]fps=30,scale=1920:1080:flags=lanczos,{grade}setsar=1[base];[base][1:v]overlay=0:0:format=auto,format=yuv420p[v]','-map','[v]']
  ff(*inp,*filters,'-t','8','-an','-c:v','libx264','-preset','veryfast','-crf','18','-maxrate','4200k','-bufsize','5400k','-threads','2','-g','30','-keyint_min','30','-sc_threshold','0','-bf','0','-pix_fmt','yuv420p','-video_track_timescale','30000','-r','30',dest)
  v=probe(dest)['streams'][0];assert int(v['nb_frames'])==240,(name,v['nb_frames'])
