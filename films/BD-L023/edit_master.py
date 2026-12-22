@@ -59,12 +59,13 @@ def main():
  shots=[]
  for i,(ch,seq) in enumerate(zip(T['chapters'],sequence)):
   at=ch['start_frame'];end=ch['end_frame'];n=min(120,end-at);p=fallback(openers[i])
-  shots.append(dict(name=f'chapter{i}',source=p,chapter=ch['id'],start_frame=at,end_frame=at+n));at+=n;j=0
+  shots.append(dict(name=f'chapter{i}',source=p,chapter=ch['id'],start_frame=at,end_frame=at+n));at+=n;j=1
   while at<end:
    remain=end-at;n=min(240,remain)
    if 240<remain<300:n=remain-60
    name=fallback(seq[j%len(seq)])
-   if shots[-1]['source']==name:name=fallback(seq[(j+1)%len(seq)])
+   if shots[-1]['source']==name:
+    j+=1;name=fallback(seq[j%len(seq)])
    shots.append(dict(name=name,source=name,chapter=ch['id'],start_frame=at,end_frame=at+n));at+=n;j+=1
  assert shots[0]['start_frame']==0 and shots[-1]['end_frame']==27000 and all(a['end_frame']==c['start_frame'] for a,c in zip(shots,shots[1:]))
  lst=O/'edit.ffconcat';lst.write_text('ffconcat version 1.0\n'+''.join(f"file '{(C/(x['name']+'.mp4')).resolve()}'\noutpoint {(x['end_frame']-x['start_frame'])/30:.9f}\nduration {(x['end_frame']-x['start_frame'])/30:.9f}\n" for x in shots))

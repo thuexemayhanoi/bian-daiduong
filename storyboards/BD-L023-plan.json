@@ -13,10 +13,10 @@
       "title": "Một bộ hàm kể chuyện từ biển cổ",
       "source_sequence": [
         "angle0",
-        "side0",
+        "reverse0",
         "card_intro",
         "head0",
-        "glide0",
+        "approach0",
         "card_evidence",
         "wide0",
         "dive0",
@@ -32,7 +32,7 @@
         "card_site",
         "shelf1",
         "card_holotype",
-        "wide1",
+        "approach1",
         "card_fossils",
         "angle2",
         "surface0",
@@ -46,7 +46,7 @@
       "source_sequence": [
         "shelf3",
         "card_ageold",
-        "wide2",
+        "reverse1",
         "card_newage",
         "head1",
         "card_dating",
@@ -64,11 +64,11 @@
         "card_name",
         "head2",
         "card_taxonomy",
-        "side3",
+        "reverse2",
         "dive1",
         "card_myth",
         "surface1",
-        "wide3",
+        "approach2",
         "angle4"
       ]
     },
@@ -83,10 +83,9 @@
         "card_soft",
         "anatomy1",
         "jaw1",
-        "side4",
+        "approach2",
         "card_gap",
-        "anatomy2",
-        "belly0"
+        "anatomy2"
       ]
     },
     {
@@ -116,7 +115,7 @@
         "dive2",
         "card_force",
         "glide3",
-        "wide4",
+        "reverse0",
         "belly2",
         "angle0"
       ]
@@ -163,7 +162,7 @@
         "card_upwelling",
         "shelf3",
         "card_web",
-        "surface4",
+        "reverse1",
         "wide0",
         "glide1",
         "shelf0"
@@ -173,7 +172,7 @@
       "id": "c10",
       "title": "Megalodon, những chiếc răng rời và câu hỏi tuyệt chủng",
       "source_sequence": [
-        "wide1",
+        "approach0",
         "card_meg",
         "angle2",
         "card_teeth",
@@ -194,10 +193,10 @@
         "jaw2",
         "card_uncertainty",
         "anatomy3",
-        "wide3",
+        "reverse2",
         "card_sources",
         "tail4",
-        "surface4",
+        "approach2",
         "angle4"
       ]
     }

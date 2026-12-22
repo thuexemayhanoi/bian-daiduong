@@ -28,7 +28,7 @@ content={
 'card_food':('Biển Pisco thời Miocen','shelf2',['Hóa thạch cá voi, cá sụn và sinh vật biển đa dạng.','Không phải mọi hóa thạch đều cùng thời điểm.'],'Bianucci et al. 2021 · JMSE 9(11):1188'),
 'card_upwelling':('Nước trồi và thức ăn','diagram_upwelling',['Nước giàu dinh dưỡng góp phần tạo năng suất.','Mạng lưới thức ăn hỗ trợ nhiều động vật săn mồi.'],'Bianucci et al. 2021 · JMSE 9(11):1188'),
 'card_web':('Mạng lưới sinh thái','diagram_ecology',['Sinh vật nhỏ, cá, động vật biển lớn.','Một sơ đồ giản lược, không chỉ một chuỗi tuyến tính.'],'Bianucci et al. 2021; Lambert et al. 2010'),
-'card_meg':('Cùng biển cổ, không phải trận đấu','wide1',['Megalodon và Livyatan đều là kẻ săn mồi lớn.','Không có bằng chứng trực tiếp một cuộc giao đấu.'],'Lambert et al. 2010; DOI 10.1016/j.jsames.2016.12.010'),
+'card_meg':('Cùng biển cổ, không phải trận đấu','wide2',['Megalodon và Livyatan đều là kẻ săn mồi lớn.','Không có bằng chứng trực tiếp một cuộc giao đấu.'],'Lambert et al. 2010; DOI 10.1016/j.jsames.2016.12.010'),
 'card_teeth':('Răng rời ngoài mẫu Peru','diagram_tooth',['Có răng lớn từ các vùng khác.','Chưa chắc thuộc cùng loài Livyatan melvillei.'],'Royal Belgian Institute of Natural Sciences · Giants'),
 'card_extinct':('Câu hỏi tuyệt chủng còn mở','diagram_evidence',['Thay đổi hệ biển Neogen đã được ghi nhận.','Chưa xác định chính xác thời điểm, nguyên nhân của Livyatan.'],'Sacaco study · DOI 10.1007/s00531-021-02003-1'),
 'card_survival':('Hóa thạch không chứng minh còn sống','wide2',['Không có bằng chứng đáng tin cậy Livyatan tồn tại hiện nay.','Cần mẫu vật và dữ liệu kiểm chứng.'],'Lambert et al. 2017 · hồ sơ hóa thạch'),

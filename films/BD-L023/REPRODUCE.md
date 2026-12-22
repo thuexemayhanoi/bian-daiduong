@@ -1,8 +1,10 @@
 # BD-L023 recovery — in progress
-Branch production/pilot-long-01, source 75801a45237f23a4a3fe44c98692d31040a5a16e. Render run 51039521228, narration run 51039521251. Do not rerun active workflows or render duplicate. After successful runs, download exact artifact ZIPs to films/BD-L023; validate size/SHA256/CRC, extract CGI MKV/JPEG only into plates, keep ZIPs, merge voice with merge_voice.py. No MP4 on Drive/GitHub. Review source stills, generate accepted.json and thumb-source.txt only from verified plates. From repo root:
+Branch production/pilot-long-01, source 75801a45237f23a4a3fe44c98692d31040a5a16e. Render run 51039521228, narration run 51039521251, supplementary run 51040398726 (source 32f7de16f91cfc13d3a397db575e2d39479f41fa). Do not rerun active workflows or render duplicate. After successful runs, download exact artifact ZIPs to films/BD-L023; validate size/SHA256/CRC, extract CGI MKV/JPEG only into plates, keep ZIPs, merge voice with merge_voice.py. No MP4 on Drive/GitHub. Review source stills, generate accepted.json and thumb-source.txt only from verified plates. From repo root:
 ```sh
 python films/BD-L023/merge_voice.py
 time python films/BD-L023/mix_audio.py
+# Optional existing checked intermediate clips are reused:
+time python films/BD-L023/preencode.py
 RENDER_RUN=51039521228 VOICE_RUN=51039521251 time python films/BD-L023/edit_master.py
 time python films/BD-L023/qa_finalize.py
 python films/BD-L023/review_local.py final
