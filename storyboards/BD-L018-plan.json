@@ -1,0 +1,288 @@
+{
+  "id": "BD-L018",
+  "sequence": 22,
+  "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+  "target_seconds": 720,
+  "voice": "Thiện Minh",
+  "assets": [
+    "SV018",
+    "BC006",
+    "DH001",
+    "DH002",
+    "DH005",
+    "DH006",
+    "DH007",
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT006"
+  ],
+  "source_resolution": "960x540 15fps upscale/repeat to 1080p30",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Ốc nhỏ với bộ giáp kỳ lạ",
+      "approx_start_seconds": 0,
+      "approx_end_seconds": 58,
+      "source_sequence": [
+        "hero0",
+        "front0",
+        "scale0",
+        "card_ident",
+        "shell0",
+        "hero1",
+        "habitat0",
+        "top0"
+      ],
+      "narration_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c01",
+      "title": "Phát hiện dưới Ấn Độ Dương",
+      "approx_start_seconds": 58,
+      "approx_end_seconds": 128,
+      "source_sequence": [
+        "habitat1",
+        "vent0",
+        "card_discovery",
+        "side0",
+        "hero2",
+        "card_depth",
+        "top1",
+        "front1"
+      ],
+      "narration_ids": [
+        "l005",
+        "l006",
+        "l007",
+        "l008",
+        "l009",
+        "l010"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c02",
+      "title": "Vỏ cuộn và chân phủ vảy",
+      "approx_start_seconds": 128,
+      "approx_end_seconds": 197,
+      "source_sequence": [
+        "top2",
+        "scale1",
+        "card_body",
+        "side1",
+        "front2",
+        "shell1",
+        "scale2",
+        "card_fold",
+        "hero3"
+      ],
+      "narration_ids": [
+        "l011",
+        "l012",
+        "l013",
+        "l014",
+        "l015",
+        "l016"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c03",
+      "title": "Sống bên miệng phun thủy nhiệt",
+      "approx_start_seconds": 197,
+      "approx_end_seconds": 267,
+      "source_sequence": [
+        "vent1",
+        "card_vent",
+        "vent2",
+        "diffuse0",
+        "habitat2",
+        "vent3",
+        "diffuse1",
+        "card_flow",
+        "mat0"
+      ],
+      "narration_ids": [
+        "l017",
+        "l018",
+        "l019",
+        "l020",
+        "l021",
+        "l022"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c04",
+      "title": "Ba lớp của chiếc vỏ",
+      "approx_start_seconds": 267,
+      "approx_end_seconds": 348,
+      "source_sequence": [
+        "shell2",
+        "card_layers",
+        "shell3",
+        "scale3",
+        "card_mechanics",
+        "top3",
+        "side2",
+        "front3"
+      ],
+      "narration_ids": [
+        "l023",
+        "l024",
+        "l025",
+        "l026",
+        "l027",
+        "l028",
+        "l029"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c05",
+      "title": "Sắt đến từ đâu?",
+      "approx_start_seconds": 348,
+      "approx_end_seconds": 430,
+      "source_sequence": [
+        "scale0",
+        "card_iron",
+        "diffuse2",
+        "card_experiment",
+        "scale1",
+        "shell0",
+        "mat1",
+        "hero1"
+      ],
+      "narration_ids": [
+        "l030",
+        "l031",
+        "l032",
+        "l033",
+        "l034",
+        "l035",
+        "l036"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c06",
+      "title": "Không phải con ốc nào cũng đen",
+      "approx_start_seconds": 430,
+      "approx_end_seconds": 499,
+      "source_sequence": [
+        "side3",
+        "card_color",
+        "shell1",
+        "card_compare",
+        "top0",
+        "habitat3",
+        "scale2",
+        "front0"
+      ],
+      "narration_ids": [
+        "l037",
+        "l038",
+        "l039",
+        "l040",
+        "l041",
+        "l042"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c07",
+      "title": "Nguồn thức ăn ở bên trong",
+      "approx_start_seconds": 499,
+      "approx_end_seconds": 569,
+      "source_sequence": [
+        "mat2",
+        "card_symbiosis",
+        "diffuse3",
+        "hero2",
+        "card_chemo",
+        "side0",
+        "front1",
+        "mat3"
+      ],
+      "narration_ids": [
+        "l043",
+        "l044",
+        "l045",
+        "l046",
+        "l047",
+        "l048"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c08",
+      "title": "Trái tim và hệ tuần hoàn",
+      "approx_start_seconds": 569,
+      "approx_end_seconds": 639,
+      "source_sequence": [
+        "hero3",
+        "card_heart",
+        "shell2",
+        "card_circulation",
+        "top1",
+        "front2",
+        "side1",
+        "shell3"
+      ],
+      "narration_ids": [
+        "l049",
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c09",
+      "title": "Bộ giáp và tương lai của loài",
+      "approx_start_seconds": 639,
+      "approx_end_seconds": 720,
+      "source_sequence": [
+        "habitat0",
+        "card_conserve",
+        "vent0",
+        "card_limits",
+        "hero0",
+        "front3",
+        "scale3",
+        "card_sources",
+        "top2"
+      ],
+      "narration_ids": [
+        "l055",
+        "l056",
+        "l057",
+        "l058",
+        "l059",
+        "l060",
+        "l061"
+      ],
+      "visual_note": "CGI SV018 dark morphotype and BC006 vent environment; macro scale schematic not a measured specimen. In-place foot/tentacle motion and actual 3D camera orbit. Other morphotypes, layer structure and internal organs are explicitly schematic.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    }
+  ]
+}

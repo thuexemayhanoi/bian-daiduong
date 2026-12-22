@@ -1,0 +1,392 @@
+{
+  "id": "BD-L018",
+  "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+  "voice": "Thiện Minh",
+  "status": "research crosschecked / editorial HOLD",
+  "chapters": {
+    "c00": "Ốc nhỏ với bộ giáp kỳ lạ",
+    "c01": "Phát hiện dưới Ấn Độ Dương",
+    "c02": "Vỏ cuộn và chân phủ vảy",
+    "c03": "Sống bên miệng phun thủy nhiệt",
+    "c04": "Ba lớp của chiếc vỏ",
+    "c05": "Sắt đến từ đâu?",
+    "c06": "Không phải con ốc nào cũng đen",
+    "c07": "Nguồn thức ăn ở bên trong",
+    "c08": "Trái tim và hệ tuần hoàn",
+    "c09": "Bộ giáp và tương lai của loài"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Giữa vùng đá tối dưới Ấn Độ Dương, ánh đèn của robot lặn có thể hé lộ một cảnh tượng bất ngờ: một con ốc có những hàng vảy sẫm bao quanh bàn chân. Nó dài chỉ vài centimét. Vậy bộ giáp của nó được hình thành bằng cách nào?",
+      "sub": "Giữa vùng đá tối dưới Ấn Độ Dương, ánh đèn của robot lặn có thể hé lộ một cảnh tượng bất ngờ: một con ốc có những hàng vảy sẫm bao quanh bàn chân. Nó dài chỉ vài centimét. Vậy bộ giáp của nó được hình thành bằng cách nào?"
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Đây là ốc chân vảy, một loài động vật thân mềm hiện sinh. Hình ảnh ba chiều trong phim chỉ là minh họa khoa học. Chúng ta sẽ đi từ chiếc vỏ đến các vảy xếp lớp, rồi khám phá một thế giới vi khuẩn nằm ngay bên trong cơ thể nó.",
+      "sub": "Đây là ốc chân vảy, một loài động vật thân mềm hiện sinh. Hình ảnh ba chiều trong phim chỉ là minh họa khoa học. Chúng ta sẽ đi từ chiếc vỏ đến các vảy xếp lớp, rồi khám phá một thế giới vi khuẩn nằm ngay bên trong cơ thể nó."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Khi nhắc tới ốc, ta thường nghĩ tới một lớp vỏ cứng và một bàn chân mềm. Nhưng ở loài này, phần chân dễ bị tổn thương cũng mang hàng trăm cấu trúc cứng nhỏ. Chúng không giống vảy cá, và không mọc từ xương sống.",
+      "sub": "Khi nhắc tới ốc, ta thường nghĩ tới một lớp vỏ cứng và một bàn chân mềm. Nhưng ở loài này, phần chân dễ bị tổn thương cũng mang hàng trăm cấu trúc cứng nhỏ. Chúng không giống vảy cá, và không mọc từ xương sống."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Bề ngoài tối như kim loại khiến nó có biệt danh rất ấn tượng. Tuy nhiên, gọi đây là một con ốc làm hoàn toàn bằng sắt là không chính xác. Vật chất sống, lớp vỏ khoáng và chất hữu cơ phối hợp với nhau theo những cách đặc biệt.",
+      "sub": "Bề ngoài tối như kim loại khiến nó có biệt danh rất ấn tượng. Tuy nhiên, gọi đây là một con ốc làm hoàn toàn bằng sắt là không chính xác. Vật chất sống, lớp vỏ khoáng và chất hữu cơ phối hợp với nhau theo những cách đặc biệt."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Bí mật của nó liên quan trực tiếp đến môi trường sống. Từ lớp vảy mà mắt thường quan sát được đến hạt khoáng phải dùng kính hiển vi, câu chuyện dẫn chúng ta tới nơi vật chất từ trong lòng Trái Đất gặp nước biển.",
+      "sub": "Bí mật của nó liên quan trực tiếp đến môi trường sống. Từ lớp vảy mà mắt thường quan sát được đến hạt khoáng phải dùng kính hiển vi, câu chuyện dẫn chúng ta tới nơi vật chất từ trong lòng Trái Đất gặp nước biển."
+    },
+    {
+      "id": "l005",
+      "ch": "c01",
+      "vo": "Năm hai nghìn không trăm linh một, các nhà nghiên cứu phát hiện loại ốc mang vảy quanh chân tại vùng miệng phun Kai-rây trên sống núi giữa Ấn Độ Dương. Hai năm sau, một báo cáo trên tạp chí Sai-ần-x mô tả cấu trúc vảy chứa sulfua sắt đặc biệt.",
+      "sub": "Năm hai nghìn không trăm linh một, các nhà nghiên cứu phát hiện loại ốc mang vảy quanh chân tại vùng miệng phun Kai-rây trên sống núi giữa Ấn Độ Dương. Hai năm sau, một báo cáo trên tạp chí Science mô tả cấu trúc vảy chứa sulfua sắt đặc biệt."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Mãi tới năm hai nghìn không trăm mười lăm, loài này mới được đặt tên khoa học chính thức. Phần tên loài có ý nghĩa là mang vảy. Việc mô tả chính thức đòi hỏi kiểm tra mẫu vật cũng như đối chiếu với các nhóm ốc có quan hệ họ hàng.",
+      "sub": "Mãi tới năm hai nghìn không trăm mười lăm, loài này mới được đặt tên khoa học chính thức. Phần tên loài có ý nghĩa là mang vảy. Việc mô tả chính thức đòi hỏi kiểm tra mẫu vật cũng như đối chiếu với các nhóm ốc có quan hệ họ hàng."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Ở Bảo tàng Đại học Tokyo có lưu một mẫu vật thuộc bộ mẫu dùng trong mô tả loài. Mẫu ốc ấy được lấy từ một vùng miệng phun ở phía tây nam Ấn Độ Dương, tại độ sâu hai nghìn bảy trăm tám mươi mét.",
+      "sub": "Ở Bảo tàng Đại học Tokyo có lưu một mẫu vật thuộc bộ mẫu dùng trong mô tả loài. Mẫu ốc ấy được lấy từ một vùng miệng phun ở phía tây nam Ấn Độ Dương, tại độ sâu hai nghìn bảy trăm tám mươi mét."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Ở độ sâu này, ánh nắng không còn cung cấp năng lượng cho hệ sinh thái như ở vùng mặt biển. Người quan sát phải dùng thiết bị lặn và nguồn sáng nhân tạo. Màu sắc trên ảnh vì thế cũng phụ thuộc vào nguồn chiếu sáng và quá trình xử lý hình ảnh.",
+      "sub": "Ở độ sâu này, ánh nắng không còn cung cấp năng lượng cho hệ sinh thái như ở vùng mặt biển. Người quan sát phải dùng thiết bị lặn và nguồn sáng nhân tạo. Màu sắc trên ảnh vì thế cũng phụ thuộc vào nguồn chiếu sáng và quá trình xử lý hình ảnh."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Chớ nhầm độ sâu mà một mẫu vật được thu với giới hạn sống của toàn bộ loài. Mỗi chuyến khảo sát mới có thể bổ sung dữ liệu về địa điểm, môi trường và quần thể. Bản đồ đã biết không phải là một bản đồ đầy đủ của toàn đại dương.",
+      "sub": "Chớ nhầm độ sâu mà một mẫu vật được thu với giới hạn sống của toàn bộ loài. Mỗi chuyến khảo sát mới có thể bổ sung dữ liệu về địa điểm, môi trường và quần thể. Bản đồ đã biết không phải là một bản đồ đầy đủ của toàn đại dương."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Điểm thú vị không phải chỉ là tìm thấy một loài kỳ lạ. Mỗi mẫu vật trở thành một hồ sơ để kiểm tra cấu tạo, vật liệu và mối liên hệ giữa con vật với hóa học của những vùng biển sâu cụ thể.",
+      "sub": "Điểm thú vị không phải chỉ là tìm thấy một loài kỳ lạ. Mỗi mẫu vật trở thành một hồ sơ để kiểm tra cấu tạo, vật liệu và mối liên hệ giữa con vật với hóa học của những vùng biển sâu cụ thể."
+    },
+    {
+      "id": "l011",
+      "ch": "c02",
+      "vo": "Quan sát tổng thể, cơ thể có nhiều đặc trưng của ốc chân bụng. Phía trên là vỏ cuộn bảo vệ cơ quan bên trong, phía dưới là bàn chân cơ có nhiệm vụ tiếp xúc với bề mặt đá. Phía trước có các phần phụ cảm giác.",
+      "sub": "Quan sát tổng thể, cơ thể có nhiều đặc trưng của ốc chân bụng. Phía trên là vỏ cuộn bảo vệ cơ quan bên trong, phía dưới là bàn chân cơ có nhiệm vụ tiếp xúc với bề mặt đá. Phía trước có các phần phụ cảm giác."
+    },
+    {
+      "id": "l012",
+      "ch": "c02",
+      "vo": "Các vảy cứng xếp gối lên nhau ngoài vùng chân. Nghiên cứu hệ gen công bố năm hai nghìn không trăm hai mươi mô tả chúng là cấu trúc hữu cơ chứa chitin, tạo thành lớp áo vảy độc đáo bên cạnh chiếc vỏ canxi cacbonat.",
+      "sub": "Các vảy cứng xếp gối lên nhau ngoài vùng chân. Nghiên cứu hệ gen công bố năm hai nghìn không trăm hai mươi mô tả chúng là cấu trúc hữu cơ chứa chitin, tạo thành lớp áo vảy độc đáo bên cạnh chiếc vỏ canxi cacbonat."
+    },
+    {
+      "id": "l013",
+      "ch": "c02",
+      "vo": "Vảy không phải những cái gai kim loại mọc rời rạc. Hãy hình dung nhiều chiếc ngói nhỏ gối lên nhau, có thể theo chuyển động của mô mềm ở bên dưới. Hình dạng và cách xếp cho phép một vùng mô mềm vẫn có lớp che phủ.",
+      "sub": "Vảy không phải những cái gai kim loại mọc rời rạc. Hãy hình dung nhiều chiếc ngói nhỏ gối lên nhau, có thể theo chuyển động của mô mềm ở bên dưới. Hình dạng và cách xếp cho phép một vùng mô mềm vẫn có lớp che phủ."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Trong khi ốc thông thường có thể khép miệng vỏ bằng nắp, ở ốc chân vảy trưởng thành, cấu trúc nắp giảm phát triển. Theo Bảo tàng Đại học Tokyo, bàn chân mang vảy có thể xếp lại, lấp vùng mở của vỏ khi con vật thu người.",
+      "sub": "Trong khi ốc thông thường có thể khép miệng vỏ bằng nắp, ở ốc chân vảy trưởng thành, cấu trúc nắp giảm phát triển. Theo Bảo tàng Đại học Tokyo, bàn chân mang vảy có thể xếp lại, lấp vùng mở của vỏ khi con vật thu người."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Nhưng không phải mọi đặc điểm đều được giải thích chỉ bằng một chức năng phòng vệ. Một cấu trúc có thể đáp ứng nhiều yêu cầu cùng lúc, hoặc mang dấu vết của một chức năng cổ mà môi trường ngày nay đã làm thay đổi.",
+      "sub": "Nhưng không phải mọi đặc điểm đều được giải thích chỉ bằng một chức năng phòng vệ. Một cấu trúc có thể đáp ứng nhiều yêu cầu cùng lúc, hoặc mang dấu vết của một chức năng cổ mà môi trường ngày nay đã làm thay đổi."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Bản xi gi ai đang trình bày một dạng vỏ sẫm và lớp vảy xếp đều để người xem dễ nhận ra. Số lượng vảy trong mô hình, kích thước các phần và nhịp râu không phải số đo của một mẫu thật. Đó là giới hạn của việc tái dựng.",
+      "sub": "Bản CGI đang trình bày một dạng vỏ sẫm và lớp vảy xếp đều để người xem dễ nhận ra. Số lượng vảy trong mô hình, kích thước các phần và nhịp râu không phải số đo của một mẫu thật. Đó là giới hạn của việc tái dựng."
+    },
+    {
+      "id": "l017",
+      "ch": "c03",
+      "vo": "Vùng sống của ốc liên quan đến các khe nứt và miệng phun dưới đáy biển. Nước biển có thể thấm vào lớp đá sâu, nóng lên và tương tác với khoáng vật. Sau đó chất lưu quay trở lại đại dương, mang theo nhiều chất hòa tan.",
+      "sub": "Vùng sống của ốc liên quan đến các khe nứt và miệng phun dưới đáy biển. Nước biển có thể thấm vào lớp đá sâu, nóng lên và tương tác với khoáng vật. Sau đó chất lưu quay trở lại đại dương, mang theo nhiều chất hòa tan."
+    },
+    {
+      "id": "l018",
+      "ch": "c03",
+      "vo": "Khi chất lưu gặp nước biển lạnh hơn, các chất khoáng có thể kết tủa và tạo hình thành những ống, khối đá gồ ghề. Những cột hạt khoáng đi lên đôi khi có màu tối, bởi vậy người ta thường gọi là ống khói đen.",
+      "sub": "Khi chất lưu gặp nước biển lạnh hơn, các chất khoáng có thể kết tủa và tạo hình thành những ống, khối đá gồ ghề. Những cột hạt khoáng đi lên đôi khi có màu tối, bởi vậy người ta thường gọi là ống khói đen."
+    },
+    {
+      "id": "l019",
+      "ch": "c03",
+      "vo": "Đây không phải một ngọn lửa đang cháy ở đáy biển. Cũng không có nghĩa là toàn bộ vùng xung quanh cùng có nhiệt độ cao như chất lưu ở ngay cửa phun. Nước lạnh và dòng nóng gặp nhau tạo nên một trường các điều kiện rất khác biệt.",
+      "sub": "Đây không phải một ngọn lửa đang cháy ở đáy biển. Cũng không có nghĩa là toàn bộ vùng xung quanh cùng có nhiệt độ cao như chất lưu ở ngay cửa phun. Nước lạnh và dòng nóng gặp nhau tạo nên một trường các điều kiện rất khác biệt."
+    },
+    {
+      "id": "l020",
+      "ch": "c03",
+      "vo": "Sinh vật có thể cư trú ở những vùng pha trộn phù hợp, nơi các chất cần thiết cho sự sống được cung cấp. Cân bằng giữa oxy từ nước biển và hợp chất lưu huỳnh từ chất lưu có vai trò quan trọng đối với các vi sinh vật hóa tổng hợp.",
+      "sub": "Sinh vật có thể cư trú ở những vùng pha trộn phù hợp, nơi các chất cần thiết cho sự sống được cung cấp. Cân bằng giữa oxy từ nước biển và hợp chất lưu huỳnh từ chất lưu có vai trò quan trọng đối với các vi sinh vật hóa tổng hợp."
+    },
+    {
+      "id": "l021",
+      "ch": "c03",
+      "vo": "Một con ốc bò trên đá gần vùng phun không nhất thiết phải sống trực tiếp trong luồng chất lưu nóng nhất. Vì vậy trong cảnh minh họa, chúng ta đặt con vật cách xa vùng lõi của cột hạt khoáng. Cảnh này không mô phỏng nhiệt độ thực tế.",
+      "sub": "Một con ốc bò trên đá gần vùng phun không nhất thiết phải sống trực tiếp trong luồng chất lưu nóng nhất. Vì vậy trong cảnh minh họa, chúng ta đặt con vật cách xa vùng lõi của cột hạt khoáng. Cảnh này không mô phỏng nhiệt độ thực tế."
+    },
+    {
+      "id": "l022",
+      "ch": "c03",
+      "vo": "Môi trường đó còn thay đổi theo thời gian. Miệng phun có thể đổi hướng dòng hoặc ngừng hoạt động, trong khi các vùng mới có thể hình thành. Các cộng đồng sinh vật sống tại đây phụ thuộc vào cả hóa học lẫn cấu trúc địa chất.",
+      "sub": "Môi trường đó còn thay đổi theo thời gian. Miệng phun có thể đổi hướng dòng hoặc ngừng hoạt động, trong khi các vùng mới có thể hình thành. Các cộng đồng sinh vật sống tại đây phụ thuộc vào cả hóa học lẫn cấu trúc địa chất."
+    },
+    {
+      "id": "l023",
+      "ch": "c04",
+      "vo": "Chiếc vỏ xoắn chứa một bí mật vật liệu. Nghiên cứu của Dao và cộng sự công bố trên tạp chí Pê en a ét năm hai nghìn không trăm mười đã khảo sát cấu trúc vỏ của mẫu ốc từ vùng Kai-rây ở nhiều thang kích thước khác nhau.",
+      "sub": "Chiếc vỏ xoắn chứa một bí mật vật liệu. Nghiên cứu của Yao và cộng sự công bố trên tạp chí PNAS năm hai nghìn không trăm mười đã khảo sát cấu trúc vỏ của mẫu ốc từ vùng Kai-rây ở nhiều thang kích thước khác nhau."
+    },
+    {
+      "id": "l024",
+      "ch": "c04",
+      "vo": "Nhóm nghiên cứu mô tả ba lớp. Bên ngoài là lớp khoáng giàu sulfua sắt. Ở giữa là một lớp hữu cơ dày có độ mềm lớn hơn, và bên trong là lớp vỏ khoáng chứa canxi. Đây không phải một tấm sắt nguyên khối.",
+      "sub": "Nhóm nghiên cứu mô tả ba lớp. Bên ngoài là lớp khoáng giàu sulfua sắt. Ở giữa là một lớp hữu cơ dày có độ mềm lớn hơn, và bên trong là lớp vỏ khoáng chứa canxi. Đây không phải một tấm sắt nguyên khối."
+    },
+    {
+      "id": "l025",
+      "ch": "c04",
+      "vo": "Các lớp này khác nhau về tính cơ học. Lớp ngoài dạng hạt có thể chịu biến dạng và làm tiêu hao một phần năng lượng khi bị ép. Lớp hữu cơ giữa hai vùng khoáng cứng có thể góp phần hạn chế việc truyền vết nứt vào sâu trong vỏ.",
+      "sub": "Các lớp này khác nhau về tính cơ học. Lớp ngoài dạng hạt có thể chịu biến dạng và làm tiêu hao một phần năng lượng khi bị ép. Lớp hữu cơ giữa hai vùng khoáng cứng có thể góp phần hạn chế việc truyền vết nứt vào sâu trong vỏ."
+    },
+    {
+      "id": "l026",
+      "ch": "c04",
+      "vo": "Trong một vật liệu giòn, một vết nứt nhỏ có thể trở thành điểm yếu dẫn đến phá hủy lớn hơn. Nếu cấu trúc nhiều lớp đổi cách vết nứt lan truyền, nó có thể cải thiện khả năng chịu một số lực tác động cụ thể.",
+      "sub": "Trong một vật liệu giòn, một vết nứt nhỏ có thể trở thành điểm yếu dẫn đến phá hủy lớn hơn. Nếu cấu trúc nhiều lớp đổi cách vết nứt lan truyền, nó có thể cải thiện khả năng chịu một số lực tác động cụ thể."
+    },
+    {
+      "id": "l027",
+      "ch": "c04",
+      "vo": "Nhóm nghiên cứu đã thử nghiệm vật liệu ở phòng thí nghiệm và dùng mô hình tính toán để khảo sát khả năng chống xuyên. Những kết quả đó không có nghĩa là vỏ không thể bị phá vỡ, cũng không chứng minh một cuộc tấn công cụ thể dưới biển.",
+      "sub": "Nhóm nghiên cứu đã thử nghiệm vật liệu ở phòng thí nghiệm và dùng mô hình tính toán để khảo sát khả năng chống xuyên. Những kết quả đó không có nghĩa là vỏ không thể bị phá vỡ, cũng không chứng minh một cuộc tấn công cụ thể dưới biển."
+    },
+    {
+      "id": "l028",
+      "ch": "c04",
+      "vo": "Các hình cắt lớp trên màn chỉ giải thích nguyên lý. Độ dày được phóng đại để nhìn rõ khác biệt. Không nên đọc độ dày từ sơ đồ hay xem nó như ảnh kính hiển vi. Điều đáng chú ý là sự kết hợp nhiều loại vật liệu trong một cấu trúc sống.",
+      "sub": "Các hình cắt lớp trên màn chỉ giải thích nguyên lý. Độ dày được phóng đại để nhìn rõ khác biệt. Không nên đọc độ dày từ sơ đồ hay xem nó như ảnh kính hiển vi. Điều đáng chú ý là sự kết hợp nhiều loại vật liệu trong một cấu trúc sống."
+    },
+    {
+      "id": "l029",
+      "ch": "c04",
+      "vo": "Khi kỹ sư thiết kế vật liệu tổng hợp, họ cũng thường kết hợp các thành phần cứng và mềm vì mỗi vật liệu có ưu thế riêng. Vỏ ốc là một ví dụ để nghiên cứu, chứ chưa phải bằng chứng rằng nó giải quyết được mọi bài toán bảo vệ.",
+      "sub": "Khi kỹ sư thiết kế vật liệu tổng hợp, họ cũng thường kết hợp các thành phần cứng và mềm vì mỗi vật liệu có ưu thế riêng. Vỏ ốc là một ví dụ để nghiên cứu, chứ chưa phải bằng chứng rằng nó giải quyết được mọi bài toán bảo vệ."
+    },
+    {
+      "id": "l030",
+      "ch": "c05",
+      "vo": "Nếu cấu trúc ngoài có sulfua sắt, liệu ốc có tự tạo ra sắt hay không? Sắt là một nguyên tố hóa học. Con vật không tạo ra nguyên tố ấy từ hư không; câu hỏi thực sự là nó điều khiển quá trình khoáng hóa như thế nào.",
+      "sub": "Nếu cấu trúc ngoài có sulfua sắt, liệu ốc có tự tạo ra sắt hay không? Sắt là một nguyên tố hóa học. Con vật không tạo ra nguyên tố ấy từ hư không; câu hỏi thực sự là nó điều khiển quá trình khoáng hóa như thế nào."
+    },
+    {
+      "id": "l031",
+      "ch": "c05",
+      "vo": "Một công trình của Ô-ca-đa và cộng sự năm hai nghìn không trăm mười chín đã khảo sát những chiếc vảy đen ở cấp độ rất nhỏ bằng kính hiển vi và phân tích đồng vị lưu huỳnh. Các kết quả cung cấp bằng chứng về quá trình được sinh vật kiểm soát.",
+      "sub": "Một công trình của Okada và cộng sự năm hai nghìn không trăm mười chín đã khảo sát những chiếc vảy đen ở cấp độ rất nhỏ bằng kính hiển vi và phân tích đồng vị lưu huỳnh. Các kết quả cung cấp bằng chứng về quá trình được sinh vật kiểm soát."
+    },
+    {
+      "id": "l032",
+      "ch": "c05",
+      "vo": "Họ thấy các đường cấu trúc giàu lưu huỳnh trong vảy. Con ốc đưa các hợp chất lưu huỳnh vào cấu trúc của vảy, còn ion sắt từ chất lưu xung quanh có thể khuếch tán vào. Những thành phần gặp nhau và hình thành các hạt sulfua sắt.",
+      "sub": "Họ thấy các đường cấu trúc giàu lưu huỳnh trong vảy. Con ốc đưa các hợp chất lưu huỳnh vào cấu trúc của vảy, còn ion sắt từ chất lưu xung quanh có thể khuếch tán vào. Những thành phần gặp nhau và hình thành các hạt sulfua sắt."
+    },
+    {
+      "id": "l033",
+      "ch": "c05",
+      "vo": "Một phần thú vị của nghiên cứu là đưa vảy vốn nhạt màu, lấy từ quần thể khác, vào môi trường tự nhiên của ốc đen. Quá trình hình thành khoáng quan sát được giúp nhóm nghiên cứu đánh giá nguồn sắt đến từ môi trường bên ngoài.",
+      "sub": "Một phần thú vị của nghiên cứu là đưa vảy vốn nhạt màu, lấy từ quần thể khác, vào môi trường tự nhiên của ốc đen. Quá trình hình thành khoáng quan sát được giúp nhóm nghiên cứu đánh giá nguồn sắt đến từ môi trường bên ngoài."
+    },
+    {
+      "id": "l034",
+      "ch": "c05",
+      "vo": "Có thể hiểu đây là một nhà máy vật liệu ở cấp độ vi mô, nhưng phép so sánh chỉ mang ý nghĩa minh họa. Con ốc không nấu chảy kim loại, không luyện thép, cũng không tạo các lớp khoáng bằng phương pháp sản xuất của con người.",
+      "sub": "Có thể hiểu đây là một nhà máy vật liệu ở cấp độ vi mô, nhưng phép so sánh chỉ mang ý nghĩa minh họa. Con ốc không nấu chảy kim loại, không luyện thép, cũng không tạo các lớp khoáng bằng phương pháp sản xuất của con người."
+    },
+    {
+      "id": "l035",
+      "ch": "c05",
+      "vo": "Nghiên cứu còn gợi ý liên hệ giữa việc tích lũy lưu huỳnh vào vảy và quá trình loại bỏ sản phẩm chuyển hóa của hệ vi khuẩn cộng sinh. Đây là lời giải thích sinh học có bằng chứng hỗ trợ, không phải mọi khía cạnh chức năng đã được xác định.",
+      "sub": "Nghiên cứu còn gợi ý liên hệ giữa việc tích lũy lưu huỳnh vào vảy và quá trình loại bỏ sản phẩm chuyển hóa của hệ vi khuẩn cộng sinh. Đây là lời giải thích sinh học có bằng chứng hỗ trợ, không phải mọi khía cạnh chức năng đã được xác định."
+    },
+    {
+      "id": "l036",
+      "ch": "c05",
+      "vo": "Nhờ phân tích thành phần và đường đi của vật chất, các nhà khoa học phân biệt được một lớp khoáng tình cờ bám từ môi trường với một cấu trúc mà con vật góp phần điều khiển sự hình thành. Đây là điểm quan trọng của câu chuyện.",
+      "sub": "Nhờ phân tích thành phần và đường đi của vật chất, các nhà khoa học phân biệt được một lớp khoáng tình cờ bám từ môi trường với một cấu trúc mà con vật góp phần điều khiển sự hình thành. Đây là điểm quan trọng của câu chuyện."
+    },
+    {
+      "id": "l037",
+      "ch": "c06",
+      "vo": "Nếu chỉ xem những bức ảnh của quần thể Kai-rây, người ta dễ nghĩ mọi ốc chân vảy đều phải có giáp đen. Nhưng những cuộc khảo sát ở các địa điểm khác trên Ấn Độ Dương đã đưa ra những hình dạng màu sắc khác biệt.",
+      "sub": "Nếu chỉ xem những bức ảnh của quần thể Kai-rây, người ta dễ nghĩ mọi ốc chân vảy đều phải có giáp đen. Nhưng những cuộc khảo sát ở các địa điểm khác trên Ấn Độ Dương đã đưa ra những hình dạng màu sắc khác biệt."
+    },
+    {
+      "id": "l038",
+      "ch": "c06",
+      "vo": "Các báo cáo ghi nhận ở Sô-li-te một dạng màu sáng hơn, vảy không mang lớp sulfua sắt đen giống quần thể Kai-rây. Tại vùng Long-kỳ từng ghi nhận ốc có vỏ nâu và vảy sẫm. Phân tích được công bố cho thấy chúng thuộc cùng một loài.",
+      "sub": "Các báo cáo ghi nhận ở Solitaire một dạng màu sáng hơn, vảy không mang lớp sulfua sắt đen giống quần thể Kai-rây. Tại vùng Longqi từng ghi nhận ốc có vỏ nâu và vảy sẫm. Phân tích được công bố cho thấy chúng thuộc cùng một loài."
+    },
+    {
+      "id": "l039",
+      "ch": "c06",
+      "vo": "Sự khác nhau này làm nổi bật vai trò của điều kiện hóa học tại chỗ. Không thể chỉ dựa vào một màu vỏ để kết luận ốc ở hai địa điểm là hai loài khác nhau. Những người nghiên cứu còn phải đối chiếu hình thái và dữ liệu di truyền.",
+      "sub": "Sự khác nhau này làm nổi bật vai trò của điều kiện hóa học tại chỗ. Không thể chỉ dựa vào một màu vỏ để kết luận ốc ở hai địa điểm là hai loài khác nhau. Những người nghiên cứu còn phải đối chiếu hình thái và dữ liệu di truyền."
+    },
+    {
+      "id": "l040",
+      "ch": "c06",
+      "vo": "Một con ốc không có lớp phủ sắt đen vẫn có các cấu trúc vảy. Điều ấy cho thấy vảy và phần khoáng sắt không phải một thứ. Nền cấu trúc sinh học có thể hình thành ngay cả ở nơi điều kiện hóa học không tạo lớp khoáng như quần thể đen.",
+      "sub": "Một con ốc không có lớp phủ sắt đen vẫn có các cấu trúc vảy. Điều ấy cho thấy vảy và phần khoáng sắt không phải một thứ. Nền cấu trúc sinh học có thể hình thành ngay cả ở nơi điều kiện hóa học không tạo lớp khoáng như quần thể đen."
+    },
+    {
+      "id": "l041",
+      "ch": "c06",
+      "vo": "Cảnh ba chiều hiện tại chọn đại diện sẫm màu. Các dạng màu khác được giải thích bằng sơ đồ, vì một thay đổi màu vật liệu đơn giản không đủ tái hiện chính xác toàn bộ ngoại hình của quần thể sống tại một địa phương cụ thể.",
+      "sub": "Cảnh ba chiều hiện tại chọn đại diện sẫm màu. Các dạng màu khác được giải thích bằng sơ đồ, vì một thay đổi màu vật liệu đơn giản không đủ tái hiện chính xác toàn bộ ngoại hình của quần thể sống tại một địa phương cụ thể."
+    },
+    {
+      "id": "l042",
+      "ch": "c06",
+      "vo": "Trong khoa học, những khác biệt tự nhiên giữa quần thể đôi khi là một thí nghiệm mà thiên nhiên đã tạo sẵn. So sánh chúng cho phép đặt câu hỏi về nguồn vật chất, chức năng của vảy và khả năng thích nghi của loài.",
+      "sub": "Trong khoa học, những khác biệt tự nhiên giữa quần thể đôi khi là một thí nghiệm mà thiên nhiên đã tạo sẵn. So sánh chúng cho phép đặt câu hỏi về nguồn vật chất, chức năng của vảy và khả năng thích nghi của loài."
+    },
+    {
+      "id": "l043",
+      "ch": "c07",
+      "vo": "Bộ giáp không phải sự thích nghi duy nhất. Như nhiều sinh vật sống quanh miệng phun, ốc chân vảy có một mối quan hệ chặt chẽ với vi khuẩn. Ở loài này, hệ vi khuẩn cộng sinh nằm bên trong cơ thể, trong một tuyến vùng thực quản.",
+      "sub": "Bộ giáp không phải sự thích nghi duy nhất. Như nhiều sinh vật sống quanh miệng phun, ốc chân vảy có một mối quan hệ chặt chẽ với vi khuẩn. Ở loài này, hệ vi khuẩn cộng sinh nằm bên trong cơ thể, trong một tuyến vùng thực quản."
+    },
+    {
+      "id": "l044",
+      "ch": "c07",
+      "vo": "Vi khuẩn sử dụng năng lượng từ các phản ứng hóa học liên quan đến hợp chất lưu huỳnh để tạo ra chất hữu cơ. Đây là hóa tổng hợp chứ không phải quang hợp. Không cần ánh nắng chiếu tới con vật để chu trình đó hoạt động.",
+      "sub": "Vi khuẩn sử dụng năng lượng từ các phản ứng hóa học liên quan đến hợp chất lưu huỳnh để tạo ra chất hữu cơ. Đây là hóa tổng hợp chứ không phải quang hợp. Không cần ánh nắng chiếu tới con vật để chu trình đó hoạt động."
+    },
+    {
+      "id": "l045",
+      "ch": "c07",
+      "vo": "Cơ thể ốc cung cấp môi trường và vận chuyển những chất cần thiết cho vi khuẩn. Đổi lại, con vật nhận được nguồn dinh dưỡng nhờ cộng sinh. Mối quan hệ ấy giúp giải thích việc tồn tại của một động vật lớn hơn vi sinh vật rất nhiều trong môi trường tối.",
+      "sub": "Cơ thể ốc cung cấp môi trường và vận chuyển những chất cần thiết cho vi khuẩn. Đổi lại, con vật nhận được nguồn dinh dưỡng nhờ cộng sinh. Mối quan hệ ấy giúp giải thích việc tồn tại của một động vật lớn hơn vi sinh vật rất nhiều trong môi trường tối."
+    },
+    {
+      "id": "l046",
+      "ch": "c07",
+      "vo": "Nghiên cứu giải phẫu năm hai nghìn không trăm mười lăm của Trần và cộng sự đã sử dụng cắt mẫu và tái dựng ba chiều cấu trúc nội tạng. Hệ tiêu hóa của ốc tương đối giản lược, phù hợp với sự phụ thuộc dinh dưỡng vào vi khuẩn cộng sinh.",
+      "sub": "Nghiên cứu giải phẫu năm hai nghìn không trăm mười lăm của Chen và cộng sự đã sử dụng cắt mẫu và tái dựng ba chiều cấu trúc nội tạng. Hệ tiêu hóa của ốc tương đối giản lược, phù hợp với sự phụ thuộc dinh dưỡng vào vi khuẩn cộng sinh."
+    },
+    {
+      "id": "l047",
+      "ch": "c07",
+      "vo": "Điều này không đồng nghĩa mọi chuyển động của ốc đều nhằm hút nước miệng phun hay ăn khoáng vật. Vi khuẩn tham gia các phản ứng chuyển hóa, còn con ốc là một động vật có cơ quan, tế bào và các nhu cầu sinh lý riêng.",
+      "sub": "Điều này không đồng nghĩa mọi chuyển động của ốc đều nhằm hút nước miệng phun hay ăn khoáng vật. Vi khuẩn tham gia các phản ứng chuyển hóa, còn con ốc là một động vật có cơ quan, tế bào và các nhu cầu sinh lý riêng."
+    },
+    {
+      "id": "l048",
+      "ch": "c07",
+      "vo": "Nhờ cộng sinh, ranh giới giữa môi trường bên ngoài và quá trình dinh dưỡng bên trong cơ thể trở thành một câu hỏi rất thú vị. Một mạng lưới sống phối hợp với dòng chất lưu mang hóa năng, chứ không tách rời khỏi môi trường địa chất của nó.",
+      "sub": "Nhờ cộng sinh, ranh giới giữa môi trường bên ngoài và quá trình dinh dưỡng bên trong cơ thể trở thành một câu hỏi rất thú vị. Một mạng lưới sống phối hợp với dòng chất lưu mang hóa năng, chứ không tách rời khỏi môi trường địa chất của nó."
+    },
+    {
+      "id": "l049",
+      "ch": "c08",
+      "vo": "Để vận chuyển chất tới vùng tuyến chứa vi khuẩn, cơ thể cần một cơ chế tuần hoàn hiệu quả. Trong nghiên cứu giải phẫu nói trên, các tác giả phát hiện mang rất lớn và hệ các khoang chứa dịch tuần hoàn phát triển khác thường so với nhiều ốc biển sâu tương tự.",
+      "sub": "Để vận chuyển chất tới vùng tuyến chứa vi khuẩn, cơ thể cần một cơ chế tuần hoàn hiệu quả. Trong nghiên cứu giải phẫu nói trên, các tác giả phát hiện mang rất lớn và hệ các khoang chứa dịch tuần hoàn phát triển khác thường so với nhiều ốc biển sâu tương tự."
+    },
+    {
+      "id": "l050",
+      "ch": "c08",
+      "vo": "Đặc biệt, nhóm nghiên cứu tái dựng phức hợp tim từ mô hình nội tạng. Trong mẫu khảo sát, phần tim gồm buồng nhận và buồng bơm chiếm xấp xỉ bốn phần trăm thể tích cơ thể. Con số này là tỷ lệ thể tích, không phải tỷ lệ khối lượng.",
+      "sub": "Đặc biệt, nhóm nghiên cứu tái dựng phức hợp tim từ mô hình nội tạng. Trong mẫu khảo sát, phần tim gồm buồng nhận và buồng bơm chiếm xấp xỉ bốn phần trăm thể tích cơ thể. Con số này là tỷ lệ thể tích, không phải tỷ lệ khối lượng."
+    },
+    {
+      "id": "l051",
+      "ch": "c08",
+      "vo": "Các tác giả cho rằng hệ tuần hoàn phát triển có thể hỗ trợ đưa oxy và các chất cần thiết như sulfua tới cơ quan chứa vi khuẩn trong môi trường thiếu oxy tương đối. Cách diễn giải chức năng này dựa vào giải phẫu, chứ không phải quay được dòng dịch trong cơ thể sống.",
+      "sub": "Các tác giả cho rằng hệ tuần hoàn phát triển có thể hỗ trợ đưa oxy và các chất cần thiết như sulfua tới cơ quan chứa vi khuẩn trong môi trường thiếu oxy tương đối. Cách diễn giải chức năng này dựa vào giải phẫu, chứ không phải quay được dòng dịch trong cơ thể sống."
+    },
+    {
+      "id": "l052",
+      "ch": "c08",
+      "vo": "Những sơ đồ trên màn chỉ thể hiện mối liên hệ chức năng: mang trao đổi khí, hệ tuần hoàn vận chuyển chất, và tuyến thực quản là nơi cộng sinh. Chúng không thể dùng để định vị chính xác từng cơ quan hoặc đo vận tốc tuần hoàn.",
+      "sub": "Những sơ đồ trên màn chỉ thể hiện mối liên hệ chức năng: mang trao đổi khí, hệ tuần hoàn vận chuyển chất, và tuyến thực quản là nơi cộng sinh. Chúng không thể dùng để định vị chính xác từng cơ quan hoặc đo vận tốc tuần hoàn."
+    },
+    {
+      "id": "l053",
+      "ch": "c08",
+      "vo": "Điều thú vị nằm ở sự tương tác. Vật liệu bên ngoài liên hệ với hóa học lưu huỳnh; hệ cơ quan bên trong liên hệ với vi khuẩn; các dòng chất của môi trường cung cấp điều kiện cho cả hệ thống. Từng đặc trưng chỉ là một phần của bức tranh.",
+      "sub": "Điều thú vị nằm ở sự tương tác. Vật liệu bên ngoài liên hệ với hóa học lưu huỳnh; hệ cơ quan bên trong liên hệ với vi khuẩn; các dòng chất của môi trường cung cấp điều kiện cho cả hệ thống. Từng đặc trưng chỉ là một phần của bức tranh."
+    },
+    {
+      "id": "l054",
+      "ch": "c08",
+      "vo": "Nếu bỏ đi môi trường miệng phun, sẽ rất khó giải thích vì sao một con ốc có cấu trúc đặc biệt đến vậy. Không phải tất cả ốc biển sâu đều có tim hay hệ vảy giống thế, nên những kết luận này chỉ áp dụng cho loài được nghiên cứu.",
+      "sub": "Nếu bỏ đi môi trường miệng phun, sẽ rất khó giải thích vì sao một con ốc có cấu trúc đặc biệt đến vậy. Không phải tất cả ốc biển sâu đều có tim hay hệ vảy giống thế, nên những kết luận này chỉ áp dụng cho loài được nghiên cứu."
+    },
+    {
+      "id": "l055",
+      "ch": "c09",
+      "vo": "Sự thích nghi đặc biệt có cái giá của nó. Năm hai nghìn không trăm mười chín, ốc chân vảy được đưa vào Sách Đỏ ai diu xi en ở mức nguy cấp. Đánh giá đó nêu nguy cơ đối với các sinh cảnh miệng phun do hoạt động khai khoáng biển sâu.",
+      "sub": "Sự thích nghi đặc biệt có cái giá của nó. Năm hai nghìn không trăm mười chín, ốc chân vảy được đưa vào Sách Đỏ IUCN ở mức nguy cấp. Đánh giá đó nêu nguy cơ đối với các sinh cảnh miệng phun do hoạt động khai khoáng biển sâu."
+    },
+    {
+      "id": "l056",
+      "ch": "c09",
+      "vo": "Nơi sống của loài gồm các điểm nhỏ trong một đại dương rất rộng. Tài liệu đánh giá khi ấy dựa vào một số địa điểm đã biết. Không nên coi số địa điểm của một đánh giá cũ là con số chắc chắn cho mọi cuộc khảo sát tương lai.",
+      "sub": "Nơi sống của loài gồm các điểm nhỏ trong một đại dương rất rộng. Tài liệu đánh giá khi ấy dựa vào một số địa điểm đã biết. Không nên coi số địa điểm của một đánh giá cũ là con số chắc chắn cho mọi cuộc khảo sát tương lai."
+    },
+    {
+      "id": "l057",
+      "ch": "c09",
+      "vo": "Việc tác động tới nền đá, chất lưu hoặc làm tăng trầm tích trong nước có thể ảnh hưởng đến sinh vật sống quanh miệng phun. Đối với một loài phụ thuộc vào môi trường đặc thù, việc mất sinh cảnh có thể là rủi ro lớn, dù lớp vỏ rất bền.",
+      "sub": "Việc tác động tới nền đá, chất lưu hoặc làm tăng trầm tích trong nước có thể ảnh hưởng đến sinh vật sống quanh miệng phun. Đối với một loài phụ thuộc vào môi trường đặc thù, việc mất sinh cảnh có thể là rủi ro lớn, dù lớp vỏ rất bền."
+    },
+    {
+      "id": "l058",
+      "ch": "c09",
+      "vo": "Chúng ta vẫn thiếu nhiều dữ liệu về sự phân tán ấu trùng, mối liên hệ giữa các quần thể và khả năng hồi phục sau một biến đổi sinh cảnh. Một danh sách những điều chưa biết không phải là bằng chứng cho sự tuyệt chủng hay khả năng phục hồi chắc chắn.",
+      "sub": "Chúng ta vẫn thiếu nhiều dữ liệu về sự phân tán ấu trùng, mối liên hệ giữa các quần thể và khả năng hồi phục sau một biến đổi sinh cảnh. Một danh sách những điều chưa biết không phải là bằng chứng cho sự tuyệt chủng hay khả năng phục hồi chắc chắn."
+    },
+    {
+      "id": "l059",
+      "ch": "c09",
+      "vo": "Hành trình của ốc chân vảy cho ta một ví dụ đẹp về cách sự sống kết nối với địa chất. Các vảy có nền hữu cơ. Sắt từ chất lưu tham gia phản ứng với lưu huỳnh. Vi khuẩn cộng sinh cung cấp dinh dưỡng, và toàn bộ cơ thể thích nghi với môi trường.",
+      "sub": "Hành trình của ốc chân vảy cho ta một ví dụ đẹp về cách sự sống kết nối với địa chất. Các vảy có nền hữu cơ. Sắt từ chất lưu tham gia phản ứng với lưu huỳnh. Vi khuẩn cộng sinh cung cấp dinh dưỡng, và toàn bộ cơ thể thích nghi với môi trường."
+    },
+    {
+      "id": "l060",
+      "ch": "c09",
+      "vo": "Một chiếc vỏ đặc biệt không biến con vật thành sinh vật bất khả xâm phạm. Điều đáng kinh ngạc là sự phối hợp của nhiều cấu trúc nhỏ, nhiều phản ứng hóa học và một hệ sinh thái ở nơi tưởng như không thể có sự sống phong phú.",
+      "sub": "Một chiếc vỏ đặc biệt không biến con vật thành sinh vật bất khả xâm phạm. Điều đáng kinh ngạc là sự phối hợp của nhiều cấu trúc nhỏ, nhiều phản ứng hóa học và một hệ sinh thái ở nơi tưởng như không thể có sự sống phong phú."
+    },
+    {
+      "id": "l061",
+      "ch": "c09",
+      "vo": "Những cảnh vừa xem là xi gi ai và sơ đồ khoa học, không phải footage từ đáy biển. Các nghiên cứu gốc sẽ được ghi trong phần nguồn. Hãy tiếp tục khám phá cùng Bí Ẩn Đại Dương, bằng sự tò mò đi đôi với kiểm chứng.",
+      "sub": "Những cảnh vừa xem là CGI và sơ đồ khoa học, không phải footage từ đáy biển. Các nghiên cứu gốc sẽ được ghi trong phần nguồn. Hãy tiếp tục khám phá cùng Bí Ẩn Đại Dương, bằng sự tò mò đi đôi với kiểm chứng."
+    }
+  ]
+}
