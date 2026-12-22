@@ -1,0 +1,289 @@
+{
+  "id": "BD-L026",
+  "film": 29,
+  "duration": 720,
+  "assets": [
+    "SV041",
+    "engine diffuse water column",
+    "BC029 generalized Cretaceous sediment"
+  ],
+  "source": "CGI 960x540 15fps 8s MKV plates; master upscale/duplicate to 1080p30; nominal 9m illustrative rig, not specimen",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Chiếc đầu khổng lồ trong biển cổ",
+      "source_sequence": [
+        "angle0",
+        "card_00a",
+        "approach0",
+        "jaw0",
+        "card_00b",
+        "side0",
+        "dorsal0",
+        "approach0",
+        "side0"
+      ],
+      "voice_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c01",
+      "title": "Biển Eromanga thời Phấn Trắng",
+      "source_sequence": [
+        "shelf0",
+        "card_01a",
+        "shelf1",
+        "angle1",
+        "card_01b",
+        "reverse0",
+        "side1",
+        "shelf1",
+        "reverse0"
+      ],
+      "voice_ids": [
+        "l004",
+        "l005",
+        "l006",
+        "l007"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c02",
+      "title": "Một mảnh hàm đặt tên",
+      "source_sequence": [
+        "jaw1",
+        "card_02a",
+        "anatomy0",
+        "jaw2",
+        "card_02b",
+        "approach1",
+        "side2",
+        "anatomy0",
+        "approach1"
+      ],
+      "voice_ids": [
+        "l008",
+        "l009",
+        "l010",
+        "l011"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c03",
+      "title": "Giải phẫu của pliosaur",
+      "source_sequence": [
+        "anatomy1",
+        "card_03a",
+        "dorsal1",
+        "fin0",
+        "card_03b",
+        "tail0",
+        "reverse1",
+        "dorsal1",
+        "tail0"
+      ],
+      "voice_ids": [
+        "l012",
+        "l013",
+        "l014",
+        "l015"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c04",
+      "title": "Hàm và bộ răng",
+      "source_sequence": [
+        "jaw3",
+        "card_04a",
+        "jaw4",
+        "approach2",
+        "card_04b",
+        "anatomy2",
+        "side3",
+        "jaw4",
+        "anatomy2"
+      ],
+      "voice_ids": [
+        "l016",
+        "l017",
+        "l018",
+        "l019"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c05",
+      "title": "Một bộ xương tại Harvard",
+      "source_sequence": [
+        "side4",
+        "card_05a",
+        "angle2",
+        "reverse2",
+        "card_05b",
+        "tail1",
+        "shelf2",
+        "angle2",
+        "tail1"
+      ],
+      "voice_ids": [
+        "l020",
+        "l021",
+        "l022",
+        "l023"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c06",
+      "title": "Tên khoa học và cuộc tranh luận mới",
+      "source_sequence": [
+        "jaw5",
+        "card_06a",
+        "anatomy3",
+        "approach3",
+        "card_06b",
+        "dorsal2",
+        "reverse3",
+        "anatomy3",
+        "dorsal2"
+      ],
+      "voice_ids": [
+        "l024",
+        "l025",
+        "l026",
+        "l027"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c07",
+      "title": "Đo chiều dài như thế nào?",
+      "source_sequence": [
+        "angle3",
+        "card_07a",
+        "side5",
+        "tail2",
+        "card_07b",
+        "anatomy4",
+        "approach4",
+        "side5",
+        "anatomy4"
+      ],
+      "voice_ids": [
+        "l028",
+        "l029",
+        "l030",
+        "l031"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c08",
+      "title": "Bốn chân chèo hoạt động ra sao?",
+      "source_sequence": [
+        "fin1",
+        "card_08a",
+        "fin2",
+        "dorsal3",
+        "card_08b",
+        "fin3",
+        "tail3",
+        "fin2",
+        "fin3"
+      ],
+      "voice_ids": [
+        "l032",
+        "l033",
+        "l034",
+        "l035"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c09",
+      "title": "Những dấu vết về thức ăn",
+      "source_sequence": [
+        "approach5",
+        "card_09a",
+        "shelf3",
+        "angle4",
+        "card_09b",
+        "reverse4",
+        "tail4",
+        "shelf3",
+        "reverse4"
+      ],
+      "voice_ids": [
+        "l036",
+        "l037",
+        "l038",
+        "l039"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c10",
+      "title": "Bảo tàng và những mảnh thật",
+      "source_sequence": [
+        "shelf4",
+        "card_10a",
+        "anatomy5",
+        "shelf5",
+        "card_10b",
+        "dorsal4",
+        "fin4",
+        "anatomy5",
+        "dorsal4"
+      ],
+      "voice_ids": [
+        "l040",
+        "l041",
+        "l042",
+        "l043"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    },
+    {
+      "id": "c11",
+      "title": "Điều chiếc đầu thực sự kể lại",
+      "source_sequence": [
+        "angle5",
+        "card_11a",
+        "reverse5",
+        "dorsal5",
+        "card_11b",
+        "fin5",
+        "tail5",
+        "reverse5",
+        "fin5"
+      ],
+      "voice_ids": [
+        "l044",
+        "l045",
+        "l046",
+        "l047"
+      ],
+      "camera": "tracking/orbit/dolly with underwater parallax; phase-shifted four flippers; mouth-closeups only as illustration",
+      "audio": "original synthetic underwater rumble / bubbles / harmonic pad, voice-ducked, chapter transitions"
+    }
+  ]
+}
