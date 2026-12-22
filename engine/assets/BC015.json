@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "NGUỒN GỐC ĐANG TRANH LUẬN · không khẳng định là di tích",
   "classification": "NGUỒN GỐC ĐANG TRANH LUẬN",
-  "version": "draft-qa-b3-r3",
+  "version": "draft-dot-20261222-jointed-shelves",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "yonaguni",
+    "jointedShelves": true,
     "seed": 70627,
     "background": "#295b76",
     "colors": [

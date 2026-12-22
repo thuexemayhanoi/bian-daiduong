@@ -424,14 +424,22 @@ export function buildSetDraft(def) {
     // BC013–017: distinct site motifs; these forms are not surveyed plans.
     if(['atlit','kekova','yonaguni','atlantis'].includes(p)){
       const weathered=p==='atlit' && d.stoneWeathering===true;
-      const freshStone=(x,z,y,h,L,W,material,skew=.23)=>{
-        const shape=new T.Shape();
+      const freshStone=(x,z,y,h,L,W,material,skew=.23,layer=-1)=>{
+        const shape=new T.Shape(),bedrock=layer>=0;
         const cross=[[-.50,-.25],[-.23,-.53],[.32,-.46],[.55,-.16],[.45,.34],[.15,.52],[-.42,.42]];
-        cross.forEach(([u,v],j)=>{
-          const u0=(u+jitter(skew))*L,v0=(v+jitter(skew))*W;
-          if(j===0)shape.moveTo(u0,v0);else shape.lineTo(u0,v0);
+        const points=cross.map(([u,v])=>new T.Vector2((u+jitter(skew))*L,(v+jitter(skew))*W));
+        points.forEach((pt,j)=>{
+          if(j===0)shape.moveTo(pt.x,pt.y);else shape.lineTo(pt.x,pt.y);
+          if(bedrock){
+            const end=points[(j+1)%points.length],dx=end.x-pt.x,dz=end.y-pt.y;
+            const span=Math.hypot(dx,dz), cut=.22+.12*Math.sin(layer*.9+j*1.8);
+            // Irregular fractures along the scarp, but retain predominantly straight joint edges.
+            for(const [t,chip] of [[cut,0],[cut+.13,.13+.09*Math.sin(layer+j)],[cut+.29,.024],[.82,-.04]]){
+              shape.lineTo(pt.x+t*dx-chip*dz/span,pt.y+t*dz+chip*dx/span);
+            }
+          }
         });shape.closePath();
-        const geo=new T.ExtrudeGeometry(shape,{depth:h,steps:weathered?4:1,bevelEnabled:true,
+        const geo=new T.ExtrudeGeometry(shape,{depth:h,steps:weathered?4:bedrock?6:1,bevelEnabled:true,
           bevelThickness:weathered?Math.min(.10,h*.25):Math.min(.058,h*.19),
           bevelSize:weathered?Math.min(.092,Math.min(L,W)*.16):.053,bevelSegments:weathered?2:1});
         geo.rotateX(-Math.PI/2);
@@ -440,6 +448,11 @@ export function buildSetDraft(def) {
           const X=p0.getX(i),Y=p0.getY(i),Z=p0.getZ(i);
           p0.setY(i,Y+.052*Math.sin(2*X+Z)+.034*Math.cos(.8*X-2*Z));
           p0.setX(i,X+.10*Y*Math.sin(.5+Z));
+          if(bedrock){
+            const height=T.MathUtils.clamp(Y/h,0,1);
+            p0.setY(i,Y+.052*Math.sin(.95*X+Z*.74+layer)+.019*X-.012*Z);
+            p0.setX(i,X+(.07*Math.sin(Z*1.78+layer)+.034*Math.sin(Z*6.2))*Math.sin(height*Math.PI));
+          }
           if(weathered){
             // Pinching and shear across the courses break the machined prism silhouette.
             // Same coordinates receive the same deformation on both sides of each seam.
@@ -473,6 +486,10 @@ export function buildSetDraft(def) {
             const patch=.5+.5*Math.sin(X*11+Z*3.3)*Math.cos(Z*9-Y*8);
             const edge=T.MathUtils.clamp((.26-Y)*.95+.19*patch,0,.38);
             c.lerp(new T.Color('#636851'),edge).multiplyScalar(.96+.09*patch);
+          }
+          if(bedrock){
+            const lamina=.5+.5*Math.sin(Y*25.0-X*.44+Z*.26+.42*Math.sin(X*2.1+Z));
+            c.multiplyScalar(.88+.19*lamina).lerp(new T.Color('#65736e'),.13);
           }
           c.toArray(rgb,3*i);
         }
@@ -553,11 +570,15 @@ export function buildSetDraft(def) {
       }
       if(p==='yonaguni'){
         // Offset bedrock shelves with a few straight fractures, not masonry/stairs.
+        const jointed=d.jointedShelves===true;
+        const beds=[-.39,.31,.85,1.55,2.02,2.77,3.14];
         for(let j=0;j<7;j++){
-          const y=-.39+j*.58,z=-4.4+j*.19;
-          const b=freshStone(-1.55+j*.18,z,y,.73-j*.012,16.1-j*1.37,13.2-j*1.00,tone(1+j%2),.09);
+          const y=jointed?beds[j]:-.39+j*.58,z=-4.4+j*.19;
+          const h=jointed?(beds[j+1]??(beds[j]+.54))-y+.23:.73-j*.012;
+          const b=freshStone(-1.55+j*.18,z,y,h,16.1-j*1.37,13.2-j*1.00,tone(jointed?1:1+j%2),.09,jointed?j:-1);
           b.rotation.y=.14+j*.039;
-          if(j<5)freshStone(4.7-j*.53,3.7-j*.88,y-.1,.62,3.65,3.2,tone(1+j%2),.18).rotation.y=-.31+j*.04;
+          if(j<5)freshStone(4.7-j*.53,(jointed?2.46:3.7)-j*.88,y-.1,jointed?h:.62,
+            3.65,3.2,tone(jointed?1:1+j%2),.18,jointed?j+7:-1).rotation.y=-.31+j*.04;
         }
         for(let i=0;i<18;i++){
           const x=jitter(23),z=jitter(7)+5.3;

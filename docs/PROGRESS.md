@@ -260,3 +260,7 @@ Thử bề mặt đá bớt phẳng và mềm mép riêng cho BC013, không thay
 ### 22/12/2026 · Nhánh Dot · BC014 Kekova
 
 Hạ thềm trước sườn và bám đá vào nền tại tâm: 14/14 chân tường đọc được thay vì bị lấp. [Ảnh và 24 khung kiểm tra](assets/BC014.md); vẫn Chưa đạt do sườn và bậc còn thô, chưa tích hợp phim.
+
+### 22/12/2026 · Nhánh Dot · BC015 Yonaguni
+
+Thử mép gãy và chiều dày địa tầng khác nhau, kéo sườn phụ về gần khối chính. [So sánh và kiểm tra](assets/BC015.md). Giữ nhãn nguồn gốc đang tranh luận và Chưa đạt: góc cao, chất đá, ánh sáng và ghép phim chưa đạt.
