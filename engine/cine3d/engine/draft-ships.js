@@ -39,13 +39,21 @@ function hull(g,d,m){
  }
  return edge;
 }
-function mast(g,z,y,w,design='square',sails=1,soft=false){
+function mast(g,z,y,w,design='square',sails=1,soft=false,skiffEdge=null){
  tube(g,baseM.wood,[0,.04,z],[0,y,z],.034,.015);
- for(const end of [-1,1])tube(g,baseM.dark,[0,y*.84,z],[end*.45,.08,z-.35],.008);
+ for(const end of [-1,1]){
+  if(!skiffEdge){tube(g,baseM.dark,[0,y*.84,z],[end*.45,.08,z-.35],.008);continue;}
+  const stern=z-(end<0?.40:.31),i=skiffEdge.findIndex(([q])=>q>=stern);
+  const [za,wa,ha]=skiffEdge[i-1],[zb,wb,hb]=skiffEdge[i],k=(stern-za)/(zb-za);
+  const x=end*(wa+(wb-wa)*k-.017), h=ha+(hb-ha)*k;
+  const fiber=mat(end<0?'#806c51':'#9b8261',.96,0);
+  box(g,baseM.wood,x,h+.011,stern,.045,.025,.065);
+  curve(g,fiber,[[0,y*.84,z],[x*.48,y*.37,z-.17],[x,h+.024,stern]],.006);
+ }
  if(!sails)return;
  if(design==='lug'){
   const p=[[0,y*.22,z+.04],[-w*.67,y*.58,z-.07],[-w*.43,y*.92,z], [w*.68,y*.96,z], [w*.5,y*.42,z+.03]];
-  sail(g,p,soft);tube(g,baseM.wood,p[2],p[3],.016);return;
+  sail(g,p,soft,!!skiffEdge);tube(g,baseM.wood,p[2],p[3],.016);return;
  }
  if(design==='lateen'){
   const p=[[-w*.80,y*.35,z],[w*.53,y*.93,z],[w*.40,y*.24,z+.06]];sail(g,p,soft);tube(g,baseM.wood,p[0],p[1],.016);return;
@@ -56,8 +64,8 @@ function mast(g,z,y,w,design='square',sails=1,soft=false){
   tube(g,baseM.wood,[-ww-.02,top,z],[ww+.02,top,z],.014);
  }
 }
-function sail(g,p,soft=false){
- const pos=p.flat(),m=baseM.sail; m.side=T.DoubleSide;
+function sail(g,p,soft=false,skiff=false){
+ const pos=p.flat(),m=skiff?mat('#ffffff',.96,0):baseM.sail; m.side=T.DoubleSide;
  const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));let a=[];
  if(soft){
   const pp=p.map(v=>V(...v)),center=pp.reduce((x,y)=>x.add(y),V(0,0,0)).multiplyScalar(1/pp.length);center.z+=.045;
@@ -72,6 +80,18 @@ function sail(g,p,soft=false){
   for(let r=0;r<rings-1;r++)for(let k=0;k<seg;k++){const j=1+r*seg+k,n=1+r*seg+(k+1)%seg;a.push(j,j+seg,n,n,j+seg,n+seg);}
   geo.setAttribute('position',new T.Float32BufferAttribute(positions,3));
  }else for(let i=1;i<p.length-1;i++)a.push(0,i,i+1);
+ if(skiff){
+  m.vertexColors=true;
+  const canvas=geo.attributes.position, colors=[], base=new T.Color('#d4bf96');
+  for(let i=0;i<canvas.count;i++){
+   const x=canvas.getX(i), y=canvas.getY(i);
+   // Broad dye variation, subtly shaded outer hem, no applied texture.
+   const band=.92+.054*Math.sin(x*14+y*3)+.024*Math.cos(y*29-x*8);
+   const hem=i>=canvas.count-30?.77:1;
+   colors.push(...base.clone().multiplyScalar(band*hem).toArray());
+  }
+  geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+ }
  geo.setIndex(a);geo.computeVertexNormals();
  mesh(g,geo,m);
  for(let i=0;i<p.length;i++)tube(g,baseM.wood,p[i],p[(i+1)%p.length],.008);
@@ -208,7 +228,7 @@ function vessel(g,d){
  const o=d.shape,c=baseM;
  const edge=hull(g,o,mat(o.color??'#3d4a4d'));
  if(o.kind==='sail'){
-  for(const [z,h,w,n,style] of o.masts)mast(g,z,h,w,style,n,o.finish?.softSail);
+  for(const [z,h,w,n,style] of o.masts)mast(g,z,h,w,style,n,o.finish?.softSail,d.id==='PT021'?edge:null);
   for(const [z,h,w,l] of o.castles??[])box(g,c.wood,0,h/2,z,w,h,l);
   const z=-1.38;
   if(o.gallery)for(let i=0;i<o.gallery;i++)for(const x of [-.34,-.18,0,.18,.34])
