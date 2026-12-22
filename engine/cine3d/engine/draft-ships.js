@@ -224,7 +224,13 @@ function shipFinish(g,d,edge){
      for(const z of [.17,.40,.63])box(g,c.glass,s*.269,.405,z,.010,.046,.06);
    }
    box(g,c.blue??c.iron,0,.607,.71,.41,.022,.49);
-   for(let i=-3;i<=3;i++)box(g,c.glass,i*.052,.483,1.024,.032,.041,.012);
+   // PT014 only: an outward-facing CGI bridge band and cosmetic exhaust housing.
+   const fascia=mat('#384c50',.72,.15), trim=mat('#c8d0c6',.83,.06);
+   box(g,fascia,0,.488,1.021,.486,.095,.018);
+   for(let i=-3;i<=3;i++)box(g,c.glass,i*.068,.492,1.035,.059,.066,.011);
+   box(g,trim,0,.553,1.018,.527,.020,.072);
+   box(g,c.iron,0,.206,-.288,.225,.316,.215);
+   box(g,c.white,0,.102,-.288,.264,.110,.254);
    tube(g,c.iron,[0,.873,.67],[0,.873,.49],.021);
    ell(g,c.white,0,.660,.63,.062,.042,.049);
  }else if(d.id==='PT026'){
@@ -295,7 +301,16 @@ function vessel(g,d){
   const zz=z+j*.31,x=o.finish?.tenderX??.37;ell(g,c.white,s*x,y,zz,o.finish?.054:.07,o.finish?.038:.047,o.finish?.11:.14);
   tube(g,c.iron,[s*x,y+.12,zz],[s*x,y-.06,zz],.010);
  }
- if(o.aFrame)for(const s of [-1,1])tube(g,c.gold,[s*.42,.10,-1.37],[s*.14,.87,-1.63],.048,.031);
+ if(o.aFrame)for(const s of [-1,1]){
+  if(d.id==='PT014'){
+   const z=-1.37, j=edge.findIndex(e=>e[0]>=z);
+   const [p,q]=[edge[j-1],edge[j]], t=(z-p[0])/(q[0]-p[0]);
+   const y=p[2]+t*(q[2]-p[2])+.001;
+   const x=s*(p[1]+t*(q[1]-p[1])-.079);
+   box(g,c.iron,x,y+.022,z,.133,.045,.145);
+   tube(g,c.gold,[x,y+.039,z],[s*.14,.87,-1.63],.048,.031);
+  }else tube(g,c.gold,[s*.42,.10,-1.37],[s*.14,.87,-1.63],.048,.031);
+ }
  if(o.aFrame)tube(g,c.gold,[-.14,.87,-1.63],[.14,.87,-1.63],.042);
  if(o.sidewheels)for(const side of [-1,1]){
    // Covered side-wheel silhouettes only, with no moving parts.
