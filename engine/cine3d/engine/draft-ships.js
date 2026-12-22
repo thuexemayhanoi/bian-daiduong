@@ -669,9 +669,15 @@ function maritimeCurioProps(g){
   mesh(a,new T.ExtrudeGeometry(fluke,{depth:.034,bevelEnabled:true,bevelThickness:.009,bevelSize:.01,bevelSegments:1}),iron,s*.381,-.349,.046);
  }
  const compass=new T.Group();g.add(compass);compass.position.set(.29,-.105,.40);compass.rotation.x=.53;
- const o=mesh(compass,new T.CylinderGeometry(.207,.213,.12,31),bronze);
+ // Illustrative wooden bowl: curved below, recessed at the dial.
+ const bowl=mat('#4d3829',.9,.04), brass=mat('#99815a',.72,.38);
+ const bowlProfile=[[0,-.085],[.089,-.085],[.105,-.077],[.147,-.071],
+  [.176,-.055],[.196,-.023],[.205,.018],[.205,.055],[.198,.066],
+  [.181,.066],[.179,.041],[.160,.018],[0,.014]].map(q=>new T.Vector2(...q));
+ mesh(compass,new T.LatheGeometry(bowlProfile,48),bowl);
+ const bezel=tor(compass,brass,0,.063,0,.190,.006);bezel.rotation.x=Math.PI/2;
+ const foot=tor(compass,bowl,0,-.081,0,.091,.005);foot.rotation.x=Math.PI/2;
  mesh(compass,new T.CylinderGeometry(.178,.178,.017,36),c.bone,0,.058,0);
- const ring=tor(compass,c.wood,0,.065,0,.188,.012);ring.rotation.x=Math.PI/2;
  for(let i=0;i<32;i++){
   const a=i*Math.PI/16;
   tube(compass,c.dark,[Math.cos(a)*.156,.068,Math.sin(a)*.156],[Math.cos(a)*.174,.068,Math.sin(a)*.174],i%8===0?.004:.002);
@@ -684,7 +690,9 @@ function maritimeCurioProps(g){
  mesh(g,new T.LatheGeometry(p,38),bronze,.77,.143,-.156);
  for(const [y,r] of [[-.093,.180],[-.075,.174],[.139,.096],[.187,.07]]){const r0=tor(g,c.gold,.77,y,-.156,r,.008);r0.rotation.x=Math.PI/2;}
  tor(g,iron,.77,.292,-.156,.042,.011);
- ell(g,iron,.77,-.096,-.156,.028,.039,.030);
+ // Visible connection from the interior crown into the clapper.
+ tube(g,iron,[.77,.237,-.156],[.759,-.088,-.156],.010,.014);
+ ell(g,iron,.759,-.096,-.156,.028,.039,.030);
 }
 
 function systems(g,d){
