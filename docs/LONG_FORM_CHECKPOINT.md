@@ -466,3 +466,5 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - Research from 11 source URLs and 60 Vietnamese segments/12 chapters; SV038/BC030 procedural CGI and 12×5 distinct intermediate plates, 4 voice partitions VieNeu-TTS v3 Turbo CPU Thiện Minh. Source push triggers the two workflows; no MP4 artifacts. Do not re-run active jobs. Local postproduction/QA pending.
 
 - Source commit 75801a45237f23a4a3fe44c98692d31040a5a16e. Render workflow 51039521228 queued, voice workflow 51039521251 in progress; check actual workflow/job state and don't duplicate. Plan and local mastering/QA/metadata scripts committed; recover exact intermediate artifact IDs after SUCCESS, verify ZIP size hash CRC and every plate. No final MP4, QA, Library/Drive delivery yet. No Matrix edit.
+
+- Initial sampled plates show large jaws and many near-identical left-side angles; added only 6 genuinely new opposite-side/front shots (reverse0–2, approach0–2), no rerender of any existing plate. Supplementary workflow triggered by this commit; use only visually accepted new plates, preserve originals for recovery. No MP4 artifacts.

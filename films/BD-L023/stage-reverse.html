@@ -1,0 +1,46 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#102e35;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {buildPreviewAsset} from '/engine/cine3d/engine/asset-builders.js';
+import {oceanSet} from '/engine/cine3d/engine/ocean-sets.js';
+const def=await(await fetch('/engine/assets/SV038.json')).json(),set=await(await fetch('/engine/assets/BC030.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.23;document.body.append(R.domElement);
+const modes={
+ reverse:{a:-1.15,d:5.15,y:.8,f:[0,0,.2]},
+ approach:{a:.11,d:4.35,y:.90,f:[0,.02,1.05]}
+};
+let scene,cam,env,column,rig,root,mode,variant;
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;scene=new T.Scene();cam=new T.PerspectiveCamera(39,960/540,.05,250);
+ if(m==='shelf'){
+  env=buildPreviewAsset(set);scene.add(env.group);scene.background=new T.Color('#42747c');
+ }else{
+  env=oceanSet('twilight_zone',{}, {seed:71985+v*101+Object.keys(modes).indexOf(m),waterFX:'basic',midwaterColumn:true});scene.add(env.group);
+  column=env.group.getObjectByName('twilight-diffuse-ambient');const u=column.material.uniforms;u.down.value.set('#15303c');u.mid.value.set('#2c5e69');u.up.value.set(m==='surface'?'#79b6bd':'#589ba5');
+ }
+ scene.fog=new T.FogExp2(m==='shelf'?'#42747c':'#2d5965',.030);
+ let key=new T.DirectionalLight(0xe9f7ef,3.5);key.position.set(-4,7,2);scene.add(key);
+ let fill=new T.DirectionalLight(0xa4d6e0,1.2);fill.position.set(4,1.9,3.2);scene.add(fill);
+ let rim=new T.DirectionalLight(0xb3dfdb,2.1);rim.position.set(-2,5,-5);scene.add(rim);
+ scene.add(new T.HemisphereLight(0xc9eee9,0x546c69,1.0));
+ rig=buildPreviewAsset(def);rig.update(0,'idle_swim');rig.group.updateMatrixWorld(true);
+ const box=new T.Box3().setFromObject(rig.group),len=box.max.z-box.min.z,center=box.getCenter(new T.Vector3());
+ if(!Number.isFinite(len)||len<=0)throw Error('invalid rig');
+ root=new T.Group();rig.group.position.set(-center.x,0,-center.z);root.add(rig.group);root.scale.setScalar(5/len);scene.add(root);
+}
+function frame(t){
+ const cfg=modes[mode],m=mode,drift=t/8-.5,phase=variant*1.57;
+ env.update(t);
+ rig.update(t+phase,'idle_swim');
+ const jaw=rig.group.getObjectByName('jaw');if(jaw)jaw.rotation.x=(m==='approach'?.12:.075)+.025*Math.sin(t*.80+phase);
+ let h=m==='shelf'?2.8:m==='surface'?5.1:3.6;
+ root.rotation.set((m==='dive'?.115:0)+.025*Math.sin(t*.8+phase),(variant-1)*.095,.018*Math.cos(t*.9+phase));
+ root.position.set(.09*Math.sin(t*.72+phase),h+(m==='dive'?-.85*drift:0)+.085*Math.sin(t*.8+phase),(m==='glide'?1.8:.9)*drift);
+ const focus=new T.Vector3(...cfg.f).add(root.position);
+ const a=cfg.a+(variant-2)*.29+.16*Math.sin(.42+t*.31),d=cfg.d*(1+.075*Math.cos(t*.32+variant));
+ cam.position.set(focus.x+Math.sin(a)*d,focus.y+cfg.y+.1*Math.sin(t*.42+variant),focus.z+Math.cos(a)*d);
+ cam.lookAt(focus);R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.91).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>
