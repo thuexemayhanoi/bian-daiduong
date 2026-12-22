@@ -9,6 +9,7 @@
   "compiled_preview_only": true,
   "scene": {
     "profile": "port-royal",
+    "spalledBrick": true,
     "seed": 70239,
     "background": "#3b665f",
     "colors": [

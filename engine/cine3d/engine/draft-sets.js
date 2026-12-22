@@ -353,6 +353,21 @@ export function buildSetDraft(def) {
     }
     if(p==='port-royal'){
       const brick=['#805648','#875b51','#79564d','#68544b'];
+      const damaged=d.spalledBrick===true;
+      if(damaged)sediment.updateMatrixWorld(true);
+      sediment.name='Port Royal seabed';
+      const rubbleRay=new T.Raycaster(undefined,new T.Vector3(0,-1,0),0,5);
+      const rubbleBounds=new T.Box3();
+      const patina=['#745448','#87655a','#69564c','#765e50','#805c4c','#67544b'];
+      const spalls=damaged?[.12,.24,.32].map((fracture,i)=>{
+        const outline=new T.Shape();
+        const rim=[[-.46,-.46],[.46,-.46],[.46,.46-fracture],[.46-fracture,.46],[-.41,.46],[-.46,.34]];
+        rim.forEach(([x,y],j)=>j?outline.lineTo(x,y):outline.moveTo(x,y));outline.closePath();
+        const g=new T.ExtrudeGeometry(outline,{depth:.84,steps:1,bevelEnabled:true,bevelSegments:1,bevelSize:.035,bevelThickness:.06});
+        g.translate(0,0,-.42);
+        if(i===1)g.rotateZ(Math.PI);
+        return g;
+      }):null;
       function masonry(x,z,w,len,levels,rot){
         const g=group(x,0,z);g.rotation.y=rot;
         for(const [x0,z0,l,a] of [[0,-len*.5,w,0],[-w*.5,0,len,Math.PI*.5],[w*.5,0,len,Math.PI*.5],[0,len*.5,w,0]]){
@@ -360,7 +375,13 @@ export function buildSetDraft(def) {
           let count=Math.ceil(l/.38), b=l/count;
           for(let k=0;k<levels;k++)for(let j=0;j<count;j++){
             if(k>0&&(R()<.10+k*.013||Math.sin(j*.51+x)>.8&&k>2))continue;
-            box(brick[(j+k)%4],((j+.5)/count-.5)*l+(k%2?b*.24:0),.09+k*.155+jitter(.021),jitter(.042),b*.94,.144,.46,gg).rotation.y=jitter(.08);
+            const bx=((j+.5)/count-.5)*l+(k%2?b*.24:0),by=.09+k*.155+jitter(.021),bz=jitter(.042);
+            const seed=j*13+k*17+Math.round((x+8)*19)+(a===0?3:0)+Math.round((z0+7)*11);
+            const exposed=damaged&&k>0&&(k===levels-1||seed%7===0);
+            const unit=exposed?mesh(spalls[seed%3],patina[seed%6],bx,by,bz,b*.93,.144,.46,gg):
+              box(damaged?patina[seed%6]:brick[(j+k)%4],bx,by,bz,b*.94,.144,.46,gg);
+            unit.rotation.y=jitter(.08);
+            unit.name=exposed?'Port Royal spalled brick':'Port Royal wall brick';
           }
         }
       }
@@ -376,7 +397,15 @@ export function buildSetDraft(def) {
       for(let i=0;i<25;i++){
         const x=jitter(13),z=jitter(12),s=.117+R()*.31;
         const v=(i%3===0)?box(brick[i%4],x,.051,z,s,.082,.15+R()*.19):rock(brick[i%4],x,.011,z,s,.07+R()*.1,.15+R()*.19);
-        v.rotation.set(jitter(.24),jitter(2.15),jitter(.1));
+        v.rotation.set(jitter(.24),jitter(2.15),jitter(.1));v.name='Port Royal loose masonry chip';
+        if(damaged){
+          rubbleRay.ray.origin.set(x,2,z);
+          const hit=rubbleRay.intersectObject(sediment,false)[0];
+          if(hit){
+            rubbleBounds.setFromObject(v,true);
+            v.position.y+=hit.point.y-rubbleBounds.min.y-.025;
+          }
+        }
       }
       for(let i=0;i<7;i++){
         const v=box('#675646',-4.2+i*.65,.21+jitter(.095),-2.72+jitter(.85),.15,.24,2.2);v.rotation.set(jitter(.17),jitter(.77),jitter(.18));

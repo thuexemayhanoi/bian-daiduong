@@ -272,3 +272,7 @@ Bỏ lớp nền che lòng dẫn và sửa tên hiển thị từ “thành ph�
 ### 22/12/2026 · Nhánh Dot · BC017 Atlantis
 
 Thay hàng viên đều bằng mảng bờ đứt và bớt đều, giữ nhóm cột/vòm và nhãn Truyền thuyết. [Bản xem và kiểm tra](assets/BC017.md); chưa đạt vật liệu, ánh sáng và ghép phim.
+
+### 22/12/2026 · Nhánh Dot · BC011 Port Royal
+
+Gạch tường sứt nhẹ ở 119 vị trí và đặt 25 mảnh gạch rời sát lưới nền. [Ảnh và kiểm tra](assets/BC011.md). Giữ nhãn CGI, giữ Chưa đạt: vật liệu, ánh sáng và ghép phim còn thiếu.
