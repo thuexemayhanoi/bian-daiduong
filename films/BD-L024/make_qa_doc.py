@@ -31,6 +31,7 @@ md=f"""# BD-L024 — Dunkleosteus: Cá bọc giáp của thời Devon
 - Render sum: {q['render_total_seconds']}s = tổng elapsed từng plate, không suy diễn CPU-core hay wall duration của workflow.
 - Worker voice sum: {q['voice_worker_elapsed_sum_seconds']:.3f}s.
 - Local mix real/user/sys: {q['local_mix_measured']}.
+- Local preencode real/user/sys: {q['local_preencode_measured']}.
 - Local edit real/user/sys: {q['local_edit_measured']}.
 - Local QA real/user/sys: {q['local_final_qa_measured']}.
 - Run IDs: {', '.join(str(x['id'])+' '+x['conclusion'] for x in q['workflow_runs'])}.
