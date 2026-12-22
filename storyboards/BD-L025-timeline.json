@@ -1,0 +1,1019 @@
+{
+  "id": "BD-L025",
+  "title": "Liopleurodon: Thực hư kích thước bò sát biển cổ",
+  "duration": 600,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.1314675278076785,
+  "srt_cues": 163,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một con quái vật lớn đến đâu?",
+      "start": 0.0,
+      "end": 64.73333333333333,
+      "start_frame": 0,
+      "end_frame": 1942
+    },
+    {
+      "id": "c01",
+      "title": "Biển Jura và dấu vết trong đá",
+      "start": 64.73333333333333,
+      "end": 124.46666666666667,
+      "start_frame": 1942,
+      "end_frame": 3734
+    },
+    {
+      "id": "c02",
+      "title": "Một chiếc răng và tên khoa học",
+      "start": 124.46666666666667,
+      "end": 186.16666666666666,
+      "start_frame": 3734,
+      "end_frame": 5585
+    },
+    {
+      "id": "c03",
+      "title": "Đọc bộ xương chưa nguyên vẹn",
+      "start": 186.16666666666666,
+      "end": 242.53333333333333,
+      "start_frame": 5585,
+      "end_frame": 7276
+    },
+    {
+      "id": "c04",
+      "title": "Vì sao con số 25 mét nổi tiếng?",
+      "start": 242.53333333333333,
+      "end": 303.9,
+      "start_frame": 7276,
+      "end_frame": 9117
+    },
+    {
+      "id": "c05",
+      "title": "Phép tính mới của năm 2026",
+      "start": 303.9,
+      "end": 361.8,
+      "start_frame": 9117,
+      "end_frame": 10854
+    },
+    {
+      "id": "c06",
+      "title": "Bốn chân chèo và một chiếc đuôi ngắn",
+      "start": 361.8,
+      "end": 418.3333333333333,
+      "start_frame": 10854,
+      "end_frame": 12550
+    },
+    {
+      "id": "c07",
+      "title": "Chiếc đầu của một kẻ săn mồi",
+      "start": 418.3333333333333,
+      "end": 476.26666666666665,
+      "start_frame": 12550,
+      "end_frame": 14288
+    },
+    {
+      "id": "c08",
+      "title": "Vị trí trong hệ sinh thái Oxford Clay",
+      "start": 476.26666666666665,
+      "end": 535.2333333333333,
+      "start_frame": 14288,
+      "end_frame": 16057
+    },
+    {
+      "id": "c09",
+      "title": "Khoa học thay đổi khi có thêm chứng cứ",
+      "start": 535.2333333333333,
+      "end": 600.0,
+      "start_frame": 16057,
+      "end_frame": 18000
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 18.835625,
+      "text": "Một con bò sát biển lao qua vùng nước mờ. Cái đầu dài, bốn chân chèo mạnh và một chiếc đuôi nhỏ tạo nên dáng vẻ khác hẳn cá mập. Trên màn ảnh, Liopleurodon từng được mô tả dài tới hai mươi lăm mét. Nhưng hóa thạch thực sự kể câu chuyện nào? Liệu ta có thể đo lại kích thước của một kẻ săn mồi đã biến mất?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 19.247291666666666,
+      "end": 35.29322916666667,
+      "text": "Tên của chi bò sát này là Liopleurodon. Hôm nay chúng ta theo dấu loài Liopleurodon ferox, từ những chiếc răng ở Pháp đến những bộ xương trong lớp đất sét ở Anh. Những cảnh bơi trong phim là tái dựng bằng máy tính, không phải hình ảnh ghi lại động vật sống. Các màu da, mô mềm và động tác minh họa còn nhiều phần chưa biết."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 35.70489583333333,
+      "end": 49.131625,
+      "text": "Con vật trong mô hình được quy ước dài sáu mét, chỉ để ta dễ hình dung tỷ lệ. Số ấy không đại diện cho một hóa thạch cụ thể, cũng không phải chiều dài trung bình hoặc kỷ lục. Điều đáng chú ý là khi các nhà khoa học thay đổi cách phục dựng bộ xương, kết luận về kích thước có thể thay đổi đáng kể."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 49.54329166666667,
+      "end": 63.73858333333333,
+      "text": "Ở mỗi chặng, hãy để ý sự khác nhau giữa thứ tìm thấy và thứ được tính ra. Một chiếc răng, một khớp xương, một đoạn cột sống đều là chứng cứ. Còn chiều dài của toàn thân, sức mạnh bộ hàm hay cách chân chèo phối hợp thường cần tới so sánh và mô hình. Đó chính là bí ẩn khoa học chúng ta sẽ khám phá."
+    },
+    {
+      "id": "l004",
+      "chapter": "c01",
+      "start": 65.73858333333334,
+      "end": 80.92827083333333,
+      "text": "Hãy trở về khoảng một trăm sáu mươi lăm triệu năm trước, giữa kỷ Jura. Những vùng đất ở châu Âu ngày nay có nơi từng nằm dưới biển. Các trầm tích của hệ tầng Oxford Clay, đặc biệt tại khu vực Peterborough ở miền đông nước Anh, chứa nhiều dấu tích của các sinh vật biển, trong đó có những bộ xương bò sát rất quan trọng."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 81.3399375,
+      "end": 95.4521875,
+      "text": "Nước và bùn chôn vùi phần còn lại của sinh vật theo những cách không giống nhau. Có nơi bộ xương giữ được nhiều phần liên tiếp, có nơi chỉ còn răng hoặc mảnh sọ tách rời. Thời gian, dòng nước, sự phân hủy và quá trình nén ép có thể làm mất nhiều chi tiết, vì vậy không nên coi mọi mẫu là một cơ thể nguyên vẹn."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 95.86385416666667,
+      "end": 109.5970625,
+      "text": "Các lò gạch quanh Peterborough từng khai thác lượng đất sét lớn. Việc khai thác vô tình đưa nhiều hóa thạch lên mặt đất, nơi chúng được người sưu tập và các bảo tàng lưu giữ. Những vật liệu vốn có thể bị bỏ đi trong sản xuất gạch trở thành dữ liệu giúp chúng ta hiểu những động vật sống trong biển cổ."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 110.00872916666667,
+      "end": 123.47779166666666,
+      "text": "Đáy biển minh họa ở đây chỉ là một vùng trầm tích suy dựng, không mô tả chính xác địa điểm hay độ sâu của một hóa thạch cụ thể. Ta có thể xác định tuổi đá và môi trường lắng đọng dựa trên nghiên cứu địa chất; nhưng không thể chỉ nhìn một tảng đá rồi kết luận rằng con vật luôn sống sát đáy."
+    },
+    {
+      "id": "l008",
+      "chapter": "c02",
+      "start": 125.47779166666666,
+      "end": 139.02422916666666,
+      "text": "Câu chuyện về tên gọi khởi đầu vào thế kỷ mười chín. Nhà cổ sinh vật học người Pháp Henri Émile Sauvage đặt tên Liopleurodon ferox năm một nghìn tám trăm bảy mươi ba. Mẫu gốc là một chiếc răng từ miền bắc nước Pháp, hiện thuộc bộ sưu tập của bảo tàng lịch sử tự nhiên ở Lille."
+    },
+    {
+      "id": "l009",
+      "chapter": "c02",
+      "start": 139.43589583333332,
+      "end": 154.3190625,
+      "text": "Một chiếc răng có thể cho thấy hình dạng thân răng, bề mặt và đặc điểm của bộ răng, nhưng nó không nói hết về chiều dài cơ thể. Kích thước răng giữa các cá thể và giữa những nhóm có họ hàng có thể khác nhau. Khi có thêm mẫu sọ và bộ xương, nhà nghiên cứu mới có cơ sở tốt hơn để nối các mảnh chứng cứ."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 154.73072916666666,
+      "end": 170.42447916666666,
+      "text": "Bò sát thuộc nhóm plesiosaur có nhiều kiểu hình. Không phải mọi plesiosaur đều có cổ dài và đầu nhỏ. Liopleurodon thuộc nhóm pliosaurid, thường được nhận ra qua chiếc cổ tương đối ngắn, đầu lớn và bốn chi biến đổi thành chân chèo. Những đặc điểm ấy giúp phân biệt nó với nhiều hình tượng bò sát biển cổ khác."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 170.83614583333335,
+      "end": 185.17210416666666,
+      "text": "Đây không phải một loài cá và cũng không phải khủng long sống trong nước. Nó là một bò sát thích nghi với môi trường thủy sinh. Dáng cơ thể thuôn giúp di chuyển trong nước, nhưng nó vẫn thuộc một nhánh bò sát có lịch sử tiến hóa khác với cá mập và cá voi. Hình dạng tương tự không đồng nghĩa với quan hệ họ hàng gần."
+    },
+    {
+      "id": "l012",
+      "chapter": "c03",
+      "start": 187.17210416666666,
+      "end": 201.24304166666667,
+      "text": "Một nghiên cứu năm hai nghìn không trăm lẻ ba mô tả một xương vùng sau hộp sọ được tìm từ lớp Oxford Clay. Các tác giả nhận dạng mẫu ấy một cách dè dặt là Liopleurodon ferox trưởng thành. Từ xương riêng lẻ, họ suy ra sọ dài khoảng một mét hai sáu và cơ thể dài khoảng sáu mét ba chín."
+    },
+    {
+      "id": "l013",
+      "chapter": "c03",
+      "start": 201.65470833333333,
+      "end": 213.37191666666666,
+      "text": "Điểm quan trọng nằm ở cách đặt câu. Sáu mét ba chín là một ước tính của nghiên cứu, không phải chiều dài được đo bằng thước trên bộ xương hoàn chỉnh. Nếu tỷ lệ đầu so với thân hay phân loại mẫu thay đổi, kết quả tính từ những giả định ấy cũng có thể thay đổi."
+    },
+    {
+      "id": "l014",
+      "chapter": "c03",
+      "start": 213.78358333333333,
+      "end": 227.21497916666667,
+      "text": "Năm hai nghìn không trăm hai mươi tư, nghiên cứu một mẫu ở miền tây nước Pháp mô tả nhiều đốt sống cùng phần xương sườn, đai chi và các chi còn thiếu. Phần xương sau sọ được bảo tồn dài khoảng ba mét hai. Tổng số đốt sống tìm thấy là bốn mươi lăm, bao gồm các phần cổ, thân và đuôi."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 227.62664583333333,
+      "end": 241.54741666666666,
+      "text": "Không được dùng ba mét hai ấy như chiều dài toàn bộ con vật bởi sọ và nhiều phần khác không còn. Nghiên cứu cũng cho thấy một số đặc điểm khớp nối của đốt sống có thể không phản ánh tuổi trưởng thành theo cách đơn giản. Việc nhận diện một cá thể trẻ hay già nên dựa trên nhiều dấu hiệu, chứ không chỉ một đường khớp."
+    },
+    {
+      "id": "l016",
+      "chapter": "c04",
+      "start": 243.54741666666666,
+      "end": 258.9991875,
+      "text": "Cuối thế kỷ hai mươi, hình tượng Liopleurodon khổng lồ trở nên nổi tiếng qua truyền hình. Bộ phim tài liệu tái dựng năm một nghìn chín trăm chín mươi chín từng trình bày một cá thể dài tới hai mươi lăm mét. Khi ấy, các mảnh hóa thạch pliosaur rất lớn đã gợi ý những khả năng gây tò mò cho cả công chúng lẫn giới nghiên cứu."
+    },
+    {
+      "id": "l017",
+      "chapter": "c04",
+      "start": 259.41085416666664,
+      "end": 274.47625,
+      "text": "Tuy nhiên, một mảnh xương rất lớn không tự động chứng minh rằng nó thuộc về đúng loài Liopleurodon ferox. Để xác định tên loài, nhà cổ sinh vật học cần xét các đặc điểm có giá trị phân loại, địa tầng, nơi tìm thấy, cùng những mẫu so sánh. Chỉ biết rằng mảnh xương thuộc về một pliosaur chưa chắc đã đủ."
+    },
+    {
+      "id": "l018",
+      "chapter": "c04",
+      "start": 274.8879166666667,
+      "end": 288.96939583333335,
+      "text": "Nếu người dựng hình giả định nhầm một mẫu của họ hàng lớn là cùng loài, tỷ lệ trong phim có thể phóng đại đáng kể. Hơn nữa, một tỷ lệ được xây dựng trên sọ của loài khác chưa chắc phù hợp với phần thân của Liopleurodon. Nhìn qua một mô hình trên màn hình, rất khó phát hiện những giả định nằm bên dưới."
+    },
+    {
+      "id": "l019",
+      "chapter": "c04",
+      "start": 289.3810625,
+      "end": 302.8916875,
+      "text": "Điều đó không có nghĩa là tất cả những bò sát biển lớn đều là hư cấu. Pliosaur có những loài đạt kích thước đáng kể. Vấn đề là tên nào đi với dữ liệu nào. Trong phim này không dùng kích thước hai mươi lăm mét làm sự thật, và không đưa ra một sinh vật hư cấu như mẫu hóa thạch đã được đo."
+    },
+    {
+      "id": "l020",
+      "chapter": "c05",
+      "start": 304.8916875,
+      "end": 318.87385416666666,
+      "text": "Một nghiên cứu công bố tháng bảy năm hai nghìn không trăm hai mươi sáu của Edward Bartlett, David Martill và Roy Smith xem xét lại tỷ lệ cơ thể của Liopleurodon ferox. Nhóm dùng một sọ gần hoàn chỉnh và hai mẫu bảo tồn nhiều phần xương phía sau sọ để xây dựng mô hình tỷ lệ cập nhật."
+    },
+    {
+      "id": "l021",
+      "chapter": "c05",
+      "start": 319.28552083333335,
+      "end": 333.4953125,
+      "text": "Thay vì áp dụng máy móc tỷ lệ đầu một phần năm, mô hình mới cho thấy hộp sọ chiếm khoảng hai mươi bốn phần trăm chiều dài bộ xương. Các tác giả còn tính tới khoảng cách giữa các đốt sống, dựa vào những mẫu plesiosaur được bảo tồn tốt. Đây là cách đưa phần không còn nguyên vẹn vào một phép ước tính rõ giả định."
+    },
+    {
+      "id": "l022",
+      "chapter": "c05",
+      "start": 333.90697916666664,
+      "end": 345.6435833333333,
+      "text": "Sau khi lấy tỷ lệ ấy để tính cho ba mươi bảy mẫu được quy về loài này, nghiên cứu thu được khoảng chiều dài từ hai mét bốn sáu đến tám mét không chín. Khoảng này mô tả kết quả tính toán cho tập mẫu được nghiên cứu, không phải giới hạn tuyệt đối của mọi cá thể từng sống."
+    },
+    {
+      "id": "l023",
+      "chapter": "c05",
+      "start": 346.05525,
+      "end": 360.8098125,
+      "text": "Trong cùng công trình, mô hình cũng được áp dụng cho một số pliosaur khác và cho kết quả lên tới khoảng mười hai mét hai. Không nên chuyển con số của những họ hàng đó sang Liopleurodon. Hãy nhìn lại thước so sánh: mốc lịch sử hai mươi lăm mét khác xa ước tính mới, nhưng từng thanh đều cần ghi rõ xuất xứ."
+    },
+    {
+      "id": "l024",
+      "chapter": "c06",
+      "start": 362.8098125,
+      "end": 376.8396041666667,
+      "text": "Hãy quan sát con vật từ trên xuống. Không có vây lưng như cá mập, và bốn chi của nó trở thành những chân chèo dài, dẹt, có biên dạng giúp tạo lực khi chuyển động trong nước. Cặp phía trước nằm gần vùng vai; cặp phía sau nằm về phía hông. Đuôi tương đối ngắn, khác hẳn phần đuôi tạo lực chính ở nhiều loài cá."
+    },
+    {
+      "id": "l025",
+      "chapter": "c06",
+      "start": 377.2512708333333,
+      "end": 389.0258125,
+      "text": "Nhà nghiên cứu không trực tiếp quan sát được một Liopleurodon đang bơi. Bởi thế, họ thử nghiệm các mô hình chân chèo dựa vào hình thái hóa thạch và kiến thức cơ học chất lỏng. Một chuyển động của chân trước có thể tạo ra dòng nước và xoáy ảnh hưởng tới chân phía sau."
+    },
+    {
+      "id": "l026",
+      "chapter": "c06",
+      "start": 389.43747916666666,
+      "end": 402.4181875,
+      "text": "Trong thí nghiệm bể nước công bố năm hai nghìn không trăm mười bảy, các nhà nghiên cứu thấy rằng khi chân chèo phía sau phối hợp với chân phía trước ở những điều kiện thích hợp, lực đẩy có thể tăng tới sáu mươi phần trăm và hiệu suất tăng tới bốn mươi phần trăm so với hoạt động riêng của chân sau."
+    },
+    {
+      "id": "l027",
+      "chapter": "c06",
+      "start": 402.8298541666667,
+      "end": 417.32675,
+      "text": "Kết quả ấy nói về mô hình thử nghiệm plesiosaur và các điều kiện cụ thể, không phải tốc độ hoặc nhịp bơi đo từ Liopleurodon. Cảnh máy tính dùng nhịp vỗ lệch pha để người xem hiểu nguyên lý hai cặp chân chèo; biên độ, tần số, độ mềm của vây và chuyển động đuôi đều là minh họa, chưa được kiểm định cho loài."
+    },
+    {
+      "id": "l028",
+      "chapter": "c07",
+      "start": 419.32675,
+      "end": 432.8118125,
+      "text": "Phần sọ dài và những chiếc răng lớn tạo nên hình ảnh đặc trưng của Liopleurodon. Về chức năng, bộ hàm có thể giúp chụp giữ thức ăn và xử lý các con mồi tương đối lớn. Một đầu lớn so với thân còn ảnh hưởng đến cách sinh vật định hướng và kiểm soát chuyển động khi bơi."
+    },
+    {
+      "id": "l029",
+      "chapter": "c07",
+      "start": 433.22347916666666,
+      "end": 446.22295833333334,
+      "text": "Nghiên cứu năm hai nghìn không trăm hai mươi sáu cho rằng tỷ lệ sọ tương đối lớn của Liopleurodon so với những pliosaur cùng sống có liên quan tới khả năng bắt con mồi lớn hơn. Đây là một suy luận sinh thái từ hình thái và kích thước, không phải bản ghi một cuộc săn cụ thể."
+    },
+    {
+      "id": "l030",
+      "chapter": "c07",
+      "start": 446.634625,
+      "end": 461.11854166666666,
+      "text": "Để suy ra lực hàm, cần biết hình dạng sọ, vị trí cơ, cánh tay đòn và nhiều thông số mà hóa thạch không giữ nguyên. Vì vậy phim không gán một con số lực cắn hay tốc độ lao tới chính xác. Mô hình bộ hàm mở nhẹ trên màn chỉ làm rõ vị trí răng và dạng mõm, không thể đại diện cho toàn bộ cơ chế bắt mồi."
+    },
+    {
+      "id": "l031",
+      "chapter": "c07",
+      "start": 461.53020833333335,
+      "end": 475.2518333333333,
+      "text": "Một kẻ săn mồi lớn không chỉ có lợi thế về kích thước. Cách tiếp cận, sự linh hoạt, khả năng đổi hướng và điều kiện nước cũng góp phần quyết định. Khi đưa hình dáng cơ thể vào nghiên cứu, chúng ta có thêm giả thuyết về chức năng, nhưng vẫn phải chờ đường dẫn chứng cứ để xác định đâu là hành vi khả dĩ."
+    },
+    {
+      "id": "l032",
+      "chapter": "c08",
+      "start": 477.2518333333333,
+      "end": 490.42225,
+      "text": "Trong vùng biển giữa kỷ Jura, Liopleurodon không tồn tại một mình. Hóa thạch ở Oxford Clay thuộc nhiều nhóm động vật khác nhau, từ các sinh vật thân mềm đến các loài cá và những bò sát biển khác. Mỗi loại chứng cứ giúp dựng lại một phần mạng lưới thức ăn của hệ sinh thái."
+    },
+    {
+      "id": "l033",
+      "chapter": "c08",
+      "start": 490.83391666666665,
+      "end": 505.2603125,
+      "text": "Kẻ săn mồi ở bậc cao không nhất thiết phải dài bằng một chiếc tàu lớn để có ảnh hưởng. Theo nghiên cứu về kích thước năm hai nghìn không trăm hai mươi sáu, Liopleurodon vẫn là động vật bốn chi sống dưới nước lớn nhất trong hệ sinh thái Oxford Clay được khảo sát, và là kẻ săn mồi ở đỉnh lưới thức ăn."
+    },
+    {
+      "id": "l034",
+      "chapter": "c08",
+      "start": 505.6719791666667,
+      "end": 519.2673541666667,
+      "text": "Ta có thể hình dung con vật bơi trong cột nước, chuyển hướng bằng các chân chèo và đưa đầu về phía mục tiêu. Nhưng phim không khẳng định độ sâu thường xuyên, đàn hay tập tính săn mồi cụ thể. Một cá thể minh họa xuất hiện đơn lẻ không chứng minh rằng loài này luôn sống hoặc săn mồi một mình."
+    },
+    {
+      "id": "l035",
+      "chapter": "c08",
+      "start": 519.6790208333333,
+      "end": 534.2448333333333,
+      "text": "Hồ sơ hóa thạch của cả nhóm pliosaur kéo dài nhiều triệu năm. Lịch sử đó bao gồm nhiều chi khác nhau, với những thay đổi về kích thước và hình dạng. Không nên gộp các loài ở các giai đoạn khác nhau vào một con vật bất tử xuyên thời gian. Tên gọi, tuổi đá và địa điểm là ba phần chứng cứ phải đi cùng nhau."
+    },
+    {
+      "id": "l036",
+      "chapter": "c09",
+      "start": 536.2448333333333,
+      "end": 547.5614791666667,
+      "text": "Hãy so sánh những gì còn lại trong đá với mô hình đang bơi trước mắt. Răng, sọ, đốt sống và xương chi giúp ta xác định nhiều đặc điểm. Thế nhưng màu da, mô mềm và dáng bơi chi tiết vẫn là những khoảng trống mà người tái dựng phải thể hiện một cách dè dặt."
+    },
+    {
+      "id": "l037",
+      "chapter": "c09",
+      "start": 547.9731458333333,
+      "end": 561.7870833333334,
+      "text": "Câu chuyện kích thước cũng vậy. Một ước tính có thể có lý trong bối cảnh dữ liệu cũ rồi được sửa khi có mẫu tốt hơn hoặc cách tính rõ hơn. Khoảng từ hai mét bốn sáu đến tám mét không chín của nghiên cứu mới là một kết quả mô hình cho tập mẫu, chứ không đóng lại khả năng có phát hiện khác trong tương lai."
+    },
+    {
+      "id": "l038",
+      "chapter": "c09",
+      "start": 562.19875,
+      "end": 576.8503333333333,
+      "text": "Ba nguồn hóa thạch và nghiên cứu tỷ lệ, cùng thí nghiệm cơ học chân chèo, được tập hợp trong hồ sơ của phim. Khi đọc từng nguồn, hãy chú ý tới giới hạn của phương pháp. Không cần phóng đại một con số để Liopleurodon trở nên đáng kinh ngạc. Chính cấu tạo của nó và những câu hỏi về cuộc sống đã đủ hấp dẫn."
+    },
+    {
+      "id": "l039",
+      "chapter": "c09",
+      "start": 577.262,
+      "end": 591.9997916666666,
+      "text": "Mỗi hóa thạch là một mảnh của đại dương đã mất. Để phục hồi hình ảnh ấy, khoa học cần nhiều mảnh ghép và cả sự sẵn sàng sửa sai. Liopleurodon không chỉ là người săn mồi của biển Jura. Nó còn là ví dụ cho cách chúng ta kiểm tra một hình tượng nổi tiếng bằng bằng chứng, thay vì để hình tượng quyết định bằng chứng."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 56.95956773299986,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "card_intro",
+      "source": "card_intro",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "card_evidence",
+      "source": "card_evidence",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "dorsal0",
+      "source": "dorsal0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 1942
+    },
+    {
+      "name": "chapter1",
+      "source": "shelf0",
+      "chapter": "c01",
+      "start_frame": 1942,
+      "end_frame": 2062
+    },
+    {
+      "name": "card_site",
+      "source": "card_site",
+      "chapter": "c01",
+      "start_frame": 2062,
+      "end_frame": 2302
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 2302,
+      "end_frame": 2542
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c01",
+      "start_frame": 2542,
+      "end_frame": 2782
+    },
+    {
+      "name": "card_clay",
+      "source": "card_clay",
+      "chapter": "c01",
+      "start_frame": 2782,
+      "end_frame": 3022
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c01",
+      "start_frame": 3022,
+      "end_frame": 3262
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 3262,
+      "end_frame": 3502
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c01",
+      "start_frame": 3502,
+      "end_frame": 3734
+    },
+    {
+      "name": "chapter2",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 3734,
+      "end_frame": 3854
+    },
+    {
+      "name": "card_tooth",
+      "source": "card_tooth",
+      "chapter": "c02",
+      "start_frame": 3854,
+      "end_frame": 4094
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c02",
+      "start_frame": 4094,
+      "end_frame": 4334
+    },
+    {
+      "name": "dorsal1",
+      "source": "dorsal1",
+      "chapter": "c02",
+      "start_frame": 4334,
+      "end_frame": 4574
+    },
+    {
+      "name": "card_group",
+      "source": "card_group",
+      "chapter": "c02",
+      "start_frame": 4574,
+      "end_frame": 4814
+    },
+    {
+      "name": "anatomy1",
+      "source": "anatomy1",
+      "chapter": "c02",
+      "start_frame": 4814,
+      "end_frame": 5054
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c02",
+      "start_frame": 5054,
+      "end_frame": 5294
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c02",
+      "start_frame": 5294,
+      "end_frame": 5525
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c02",
+      "start_frame": 5525,
+      "end_frame": 5585
+    },
+    {
+      "name": "chapter3",
+      "source": "side3",
+      "chapter": "c03",
+      "start_frame": 5585,
+      "end_frame": 5705
+    },
+    {
+      "name": "card_old",
+      "source": "card_old",
+      "chapter": "c03",
+      "start_frame": 5705,
+      "end_frame": 5945
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c03",
+      "start_frame": 5945,
+      "end_frame": 6185
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c03",
+      "start_frame": 6185,
+      "end_frame": 6425
+    },
+    {
+      "name": "card_french",
+      "source": "card_french",
+      "chapter": "c03",
+      "start_frame": 6425,
+      "end_frame": 6665
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c03",
+      "start_frame": 6665,
+      "end_frame": 6905
+    },
+    {
+      "name": "dorsal2",
+      "source": "dorsal2",
+      "chapter": "c03",
+      "start_frame": 6905,
+      "end_frame": 7145
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c03",
+      "start_frame": 7145,
+      "end_frame": 7276
+    },
+    {
+      "name": "chapter4",
+      "source": "angle3",
+      "chapter": "c04",
+      "start_frame": 7276,
+      "end_frame": 7396
+    },
+    {
+      "name": "card_tv",
+      "source": "card_tv",
+      "chapter": "c04",
+      "start_frame": 7396,
+      "end_frame": 7636
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c04",
+      "start_frame": 7636,
+      "end_frame": 7876
+    },
+    {
+      "name": "reverse3",
+      "source": "reverse3",
+      "chapter": "c04",
+      "start_frame": 7876,
+      "end_frame": 8116
+    },
+    {
+      "name": "card_identify",
+      "source": "card_identify",
+      "chapter": "c04",
+      "start_frame": 8116,
+      "end_frame": 8356
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c04",
+      "start_frame": 8356,
+      "end_frame": 8596
+    },
+    {
+      "name": "side4",
+      "source": "side4",
+      "chapter": "c04",
+      "start_frame": 8596,
+      "end_frame": 8836
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c04",
+      "start_frame": 8836,
+      "end_frame": 9057
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c04",
+      "start_frame": 9057,
+      "end_frame": 9117
+    },
+    {
+      "name": "chapter5",
+      "source": "reverse4",
+      "chapter": "c05",
+      "start_frame": 9117,
+      "end_frame": 9237
+    },
+    {
+      "name": "card_2026",
+      "source": "card_2026",
+      "chapter": "c05",
+      "start_frame": 9237,
+      "end_frame": 9477
+    },
+    {
+      "name": "dorsal3",
+      "source": "dorsal3",
+      "chapter": "c05",
+      "start_frame": 9477,
+      "end_frame": 9717
+    },
+    {
+      "name": "approach3",
+      "source": "approach3",
+      "chapter": "c05",
+      "start_frame": 9717,
+      "end_frame": 9957
+    },
+    {
+      "name": "card_skull",
+      "source": "card_skull",
+      "chapter": "c05",
+      "start_frame": 9957,
+      "end_frame": 10197
+    },
+    {
+      "name": "anatomy4",
+      "source": "anatomy4",
+      "chapter": "c05",
+      "start_frame": 10197,
+      "end_frame": 10437
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c05",
+      "start_frame": 10437,
+      "end_frame": 10677
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c05",
+      "start_frame": 10677,
+      "end_frame": 10854
+    },
+    {
+      "name": "chapter6",
+      "source": "fin0",
+      "chapter": "c06",
+      "start_frame": 10854,
+      "end_frame": 10974
+    },
+    {
+      "name": "card_flippers",
+      "source": "card_flippers",
+      "chapter": "c06",
+      "start_frame": 10974,
+      "end_frame": 11214
+    },
+    {
+      "name": "fin1",
+      "source": "fin1",
+      "chapter": "c06",
+      "start_frame": 11214,
+      "end_frame": 11454
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c06",
+      "start_frame": 11454,
+      "end_frame": 11694
+    },
+    {
+      "name": "card_tank",
+      "source": "card_tank",
+      "chapter": "c06",
+      "start_frame": 11694,
+      "end_frame": 11934
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c06",
+      "start_frame": 11934,
+      "end_frame": 12174
+    },
+    {
+      "name": "fin3",
+      "source": "fin3",
+      "chapter": "c06",
+      "start_frame": 12174,
+      "end_frame": 12414
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c06",
+      "start_frame": 12414,
+      "end_frame": 12550
+    },
+    {
+      "name": "chapter7",
+      "source": "jaw1",
+      "chapter": "c07",
+      "start_frame": 12550,
+      "end_frame": 12670
+    },
+    {
+      "name": "card_head",
+      "source": "card_head",
+      "chapter": "c07",
+      "start_frame": 12670,
+      "end_frame": 12910
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c07",
+      "start_frame": 12910,
+      "end_frame": 13150
+    },
+    {
+      "name": "angle3",
+      "source": "angle3",
+      "chapter": "c07",
+      "start_frame": 13150,
+      "end_frame": 13390
+    },
+    {
+      "name": "card_bite",
+      "source": "card_bite",
+      "chapter": "c07",
+      "start_frame": 13390,
+      "end_frame": 13630
+    },
+    {
+      "name": "approach4",
+      "source": "approach4",
+      "chapter": "c07",
+      "start_frame": 13630,
+      "end_frame": 13870
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c07",
+      "start_frame": 13870,
+      "end_frame": 14110
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c07",
+      "start_frame": 14110,
+      "end_frame": 14288
+    },
+    {
+      "name": "chapter8",
+      "source": "shelf3",
+      "chapter": "c08",
+      "start_frame": 14288,
+      "end_frame": 14408
+    },
+    {
+      "name": "card_ecology",
+      "source": "card_ecology",
+      "chapter": "c08",
+      "start_frame": 14408,
+      "end_frame": 14648
+    },
+    {
+      "name": "shelf4",
+      "source": "shelf4",
+      "chapter": "c08",
+      "start_frame": 14648,
+      "end_frame": 14888
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c08",
+      "start_frame": 14888,
+      "end_frame": 15128
+    },
+    {
+      "name": "card_family",
+      "source": "card_family",
+      "chapter": "c08",
+      "start_frame": 15128,
+      "end_frame": 15368
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c08",
+      "start_frame": 15368,
+      "end_frame": 15608
+    },
+    {
+      "name": "fin1",
+      "source": "fin1",
+      "chapter": "c08",
+      "start_frame": 15608,
+      "end_frame": 15848
+    },
+    {
+      "name": "dorsal0",
+      "source": "dorsal0",
+      "chapter": "c08",
+      "start_frame": 15848,
+      "end_frame": 16057
+    },
+    {
+      "name": "chapter9",
+      "source": "angle4",
+      "chapter": "c09",
+      "start_frame": 16057,
+      "end_frame": 16177
+    },
+    {
+      "name": "card_uncertain",
+      "source": "card_uncertain",
+      "chapter": "c09",
+      "start_frame": 16177,
+      "end_frame": 16417
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c09",
+      "start_frame": 16417,
+      "end_frame": 16657
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c09",
+      "start_frame": 16657,
+      "end_frame": 16897
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c09",
+      "start_frame": 16897,
+      "end_frame": 17137
+    },
+    {
+      "name": "fin4",
+      "source": "fin4",
+      "chapter": "c09",
+      "start_frame": 17137,
+      "end_frame": 17377
+    },
+    {
+      "name": "side4",
+      "source": "side4",
+      "chapter": "c09",
+      "start_frame": 17377,
+      "end_frame": 17617
+    },
+    {
+      "name": "dorsal4",
+      "source": "dorsal4",
+      "chapter": "c09",
+      "start_frame": 17617,
+      "end_frame": 17857
+    },
+    {
+      "name": "reverse3",
+      "source": "reverse3",
+      "chapter": "c09",
+      "start_frame": 17857,
+      "end_frame": 18000
+    }
+  ],
+  "source_plates": [
+    "anatomy0",
+    "anatomy1",
+    "anatomy2",
+    "anatomy3",
+    "anatomy4",
+    "angle0",
+    "angle1",
+    "angle2",
+    "angle3",
+    "angle4",
+    "approach0",
+    "approach1",
+    "approach2",
+    "approach3",
+    "approach4",
+    "dorsal0",
+    "dorsal1",
+    "dorsal2",
+    "dorsal3",
+    "dorsal4",
+    "fin0",
+    "fin1",
+    "fin2",
+    "fin3",
+    "fin4",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "reverse0",
+    "reverse1",
+    "reverse2",
+    "reverse3",
+    "reverse4",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelf3",
+    "shelf4",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "side4",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

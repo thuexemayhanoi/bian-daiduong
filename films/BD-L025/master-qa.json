@@ -1,0 +1,160 @@
+{
+  "id": "BD-L025",
+  "title": "Liopleurodon: Thực hư kích thước bò sát biển cổ",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 600,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 18000,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.1314675278076785,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "srt_cues": 163,
+  "srt_no_overlap": true,
+  "sha256": "d74bf3fbc1bd74010052204c68ce110997ba47fc7f9f94775f56995cbfc547b1",
+  "bytes": 151419277,
+  "mobile_sha256": "0f30c0f3d81d5c77bafff78896987991f7a5d6fe65ed38bd833041df5e27d4ec",
+  "mobile_bytes": 24978617,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 600.0,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51058788317,
+  "voice_run": 51056600503,
+  "edit_seconds": 239.48057930100003,
+  "shots": 84,
+  "distinct_motion_plates": 50,
+  "accepted_motion_plates": 50,
+  "limitations": "SV040 procedural hypothesis, nominal 6 m illustrative, not measured; elongated skull, short neck, two pairs of hydrofoil-like flippers with phase-shifted strokes, short tapering tail. Color, skin, exact teeth, proportions and biomechanics remain draft. Generalized Jurassic water column/sediment, not measured habitat. No fossil scan or actual prey event. 8s plates may recur; Q06/editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.739,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.5,
+  "mobile_true_peak_dbtp": -2.3,
+  "master_duration": 600.0,
+  "srt_sha256": "75b9b50cba7115a27c6426d4de8e12b52f241e913a1ce9082df5e964f7c5ada8",
+  "srt_bytes": 21377,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "ade1087c9ecc864d154c7822e0e1307bf62717b36848e672dc2f1b371dc9d25a",
+  "thumbnail_bytes": 116331,
+  "render_measured": {
+    "plates_rendered": 50,
+    "selected": 50,
+    "elapsed_sum_seconds": 525.7,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 525.7,
+  "voice_raw_seconds": 630.68,
+  "voice_worker_elapsed_sum_seconds": 364.772249972,
+  "audio_seconds": 600.0,
+  "audio_mix_internal_elapsed_seconds": 56.95956773299986,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10389366526711122,
+  "raw_voice_pcm_max_peak": 0.999969482421875,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.7918608037274316,
+  "workflow_runs": [
+    {
+      "id": 51056600503,
+      "name": "BD-L025 narration film 28",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "81fc8442801ccbb1fdf6576d7fc8cf6a23a7d177",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51056600544,
+      "name": "BD-L025 Liopleurodon CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "81fc8442801ccbb1fdf6576d7fc8cf6a23a7d177",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51058788317,
+      "name": "BD-L025 Liopleurodon CGI recovery intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "b2651521ca88d86d8f74a3c795a0198c3313ed48",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51060899970,
+      "name": "BD-L025 Liopleurodon CGI side-only recovery intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a257c4e3ce1977de8b8c1eaecd87a14499b6e9b3",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 525.7,
+  "artifacts_size_sha256_crc_verified": 14,
+  "local_qa_history": null,
+  "local_preencoded_motion": 40,
+  "local_preencode_motion_measured": {
+    "real": 54.571,
+    "user": 384.513,
+    "sys": 18.956
+  },
+  "local_preencoded_cards": 14,
+  "local_preencode_cards_measured": {
+    "real": 22.693,
+    "user": 149.711,
+    "sys": 6.009
+  },
+  "local_preencode_cards_label_fix_measured": {
+    "real": 9.429,
+    "user": 56.113,
+    "sys": 4.637
+  },
+  "local_mix_measured": {
+    "real": 58.411,
+    "user": 53.667,
+    "sys": 8.161
+  },
+  "local_edit_measured": {
+    "real": 239.706,
+    "user": 1036.242,
+    "sys": 45.621
+  },
+  "local_final_qa_measured": {
+    "real": 71.943,
+    "user": 124.485,
+    "sys": 14.349
+  },
+  "raw_voice_pcm_nonsilent_lines": 40,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 15526,
+    "sha256": "3ec2d61dbb0b61e47f58c71d4eab11736cd4309a7b92cf884470f95ab6158a26"
+  },
+  "thumbnail_source": "fin2 at 2.0 s",
+  "sampled_visual_review": {
+    "Nguồn CGI": "150 JPG (3 cho mỗi 50 MKV) đã xem qua 10 contact sheets; full decode 6000 frame nguồn, 540p15 H.264. Luma <=19 max 45/32640 pixels tại jaw3 frame 11, kiểm riêng frame thấy bóng tối trong miệng và răng, không thấy mảng đen do horizon clipping. Cảnh cận hàm cắt hậu thân theo chủ ý.",
+    "Hình thái": "Nhìn dorsal có 4 chân chèo, hai cặp gắn vai/hông, phối hợp pha hiển thị ở mẫu; cổ ngắn, mõm dài, hàm có răng nhọn, đuôi thuôn ngắn, không vây lưng cá. SV040 màu/da/đầu/răng/động tác thủ tục, không scan hóa thạch; không xác nhận tỷ lệ giải phẫu chi tiết hoặc chuyển động sinh học chính xác.",
+    "Hình cuối": "10 still master và 10 mobile chapter opener, 20 mobile cards đã kiểm tra trên file cuối sau remux audio; đủ 10 chương, 20 đồ họa, 84 shot, 50 source plates riêng. Label CGI trên cảnh động; không thấy crop chữ, overlap phụ đề với card nội dung hay vỡ dấu tiếng Việt tại mẫu. Cỡ chữ nguồn nhỏ trên mobile; thumbnail 1280x720 rõ chữ, có nhãn CGI minh họa.",
+    "SRT": "163 cue, tối đa 2 dòng, không chồng; cue ngắn nhất 2.739s, tất cả text khớp narration và stream mov_text. Burn-in được thấy trong mẫu cuối, không có sub mở đầu ở 2.5s do thời điểm intro. Canh cue theo phân đoạn, không forced alignment từng từ.",
+    "Âm thanh": "VieNeu-TTS v3 Turbo CPU Thiện Minh, 40 đoạn; mix gốc 600s, tempo 1.1314675. Mobile đã remux audio một lần để đạt -14.5 LUFS và -2.3 dBTP, kiểm full decode lại bản cuối. Có thử trích audio mẫu nhưng môi trường không hỗ trợ nghe audio trực tiếp; phát âm tên riêng, nhạc và trải nghiệm nghe liên tục chưa nghiệm thu.",
+    "Nghiên cứu và giới hạn": "Đã đối chiếu Bartlett/Martill/Smith 2026 (abstract bài peer-reviewed, 2.46–8.09m là dải mô hình trên tập 37 mẫu, không cực trị tuyệt đối), Noè et al. 2003 (suy ra ~6.39m nhận dạng dè dặt), Vincent et al. 2024 (45 đốt sống, 3.2m phần xương), Muscutt et al. 2017 (thí nghiệm mô hình); 25m là hình tượng truyền hình, không số đo. Chưa có duyệt chuyên gia/biên tập, chưa playback liên tục hoặc kiểm trên iPhone thật."
+  }
+}

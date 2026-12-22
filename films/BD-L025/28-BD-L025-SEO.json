@@ -1,0 +1,94 @@
+{
+  "id": "BD-L025",
+  "sequence": 28,
+  "delivery_batch": 6,
+  "title": "Liopleurodon: Thực hư kích thước bò sát biển cổ",
+  "duration_seconds": 600,
+  "description": "Liopleurodon ferox là bò sát biển giữa kỷ Jura. Liệu kích thước 25 m từng được mô tả trên màn ảnh có phù hợp hóa thạch? Phim đối chiếu các mẫu Oxford Clay, mẫu Pháp, nghiên cứu tỷ lệ năm 2026 trên 37 mẫu (2,46–8,09 m là khoảng ước tính của tập mẫu) và mô hình thủy động học bốn chân chèo. Mốc CGI 6 m chỉ minh họa; màu da, mô mềm và động tác là giả định. Không phải footage thật. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "Liopleurodon",
+    "Liopleurodon ferox",
+    "pliosaur",
+    "bò sát biển tiền sử",
+    "biển Jura",
+    "Oxford Clay",
+    "hóa thạch",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#Liopleurodon",
+    "#BienJura",
+    "#QuaiVatBien",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Quái vật biển",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Một con quái vật lớn đến đâu?"
+    },
+    {
+      "timestamp": "01:04",
+      "title": "Biển Jura và dấu vết trong đá"
+    },
+    {
+      "timestamp": "02:04",
+      "title": "Một chiếc răng và tên khoa học"
+    },
+    {
+      "timestamp": "03:06",
+      "title": "Đọc bộ xương chưa nguyên vẹn"
+    },
+    {
+      "timestamp": "04:02",
+      "title": "Vì sao con số 25 mét nổi tiếng?"
+    },
+    {
+      "timestamp": "05:03",
+      "title": "Phép tính mới của năm 2026"
+    },
+    {
+      "timestamp": "06:01",
+      "title": "Bốn chân chèo và một chiếc đuôi ngắn"
+    },
+    {
+      "timestamp": "06:58",
+      "title": "Chiếc đầu của một kẻ săn mồi"
+    },
+    {
+      "timestamp": "07:56",
+      "title": "Vị trí trong hệ sinh thái Oxford Clay"
+    },
+    {
+      "timestamp": "08:55",
+      "title": "Khoa học thay đổi khi có thêm chứng cứ"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bartlett, Martill & Smith, Journal of Vertebrate Paleontology (2026) · tỷ lệ và chiều dài",
+      "url": "https://doi.org/10.1080/02724634.2026.2691149"
+    },
+    {
+      "name": "University of Portsmouth (2026) · abstract peer-reviewed",
+      "url": "https://researchportal.port.ac.uk/en/publications/re-evaluating-body-size-in-the-middle-jurassic-pliosaur-iliopleur/"
+    },
+    {
+      "name": "Noè, Liston & Evans, Geological Magazine (2003) · xương sau sọ",
+      "url": "https://doi.org/10.1017/S0016756803007829"
+    },
+    {
+      "name": "Vincent et al., Palaeontologia Electronica (2024) · mẫu Pháp",
+      "url": "https://doi.org/10.26879/1280"
+    },
+    {
+      "name": "Muscutt et al. (2017) · thí nghiệm chân chèo",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5577481/"
+    },
+    {
+      "name": "University of Portsmouth (2026) · bối cảnh hình tượng truyền hình",
+      "url": "https://www.port.ac.uk/news-events-and-blogs/news/jurassic-sea-monster-was-smaller-than-once-thought-but-no-less-formidable"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}
