@@ -1,0 +1,125 @@
+{
+  "id": "BD-L024",
+  "film": 27,
+  "duration": 480,
+  "assets": [
+    "SV039",
+    "engine diffuse water column",
+    "original generalized Devon sediment"
+  ],
+  "source": "CGI 960x540 15fps, 8s plates; repeated frames/upscale 1080p30",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một chiếc miệng không có răng như cá mập",
+      "source_sequence": [
+        "angle0",
+        "card_intro",
+        "approach0",
+        "reverse0",
+        "card_evidence",
+        "side0",
+        "jaw0",
+        "tail0"
+      ]
+    },
+    {
+      "id": "c01",
+      "title": "Ohio từng nằm dưới một vùng biển",
+      "source_sequence": [
+        "shelf0",
+        "card_site",
+        "shelf1",
+        "side1",
+        "card_shale",
+        "shelf2",
+        "approach1",
+        "reverse2"
+      ]
+    },
+    {
+      "id": "c02",
+      "title": "Giáp xương và khớp nối",
+      "source_sequence": [
+        "anatomy0",
+        "card_armor",
+        "side2",
+        "anatomy1",
+        "card_joint",
+        "angle1",
+        "anatomy2",
+        "reverse1"
+      ]
+    },
+    {
+      "id": "c03",
+      "title": "Lưỡi cắt bằng xương",
+      "source_sequence": [
+        "jaw0",
+        "card_blades",
+        "jaw1",
+        "approach2",
+        "card_feeding",
+        "jaw2",
+        "angle2",
+        "jaw3"
+      ]
+    },
+    {
+      "id": "c04",
+      "title": "Cuộc tranh luận về chiều dài",
+      "source_sequence": [
+        "side3",
+        "card_size",
+        "reverse3",
+        "angle3",
+        "card_proxy",
+        "approach3",
+        "side4",
+        "anatomy3"
+      ]
+    },
+    {
+      "id": "c05",
+      "title": "Dáng bơi mà hóa thạch không giữ trọn",
+      "source_sequence": [
+        "tail0",
+        "card_tail",
+        "tail1",
+        "tail2",
+        "card_motion",
+        "tail3",
+        "reverse4",
+        "tail4"
+      ]
+    },
+    {
+      "id": "c06",
+      "title": "Một kẻ săn mồi trong hệ sinh thái",
+      "source_sequence": [
+        "shelf3",
+        "card_ecology",
+        "angle4",
+        "jaw4",
+        "card_extinct",
+        "shelf4",
+        "approach4",
+        "side1"
+      ]
+    },
+    {
+      "id": "c07",
+      "title": "Dấu vết còn lại",
+      "source_sequence": [
+        "anatomy4",
+        "card_final",
+        "reverse0",
+        "approach1",
+        "card_sources",
+        "angle0",
+        "tail2",
+        "side0"
+      ]
+    }
+  ]
+}
