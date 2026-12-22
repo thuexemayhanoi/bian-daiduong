@@ -17,3 +17,6 @@ python films/BD-L026/finish_metadata.py
 python films/BD-L026/make_qa_doc.py
 ```
 CPU FFmpeg, ffprobe, Python numpy/scipy/Pillow, DejaVu fonts. Source 540p15 duplicate/upscale to 1080p30; 720s, 21600 frames. Reuse exact files/hash and names before upload; require Library 2/2 and Drive 5/5 private verified, no MP4 on Drive/GitHub. No publishing. HOLD editorial, Q06 and listening.
+
+
+FINAL DELIVERY VERIFIED (22/12/2026): Library master and mobile receipts and exact size checked; Drive exactly five sidecars verified by bytes and remote SHA256; see final QA and WORK_STATE. Do not reproduce or upload again unless user requests recovery. If recovering, first find existing exact names/receipts, use source artifact manifest, compare local hashes before reuse, no MP4 on Drive/GitHub. If expired and recovery approved, re-run only missing groups; do not replace a delivered film silently. Reconstructed output may differ; measure and record new hashes and QA.
