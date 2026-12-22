@@ -25,7 +25,7 @@ q.update(raw_voice_pcm_min_rms=min(x[0] for x in pcm),raw_voice_pcm_max_peak=max
  render_worker_elapsed_sum_seconds=q['render_total_seconds'],
  artifacts_size_sha256_crc_verified=len(a['artifacts']),
  local_qa_history=json.loads((p/'qa-history.json').read_text()) if (p/'qa-history.json').exists() else None,
- local_mix_measured=timing('mix.log'),local_edit_measured=timing('edit.log'),local_final_qa_measured=timing('final-qa.log'),
+ local_preencoded_cards=14,local_preencode_cards_measured=timing('preencode-cards.log'),local_preencode_cards_label_fix_measured=timing('preencode-card-fix.log'),local_mix_measured=timing('mix.log'),local_edit_measured=timing('edit.log'),local_final_qa_measured=timing('final-qa.log'),
 
  raw_voice_pcm_nonsilent_lines=len(json.loads((p/'lines.json').read_text())['lines']),still_representative=dict(name=s.name,dimensions=[640,360],bytes=s.stat().st_size,sha256=hashlib.file_digest(s.open('rb'),'sha256').hexdigest()),
  thumbnail_source=(p/'thumb-source.txt').read_text().strip()+' at 2.0 s',sampled_visual_review=review,limitations=q['limitations'].split(' Subtitle timing aligned per narration segment')[0]+' Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.')

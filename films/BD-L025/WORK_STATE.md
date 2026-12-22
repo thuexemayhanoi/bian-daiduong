@@ -15,3 +15,6 @@
 
 
 - Recovery decision: at 19:34 ICT nine partitions (angle, approach, dorsal, shelf, reverse, fin, tail, jaw, anatomy) are terminal FAILED before first render, zero artifacts; side remains live in installation. To avoid waiting on an unrelated stalled partition, retry ONLY the 9 terminal missing groups enumerated in recovery workflow, using refreshed APT / Playwright --with-deps, unique artifact names and separate per-ID recovery concurrency. Never dispatch side while its original job is live; do not cancel or touch that job, leave it to complete. Same single locked film; no overlapping plate names or next film. Voice remains complete and reused. No MP4 or technical delivery yet.
+
+
+- Recovery run 51058788317 at b2651521ca88d86d8f74a3c795a0198c3313ed48 now active: 9 failure-only partitions; seven reached actual render, 2 installing; original side remains active in install. Do not rerender or dispatch already active names. Voice artifacts retained (4/4) and local audio mix ready. Recovery guide records exact run. Lock retained.
