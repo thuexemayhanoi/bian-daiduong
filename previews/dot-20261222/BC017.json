@@ -1,0 +1,23 @@
+{
+  "id": "BC017",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.995,
+  "category": "Bối cảnh",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    15880,
+    15880,
+    15880
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": null
+  },
+  "visual_review": "PENDING"
+}

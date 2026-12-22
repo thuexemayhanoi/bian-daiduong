@@ -268,3 +268,7 @@ Thử mép gãy và chiều dày địa tầng khác nhau, kéo sườn phụ v�
 ### 22/12/2026 · Nhánh Dot · BC016 Doggerland
 
 Bỏ lớp nền che lòng dẫn và sửa tên hiển thị từ “thành phố” sang “cảnh quan cổ ngập nước”. [Bản xem và kiểm tra](assets/BC016.md): 25/25 điểm tim lộ đáy. Góc cao, vật liệu và ghép phim vẫn Chưa đạt.
+
+### 22/12/2026 · Nhánh Dot · BC017 Atlantis
+
+Thay hàng viên đều bằng mảng bờ đứt và bớt đều, giữ nhóm cột/vòm và nhãn Truyền thuyết. [Bản xem và kiểm tra](assets/BC017.md); chưa đạt vật liệu, ánh sáng và ghép phim.

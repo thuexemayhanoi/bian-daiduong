@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TRUYỀN THUYẾT · dựng tưởng tượng, không phải di tích",
   "classification": "TRUYỀN THUYẾT",
-  "version": "draft-qa-b3-r3",
+  "version": "draft-dot-20261222-eroded-belts",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "atlantis",
+    "erodedRings": true,
     "seed": 70821,
     "background": "#294b64",
     "colors": [

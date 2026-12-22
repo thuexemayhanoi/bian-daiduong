@@ -590,7 +590,45 @@ export function buildSetDraft(def) {
       }
       if(p==='atlantis'){
         // Legend, not underwater archaeology. Leave channels between land rings.
+        const eroded=d.erodedRings===true;
         const ring=(r,w,h,base,n,phase,color)=>{
+          if(eroded){
+            // Irregular land belts, not neat rows of identical masonry blocks.
+            // Preserve RNG state of untouched central architecture.
+            for(let i=0;i<n*16;i++)R();
+            const sectors=r<5?9:r<8?12:13;
+            const tau=Math.PI*2, span=tau/sectors;
+            const tint=new T.Color(color),lo=new T.Color('#4d605d'),c=new T.Color();
+            const material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96});
+            for(let j=0;j<sectors;j++){
+              if(r>8&&[2,7].includes(j))continue;
+              const lead=.025+.047*(.5+.5*Math.sin(j*2.7+r));
+              const tail=.028+.10*(.5+.5*Math.cos(j*1.45-r));
+              const start=(j+phase+lead)*span,end=(j+1+phase-tail)*span;
+              const shape=new T.Shape(), steps=11;
+              const edge=(a,side)=>r+side*w*(.47+.085*Math.sin(a*8+r)+.057*Math.cos(a*19-r))+ .09*Math.sin(a*4+r);
+              const push=(a,side,first=false)=>{
+                const rr=edge(a,side),x=rr*Math.cos(a),z=rr*Math.sin(a);
+                if(first)shape.moveTo(x,-z);else shape.lineTo(x,-z);
+              };
+              for(let k=0;k<=steps;k++)push(T.MathUtils.lerp(start,end,k/steps),1,k===0);
+              for(let k=steps;k>=0;k--)push(T.MathUtils.lerp(start,end,k/steps),-1);
+              shape.closePath();
+              const height=h*(.74+.24*Math.sin(j*2.9+r))+.075;
+              const geo=new T.ExtrudeGeometry(shape,{depth:height,steps:2,bevelEnabled:true,bevelSegments:1,bevelSize:.047,bevelThickness:.062});
+              geo.rotateX(-Math.PI/2);
+              const a0=geo.attributes.position, cols=new Float32Array(a0.count*3);
+              for(let i=0;i<a0.count;i++){
+                const x=a0.getX(i),y=a0.getY(i),z=a0.getZ(i);
+                const p=.5+.5*Math.sin(2.08*x+1.18*z+1.9*j)*Math.cos(1.45*z+2*x);
+                a0.setY(i,y+(.095*Math.sin(2.9*x+1.51*z)+.055*Math.sin(5.3*z-x))*(.48+.52*Math.min(1,Math.max(0,y/height))));
+                c.copy(tint).lerp(lo,.18+.28*p).multiplyScalar(.87+.13*p).toArray(cols,3*i);
+              }
+              geo.setAttribute('color',new T.BufferAttribute(cols,3));geo.computeVertexNormals();
+              const belt=mesh(geo,color,0,base,0);belt.material=material;belt.name='Atlantis fictional eroded belt '+r;
+            }
+            return;
+          }
           for(let i=0;i<n;i++){
             const a=(i+phase)*2*Math.PI/n,ra=r+jitter(.21);
             const b=freshStone(Math.cos(a)*ra,Math.sin(a)*ra,base,h+.05*R(),w,.92*r*2*Math.PI/n,color,.075);
