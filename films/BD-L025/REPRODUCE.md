@@ -1,0 +1,19 @@
+# BD-L025 recovery
+Branch production/pilot-long-01. Source commit 81fc8442801ccbb1fdf6576d7fc8cf6a23a7d177.
+Render run 51056600544; voice run 51056600503. Check actual jobs and artifacts; never rerender active or valid plates. Retrieve 10 exact BD-L025 render and 4 voice ZIPs, verify exact bytes SHA256 CRC and extract approved intermediate MKV/JPG into films/BD-L025/plates. Keep ZIPs in film directory. No MP4 uploads to GitHub or Drive. SV040 existing procedural nominal 6m rig; diffused water and generalized Jurassic sediment; camera far plane 250.
+From repository root:
+```sh
+python films/BD-L025/merge_voice.py
+{ time python films/BD-L025/mix_audio.py; } >films/BD-L025/mix.log 2>&1
+python films/BD-L025/check_plates.py
+python films/BD-L025/review_local.py plates
+# Review all source sample imagery and write accepted.json and thumb-source.txt.
+RENDER_RUN=51056600544 VOICE_RUN=51056600503 bash -c '{ time python films/BD-L025/edit_master.py; } >films/BD-L025/edit.log 2>&1'
+{ time python films/BD-L025/qa_finalize.py; } >films/BD-L025/final-qa.log 2>&1
+python films/BD-L025/review_local.py final
+# after actual sample review and artifact manifest:
+python films/BD-L025/enrich_qa.py
+python films/BD-L025/finish_metadata.py
+python films/BD-L025/make_qa_doc.py
+```
+Requirements: CPU FFmpeg/ffprobe, Python numpy/scipy/Pillow, DejaVu fonts. 600s, 18000 frames. Reuse verified local/Library files by exact name/size/hash before rendering. Technical PASS is not editorial approval. Do not advance until two Library MP4s and exact five Drive sidecars verified.

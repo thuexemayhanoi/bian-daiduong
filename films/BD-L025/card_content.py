@@ -1,0 +1,22 @@
+content={
+ 'card_intro':('Liopleurodon ferox','angle1',['Bò sát biển nhóm pliosaurid.','Mô hình CGI 6 m danh định, không phải mẫu hóa thạch.'],'Bartlett và cs. 2026 · Journal of Vertebrate Paleontology'),
+ 'card_evidence':('Dữ kiện và phần suy dựng','diagram_evidence',['Răng, sọ, cột sống và chi là bằng chứng.','Màu da, mô mềm, động tác chi tiết còn giả định.'],'Vincent và cs. 2024 · DOI 10.26879/1280'),
+ 'card_site':('Biển giữa kỷ Jura','diagram_site',['Khoảng 165 triệu năm trước.','Oxford Clay ở Anh; mẫu liên quan tại Pháp.'],'Bartlett và cs. 2026; Vincent và cs. 2024'),
+ 'card_clay':('Trầm tích lưu lại bộ xương','shelf1',['Khai thác đất sét Peterborough bộc lộ hóa thạch.','Đáy biển trên phim chỉ là minh họa.'],'University of Portsmouth 2026'),
+ 'card_tooth':('Mẫu gốc là một chiếc răng','diagram_tooth',['Henri Émile Sauvage đặt tên năm 1873.','Chiếc răng được bảo quản tại Lille.'],'Vincent và cs. 2024 · mẫu BHN 3R 197'),
+ 'card_group':('Bò sát biển, không phải cá','anatomy1',['Cổ ngắn, sọ dài và lớn, bốn chân chèo.','Pliosaurid là nhóm trong Plesiosauria.'],'Vincent và cs. 2024; Bartlett và cs. 2026'),
+ 'card_old':('Một ước tính từ năm 2003','diagram_old',['Mảnh xương sau sọ, nhận dạng còn dè dặt.','Sọ ≈ 1,26 m; toàn thân suy ra ≈ 6,39 m.'],'Noè, Liston & Evans 2003 · DOI 10.1017/S0016756803007829'),
+ 'card_french':('Mẫu miền tây Pháp năm 2024','diagram_french',['45 đốt sống được bảo tồn.','Khoảng 3,2 m phần xương sau sọ, không phải toàn thân.'],'Vincent và cs. 2024'),
+ 'card_tv':('25 m: tái dựng lịch sử, không phải số đo','diagram_tv',['Hình tượng truyền hình năm 1999.','Mảnh hóa thạch rất lớn không chắc thuộc L. ferox.'],'University of Portsmouth 2026 · không dùng hình/âm từ phim cũ'),
+ 'card_identify':('Một mảnh xương chưa đủ để gán loài','diagram_identify',['Đối chiếu đặc điểm và các mẫu khác.','Không chuyển ước tính họ hàng sang Liopleurodon.'],'Bartlett và cs. 2026'),
+ 'card_2026':('Khoảng 2,46–8,09 m từ mô hình mới','diagram_scale',['37 mẫu được quy về L. ferox.','Khoảng kết quả của tập mẫu; không phải cực trị tuyệt đối.'],'Bartlett, Martill & Smith 2026 · DOI 10.1080/02724634.2026.2691149'),
+ 'card_skull':('Tỷ lệ sọ khoảng 24% chiều dài bộ xương','diagram_skull',['Sọ gần hoàn chỉnh + hai mẫu thân bảo tồn tốt.','Mô hình tính khoảng cách giữa đốt sống.'],'Bartlett và cs. 2026'),
+ 'card_flippers':('Hai cặp chân chèo','dorsal2',['Cặp trước gần vai, cặp sau gần hông.','Đuôi ngắn; phối hợp chân chèo là giả thuyết.'],'SV040 · CGI diễn giải hình thái'),
+ 'card_tank':('Kết quả thí nghiệm chân chèo','diagram_tank',['Ở điều kiện mô hình phù hợp: lực đẩy tăng tới 60%.','Hiệu suất tăng tới 40% so với chân sau hoạt động riêng.'],'Muscutt và cs. 2017 · PMID 28855360'),
+ 'card_head':('Sọ lớn và hàm có răng','jaw1',['Tỷ lệ sọ lớn gợi khả năng bắt mồi lớn.','Không phải bằng chứng của một cuộc săn cụ thể.'],'Bartlett và cs. 2026'),
+ 'card_bite':('Không suy lực cắn từ kích thước đơn thuần','diagram_bite',['Cần hình thái sọ, cơ và đòn bẩy.','Chuyển động hàm trên CGI không phải phép đo.'],'Hình minh họa nguyên lý · nghiên cứu BD-L025'),
+ 'card_ecology':('Kẻ săn mồi bậc cao','shelf4',['L. ferox là động vật bốn chi thủy sinh lớn nhất được khảo sát tại Oxford Clay.','Không gán chế độ săn mồi hoặc độ sâu chính xác.'],'Bartlett và cs. 2026'),
+ 'card_family':('Pliosaur khác không phải Liopleurodon','diagram_family',['Một số pliosaurid khác được ước tính tới 12,2 m.','Con số đó không phải chiều dài L. ferox.'],'Bartlett và cs. 2026'),
+ 'card_uncertain':('Bằng chứng có thể thay đổi kết luận','diagram_evidence',['Tỷ lệ ước tính phụ thuộc việc gán mẫu và phương pháp.','Màu da và cử động CGI là giả định.'],'Bartlett và cs. 2026; Vincent và cs. 2024'),
+ 'card_sources':('Đọc tiếp các nghiên cứu','diagram_sources',['Bartlett 2026 · 10.1080/02724634.2026.2691149','Vincent 2024 · 10.26879/1280','Muscutt 2017 · PMID 28855360'],'Nguồn đầy đủ trong hồ sơ nghiên cứu. Chưa duyệt xuất bản.')
+}
