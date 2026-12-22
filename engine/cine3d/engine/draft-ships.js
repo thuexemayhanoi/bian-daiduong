@@ -23,7 +23,19 @@ function hull(g,d,m){
  if(d.finish)m.vertexColors=true,m.color.set('#ffffff');
  points.forEach(([z,w,h])=>{for(let k=0;k<=n;k++){const a=Math.PI*k/n;v.push(Math.cos(a)*w*span,h-dep*Math.sin(a)*(.42+.58*w),z);
   if(d.finish){
-   const t=Math.sin(a), c=(t>.49?underside:top).clone().multiplyScalar(.9+.12*Math.sin(z*6.2+k*.73)**2); RGB.push(c.r,c.g,c.b);
+   const t=Math.sin(a), c=(t>.49?underside:top).clone().multiplyScalar(.9+.12*Math.sin(z*6.2+k*.73)**2);
+   if(d.finish.polarTimber){
+    // Original CGI wear color, not textures or a map of damage on the wreck.
+    const plank=Math.abs(Math.cos(a))*1.7+t*5.5;
+    const wave=plank+.043*Math.sin(z*7.1+k*.24);
+    const seam=Math.pow(Math.abs(Math.cos(Math.PI*wave)),14);
+    const grain=.94+.05*Math.sin(z*10.8+Math.floor(plank)*2.17)+.025*Math.cos(z*19.8+k*.42);
+    const bow=Math.max(0,Math.min(1,(z-.96)/.73));
+    const scuff=bow*(.25+.75*Math.sin(z*14.6+k*.93)**2)*(1-.54*t);
+    c.multiplyScalar(grain*(1-.20*seam));
+    c.lerp(new T.Color('#8e7452'),.39*scuff);
+   }
+   RGB.push(c.r,c.g,c.b);
   }}edge.push([z,w*span,h]);});
  for(let j=0;j<points.length-1;j++)for(let k=0;k<n;k++){const a=j*(n+1)+k,b=a+n+1;ix.push(a,b,a+1,a+1,b,b+1);}
  if(d.finish){
