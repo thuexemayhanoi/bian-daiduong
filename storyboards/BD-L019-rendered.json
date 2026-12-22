@@ -1,0 +1,1324 @@
+{
+  "id": "BD-L019",
+  "title": "Cá đèn lồng và cuộc di cư thẳng đứng mỗi đêm",
+  "duration": 780,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.1391177763128983,
+  "srt_cues": 228,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Đàn cá đi đâu khi mặt trời lặn?",
+      "start": 0.0,
+      "end": 60.333333333333336,
+      "start_frame": 0,
+      "end_frame": 1810
+    },
+    {
+      "id": "c01",
+      "title": "Một họ cá nhỏ trong biển khơi",
+      "start": 60.333333333333336,
+      "end": 133.83333333333334,
+      "start_frame": 1810,
+      "end_frame": 4015
+    },
+    {
+      "id": "c02",
+      "title": "Sống giữa ánh sáng và bóng tối",
+      "start": 133.83333333333334,
+      "end": 209.1,
+      "start_frame": 4015,
+      "end_frame": 6273
+    },
+    {
+      "id": "c03",
+      "title": "Những chiếc đèn trên bụng",
+      "start": 209.1,
+      "end": 297.0,
+      "start_frame": 6273,
+      "end_frame": 8910
+    },
+    {
+      "id": "c04",
+      "title": "Hoàng hôn, thời điểm đổi độ sâu",
+      "start": 297.0,
+      "end": 372.06666666666666,
+      "start_frame": 8910,
+      "end_frame": 11162
+    },
+    {
+      "id": "c05",
+      "title": "Bữa ăn dưới trời đêm",
+      "start": 372.06666666666666,
+      "end": 447.4,
+      "start_frame": 11162,
+      "end_frame": 13422
+    },
+    {
+      "id": "c06",
+      "title": "Rạng đông và cuộc trở về",
+      "start": 447.4,
+      "end": 521.3,
+      "start_frame": 13422,
+      "end_frame": 15639
+    },
+    {
+      "id": "c07",
+      "title": "Phát hiện một tầng âm thanh chuyển động",
+      "start": 521.3,
+      "end": 608.8,
+      "start_frame": 15639,
+      "end_frame": 18264
+    },
+    {
+      "id": "c08",
+      "title": "Hành trình mang carbon xuống sâu",
+      "start": 608.8,
+      "end": 685.0333333333333,
+      "start_frame": 18264,
+      "end_frame": 20551
+    },
+    {
+      "id": "c09",
+      "title": "Những câu hỏi còn ở trong bóng tối",
+      "start": 685.0333333333333,
+      "end": 780.0,
+      "start_frame": 20551,
+      "end_frame": 23400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 14.82625,
+      "text": "Khi mặt trời vừa khuất, ở bên dưới những con sóng tưởng như yên tĩnh, cả một cộng đồng sinh vật bắt đầu đổi độ sâu. Trong số đó có những con cá rất nhỏ, bên sườn mang những chấm sáng li ti. Chúng thường rời vùng tối để đi tìm thức ăn trong đêm."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 15.2365,
+      "end": 25.781541666666666,
+      "text": "Đó là họ cá đèn lồng. Điều đặc biệt không chỉ nằm ở khả năng tự phát sáng. Nhiều loài dành cả ngày ở nơi rất ít ánh sáng, rồi lại bơi lên hàng trăm mét. Tại sao một chuyến đi tốn năng lượng như vậy lại được lặp lại đêm này qua đêm khác?"
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 26.191791666666667,
+      "end": 36.80822916666666,
+      "text": "Hãy nhìn đại dương như một không gian ba chiều, không phải chỉ là mặt nước và đáy biển. Giữa hai nơi ấy là cột nước khổng lồ. Ở đó có những động vật không bao giờ cần chạm đáy, và một chiếc đèn nhỏ có thể làm thay đổi cơ hội sống sót."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 37.21847916666667,
+      "end": 47.89002083333333,
+      "text": "Các cảnh ba chiều trong phim là minh họa khoa học, không phải bản ghi của tàu lặn. Con cá đại diện được tạo hình ở cấp họ, không phải một mẫu vật đã định danh. Quãng đường và tốc độ chuyển động được rút gọn để nhìn rõ nguyên lý di cư."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 48.300270833333336,
+      "end": 59.329125,
+      "text": "Ta sẽ bắt đầu từ hình dáng của cá, hạ dần xuống tầng chạng vạng vào ban ngày, rồi theo dòng sinh vật lên vùng nước nông hơn lúc hoàng hôn. Cuối cùng là cách các nhà nghiên cứu quan sát cuộc hành trình này, và vai trò của nó trong chu trình carbon."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 61.329125,
+      "end": 73.32145833333334,
+      "text": "Tên gọi cá đèn lồng không chỉ một loài duy nhất. Đây là họ cá có tên khoa học Myctophidae. Một công trình so sánh cơ quan phát sáng công bố năm hai nghìn không trăm hai mươi tư ghi nhận hai trăm năm mươi hai loài thuộc ba mươi tư chi trong phạm vi nghiên cứu."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 73.73170833333333,
+      "end": 85.7531875,
+      "text": "Những con số phân loại có thể được điều chỉnh khi có dữ liệu mới. Quan trọng hơn là các loài khác nhau ở kích thước, hình dáng, kiểu phát sáng và độ sâu sinh sống. Vì thế không nên lấy một bức ảnh cá đèn lồng rồi áp dụng toàn bộ đặc điểm của nó cho cả họ."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 86.1634375,
+      "end": 98.97147916666667,
+      "text": "Nhiều cá đèn lồng trưởng thành chỉ dài vài centimét đến khoảng một gang tay, nhưng có những loài lớn hơn. Mẫu minh họa tám centimét trong phim chỉ là một lựa chọn tạo hình. Hãy hình dung một con cá bé có thể sống giữa khoảng nước sâu hàng trăm mét mà không có chỗ ẩn sau đá."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 99.38172916666667,
+      "end": 109.640875,
+      "text": "Thân cá thường dẹp theo hai bên, có mắt tương đối lớn, miệng nằm ở phía trước với các răng nhỏ. Vảy có thể ánh bạc hoặc thân có màu sẫm. Hai đặc điểm này liên quan tới cách ánh sáng ít ỏi phản xạ trên bề mặt cơ thể."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 110.051125,
+      "end": 120.3799375,
+      "text": "Trên lưng, ngoài vây lưng chính còn có một vây mỡ nhỏ phía sau. Vây ngực ở hai bên, vây bụng bên dưới và vây hậu môn giúp điều chỉnh hướng chuyển động. Đuôi quẫy sang bên để tạo lực đẩy; cá không lao thẳng lên như một tên lửa."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 120.7901875,
+      "end": 132.84225,
+      "text": "Điểm dễ nhận ra nhất là các cơ quan sáng phân bố thành hàng hoặc thành nhóm ở thân và đầu. Các nhà phân loại xem vị trí và số lượng của những dấu hiệu này cùng nhiều đặc điểm khác để phân biệt loài. Hàng chấm trên mô hình của chúng ta không dùng làm khóa định loại."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 134.84225,
+      "end": 146.15497916666666,
+      "text": "Ở vùng biển khơi, ánh sáng mặt trời giảm mạnh khi đi xuống sâu. Từ mặt nước đến khoảng hai trăm mét thường được gọi là tầng sáng, bên dưới là tầng chạng vạng, kéo dài gần đến một nghìn mét. Đây là cách chia khái quát, không phải những ranh giới sắc nét."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 146.56522916666665,
+      "end": 157.52252083333335,
+      "text": "Độ trong của nước, mùa và vị trí địa lý làm thay đổi lượng ánh sáng đến từng độ sâu. Trong tầng chạng vạng, ánh sáng còn lại yếu và thiên về màu xanh. Không có đủ năng lượng ánh sáng để duy trì phần lớn hoạt động quang hợp như ở tầng nước mặt."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 157.93277083333334,
+      "end": 169.740625,
+      "text": "Một con vật nhìn lên có thể thấy bóng của sinh vật khác trên nền sáng mờ phía trên. Ngược lại, khi nhìn xuống vùng nước tối hơn, nó rất khó nhận ra những vật không tự phát sáng. Hai hướng nhìn tạo ra hai bài toán thị giác khác nhau ngay trong cùng một nơi."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 170.150875,
+      "end": 182.34804166666666,
+      "text": "Mắt lớn có thể thu nhận nhiều ánh sáng hơn, nhưng kích thước mắt chỉ là một phần câu chuyện. Nghiên cứu về thị giác của cá đèn lồng mô tả sự đa dạng của võng mạc và các thích nghi với môi trường ánh sáng rất yếu. Các loài không nhất thiết quan sát thế giới theo cách giống nhau."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 182.75829166666668,
+      "end": 195.01989583333332,
+      "text": "Trong đêm, bóng tối lan rộng lên vùng nước nông hơn. Điều này tạo ra những khoảng thời gian mà con mồi có thể tiếp cận nguồn thức ăn khác, với nguy cơ bị phát hiện bằng mắt thay đổi. Không phải cứ tối là an toàn; nhiều kẻ săn mồi cũng thích nghi rất tốt với bóng tối."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 195.43014583333334,
+      "end": 208.08658333333332,
+      "text": "Vì vậy, khi mô tả màu nước trong phim, chúng ta không đặt mặt trời chiếu trực tiếp dưới đáy biển. Nền xanh tối và ánh sáng tạo hình ở cận cảnh chỉ nhằm giúp thấy rõ vây, mắt và cơ quan sáng. Không thể suy ra cường độ ánh sáng thật từ một hình ảnh dựng máy tính."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 210.08658333333332,
+      "end": 222.38570833333333,
+      "text": "Những chấm nhỏ gọi là cơ quan phát sáng, hay photophore. Chúng tạo ra ánh sáng từ phản ứng hóa học trong cơ thể. Khác với một bóng đèn chạy điện, ánh sáng sinh học của cá dựa trên chất phát sáng và hệ enzym xúc tác, chuyển hóa năng lượng thành photon."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 222.79595833333335,
+      "end": 234.57154166666666,
+      "text": "Một cơ quan sáng có thể chứa tế bào tạo ánh sáng và các cấu trúc quang học làm nhiệm vụ hướng ánh sáng ra ngoài. Nghiên cứu mô học so sánh năm hai nghìn không trăm hai mươi tư cho thấy giữa các chi cá đèn lồng có những khác biệt về cấu trúc bên trong cơ quan này."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 234.98179166666668,
+      "end": 247.00583333333333,
+      "text": "Tại sao một con vật muốn ẩn mình mà lại phát sáng? Hãy xét trường hợp kẻ săn mồi ở phía dưới. Khi nó nhìn lên, một thân cá tối sẽ tạo ra một hình bóng rõ hơn nền ánh sáng từ phía mặt nước. Nếu phần bụng có thể tạo ánh sáng thích hợp thì hình bóng yếu đi."
+    },
+    {
+      "id": "l020",
+      "chapter": "c03",
+      "start": 247.41608333333335,
+      "end": 259.2247291666667,
+      "text": "Đó là nguyên lý ngụy trang bằng phát sáng đối nền. Ánh sáng do cá phát ra cần phù hợp với ánh sáng nền về cường độ và màu sắc để giảm tương phản. Cơ chế này không làm cá trong suốt hay tàng hình tuyệt đối, và hiệu quả sẽ phụ thuộc vào cả người quan sát."
+    },
+    {
+      "id": "l021",
+      "chapter": "c03",
+      "start": 259.63497916666665,
+      "end": 271.38385416666665,
+      "text": "Công trình của Ryan Mullan và các cộng sự năm hai nghìn không trăm hai mươi ba tìm hiểu cách điều chỉnh cơ quan sáng. Trong chín loài được kiểm tra bằng ảnh cắt lớp và giải phẫu, các cơ quan gần mắt không hướng ánh sáng vào hốc mắt như giả thuyết ban đầu đặt ra."
+    },
+    {
+      "id": "l022",
+      "chapter": "c03",
+      "start": 271.79410416666667,
+      "end": 283.671,
+      "text": "Kết quả ấy gợi ý rằng các loài được khảo sát có thể dùng cơ chế điều hòa khác. Nó cũng cho thấy hiểu được chức năng ngụy trang không đồng nghĩa với việc biết chính xác hệ thống điều khiển bên trong. Trong nghiên cứu biển sâu, một câu trả lời thường dẫn đến câu hỏi mới."
+    },
+    {
+      "id": "l023",
+      "chapter": "c03",
+      "start": 284.08125,
+      "end": 296.01114583333333,
+      "text": "Các chấm ở thân và những vùng phát sáng khác trên đầu hay gần đuôi cũng được nghiên cứu về khả năng giao tiếp, nhận biết hoặc tránh kẻ săn mồi. Không nên xem kiểu chấm của từng loài như một thông điệp đã được giải mã. Nhiều chức năng cụ thể vẫn là giả thuyết cần kiểm tra."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 298.01114583333333,
+      "end": 309.3364375,
+      "text": "Hãy theo dõi một nhóm cá đại diện trong một ngày. Ban ngày, nhóm giả định ở tầng nước trung gian, nơi ánh sáng yếu. Khi hoàng hôn đến, nguồn ánh sáng từ trên cao dần giảm, và vùng nước nông hơn trở thành lựa chọn kiếm ăn ít bị phát hiện thị giác hơn."
+    },
+    {
+      "id": "l025",
+      "chapter": "c04",
+      "start": 309.7466875,
+      "end": 321.0686666666667,
+      "text": "Nhiều loài cá đèn lồng bắt đầu bơi lên. Cuộc di chuyển có tên là di cư thẳng đứng ngày đêm. Thay vì đi hàng nghìn kilômét từ vùng biển này sang vùng biển khác, chúng chủ yếu thay đổi vị trí theo chiều sâu, đôi khi lên đến vài trăm mét mỗi lượt."
+    },
+    {
+      "id": "l026",
+      "chapter": "c04",
+      "start": 321.4789166666667,
+      "end": 333.926375,
+      "text": "Thời điểm và hướng di chuyển không do một tín hiệu đơn giản duy nhất quyết định. Sự thay đổi ánh sáng là tín hiệu quan trọng, cùng với trạng thái của con vật, lượng thức ăn, nhiệt độ, oxy và nguy cơ gặp kẻ săn mồi. Những yếu tố này biến đổi giữa các vùng biển."
+    },
+    {
+      "id": "l027",
+      "chapter": "c04",
+      "start": 334.336625,
+      "end": 346.56910416666665,
+      "text": "Một khảo sát về vận chuyển carbon trong các xoáy đại dương công bố năm hai nghìn không trăm hai mươi minh họa sự khác biệt. Trong hai khối nước khảo sát, độ sâu trung bình có trọng số của cá đèn lồng thay đổi từ khoảng bốn trăm chín mươi bảy và sáu trăm năm mươi hai mét ban ngày."
+    },
+    {
+      "id": "l028",
+      "chapter": "c04",
+      "start": 346.97935416666667,
+      "end": 359.4685416666667,
+      "text": "Ban đêm, các độ sâu tương ứng trở thành khoảng hai trăm chín mươi sáu và hai trăm linh hai mét. Các giá trị đó là kết quả tổng hợp từ mẫu của nghiên cứu, không có nghĩa là từng con cá đều bơi đúng quãng đường ấy. Một khối nước khác thậm chí cho kiểu phân bố trung bình ngược chiều."
+    },
+    {
+      "id": "l029",
+      "chapter": "c04",
+      "start": 359.87879166666664,
+      "end": 371.0530416666667,
+      "text": "Hình ảnh trong phim rút ngắn giờ di chuyển thành vài giây minh họa, và không đặt thước mét trên một thân cá phóng đại. Những con cá quẫy đuôi, hơi ngẩng đầu và chuyển dần lên vùng nước cao hơn. Ngoài tự nhiên, dòng nước cũng có thể mang chúng theo hướng ngang."
+    },
+    {
+      "id": "l030",
+      "chapter": "c05",
+      "start": 373.0530416666667,
+      "end": 384.99783333333335,
+      "text": "Khi một nhóm cá lên cao vào ban đêm, nó không nhất thiết phải chạm mặt nước. Tầng nước giàu thức ăn có thể nằm sâu hơn mặt biển. Nơi có nhiều động vật phù du sẽ là nơi thuận lợi cho những con cá nhỏ săn mồi, tùy thuộc loài và kích thước của chúng."
+    },
+    {
+      "id": "l031",
+      "chapter": "c05",
+      "start": 385.4080833333333,
+      "end": 398.48325,
+      "text": "Trong tầng sáng, thực vật phù du tạo chất hữu cơ từ năng lượng mặt trời. Nhiều động vật phù du ăn thực vật phù du hoặc những sinh vật nhỏ khác. Vì vậy, phần lớn năng lượng của lưới thức ăn vùng biển khơi bắt đầu ở những tầng có ánh sáng, dù chuỗi thức ăn phức tạp hơn một đường thẳng."
+    },
+    {
+      "id": "l032",
+      "chapter": "c05",
+      "start": 398.8935,
+      "end": 411.2110416666667,
+      "text": "Một nhóm mồi thường quan trọng đối với cá đèn lồng là giáp xác phù du, chẳng hạn các loài chân chèo. Cảnh sinh vật phù du được phóng to trong phim là một đại diện đồ họa. Nó không phải ảnh hiển vi của mẫu thu ngoài biển và cũng không chứng minh một lần bắt mồi cụ thể."
+    },
+    {
+      "id": "l033",
+      "chapter": "c05",
+      "start": 411.62129166666665,
+      "end": 422.7291666666667,
+      "text": "Cá cần tìm ra con mồi, áp sát và ngoạm lấy khi có cơ hội. Miệng và răng nhỏ khác với những chiếc nanh lớn của các loài cá săn mồi chuyên hóa khác ở biển sâu. Khẩu phần có thể thay đổi do con mồi sẵn có, mùa và từng giai đoạn sống."
+    },
+    {
+      "id": "l034",
+      "chapter": "c05",
+      "start": 423.13941666666665,
+      "end": 433.45958333333334,
+      "text": "Ban đêm cũng là lúc nhiều động vật khác xuất hiện. Cuộc di cư của cá đèn lồng có thể trùng với những đường di chuyển của động vật phù du, nhưng không phải mọi sinh vật đều rời tầng sâu. Một số loài săn mồi đứng chờ ở tầng trung gian."
+    },
+    {
+      "id": "l035",
+      "chapter": "c05",
+      "start": 433.86983333333336,
+      "end": 446.39160416666664,
+      "text": "Các quan sát từ viện nghiên cứu MBARI tại vùng Monterey cho thấy cá đèn lồng có thể bị nhiều loài mực săn ở những độ sâu khác nhau. Vì thế, bơi lên để kiếm ăn không đồng nghĩa với thoát khỏi tất cả kẻ thù. Dọc đường di chuyển là những vùng có nguy cơ khác nhau."
+    },
+    {
+      "id": "l036",
+      "chapter": "c06",
+      "start": 448.39160416666664,
+      "end": 460.0640625,
+      "text": "Khi bầu trời bắt đầu sáng, nhiều cá đèn lồng lại đi xuống. Ánh sáng tăng dần ở các tầng nông khiến việc ẩn mình khỏi kẻ săn mồi dùng thị giác trở nên khó hơn. Con cá đã kiếm ăn trong đêm có thể về vùng nước sẫm màu để dành phần lớn thời gian ban ngày."
+    },
+    {
+      "id": "l037",
+      "chapter": "c06",
+      "start": 460.4743125,
+      "end": 472.79604166666667,
+      "text": "Giữa hai chuyến đi, cá vẫn phải duy trì hô hấp, tiêu hóa và các hoạt động sống. Bơi liên tục qua cột nước có chi phí năng lượng, đồng thời chúng gặp những điều kiện nhiệt độ và oxy khác nhau. Một hành vi có lợi về kiếm ăn phải được cân bằng với các chi phí ấy."
+    },
+    {
+      "id": "l038",
+      "chapter": "c06",
+      "start": 473.2062916666667,
+      "end": 484.66558333333336,
+      "text": "Nếu đặt hai nhóm cá ở hai khối nước có cấu trúc khác nhau, ngay cả các loài gần nhau cũng có thể có phân bố khác nhau. Trong một số điều kiện, tầng nước ít oxy hoặc sự phân bố của con mồi ảnh hưởng đến phạm vi độ sâu mà chúng có thể sử dụng."
+    },
+    {
+      "id": "l039",
+      "chapter": "c06",
+      "start": 485.0758333333333,
+      "end": 498.03020833333335,
+      "text": "Không phải tất cả cá đèn lồng đều tham gia di cư đầy đủ, và trong cùng một quần thể cũng có thể có cá ở lại độ sâu khác. Tài liệu mô tả họ này ghi nhận nhiều loài sống sâu di cư ít hoặc không di cư. Tuổi, kích thước, trạng thái kiếm ăn và mùa có thể làm hành vi thay đổi."
+    },
+    {
+      "id": "l040",
+      "chapter": "c06",
+      "start": 498.4404583333333,
+      "end": 508.5625,
+      "text": "Một phân tích công bố tháng ba năm hai nghìn không trăm hai mươi sáu dùng dữ liệu lưới kéo nhiều thập kỷ ở Nam Đại Dương. Tám loài cá đèn lồng phổ biến nhất đều có bằng chứng di cư theo chiều thẳng đứng, nhưng mức thay đổi độ sâu khác nhau."
+    },
+    {
+      "id": "l041",
+      "chapter": "c06",
+      "start": 508.97275,
+      "end": 520.2864791666667,
+      "text": "Các mô hình của nghiên cứu đó còn chỉ ra rằng chỉ một phần quần thể thực hiện di cư tại mỗi thời điểm. Kết quả không bác bỏ hành vi đi lên vào ban đêm. Nó nhắc chúng ta rằng một cuộc di cư tập thể vẫn có sự khác biệt giữa các cá thể."
+    },
+    {
+      "id": "l042",
+      "chapter": "c07",
+      "start": 522.2864791666667,
+      "end": 533.3243958333334,
+      "text": "Con người khó quan sát trực tiếp hàng triệu con cá nhỏ phân bố giữa những lớp nước sâu. Tuy nhiên, âm thanh có thể truyền đi xa trong nước. Thiết bị thủy âm phát tín hiệu và đo phần âm phản xạ, giúp khảo sát cấu trúc phân bố sinh vật theo độ sâu."
+    },
+    {
+      "id": "l043",
+      "chapter": "c07",
+      "start": 533.7346458333334,
+      "end": 544.0684166666666,
+      "text": "Trong lịch sử khảo sát bằng âm thanh, các nhà quan sát từng thấy một tầng phản xạ mạnh trông giống đáy biển nhưng thay đổi vị trí theo thời gian. Đáy thật không di chuyển lên khi trời tối; đó là âm vang từ nhiều sinh vật phân bố trong cột nước."
+    },
+    {
+      "id": "l044",
+      "chapter": "c07",
+      "start": 544.4786666666666,
+      "end": 556.8997291666667,
+      "text": "Hiện tượng gọi là tầng tán xạ sâu. Cá, giáp xác và những sinh vật khác có thể góp phần tạo ra tín hiệu. Nếu vẽ độ sâu theo trục đứng và thời gian theo trục ngang, một dải dấu hiệu nâng lên vào buổi tối rồi hạ xuống khi bình minh có thể xuất hiện trên biểu đồ."
+    },
+    {
+      "id": "l045",
+      "chapter": "c07",
+      "start": 557.3099791666667,
+      "end": 569.7848958333333,
+      "text": "Màu của biểu đồ thủy âm thường biểu diễn độ mạnh của tín hiệu hồi âm. Màu đỏ không phải nhiệt độ của cá, và màu xanh không bắt buộc là nơi không có cá. Mỗi loại sinh vật và kích thước cơ thể có tính phản xạ khác nhau, trong đó các cấu trúc chứa khí có ảnh hưởng đáng kể."
+    },
+    {
+      "id": "l046",
+      "chapter": "c07",
+      "start": 570.1951458333333,
+      "end": 580.8761875,
+      "text": "Đây là lý do không thể chỉ nhìn một dải âm vang rồi khẳng định toàn bộ là cá đèn lồng. Muốn biết nhóm sinh vật nào tạo ra dấu hiệu, các nhà khoa học kết hợp nhiều phương pháp: tần số âm khác nhau, thu mẫu bằng lưới và quan sát hình ảnh."
+    },
+    {
+      "id": "l047",
+      "chapter": "c07",
+      "start": 581.2864375,
+      "end": 593.745375,
+      "text": "Một lưới kéo lấy mẫu ở các độ sâu và thời điểm khác nhau có thể cung cấp thông tin phân loại và kích thước. Nhưng nhiều con cá né tránh lưới, sinh vật mềm dễ bị hỏng và vị trí bắt được không luôn phản ánh hoàn hảo nơi cư trú. Kết quả cần được đánh giá cùng giới hạn phương pháp."
+    },
+    {
+      "id": "l048",
+      "chapter": "c07",
+      "start": 594.155625,
+      "end": 607.797125,
+      "text": "Robot lặn và camera quan sát thêm dáng bơi, hướng nhìn và các tương tác hữu ích. Ánh đèn và tiếng động của thiết bị có thể làm thay đổi hành vi, nên một cảnh quay riêng lẻ cũng chưa đủ để đo hành vi tự nhiên trên toàn bộ đại dương. Sự kết hợp dữ liệu mới mang lại bức tranh đáng tin hơn."
+    },
+    {
+      "id": "l049",
+      "chapter": "c08",
+      "start": 609.797125,
+      "end": 621.2495625,
+      "text": "Sự di chuyển của cá có ý nghĩa vượt ra ngoài chuyện một bữa ăn. Thức ăn có chứa carbon từng đi qua các quá trình sinh học ở vùng nước mặt. Khi cá ăn ở phía trên rồi bơi trở lại tầng sâu, nó vận chuyển vật chất hữu cơ trong chính cơ thể mình."
+    },
+    {
+      "id": "l050",
+      "chapter": "c08",
+      "start": 621.6598125,
+      "end": 633.4694583333334,
+      "text": "Nhiều carbon được tái sử dụng và trao đổi thông qua hô hấp, bài tiết, phân và lưới thức ăn. Một phần vật chất chìm xuống do trọng lực, một phần được sinh vật chủ động đưa xuống. Hai quá trình cùng tham gia vào bơm carbon sinh học của đại dương."
+    },
+    {
+      "id": "l051",
+      "chapter": "c08",
+      "start": 633.8797083333334,
+      "end": 646.995625,
+      "text": "Carbon ở tầng sâu không phải toàn bộ đều bị lưu giữ vĩnh viễn. Nó có thể được sinh vật khác tiêu thụ, phân hủy thành chất hòa tan, hoặc trở lại tầng mặt theo tuần hoàn đại dương. Thời gian lưu giữ phụ thuộc vào độ sâu và những quá trình vật lý, hóa học, sinh học liên quan."
+    },
+    {
+      "id": "l052",
+      "chapter": "c08",
+      "start": 647.405875,
+      "end": 659.634875,
+      "text": "Một nhóm cá đèn lồng nhỏ sẽ chỉ mang một lượng vật chất rất hạn chế. Nhưng nếu xét cả cộng đồng di cư, vai trò có thể đáng kể. Việc xác định sinh khối, số cá thực sự tham gia, lượng thức ăn và tốc độ hô hấp là cần thiết để ước tính dòng carbon."
+    },
+    {
+      "id": "l053",
+      "chapter": "c08",
+      "start": 660.045125,
+      "end": 671.6122083333333,
+      "text": "Các nghiên cứu tại vùng biển khác nhau đưa ra giá trị khác nhau, và không thể tự động nhân một kết quả cho toàn bộ đại dương. Chẳng hạn, phân tích các xoáy đại dương năm hai nghìn không trăm hai mươi cho thấy tỷ lệ di cư và dòng vận chuyển phụ thuộc khối nước."
+    },
+    {
+      "id": "l054",
+      "chapter": "c08",
+      "start": 672.0224583333334,
+      "end": 684.0335833333334,
+      "text": "Cá đèn lồng còn là thức ăn cho nhiều loài cá lớn, mực, chim biển và động vật có vú ở biển, tùy khu vực. Như vậy, hành vi đổi độ sâu nối các phần của lưới thức ăn vốn cách xa nhau theo phương thẳng đứng. Sinh vật bé nhỏ có thể là những mắt xích quan trọng."
+    },
+    {
+      "id": "l055",
+      "chapter": "c09",
+      "start": 686.0335833333334,
+      "end": 697.3473541666667,
+      "text": "Chúng ta đã thấy một chu kỳ điển hình: sống ở tầng sẫm hơn ban ngày, lên tìm thức ăn khi trời tối và lại xuống sâu lúc bình minh. Điều quan trọng là chu kỳ này có nhiều biến thể, và đại dương không tồn tại như một chiếc đồng hồ giống nhau ở mọi nơi."
+    },
+    {
+      "id": "l056",
+      "chapter": "c09",
+      "start": 697.7576041666666,
+      "end": 709.6268333333334,
+      "text": "Cá đèn lồng vừa có những điểm chung như thân cá nhỏ, mắt lớn, các cơ quan phát sáng, vừa là một họ rất đa dạng. Vị trí phát sáng trên một thân cá có thể giúp nhận biết loại cá, nhưng hình thái của hơn hai trăm loài không thể gói trong một mô hình duy nhất."
+    },
+    {
+      "id": "l057",
+      "chapter": "c09",
+      "start": 710.0370833333334,
+      "end": 721.07475,
+      "text": "Nghiên cứu về thị giác và cơ quan sáng vẫn mở rộng hiểu biết về cách những con cá này đối phó với bóng tối. Còn nghiên cứu dài hạn sử dụng lưới, thủy âm và camera giúp kiểm tra khi nào một loài di chuyển, và có bao nhiêu cá thể cùng di chuyển."
+    },
+    {
+      "id": "l058",
+      "chapter": "c09",
+      "start": 721.485,
+      "end": 734.0493333333334,
+      "text": "Nhiệt độ, oxy, phân bố thức ăn và ánh sáng của đại dương thay đổi theo thời gian. Các thay đổi ấy có thể ảnh hưởng đến hành vi, lưới thức ăn và vận chuyển vật chất, nhưng dự báo cụ thể cần dữ liệu tại từng vùng biển. Không nên biến một khả năng thành kết luận chắc chắn."
+    },
+    {
+      "id": "l059",
+      "chapter": "c09",
+      "start": 734.4595833333333,
+      "end": 746.8625416666666,
+      "text": "Những cảnh minh họa ở đây giữ lại ba dấu hiệu cần nhớ: cá có vây mỡ phía sau vây lưng, các cơ quan sáng được biểu diễn dọc bụng và sườn, và chuyển động được tạo bằng đuôi quẫy ngang. Hình ảnh phóng đại và hành trình nén thời gian không phải phép đo tốc độ hay tài liệu thực địa."
+    },
+    {
+      "id": "l060",
+      "chapter": "c09",
+      "start": 747.2727916666666,
+      "end": 759.5153541666666,
+      "text": "Mỗi khi nhìn thấy đường chân trời lúc chạng vạng, hãy nhớ bên dưới nó không chỉ có bóng tối. Có những con vật đang thay đổi vị trí để tìm thức ăn, tránh nguy cơ và tiếp tục một chu kỳ đã được thích nghi qua nhiều thế hệ. Chúng là một phần của hệ thống đại dương sống động."
+    },
+    {
+      "id": "l061",
+      "chapter": "c09",
+      "start": 759.9256041666666,
+      "end": 771.9998333333333,
+      "text": "Những hàng ánh sáng nhỏ của cá đèn lồng không phải phép màu hay tín hiệu bí ẩn từ đáy biển. Chúng là những cấu trúc sinh học mà khoa học đang tìm hiểu. Và cuộc di cư mỗi đêm nhắc chúng ta rằng thế giới giữa mặt nước và đáy sâu còn rất nhiều điều cần quan sát."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.5,
+  "audio_seconds": 55.688713268000015,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "up0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "school0",
+      "source": "school0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "card_ident",
+      "source": "card_ident",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "flank0",
+      "source": "flank0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "night0",
+      "source": "night0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "school1",
+      "source": "school1",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "card_cycle",
+      "source": "card_cycle",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1750
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c00",
+      "start_frame": 1750,
+      "end_frame": 1810
+    },
+    {
+      "name": "chapter1",
+      "source": "hero1",
+      "chapter": "c01",
+      "start_frame": 1810,
+      "end_frame": 1930
+    },
+    {
+      "name": "eye0",
+      "source": "eye0",
+      "chapter": "c01",
+      "start_frame": 1930,
+      "end_frame": 2170
+    },
+    {
+      "name": "card_body",
+      "source": "card_body",
+      "chapter": "c01",
+      "start_frame": 2170,
+      "end_frame": 2410
+    },
+    {
+      "name": "flank1",
+      "source": "flank1",
+      "chapter": "c01",
+      "start_frame": 2410,
+      "end_frame": 2650
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2650,
+      "end_frame": 2890
+    },
+    {
+      "name": "card_diversity",
+      "source": "card_diversity",
+      "chapter": "c01",
+      "start_frame": 2890,
+      "end_frame": 3130
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c01",
+      "start_frame": 3130,
+      "end_frame": 3370
+    },
+    {
+      "name": "eye1",
+      "source": "eye1",
+      "chapter": "c01",
+      "start_frame": 3370,
+      "end_frame": 3610
+    },
+    {
+      "name": "belly0",
+      "source": "belly0",
+      "chapter": "c01",
+      "start_frame": 3610,
+      "end_frame": 3850
+    },
+    {
+      "name": "card_fin",
+      "source": "card_fin",
+      "chapter": "c01",
+      "start_frame": 3850,
+      "end_frame": 4015
+    },
+    {
+      "name": "chapter2",
+      "source": "deep0",
+      "chapter": "c02",
+      "start_frame": 4015,
+      "end_frame": 4135
+    },
+    {
+      "name": "belly1",
+      "source": "belly1",
+      "chapter": "c02",
+      "start_frame": 4135,
+      "end_frame": 4375
+    },
+    {
+      "name": "card_depth",
+      "source": "card_depth",
+      "chapter": "c02",
+      "start_frame": 4375,
+      "end_frame": 4615
+    },
+    {
+      "name": "eye2",
+      "source": "eye2",
+      "chapter": "c02",
+      "start_frame": 4615,
+      "end_frame": 4855
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c02",
+      "start_frame": 4855,
+      "end_frame": 5095
+    },
+    {
+      "name": "card_light",
+      "source": "card_light",
+      "chapter": "c02",
+      "start_frame": 5095,
+      "end_frame": 5335
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c02",
+      "start_frame": 5335,
+      "end_frame": 5575
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c02",
+      "start_frame": 5575,
+      "end_frame": 5815
+    },
+    {
+      "name": "card_eyes",
+      "source": "card_eyes",
+      "chapter": "c02",
+      "start_frame": 5815,
+      "end_frame": 6055
+    },
+    {
+      "name": "night1",
+      "source": "night1",
+      "chapter": "c02",
+      "start_frame": 6055,
+      "end_frame": 6273
+    },
+    {
+      "name": "chapter3",
+      "source": "flank2",
+      "chapter": "c03",
+      "start_frame": 6273,
+      "end_frame": 6393
+    },
+    {
+      "name": "belly2",
+      "source": "belly2",
+      "chapter": "c03",
+      "start_frame": 6393,
+      "end_frame": 6633
+    },
+    {
+      "name": "card_photophore",
+      "source": "card_photophore",
+      "chapter": "c03",
+      "start_frame": 6633,
+      "end_frame": 6873
+    },
+    {
+      "name": "eye3",
+      "source": "eye3",
+      "chapter": "c03",
+      "start_frame": 6873,
+      "end_frame": 7113
+    },
+    {
+      "name": "card_counter",
+      "source": "card_counter",
+      "chapter": "c03",
+      "start_frame": 7113,
+      "end_frame": 7353
+    },
+    {
+      "name": "belly3",
+      "source": "belly3",
+      "chapter": "c03",
+      "start_frame": 7353,
+      "end_frame": 7593
+    },
+    {
+      "name": "flank3",
+      "source": "flank3",
+      "chapter": "c03",
+      "start_frame": 7593,
+      "end_frame": 7833
+    },
+    {
+      "name": "card_control",
+      "source": "card_control",
+      "chapter": "c03",
+      "start_frame": 7833,
+      "end_frame": 8073
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c03",
+      "start_frame": 8073,
+      "end_frame": 8313
+    },
+    {
+      "name": "card_signals",
+      "source": "card_signals",
+      "chapter": "c03",
+      "start_frame": 8313,
+      "end_frame": 8553
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c03",
+      "start_frame": 8553,
+      "end_frame": 8793
+    },
+    {
+      "name": "flank2",
+      "source": "flank2",
+      "chapter": "c03",
+      "start_frame": 8793,
+      "end_frame": 8910
+    },
+    {
+      "name": "chapter4",
+      "source": "up1",
+      "chapter": "c04",
+      "start_frame": 8910,
+      "end_frame": 9030
+    },
+    {
+      "name": "school2",
+      "source": "school2",
+      "chapter": "c04",
+      "start_frame": 9030,
+      "end_frame": 9270
+    },
+    {
+      "name": "card_cycle",
+      "source": "card_cycle",
+      "chapter": "c04",
+      "start_frame": 9270,
+      "end_frame": 9510
+    },
+    {
+      "name": "up2",
+      "source": "up2",
+      "chapter": "c04",
+      "start_frame": 9510,
+      "end_frame": 9750
+    },
+    {
+      "name": "card_eddy",
+      "source": "card_eddy",
+      "chapter": "c04",
+      "start_frame": 9750,
+      "end_frame": 9990
+    },
+    {
+      "name": "up3",
+      "source": "up3",
+      "chapter": "c04",
+      "start_frame": 9990,
+      "end_frame": 10230
+    },
+    {
+      "name": "card_eddy",
+      "source": "card_eddy",
+      "chapter": "c04",
+      "start_frame": 10230,
+      "end_frame": 10470
+    },
+    {
+      "name": "school3",
+      "source": "school3",
+      "chapter": "c04",
+      "start_frame": 10470,
+      "end_frame": 10710
+    },
+    {
+      "name": "night2",
+      "source": "night2",
+      "chapter": "c04",
+      "start_frame": 10710,
+      "end_frame": 10950
+    },
+    {
+      "name": "card_time",
+      "source": "card_time",
+      "chapter": "c04",
+      "start_frame": 10950,
+      "end_frame": 11162
+    },
+    {
+      "name": "chapter5",
+      "source": "night0",
+      "chapter": "c05",
+      "start_frame": 11162,
+      "end_frame": 11282
+    },
+    {
+      "name": "prey0",
+      "source": "prey0",
+      "chapter": "c05",
+      "start_frame": 11282,
+      "end_frame": 11522
+    },
+    {
+      "name": "card_food",
+      "source": "card_food",
+      "chapter": "c05",
+      "start_frame": 11522,
+      "end_frame": 11762
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c05",
+      "start_frame": 11762,
+      "end_frame": 12002
+    },
+    {
+      "name": "night1",
+      "source": "night1",
+      "chapter": "c05",
+      "start_frame": 12002,
+      "end_frame": 12242
+    },
+    {
+      "name": "card_prey",
+      "source": "card_prey",
+      "chapter": "c05",
+      "start_frame": 12242,
+      "end_frame": 12482
+    },
+    {
+      "name": "prey2",
+      "source": "prey2",
+      "chapter": "c05",
+      "start_frame": 12482,
+      "end_frame": 12722
+    },
+    {
+      "name": "night2",
+      "source": "night2",
+      "chapter": "c05",
+      "start_frame": 12722,
+      "end_frame": 12962
+    },
+    {
+      "name": "card_predators",
+      "source": "card_predators",
+      "chapter": "c05",
+      "start_frame": 12962,
+      "end_frame": 13202
+    },
+    {
+      "name": "prey3",
+      "source": "prey3",
+      "chapter": "c05",
+      "start_frame": 13202,
+      "end_frame": 13422
+    },
+    {
+      "name": "chapter6",
+      "source": "down0",
+      "chapter": "c06",
+      "start_frame": 13422,
+      "end_frame": 13542
+    },
+    {
+      "name": "down1",
+      "source": "down1",
+      "chapter": "c06",
+      "start_frame": 13542,
+      "end_frame": 13782
+    },
+    {
+      "name": "card_cycle",
+      "source": "card_cycle",
+      "chapter": "c06",
+      "start_frame": 13782,
+      "end_frame": 14022
+    },
+    {
+      "name": "deep0",
+      "source": "deep0",
+      "chapter": "c06",
+      "start_frame": 14022,
+      "end_frame": 14262
+    },
+    {
+      "name": "down2",
+      "source": "down2",
+      "chapter": "c06",
+      "start_frame": 14262,
+      "end_frame": 14502
+    },
+    {
+      "name": "card_partial",
+      "source": "card_partial",
+      "chapter": "c06",
+      "start_frame": 14502,
+      "end_frame": 14742
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c06",
+      "start_frame": 14742,
+      "end_frame": 14982
+    },
+    {
+      "name": "down3",
+      "source": "down3",
+      "chapter": "c06",
+      "start_frame": 14982,
+      "end_frame": 15222
+    },
+    {
+      "name": "card_exceptions",
+      "source": "card_exceptions",
+      "chapter": "c06",
+      "start_frame": 15222,
+      "end_frame": 15462
+    },
+    {
+      "name": "deep2",
+      "source": "deep2",
+      "chapter": "c06",
+      "start_frame": 15462,
+      "end_frame": 15639
+    },
+    {
+      "name": "chapter7",
+      "source": "school0",
+      "chapter": "c07",
+      "start_frame": 15639,
+      "end_frame": 15759
+    },
+    {
+      "name": "card_sonar",
+      "source": "card_sonar",
+      "chapter": "c07",
+      "start_frame": 15759,
+      "end_frame": 15999
+    },
+    {
+      "name": "up0",
+      "source": "up0",
+      "chapter": "c07",
+      "start_frame": 15999,
+      "end_frame": 16239
+    },
+    {
+      "name": "card_echogram",
+      "source": "card_echogram",
+      "chapter": "c07",
+      "start_frame": 16239,
+      "end_frame": 16479
+    },
+    {
+      "name": "down0",
+      "source": "down0",
+      "chapter": "c07",
+      "start_frame": 16479,
+      "end_frame": 16719
+    },
+    {
+      "name": "card_sonar",
+      "source": "card_sonar",
+      "chapter": "c07",
+      "start_frame": 16719,
+      "end_frame": 16959
+    },
+    {
+      "name": "school1",
+      "source": "school1",
+      "chapter": "c07",
+      "start_frame": 16959,
+      "end_frame": 17199
+    },
+    {
+      "name": "card_sampling",
+      "source": "card_sampling",
+      "chapter": "c07",
+      "start_frame": 17199,
+      "end_frame": 17439
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c07",
+      "start_frame": 17439,
+      "end_frame": 17679
+    },
+    {
+      "name": "card_sampling",
+      "source": "card_sampling",
+      "chapter": "c07",
+      "start_frame": 17679,
+      "end_frame": 17919
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c07",
+      "start_frame": 17919,
+      "end_frame": 18159
+    },
+    {
+      "name": "school0",
+      "source": "school0",
+      "chapter": "c07",
+      "start_frame": 18159,
+      "end_frame": 18264
+    },
+    {
+      "name": "chapter8",
+      "source": "down1",
+      "chapter": "c08",
+      "start_frame": 18264,
+      "end_frame": 18384
+    },
+    {
+      "name": "card_carbon",
+      "source": "card_carbon",
+      "chapter": "c08",
+      "start_frame": 18384,
+      "end_frame": 18624
+    },
+    {
+      "name": "night3",
+      "source": "night3",
+      "chapter": "c08",
+      "start_frame": 18624,
+      "end_frame": 18864
+    },
+    {
+      "name": "prey1",
+      "source": "prey1",
+      "chapter": "c08",
+      "start_frame": 18864,
+      "end_frame": 19104
+    },
+    {
+      "name": "card_pump",
+      "source": "card_pump",
+      "chapter": "c08",
+      "start_frame": 19104,
+      "end_frame": 19344
+    },
+    {
+      "name": "down2",
+      "source": "down2",
+      "chapter": "c08",
+      "start_frame": 19344,
+      "end_frame": 19584
+    },
+    {
+      "name": "deep1",
+      "source": "deep1",
+      "chapter": "c08",
+      "start_frame": 19584,
+      "end_frame": 19824
+    },
+    {
+      "name": "card_predators",
+      "source": "card_predators",
+      "chapter": "c08",
+      "start_frame": 19824,
+      "end_frame": 20064
+    },
+    {
+      "name": "card_pump",
+      "source": "card_pump",
+      "chapter": "c08",
+      "start_frame": 20064,
+      "end_frame": 20304
+    },
+    {
+      "name": "school2",
+      "source": "school2",
+      "chapter": "c08",
+      "start_frame": 20304,
+      "end_frame": 20491
+    },
+    {
+      "name": "down1",
+      "source": "down1",
+      "chapter": "c08",
+      "start_frame": 20491,
+      "end_frame": 20551
+    },
+    {
+      "name": "chapter9",
+      "source": "hero3",
+      "chapter": "c09",
+      "start_frame": 20551,
+      "end_frame": 20671
+    },
+    {
+      "name": "card_limits",
+      "source": "card_limits",
+      "chapter": "c09",
+      "start_frame": 20671,
+      "end_frame": 20911
+    },
+    {
+      "name": "night3",
+      "source": "night3",
+      "chapter": "c09",
+      "start_frame": 20911,
+      "end_frame": 21151
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c09",
+      "start_frame": 21151,
+      "end_frame": 21391
+    },
+    {
+      "name": "deep3",
+      "source": "deep3",
+      "chapter": "c09",
+      "start_frame": 21391,
+      "end_frame": 21631
+    },
+    {
+      "name": "flank0",
+      "source": "flank0",
+      "chapter": "c09",
+      "start_frame": 21631,
+      "end_frame": 21871
+    },
+    {
+      "name": "card_cycle",
+      "source": "card_cycle",
+      "chapter": "c09",
+      "start_frame": 21871,
+      "end_frame": 22111
+    },
+    {
+      "name": "school3",
+      "source": "school3",
+      "chapter": "c09",
+      "start_frame": 22111,
+      "end_frame": 22351
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c09",
+      "start_frame": 22351,
+      "end_frame": 22591
+    },
+    {
+      "name": "up3",
+      "source": "up3",
+      "chapter": "c09",
+      "start_frame": 22591,
+      "end_frame": 22831
+    },
+    {
+      "name": "down3",
+      "source": "down3",
+      "chapter": "c09",
+      "start_frame": 22831,
+      "end_frame": 23071
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c09",
+      "start_frame": 23071,
+      "end_frame": 23311
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c09",
+      "start_frame": 23311,
+      "end_frame": 23400
+    }
+  ],
+  "source_plates": [
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "eye0",
+    "eye1",
+    "eye2",
+    "eye3",
+    "flank0",
+    "flank1",
+    "flank2",
+    "flank3",
+    "belly0",
+    "belly1",
+    "belly2",
+    "belly3",
+    "school0",
+    "school1",
+    "school2",
+    "school3",
+    "up0",
+    "up1",
+    "up2",
+    "up3",
+    "down0",
+    "down1",
+    "down2",
+    "down3",
+    "night0",
+    "night1",
+    "night2",
+    "night3",
+    "deep0",
+    "deep1",
+    "deep2",
+    "deep3",
+    "prey0",
+    "prey1",
+    "prey2",
+    "prey3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

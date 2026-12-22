@@ -31,17 +31,17 @@ def validate(f,w,h):
  l,pk=b.measure(f);return l,pk,float(probe['format']['duration'])
 I,pk,dur=validate(master,1920,1080);assert abs(I+14)<=.5 and pk<=-1.5
 mI,mpk=b.measure(mobile)
-if abs(mI+14)>.5 or mpk>-1.5:
+if abs(mI+14)>.5 or mpk>-1.7:
  revised=d/'revised.mp4'
- gain=0.5
+ gain=0.4
  for _ in range(6):
-  b.ff('-i',mobile,'-i',master,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={gain:.3f}dB,alimiter=limit=0.59:attack=3:release=70:level=false,volume=0.55dB','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-movflags','+faststart',revised)
+  b.ff('-i',mobile,'-i',master,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={gain:.3f}dB,alimiter=limit=0.575:attack=3:release=70:level=false,volume=0.45dB','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-movflags','+faststart',revised)
   mI,mpk=b.measure(revised);print('mobile retry',mI,mpk,flush=True)
-  if abs(mI+14)<=.5 and mpk<=-1.5:break
+  if abs(mI+14)<=.5 and mpk<=-1.7:break
   gain+=-14-mI
- assert abs(mI+14)<=.5 and mpk<=-1.5
+ assert abs(mI+14)<=.5 and mpk<=-1.7
  os.replace(revised,mobile)
-mI,mpk,mdur=validate(mobile,960,540);assert abs(mI+14)<=.5 and mpk<=-1.5
+mI,mpk,mdur=validate(mobile,960,540);assert abs(mI+14)<=.5 and mpk<=-1.7
 def texts(x):return [' '.join(z.splitlines()[2:]) for z in re.split(r'\n\s*\n',x.strip())]
 raw=sp.check_output(['ffmpeg','-v','error','-i',str(master),'-map','0:s:0','-f','srt','-']).decode();assert texts(raw)==texts(s.read_text())
 def stamp(v):

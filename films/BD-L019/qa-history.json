@@ -1,0 +1,1 @@
+{"first_independent_qa":{"real":54.162,"user":113.031,"sys":11.688,"master_lufs":-14.4,"master_peak_dbtp":-2.5,"mobile_lufs":-14.1,"mobile_peak_dbtp":-1.5,"decision":"Measured pass at one-decimal true peak boundary. Remux mobile audio only from master for extra margin and re-run full QA."}}

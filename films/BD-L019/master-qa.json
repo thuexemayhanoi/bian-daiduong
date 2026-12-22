@@ -1,0 +1,139 @@
+{
+  "id": "BD-L019",
+  "title": "Cá đèn lồng và cuộc di cư thẳng đứng mỗi đêm",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 780,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 23400,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.1391177763128983,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.5,
+  "srt_cues": 228,
+  "srt_no_overlap": true,
+  "sha256": "d9c1756f74307abf60cc1c05f58cf5e3fc5965fc733523cd607cfa52666cd778",
+  "bytes": 191952407,
+  "mobile_sha256": "dd6ffb4fe6664968aadb20538738f72f63dc3da5d5eaa33d803df087733d6bfe",
+  "mobile_bytes": 29778920,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 780.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 50994665408,
+  "voice_run": 50994665342,
+  "edit_seconds": 311.90239737000013,
+  "shots": 107,
+  "distinct_motion_plates": 40,
+  "accepted_motion_plates": 40,
+  "limitations": "SV019 generalized Myctophidae rig with 20 stylized ventrolateral photophores, eye, dorsal/adipose/pelvic fins and tail-driven motion; 8 cm display example, not species identification. BC004 open midwater; vertical travel time and distances compressed, illumination simulated, no physical optics or measured swimming speeds. SV067 representative copepod, not observed prey capture. 8s plates reused; editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.67,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.3,
+  "mobile_true_peak_dbtp": -2.7,
+  "master_duration": 780.0,
+  "srt_sha256": "4c7abd63d6a74aaa3c936ce2d467a75584c726e75dd33cdf6920f75d9d0ead45",
+  "srt_bytes": 28940,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "801cec3099ef04ad81bff4f66896ec58873d0abd1246452be1701b93772fe586",
+  "thumbnail_bytes": 108344,
+  "render_measured": {
+    "plates_rendered": 40,
+    "selected": 40,
+    "elapsed_sum_seconds": 458.3,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 458.3,
+  "voice_raw_seconds": 829.46,
+  "voice_worker_elapsed_sum_seconds": 451.25989600700007,
+  "audio_seconds": 780.0,
+  "audio_mix_internal_elapsed_seconds": 55.688713268000015,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10379112166088399,
+  "raw_voice_pcm_max_peak": 0.9478759765625,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.7989792263610315,
+  "workflow_runs": [
+    {
+      "id": 50994665408,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "269e3d1433a839b287f55182f6778d5f699eda36",
+      "started": "2026-12-22T06:53:43Z",
+      "updated": "2026-12-22T06:55:59Z",
+      "wall_seconds": 136
+    },
+    {
+      "id": 50994665342,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "269e3d1433a839b287f55182f6778d5f699eda36",
+      "started": "2026-12-22T06:53:43Z",
+      "updated": "2026-12-22T06:57:18Z",
+      "wall_seconds": 215
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 458.3,
+  "artifacts_size_sha256_crc_verified": 14,
+  "local_mix_measured": {
+    "real": 56.696,
+    "user": 62.25,
+    "sys": 6.415
+  },
+  "local_edit_measured": {
+    "real": 312.058,
+    "user": 1542.717,
+    "sys": 58.745
+  },
+  "local_final_qa_measured": {
+    "real": 107.471,
+    "user": 167.956,
+    "sys": 18.473
+  },
+  "local_preencoded_clips": 0,
+  "local_preencode_wall_seconds": null,
+  "local_preencode_comment": "No separate preencode phase.",
+  "raw_voice_pcm_nonsilent_lines": 62,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 8565,
+    "sha256": "27fc268c2eff718d32a1567740231e31c6ae03a5f0a80a9ef6ded998c9899741"
+  },
+  "thumbnail_source": "hero1 at 2.0 s",
+  "sampled_visual_review": {
+    "method": "Sampled visual QA: 120 actual source stills at three times across 40 motion plates; all 26 full-resolution card designs; 10 representative decoded master chapter stills, 10 decoded mobile chapter opener stills, and each of 26 distinct decoded mobile cards with sampled subtitles; actual thumbnail inspected.",
+    "source_morphology": "Generalized SV019 recognizable lanternfish family rig; attached ventrolateral photophores, eye, body, dorsal/adipose/paired fins, fan-shaped tail; isolated representative copepod macro. Intentionally cropped eye/flank detail shots. Some projected fish silhouettes overlap in dense views; no obvious detached anatomy or gross unintended intersections in sampled frames. Specialist morphological and motion review HOLD.",
+    "lighting_motion": "Deep/night views intentionally dim; grade raised for deep/night source. Open water no seabed/sun disk; illustrative up/down movement, compressed time/scale, generic rig not particular specimen, no measured density or physical optics. CGI/reconstructed diagrams explicitly labeled. 8s plates reused.",
+    "layout": "All 26 distinct cards sampled in actual mobile decode, source and body text in safe region, no observed clipped text/overlap with burned-in subtitles. Titles and captions distinct. Thumbnail actual 1280x720 JPEG, visually checked entire fish and text.",
+    "audio": "62 raw PCM segments quantitatively checked nonsilent, mixed with synthesized original music/SFX and ducking; final decode and integrated LUFS/true peak independently measured. Audio input unsupported in this execution environment; human listening, pronunciation, full real-time editorial playback and physical iPhone test pending.",
+    "status": "Visual sample PASS; EDITORIAL HOLD, no publication"
+  },
+  "local_qa_history": {
+    "first_independent_qa": {
+      "real": 54.162,
+      "user": 113.031,
+      "sys": 11.688,
+      "master_lufs": -14.4,
+      "master_peak_dbtp": -2.5,
+      "mobile_lufs": -14.1,
+      "mobile_peak_dbtp": -1.5,
+      "decision": "Measured pass at one-decimal true peak boundary. Remux mobile audio only from master for extra margin and re-run full QA."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "method": "Sampled visual QA: 120 actual source stills at three times across 40 motion plates; all 26 full-resolution card designs; 10 representative decoded master chapter stills, 10 decoded mobile chapter opener stills, and each of 26 distinct decoded mobile cards with sampled subtitles; actual thumbnail inspected.",
+  "source_morphology": "Generalized SV019 recognizable lanternfish family rig; attached ventrolateral photophores, eye, body, dorsal/adipose/paired fins, fan-shaped tail; isolated representative copepod macro. Intentionally cropped eye/flank detail shots. Some projected fish silhouettes overlap in dense views; no obvious detached anatomy or gross unintended intersections in sampled frames. Specialist morphological and motion review HOLD.",
+  "lighting_motion": "Deep/night views intentionally dim; grade raised for deep/night source. Open water no seabed/sun disk; illustrative up/down movement, compressed time/scale, generic rig not particular specimen, no measured density or physical optics. CGI/reconstructed diagrams explicitly labeled. 8s plates reused.",
+  "layout": "All 26 distinct cards sampled in actual mobile decode, source and body text in safe region, no observed clipped text/overlap with burned-in subtitles. Titles and captions distinct. Thumbnail actual 1280x720 JPEG, visually checked entire fish and text.",
+  "audio": "62 raw PCM segments quantitatively checked nonsilent, mixed with synthesized original music/SFX and ducking; final decode and integrated LUFS/true peak independently measured. Audio input unsupported in this execution environment; human listening, pronunciation, full real-time editorial playback and physical iPhone test pending.",
+  "status": "Visual sample PASS; EDITORIAL HOLD, no publication"
+}

@@ -19,9 +19,13 @@ elif sys.argv[1]=='final':
  for c in tl['chapters']:
   t=c['start']+2.5
   run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',str(mobile),'-frames:v','1','-vf','scale=640:360',str(m/(c['id']+'-mobileopener.jpg'))],check=True)
- for i,sh in enumerate([s for s in tl['shots'] if s['source'].startswith('card_')][:10]):
+ seen=set();cards=[]
+ for sh in tl['shots']:
+  if sh['source'].startswith('card_') and sh['source'] not in seen:
+   seen.add(sh['source']);cards.append(sh)
+ for i,sh in enumerate(cards):
   t=(sh['start_frame']+sh['end_frame'])/60
-  run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',str(mobile),'-frames:v','1','-vf','scale=640:360',str(m/(f'card{i}-mobile.jpg'))],check=True)
+  run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',str(mobile),'-frames:v','1','-vf','scale=640:360',str(m/(f'card{i:02d}-mobile.jpg'))],check=True)
  for label,fs in [
    ('master',sorted(m.glob('c*-still.jpg'))),
    ('mobileopener',sorted(m.glob('c*-mobileopener.jpg'))),
