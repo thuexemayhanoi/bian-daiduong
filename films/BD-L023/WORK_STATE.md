@@ -1,0 +1,4 @@
+# BD-L023 — IN_PROGRESS / LOCKED
+
+## Phim 26 — BD-L023 — IN_PROGRESS / LOCKED (22/12/2026 ICT)
+- Atomic lock on #26 only, Livyatan: Cá voi săn mồi của biển thời Miocen, 900s, lô giao 06. HEAD preflight 68c8afb0f2afacfbc0391a532d9a6b50028f70e3, AGENTS/PROGRESS/checkpoint/order JSON and Matrix fetched from exact HEAD. Workbook blob a2ce92d84de6292522e4197a76b5178d1d3abc20 / SHA256 76732248e45385eb28f240e98ef4fb8e324356e13d34ebb3f3c8aad0bc9390a2 opened; row 27 BD-L023 15 min, lô06 0/5, total 25/100. Zero queued/in-progress runs; #25 released, 3 successful runs and 16 artifact manifests checked; Library #25 2/2 exact sizes, batch05 Drive each 5/5; no #26 matching name/folder/work file; lô06 folder absent. No duplicate job. Use existing SV038/BC030 and original scientific CGI; no MP4 on Drive/GitHub, no YouTube, no Matrix edit until full batch06.
