@@ -1,0 +1,168 @@
+{
+  "runs": [
+    {
+      "id": 51056600503,
+      "name": "BD-L025 narration film 28",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "81fc8442801ccbb1fdf6576d7fc8cf6a23a7d177",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51056600544,
+      "name": "BD-L025 Liopleurodon CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "failure",
+      "head": "81fc8442801ccbb1fdf6576d7fc8cf6a23a7d177",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51058788317,
+      "name": "BD-L025 Liopleurodon CGI recovery intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "b2651521ca88d86d8f74a3c795a0198c3313ed48",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    },
+    {
+      "id": 51060899970,
+      "name": "BD-L025 Liopleurodon CGI side-only recovery intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a257c4e3ce1977de8b8c1eaecd87a14499b6e9b3",
+      "wall_seconds": null,
+      "timing_note": "connector lacks workflow timing; plate elapsed logs are measured separately"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L025-voice-1",
+      "id": 17546760710,
+      "run_id": 51056600503,
+      "size_bytes": 12404703,
+      "sha256": "af0715379f4a689adaf6fe44db459a18276b4e599fbe8da9c4e0f6971bfca9f1",
+      "expires_at": "2026-12-29T12:26:03Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-voice-3",
+      "id": 17546625983,
+      "run_id": 51056600503,
+      "size_bytes": 12100862,
+      "sha256": "d842a495431f87240a7457a993584154a4bb75d5de407e1cb70fb088b838da90",
+      "expires_at": "2026-12-29T12:25:57Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-voice-2",
+      "id": 17546022035,
+      "run_id": 51056600503,
+      "size_bytes": 11836387,
+      "sha256": "d57a7f8e7228ecc12172bb7729f83afbb29ecf8328962cdccfbffc21c8819e2f",
+      "expires_at": "2026-12-29T12:26:25Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-voice-0",
+      "id": 17545558311,
+      "run_id": 51056600503,
+      "size_bytes": 12472521,
+      "sha256": "ee68aea9250115c550e81c59d95f8112dcbe2ef048d822da337bd1fb561d8bc4",
+      "expires_at": "2026-12-29T12:26:34Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-angle",
+      "id": 17548010042,
+      "run_id": 51058788317,
+      "size_bytes": 9002726,
+      "sha256": "86e23dc7250cf4b488f11378c39e4154817c057fe818531fddb87dade7d024b4",
+      "expires_at": "2026-12-29T12:36:38Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-reverse",
+      "id": 17547765477,
+      "run_id": 51058788317,
+      "size_bytes": 8142901,
+      "sha256": "6a6e1fe97a8b18ebc9253c0135befb5b33303822b016d123f0599892871623a5",
+      "expires_at": "2026-12-29T12:36:32Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-tail",
+      "id": 17547671705,
+      "run_id": 51058788317,
+      "size_bytes": 8888792,
+      "sha256": "886d660ab4f0e31a5f40964df6bb207c6cb7e5ec1f708ca5b2d46ecf5897ba28",
+      "expires_at": "2026-12-29T12:36:41Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-shelf",
+      "id": 17547272238,
+      "run_id": 51058788317,
+      "size_bytes": 13814273,
+      "sha256": "62e5dac2f46d0c3bdc9ff1894fcc5e98c7a88621c5a488bd4d4a6440e2981d7c",
+      "expires_at": "2026-12-29T12:36:43Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-anatomy",
+      "id": 17546856893,
+      "run_id": 51058788317,
+      "size_bytes": 8996147,
+      "sha256": "2e22b911164c84605d75ed4333406d039d9720896d52af546e83f6ad6499d4c4",
+      "expires_at": "2026-12-29T12:36:42Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-dorsal",
+      "id": 17548170327,
+      "run_id": 51058788317,
+      "size_bytes": 8512049,
+      "sha256": "e81f9162d7e6ee07241066a1f5cd5ba878dc11ccca8c8d977b6d3bffd8a463e0",
+      "expires_at": "2026-12-29T12:37:00Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-jaw",
+      "id": 17546374986,
+      "run_id": 51058788317,
+      "size_bytes": 10940716,
+      "sha256": "de82ea8dcc86b68bcee857f93385e6e971efcc64fd15aac440cd220b716a3ce4",
+      "expires_at": "2026-12-29T12:36:56Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-approach",
+      "id": 17546049094,
+      "run_id": 51058788317,
+      "size_bytes": 7618538,
+      "sha256": "71c903bf99049efb0bbe6e0a053997ae4dcb27b10d56de01623db68ec411e69f",
+      "expires_at": "2026-12-29T12:36:59Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-recovery-fin",
+      "id": 17548021368,
+      "run_id": 51058788317,
+      "size_bytes": 10398983,
+      "sha256": "a6aac76202cb102b139a002629d5a2fdea44d11ee4de0e833c871be5ad5fe251",
+      "expires_at": "2026-12-29T12:45:15Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L025-side-recovery-side",
+      "id": 17547172769,
+      "run_id": 51060899970,
+      "size_bytes": 7835007,
+      "sha256": "bd6eab0d79e8ed5b9cb3359379816c009e6b6155bd3bfe651ab44b20aefd0eea",
+      "expires_at": "2026-12-29T12:47:02Z",
+      "verified": true
+    }
+  ]
+}

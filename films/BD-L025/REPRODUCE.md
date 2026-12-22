@@ -26,3 +26,5 @@ Optional at partial recovery: `python films/BD-L025/preencode_motion.py angle an
 
 
 - At 19:45 ICT original job 157641921674 (side) is terminal CANCELLED during dependency installation, before render step (skipped), run 51056600544 terminal FAILURE, exact artifact list empty. Recovery fin is now rendering in run 51058788317 (do not touch). Atomic side-only recovery permitted after verified terminal status and absent artifact. New push workflow `.github/workflows/pilot-render-28-side.yml`, only side0..4 MKVs/JPGs, refreshed dependencies, independent concurrency; no MP4. No rerender of any previously validated group; retain lock.
+
+All sources verified: run 51058788317 (9 groups), run 51060899970 (side only), run 51056600503 (voice). Exact manifests in artifacts.json; original 51056600544 terminal failure and no artifact. Run final edit with `RENDER_RUN=51058788317 VOICE_RUN=51056600503`; all 10 render bundles plus 4 voice bundles (no MP4) must be restored, verified before editing. Original command above was for initial producer; superseded by recovered run numbers.
