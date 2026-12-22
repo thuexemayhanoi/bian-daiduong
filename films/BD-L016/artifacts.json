@@ -1,0 +1,174 @@
+{
+  "runs": {
+    "render": {
+      "id": 50933821372,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7ceae840548ac8977a33579fef2a72e5263fcd15",
+      "started": "2026-12-22T00:19:25Z",
+      "updated": "2026-12-22T00:21:37Z",
+      "wall_seconds": 132
+    },
+    "voice": {
+      "id": 50933821368,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7ceae840548ac8977a33579fef2a72e5263fcd15",
+      "started": "2026-12-22T00:19:25Z",
+      "updated": "2026-12-22T00:21:39Z",
+      "wall_seconds": 134
+    },
+    "fix": {
+      "id": 50934536313,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "7bbc668a3214529827d94d5af24673817b7e87e2",
+      "started": "2026-12-22T00:23:44Z",
+      "updated": "2026-12-22T00:25:06Z",
+      "wall_seconds": 82
+    }
+  },
+  "artifacts": [
+    {
+      "id": 17495925395,
+      "name": "BD-L016-wave",
+      "size": 6954158,
+      "digest": "sha256:d76df6b5bf8e07739ca049648a63278f4ad594fe478ec0818be92ee276ac7d88",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495550337,
+      "name": "BD-L016-flash",
+      "size": 7215556,
+      "digest": "sha256:8e101647803bf5e9057420237e1372375866973e378dc1dc5d91095101e2b04d",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495331212,
+      "name": "BD-L016-dark",
+      "size": 4855100,
+      "digest": "sha256:095fe7ecf2fb61c20aa469ff807df9a39adcbe483994efb4d750cbc323b97520",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495201407,
+      "name": "BD-L016-macro",
+      "size": 14436735,
+      "digest": "sha256:ed854ad5020a9ebc8cd02ac114a001dd5e176b2e8c8ce7eea392d75f0f8aca54",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495073338,
+      "name": "BD-L016-oral",
+      "size": 12182570,
+      "digest": "sha256:105d807891a31cb33fa7d72f13d2cdadfc2fafed87687f06d0a8006a6138485c",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495063197,
+      "name": "BD-L016-drift",
+      "size": 6367331,
+      "digest": "sha256:10e5a4dcc89b02007e4f8d48099cc5fb252f821133bc2fde29cd582a25ec2e08",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17495026341,
+      "name": "BD-L016-prey",
+      "size": 8686879,
+      "digest": "sha256:2d5c587f4519c918ca05d88caaf1edefb90534078be5d1b827c8d98628c7ca11",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17494498036,
+      "name": "BD-L016-hero",
+      "size": 8617374,
+      "digest": "sha256:04639c7ab72179f0f0235aaec3d136ddf55c3944430b14517946ba787c008caa",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17493733483,
+      "name": "BD-L016-multi",
+      "size": 6969507,
+      "digest": "sha256:166fcfdca07969faa8667da4273f1128574ff00183b57def97d45126360b2f7c",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17493059987,
+      "name": "BD-L016-top",
+      "size": 9670426,
+      "digest": "sha256:1a0f493134cce337fa96a3d2b05563bbc553fae3417f35c6c69fd6548048e7f0",
+      "expired": false,
+      "run": 50933821372,
+      "verified": true
+    },
+    {
+      "id": 17494948708,
+      "name": "BD-L016-voice-3",
+      "size": 10364359,
+      "digest": "sha256:eb6eeef6fd3cf116c9e76623e4297c56f8b197e8093f43693d64d287950e10ac",
+      "expired": false,
+      "run": 50933821368,
+      "verified": true
+    },
+    {
+      "id": 17494597085,
+      "name": "BD-L016-voice-0",
+      "size": 9254601,
+      "digest": "sha256:49563b520d2709e02b8b346be48d536a6b8697c57697ebd21340d85d8ae3bfc5",
+      "expired": false,
+      "run": 50933821368,
+      "verified": true
+    },
+    {
+      "id": 17493619977,
+      "name": "BD-L016-voice-2",
+      "size": 9505146,
+      "digest": "sha256:f8e315f0c73438abd12b0ad54576401099e20dff3cd8425ebca9f2c00408e098",
+      "expired": false,
+      "run": 50933821368,
+      "verified": true
+    },
+    {
+      "id": 17493004971,
+      "name": "BD-L016-voice-1",
+      "size": 9319214,
+      "digest": "sha256:b0a6199ac5b57374aa327dab7525a73e1526ca123e162f993283cfb8de6c374a",
+      "expired": false,
+      "run": 50933821368,
+      "verified": true
+    },
+    {
+      "id": 17496160371,
+      "name": "BD-L016-fix-hero",
+      "size": 7534686,
+      "digest": "sha256:aa4b50c66b8ac2e16cb9c91a5b34361da57bae3930c30868babf3ebf3fe84b1f",
+      "expired": false,
+      "run": 50934536313,
+      "verified": true
+    }
+  ],
+  "selection": {
+    "original": 36,
+    "repaired_hero": 4,
+    "rejected_hero": 4
+  },
+  "note": "All ZIP byte size SHA256 CRC checked. Only MKV/JPG/WAV/log intermediates, not MP4."
+}
