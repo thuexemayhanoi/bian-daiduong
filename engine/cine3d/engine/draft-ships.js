@@ -543,7 +543,23 @@ function historicOaredTrim(g,d){
 function restoredDialDisplay(g){
  g.scale.x=.74; // 0.18 m / 0.33 m assumed cabinet outline, not a scan.
  const c=baseM,wood=mat('#6b4c37',.86,.08), metal=mat('#547966',.76,.31), gold=mat('#af8d56',.69,.37), low=mat('#344740',.96,.24);
- box(g,wood,0,.04,0,1.50,1.97,.48);
+ // Illustrative casing only. The side boards sit below the edge of the rim.
+ box(g,wood,0,.04,0,1.446,1.97,.48);
+ const sideWood=mat('#ffffff',.94,.03);sideWood.vertexColors=true;
+ for(const s of [-1,1]){
+  const panel=new T.BoxGeometry(.021,1.89,.416,1,30,20);
+  const v=panel.attributes.position, colors=[];
+  for(let i=0;i<v.count;i++){
+   const y=v.getY(i),z=v.getZ(i),phase=s*1.22;
+   const bend=.009*Math.sin(y*5+phase)+.005*Math.cos(y*11);
+   const grain=.88+.079*Math.cos((z+bend)*101+phase)+.04*Math.cos((z+bend)*230+phase*.8);
+   colors.push(...new T.Color(s>0?'#79553e':'#72513d').multiplyScalar(grain).toArray());
+  }
+  panel.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+  mesh(g,panel,sideWood,s*.733,.04,0);
+  for(const z of [-.224,.224])box(g,wood,s*.736,.04,z,.028,1.97,.032);
+  for(const y of [-.926,1.006])box(g,wood,s*.736,y,0,.028,.038,.417);
+ }
  for(const side of [-1,1]){
   const z=side*.258;
   box(g,metal,0,.042,z,1.34,1.78,.046);

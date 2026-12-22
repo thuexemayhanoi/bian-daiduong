@@ -1,0 +1,23 @@
+{
+  "id": "PT022",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.76,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    25620,
+    25620,
+    25620
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.8327069148388813
+  },
+  "visual_review": "PENDING"
+}
