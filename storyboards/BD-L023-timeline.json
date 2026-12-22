@@ -1,0 +1,1458 @@
+{
+  "id": "BD-L023",
+  "title": "Livyatan: Cá voi săn mồi của biển thời Miocen",
+  "duration": 900,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0122600018916108,
+  "srt_cues": 231,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một bộ hàm kể chuyện từ biển cổ",
+      "start": 0.0,
+      "end": 78.1,
+      "start_frame": 0,
+      "end_frame": 2343
+    },
+    {
+      "id": "c01",
+      "title": "Từ sa mạc Peru đến một đại dương đã mất",
+      "start": 78.1,
+      "end": 153.7,
+      "start_frame": 2343,
+      "end_frame": 4611
+    },
+    {
+      "id": "c02",
+      "title": "Một niên đại được cập nhật bằng chứng mới",
+      "start": 153.7,
+      "end": 228.46666666666667,
+      "start_frame": 4611,
+      "end_frame": 6854
+    },
+    {
+      "id": "c03",
+      "title": "Tên gọi gợi quái vật nhưng hóa thạch có thật",
+      "start": 228.46666666666667,
+      "end": 300.8333333333333,
+      "start_frame": 6854,
+      "end_frame": 9025
+    },
+    {
+      "id": "c04",
+      "title": "Một bộ sọ lớn và những gì còn thiếu",
+      "start": 300.8333333333333,
+      "end": 374.6666666666667,
+      "start_frame": 9025,
+      "end_frame": 11240
+    },
+    {
+      "id": "c05",
+      "title": "Những chiếc răng không giống cá nhà táng ngày nay",
+      "start": 374.6666666666667,
+      "end": 445.9,
+      "start_frame": 11240,
+      "end_frame": 13377
+    },
+    {
+      "id": "c06",
+      "title": "Bộ máy cắn và giả thuyết săn cá voi",
+      "start": 445.9,
+      "end": 520.7666666666667,
+      "start_frame": 13377,
+      "end_frame": 15623
+    },
+    {
+      "id": "c07",
+      "title": "So sánh với cá nhà táng đang sống",
+      "start": 520.7666666666667,
+      "end": 593.5,
+      "start_frame": 15623,
+      "end_frame": 17805
+    },
+    {
+      "id": "c08",
+      "title": "Chiều dài, tỉ lệ và chuyển động tái dựng",
+      "start": 593.5,
+      "end": 665.4333333333333,
+      "start_frame": 17805,
+      "end_frame": 19963
+    },
+    {
+      "id": "c09",
+      "title": "Biển Miocen và một mạng lưới thức ăn đa dạng",
+      "start": 665.4333333333333,
+      "end": 742.1,
+      "start_frame": 19963,
+      "end_frame": 22263
+    },
+    {
+      "id": "c10",
+      "title": "Megalodon, những chiếc răng rời và câu hỏi tuyệt chủng",
+      "start": 742.1,
+      "end": 817.5333333333333,
+      "start_frame": 22263,
+      "end_frame": 24526
+    },
+    {
+      "id": "c11",
+      "title": "Điều còn lại từ một kẻ săn mồi khổng lồ",
+      "start": 817.5333333333333,
+      "end": 900.0,
+      "start_frame": 24526,
+      "end_frame": 27000
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 21.507520833333334,
+      "text": "Nếu bắt gặp một bóng đen khổng lồ dưới mặt biển cách đây hàng triệu năm, ta có thể tưởng đó là cá nhà táng. Nhưng khi nhìn vào miệng nó, sự so sánh ấy trở nên đặc biệt. Bộ hàm trên và hàm dưới đều mang những chiếc răng lớn. Cơ thể ấy thuộc về một nhóm cá voi có răng thời tiền sử mà ngày nay không còn đại diện giống hệt."
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 21.9290625,
+      "end": 37.418729166666665,
+      "text": "Tên khoa học của chi này là Livyatan. Tập phim sẽ lần theo lời kể mà chính hóa thạch để lại: một bộ sọ, những phần hàm và răng khổng lồ, những lớp trầm tích ở Peru. Ta không biết tất cả về nó. Nhưng các dấu tích đủ sức thay đổi cách chúng ta hình dung về cá voi săn mồi trong quá khứ."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 37.840270833333335,
+      "end": 51.12114583333334,
+      "text": "Hãy quan sát phần đầu của mô hình tái dựng. Nó không phải một con cá nhà táng hiện đại được phóng to. Mõm tương đối rộng, đầu lớn và có răng ở cả hai hàm. Loài vật này thở bằng không khí, bơi bằng đuôi và nuôi con bằng sữa như các loài cá voi khác."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 51.5426875,
+      "end": 64.27425,
+      "text": "Không có máy quay nào từng ghi lại một cá thể sống. Mọi cảnh bơi trong tập đều là hình ba chiều minh họa dựa trên đặc điểm đã được mô tả. Màu da, vây, chuyển động và môi trường ánh sáng là lựa chọn tạo hình, không phải dữ liệu bảo tồn từ loài vật."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 64.69579166666666,
+      "end": 77.10135416666667,
+      "text": "Chúng ta sẽ phân biệt ba điều: thứ được nhìn thấy trên mẫu vật, thứ có thể suy luận bằng giải phẫu so sánh, và những câu hỏi còn mở. Đó là cách một sinh vật đã biến mất có thể kể chuyện mà không cần biến nó thành quái vật trong truyền thuyết."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 79.10135416666667,
+      "end": 93.405375,
+      "text": "Điểm bắt đầu không phải là một vùng nước xa xôi, mà là một phần sa mạc ở miền nam Peru. Những tầng đá ở bồn trũng Pisco lưu giữ dấu tích của biển cổ. Ngày nay, đá và cát có thể nằm trên mặt đất khô ráo. Khi được lắng đọng, chúng từng là một phần của môi trường biển."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 93.82691666666666,
+      "end": 108.5524375,
+      "text": "Các nhà địa chất tìm hiểu thứ tự và thành phần của từng tầng. Một đoạn đá có thể chứa vỏ sinh vật nhỏ, một lớp khác giữ lại mảnh xương cá voi hoặc răng cá mập. Đó là những dấu vết có thể dùng để xác định thời kỳ và điều kiện môi trường, thay vì chỉ suy đoán từ kích thước hóa thạch."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 108.97397916666667,
+      "end": 125.39066666666666,
+      "text": "Tại Cerro Colorado, các nhà cổ sinh vật học tìm được mẫu sọ đặc biệt của Livyatan, cùng các phần hàm và răng liên quan. Một mẫu duy nhất có thể cung cấp nhiều thông tin khi các bộ phận có thể đặt trong mối quan hệ giải phẫu với nhau. Việc biết chính xác lớp đá chứa mẫu cũng quan trọng không kém."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 125.81220833333333,
+      "end": 138.69439583333335,
+      "text": "Mẫu chuẩn mang số hiệu MUSM một sáu bảy sáu. Trong nghiên cứu mô tả loài, mẫu chuẩn là điểm tựa để các nhà khoa học so sánh những hóa thạch khác và xác định đặc trưng của loài. Nó không tự động mang tất cả đặc điểm của tất cả cá thể từng sống."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 139.1159375,
+      "end": 152.6995625,
+      "text": "Các mẫu hóa thạch từ hệ tầng Pisco còn đại diện cho nhiều nhóm cá voi, cá mập, cá và động vật biển khác. Nhờ sự phong phú ấy, nơi đây cho phép các nhà nghiên cứu tìm hiểu không chỉ từng loài riêng lẻ, mà cả những mối quan hệ sinh thái đã tồn tại trong biển cổ."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 154.6995625,
+      "end": 168.06983333333332,
+      "text": "Công trình giới thiệu loài năm hai nghìn không trăm mười đăng trên tạp chí Nature ban đầu gán mẫu vật cho khoảng mười hai đến mười ba triệu năm trước. Đó là cách xác định tuổi được sử dụng khi nghiên cứu đầu tiên ra đời. Nhưng câu chuyện địa chất không dừng ở bài báo ấy."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 168.491375,
+      "end": 182.66660416666667,
+      "text": "Một nhóm tác giả công bố nghiên cứu chi tiết hơn vào năm hai nghìn không trăm mười bảy. Dựa trên dữ liệu địa tầng mới, hóa thạch tảo cát và định tuổi đồng vị, họ cập nhật tuổi của mẫu Livyatan ở Cerro Colorado thành khoảng chín phẩy chín đến tám phẩy chín triệu năm."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 183.08814583333333,
+      "end": 198.1086875,
+      "text": "Hai mốc thời gian này không phải hai thời điểm sinh sống đã được ghi nhận ở cùng mẫu. Mốc cũ được thay thế bằng mốc mới khi bằng chứng địa chất tốt hơn xuất hiện. Khoảng tuổi mới thuộc giai đoạn Torton của Miocen muộn. Bộ sọ không tự mang một chiếc đồng hồ chỉ chính xác năm con vật chết."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 198.53022916666666,
+      "end": 213.679125,
+      "text": "Một loại tảo cát có khoảng thời gian tồn tại trong hồ sơ địa chất xác định được tìm thấy ở các tầng lân cận. Khi kết hợp với tuổi đồng vị của các lớp liên quan và thứ tự trầm tích, nó giúp giới hạn khoảng thời gian. Kết quả là một khoảng tuổi địa tầng, chứ không phải ngày sinh hay ngày chết của cá thể."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 214.10066666666665,
+      "end": 227.4555,
+      "text": "Khi gặp một bài viết nói Livyatan sống mười hai đến mười ba triệu năm trước, bạn có thể đang nhìn thấy số liệu của công trình ban đầu. Khi làm phim này, chúng tôi dùng tuổi cập nhật cho mẫu chuẩn. Đó là một ví dụ rõ ràng về cách khoa học tự sửa mình."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 229.4555,
+      "end": 243.71958333333333,
+      "text": "Bài báo năm hai nghìn không trăm mười từng đặt tên chi là Leviathan, theo cách viết tiếng Anh của một tên gắn với sinh vật biển trong truyền thuyết. Cách đặt tên gợi cảm giác lớn lao. Tuy nhiên, tên khoa học phải tuân theo các quy tắc để tránh hai chi khác nhau mang cùng một tên."
+    },
+    {
+      "id": "l016",
+      "chapter": "c03",
+      "start": 244.141125,
+      "end": 258.7894375,
+      "text": "Các tác giả sau đó phát hiện tên chi ban đầu đã được dùng từ trước cho một động vật họ hàng voi đã tuyệt chủng. Một đính chính được công bố cùng năm. Tên mới là Livyatan, và tên loài kết hợp là Livyatan melvillei. Đó là tên hợp lệ dùng trong nội dung này."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 259.2109791666667,
+      "end": 271.7765625,
+      "text": "Việc tên gọi gợi đến truyền thuyết không khiến loài vật trở thành nhân vật thần thoại. Mẫu sọ có địa điểm tìm thấy, số hiệu bảo tàng, mô tả giải phẫu, phương pháp nghiên cứu và các công trình được công bố. Đó là cơ sở để kiểm tra những nhận định khoa học."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 272.19810416666667,
+      "end": 285.4736875,
+      "text": "Livyatan thuộc nhóm cá voi có răng, trong liên họ cá nhà táng. Nhóm này bao gồm cá nhà táng hiện đại và những nhánh cổ có nhiều đặc điểm khác nhau. Không nên gọi nó là loài cá mập, một con bò sát biển, hay khủng long. Cá voi là động vật có vú."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 285.89522916666664,
+      "end": 299.82014583333336,
+      "text": "Cũng không có bằng chứng cho thấy sinh vật trong truyền thuyết cổ là ký ức trực tiếp của con người về loài cá voi Miocen này. Hàng triệu năm ngăn cách chúng với thời đại con người. Phân biệt tên tượng trưng với bằng chứng vật chất giúp câu chuyện trở nên thú vị mà vẫn chính xác."
+    },
+    {
+      "id": "l020",
+      "chapter": "c04",
+      "start": 301.82014583333336,
+      "end": 315.5757708333333,
+      "text": "Ở mẫu tiêu biểu, phần đầu dài khoảng ba mét. Hãy đặt con số ấy trong bối cảnh: đó là kích thước của một phần cơ thể được nghiên cứu từ hóa thạch, chứ không phải tổng chiều dài của cả con vật. Bộ sọ và các phần hàm được mô tả có cấu trúc rất chắc khỏe."
+    },
+    {
+      "id": "l021",
+      "chapter": "c04",
+      "start": 315.9973125,
+      "end": 330.169125,
+      "text": "Các đặc điểm như vị trí ổ răng, bề rộng mõm, hình dạng các mặt xương và vùng gắn cơ có thể được so sánh với nhiều nhóm cá voi khác. Các nhà nghiên cứu không cần thấy con vật đang sống mới biết một số đặc điểm của nó. Nhưng họ cần nói rõ độ mạnh của từng suy luận."
+    },
+    {
+      "id": "l022",
+      "chapter": "c04",
+      "start": 330.59066666666666,
+      "end": 344.78629166666667,
+      "text": "Trong mô hình đang xuất hiện trên màn hình, phần đầu được tạo thành một khối liền với thân. Mắt, lỗ thở và da là những chi tiết được suy ra từ quan hệ họ hàng và kiểu cơ thể cá voi có răng. Hóa thạch không bảo tồn cho chúng ta một bức ảnh chính xác của các mô mềm ấy."
+    },
+    {
+      "id": "l023",
+      "chapter": "c04",
+      "start": 345.2078333333333,
+      "end": 360.4388125,
+      "text": "Một đặc điểm đáng chú ý khác là phần hõm lớn trên hộp sọ, liên quan đến vị trí các cấu trúc của đầu. Trong cá nhà táng hiện đại, các bộ phận mềm ở vùng đầu có những chức năng đặc biệt. Với Livyatan, xương cung cấp gợi ý về bố trí, nhưng không thể tự nó cho biết mọi chức năng."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 360.86035416666664,
+      "end": 373.65933333333334,
+      "text": "Nếu chỉ nhìn vào đầu, ta có thể nghi ngờ rằng đây là một kẻ săn mồi lớn. Để củng cố nhận định ấy, cần nhìn tiếp vào răng và cấu trúc hàm. Những bộ phận ấy tạo thành một chuỗi bằng chứng giải phẫu, mạnh hơn bất kỳ một chi tiết đơn độc nào."
+    },
+    {
+      "id": "l025",
+      "chapter": "c05",
+      "start": 375.65933333333334,
+      "end": 389.64827083333336,
+      "text": "Một trong những phát hiện nổi bật ở mẫu chuẩn là các răng rất lớn. Công trình ban đầu mô tả những chiếc răng lớn nhất có đường kính khoảng mười hai xăng ti mét, dài hơn ba mươi sáu xăng ti mét nếu tính cả phần chân. Chúng không phải chỉ là những thân răng nhô ra khỏi miệng."
+    },
+    {
+      "id": "l026",
+      "chapter": "c05",
+      "start": 390.0698125,
+      "end": 403.6641041666667,
+      "text": "Hóa thạch răng có thể bao gồm cả phần nằm trong xương hàm khi con vật sống. Vì vậy một chiếc răng hoàn chỉnh trên bàn nghiên cứu không cho biết chiều dài của phần răng mà người ta sẽ thấy khi nó mở miệng. Mô hình minh họa cần phân biệt chân và thân răng, tránh phóng đại."
+    },
+    {
+      "id": "l027",
+      "chapter": "c05",
+      "start": 404.08564583333333,
+      "end": 417.2012916666667,
+      "text": "Ở Livyatan, răng lớn ở cả hàm trên lẫn hàm dưới. Điều này quan trọng hơn việc đếm một con số răng trong hình ba chiều. Các răng bám sâu, hàm chắc khỏe, và bề mặt tiếp xúc cho thấy một kiểu bộ máy ăn mồi khác với bộ máy hút mồi chuyên hóa."
+    },
+    {
+      "id": "l028",
+      "chapter": "c05",
+      "start": 417.62283333333335,
+      "end": 431.5001041666667,
+      "text": "Hãy nhìn từ bên cạnh rồi từ góc trên của mô hình. Chúng tôi sử dụng số lượng răng quy ước theo tài sản tái dựng, không tuyên bố đang thể hiện một bản sao quét ba chiều của từng chiếc răng mẫu chuẩn. Độ mở hàm cũng chỉ là cử động minh họa, không mô phỏng lực tác động."
+    },
+    {
+      "id": "l029",
+      "chapter": "c05",
+      "start": 431.92164583333334,
+      "end": 444.88616666666667,
+      "text": "Kích thước răng khiến nhiều người dễ nghĩ đến một cuộc săn đuổi dữ dội. Tuy nhiên, dấu tích cho phép kết luận về khả năng sử dụng bộ hàm tốt hơn là về một cuộc tấn công riêng lẻ. Không có hình ảnh hóa thạch nào ghi lại trọn vẹn một lần Livyatan bắt mồi."
+    },
+    {
+      "id": "l030",
+      "chapter": "c06",
+      "start": 446.88616666666667,
+      "end": 461.5799583333333,
+      "text": "Nghiên cứu năm hai nghìn không trăm mười mô tả vùng hố thái dương lớn và các hàm khỏe. Hố thái dương liên quan đến không gian của các cơ tham gia đóng hàm. Khi kết hợp với răng lớn có chức năng ở cả hai hàm, kết cấu ấy hỗ trợ việc giải thích Livyatan là cá voi săn mồi lớn."
+    },
+    {
+      "id": "l031",
+      "chapter": "c06",
+      "start": 462.0015,
+      "end": 476.20939583333336,
+      "text": "Các tác giả đề xuất rằng nó có thể ăn các loài cá voi tấm sừng nhỏ hoặc trung bình, những con mồi đem lại nhiều năng lượng. Đây là giả thuyết sinh thái dựa vào cơ thể, bộ máy ăn mồi, và bối cảnh các động vật cùng thời. Nó không phải một danh sách các bữa ăn đã được quan sát."
+    },
+    {
+      "id": "l032",
+      "chapter": "c06",
+      "start": 476.6309375,
+      "end": 491.02327083333336,
+      "text": "Một cơ thể săn mồi lớn cần nguồn thức ăn có thể đáp ứng nhu cầu năng lượng của mình. Phần mỡ của động vật biển có vú có giá trị năng lượng. Nhưng từ đó không thể biết con vật chỉ chọn một bộ phận nhất định của con mồi, có luôn săn con yếu hay săn theo một cách cố định."
+    },
+    {
+      "id": "l033",
+      "chapter": "c06",
+      "start": 491.4448125,
+      "end": 505.3343541666667,
+      "text": "Các răng và hàm chắc khỏe không phải phép đo lực cắn theo niu tơn. Để tính lực cắn cần hình học cơ, đòn bẩy, tỉ lệ, cách đặt tải và nhiều giả định về mô mềm. Ta cũng không được biến độ lớn của răng thành một con số lực cắn chính xác mà không có phương pháp tính công khai."
+    },
+    {
+      "id": "l034",
+      "chapter": "c06",
+      "start": 505.75589583333334,
+      "end": 519.7599791666667,
+      "text": "Hình ảnh trong chương này chỉ là quan sát hàm và chuyển động mô phỏng. Không dựng trận chiến, không gán hành vi cho một cá thể thật. Điều đáng giá hơn là cách các dấu tích riêng lẻ cùng hướng tới một kiểu sinh thái săn mồi có cơ sở, đồng thời vẫn để ngỏ chi tiết."
+    },
+    {
+      "id": "l035",
+      "chapter": "c07",
+      "start": 521.7599791666667,
+      "end": 535.5115833333333,
+      "text": "Cá nhà táng lớn hiện đại có phần đầu khổng lồ và lặn xuống sâu để kiếm ăn. Mực và các động vật khác là thức ăn quan trọng của chúng. Theo tài liệu của cơ quan quản lý nghề cá Hoa Kỳ, răng lớn thường mọc ở hàm dưới; răng hàm trên hiếm khi nhô ra khỏi lợi."
+    },
+    {
+      "id": "l036",
+      "chapter": "c07",
+      "start": 535.933125,
+      "end": 549.5437083333334,
+      "text": "Cá nhà táng hiện đại sử dụng định vị bằng âm thanh để phát hiện vật thể và con mồi. Chúng có những cấu trúc đầu đặc biệt; bộ máy kiếm ăn liên quan đến việc hút mồi. Đây là những quan sát về loài đang sống, không phải bằng chứng rằng Livyatan cũng làm y hệt."
+    },
+    {
+      "id": "l037",
+      "chapter": "c07",
+      "start": 549.96525,
+      "end": 563.4265208333334,
+      "text": "Về mặt tiến hóa, nhóm cá nhà táng cổ từng đa dạng hơn nhiều so với hiện nay. Một số nhánh có bộ răng và hàm thích hợp cho việc cắn con mồi lớn. Những nhánh khác có cấu tạo khác biệt. Không nên xếp tất cả về một mô hình sinh học duy nhất chỉ vì chúng cùng liên họ."
+    },
+    {
+      "id": "l038",
+      "chapter": "c07",
+      "start": 563.8480625,
+      "end": 576.4959791666666,
+      "text": "Một so sánh hữu ích là phân biệt cách thu nhận mồi. Bộ răng chức năng ở hai hàm và phần xương gắn cơ lớn ở Livyatan hỗ trợ cách ăn mồi bằng cắn và giữ. Bộ máy hút mồi của cá nhà táng hiện đại minh họa một hướng chuyên hóa khác."
+    },
+    {
+      "id": "l039",
+      "chapter": "c07",
+      "start": 576.9175208333334,
+      "end": 592.4980833333333,
+      "text": "Không phải loài sống hiện nay bắt buộc nhỏ hơn, yếu hơn hay kém tiến hóa hơn. Sự khác biệt là các thích nghi với lối sống, nguồn thức ăn và môi trường khác nhau. Tiến hóa không phải cuộc thi chọn ra loài mạnh nhất theo một thước đo duy nhất. Các hóa thạch mở rộng hình dung về những cách kiếm ăn từng tồn tại."
+    },
+    {
+      "id": "l040",
+      "chapter": "c08",
+      "start": 594.4980833333333,
+      "end": 608.976,
+      "text": "Một câu hỏi thường được đặt ra là Livyatan dài bao nhiêu. Câu trả lời bắt đầu từ phần đầu khoảng ba mét và các so sánh tỉ lệ với họ hàng. Tài liệu của trường New York Tech đưa khoảng ước tính mười ba đến mười sáu mét cho thân thể. Đây không phải số đo một bộ xương hoàn chỉnh."
+    },
+    {
+      "id": "l041",
+      "chapter": "c08",
+      "start": 609.3975416666667,
+      "end": 623.5811875,
+      "text": "Tỉ lệ đầu so với thân thay đổi giữa các loài và theo kích thước. Nếu lấy cùng một chiều dài sọ nhưng áp dụng hai tỉ lệ cơ thể khác nhau, ta sẽ thu được hai ước tính tổng chiều dài khác nhau. Sai số không nhất thiết do cân đo sai; nó còn đến từ mô hình so sánh."
+    },
+    {
+      "id": "l042",
+      "chapter": "c08",
+      "start": 624.0027291666667,
+      "end": 636.644375,
+      "text": "Trong phim này, thước minh họa dùng một bản tái dựng dài danh định mười bốn mét. Đây là một lựa chọn trình bày hợp lý trong khoảng ước tính, không phải khẳng định cá thể mẫu chuẩn dài chính xác mười bốn mét. Chúng tôi không gán khối lượng hay kỷ lục dài nhất cho nó."
+    },
+    {
+      "id": "l043",
+      "chapter": "c08",
+      "start": 637.0659166666667,
+      "end": 650.6566875,
+      "text": "Nhìn cơ thể từ bên và trên xuống, ta có thể thấy hai vây ngực và vây đuôi nằm ngang của mô hình. Thú biển bơi nhờ cử động lên xuống của vùng đuôi. Hình dạng vây mềm cụ thể, độ lớn của từng vây và nhịp đập trong các cảnh là những giả định dựa trên cá voi."
+    },
+    {
+      "id": "l044",
+      "chapter": "c08",
+      "start": 651.0782291666667,
+      "end": 664.4419583333333,
+      "text": "Sinh vật này cần hít thở không khí. Dù các cảnh lặn hoặc tiến gần vùng nước sáng được mô phỏng, chúng không cho biết độ sâu thực sự mà Livyatan săn mồi, thời gian có thể lặn, tốc độ bơi cực đại, hoặc chính xác cơ quan phát âm của nó hoạt động ra sao."
+    },
+    {
+      "id": "l045",
+      "chapter": "c09",
+      "start": 666.4419583333333,
+      "end": 681.0118333333334,
+      "text": "Những hóa thạch ở hệ tầng Pisco cho thấy một môi trường chứa nhiều nhóm động vật biển. Các nghiên cứu sinh thái cổ dựa trên mẫu cá voi có răng, cá voi tấm sừng, cá mập, cá xương và nhiều sinh vật khác giúp hình dung một hệ thống phức tạp hơn rất nhiều so với một con vật khổng lồ."
+    },
+    {
+      "id": "l046",
+      "chapter": "c09",
+      "start": 681.433375,
+      "end": 696.2636875,
+      "text": "Tảo cát là nhóm vi sinh vật có vai trò quan trọng trong hồ sơ trầm tích nơi đây. Các tầng giàu tảo cát và dữ liệu địa chất được sử dụng khi nghiên cứu môi trường có năng suất sinh học cao. Dòng nước giàu dinh dưỡng có thể nuôi dưỡng chuỗi thức ăn, nhưng cường độ cụ thể thay đổi theo thời kỳ."
+    },
+    {
+      "id": "l047",
+      "chapter": "c09",
+      "start": 696.6852291666667,
+      "end": 711.1730416666667,
+      "text": "Nghiên cứu về cổ sinh thái Pisco công bố năm hai nghìn không trăm hai mươi mốt xem xét hàng trăm ghi nhận hóa thạch và sự biến đổi các quần xã. Hình ảnh thềm biển mà chúng ta đang xem chỉ là cảnh thềm biển CGI tổng quát. Nó không phải bản đồ chính xác đáy biển nơi mẫu chuẩn được tìm ra."
+    },
+    {
+      "id": "l048",
+      "chapter": "c09",
+      "start": 711.5945833333334,
+      "end": 725.7919166666667,
+      "text": "Khi nhiều loài săn mồi lớn cùng xuất hiện trong một hệ sinh thái, ta có thể đặt câu hỏi chúng phân chia nguồn thức ăn thế nào. Một số con mồi có thể trùng nhau; các loài khác có thể khác môi trường sống hoặc cách kiếm ăn. Cần bằng chứng riêng để xác định quan hệ giữa hai loài cụ thể."
+    },
+    {
+      "id": "l049",
+      "chapter": "c09",
+      "start": 726.2134583333333,
+      "end": 741.1143958333333,
+      "text": "Mối quan hệ giữa cá voi cổ với các sinh vật khác vì vậy không thể hiểu nếu chỉ tập trung vào chiếc hàm. Một động vật lớn phụ thuộc vào mạng lưới sản xuất thức ăn từ những sinh vật nhỏ. Mỗi lớp trầm tích cho biết một phần lịch sử, và các phần ấy không luôn thuộc cùng thời điểm chính xác."
+    },
+    {
+      "id": "l050",
+      "chapter": "c10",
+      "start": 743.1143958333333,
+      "end": 757.9432291666667,
+      "text": "Cá mập khổng lồ Megalodon cũng được ghi nhận từ trầm tích Miocen của Peru. Công trình về Livyatan nhắc đến nó như một loài săn mồi lớn cùng thời. Điều đó khiến khả năng cạnh tranh nguồn thức ăn trở thành một câu hỏi hấp dẫn, nhưng không phải bằng chứng về một lần đối đầu trực tiếp."
+    },
+    {
+      "id": "l051",
+      "chapter": "c10",
+      "start": 758.3647708333333,
+      "end": 771.1977083333334,
+      "text": "Hai sinh vật có bộ máy kiếm ăn rất khác nhau, một là cá mập với bộ xương sụn, một là động vật có vú. Trầm tích chứa dấu tích của hai nhóm giúp chúng ta thảo luận về sinh thái, nhưng không thể chỉ từ đó xác định loài thắng trong một cuộc đối đầu tưởng tượng."
+    },
+    {
+      "id": "l052",
+      "chapter": "c10",
+      "start": 771.61925,
+      "end": 784.9799791666667,
+      "text": "Một số răng khổng lồ rời rạc từ các nơi khác trên thế giới đã được so sánh với Livyatan hoặc các cá voi có răng săn mồi lớn tương tự. Tuy nhiên, những mẫu răng rời thiếu đặc điểm của bộ sọ đầy đủ có thể không đủ để xác định chính xác đến loài."
+    },
+    {
+      "id": "l053",
+      "chapter": "c10",
+      "start": 785.4015208333333,
+      "end": 801.5889166666667,
+      "text": "Vậy Livyatan biến mất khi nào và vì sao? Hồ sơ hóa thạch không đầy đủ khiến thời điểm cuối cùng của một loài khó xác định chính xác. Biến đổi khí hậu, quần xã con mồi và điều kiện đại dương có thể tạo áp lực lên hệ sinh thái. Chúng ta chưa có chứng cứ đủ để quy một nguyên nhân duy nhất cho loài này."
+    },
+    {
+      "id": "l054",
+      "chapter": "c10",
+      "start": 802.0104583333333,
+      "end": 816.5270416666667,
+      "text": "Cũng không có cơ sở để nói loài vẫn tồn tại bí mật ở một vùng biển sâu ngày nay. Cá voi lớn phải thở không khí, tham gia mạng lưới thức ăn và có quần thể sinh sản. Giả thuyết về sinh vật còn sống cần bằng chứng độc lập. Hồ sơ được nghiên cứu ở đây là hồ sơ hóa thạch."
+    },
+    {
+      "id": "l055",
+      "chapter": "c11",
+      "start": 818.5270416666667,
+      "end": 831.8031666666667,
+      "text": "Trở lại với bộ sọ ở Peru. Từ mẫu vật ấy, các nhà khoa học đã nhận dạng một cá voi có răng khổng lồ khác biệt. Răng lớn ở cả hai hàm và vùng cơ khỏe cung cấp căn cứ để suy luận về một bộ máy cắn mồi quan trọng trong các biển Miocen."
+    },
+    {
+      "id": "l056",
+      "chapter": "c11",
+      "start": 832.2247083333333,
+      "end": 848.1454583333333,
+      "text": "Những số liệu như chiều dài sọ, kích thước răng và khoảng tuổi địa tầng là dữ liệu hoặc ước tính nghiên cứu có thể tra được. Chiều dài toàn thân, màu da, chuyển động và biểu hiện sống lại phải được trình bày với mức chắc chắn thấp hơn. Điều đó không làm cảnh tái dựng kém ý nghĩa; nó làm rõ mục đích của cảnh."
+    },
+    {
+      "id": "l057",
+      "chapter": "c11",
+      "start": 848.567,
+      "end": 861.8628541666667,
+      "text": "Chúng ta đã biết rằng cá voi có nhiều cách thích nghi với việc kiếm ăn. Một nhánh từng có bộ hàm chắc khỏe và răng lớn, trong khi những nhánh còn sống có những đặc điểm khác. Biển cổ là nơi các quần xã liên tục thay đổi và nhiều nhánh sinh vật không còn hiện diện."
+    },
+    {
+      "id": "l058",
+      "chapter": "c11",
+      "start": 862.2843958333333,
+      "end": 877.1871875,
+      "text": "Mỗi câu hỏi chưa được giải đáp là cơ hội để nghiên cứu thêm: một mẫu xương khác có thể làm rõ tỉ lệ thân, một tầng đá được định tuổi tốt hơn có thể làm rõ thời gian, và một nghiên cứu so sánh sẽ giúp kiểm tra giả thuyết kiếm ăn. Không nhất thiết phải có câu trả lời tuyệt đối ngay lập tức."
+    },
+    {
+      "id": "l059",
+      "chapter": "c11",
+      "start": 877.6087291666666,
+      "end": 892.00025,
+      "text": "Tập phim kết thúc bằng hình ảnh tái dựng Livyatan lướt qua cột nước. Nếu lần sau bạn nhìn thấy một chiếc răng hóa thạch, hãy nhớ rằng điều đáng kinh ngạc không chỉ là kích thước. Đó còn là những câu hỏi mà một dấu tích có thể giúp con người kiểm tra, kể lại và tiếp tục tìm hiểu."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.7,
+  "audio_seconds": 62.314029766999965,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "card_intro",
+      "source": "card_intro",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "head0",
+      "source": "head0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "card_evidence",
+      "source": "card_evidence",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "wide0",
+      "source": "wide0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "dive0",
+      "source": "dive0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2040
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c00",
+      "start_frame": 2040,
+      "end_frame": 2280
+    },
+    {
+      "name": "angle0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 2280,
+      "end_frame": 2343
+    },
+    {
+      "name": "chapter1",
+      "source": "shelf0",
+      "chapter": "c01",
+      "start_frame": 2343,
+      "end_frame": 2463
+    },
+    {
+      "name": "card_site",
+      "source": "card_site",
+      "chapter": "c01",
+      "start_frame": 2463,
+      "end_frame": 2703
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 2703,
+      "end_frame": 2943
+    },
+    {
+      "name": "card_holotype",
+      "source": "card_holotype",
+      "chapter": "c01",
+      "start_frame": 2943,
+      "end_frame": 3183
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c01",
+      "start_frame": 3183,
+      "end_frame": 3423
+    },
+    {
+      "name": "card_fossils",
+      "source": "card_fossils",
+      "chapter": "c01",
+      "start_frame": 3423,
+      "end_frame": 3663
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c01",
+      "start_frame": 3663,
+      "end_frame": 3903
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c01",
+      "start_frame": 3903,
+      "end_frame": 4143
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c01",
+      "start_frame": 4143,
+      "end_frame": 4383
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 4383,
+      "end_frame": 4611
+    },
+    {
+      "name": "chapter2",
+      "source": "shelf3",
+      "chapter": "c02",
+      "start_frame": 4611,
+      "end_frame": 4731
+    },
+    {
+      "name": "card_ageold",
+      "source": "card_ageold",
+      "chapter": "c02",
+      "start_frame": 4731,
+      "end_frame": 4971
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c02",
+      "start_frame": 4971,
+      "end_frame": 5211
+    },
+    {
+      "name": "card_newage",
+      "source": "card_newage",
+      "chapter": "c02",
+      "start_frame": 5211,
+      "end_frame": 5451
+    },
+    {
+      "name": "head1",
+      "source": "head1",
+      "chapter": "c02",
+      "start_frame": 5451,
+      "end_frame": 5691
+    },
+    {
+      "name": "card_dating",
+      "source": "card_dating",
+      "chapter": "c02",
+      "start_frame": 5691,
+      "end_frame": 5931
+    },
+    {
+      "name": "shelf4",
+      "source": "shelf4",
+      "chapter": "c02",
+      "start_frame": 5931,
+      "end_frame": 6171
+    },
+    {
+      "name": "glide1",
+      "source": "glide1",
+      "chapter": "c02",
+      "start_frame": 6171,
+      "end_frame": 6411
+    },
+    {
+      "name": "anatomy0",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 6411,
+      "end_frame": 6651
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c02",
+      "start_frame": 6651,
+      "end_frame": 6854
+    },
+    {
+      "name": "chapter3",
+      "source": "angle3",
+      "chapter": "c03",
+      "start_frame": 6854,
+      "end_frame": 6974
+    },
+    {
+      "name": "card_name",
+      "source": "card_name",
+      "chapter": "c03",
+      "start_frame": 6974,
+      "end_frame": 7214
+    },
+    {
+      "name": "head2",
+      "source": "head2",
+      "chapter": "c03",
+      "start_frame": 7214,
+      "end_frame": 7454
+    },
+    {
+      "name": "card_taxonomy",
+      "source": "card_taxonomy",
+      "chapter": "c03",
+      "start_frame": 7454,
+      "end_frame": 7694
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c03",
+      "start_frame": 7694,
+      "end_frame": 7934
+    },
+    {
+      "name": "dive1",
+      "source": "dive1",
+      "chapter": "c03",
+      "start_frame": 7934,
+      "end_frame": 8174
+    },
+    {
+      "name": "card_myth",
+      "source": "card_myth",
+      "chapter": "c03",
+      "start_frame": 8174,
+      "end_frame": 8414
+    },
+    {
+      "name": "surface1",
+      "source": "surface1",
+      "chapter": "c03",
+      "start_frame": 8414,
+      "end_frame": 8654
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c03",
+      "start_frame": 8654,
+      "end_frame": 8894
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c03",
+      "start_frame": 8894,
+      "end_frame": 9025
+    },
+    {
+      "name": "chapter4",
+      "source": "head3",
+      "chapter": "c04",
+      "start_frame": 9025,
+      "end_frame": 9145
+    },
+    {
+      "name": "card_skull",
+      "source": "card_skull",
+      "chapter": "c04",
+      "start_frame": 9145,
+      "end_frame": 9385
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c04",
+      "start_frame": 9385,
+      "end_frame": 9625
+    },
+    {
+      "name": "head4",
+      "source": "head4",
+      "chapter": "c04",
+      "start_frame": 9625,
+      "end_frame": 9865
+    },
+    {
+      "name": "card_soft",
+      "source": "card_soft",
+      "chapter": "c04",
+      "start_frame": 9865,
+      "end_frame": 10105
+    },
+    {
+      "name": "anatomy1",
+      "source": "anatomy1",
+      "chapter": "c04",
+      "start_frame": 10105,
+      "end_frame": 10345
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c04",
+      "start_frame": 10345,
+      "end_frame": 10585
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c04",
+      "start_frame": 10585,
+      "end_frame": 10825
+    },
+    {
+      "name": "card_gap",
+      "source": "card_gap",
+      "chapter": "c04",
+      "start_frame": 10825,
+      "end_frame": 11065
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c04",
+      "start_frame": 11065,
+      "end_frame": 11240
+    },
+    {
+      "name": "chapter5",
+      "source": "jaw2",
+      "chapter": "c05",
+      "start_frame": 11240,
+      "end_frame": 11360
+    },
+    {
+      "name": "card_tooth",
+      "source": "card_tooth",
+      "chapter": "c05",
+      "start_frame": 11360,
+      "end_frame": 11600
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c05",
+      "start_frame": 11600,
+      "end_frame": 11840
+    },
+    {
+      "name": "card_root",
+      "source": "card_root",
+      "chapter": "c05",
+      "start_frame": 11840,
+      "end_frame": 12080
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c05",
+      "start_frame": 12080,
+      "end_frame": 12320
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c05",
+      "start_frame": 12320,
+      "end_frame": 12560
+    },
+    {
+      "name": "card_dentition",
+      "source": "card_dentition",
+      "chapter": "c05",
+      "start_frame": 12560,
+      "end_frame": 12800
+    },
+    {
+      "name": "belly1",
+      "source": "belly1",
+      "chapter": "c05",
+      "start_frame": 12800,
+      "end_frame": 13040
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c05",
+      "start_frame": 13040,
+      "end_frame": 13280
+    },
+    {
+      "name": "glide2",
+      "source": "glide2",
+      "chapter": "c05",
+      "start_frame": 13280,
+      "end_frame": 13377
+    },
+    {
+      "name": "chapter6",
+      "source": "jaw0",
+      "chapter": "c06",
+      "start_frame": 13377,
+      "end_frame": 13497
+    },
+    {
+      "name": "card_muscle",
+      "source": "card_muscle",
+      "chapter": "c06",
+      "start_frame": 13497,
+      "end_frame": 13737
+    },
+    {
+      "name": "head0",
+      "source": "head0",
+      "chapter": "c06",
+      "start_frame": 13737,
+      "end_frame": 13977
+    },
+    {
+      "name": "card_diet",
+      "source": "card_diet",
+      "chapter": "c06",
+      "start_frame": 13977,
+      "end_frame": 14217
+    },
+    {
+      "name": "dive2",
+      "source": "dive2",
+      "chapter": "c06",
+      "start_frame": 14217,
+      "end_frame": 14457
+    },
+    {
+      "name": "card_force",
+      "source": "card_force",
+      "chapter": "c06",
+      "start_frame": 14457,
+      "end_frame": 14697
+    },
+    {
+      "name": "glide3",
+      "source": "glide3",
+      "chapter": "c06",
+      "start_frame": 14697,
+      "end_frame": 14937
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c06",
+      "start_frame": 14937,
+      "end_frame": 15177
+    },
+    {
+      "name": "belly2",
+      "source": "belly2",
+      "chapter": "c06",
+      "start_frame": 15177,
+      "end_frame": 15417
+    },
+    {
+      "name": "angle0",
+      "source": "angle0",
+      "chapter": "c06",
+      "start_frame": 15417,
+      "end_frame": 15623
+    },
+    {
+      "name": "chapter7",
+      "source": "side1",
+      "chapter": "c07",
+      "start_frame": 15623,
+      "end_frame": 15743
+    },
+    {
+      "name": "card_compare",
+      "source": "card_compare",
+      "chapter": "c07",
+      "start_frame": 15743,
+      "end_frame": 15983
+    },
+    {
+      "name": "head1",
+      "source": "head1",
+      "chapter": "c07",
+      "start_frame": 15983,
+      "end_frame": 16223
+    },
+    {
+      "name": "card_suction",
+      "source": "card_suction",
+      "chapter": "c07",
+      "start_frame": 16223,
+      "end_frame": 16463
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c07",
+      "start_frame": 16463,
+      "end_frame": 16703
+    },
+    {
+      "name": "card_lineage",
+      "source": "card_lineage",
+      "chapter": "c07",
+      "start_frame": 16703,
+      "end_frame": 16943
+    },
+    {
+      "name": "surface2",
+      "source": "surface2",
+      "chapter": "c07",
+      "start_frame": 16943,
+      "end_frame": 17183
+    },
+    {
+      "name": "belly3",
+      "source": "belly3",
+      "chapter": "c07",
+      "start_frame": 17183,
+      "end_frame": 17423
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c07",
+      "start_frame": 17423,
+      "end_frame": 17663
+    },
+    {
+      "name": "dive3",
+      "source": "dive3",
+      "chapter": "c07",
+      "start_frame": 17663,
+      "end_frame": 17805
+    },
+    {
+      "name": "chapter8",
+      "source": "anatomy4",
+      "chapter": "c08",
+      "start_frame": 17805,
+      "end_frame": 17925
+    },
+    {
+      "name": "card_scale",
+      "source": "card_scale",
+      "chapter": "c08",
+      "start_frame": 17925,
+      "end_frame": 18165
+    },
+    {
+      "name": "card_range",
+      "source": "card_range",
+      "chapter": "c08",
+      "start_frame": 18165,
+      "end_frame": 18405
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c08",
+      "start_frame": 18405,
+      "end_frame": 18645
+    },
+    {
+      "name": "belly4",
+      "source": "belly4",
+      "chapter": "c08",
+      "start_frame": 18645,
+      "end_frame": 18885
+    },
+    {
+      "name": "card_motion",
+      "source": "card_motion",
+      "chapter": "c08",
+      "start_frame": 18885,
+      "end_frame": 19125
+    },
+    {
+      "name": "surface3",
+      "source": "surface3",
+      "chapter": "c08",
+      "start_frame": 19125,
+      "end_frame": 19365
+    },
+    {
+      "name": "dive4",
+      "source": "dive4",
+      "chapter": "c08",
+      "start_frame": 19365,
+      "end_frame": 19605
+    },
+    {
+      "name": "glide4",
+      "source": "glide4",
+      "chapter": "c08",
+      "start_frame": 19605,
+      "end_frame": 19845
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c08",
+      "start_frame": 19845,
+      "end_frame": 19963
+    },
+    {
+      "name": "chapter9",
+      "source": "shelf1",
+      "chapter": "c09",
+      "start_frame": 19963,
+      "end_frame": 20083
+    },
+    {
+      "name": "card_food",
+      "source": "card_food",
+      "chapter": "c09",
+      "start_frame": 20083,
+      "end_frame": 20323
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c09",
+      "start_frame": 20323,
+      "end_frame": 20563
+    },
+    {
+      "name": "card_upwelling",
+      "source": "card_upwelling",
+      "chapter": "c09",
+      "start_frame": 20563,
+      "end_frame": 20803
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c09",
+      "start_frame": 20803,
+      "end_frame": 21043
+    },
+    {
+      "name": "card_web",
+      "source": "card_web",
+      "chapter": "c09",
+      "start_frame": 21043,
+      "end_frame": 21283
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c09",
+      "start_frame": 21283,
+      "end_frame": 21523
+    },
+    {
+      "name": "wide0",
+      "source": "wide0",
+      "chapter": "c09",
+      "start_frame": 21523,
+      "end_frame": 21763
+    },
+    {
+      "name": "glide1",
+      "source": "glide1",
+      "chapter": "c09",
+      "start_frame": 21763,
+      "end_frame": 22003
+    },
+    {
+      "name": "shelf0",
+      "source": "shelf0",
+      "chapter": "c09",
+      "start_frame": 22003,
+      "end_frame": 22203
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c09",
+      "start_frame": 22203,
+      "end_frame": 22263
+    },
+    {
+      "name": "chapter10",
+      "source": "approach0",
+      "chapter": "c10",
+      "start_frame": 22263,
+      "end_frame": 22383
+    },
+    {
+      "name": "card_meg",
+      "source": "card_meg",
+      "chapter": "c10",
+      "start_frame": 22383,
+      "end_frame": 22623
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c10",
+      "start_frame": 22623,
+      "end_frame": 22863
+    },
+    {
+      "name": "card_teeth",
+      "source": "card_teeth",
+      "chapter": "c10",
+      "start_frame": 22863,
+      "end_frame": 23103
+    },
+    {
+      "name": "wide2",
+      "source": "wide2",
+      "chapter": "c10",
+      "start_frame": 23103,
+      "end_frame": 23343
+    },
+    {
+      "name": "card_extinct",
+      "source": "card_extinct",
+      "chapter": "c10",
+      "start_frame": 23343,
+      "end_frame": 23583
+    },
+    {
+      "name": "head2",
+      "source": "head2",
+      "chapter": "c10",
+      "start_frame": 23583,
+      "end_frame": 23823
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c10",
+      "start_frame": 23823,
+      "end_frame": 24063
+    },
+    {
+      "name": "card_survival",
+      "source": "card_survival",
+      "chapter": "c10",
+      "start_frame": 24063,
+      "end_frame": 24303
+    },
+    {
+      "name": "surface0",
+      "source": "surface0",
+      "chapter": "c10",
+      "start_frame": 24303,
+      "end_frame": 24526
+    },
+    {
+      "name": "chapter11",
+      "source": "angle3",
+      "chapter": "c11",
+      "start_frame": 24526,
+      "end_frame": 24646
+    },
+    {
+      "name": "card_fact",
+      "source": "card_fact",
+      "chapter": "c11",
+      "start_frame": 24646,
+      "end_frame": 24886
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c11",
+      "start_frame": 24886,
+      "end_frame": 25126
+    },
+    {
+      "name": "card_uncertainty",
+      "source": "card_uncertainty",
+      "chapter": "c11",
+      "start_frame": 25126,
+      "end_frame": 25366
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c11",
+      "start_frame": 25366,
+      "end_frame": 25606
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c11",
+      "start_frame": 25606,
+      "end_frame": 25846
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c11",
+      "start_frame": 25846,
+      "end_frame": 26086
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c11",
+      "start_frame": 26086,
+      "end_frame": 26326
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c11",
+      "start_frame": 26326,
+      "end_frame": 26566
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c11",
+      "start_frame": 26566,
+      "end_frame": 26806
+    },
+    {
+      "name": "angle3",
+      "source": "angle3",
+      "chapter": "c11",
+      "start_frame": 26806,
+      "end_frame": 27000
+    }
+  ],
+  "source_plates": [
+    "anatomy0",
+    "anatomy1",
+    "anatomy2",
+    "anatomy3",
+    "anatomy4",
+    "angle0",
+    "angle1",
+    "angle2",
+    "angle3",
+    "angle4",
+    "approach0",
+    "approach1",
+    "approach2",
+    "belly0",
+    "belly1",
+    "belly2",
+    "belly3",
+    "belly4",
+    "dive0",
+    "dive1",
+    "dive2",
+    "dive3",
+    "dive4",
+    "glide0",
+    "glide1",
+    "glide2",
+    "glide3",
+    "glide4",
+    "head0",
+    "head1",
+    "head2",
+    "head3",
+    "head4",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "reverse0",
+    "reverse1",
+    "reverse2",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelf3",
+    "shelf4",
+    "side0",
+    "side1",
+    "side2",
+    "surface0",
+    "surface1",
+    "surface2",
+    "surface3",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "wide0",
+    "wide2"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

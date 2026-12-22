@@ -13,3 +13,5 @@ python films/BD-L023/enrich_qa.py
 python films/BD-L023/finish_metadata.py
 ```
 Required CPU FFmpeg/ffprobe, Python numpy/scipy/Pillow, DejaVu fonts. Timeline 900s 27000 frames. All encoded MP4s local only; Library verified 2 unique names after QA, Drive 5 sidecars, no publication. Work state authoritative.
+
+Latest: mastering/technical QA passed. See master-qa.json, docs/qa/BD-L023.md and accepted.json. Before repeating any step, look for both exact Library names and verified local MP4s via sizes/hashes; recover only missing components with the 18 ZIPs in artifacts.json. Six initial plates omitted, six reverse/approach plates accepted. If master/mobile missing but local intermediates remain, reuse audio/encoded clips and only produce missing output. Retain real logs with shell time redirection. Run make_qa_doc.py after enrich_qa and finish_metadata. Do not claim delivery before Library receipts and five Drive sidecars verified. Do not hardcode local directories.

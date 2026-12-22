@@ -1,0 +1,15 @@
+{
+ "source_frames_reviewed":198,
+ "source_plates_rendered":66,
+ "selected_plates":60,
+ "replacement":"Six repetitive initial plates omitted (wide1,wide3,wide4,side3,side4,surface4); all six new reverse/approach shots accepted. No duplicate render. 57 distinct selected plates actually used in the timeline.",
+ "source_frame_count":"66 source MKV validated by ffprobe: each 120 frames, 960x540, 15 fps, H.264.",
+ "morphology":"Sampling shows enlarged head, large upper/lower dentition, one pair of pectoral flippers especially in frontal/ventral views, horizontal flukes and vertically animated swimming. Procedural teeth are thin and frequently exposed, skin and articulation simplified, body/tail proportions and soft-tissue restoration not validated; stylized CGI rather than specimen-accurate reconstruction. Nominal 14 m scale is not a fossil measurement.",
+ "visual_cards_reviewed":36,
+ "decoded_master_stills_reviewed":12,
+ "decoded_mobile_openers_reviewed":12,
+ "decoded_mobile_cards_reviewed":36,
+ "thumbnail_review":"JPEG 1280x720 inspected, full animal from reverse1 at 2 s, large title and CGI label.",
+ "mobile_subtitle_review":"All 36 sampled mobile card stills show legible single/two-line outlined subtitles within lower safe area, separated from card text and source footer. 11 sampled chapter openers have subtitles, first opener precedes voice; no clipping or subtitle overlap observed. Smaller footer may require close viewing. Not word-level timing or physical iPhone test.",
+ "editorial_limitations":"HOLD Q06/editorial/publishing: smooth low-detail skin, simplified head, teeth and articulation, repetitive motion and generalized rocks/shelf, tiny subject in some wides. Body proportions and color speculative; cards explicitly distinguish evidence, inference and CGI. No demonstrated fossil attack, no actual footage. No audible listening, continuous realtime playback, or physical iPhone test."
+}

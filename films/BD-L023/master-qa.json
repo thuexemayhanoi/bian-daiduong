@@ -1,0 +1,149 @@
+{
+  "id": "BD-L023",
+  "title": "Livyatan: Cá voi săn mồi của biển thời Miocen",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 900,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 27000,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.0122600018916108,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.7,
+  "srt_cues": 231,
+  "srt_no_overlap": true,
+  "sha256": "906d708833f7706ac914f62279346ca98ee541791934e36e2bffb51c8d9c8660",
+  "bytes": 227540879,
+  "mobile_sha256": "a10df180c9742e671e4d25f375d55c1ea6eb91e9b670678cdda33cf1ff7d58c5",
+  "mobile_bytes": 27889597,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 900.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51039521228,
+  "voice_run": 51039521251,
+  "edit_seconds": 356.268185625,
+  "shots": 123,
+  "distinct_motion_plates": 57,
+  "accepted_motion_plates": 60,
+  "limitations": "SV038 procedural Livyatan reconstruction, nominal 14 m chosen; large head, teeth in both jaws, paired pectoral flippers, horizontal tail flukes and vertical swimming motion. Soft tissue, colour and motion illustrative. BC030 generalized Neogene shelf, not a measured habitat. No direct fossil scan or observed predation scene. 8s plates reused; editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.906,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.3,
+  "mobile_true_peak_dbtp": -1.9,
+  "master_duration": 900.0,
+  "srt_sha256": "cc70deb55fc5f46d134241a2d18542f19036da69e3de494182c12512725a9b9d",
+  "srt_bytes": 29551,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "11ca3a4569733a709a7aa638148565d853cac4b3063e1e405622186a67b3cbdd",
+  "thumbnail_bytes": 116986,
+  "render_measured": {
+    "plates_rendered": 66,
+    "selected": 60,
+    "elapsed_sum_seconds": 748.9,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 748.9,
+  "voice_raw_seconds": 856.21,
+  "voice_worker_elapsed_sum_seconds": 422.3424165140001,
+  "audio_seconds": 900.0,
+  "audio_mix_internal_elapsed_seconds": 62.314029766999965,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10137315905422775,
+  "raw_voice_pcm_max_peak": 0.999969482421875,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.7968956782464847,
+  "workflow_runs": [
+    {
+      "id": 51039521251,
+      "name": "BD-L023 narration film 26",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "75801a45237f23a4a3fe44c98692d31040a5a16e",
+      "wall_seconds": null,
+      "timing_note": "connector run list lacks start/end timestamps"
+    },
+    {
+      "id": 51039521228,
+      "name": "BD-L023 Livyatan CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "75801a45237f23a4a3fe44c98692d31040a5a16e",
+      "wall_seconds": null,
+      "timing_note": "connector run list lacks start/end timestamps"
+    },
+    {
+      "id": 51040398726,
+      "name": "BD-L023 Livyatan supplementary reverse and front plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "32f7de16f91cfc13d3a397db575e2d39479f41fa",
+      "wall_seconds": null,
+      "timing_note": "connector run list lacks start/end timestamps"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 748.9,
+  "artifacts_size_sha256_crc_verified": 18,
+  "local_qa_history": null,
+  "local_mix_measured": {
+    "real": 63.396,
+    "user": 68.827,
+    "sys": 6.762
+  },
+  "local_edit_measured": {
+    "real": 356.411,
+    "user": 1657.555,
+    "sys": 69.275
+  },
+  "local_final_qa_measured": {
+    "real": 130.385,
+    "user": 205.181,
+    "sys": 22.213
+  },
+  "local_preencoded_clips": 54,
+  "local_preencode_wall_seconds": 71.202,
+  "local_preencode_measured": {
+    "real": 71.202,
+    "user": 492.155,
+    "sys": 21.265
+  },
+  "local_preencode_comment": "54 accepted initial plates preencoded while new angles rendered; no repeated encode.",
+  "raw_voice_pcm_nonsilent_lines": 60,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 8747,
+    "sha256": "3e53a9f16080f77cc587fec486cb9333a11f62568a51f8d6904cd6de34a48cc1"
+  },
+  "thumbnail_source": "reverse1 at 2.0 s",
+  "sampled_visual_review": {
+    "source_frames_reviewed": 198,
+    "source_plates_rendered": 66,
+    "selected_plates": 60,
+    "replacement": "Six repetitive initial plates omitted (wide1,wide3,wide4,side3,side4,surface4); all six new reverse/approach shots accepted. No duplicate render. 57 distinct selected plates actually used in the timeline.",
+    "source_frame_count": "66 source MKV validated by ffprobe: each 120 frames, 960x540, 15 fps, H.264.",
+    "morphology": "Sampling shows enlarged head, large upper/lower dentition, one pair of pectoral flippers especially in frontal/ventral views, horizontal flukes and vertically animated swimming. Procedural teeth are thin and frequently exposed, skin and articulation simplified, body/tail proportions and soft-tissue restoration not validated; stylized CGI rather than specimen-accurate reconstruction. Nominal 14 m scale is not a fossil measurement.",
+    "visual_cards_reviewed": 36,
+    "decoded_master_stills_reviewed": 12,
+    "decoded_mobile_openers_reviewed": 12,
+    "decoded_mobile_cards_reviewed": 36,
+    "thumbnail_review": "JPEG 1280x720 inspected, full animal from reverse1 at 2 s, large title and CGI label.",
+    "mobile_subtitle_review": "All 36 sampled mobile card stills show legible single/two-line outlined subtitles within lower safe area, separated from card text and source footer. 11 sampled chapter openers have subtitles, first opener precedes voice; no clipping or subtitle overlap observed. Smaller footer may require close viewing. Not word-level timing or physical iPhone test.",
+    "editorial_limitations": "HOLD Q06/editorial/publishing: smooth low-detail skin, simplified head, teeth and articulation, repetitive motion and generalized rocks/shelf, tiny subject in some wides. Body proportions and color speculative; cards explicitly distinguish evidence, inference and CGI. No demonstrated fossil attack, no actual footage. No audible listening, continuous realtime playback, or physical iPhone test."
+  }
+}
