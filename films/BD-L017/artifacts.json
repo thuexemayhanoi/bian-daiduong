@@ -1,0 +1,137 @@
+{
+  "runs": {
+    "render": {
+      "id": 50943088699,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "119656dc47361732e470d8cb976031d60ffa1318",
+      "started": "2026-12-22T01:16:54Z",
+      "updated": "2026-12-22T01:19:32Z",
+      "wall_seconds": 158
+    },
+    "voice": {
+      "id": 50943088749,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "119656dc47361732e470d8cb976031d60ffa1318",
+      "started": "2026-12-22T01:16:54Z",
+      "updated": "2026-12-22T01:19:43Z",
+      "wall_seconds": 169
+    }
+  },
+  "artifacts": [
+    {
+      "name": "BD-L017-perch",
+      "id": 17498348081,
+      "size": 12624636,
+      "digest": "sha256:57b18491a3f55bb0a026913ccc0f0d5233471223a01cd06eb1e2ba64059cd071",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-mat",
+      "id": 17498063077,
+      "size": 11756522,
+      "digest": "sha256:4d81ae27fd09db5d9b0cf6245f6fc76e59028f76c1d96ad5f563b417ac615e59",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-vent",
+      "id": 17497998016,
+      "size": 9120896,
+      "digest": "sha256:34542e1c8acede2c0471ff53a9d563c35630b0c315140694acc53c85f9fbd8ff",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-shell",
+      "id": 17499630465,
+      "size": 17040117,
+      "digest": "sha256:5c160b94563cca424860874180bb0bf5e5b3963e859cdf5adea2baeebe8b2d23",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-top",
+      "id": 17498719069,
+      "size": 14465381,
+      "digest": "sha256:545287f3183a5c19c944b20800527a2f78e9e20a1aff541d726932b8e910e376",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-habitat",
+      "id": 17498323263,
+      "size": 12381907,
+      "digest": "sha256:7bff51c1a0bd08f7fda15a6505ce52d74e5b970d0e74df84c8642f7ef0a0986a",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-hero",
+      "id": 17499352032,
+      "size": 14036035,
+      "digest": "sha256:cbd069b74def25221afb5ece18c88a51ee2e7dbf215298846f6df4c8870c7adc",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-diffuse",
+      "id": 17499146566,
+      "size": 11012395,
+      "digest": "sha256:3af1cccdfe6f382ee78b0e97bd7d173bdd3addd82499d485dc746039e8d7f3f9",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-claw",
+      "id": 17498927091,
+      "size": 21624378,
+      "digest": "sha256:0ebd6d418abf35305c3720d9119be6e31ca5008389c7f683634cd95cb972d523",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-side",
+      "id": 17498787309,
+      "size": 15011828,
+      "digest": "sha256:a6c68c3479ea520a6854b7273b9e63104cbac375c1fe87264e847b646cb4d255",
+      "run": 50943088699,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-voice-0",
+      "id": 17498808776,
+      "size": 11901294,
+      "digest": "sha256:9ad6872055c710f99b5972eb1a177667ffa204bc3c9c80d7d0c732dd1c1db441",
+      "run": 50943088749,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-voice-1",
+      "id": 17498373170,
+      "size": 12273926,
+      "digest": "sha256:1d774ac212e50b59e448476b9a6c559313084c7b540435e1e88b2d8b0bd259f9",
+      "run": 50943088749,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-voice-2",
+      "id": 17499505512,
+      "size": 13701162,
+      "digest": "sha256:6e1f581180b9ffa959b638400e118c2757c32a03718382f616d87a3368efd111",
+      "run": 50943088749,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-voice-3",
+      "id": 17499440590,
+      "size": 13204576,
+      "digest": "sha256:8b127e9add3856bb4e9963018388e668c2d641125241848cae09144c8f84f676",
+      "run": 50943088749,
+      "verified": true
+    }
+  ],
+  "note": "All ZIP size/SHA256/CRC verified, only MKV/JPG and WAV/log intermediates; no MP4."
+}

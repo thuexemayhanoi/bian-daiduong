@@ -1,1 +1,2 @@
-LOCK ACTIVE / sequence21 / lượt10/10. Research, narration, storyboard, stage, CPU workflows ready. Push triggers only MKV/JPG and WAV/log intermediates. Await exact workflow runs; no duplicate render, no next film. 20/100 until delivery verified.
+# BD-L017 — IN_PROGRESS (lượt 10/10)
+Lock held by current production run. Original render 50943088699 and voice 50943088749 successful; 14 ZIP verified; audio mix ready. Targeted correction .github/workflows/pilot-render-21-fix.yml for vent/habitat only; preserve 32 other plates and all voice. Do not start #22, do not upload MP4 to GitHub/Drive, do not change workbook. Resume only after confirming owner inactive and latest HEAD/run/artifacts. Local master/mobile not yet encoded. 20/100, lô05 0/5.
