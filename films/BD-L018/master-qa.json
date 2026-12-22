@@ -1,0 +1,127 @@
+{
+  "id": "BD-L018",
+  "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 720,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 21600,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.0735452586206897,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "srt_cues": 190,
+  "srt_no_overlap": true,
+  "sha256": "82509609f300daa9cb3c1a38fb4fd64eac25ff76f87cf720e369e0ce4bfba7c3",
+  "bytes": 292189914,
+  "mobile_sha256": "933db00f33d77c700cba1a0be5f3ad0eb24a0cf0e3c64b17f431fada347a977a",
+  "mobile_bytes": 28358613,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 720.0,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 50985405903,
+  "voice_run": 50985405907,
+  "edit_seconds": 334.11819538,
+  "shots": 98,
+  "distinct_motion_plates": 40,
+  "accepted_motion_plates": 40,
+  "limitations": "SV018 dark scaly-foot morphotype, 276 modeled sclerites, coiled shell, foot/tentacle in-place motion; not a specimen scale or measured speed. BC006 conceptual vent deposits and mineral plume, no temperature simulation. Other color forms, anatomy and material layers are labeled diagrams. 8s plates reused; editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned per narration segment; splits proportional to text length, not word-level alignment. Subtitle timing proportional per narration segment; no full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.801,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.1,
+  "mobile_true_peak_dbtp": -1.6,
+  "master_duration": 720.0,
+  "srt_sha256": "d5ace2e54759fe14da51846947e43a9a6647cfe656dfeb982a5142b0bceb97b6",
+  "srt_bytes": 25234,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "933dcdd764aecf91a0849ab201de9740589239792936edf037be4deaeab14f2f",
+  "thumbnail_bytes": 162585,
+  "render_measured": {
+    "plates_rendered": 40,
+    "selected": 40,
+    "elapsed_sum_seconds": 980.1,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 980.1,
+  "voice_raw_seconds": 717.3,
+  "voice_worker_elapsed_sum_seconds": 404.9634839230001,
+  "audio_seconds": 720.0,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "workflow_runs": [
+    {
+      "id": 50985405903,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d74e83cbfc2aaea058d58aa3860bb278fdea05a0",
+      "started": "2026-12-22T05:55:50Z",
+      "updated": "2026-12-22T05:59:03Z",
+      "wall_seconds": 193
+    },
+    {
+      "id": 50985405907,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d74e83cbfc2aaea058d58aa3860bb278fdea05a0",
+      "started": "2026-12-22T05:55:50Z",
+      "updated": "2026-12-22T05:59:06Z",
+      "wall_seconds": 196
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 980.1,
+  "artifacts_size_sha256_crc_verified": 14,
+  "local_mix_measured": {
+    "real": 67.107,
+    "user": 70.266,
+    "sys": 12.997
+  },
+  "local_edit_measured": {
+    "real": 334.271,
+    "user": 1659.801,
+    "sys": 64.821
+  },
+  "local_final_qa_measured": {
+    "real": 59.653,
+    "user": 123.071,
+    "sys": 11.56
+  },
+  "local_preencoded_clips": 0,
+  "local_preencode_wall_seconds": null,
+  "local_preencode_comment": "No separate preencode phase.",
+  "raw_voice_pcm_nonsilent_lines": 62,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 16891,
+    "sha256": "5999cb2a5d2dec209da5db787cee9bf23ef05e5ad3cad59cc03c661e26bf2018"
+  },
+  "thumbnail_source": "side1 at 2.0 s",
+  "sampled_visual_review": {
+    "source_stills_reviewed": 120,
+    "source_plates_reviewed": 40,
+    "graphic_cards_reviewed": 20,
+    "master_stills_reviewed": 10,
+    "mobile_chapter_opener_stills_reviewed": 10,
+    "mobile_card_stills_reviewed": 10,
+    "thumbnail_reviewed": true,
+    "observations": "All sampled views show the intended stylized coiled shell, foot fringed by scales and tentacles; close-ups intentionally crop shell or foot. Vent plume interpreted schematically, pale microbial mats simplified with some overlap against stones. Cards use legible labels and no detected clipping in reviewed layouts; mobile subtitle samples are within safe region and do not overlap chapter headings or card text. Initial title intentionally appears before narration.",
+    "limitations": "Sampled stills only; not measured specimen anatomy/body motion, photorealistic footage, continuous visual inspection, full editorial listening, or physical iPhone playback. Definitive morphology and source/editorial approval remain HOLD."
+  },
+  "audio_mix_internal_elapsed_seconds": 65.71962041000006
+}

@@ -1,0 +1,105 @@
+{
+  "id": "BD-L018",
+  "sequence": 22,
+  "delivery_batch": 5,
+  "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+  "duration_seconds": 720,
+  "description": "Khám phá ốc chân vảy Chrysomallon squamiferum ở miệng phun thủy nhiệt Ấn Độ Dương: vỏ ba lớp, vảy chitin, khoáng sulfua sắt từ môi trường, vi khuẩn hóa tổng hợp, hệ tuần hoàn và sự đa dạng màu sắc giữa các quần thể. Nghiên cứu của Yao, Chen, Okada và cộng sự; đánh giá IUCN 2019. CGI và sơ đồ minh họa, không phải footage thực địa. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "ốc chân vảy",
+    "Chrysomallon squamiferum",
+    "scaly-foot snail",
+    "giáp sắt",
+    "miệng phun thủy nhiệt",
+    "hóa tổng hợp",
+    "sinh vật biển sâu",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#OcChanVay",
+    "#SinhVatBienSau",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Sinh vật biển sâu",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Ốc nhỏ với bộ giáp kỳ lạ"
+    },
+    {
+      "timestamp": "00:58",
+      "title": "Phát hiện dưới Ấn Độ Dương"
+    },
+    {
+      "timestamp": "02:06",
+      "title": "Vỏ cuộn và chân phủ vảy"
+    },
+    {
+      "timestamp": "03:11",
+      "title": "Sống bên miệng phun thủy nhiệt"
+    },
+    {
+      "timestamp": "04:19",
+      "title": "Ba lớp của chiếc vỏ"
+    },
+    {
+      "timestamp": "05:40",
+      "title": "Sắt đến từ đâu?"
+    },
+    {
+      "timestamp": "07:01",
+      "title": "Không phải con ốc nào cũng đen"
+    },
+    {
+      "timestamp": "08:08",
+      "title": "Nguồn thức ăn ở bên trong"
+    },
+    {
+      "timestamp": "09:17",
+      "title": "Trái tim và hệ tuần hoàn"
+    },
+    {
+      "timestamp": "10:31",
+      "title": "Bộ giáp và tương lai của loài"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yao et al. (2010), PNAS 107:987–992",
+      "url": "https://doi.org/10.1073/pnas.0912988107"
+    },
+    {
+      "name": "Chen et al. (2015), Frontiers in Zoology 12:13",
+      "url": "https://doi.org/10.1186/s12983-015-0105-1"
+    },
+    {
+      "name": "Chen et al. (2015), Journal of Molluscan Studies 81:322–334",
+      "url": "https://doi.org/10.1093/mollus/eyv013"
+    },
+    {
+      "name": "Okada et al. (2019), The making of natural iron sulfide nanoparticles in a hot vent snail",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789796/"
+    },
+    {
+      "name": "Sun et al. (2020), Nature Communications, Scaly-foot Snail genome",
+      "url": "https://www.nature.com/articles/s41467-020-15522-3"
+    },
+    {
+      "name": "University Museum, University of Tokyo, specimen B14",
+      "url": "https://www.um.u-tokyo.ac.jp/japanese/UMUTopenlab/en/library/b_14.html"
+    },
+    {
+      "name": "Microbial communities of the hydrothermal scaly-foot snails (2021), Frontiers in Marine Science",
+      "url": "https://doi.org/10.3389/fmars.2021.764000"
+    },
+    {
+      "name": "Australian Museum, Mandy Reid (25 July 2019)",
+      "url": "https://australian.museum/blog/amri-news/first-animal-officially-endangered-by-deep-sea-mining/"
+    },
+    {
+      "name": "IUCN Amazing Species fact sheet (2020), Chrysomallon squamiferum",
+      "url": "https://nc.iucnredlist.org/redlist/resources/files/1591026714-Amazing_Species_-_Scaly-foot_Snail__Chrysomallon_squamiferum_.pdf"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

@@ -1,0 +1,1261 @@
+{
+  "id": "BD-L018",
+  "title": "Ốc chân vảy và bộ giáp đặc biệt dưới đáy biển",
+  "duration": 720,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0735452586206897,
+  "srt_cues": 190,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Ốc nhỏ với bộ giáp kỳ lạ",
+      "start": 0.0,
+      "end": 58.53333333333333,
+      "start_frame": 0,
+      "end_frame": 1756
+    },
+    {
+      "id": "c01",
+      "title": "Phát hiện dưới Ấn Độ Dương",
+      "start": 58.53333333333333,
+      "end": 126.36666666666666,
+      "start_frame": 1756,
+      "end_frame": 3791
+    },
+    {
+      "id": "c02",
+      "title": "Vỏ cuộn và chân phủ vảy",
+      "start": 126.36666666666666,
+      "end": 191.93333333333334,
+      "start_frame": 3791,
+      "end_frame": 5758
+    },
+    {
+      "id": "c03",
+      "title": "Sống bên miệng phun thủy nhiệt",
+      "start": 191.93333333333334,
+      "end": 259.9,
+      "start_frame": 5758,
+      "end_frame": 7797
+    },
+    {
+      "id": "c04",
+      "title": "Ba lớp của chiếc vỏ",
+      "start": 259.9,
+      "end": 340.1333333333333,
+      "start_frame": 7797,
+      "end_frame": 10204
+    },
+    {
+      "id": "c05",
+      "title": "Sắt đến từ đâu?",
+      "start": 340.1333333333333,
+      "end": 421.03333333333336,
+      "start_frame": 10204,
+      "end_frame": 12631
+    },
+    {
+      "id": "c06",
+      "title": "Không phải con ốc nào cũng đen",
+      "start": 421.03333333333336,
+      "end": 488.26666666666665,
+      "start_frame": 12631,
+      "end_frame": 14648
+    },
+    {
+      "id": "c07",
+      "title": "Nguồn thức ăn ở bên trong",
+      "start": 488.26666666666665,
+      "end": 557.8,
+      "start_frame": 14648,
+      "end_frame": 16734
+    },
+    {
+      "id": "c08",
+      "title": "Trái tim và hệ tuần hoàn",
+      "start": 557.8,
+      "end": 631.2,
+      "start_frame": 16734,
+      "end_frame": 18936
+    },
+    {
+      "id": "c09",
+      "title": "Bộ giáp và tương lai của loài",
+      "start": 631.2,
+      "end": 720.0,
+      "start_frame": 18936,
+      "end_frame": 21600
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 15.110020833333333,
+      "text": "Giữa vùng đá tối dưới Ấn Độ Dương, ánh đèn của robot lặn có thể hé lộ một cảnh tượng bất ngờ: một con ốc có những hàng vảy sẫm bao quanh bàn chân. Nó dài chỉ vài centimét. Vậy bộ giáp của nó được hình thành bằng cách nào?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 15.522541666666667,
+      "end": 26.5585,
+      "text": "Đây là ốc chân vảy, một loài động vật thân mềm hiện sinh. Hình ảnh ba chiều trong phim chỉ là minh họa khoa học. Chúng ta sẽ đi từ chiếc vỏ đến các vảy xếp lớp, rồi khám phá một thế giới vi khuẩn nằm ngay bên trong cơ thể nó."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 26.971020833333334,
+      "end": 36.3640625,
+      "text": "Khi nhắc tới ốc, ta thường nghĩ tới một lớp vỏ cứng và một bàn chân mềm. Nhưng ở loài này, phần chân dễ bị tổn thương cũng mang hàng trăm cấu trúc cứng nhỏ. Chúng không giống vảy cá, và không mọc từ xương sống."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 36.776583333333335,
+      "end": 47.2160625,
+      "text": "Bề ngoài tối như kim loại khiến nó có biệt danh rất ấn tượng. Tuy nhiên, gọi đây là một con ốc làm hoàn toàn bằng sắt là không chính xác. Vật chất sống, lớp vỏ khoáng và chất hữu cơ phối hợp với nhau theo những cách đặc biệt."
+    },
+    {
+      "id": "l004",
+      "chapter": "c00",
+      "start": 47.62858333333333,
+      "end": 57.53572916666667,
+      "text": "Bí mật của nó liên quan trực tiếp đến môi trường sống. Từ lớp vảy mà mắt thường quan sát được đến hạt khoáng phải dùng kính hiển vi, câu chuyện dẫn chúng ta tới nơi vật chất từ trong lòng Trái Đất gặp nước biển."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 59.53572916666667,
+      "end": 71.39625,
+      "text": "Năm hai nghìn không trăm linh một, các nhà nghiên cứu phát hiện loại ốc mang vảy quanh chân tại vùng miệng phun Kai-rây trên sống núi giữa Ấn Độ Dương. Hai năm sau, một báo cáo trên tạp chí Science mô tả cấu trúc vảy chứa sulfua sắt đặc biệt."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 71.80877083333333,
+      "end": 82.61872916666667,
+      "text": "Mãi tới năm hai nghìn không trăm mười lăm, loài này mới được đặt tên khoa học chính thức. Phần tên loài có ý nghĩa là mang vảy. Việc mô tả chính thức đòi hỏi kiểm tra mẫu vật cũng như đối chiếu với các nhóm ốc có quan hệ họ hàng."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 83.03125,
+      "end": 92.57985416666666,
+      "text": "Ở Bảo tàng Đại học Tokyo có lưu một mẫu vật thuộc bộ mẫu dùng trong mô tả loài. Mẫu ốc ấy được lấy từ một vùng miệng phun ở phía tây nam Ấn Độ Dương, tại độ sâu hai nghìn bảy trăm tám mươi mét."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 92.992375,
+      "end": 104.39904166666666,
+      "text": "Ở độ sâu này, ánh nắng không còn cung cấp năng lượng cho hệ sinh thái như ở vùng mặt biển. Người quan sát phải dùng thiết bị lặn và nguồn sáng nhân tạo. Màu sắc trên ảnh vì thế cũng phụ thuộc vào nguồn chiếu sáng và quá trình xử lý hình ảnh."
+    },
+    {
+      "id": "l009",
+      "chapter": "c01",
+      "start": 104.8115625,
+      "end": 115.68702083333334,
+      "text": "Chớ nhầm độ sâu mà một mẫu vật được thu với giới hạn sống của toàn bộ loài. Mỗi chuyến khảo sát mới có thể bổ sung dữ liệu về địa điểm, môi trường và quần thể. Bản đồ đã biết không phải là một bản đồ đầy đủ của toàn đại dương."
+    },
+    {
+      "id": "l010",
+      "chapter": "c01",
+      "start": 116.09954166666667,
+      "end": 125.35041666666666,
+      "text": "Điểm thú vị không phải chỉ là tìm thấy một loài kỳ lạ. Mỗi mẫu vật trở thành một hồ sơ để kiểm tra cấu tạo, vật liệu và mối liên hệ giữa con vật với hóa học của những vùng biển sâu cụ thể."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 127.35041666666666,
+      "end": 137.35058333333333,
+      "text": "Quan sát tổng thể, cơ thể có nhiều đặc trưng của ốc chân bụng. Phía trên là vỏ cuộn bảo vệ cơ quan bên trong, phía dưới là bàn chân cơ có nhiệm vụ tiếp xúc với bề mặt đá. Phía trước có các phần phụ cảm giác."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 137.76310416666666,
+      "end": 148.27525,
+      "text": "Các vảy cứng xếp gối lên nhau ngoài vùng chân. Nghiên cứu hệ gen công bố năm hai nghìn không trăm hai mươi mô tả chúng là cấu trúc hữu cơ chứa chitin, tạo thành lớp áo vảy độc đáo bên cạnh chiếc vỏ canxi cacbonat."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 148.68777083333333,
+      "end": 158.98545833333333,
+      "text": "Vảy không phải những cái gai kim loại mọc rời rạc. Hãy hình dung nhiều chiếc ngói nhỏ gối lên nhau, có thể theo chuyển động của mô mềm ở bên dưới. Hình dạng và cách xếp cho phép một vùng mô mềm vẫn có lớp che phủ."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 159.39797916666666,
+      "end": 169.4734375,
+      "text": "Trong khi ốc thông thường có thể khép miệng vỏ bằng nắp, ở ốc chân vảy trưởng thành, cấu trúc nắp giảm phát triển. Theo Bảo tàng Đại học Tokyo, bàn chân mang vảy có thể xếp lại, lấp vùng mở của vỏ khi con vật thu người."
+    },
+    {
+      "id": "l015",
+      "chapter": "c02",
+      "start": 169.88595833333332,
+      "end": 179.95866666666666,
+      "text": "Nhưng không phải mọi đặc điểm đều được giải thích chỉ bằng một chức năng phòng vệ. Một cấu trúc có thể đáp ứng nhiều yêu cầu cùng lúc, hoặc mang dấu vết của một chức năng cổ mà môi trường ngày nay đã làm thay đổi."
+    },
+    {
+      "id": "l016",
+      "chapter": "c02",
+      "start": 180.3711875,
+      "end": 190.94485416666666,
+      "text": "Bản CGI đang trình bày một dạng vỏ sẫm và lớp vảy xếp đều để người xem dễ nhận ra. Số lượng vảy trong mô hình, kích thước các phần và nhịp râu không phải số đo của một mẫu thật. Đó là giới hạn của việc tái dựng."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 192.94485416666666,
+      "end": 203.53783333333334,
+      "text": "Vùng sống của ốc liên quan đến các khe nứt và miệng phun dưới đáy biển. Nước biển có thể thấm vào lớp đá sâu, nóng lên và tương tác với khoáng vật. Sau đó chất lưu quay trở lại đại dương, mang theo nhiều chất hòa tan."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 203.95035416666667,
+      "end": 214.1621875,
+      "text": "Khi chất lưu gặp nước biển lạnh hơn, các chất khoáng có thể kết tủa và tạo hình thành những ống, khối đá gồ ghề. Những cột hạt khoáng đi lên đôi khi có màu tối, bởi vậy người ta thường gọi là ống khói đen."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 214.57470833333332,
+      "end": 224.79127083333333,
+      "text": "Đây không phải một ngọn lửa đang cháy ở đáy biển. Cũng không có nghĩa là toàn bộ vùng xung quanh cùng có nhiệt độ cao như chất lưu ở ngay cửa phun. Nước lạnh và dòng nóng gặp nhau tạo nên một trường các điều kiện rất khác biệt."
+    },
+    {
+      "id": "l020",
+      "chapter": "c03",
+      "start": 225.20379166666666,
+      "end": 236.53941666666665,
+      "text": "Sinh vật có thể cư trú ở những vùng pha trộn phù hợp, nơi các chất cần thiết cho sự sống được cung cấp. Cân bằng giữa oxy từ nước biển và hợp chất lưu huỳnh từ chất lưu có vai trò quan trọng đối với các vi sinh vật hóa tổng hợp."
+    },
+    {
+      "id": "l021",
+      "chapter": "c03",
+      "start": 236.9519375,
+      "end": 247.9099375,
+      "text": "Một con ốc bò trên đá gần vùng phun không nhất thiết phải sống trực tiếp trong luồng chất lưu nóng nhất. Vì vậy trong cảnh minh họa, chúng ta đặt con vật cách xa vùng lõi của cột hạt khoáng. Cảnh này không mô phỏng nhiệt độ thực tế."
+    },
+    {
+      "id": "l022",
+      "chapter": "c03",
+      "start": 248.32245833333334,
+      "end": 258.91204166666665,
+      "text": "Môi trường đó còn thay đổi theo thời gian. Miệng phun có thể đổi hướng dòng hoặc ngừng hoạt động, trong khi các vùng mới có thể hình thành. Các cộng đồng sinh vật sống tại đây phụ thuộc vào cả hóa học lẫn cấu trúc địa chất."
+    },
+    {
+      "id": "l023",
+      "chapter": "c04",
+      "start": 260.91204166666665,
+      "end": 271.72520833333334,
+      "text": "Chiếc vỏ xoắn chứa một bí mật vật liệu. Nghiên cứu của Yao và cộng sự công bố trên tạp chí PNAS năm hai nghìn không trăm mười đã khảo sát cấu trúc vỏ của mẫu ốc từ vùng Kai-rây ở nhiều thang kích thước khác nhau."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 272.13772916666665,
+      "end": 282.57972916666665,
+      "text": "Nhóm nghiên cứu mô tả ba lớp. Bên ngoài là lớp khoáng giàu sulfua sắt. Ở giữa là một lớp hữu cơ dày có độ mềm lớn hơn, và bên trong là lớp vỏ khoáng chứa canxi. Đây không phải một tấm sắt nguyên khối."
+    },
+    {
+      "id": "l025",
+      "chapter": "c04",
+      "start": 282.99225,
+      "end": 293.66197916666664,
+      "text": "Các lớp này khác nhau về tính cơ học. Lớp ngoài dạng hạt có thể chịu biến dạng và làm tiêu hao một phần năng lượng khi bị ép. Lớp hữu cơ giữa hai vùng khoáng cứng có thể góp phần hạn chế việc truyền vết nứt vào sâu trong vỏ."
+    },
+    {
+      "id": "l026",
+      "chapter": "c04",
+      "start": 294.0745,
+      "end": 304.43779166666667,
+      "text": "Trong một vật liệu giòn, một vết nứt nhỏ có thể trở thành điểm yếu dẫn đến phá hủy lớn hơn. Nếu cấu trúc nhiều lớp đổi cách vết nứt lan truyền, nó có thể cải thiện khả năng chịu một số lực tác động cụ thể."
+    },
+    {
+      "id": "l027",
+      "chapter": "c04",
+      "start": 304.8503125,
+      "end": 315.42839583333335,
+      "text": "Nhóm nghiên cứu đã thử nghiệm vật liệu ở phòng thí nghiệm và dùng mô hình tính toán để khảo sát khả năng chống xuyên. Những kết quả đó không có nghĩa là vỏ không thể bị phá vỡ, cũng không chứng minh một cuộc tấn công cụ thể dưới biển."
+    },
+    {
+      "id": "l028",
+      "chapter": "c04",
+      "start": 315.84091666666666,
+      "end": 327.253,
+      "text": "Các hình cắt lớp trên màn chỉ giải thích nguyên lý. Độ dày được phóng đại để nhìn rõ khác biệt. Không nên đọc độ dày từ sơ đồ hay xem nó như ảnh kính hiển vi. Điều đáng chú ý là sự kết hợp nhiều loại vật liệu trong một cấu trúc sống."
+    },
+    {
+      "id": "l029",
+      "chapter": "c04",
+      "start": 327.66552083333335,
+      "end": 339.1430625,
+      "text": "Khi kỹ sư thiết kế vật liệu tổng hợp, họ cũng thường kết hợp các thành phần cứng và mềm vì mỗi vật liệu có ưu thế riêng. Vỏ ốc là một ví dụ để nghiên cứu, chứ chưa phải bằng chứng rằng nó giải quyết được mọi bài toán bảo vệ."
+    },
+    {
+      "id": "l030",
+      "chapter": "c05",
+      "start": 341.1430625,
+      "end": 352.32547916666664,
+      "text": "Nếu cấu trúc ngoài có sulfua sắt, liệu ốc có tự tạo ra sắt hay không? Sắt là một nguyên tố hóa học. Con vật không tạo ra nguyên tố ấy từ hư không; câu hỏi thực sự là nó điều khiển quá trình khoáng hóa như thế nào."
+    },
+    {
+      "id": "l031",
+      "chapter": "c05",
+      "start": 352.738,
+      "end": 364.366875,
+      "text": "Một công trình của Okada và cộng sự năm hai nghìn không trăm mười chín đã khảo sát những chiếc vảy đen ở cấp độ rất nhỏ bằng kính hiển vi và phân tích đồng vị lưu huỳnh. Các kết quả cung cấp bằng chứng về quá trình được sinh vật kiểm soát."
+    },
+    {
+      "id": "l032",
+      "chapter": "c05",
+      "start": 364.77939583333335,
+      "end": 375.967375,
+      "text": "Họ thấy các đường cấu trúc giàu lưu huỳnh trong vảy. Con ốc đưa các hợp chất lưu huỳnh vào cấu trúc của vảy, còn ion sắt từ chất lưu xung quanh có thể khuếch tán vào. Những thành phần gặp nhau và hình thành các hạt sulfua sắt."
+    },
+    {
+      "id": "l033",
+      "chapter": "c05",
+      "start": 376.3798958333333,
+      "end": 386.80716666666666,
+      "text": "Một phần thú vị của nghiên cứu là đưa vảy vốn nhạt màu, lấy từ quần thể khác, vào môi trường tự nhiên của ốc đen. Quá trình hình thành khoáng quan sát được giúp nhóm nghiên cứu đánh giá nguồn sắt đến từ môi trường bên ngoài."
+    },
+    {
+      "id": "l034",
+      "chapter": "c05",
+      "start": 387.2196875,
+      "end": 397.6664583333333,
+      "text": "Có thể hiểu đây là một nhà máy vật liệu ở cấp độ vi mô, nhưng phép so sánh chỉ mang ý nghĩa minh họa. Con ốc không nấu chảy kim loại, không luyện thép, cũng không tạo các lớp khoáng bằng phương pháp sản xuất của con người."
+    },
+    {
+      "id": "l035",
+      "chapter": "c05",
+      "start": 398.07897916666667,
+      "end": 409.3421041666667,
+      "text": "Nghiên cứu còn gợi ý liên hệ giữa việc tích lũy lưu huỳnh vào vảy và quá trình loại bỏ sản phẩm chuyển hóa của hệ vi khuẩn cộng sinh. Đây là lời giải thích sinh học có bằng chứng hỗ trợ, không phải mọi khía cạnh chức năng đã được xác định."
+    },
+    {
+      "id": "l036",
+      "chapter": "c05",
+      "start": 409.754625,
+      "end": 420.04077083333334,
+      "text": "Nhờ phân tích thành phần và đường đi của vật chất, các nhà khoa học phân biệt được một lớp khoáng tình cờ bám từ môi trường với một cấu trúc mà con vật góp phần điều khiển sự hình thành. Đây là điểm quan trọng của câu chuyện."
+    },
+    {
+      "id": "l037",
+      "chapter": "c06",
+      "start": 422.04077083333334,
+      "end": 432.31895833333334,
+      "text": "Nếu chỉ xem những bức ảnh của quần thể Kai-rây, người ta dễ nghĩ mọi ốc chân vảy đều phải có giáp đen. Nhưng những cuộc khảo sát ở các địa điểm khác trên Ấn Độ Dương đã đưa ra những hình dạng màu sắc khác biệt."
+    },
+    {
+      "id": "l038",
+      "chapter": "c06",
+      "start": 432.73147916666665,
+      "end": 443.84552083333335,
+      "text": "Các báo cáo ghi nhận ở Solitaire một dạng màu sáng hơn, vảy không mang lớp sulfua sắt đen giống quần thể Kai-rây. Tại vùng Longqi từng ghi nhận ốc có vỏ nâu và vảy sẫm. Phân tích được công bố cho thấy chúng thuộc cùng một loài."
+    },
+    {
+      "id": "l039",
+      "chapter": "c06",
+      "start": 444.25804166666666,
+      "end": 455.1521041666667,
+      "text": "Sự khác nhau này làm nổi bật vai trò của điều kiện hóa học tại chỗ. Không thể chỉ dựa vào một màu vỏ để kết luận ốc ở hai địa điểm là hai loài khác nhau. Những người nghiên cứu còn phải đối chiếu hình thái và dữ liệu di truyền."
+    },
+    {
+      "id": "l040",
+      "chapter": "c06",
+      "start": 455.564625,
+      "end": 466.90214583333335,
+      "text": "Một con ốc không có lớp phủ sắt đen vẫn có các cấu trúc vảy. Điều ấy cho thấy vảy và phần khoáng sắt không phải một thứ. Nền cấu trúc sinh học có thể hình thành ngay cả ở nơi điều kiện hóa học không tạo lớp khoáng như quần thể đen."
+    },
+    {
+      "id": "l041",
+      "chapter": "c06",
+      "start": 467.31466666666665,
+      "end": 477.161125,
+      "text": "Cảnh ba chiều hiện tại chọn đại diện sẫm màu. Các dạng màu khác được giải thích bằng sơ đồ, vì một thay đổi màu vật liệu đơn giản không đủ tái hiện chính xác toàn bộ ngoại hình của quần thể sống tại một địa phương cụ thể."
+    },
+    {
+      "id": "l042",
+      "chapter": "c06",
+      "start": 477.57364583333333,
+      "end": 487.270625,
+      "text": "Trong khoa học, những khác biệt tự nhiên giữa quần thể đôi khi là một thí nghiệm mà thiên nhiên đã tạo sẵn. So sánh chúng cho phép đặt câu hỏi về nguồn vật chất, chức năng của vảy và khả năng thích nghi của loài."
+    },
+    {
+      "id": "l043",
+      "chapter": "c07",
+      "start": 489.270625,
+      "end": 500.22235416666666,
+      "text": "Bộ giáp không phải sự thích nghi duy nhất. Như nhiều sinh vật sống quanh miệng phun, ốc chân vảy có một mối quan hệ chặt chẽ với vi khuẩn. Ở loài này, hệ vi khuẩn cộng sinh nằm bên trong cơ thể, trong một tuyến vùng thực quản."
+    },
+    {
+      "id": "l044",
+      "chapter": "c07",
+      "start": 500.634875,
+      "end": 510.859625,
+      "text": "Vi khuẩn sử dụng năng lượng từ các phản ứng hóa học liên quan đến hợp chất lưu huỳnh để tạo ra chất hữu cơ. Đây là hóa tổng hợp chứ không phải quang hợp. Không cần ánh nắng chiếu tới con vật để chu trình đó hoạt động."
+    },
+    {
+      "id": "l045",
+      "chapter": "c07",
+      "start": 511.27214583333335,
+      "end": 522.9802083333333,
+      "text": "Cơ thể ốc cung cấp môi trường và vận chuyển những chất cần thiết cho vi khuẩn. Đổi lại, con vật nhận được nguồn dinh dưỡng nhờ cộng sinh. Mối quan hệ ấy giúp giải thích việc tồn tại của một động vật lớn hơn vi sinh vật rất nhiều trong môi trường tối."
+    },
+    {
+      "id": "l046",
+      "chapter": "c07",
+      "start": 523.3927291666666,
+      "end": 534.1981875,
+      "text": "Nghiên cứu giải phẫu năm hai nghìn không trăm mười lăm của Chen và cộng sự đã sử dụng cắt mẫu và tái dựng ba chiều cấu trúc nội tạng. Hệ tiêu hóa của ốc tương đối giản lược, phù hợp với sự phụ thuộc dinh dưỡng vào vi khuẩn cộng sinh."
+    },
+    {
+      "id": "l047",
+      "chapter": "c07",
+      "start": 534.6107083333334,
+      "end": 545.0495208333333,
+      "text": "Điều này không đồng nghĩa mọi chuyển động của ốc đều nhằm hút nước miệng phun hay ăn khoáng vật. Vi khuẩn tham gia các phản ứng chuyển hóa, còn con ốc là một động vật có cơ quan, tế bào và các nhu cầu sinh lý riêng."
+    },
+    {
+      "id": "l048",
+      "chapter": "c07",
+      "start": 545.4620416666667,
+      "end": 556.7928541666666,
+      "text": "Nhờ cộng sinh, ranh giới giữa môi trường bên ngoài và quá trình dinh dưỡng bên trong cơ thể trở thành một câu hỏi rất thú vị. Một mạng lưới sống phối hợp với dòng chất lưu mang hóa năng, chứ không tách rời khỏi môi trường địa chất của nó."
+    },
+    {
+      "id": "l049",
+      "chapter": "c08",
+      "start": 558.7928541666666,
+      "end": 570.7702083333334,
+      "text": "Để vận chuyển chất tới vùng tuyến chứa vi khuẩn, cơ thể cần một cơ chế tuần hoàn hiệu quả. Trong nghiên cứu giải phẫu nói trên, các tác giả phát hiện mang rất lớn và hệ các khoang chứa dịch tuần hoàn phát triển khác thường so với nhiều ốc biển sâu tương tự."
+    },
+    {
+      "id": "l050",
+      "chapter": "c08",
+      "start": 571.1827291666667,
+      "end": 582.3731458333333,
+      "text": "Đặc biệt, nhóm nghiên cứu tái dựng phức hợp tim từ mô hình nội tạng. Trong mẫu khảo sát, phần tim gồm buồng nhận và buồng bơm chiếm xấp xỉ bốn phần trăm thể tích cơ thể. Con số này là tỷ lệ thể tích, không phải tỷ lệ khối lượng."
+    },
+    {
+      "id": "l051",
+      "chapter": "c08",
+      "start": 582.7856666666667,
+      "end": 596.1103333333333,
+      "text": "Các tác giả cho rằng hệ tuần hoàn phát triển có thể hỗ trợ đưa oxy và các chất cần thiết như sulfua tới cơ quan chứa vi khuẩn trong môi trường thiếu oxy tương đối. Cách diễn giải chức năng này dựa vào giải phẫu, chứ không phải quay được dòng dịch trong cơ thể sống."
+    },
+    {
+      "id": "l052",
+      "chapter": "c08",
+      "start": 596.5228541666667,
+      "end": 607.2574791666667,
+      "text": "Những sơ đồ trên màn chỉ thể hiện mối liên hệ chức năng: mang trao đổi khí, hệ tuần hoàn vận chuyển chất, và tuyến thực quản là nơi cộng sinh. Chúng không thể dùng để định vị chính xác từng cơ quan hoặc đo vận tốc tuần hoàn."
+    },
+    {
+      "id": "l053",
+      "chapter": "c08",
+      "start": 607.67,
+      "end": 618.6213541666667,
+      "text": "Điều thú vị nằm ở sự tương tác. Vật liệu bên ngoài liên hệ với hóa học lưu huỳnh; hệ cơ quan bên trong liên hệ với vi khuẩn; các dòng chất của môi trường cung cấp điều kiện cho cả hệ thống. Từng đặc trưng chỉ là một phần của bức tranh."
+    },
+    {
+      "id": "l054",
+      "chapter": "c08",
+      "start": 619.033875,
+      "end": 630.211375,
+      "text": "Nếu bỏ đi môi trường miệng phun, sẽ rất khó giải thích vì sao một con ốc có cấu trúc đặc biệt đến vậy. Không phải tất cả ốc biển sâu đều có tim hay hệ vảy giống thế, nên những kết luận này chỉ áp dụng cho loài được nghiên cứu."
+    },
+    {
+      "id": "l055",
+      "chapter": "c09",
+      "start": 632.211375,
+      "end": 643.5519583333333,
+      "text": "Sự thích nghi đặc biệt có cái giá của nó. Năm hai nghìn không trăm mười chín, ốc chân vảy được đưa vào Sách Đỏ IUCN ở mức nguy cấp. Đánh giá đó nêu nguy cơ đối với các sinh cảnh miệng phun do hoạt động khai khoáng biển sâu."
+    },
+    {
+      "id": "l056",
+      "chapter": "c09",
+      "start": 643.9644791666667,
+      "end": 654.4041666666667,
+      "text": "Nơi sống của loài gồm các điểm nhỏ trong một đại dương rất rộng. Tài liệu đánh giá khi ấy dựa vào một số địa điểm đã biết. Không nên coi số địa điểm của một đánh giá cũ là con số chắc chắn cho mọi cuộc khảo sát tương lai."
+    },
+    {
+      "id": "l057",
+      "chapter": "c09",
+      "start": 654.8166875,
+      "end": 665.7744375,
+      "text": "Việc tác động tới nền đá, chất lưu hoặc làm tăng trầm tích trong nước có thể ảnh hưởng đến sinh vật sống quanh miệng phun. Đối với một loài phụ thuộc vào môi trường đặc thù, việc mất sinh cảnh có thể là rủi ro lớn, dù lớp vỏ rất bền."
+    },
+    {
+      "id": "l058",
+      "chapter": "c09",
+      "start": 666.1869583333333,
+      "end": 677.8210208333334,
+      "text": "Chúng ta vẫn thiếu nhiều dữ liệu về sự phân tán ấu trùng, mối liên hệ giữa các quần thể và khả năng hồi phục sau một biến đổi sinh cảnh. Một danh sách những điều chưa biết không phải là bằng chứng cho sự tuyệt chủng hay khả năng phục hồi chắc chắn."
+    },
+    {
+      "id": "l059",
+      "chapter": "c09",
+      "start": 678.2335416666666,
+      "end": 690.540125,
+      "text": "Hành trình của ốc chân vảy cho ta một ví dụ đẹp về cách sự sống kết nối với địa chất. Các vảy có nền hữu cơ. Sắt từ chất lưu tham gia phản ứng với lưu huỳnh. Vi khuẩn cộng sinh cung cấp dinh dưỡng, và toàn bộ cơ thể thích nghi với môi trường."
+    },
+    {
+      "id": "l060",
+      "chapter": "c09",
+      "start": 690.9526458333333,
+      "end": 701.1562708333333,
+      "text": "Một chiếc vỏ đặc biệt không biến con vật thành sinh vật bất khả xâm phạm. Điều đáng kinh ngạc là sự phối hợp của nhiều cấu trúc nhỏ, nhiều phản ứng hóa học và một hệ sinh thái ở nơi tưởng như không thể có sự sống phong phú."
+    },
+    {
+      "id": "l061",
+      "chapter": "c09",
+      "start": 701.5687916666667,
+      "end": 712.0002083333334,
+      "text": "Những cảnh vừa xem là CGI và sơ đồ khoa học, không phải footage từ đáy biển. Các nghiên cứu gốc sẽ được ghi trong phần nguồn. Hãy tiếp tục khám phá cùng Bí Ẩn Đại Dương, bằng sự tò mò đi đôi với kiểm chứng."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 65.71962041000006,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "front0",
+      "source": "front0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "scale0",
+      "source": "scale0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "card_ident",
+      "source": "card_ident",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "shell0",
+      "source": "shell0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "habitat0",
+      "source": "habitat0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1756
+    },
+    {
+      "name": "chapter1",
+      "source": "habitat1",
+      "chapter": "c01",
+      "start_frame": 1756,
+      "end_frame": 1876
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c01",
+      "start_frame": 1876,
+      "end_frame": 2116
+    },
+    {
+      "name": "card_discovery",
+      "source": "card_discovery",
+      "chapter": "c01",
+      "start_frame": 2116,
+      "end_frame": 2356
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 2356,
+      "end_frame": 2596
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2596,
+      "end_frame": 2836
+    },
+    {
+      "name": "card_depth",
+      "source": "card_depth",
+      "chapter": "c01",
+      "start_frame": 2836,
+      "end_frame": 3076
+    },
+    {
+      "name": "top1",
+      "source": "top1",
+      "chapter": "c01",
+      "start_frame": 3076,
+      "end_frame": 3316
+    },
+    {
+      "name": "front1",
+      "source": "front1",
+      "chapter": "c01",
+      "start_frame": 3316,
+      "end_frame": 3556
+    },
+    {
+      "name": "habitat1",
+      "source": "habitat1",
+      "chapter": "c01",
+      "start_frame": 3556,
+      "end_frame": 3791
+    },
+    {
+      "name": "chapter2",
+      "source": "top2",
+      "chapter": "c02",
+      "start_frame": 3791,
+      "end_frame": 3911
+    },
+    {
+      "name": "scale1",
+      "source": "scale1",
+      "chapter": "c02",
+      "start_frame": 3911,
+      "end_frame": 4151
+    },
+    {
+      "name": "card_body",
+      "source": "card_body",
+      "chapter": "c02",
+      "start_frame": 4151,
+      "end_frame": 4391
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c02",
+      "start_frame": 4391,
+      "end_frame": 4631
+    },
+    {
+      "name": "front2",
+      "source": "front2",
+      "chapter": "c02",
+      "start_frame": 4631,
+      "end_frame": 4871
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c02",
+      "start_frame": 4871,
+      "end_frame": 5111
+    },
+    {
+      "name": "scale2",
+      "source": "scale2",
+      "chapter": "c02",
+      "start_frame": 5111,
+      "end_frame": 5351
+    },
+    {
+      "name": "card_fold",
+      "source": "card_fold",
+      "chapter": "c02",
+      "start_frame": 5351,
+      "end_frame": 5591
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c02",
+      "start_frame": 5591,
+      "end_frame": 5758
+    },
+    {
+      "name": "chapter3",
+      "source": "vent1",
+      "chapter": "c03",
+      "start_frame": 5758,
+      "end_frame": 5878
+    },
+    {
+      "name": "card_vent",
+      "source": "card_vent",
+      "chapter": "c03",
+      "start_frame": 5878,
+      "end_frame": 6118
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c03",
+      "start_frame": 6118,
+      "end_frame": 6358
+    },
+    {
+      "name": "diffuse0",
+      "source": "diffuse0",
+      "chapter": "c03",
+      "start_frame": 6358,
+      "end_frame": 6598
+    },
+    {
+      "name": "habitat2",
+      "source": "habitat2",
+      "chapter": "c03",
+      "start_frame": 6598,
+      "end_frame": 6838
+    },
+    {
+      "name": "vent3",
+      "source": "vent3",
+      "chapter": "c03",
+      "start_frame": 6838,
+      "end_frame": 7078
+    },
+    {
+      "name": "diffuse1",
+      "source": "diffuse1",
+      "chapter": "c03",
+      "start_frame": 7078,
+      "end_frame": 7318
+    },
+    {
+      "name": "card_flow",
+      "source": "card_flow",
+      "chapter": "c03",
+      "start_frame": 7318,
+      "end_frame": 7558
+    },
+    {
+      "name": "mat0",
+      "source": "mat0",
+      "chapter": "c03",
+      "start_frame": 7558,
+      "end_frame": 7797
+    },
+    {
+      "name": "chapter4",
+      "source": "shell2",
+      "chapter": "c04",
+      "start_frame": 7797,
+      "end_frame": 7917
+    },
+    {
+      "name": "card_layers",
+      "source": "card_layers",
+      "chapter": "c04",
+      "start_frame": 7917,
+      "end_frame": 8157
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c04",
+      "start_frame": 8157,
+      "end_frame": 8397
+    },
+    {
+      "name": "scale3",
+      "source": "scale3",
+      "chapter": "c04",
+      "start_frame": 8397,
+      "end_frame": 8637
+    },
+    {
+      "name": "card_mechanics",
+      "source": "card_mechanics",
+      "chapter": "c04",
+      "start_frame": 8637,
+      "end_frame": 8877
+    },
+    {
+      "name": "top3",
+      "source": "top3",
+      "chapter": "c04",
+      "start_frame": 8877,
+      "end_frame": 9117
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c04",
+      "start_frame": 9117,
+      "end_frame": 9357
+    },
+    {
+      "name": "front3",
+      "source": "front3",
+      "chapter": "c04",
+      "start_frame": 9357,
+      "end_frame": 9597
+    },
+    {
+      "name": "shell2",
+      "source": "shell2",
+      "chapter": "c04",
+      "start_frame": 9597,
+      "end_frame": 9837
+    },
+    {
+      "name": "card_layers",
+      "source": "card_layers",
+      "chapter": "c04",
+      "start_frame": 9837,
+      "end_frame": 10077
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c04",
+      "start_frame": 10077,
+      "end_frame": 10204
+    },
+    {
+      "name": "chapter5",
+      "source": "scale0",
+      "chapter": "c05",
+      "start_frame": 10204,
+      "end_frame": 10324
+    },
+    {
+      "name": "card_iron",
+      "source": "card_iron",
+      "chapter": "c05",
+      "start_frame": 10324,
+      "end_frame": 10564
+    },
+    {
+      "name": "diffuse2",
+      "source": "diffuse2",
+      "chapter": "c05",
+      "start_frame": 10564,
+      "end_frame": 10804
+    },
+    {
+      "name": "card_experiment",
+      "source": "card_experiment",
+      "chapter": "c05",
+      "start_frame": 10804,
+      "end_frame": 11044
+    },
+    {
+      "name": "scale1",
+      "source": "scale1",
+      "chapter": "c05",
+      "start_frame": 11044,
+      "end_frame": 11284
+    },
+    {
+      "name": "shell0",
+      "source": "shell0",
+      "chapter": "c05",
+      "start_frame": 11284,
+      "end_frame": 11524
+    },
+    {
+      "name": "mat1",
+      "source": "mat1",
+      "chapter": "c05",
+      "start_frame": 11524,
+      "end_frame": 11764
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c05",
+      "start_frame": 11764,
+      "end_frame": 12004
+    },
+    {
+      "name": "scale0",
+      "source": "scale0",
+      "chapter": "c05",
+      "start_frame": 12004,
+      "end_frame": 12244
+    },
+    {
+      "name": "card_iron",
+      "source": "card_iron",
+      "chapter": "c05",
+      "start_frame": 12244,
+      "end_frame": 12484
+    },
+    {
+      "name": "diffuse2",
+      "source": "diffuse2",
+      "chapter": "c05",
+      "start_frame": 12484,
+      "end_frame": 12631
+    },
+    {
+      "name": "chapter6",
+      "source": "side3",
+      "chapter": "c06",
+      "start_frame": 12631,
+      "end_frame": 12751
+    },
+    {
+      "name": "card_color",
+      "source": "card_color",
+      "chapter": "c06",
+      "start_frame": 12751,
+      "end_frame": 12991
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c06",
+      "start_frame": 12991,
+      "end_frame": 13231
+    },
+    {
+      "name": "card_compare",
+      "source": "card_compare",
+      "chapter": "c06",
+      "start_frame": 13231,
+      "end_frame": 13471
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c06",
+      "start_frame": 13471,
+      "end_frame": 13711
+    },
+    {
+      "name": "habitat3",
+      "source": "habitat3",
+      "chapter": "c06",
+      "start_frame": 13711,
+      "end_frame": 13951
+    },
+    {
+      "name": "scale2",
+      "source": "scale2",
+      "chapter": "c06",
+      "start_frame": 13951,
+      "end_frame": 14191
+    },
+    {
+      "name": "front0",
+      "source": "front0",
+      "chapter": "c06",
+      "start_frame": 14191,
+      "end_frame": 14431
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c06",
+      "start_frame": 14431,
+      "end_frame": 14648
+    },
+    {
+      "name": "chapter7",
+      "source": "mat2",
+      "chapter": "c07",
+      "start_frame": 14648,
+      "end_frame": 14768
+    },
+    {
+      "name": "card_symbiosis",
+      "source": "card_symbiosis",
+      "chapter": "c07",
+      "start_frame": 14768,
+      "end_frame": 15008
+    },
+    {
+      "name": "diffuse3",
+      "source": "diffuse3",
+      "chapter": "c07",
+      "start_frame": 15008,
+      "end_frame": 15248
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c07",
+      "start_frame": 15248,
+      "end_frame": 15488
+    },
+    {
+      "name": "card_chemo",
+      "source": "card_chemo",
+      "chapter": "c07",
+      "start_frame": 15488,
+      "end_frame": 15728
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c07",
+      "start_frame": 15728,
+      "end_frame": 15968
+    },
+    {
+      "name": "front1",
+      "source": "front1",
+      "chapter": "c07",
+      "start_frame": 15968,
+      "end_frame": 16208
+    },
+    {
+      "name": "mat3",
+      "source": "mat3",
+      "chapter": "c07",
+      "start_frame": 16208,
+      "end_frame": 16448
+    },
+    {
+      "name": "mat2",
+      "source": "mat2",
+      "chapter": "c07",
+      "start_frame": 16448,
+      "end_frame": 16674
+    },
+    {
+      "name": "card_symbiosis",
+      "source": "card_symbiosis",
+      "chapter": "c07",
+      "start_frame": 16674,
+      "end_frame": 16734
+    },
+    {
+      "name": "chapter8",
+      "source": "hero3",
+      "chapter": "c08",
+      "start_frame": 16734,
+      "end_frame": 16854
+    },
+    {
+      "name": "card_heart",
+      "source": "card_heart",
+      "chapter": "c08",
+      "start_frame": 16854,
+      "end_frame": 17094
+    },
+    {
+      "name": "shell2",
+      "source": "shell2",
+      "chapter": "c08",
+      "start_frame": 17094,
+      "end_frame": 17334
+    },
+    {
+      "name": "card_circulation",
+      "source": "card_circulation",
+      "chapter": "c08",
+      "start_frame": 17334,
+      "end_frame": 17574
+    },
+    {
+      "name": "top1",
+      "source": "top1",
+      "chapter": "c08",
+      "start_frame": 17574,
+      "end_frame": 17814
+    },
+    {
+      "name": "front2",
+      "source": "front2",
+      "chapter": "c08",
+      "start_frame": 17814,
+      "end_frame": 18054
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c08",
+      "start_frame": 18054,
+      "end_frame": 18294
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c08",
+      "start_frame": 18294,
+      "end_frame": 18534
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c08",
+      "start_frame": 18534,
+      "end_frame": 18774
+    },
+    {
+      "name": "card_heart",
+      "source": "card_heart",
+      "chapter": "c08",
+      "start_frame": 18774,
+      "end_frame": 18936
+    },
+    {
+      "name": "chapter9",
+      "source": "habitat0",
+      "chapter": "c09",
+      "start_frame": 18936,
+      "end_frame": 19056
+    },
+    {
+      "name": "card_conserve",
+      "source": "card_conserve",
+      "chapter": "c09",
+      "start_frame": 19056,
+      "end_frame": 19296
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c09",
+      "start_frame": 19296,
+      "end_frame": 19536
+    },
+    {
+      "name": "card_limits",
+      "source": "card_limits",
+      "chapter": "c09",
+      "start_frame": 19536,
+      "end_frame": 19776
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c09",
+      "start_frame": 19776,
+      "end_frame": 20016
+    },
+    {
+      "name": "front3",
+      "source": "front3",
+      "chapter": "c09",
+      "start_frame": 20016,
+      "end_frame": 20256
+    },
+    {
+      "name": "scale3",
+      "source": "scale3",
+      "chapter": "c09",
+      "start_frame": 20256,
+      "end_frame": 20496
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c09",
+      "start_frame": 20496,
+      "end_frame": 20736
+    },
+    {
+      "name": "top2",
+      "source": "top2",
+      "chapter": "c09",
+      "start_frame": 20736,
+      "end_frame": 20976
+    },
+    {
+      "name": "habitat0",
+      "source": "habitat0",
+      "chapter": "c09",
+      "start_frame": 20976,
+      "end_frame": 21216
+    },
+    {
+      "name": "card_conserve",
+      "source": "card_conserve",
+      "chapter": "c09",
+      "start_frame": 21216,
+      "end_frame": 21456
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c09",
+      "start_frame": 21456,
+      "end_frame": 21600
+    }
+  ],
+  "source_plates": [
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "top0",
+    "top1",
+    "top2",
+    "top3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "scale0",
+    "scale1",
+    "scale2",
+    "scale3",
+    "shell0",
+    "shell1",
+    "shell2",
+    "shell3",
+    "front0",
+    "front1",
+    "front2",
+    "front3",
+    "vent0",
+    "vent1",
+    "vent2",
+    "vent3",
+    "diffuse0",
+    "diffuse1",
+    "diffuse2",
+    "diffuse3",
+    "habitat0",
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "mat0",
+    "mat1",
+    "mat2",
+    "mat3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
