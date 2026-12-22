@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TÁI DỰNG CGI · bờ và bậc đá minh họa",
   "classification": "TÁI DỰNG CGI",
-  "version": "draft-qa-b3-r3",
+  "version": "draft-dot-20261222-shore-bench",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "kekova",
+    "shoreBench": true,
     "seed": 70530,
     "background": "#538c91",
     "colors": [

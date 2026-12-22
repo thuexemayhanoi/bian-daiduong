@@ -256,3 +256,7 @@
 ### 22/12/2026 · Nhánh Dot · BC013 Atlit Yam
 
 Thử bề mặt đá bớt phẳng và mềm mép riêng cho BC013, không thay bố cục hay nhãn CGI. Test bốn bối cảnh và 27 preset Ocean qua; đã xem ba góc và 24 khung máy thấp. [Trước/sau và giới hạn](assets/BC013.md). Giữ Chưa đạt: bóng nền cứng, lòng giếng còn phẳng và chưa kiểm chứng trong phim.
+
+### 22/12/2026 · Nhánh Dot · BC014 Kekova
+
+Hạ thềm trước sườn và bám đá vào nền tại tâm: 14/14 chân tường đọc được thay vì bị lấp. [Ảnh và 24 khung kiểm tra](assets/BC014.md); vẫn Chưa đạt do sườn và bậc còn thô, chưa tích hợp phim.

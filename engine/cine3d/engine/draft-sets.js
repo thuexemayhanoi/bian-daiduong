@@ -32,8 +32,8 @@ export function buildSetDraft(def) {
     const path=new T.CatmullRomCurve3(points.map(a=>new T.Vector3(...a)));
     return mesh(new T.TubeGeometry(path,Math.max(6,(points.length-1)*4),thick,5,false),c,0,0,0,1,1,1,g,light,opacity);
   }
-  function plane(c,base=-.3,g=root,fn=(x,z)=>.12*Math.sin(x*.3)*Math.sin(z*.39),size=68) {
-    const geo=new T.PlaneGeometry(size,size,40,40);geo.rotateX(-Math.PI/2);
+  function plane(c,base=-.3,g=root,fn=(x,z)=>.12*Math.sin(x*.3)*Math.sin(z*.39),size=68, divisions=40) {
+    const geo=new T.PlaneGeometry(size,size,divisions,divisions);geo.rotateX(-Math.PI/2);
     const a=geo.attributes.position;
     for(let i=0;i<a.count;i++)a.setY(i,fn(a.getX(i),a.getZ(i)));geo.computeVertexNormals();
     return mesh(geo,c,0,base,0,1,1,1,g);
@@ -166,8 +166,10 @@ export function buildSetDraft(def) {
   }
 
   if(archaeology.has(p)){
+    const shoreGravel=[];
     const geoVariation=['thonis','pavlopetri','baiae','port-royal','dwarka'].includes(p);
     const sediment=plane(tone(0),-.37,root,geoVariation?(x,z)=>.075*Math.sin(.42*z+.27*x)+.022*Math.sin(1.1*z)*Math.cos(.77*x):undefined);
+    if(p==='kekova')sediment.name='Kekova outer seabed';
     if(geoVariation){
       const a=sediment.geometry.attributes.position,rgb=new Float32Array(a.count*3);
       const low=new T.Color(tone(0)).multiplyScalar(.70),hi=new T.Color(tone(0)).lerp(new T.Color('#bfba9a'),.23), ink=new T.Color();
@@ -183,7 +185,11 @@ export function buildSetDraft(def) {
         if(Math.abs(x)<3&&Math.abs(z)<3)continue;
         rock(c,x,-.28+R()*.12,z,.83*s,.35*s,1.17*s);
       }
-    }else scatter(25,33,.53,-.14);
+    }else{
+      const start=root.children.length;
+      scatter(25,33,.53,-.14);
+      if(p==='kekova')shoreGravel.push(...root.children.slice(start));
+    }
     if(p==='thonis'){
       // BC008: reveal fragments instead of presenting a complete, asserted sanctuary plan.
       const masonry=['#7f734f','#776f61','#a28761','#877654','#9d906c'];
@@ -493,10 +499,38 @@ export function buildSetDraft(def) {
       }
       if(p==='kekova'){
         // One hillside with discontinuous cuts; not a free-standing stairway.
-        plane(tone(2),0,root,(x,z)=>{
+        const shelf=d.shoreBench===true;
+        const smooth=(a,b,v)=>T.MathUtils.smoothstep(v,a,b);
+        const bed=plane(tone(2),0,root,(x,z)=>{
           const axis=x-.08*z,amp=Math.max(0,1-Math.abs(z+3.5)/14);
-          return -.4+amp*3.6/(1+Math.exp(-1.4*(axis+2.0)))+.29*amp*Math.sin(.84*z+1.2*x);
-        },48);
+          const slope=-.4+amp*3.6/(1+Math.exp(-1.4*(axis+2.0)))+.29*amp*Math.sin(.84*z+1.2*x);
+          if(!shelf)return slope;
+          // Bench follows the coast, then tapers into intact uphill ground in the distance.
+          const offset=.28*Math.sin(z*.84)+.20*Math.sin(z*1.9);
+          const bank=smooth(-2.5,1,x+offset);
+          const rear=1-smooth(-9.2,-4.8,z);
+          const far=smooth(6.9,10.6,x+offset);
+          const rise=1-(1-rear)*(1-far);
+          const platform=-.29+bank*.17+.047*Math.sin(x*1.1+z*.52);
+          const strata=.085*rise*Math.sin(4.1*x+.8*z+Math.sin(z));
+          return T.MathUtils.lerp(platform,slope,rise)+strata;
+        },48,shelf?80:40);
+        bed.name='Kekova continuous hillside';
+        sediment.updateMatrixWorld(true);
+        for(const pebble of shoreGravel)pebble.name='Kekova shore gravel';
+        bed.updateMatrixWorld(true);
+        const bedRay=new T.Raycaster(undefined,undefined,0,10);
+        const yAt=(x,z)=>{
+          bedRay.ray.origin.set(x,5,z);
+          bedRay.ray.direction.set(0,-1,0);
+          return bedRay.intersectObjects([bed,sediment],false)[0]?.point.y??-.29;
+        };
+        const seatBounds=new T.Box3();
+        const seat=(obj,embed)=>{
+          seatBounds.setFromObject(obj,true);
+          obj.position.y+=yAt(obj.position.x,obj.position.z)-seatBounds.min.y-embed;
+        };
+        if(shelf)for(const pebble of shoreGravel)seat(pebble,.30*pebble.scale.y);
         for(let j=0;j<4;j++){
           const e=1.18+j*.56;
           for(let k=0;k<5;k++){
@@ -509,7 +543,12 @@ export function buildSetDraft(def) {
           b.rotation.y=.04+jitter(.07);
         }
         for(const [x,z,dx,dz,n] of [[-.22,.2,.72,.05,8],[3.9,.3,.04,.78,7],[4.9,-3.1,.72,.12,4]]){
-          for(let k=0;k<n;k++)if(k!==2&&k!==6)freshStone(x+dx*k,z+dz*k,-.18,.22+R()*.13,.74,.70,tone(1+k%2));
+          for(let k=0;k<n;k++)if(k!==2&&k!==6){
+            const wx=x+dx*k,wz=z+dz*k,h=.22+R()*.13;
+            const wall=freshStone(wx,wz,-.18,h,.74,.70,tone(1+k%2));
+            wall.name='Kekova low wall block';
+            if(shelf)seat(wall,.055);
+          }
         }
       }
       if(p==='yonaguni'){
