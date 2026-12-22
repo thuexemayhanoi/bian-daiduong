@@ -280,3 +280,7 @@ Gạch tường sứt nhẹ ở 119 vị trí và đặt 25 mảnh gạch rời 
 ### 22/12/2026 · Nhánh Dot · PT023 Amphora
 
 Thêm lòng trong, mặt đáy ngoài và biến thể nhẹ ở hai quai. [Ảnh và kiểm tra 16 tia qua miệng, 16 tia từ dưới](assets/PT023.md). Giữ Chưa đạt: chất gốm cận cảnh, tỷ lệ hiện vật và ghép phim chưa được xác nhận.
+
+### 22/12/2026 · Nhánh Dot · PT024 Tượng và cột đá
+
+Thay thanh nổi bằng rãnh lõm thật và căn đế ở tư thế trung tính. [Ảnh và 168 cặp đo](assets/PT024.md). Giữ Chưa đạt: tượng, ánh sáng và ghép phim chưa đủ.

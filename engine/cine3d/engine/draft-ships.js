@@ -579,17 +579,47 @@ function proceduralCeramic(g,finish){
   const ring=tor(g,mat('#885e43'),0,y,0,r,.004);ring.rotation.x=Math.PI/2;
  }
 }
-function submergedStoneProps(g){
+function submergedStoneProps(g,finish){
+ const carved=finish==='carved-drums';
+ const stoneFinish=carved?mat('#ffffff',.99,.01):null;
+ if(stoneFinish)stoneFinish.vertexColors=true;
+ const baseBounds=new T.Box3();
+ const seat=(assembly,plate)=>{
+  assembly.updateWorldMatrix(true,true);
+  baseBounds.setFromObject(plate,true);
+  assembly.position.y-=baseBounds.min.y;
+ };
+ function fluted(parent,r,y,top,i,j,tint){
+  const geo=new T.CylinderGeometry(r-.006,r,top-y,72,4),p=geo.attributes.position,colors=[];
+  const col=new T.Color(), warm=tint.color, darkShade=new T.Color('#72735f');
+  for(let k=0;k<p.count;k++){
+   const x=p.getX(k),z=p.getZ(k),h=p.getY(k),rr=Math.hypot(x,z),a=Math.atan2(x,z);
+   if(rr>.01){
+    const groove=(.5+.5*Math.cos(12*(a-j*.07)))**1.7;
+    const recess=.020*groove;
+    const erosion=.003*Math.sin(7*a+i*2.1)*Math.cos(15*h+j);
+    const gain=(rr-recess+erosion)/rr;
+    p.setXYZ(k,x*gain,h+.005*Math.sin(5*a+i)*Math.cos(7*h+j),z*gain);
+   }
+   const weather=.5+.5*Math.sin(5*a+i+19*h)*Math.cos(3*a-j-11*h);
+   col.copy(warm).lerp(darkShade,.16+.24*weather).toArray(colors,k*3);
+  }
+  geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));geo.computeVertexNormals();
+  const drum=mesh(parent,geo,stoneFinish,0,(y+top)/2,0);drum.name='PT024 recessed fluted drum';
+  return drum;
+ }
  const sand=mat('#b1b094',.97,.02),dark=mat('#5d6355',.97,.01),bleached=mat('#c9bc9a',.97,.01),weather=mat('#878775',.96,.01);
  const f=(n)=>Math.abs(Math.sin(n*91.218+12.03)*13151.2)%1;
  function col(x,z,h,j){
   const o=new T.Group();g.add(o);o.position.set(x,0,z);o.rotation.z=((j-1)*.061);
-  box(o,weather,0,.076,0,.43,.15,.43);
+  const base=box(o,weather,0,.076,0,.43,.15,.43);base.name='PT024 column plinth';
   tube(o,sand,[0,.14,0],[0,.194,0],.213,.192);
   for(let i=0;i<Math.ceil(h/.29);i++){
    const y=.20+i*.29, top=Math.min(y+.278,h);
    if(top<=y)break;
-   const r=.165-i*.004, drum=tube(o,i%3===1?weather:sand,[0,y,0],[.004*Math.sin(i),top,0],r,r-.006);
+   const r=.165-i*.004;
+   if(carved){fluted(o,r,y,top,i,j,i%3===1?weather:sand);continue;}
+   const drum=tube(o,i%3===1?weather:sand,[0,y,0],[.004*Math.sin(i),top,0],r,r-.006);
    if(!drum)continue;
    for(let k=0;k<12;k++){
     const a=k*Math.PI/6+j*.07,dx=Math.cos(a)*r*.96,dz=Math.sin(a)*r*.96;
@@ -602,11 +632,13 @@ function submergedStoneProps(g){
   }else{
    for(let i=0;i<4;i++)ell(o,weather,(f(i)-.5)*.16,h-.035,(f(i+3)-.5)*.18,.11,.060,.10);
   }
+  if(carved)seat(o,base);
  }
  col(-.56,.08,1.53,0);col(.62,.03,1.08,1);col(.03,-.66,1.70,2);
  // Generic worn stone figure with draped cloth; not an identified portrait.
  const b=new T.Group();g.add(b);b.position.set(-.43,0,.62);
- box(b,sand,0,.095,0,.34,.13,.31);
+ const statueBase=box(b,sand,0,.095,0,.34,.13,.31);statueBase.name='PT024 statue plinth';
+ if(carved)seat(b,statueBase);
  ell(b,bleached,0,.37,0,.133,.230,.094);
  ell(b,bleached,0,.594,.014,.102,.141,.085);
  tube(b,sand,[0,.67,.016],[0,.738,.020],.049,.045);
@@ -621,6 +653,7 @@ function submergedStoneProps(g){
   const x=(f(i*2)-.5)*1.68,z=(f(i*2+1)-.5)*1.54,sz=.075+f(i*4)*.16;
   const g0=new T.DodecahedronGeometry(sz,0),o=mesh(g,g0,i%4===0?dark:weather,x,.061,z);
   o.scale.set(1.16,.54,.82);o.rotation.set(i*.119,i*.27,i*.31);
+  if(carved)seat(o,o);
  }
 }
 function maritimeCurioProps(g){
@@ -661,7 +694,7 @@ function systems(g,d){
  if(d.id==='PT017'&&d.variant==='ocean-research-prop')return soundBuoyProps(g);
  if(d.id==='PT022'&&d.variant==='astronomic-display')return restoredDialDisplay(g);
  if(d.id==='PT023'&&d.variant==='wheel-clay')return proceduralCeramic(g,d.finish);
- if(d.id==='PT024'&&d.variant==='weathered-stone-set')return submergedStoneProps(g);
+ if(d.id==='PT024'&&d.variant==='weathered-stone-set')return submergedStoneProps(g,d.finish);
  if(d.id==='PT025'&&d.variant==='nautical-curio-set')return maritimeCurioProps(g);
  if(kind==='trieste'){
   ell(g,c.white,0,.1,0,.43,.44,1.73);
