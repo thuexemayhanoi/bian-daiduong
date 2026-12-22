@@ -1,0 +1,271 @@
+{
+  "id": "BD-L017",
+  "sequence": 21,
+  "title": "Cua Yeti và hệ sinh thái quanh miệng phun đáy biển",
+  "target_seconds": 600,
+  "voice": "Thiện Minh",
+  "assets": [
+    "SV017",
+    "BC006",
+    "DH001",
+    "DH002",
+    "DH005",
+    "DH006",
+    "DH007",
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT006"
+  ],
+  "source_resolution": "960x540 15fps upscale/repeat to 1080p30",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bộ càng phủ tơ giữa vực sâu",
+      "approx_start_seconds": 0,
+      "approx_end_seconds": 60,
+      "source_sequence": [
+        "hero0",
+        "claw0",
+        "vent0",
+        "hero1",
+        "habitat0",
+        "top0",
+        "card_ident"
+      ],
+      "narration_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c01",
+      "title": "Từ mẫu vật năm 2005",
+      "approx_start_seconds": 60,
+      "approx_end_seconds": 120,
+      "source_sequence": [
+        "habitat1",
+        "card_discovery",
+        "top1",
+        "side0",
+        "shell0",
+        "hero2",
+        "card_taxonomy"
+      ],
+      "narration_ids": [
+        "l004",
+        "l005",
+        "l006",
+        "l007",
+        "l008"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c02",
+      "title": "Hình thể của cua Yeti",
+      "approx_start_seconds": 120,
+      "approx_end_seconds": 180,
+      "source_sequence": [
+        "top2",
+        "card_body",
+        "side1",
+        "claw1",
+        "shell1",
+        "perch0",
+        "top3",
+        "card_size"
+      ],
+      "narration_ids": [
+        "l009",
+        "l010",
+        "l011",
+        "l012",
+        "l013",
+        "l014"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c03",
+      "title": "Một ống khói không có lửa",
+      "approx_start_seconds": 180,
+      "approx_end_seconds": 240,
+      "source_sequence": [
+        "vent1",
+        "card_vent",
+        "vent2",
+        "diffuse0",
+        "habitat2",
+        "vent3",
+        "diffuse1",
+        "card_flow"
+      ],
+      "narration_ids": [
+        "l015",
+        "l016",
+        "l017",
+        "l018",
+        "l019",
+        "l020"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c04",
+      "title": "Năng lượng không cần ánh nắng",
+      "approx_start_seconds": 240,
+      "approx_end_seconds": 300,
+      "source_sequence": [
+        "diffuse2",
+        "card_chemo",
+        "mat0",
+        "habitat3",
+        "mat1",
+        "diffuse3",
+        "card_ecosystem"
+      ],
+      "narration_ids": [
+        "l021",
+        "l022",
+        "l023",
+        "l024",
+        "l025",
+        "l026"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c05",
+      "title": "Trên những sợi tơ",
+      "approx_start_seconds": 300,
+      "approx_end_seconds": 360,
+      "source_sequence": [
+        "claw2",
+        "card_setae",
+        "claw3",
+        "shell2",
+        "hero3",
+        "perch1",
+        "card_bacteria"
+      ],
+      "narration_ids": [
+        "l027",
+        "l028",
+        "l029",
+        "l030",
+        "l031",
+        "l032"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c06",
+      "title": "Điệu múa của một loài họ hàng",
+      "approx_start_seconds": 360,
+      "approx_end_seconds": 420,
+      "source_sequence": [
+        "card_puravida",
+        "mat2",
+        "card_evidence",
+        "diffuse2",
+        "card_harvest",
+        "mat3",
+        "card_puravida"
+      ],
+      "narration_ids": [
+        "l033",
+        "l034",
+        "l035",
+        "l036",
+        "l037",
+        "l038"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c07",
+      "title": "Cua ở biển quanh Nam Cực",
+      "approx_start_seconds": 420,
+      "approx_end_seconds": 480,
+      "source_sequence": [
+        "card_tyleri",
+        "vent2",
+        "card_brood",
+        "diffuse1",
+        "card_compare",
+        "vent3",
+        "card_tyleri"
+      ],
+      "narration_ids": [
+        "l039",
+        "l040",
+        "l041",
+        "l042",
+        "l043",
+        "l044"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c08",
+      "title": "Những vùng sống không giống nhau",
+      "approx_start_seconds": 480,
+      "approx_end_seconds": 540,
+      "source_sequence": [
+        "habitat2",
+        "card_compare",
+        "perch2",
+        "diffuse3",
+        "card_foodweb",
+        "shell3",
+        "perch3"
+      ],
+      "narration_ids": [
+        "l045",
+        "l046",
+        "l047",
+        "l048",
+        "l049"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    },
+    {
+      "id": "c09",
+      "title": "Bí mật của bộ càng",
+      "approx_start_seconds": 540,
+      "approx_end_seconds": 600,
+      "source_sequence": [
+        "hero0",
+        "card_summary",
+        "claw0",
+        "top0",
+        "habitat0",
+        "card_sources",
+        "hero2",
+        "card_summary"
+      ],
+      "narration_ids": [
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054"
+      ],
+      "visual_note": "SV017 K. hirsuta-type or BC006 scene; chapter comparisons using labelled diagrams, not substituted species. Camera movement and subtle joint animation.",
+      "audio": "Thiện Minh / original synth BGM ducking / synthetic vent ambience"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "BD-L017",
+  "title": "Cua Yeti và hệ sinh thái quanh miệng phun đáy biển",
+  "voice": "Thiện Minh",
+  "status": "research crosschecked / editorial HOLD",
+  "chapters": {
+    "c00": "Bộ càng phủ tơ giữa vực sâu",
+    "c01": "Từ mẫu vật năm 2005",
+    "c02": "Hình thể của cua Yeti",
+    "c03": "Một ống khói không có lửa",
+    "c04": "Năng lượng không cần ánh nắng",
+    "c05": "Trên những sợi tơ",
+    "c06": "Điệu múa của một loài họ hàng",
+    "c07": "Cua ở biển quanh Nam Cực",
+    "c08": "Những vùng sống không giống nhau",
+    "c09": "Bí mật của bộ càng"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Dưới ánh đèn của tàu lặn, một sinh vật màu ngà hiện ra trên nền đá tối. Hai càng dài phủ một lớp tơ dày, trông như có bộ lông. Vì sao một động vật sống nơi không có nắng lại mang theo cấu trúc kỳ lạ ấy?",
+      "sub": "Dưới ánh đèn của tàu lặn, một sinh vật màu ngà hiện ra trên nền đá tối. Hai càng dài phủ một lớp tơ dày, trông như có bộ lông. Vì sao một động vật sống nơi không có nắng lại mang theo cấu trúc kỳ lạ ấy?"
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Người ta gọi nó là cua Yê-ti. Cái tên gợi nhớ tới sinh vật có lông trong truyền thuyết vùng núi tuyết. Nhưng cua Yê-ti là động vật có thật, thuộc họ Ki-oa-i-đê, không phải quái vật bí ẩn. Những cảnh chúng ta xem là minh họa ba chiều.",
+      "sub": "Người ta gọi nó là cua Yeti. Cái tên gợi nhớ tới sinh vật có lông trong truyền thuyết vùng núi tuyết. Nhưng cua Yeti là động vật có thật, thuộc họ Kiwaidae, không phải quái vật bí ẩn. Những cảnh chúng ta xem là minh họa ba chiều."
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Câu chuyện bắt đầu từ một loài được mô tả năm hai nghìn không trăm linh năm, Ki-oa hi-rsu-ta. Cấu trúc trên càng không phải lông như ở thú, và không có bằng chứng rằng nó dùng bộ tơ ấy để chống rét theo cách một chiếc áo lông giữ nhiệt.",
+      "sub": "Câu chuyện bắt đầu từ một loài được mô tả năm hai nghìn không trăm linh năm, Kiwa hirsuta. Cấu trúc trên càng không phải lông như ở thú, và không có bằng chứng rằng nó dùng bộ tơ ấy để chống rét theo cách một chiếc áo lông giữ nhiệt."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Để hiểu bí mật của bộ càng này, chúng ta cần nhìn rộng hơn bản thân con vật. Ngay trên nền đá biển sâu, nước lạnh gặp dòng nước giàu chất hòa tan thoát lên từ vỏ Trái Đất. Một hệ sinh thái có thể tồn tại quanh nơi tiếp xúc ấy.",
+      "sub": "Để hiểu bí mật của bộ càng này, chúng ta cần nhìn rộng hơn bản thân con vật. Ngay trên nền đá biển sâu, nước lạnh gặp dòng nước giàu chất hòa tan thoát lên từ vỏ Trái Đất. Một hệ sinh thái có thể tồn tại quanh nơi tiếp xúc ấy."
+    },
+    {
+      "id": "l004",
+      "ch": "c01",
+      "vo": "Theo công trình của Mắc-phơ-sơn, Giôn và Sê-gông-zắc, mẫu chuẩn của Ki-oa hi-rsu-ta được thu vào tháng ba năm hai nghìn không trăm linh năm, tại vùng miệng phun phía đông nam Thái Bình Dương. Địa điểm mang tên An-ni An-thil, trên hệ thống sống núi giữa đại dương.",
+      "sub": "Theo công trình của Macpherson, Jones và Segonzac, mẫu chuẩn của Kiwa hirsuta được thu vào tháng ba năm hai nghìn không trăm linh năm, tại vùng miệng phun phía đông nam Thái Bình Dương. Địa điểm mang tên Annie's Anthill, trên hệ thống sống núi giữa đại dương."
+    },
+    {
+      "id": "l005",
+      "ch": "c01",
+      "vo": "Tàu lặn An-vin đã thu mẫu ở độ sâu hai nghìn hai trăm hai mươi tám mét. Đó là độ sâu của mẫu chuẩn, không phải giới hạn phân bố duy nhất của giống cua. Nguồn sáng chúng ta dùng khi quan sát ở đây là ánh đèn nhân tạo.",
+      "sub": "Tàu lặn Alvin đã thu mẫu ở độ sâu hai nghìn hai trăm hai mươi tám mét. Đó là độ sâu của mẫu chuẩn, không phải giới hạn phân bố duy nhất của giống cua. Nguồn sáng chúng ta dùng khi quan sát ở đây là ánh đèn nhân tạo."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Nhóm nghiên cứu đo chiều dài mai mẫu đực là năm mươi tám phẩy sáu milimét, hoặc năm mươi mốt phẩy năm milimét nếu không tính phần mũi mai. Tổng chiều dài thân được ghi là tám mươi tám phẩy bốn milimét; các phép đo không bao gồm toàn bộ sải càng.",
+      "sub": "Nhóm nghiên cứu đo chiều dài mai mẫu đực là năm mươi tám phẩy sáu milimét, hoặc năm mươi mốt phẩy năm milimét nếu không tính phần mũi mai. Tổng chiều dài thân được ghi là tám mươi tám phẩy bốn milimét; các phép đo không bao gồm toàn bộ sải càng."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Tên hirsuta xuất phát từ từ chỉ vẻ nhiều lông trong tiếng La tinh. Các nhà phân loại không chỉ dựa vào ngoại hình này. Họ khảo sát chi tiết mai, chân, càng, phần bụng và các phần phụ để nhận biết một nhóm giáp xác khác biệt.",
+      "sub": "Tên hirsuta xuất phát từ từ chỉ vẻ nhiều lông trong tiếng La tinh. Các nhà phân loại không chỉ dựa vào ngoại hình này. Họ khảo sát chi tiết mai, chân, càng, phần bụng và các phần phụ để nhận biết một nhóm giáp xác khác biệt."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Ki-oa hi-rsu-ta được xếp trong nhóm giáp xác mười chân, phân nhóm A-nô-mu-ra, cùng nhánh rộng với các loài thường gọi là tôm hùm ngồi xổm. Vì thế tên thông dụng cua Yê-ti không có nghĩa đây là một loài cua thực thụ thuộc nhóm Bra-ki-u-ra.",
+      "sub": "Kiwa hirsuta được xếp trong nhóm giáp xác mười chân, phân nhóm Anomura, cùng nhánh rộng với các loài thường gọi là tôm hùm ngồi xổm. Vì thế tên thông dụng cua Yeti không có nghĩa đây là một loài cua thực thụ thuộc nhóm Brachyura."
+    },
+    {
+      "id": "l009",
+      "ch": "c02",
+      "vo": "Nhìn từ trên xuống, ta thấy phần mai kéo dài hơn chiều ngang, khác với kiểu thân bè rộng của nhiều loài cua ven bờ. Ở phía trước, đôi càng vươn dài, mỗi càng có hai ngón tạo nên bộ phận có thể khép lại.",
+      "sub": "Nhìn từ trên xuống, ta thấy phần mai kéo dài hơn chiều ngang, khác với kiểu thân bè rộng của nhiều loài cua ven bờ. Ở phía trước, đôi càng vươn dài, mỗi càng có hai ngón tạo nên bộ phận có thể khép lại."
+    },
+    {
+      "id": "l010",
+      "ch": "c02",
+      "vo": "Mai bao phủ phần đầu và ngực hợp nhất. Bụng phân đốt ở phía sau, cùng các phần phụ mà góc quay từ lưng có thể che khuất. Các chi nối với cơ thể bằng khớp, tạo khả năng gập, duỗi và thay đổi tư thế trên nền đá.",
+      "sub": "Mai bao phủ phần đầu và ngực hợp nhất. Bụng phân đốt ở phía sau, cùng các phần phụ mà góc quay từ lưng có thể che khuất. Các chi nối với cơ thể bằng khớp, tạo khả năng gập, duỗi và thay đổi tư thế trên nền đá."
+    },
+    {
+      "id": "l011",
+      "ch": "c02",
+      "vo": "Đôi chi đầu tiên mang càng lớn. Ba đôi chân tiếp theo đảm nhiệm phần lớn việc đi lại, còn đôi cuối cùng nhỏ và nằm khuất hơn. Điều đó giải thích vì sao đếm chân chỉ từ một bức ảnh dễ cho kết quả thiếu.",
+      "sub": "Đôi chi đầu tiên mang càng lớn. Ba đôi chân tiếp theo đảm nhiệm phần lớn việc đi lại, còn đôi cuối cùng nhỏ và nằm khuất hơn. Điều đó giải thích vì sao đếm chân chỉ từ một bức ảnh dễ cho kết quả thiếu."
+    },
+    {
+      "id": "l012",
+      "ch": "c02",
+      "vo": "Trong mô tả khoa học, bề mặt mai tương đối nhẵn và có rãnh phân vùng. Các gờ và rãnh ấy là thông tin nhận dạng, không chỉ là đồ trang trí. Ánh đèn chiếu nghiêng làm nổi rõ hình khối trên vật có màu nhạt.",
+      "sub": "Trong mô tả khoa học, bề mặt mai tương đối nhẵn và có rãnh phân vùng. Các gờ và rãnh ấy là thông tin nhận dạng, không chỉ là đồ trang trí. Ánh đèn chiếu nghiêng làm nổi rõ hình khối trên vật có màu nhạt."
+    },
+    {
+      "id": "l013",
+      "ch": "c02",
+      "vo": "Loài này có cơ quan mắt giảm phát triển, không có sắc tố thị giác rõ như nhiều giáp xác nước nông. Không nên vì thế mà kết luận nó không nhận biết môi trường. Giác quan hóa học và tiếp xúc vẫn là những khả năng quan trọng ở giáp xác.",
+      "sub": "Loài này có cơ quan mắt giảm phát triển, không có sắc tố thị giác rõ như nhiều giáp xác nước nông. Không nên vì thế mà kết luận nó không nhận biết môi trường. Giác quan hóa học và tiếp xúc vẫn là những khả năng quan trọng ở giáp xác."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Trên màn hình, các chân chỉ cử động nhẹ và càng thay đổi tư thế, minh họa các khớp của mẫu dựng. Không coi đây là phép đo tốc độ đi bộ, không gán một dáng đi cụ thể cho những quan sát chưa được ghi nhận đủ.",
+      "sub": "Trên màn hình, các chân chỉ cử động nhẹ và càng thay đổi tư thế, minh họa các khớp của mẫu dựng. Không coi đây là phép đo tốc độ đi bộ, không gán một dáng đi cụ thể cho những quan sát chưa được ghi nhận đủ."
+    },
+    {
+      "id": "l015",
+      "ch": "c03",
+      "vo": "Miệng phun thủy nhiệt là nơi nước biển đã biến đổi sau khi đi qua đá nóng dưới đáy biển thoát ngược lên. Quá trình này diễn ra ở những khu vực có hoạt động kiến tạo hoặc nguồn nhiệt trong vỏ đại dương.",
+      "sub": "Miệng phun thủy nhiệt là nơi nước biển đã biến đổi sau khi đi qua đá nóng dưới đáy biển thoát ngược lên. Quá trình này diễn ra ở những khu vực có hoạt động kiến tạo hoặc nguồn nhiệt trong vỏ đại dương."
+    },
+    {
+      "id": "l016",
+      "ch": "c03",
+      "vo": "Nước biển lạnh có thể chui xuống các khe nứt. Khi đi qua vùng nóng, nó tương tác với khoáng vật, thay đổi thành phần hóa học, rồi nổi lên. Nhiệt độ của dòng chảy và lượng chất hòa tan khác nhau giữa từng miệng phun.",
+      "sub": "Nước biển lạnh có thể chui xuống các khe nứt. Khi đi qua vùng nóng, nó tương tác với khoáng vật, thay đổi thành phần hóa học, rồi nổi lên. Nhiệt độ của dòng chảy và lượng chất hòa tan khác nhau giữa từng miệng phun."
+    },
+    {
+      "id": "l017",
+      "ch": "c03",
+      "vo": "Khi dòng nóng giàu chất kim loại gặp nước biển lạnh, một phần khoáng kết tủa thành hạt li ti. Hàng triệu hạt tạo thành cột màu sẫm như khói. Không có ngọn lửa hoặc khói cháy dưới nước trong cảnh chúng ta đang nhìn thấy.",
+      "sub": "Khi dòng nóng giàu chất kim loại gặp nước biển lạnh, một phần khoáng kết tủa thành hạt li ti. Hàng triệu hạt tạo thành cột màu sẫm như khói. Không có ngọn lửa hoặc khói cháy dưới nước trong cảnh chúng ta đang nhìn thấy."
+    },
+    {
+      "id": "l018",
+      "ch": "c03",
+      "vo": "Khoáng vật lắng đọng có thể bồi đắp thành ống hoặc gò không đều. Theo thời gian, đường dẫn thay đổi, có nơi bị tắc và có nơi mới mở. Cảnh ống phun trong phim là minh họa nguyên lý, không phải mô hình chính xác một địa điểm.",
+      "sub": "Khoáng vật lắng đọng có thể bồi đắp thành ống hoặc gò không đều. Theo thời gian, đường dẫn thay đổi, có nơi bị tắc và có nơi mới mở. Cảnh ống phun trong phim là minh họa nguyên lý, không phải mô hình chính xác một địa điểm."
+    },
+    {
+      "id": "l019",
+      "ch": "c03",
+      "vo": "Không phải mọi dòng phun đều trào qua ống rõ rệt. Có dòng khuếch tán ở nhiệt độ thấp hơn, chảy qua nhiều khe nhỏ sau khi được trộn với nước lạnh. Vùng như vậy có thể mang chất dinh dưỡng hóa học đến gần sinh vật đáy.",
+      "sub": "Không phải mọi dòng phun đều trào qua ống rõ rệt. Có dòng khuếch tán ở nhiệt độ thấp hơn, chảy qua nhiều khe nhỏ sau khi được trộn với nước lạnh. Vùng như vậy có thể mang chất dinh dưỡng hóa học đến gần sinh vật đáy."
+    },
+    {
+      "id": "l020",
+      "ch": "c03",
+      "vo": "Điểm quan trọng là không phải con vật nào cũng chịu được dòng nóng nhất. Quanh cùng một miệng phun có thể tồn tại nhiều vi môi trường khác nhau. Vị trí, tốc độ pha trộn và nhiệt độ quyết định khu vực nào thích hợp để động vật cư trú.",
+      "sub": "Điểm quan trọng là không phải con vật nào cũng chịu được dòng nóng nhất. Quanh cùng một miệng phun có thể tồn tại nhiều vi môi trường khác nhau. Vị trí, tốc độ pha trộn và nhiệt độ quyết định khu vực nào thích hợp để động vật cư trú."
+    },
+    {
+      "id": "l021",
+      "ch": "c04",
+      "vo": "Ở mặt biển, thực vật phù du và các sinh vật quang hợp sử dụng ánh sáng để tạo chất hữu cơ. Tại độ sâu như nơi thu mẫu Ki-oa hi-rsu-ta, ánh nắng không đủ cho một hệ quang hợp hoạt động tương tự.",
+      "sub": "Ở mặt biển, thực vật phù du và các sinh vật quang hợp sử dụng ánh sáng để tạo chất hữu cơ. Tại độ sâu như nơi thu mẫu Kiwa hirsuta, ánh nắng không đủ cho một hệ quang hợp hoạt động tương tự."
+    },
+    {
+      "id": "l022",
+      "ch": "c04",
+      "vo": "Tuy nhiên, một số vi sinh vật có thể khai thác năng lượng từ phản ứng hóa học. Chúng sử dụng các chất thích hợp, chẳng hạn hợp chất lưu huỳnh dạng khử, trong điều kiện có chất nhận điện tử và nguồn carbon cần thiết.",
+      "sub": "Tuy nhiên, một số vi sinh vật có thể khai thác năng lượng từ phản ứng hóa học. Chúng sử dụng các chất thích hợp, chẳng hạn hợp chất lưu huỳnh dạng khử, trong điều kiện có chất nhận điện tử và nguồn carbon cần thiết."
+    },
+    {
+      "id": "l023",
+      "ch": "c04",
+      "vo": "Quá trình tổng hợp chất hữu cơ bằng năng lượng hóa học được gọi là hóa tổng hợp. Đó là cách một phần đáng kể nguồn thức ăn ở miệng phun và vùng rò lạnh được tạo ra mà không cần ánh sáng ngay tại đáy.",
+      "sub": "Quá trình tổng hợp chất hữu cơ bằng năng lượng hóa học được gọi là hóa tổng hợp. Đó là cách một phần đáng kể nguồn thức ăn ở miệng phun và vùng rò lạnh được tạo ra mà không cần ánh sáng ngay tại đáy."
+    },
+    {
+      "id": "l024",
+      "ch": "c04",
+      "vo": "Không phải bản thân con cua trực tiếp biến lưu huỳnh thành mô cơ thể. Vi sinh vật mới thực hiện những chuyển hóa đặc biệt ấy. Năng lượng và vật chất có thể đi lên các bậc dinh dưỡng khi động vật sử dụng vi khuẩn hoặc sinh vật khác.",
+      "sub": "Không phải bản thân con cua trực tiếp biến lưu huỳnh thành mô cơ thể. Vi sinh vật mới thực hiện những chuyển hóa đặc biệt ấy. Năng lượng và vật chất có thể đi lên các bậc dinh dưỡng khi động vật sử dụng vi khuẩn hoặc sinh vật khác."
+    },
+    {
+      "id": "l025",
+      "ch": "c04",
+      "vo": "Trong các hệ sinh thái miệng phun, có những đàn giun ống khổng lồ, nhuyễn thể và giáp xác sử dụng nguồn dinh dưỡng trong những quan hệ khác nhau với vi sinh vật. Thành phần cộng đồng thay đổi theo đại dương và địa điểm, không phải một tổ hợp giống hệt ở khắp nơi.",
+      "sub": "Trong các hệ sinh thái miệng phun, có những đàn giun ống khổng lồ, nhuyễn thể và giáp xác sử dụng nguồn dinh dưỡng trong những quan hệ khác nhau với vi sinh vật. Thành phần cộng đồng thay đổi theo đại dương và địa điểm, không phải một tổ hợp giống hệt ở khắp nơi."
+    },
+    {
+      "id": "l026",
+      "ch": "c04",
+      "vo": "Khi thấy một mảng sáng màu trên nền đá, ta không thể xác định loài vi khuẩn chỉ qua màu. Mô hình ở đây minh họa một lớp vi sinh vật ở vùng chất lưu thoát ra, không mô phỏng thành phần hay mật độ được đo tại hiện trường.",
+      "sub": "Khi thấy một mảng sáng màu trên nền đá, ta không thể xác định loài vi khuẩn chỉ qua màu. Mô hình ở đây minh họa một lớp vi sinh vật ở vùng chất lưu thoát ra, không mô phỏng thành phần hay mật độ được đo tại hiện trường."
+    },
+    {
+      "id": "l027",
+      "ch": "c05",
+      "vo": "Hình ảnh nổi bật nhất của Ki-oa hi-rsu-ta nằm ở hàng tơ trên càng và chân. Loại cấu trúc này gọi là sê-tê, những phần phụ nhỏ thuộc lớp vỏ của động vật giáp xác, có nhiều hình dạng và có thể đảm nhận những chức năng khác nhau.",
+      "sub": "Hình ảnh nổi bật nhất của Kiwa hirsuta nằm ở hàng tơ trên càng và chân. Loại cấu trúc này gọi là setae, những phần phụ nhỏ thuộc lớp vỏ của động vật giáp xác, có nhiều hình dạng và có thể đảm nhận những chức năng khác nhau."
+    },
+    {
+      "id": "l028",
+      "ch": "c05",
+      "vo": "Một nghiên cứu của Gô-phre-đi và cộng sự công bố năm hai nghìn không trăm linh tám đã quan sát vi khuẩn liên kết với những sợi tơ trên mẫu Ki-oa hi-rsu-ta. Dưới kính hiển vi điện tử, các cụm vi khuẩn dạng sợi bám trên lớp ngoài chứa ki-tin.",
+      "sub": "Một nghiên cứu của Goffredi và cộng sự công bố năm hai nghìn không trăm linh tám đã quan sát vi khuẩn liên kết với những sợi tơ trên mẫu Kiwa hirsuta. Dưới kính hiển vi điện tử, các cụm vi khuẩn dạng sợi bám trên lớp ngoài chứa chitin."
+    },
+    {
+      "id": "l029",
+      "ch": "c05",
+      "vo": "Các phân tích phân tử cho thấy quần xã ấy gồm nhiều nhóm vi khuẩn khác nhau. Các nhà khoa học còn dùng phương pháp đánh dấu huỳnh quang để xác định sự hiện diện của một số vi khuẩn ngay trên tơ. Chỉ nhìn hình dáng bên ngoài không thể thay thế những kỹ thuật này.",
+      "sub": "Các phân tích phân tử cho thấy quần xã ấy gồm nhiều nhóm vi khuẩn khác nhau. Các nhà khoa học còn dùng phương pháp đánh dấu huỳnh quang để xác định sự hiện diện của một số vi khuẩn ngay trên tơ. Chỉ nhìn hình dáng bên ngoài không thể thay thế những kỹ thuật này."
+    },
+    {
+      "id": "l030",
+      "ch": "c05",
+      "vo": "Sợi tơ cung cấp bề mặt cho vi sinh vật bám. Nhưng nhìn thấy một quần xã vi khuẩn trên cơ thể cua không đủ để kết luận tất cả chúng đều là thức ăn. Có thể tồn tại nhiều quan hệ khác nhau giữa sinh vật chủ và vi sinh vật bám ngoài.",
+      "sub": "Sợi tơ cung cấp bề mặt cho vi sinh vật bám. Nhưng nhìn thấy một quần xã vi khuẩn trên cơ thể cua không đủ để kết luận tất cả chúng đều là thức ăn. Có thể tồn tại nhiều quan hệ khác nhau giữa sinh vật chủ và vi sinh vật bám ngoài."
+    },
+    {
+      "id": "l031",
+      "ch": "c05",
+      "vo": "Một số vi khuẩn ở môi trường giàu chất khử có thể tham gia chuyển hóa hóa học. Để biết chúng đóng góp như thế nào vào đời sống của cua, cần dữ liệu chức năng, dinh dưỡng và hành vi, không chỉ một danh sách các nhóm vi khuẩn.",
+      "sub": "Một số vi khuẩn ở môi trường giàu chất khử có thể tham gia chuyển hóa hóa học. Để biết chúng đóng góp như thế nào vào đời sống của cua, cần dữ liệu chức năng, dinh dưỡng và hành vi, không chỉ một danh sách các nhóm vi khuẩn."
+    },
+    {
+      "id": "l032",
+      "ch": "c05",
+      "vo": "Vì thế hình minh họa càng phủ tơ không phải một cảnh cua đang gieo giống hay thu hoạch. Câu hỏi về vai trò dinh dưỡng của các vi khuẩn trên Ki-oa hi-rsu-ta khác với chứng cứ mạnh hơn được tìm thấy ở một họ hàng của nó.",
+      "sub": "Vì thế hình minh họa càng phủ tơ không phải một cảnh cua đang gieo giống hay thu hoạch. Câu hỏi về vai trò dinh dưỡng của các vi khuẩn trên Kiwa hirsuta khác với chứng cứ mạnh hơn được tìm thấy ở một họ hàng của nó."
+    },
+    {
+      "id": "l033",
+      "ch": "c06",
+      "vo": "Năm hai nghìn không trăm linh sáu, nhóm nghiên cứu phát hiện một loài khác tại vùng rò mê-tan ngoài khơi Cốt-xta Ri-ca. Loài đó được mô tả năm hai nghìn không trăm mười một dưới tên Ki-oa pu-ra-vi-đa, không phải Ki-oa hi-rsu-ta ở Thái Bình Dương xa về phía nam.",
+      "sub": "Năm hai nghìn không trăm linh sáu, nhóm nghiên cứu phát hiện một loài khác tại vùng rò methane ngoài khơi Costa Rica. Loài đó được mô tả năm hai nghìn không trăm mười một dưới tên Kiwa puravida, không phải Kiwa hirsuta ở Thái Bình Dương xa về phía nam."
+    },
+    {
+      "id": "l034",
+      "ch": "c06",
+      "vo": "Mẫu của loài này được thu tại khu vực Mao-nd mười hai, ở độ sâu khoảng một nghìn đến một nghìn không trăm bốn mươi mét. Đây là vùng chất lưu rò từ nền đáy, không phải mọi dòng rò đều là một ống phun nóng.",
+      "sub": "Mẫu của loài này được thu tại khu vực Mound mười hai, ở độ sâu khoảng một nghìn đến một nghìn không trăm bốn mươi mét. Đây là vùng chất lưu rò từ nền đáy, không phải mọi dòng rò đều là một ống phun nóng."
+    },
+    {
+      "id": "l035",
+      "ch": "c06",
+      "vo": "Các nhà khoa học quan sát Ki-oa pu-ra-vi-đa đưa hai càng có vi khuẩn qua lại trong dòng chất lưu. Chuyển động nhịp nhàng ấy gợi ý rằng con vật có thể cải thiện mức tiếp xúc giữa các vi khuẩn trên tơ và nguồn chất cần cho chuyển hóa.",
+      "sub": "Các nhà khoa học quan sát Kiwa puravida đưa hai càng có vi khuẩn qua lại trong dòng chất lưu. Chuyển động nhịp nhàng ấy gợi ý rằng con vật có thể cải thiện mức tiếp xúc giữa các vi khuẩn trên tơ và nguồn chất cần cho chuyển hóa."
+    },
+    {
+      "id": "l036",
+      "ch": "c06",
+      "vo": "Họ còn quan sát cấu trúc dạng lược trên một phần phụ gần miệng của loài này, giúp gạt các vật bám khỏi tơ. Việc thu hoạch trực tiếp và hành vi đưa càng qua lại là hai mảnh ghép khác nhau của giả thuyết nuôi vi khuẩn.",
+      "sub": "Họ còn quan sát cấu trúc dạng lược trên một phần phụ gần miệng của loài này, giúp gạt các vật bám khỏi tơ. Việc thu hoạch trực tiếp và hành vi đưa càng qua lại là hai mảnh ghép khác nhau của giả thuyết nuôi vi khuẩn."
+    },
+    {
+      "id": "l037",
+      "ch": "c06",
+      "vo": "Các phép phân tích đồng vị carbon và thành phần axit béo trong mô cua cùng chỉ về nguồn thức ăn hóa tổng hợp. Sự tương đồng giữa các chất trong vi khuẩn trên tơ và mô cua là một trong những đường bằng chứng ủng hộ vi khuẩn là nguồn thức ăn chính.",
+      "sub": "Các phép phân tích đồng vị carbon và thành phần axit béo trong mô cua cùng chỉ về nguồn thức ăn hóa tổng hợp. Sự tương đồng giữa các chất trong vi khuẩn trên tơ và mô cua là một trong những đường bằng chứng ủng hộ vi khuẩn là nguồn thức ăn chính."
+    },
+    {
+      "id": "l038",
+      "ch": "c06",
+      "vo": "Hình ảnh sơ đồ chúng ta dùng cho Ki-oa pu-ra-vi-đa chỉ mô tả ý tưởng đó. Không đưa mô hình Ki-oa hi-rsu-ta vào rồi gọi nó là con đang nuôi vi khuẩn tại Cốt-xta Ri-ca. Dữ kiện của một loài không tự động áp dụng cho một loài khác.",
+      "sub": "Hình ảnh sơ đồ chúng ta dùng cho Kiwa puravida chỉ mô tả ý tưởng đó. Không đưa mô hình Kiwa hirsuta vào rồi gọi nó là con đang nuôi vi khuẩn tại Costa Rica. Dữ kiện của một loài không tự động áp dụng cho một loài khác."
+    },
+    {
+      "id": "l039",
+      "ch": "c07",
+      "vo": "Vùng biển phía nam còn có một trường hợp đáng chú ý. Ki-oa tai-lơ-ri được mô tả năm hai nghìn không trăm mười lăm từ hai khu vực miệng phun trên sống núi Ít Xcô-ti-a. Loài này sống gần nơi chất lưu ấm hơn thoát ra.",
+      "sub": "Vùng biển phía nam còn có một trường hợp đáng chú ý. Kiwa tyleri được mô tả năm hai nghìn không trăm mười lăm từ hai khu vực miệng phun trên sống núi East Scotia. Loài này sống gần nơi chất lưu ấm hơn thoát ra."
+    },
+    {
+      "id": "l040",
+      "ch": "c07",
+      "vo": "Nghiên cứu của Tha-tiê và cộng sự mô tả mai tương đối bè và các chân đi ngắn, chắc hơn ở những loài đã biết khi đó. Nhiều đám tơ nằm ở mặt bụng và mặt dưới các chi. Đây là cấu trúc khác với hình ảnh càng dài phủ tơ của Ki-oa hi-rsu-ta.",
+      "sub": "Nghiên cứu của Thatje và cộng sự mô tả mai tương đối bè và các chân đi ngắn, chắc hơn ở những loài đã biết khi đó. Nhiều đám tơ nằm ở mặt bụng và mặt dưới các chi. Đây là cấu trúc khác với hình ảnh càng dài phủ tơ của Kiwa hirsuta."
+    },
+    {
+      "id": "l041",
+      "ch": "c07",
+      "vo": "Ở nước biển lạnh quanh Nam Cực, việc các giáp xác mười chân dạng bò xuất hiện đông đúc là điều đáng nghiên cứu. Nước ấm tại miệng phun tạo ra một vùng sống thích hợp, nhưng cơ thể của cua vẫn bị giới hạn bởi các điều kiện nhiệt độ.",
+      "sub": "Ở nước biển lạnh quanh Nam Cực, việc các giáp xác mười chân dạng bò xuất hiện đông đúc là điều đáng nghiên cứu. Nước ấm tại miệng phun tạo ra một vùng sống thích hợp, nhưng cơ thể của cua vẫn bị giới hạn bởi các điều kiện nhiệt độ."
+    },
+    {
+      "id": "l042",
+      "ch": "c07",
+      "vo": "Ma-rơsh và cộng sự khảo sát sự phân bố, kích thước, giới tính và tình trạng phát triển sinh sản. Họ thấy những tập hợp cua đông gần nguồn chất lưu, trong khi con cái đang mang trứng thường nằm xa hơn khỏi vùng phun mạnh.",
+      "sub": "Marsh và cộng sự khảo sát sự phân bố, kích thước, giới tính và tình trạng phát triển sinh sản. Họ thấy những tập hợp cua đông gần nguồn chất lưu, trong khi con cái đang mang trứng thường nằm xa hơn khỏi vùng phun mạnh."
+    },
+    {
+      "id": "l043",
+      "ch": "c07",
+      "vo": "Ở vùng ngoại vi, trứng có thể tránh được những biến động nhiệt và hóa học gần miệng phun. Đổi lại, con mẹ phải đối mặt với nước lạnh hơn, ít thuận lợi cho hoạt động và nguồn dinh dưỡng hóa tổng hợp có thể hạn chế hơn.",
+      "sub": "Ở vùng ngoại vi, trứng có thể tránh được những biến động nhiệt và hóa học gần miệng phun. Đổi lại, con mẹ phải đối mặt với nước lạnh hơn, ít thuận lợi cho hoạt động và nguồn dinh dưỡng hóa tổng hợp có thể hạn chế hơn."
+    },
+    {
+      "id": "l044",
+      "ch": "c07",
+      "vo": "Sau khi ấu trùng được giải phóng, thế hệ tiếp theo cần tới một môi trường phù hợp để sinh trưởng. Mỗi miệng phun là một vùng sống không liên tục trong đại dương rộng. Việc kết nối giữa các quần thể là một bài toán sinh thái và tiến hóa.",
+      "sub": "Sau khi ấu trùng được giải phóng, thế hệ tiếp theo cần tới một môi trường phù hợp để sinh trưởng. Mỗi miệng phun là một vùng sống không liên tục trong đại dương rộng. Việc kết nối giữa các quần thể là một bài toán sinh thái và tiến hóa."
+    },
+    {
+      "id": "l045",
+      "ch": "c08",
+      "vo": "So sánh ba loài cho thấy tên cua Yê-ti không chỉ một kiểu sinh thái duy nhất. Ki-oa hi-rsu-ta ở ngoại vi miệng phun phía đông nam Thái Bình Dương, Ki-oa pu-ra-vi-đa ở vùng rò lạnh Cốt-xta Ri-ca, và Ki-oa tai-lơ-ri thích nghi với khu vực phun ấm ở biển phía nam.",
+      "sub": "So sánh ba loài cho thấy tên cua Yeti không chỉ một kiểu sinh thái duy nhất. Kiwa hirsuta ở ngoại vi miệng phun phía đông nam Thái Bình Dương, Kiwa puravida ở vùng rò lạnh Costa Rica, và Kiwa tyleri thích nghi với khu vực phun ấm ở biển phía nam."
+    },
+    {
+      "id": "l046",
+      "ch": "c08",
+      "vo": "Mỗi môi trường có đặc điểm dòng chảy, nồng độ chất hòa tan, nhiệt độ và khoảng cách tới nguồn hóa năng riêng. Các yếu tố đó thay đổi trên phạm vi rất nhỏ. Khoảng cách vài mét đôi khi có ý nghĩa rất lớn đối với một sinh vật nhỏ.",
+      "sub": "Mỗi môi trường có đặc điểm dòng chảy, nồng độ chất hòa tan, nhiệt độ và khoảng cách tới nguồn hóa năng riêng. Các yếu tố đó thay đổi trên phạm vi rất nhỏ. Khoảng cách vài mét đôi khi có ý nghĩa rất lớn đối với một sinh vật nhỏ."
+    },
+    {
+      "id": "l047",
+      "ch": "c08",
+      "vo": "Vì vậy, khi dựng cảnh một con cua đứng bên đá và nhìn xa về ống phun, không nên đưa nó thẳng vào cột chất lưu có nhiệt độ rất cao. Mô hình địa hình cho thấy vùng bên rìa, với dòng phun cách xa con vật.",
+      "sub": "Vì vậy, khi dựng cảnh một con cua đứng bên đá và nhìn xa về ống phun, không nên đưa nó thẳng vào cột chất lưu có nhiệt độ rất cao. Mô hình địa hình cho thấy vùng bên rìa, với dòng phun cách xa con vật."
+    },
+    {
+      "id": "l048",
+      "ch": "c08",
+      "vo": "Một bức tranh về hệ sinh thái còn phải tính đến vi sinh vật sống trong đá và nước, những động vật ăn vi sinh vật, động vật ăn mồi và các xác hữu cơ phân hủy. Các đường truyền năng lượng giao nhau thay vì tạo một chuỗi đơn giản tuyệt đối.",
+      "sub": "Một bức tranh về hệ sinh thái còn phải tính đến vi sinh vật sống trong đá và nước, những động vật ăn vi sinh vật, động vật ăn mồi và các xác hữu cơ phân hủy. Các đường truyền năng lượng giao nhau thay vì tạo một chuỗi đơn giản tuyệt đối."
+    },
+    {
+      "id": "l049",
+      "ch": "c08",
+      "vo": "Kết quả thu được tại một chuyến lặn hay một mẫu vật luôn có giới hạn. Những nơi như miệng phun lại có thể thay đổi theo thời gian. Vì thế một câu chuyện khoa học tốt phải chỉ rõ điều gì được thấy, điều gì suy ra và điều gì còn cần kiểm tra.",
+      "sub": "Kết quả thu được tại một chuyến lặn hay một mẫu vật luôn có giới hạn. Những nơi như miệng phun lại có thể thay đổi theo thời gian. Vì thế một câu chuyện khoa học tốt phải chỉ rõ điều gì được thấy, điều gì suy ra và điều gì còn cần kiểm tra."
+    },
+    {
+      "id": "l050",
+      "ch": "c09",
+      "vo": "Trở lại con Ki-oa hi-rsu-ta trên nền đá. Bộ càng đầy tơ không phải một lớp lông chống rét theo cách động vật có vú. Nó là phần cấu trúc cơ thể của giáp xác, đồng thời cung cấp bề mặt cho các quần xã vi khuẩn mà kính hiển vi đã xác nhận.",
+      "sub": "Trở lại con Kiwa hirsuta trên nền đá. Bộ càng đầy tơ không phải một lớp lông chống rét theo cách động vật có vú. Nó là phần cấu trúc cơ thể của giáp xác, đồng thời cung cấp bề mặt cho các quần xã vi khuẩn mà kính hiển vi đã xác nhận."
+    },
+    {
+      "id": "l051",
+      "ch": "c09",
+      "vo": "Ở loài họ hàng Ki-oa pu-ra-vi-đa, bằng chứng hành vi, giải phẫu và hóa học cùng hỗ trợ việc nuôi và sử dụng vi khuẩn làm thức ăn. Ở Ki-oa tai-lơ-ri, sự phân bố của con vật liên hệ sâu sắc với điều kiện nhiệt và nguồn năng lượng hóa học.",
+      "sub": "Ở loài họ hàng Kiwa puravida, bằng chứng hành vi, giải phẫu và hóa học cùng hỗ trợ việc nuôi và sử dụng vi khuẩn làm thức ăn. Ở Kiwa tyleri, sự phân bố của con vật liên hệ sâu sắc với điều kiện nhiệt và nguồn năng lượng hóa học."
+    },
+    {
+      "id": "l052",
+      "ch": "c09",
+      "vo": "Đó là một cách nhìn mới về biển sâu. Không chỉ có những con vật kỳ lạ riêng lẻ. Nơi nước thay đổi hóa học và nhiệt độ, một cộng đồng có thể được xây dựng từ các quan hệ giữa địa chất, vi sinh vật và động vật.",
+      "sub": "Đó là một cách nhìn mới về biển sâu. Không chỉ có những con vật kỳ lạ riêng lẻ. Nơi nước thay đổi hóa học và nhiệt độ, một cộng đồng có thể được xây dựng từ các quan hệ giữa địa chất, vi sinh vật và động vật."
+    },
+    {
+      "id": "l053",
+      "ch": "c09",
+      "vo": "Cảnh cuối này là tái dựng khoa học giản lược. Chúng ta chưa đo từng sợi tơ, từng dòng chất lưu hay chính xác chuyển động của cá thể Kiwa trong tự nhiên. Những tấm sơ đồ không thay thế các ảnh, mẫu vật và thí nghiệm gốc.",
+      "sub": "Cảnh cuối này là tái dựng khoa học giản lược. Chúng ta chưa đo từng sợi tơ, từng dòng chất lưu hay chính xác chuyển động của cá thể Kiwa trong tự nhiên. Những tấm sơ đồ không thay thế các ảnh, mẫu vật và thí nghiệm gốc."
+    },
+    {
+      "id": "l054",
+      "ch": "c09",
+      "vo": "Khi đại dương che khuất ánh sáng mặt trời, sự sống không nhất thiết biến mất. Nó tìm thấy những cách khác để khai thác năng lượng. Và bộ càng của cua Yê-ti nhắc chúng ta rằng những điều tưởng như kỳ dị đôi lúc chính là cánh cửa để hiểu một hệ sinh thái.",
+      "sub": "Khi đại dương che khuất ánh sáng mặt trời, sự sống không nhất thiết biến mất. Nó tìm thấy những cách khác để khai thác năng lượng. Và bộ càng của cua Yeti nhắc chúng ta rằng những điều tưởng như kỳ dị đôi lúc chính là cánh cửa để hiểu một hệ sinh thái."
+    }
+  ]
+}

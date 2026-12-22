@@ -1,1 +1,1 @@
-LOCK ACTIVE / sequence21 BD-L017 / lượt10/10. Atomic CAS acquired before research and render. No active prior jobs; only produce this film; 20/100 and batch05 0/5 until delivery verified. No MP4 in Drive/GitHub. After this run stop.
+LOCK ACTIVE / sequence21 / lượt10/10. Research, narration, storyboard, stage, CPU workflows ready. Push triggers only MKV/JPG and WAV/log intermediates. Await exact workflow runs; no duplicate render, no next film. 20/100 until delivery verified.
