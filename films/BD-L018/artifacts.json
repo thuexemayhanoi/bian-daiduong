@@ -1,0 +1,136 @@
+{
+  "runs": [
+    {
+      "id": 50985405903,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d74e83cbfc2aaea058d58aa3860bb278fdea05a0",
+      "started": "2026-12-22T05:55:50Z",
+      "updated": "2026-12-22T05:59:03Z",
+      "wall_seconds": 193
+    },
+    {
+      "id": 50985405907,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "d74e83cbfc2aaea058d58aa3860bb278fdea05a0",
+      "started": "2026-12-22T05:55:50Z",
+      "updated": "2026-12-22T05:59:06Z",
+      "wall_seconds": 196
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L018-scale",
+      "id": 17517265579,
+      "size": 14427905,
+      "digest": "sha256:0353ea8d081f7648b1bdcc42c8f26f4467a93f84b966279072278813bb3f430d",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-side",
+      "id": 17517180097,
+      "size": 14584424,
+      "digest": "sha256:1f0d4f68fbf9214bf8918469bdc4f1af7c9f82418a3bd6aecf7a54b4b0547fe7",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-diffuse",
+      "id": 17516558218,
+      "size": 10705378,
+      "digest": "sha256:32eb0784ce43e335b6fad8d0371586c2fb9abed870a5d834d5a744797d084812",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-top",
+      "id": 17516114996,
+      "size": 11662108,
+      "digest": "sha256:1ae8ce4f97d596972172a69e0173df6540c76c09b024bd720b7a23a830241941",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-front",
+      "id": 17516109203,
+      "size": 14294155,
+      "digest": "sha256:f72be3f49ea9998c87716aa062ffb90a5b0e20c3d5fb2af59e957b6834fa17da",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-mat",
+      "id": 17515969733,
+      "size": 11638333,
+      "digest": "sha256:d3174619e0646b5d16b05cb50e60a90c7d5a6fcbd76a71c7bc2e4a0a7cfa4eda",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-hero",
+      "id": 17515898356,
+      "size": 13172154,
+      "digest": "sha256:8f5c61abd7aba40c71dbe255ea9f984bd29907735bd6f0e67e1c80366961cb93",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-habitat",
+      "id": 17515809182,
+      "size": 12594448,
+      "digest": "sha256:24aa7721bcf527a77d1ddc2a24641ab7c8307bed6f973450cb0820392aa29759",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-shell",
+      "id": 17515488958,
+      "size": 13510393,
+      "digest": "sha256:e213dd332ea0c0d1ba9ae4ce5cbdccb9812d25733c55ed25797fe5c9504728b1",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-vent",
+      "id": 17515279608,
+      "size": 7316452,
+      "digest": "sha256:487792175913a22909d87baf615db29912d3644de8d7a0f2c70451638fe1039a",
+      "run": 50985405903,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-voice-0",
+      "id": 17516567173,
+      "size": 13110045,
+      "digest": "sha256:7a2dbaa0929b0ac64f90fe57b7a61b9a9069c4ba1f11f825820a41d1c46a8b41",
+      "run": 50985405907,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-voice-3",
+      "id": 17516498194,
+      "size": 14952338,
+      "digest": "sha256:56f6b4c713224a96b79d6c062bfa893a0ddba0301521a976d36c488f58ae1a7f",
+      "run": 50985405907,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-voice-2",
+      "id": 17516433208,
+      "size": 13571652,
+      "digest": "sha256:e885bf1e45ba440756d3e3e967a719e49f187fbc090701f6f0bf606f9b024c96",
+      "run": 50985405907,
+      "verified": true
+    },
+    {
+      "name": "BD-L018-voice-1",
+      "id": 17516362176,
+      "size": 14263874,
+      "digest": "sha256:160400b6f24eddaeae36626562974ef188ab628b89b2074fee92c064a6686d59",
+      "run": 50985405907,
+      "verified": true
+    }
+  ]
+}

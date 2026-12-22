@@ -14,7 +14,7 @@ def draw_diagram(kind):
  if kind=='diagram_history':
   title('PHÁT HIỆN → MÔ TẢ LOÀI')
   for i,(y,s) in enumerate([('2001','Phát hiện'),('2003','Báo cáo'),('2015','Đặt tên')]):
-   x=36+i*264;box(x,150,238,150,y+'\\n'+s); 
+   x=36+i*264;box(x,150,238,150,y+' '+s); 
    if i<2:arrow((x+238,225),(x+260,225))
  elif kind=='diagram_depth':
   title('MẪU VẬT B14 · 2.780 m')
@@ -71,7 +71,7 @@ def draw_diagram(kind):
   d.polygon([(85,280),(137,126),(195,126),(245,280)],fill='#454b4b',outline=b.GOLD,width=3)
   for i in range(30):
    x=165+math.sin(i*2.4)*(i*.6+5);y=126-i*2.4;d.ellipse((x-6,y-4,x+6,y+4),fill='#7d8e94')
-  arrow((166,354),(166,140));text(264,116,'Chất lưu',29,b.GOLD,True)
+  arrow((166,354),(166,140));text(240,104,'Chất lưu',29,b.GOLD,True)
   for x in [400,526,652]:arrow((x,78),(x,247),b.BLUE)
   text(398,263,'Nước biển',29,b.WHITE,True)
  elif kind=='diagram_conserve':
@@ -82,4 +82,7 @@ def draw_diagram(kind):
   title('NGHIÊN CỨU GỐC')
   for i,s in enumerate(['2010 · Yao et al.','2015 · Chen et al.','2019 · Okada et al.','2020 · Scaly-foot genome','2019/2020 · IUCN, Australian Museum']):text(48,78+61*i,s,30,b.WHITE,True)
  else:raise ValueError(kind)
- foot();return im
+ if kind=='diagram_heart':text(85,412,'Tỷ lệ thể tích gần đúng theo mẫu nghiên cứu',23,b.MUTED)
+ else:foot()
+ return im
+
