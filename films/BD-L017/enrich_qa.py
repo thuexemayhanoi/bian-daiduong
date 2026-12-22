@@ -17,6 +17,7 @@ q.update(status='TECHNICAL PASS / EDITORIAL HOLD',workflow_runs=a['runs'],
  render_worker_elapsed_sum_seconds=q['render_total_seconds'],
  artifacts_size_sha256_crc_verified=len(a['artifacts']),
  local_mix_measured=timing('mix.log'),local_edit_measured=timing('edit.log'),local_final_qa_measured=timing('final-qa.log'),
+ local_preencoded_clips=32,local_preencode_wall_seconds=None,local_preencode_comment='32 unaffected plates pre-encoded while vent correction ran; separate command wall/CPU timing not recorded; local_edit_measured excludes this phase.',
  raw_voice_pcm_nonsilent_lines=55,still_representative=dict(name=s.name,dimensions=[640,360],bytes=s.stat().st_size,sha256=hashlib.file_digest(s.open('rb'),'sha256').hexdigest()),
  thumbnail_source=(p/'thumb-source.txt').read_text().strip()+' at 2.0 s',sampled_visual_review=review,limitations=q['limitations']+' Subtitle timing proportional per narration segment; no full real-time playback or physical iPhone test; no editorial approval.')
 qpath.write_text(json.dumps(q,ensure_ascii=False,indent=2));print(json.dumps(q,ensure_ascii=False,indent=2))

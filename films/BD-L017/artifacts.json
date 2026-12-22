@@ -17,6 +17,15 @@
       "started": "2026-12-22T01:16:54Z",
       "updated": "2026-12-22T01:19:43Z",
       "wall_seconds": 169
+    },
+    "fix": {
+      "id": 50943916407,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "eb861d590f61c313c26e9ff7125b046932792119",
+      "started": "2026-12-22T01:22:07Z",
+      "updated": "2026-12-22T01:24:03Z",
+      "wall_seconds": 116
     }
   },
   "artifacts": [
@@ -131,7 +140,22 @@
       "digest": "sha256:8b127e9add3856bb4e9963018388e668c2d641125241848cae09144c8f84f676",
       "run": 50943088749,
       "verified": true
+    },
+    {
+      "name": "BD-L017-fix-habitat",
+      "id": 17499233401,
+      "size": 11980757,
+      "digest": "sha256:b7a8de4b2b626576d75f90fb8d62ae32377863719a067e8c8f5c39ae6ef5fc19",
+      "run": 50943916407,
+      "verified": true
+    },
+    {
+      "name": "BD-L017-fix-vent",
+      "id": 17498193384,
+      "size": 7392850,
+      "digest": "sha256:ffdd85e888f1687dba84bc6aa80ab2127083fe52c26d2b5234e423fb9300e981",
+      "run": 50943916407,
+      "verified": true
     }
-  ],
-  "note": "All ZIP size/SHA256/CRC verified, only MKV/JPG and WAV/log intermediates; no MP4."
+  ]
 }
