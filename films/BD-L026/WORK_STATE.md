@@ -6,3 +6,6 @@
 
 
 - Research verified Noè & Gómez-Pérez 2022 DOI 10.1016/j.cretres.2021.105122, Poropat et al. 2023 DOI 10.1080/03115518.2023.2228367 (holotype QM F1609, proposed neotype QM F18827, conflicting taxonomic referrals), Australian Museum 2026, Queensland Museum 2018, Muscutt 2017. Historic 8–10m / up to 11m estimates distinguished from 12.8m Harvard plaster mount and ongoing taxonomic dispute. 3049 Vietnamese space words (TTS), 48 segments, 12 chapters, 60 × 8s motion plates in 10 groups, SV041 nominal 9m preview, generalized Cretaceous sediment, 24 planned original cards. Voice CPU 4 partitions v3 Turbo Thiện Minh. Refreshed dependency setup uses Playwright --with-deps and conditional APT refresh as previous successful recovery. Push triggers unique film-29 workflows; no MP4 artifacts; no claim of completion. Lock retained.
+
+
+- Source 26fefd5ad5b0edbdd400bbfb6f560f0f833284f4 triggers narration 51075319222 and render 51075319002, both observed in_progress. 24 card designs (including original explainer diagrams), titles all one line, body bullets <=2 lines; post-production scripts conformed to 720s / 21600 frames, 195 kbps mobile video target + 80 kbps AAC, actual QA final required. Recovery instructions committed. No final MP4 or delivery; lock retained.
