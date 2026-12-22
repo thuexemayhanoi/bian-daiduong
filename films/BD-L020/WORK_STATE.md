@@ -8,3 +8,5 @@ Sequence 24, 660s, lô05. This is a preflight blocker checkpoint only; do not in
 
 ## Phim 24 — BD-L020 — IN_PROGRESS (lượt 04/10, 22/12/2026 ICT)
 - Recovered preflight from HEAD 0e81b06ddc72dad570a248783c387b1b25e48c74. Drive list/create-folder/upload tools available again; #23 exact 5/5 verified same names/sizes, batch folders #21–23 only; #24 Library search no exact result. Prior run #23 render/voice SUCCESS, 14/14 artifacts valid, QA TECHNICAL PASS / HOLD, 0 queued/in_progress. Matrix blob b2f6aeef26ab605acccefc44c67c7ffc09a47a59 (workbook opened with identical Git blob), delivery JSON #24 BD-L020 — Cá quỷ đen: Bí mật sinh sản dưới biển sâu, 660s. Current 23/100, lô05 3/5. Acquire atomic lock #24 before production; no MP4 yet. No #25, workbook/150 Shorts unchanged, no MP4 Drive/GitHub, no YouTube.
+
+- SOURCE_STARTED: crosschecked 13 source references, original Vietnamese script, 46 lines / 9 chapters. SV001 female, SV020 male, BC004 midwater, SV067 prey; 40 CPU MKV plates and four voice partitions triggered by this commit. No MP4 or completed QA yet; resume exact workflow at this source commit and verify actual artifacts. 
