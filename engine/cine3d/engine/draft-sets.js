@@ -271,6 +271,8 @@ export function buildSetDraft(def) {
     if(p==='baiae'){
       // BC010: generic geometric tessellation, chipped border; not the surviving Baiae mosaic pattern.
       const xdim=9.7,zdim=9.0, B=['#cdbb9b','#aea794','#736c66','#574d48','#ae896b'];
+      const bedded=d.mosaicStyle==='bedded-tesserae', bedTop=-.014;
+      if(bedded)sediment.name='BC010 ground';
       const tiles=[], co=new T.Color(), tmp=new T.Object3D();
       for(let iz=0;iz<51;iz++)for(let ix=0;ix<53;ix++){
         const x=(ix-26)*.182,z=(iz-25)*.176;
@@ -280,17 +282,34 @@ export function buildSetDraft(def) {
         const j=edge<2?3:edge===3?4:edge<5?2:r<.89?3:r<2.5&&(d<.28||r>2.25)?2:r<2.52?1:r<3.06?3:odd?1:0;
         tiles.push([x,z,j,.84+.24*R(),.05+jitter(.013),jitter(.045)]);
       }
-      // A thin irregular ground lip hides the clean platform thickness.
-      box('#817966',0,-.107,0,xdim,.186,zdim);
+      if(bedded){
+        // Continuous illustrative mortar bank, not a measured Baiae section.
+        // Keep the irregular boundary outside the outermost tesserae.
+        const outline=[[-4.91,-4.61],[-3.1,-4.55],[-1.7,-4.72],[.3,-4.61],
+          [2.22,-4.67],[3.16,-4.54],[4.96,-4.62],[4.98,-2.61],[4.88,-.8],
+          [5.07,1.65],[4.91,4.63],[3.32,4.56],[1.61,4.73],[-.83,4.6],
+          [-2.35,4.68],[-3.67,4.57],[-4.95,4.63],[-5.04,2.28],[-4.94,.20],[-5.07,-2.21]];
+        const shape=new T.Shape();
+        outline.forEach(([x,z],i)=>i?shape.lineTo(x,-z):shape.moveTo(x,-z));
+        shape.closePath();
+        const bed=new T.ExtrudeGeometry(shape,{depth:.64,steps:1,bevelEnabled:false});
+        bed.rotateX(-Math.PI/2);
+        const mortar=mesh(bed,'#7a7261',0,bedTop-.64,0);
+        mortar.name='BC010 mortar';
+      }else{
+        const mortar=box('#817966',0,-.107,0,xdim,.186,zdim);
+        mortar.name='BC010 mortar';
+        sediment.name='BC010 ground';
+      }
       for(let k=0;k<21;k++){
         const sa=k%2?1:-1,z=-4.7+k*.467;
         rock('#978b77',sa*(4.72+R()*.3),-.127,z,.17+R()*.21,.105+R()*.072,.14+R()*.22);
       }
       const tile=new T.InstancedMesh(boxGeo, new T.MeshStandardMaterial({color:'#ffffff',roughness:.83}),tiles.length);
       for(let i=0;i<tiles.length;i++){
-        const [x,z,j,r,y,r0]=tiles[i];tmp.position.set(x,y,z);tmp.scale.set(.166,.029,.161);tmp.rotation.set(0,r0,0);tmp.updateMatrix();tile.setMatrixAt(i,tmp.matrix);tile.setColorAt(i,co.set(B[j]).multiplyScalar(r));
+        const [x,z,j,r,y,r0]=tiles[i];const sit=bedded?bedTop+.029*.5-.007+(y-.05)*.32:y;tmp.position.set(x,sit,z);tmp.scale.set(.166,.029,.161);tmp.rotation.set(0,r0,0);tmp.updateMatrix();tile.setMatrixAt(i,tmp.matrix);tile.setColorAt(i,co.set(B[j]).multiplyScalar(r));
       }
-      tile.receiveShadow=true;root.add(tile);
+      tile.name='BC010 tesserae';tile.receiveShadow=true;root.add(tile);
       for(const [x,z,h] of [[-5,-4.8,2.9],[5,-4,2.6],[-4.9,3.5,.94],[4.96,4.7,3.2]])column(x,z,.28,h,'#a99e91','fluted');
       arch(0,-4.6,2.02,.73,1.3,'#a39a86');
       for(let i=0;i<22;i++){const x=jitter(13),z=jitter(13);if(Math.abs(x)<4.7&&Math.abs(z)<4.4)continue;rock(B[i%B.length],x,.07,z,.11+R()*.30,.07+R()*.17,.16+R()*.31);}

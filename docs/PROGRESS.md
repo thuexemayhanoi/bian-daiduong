@@ -243,3 +243,6 @@
 
 ### Dot 22/12, lượt 07:30 · BC009 chân đá
 - Đặt 254 viên tường và 48 viên lối đi vào nền lưới; tia tâm hở giảm 302 → 0/302, tất cả đỉnh vẫn lộ; giữ 25.568 tam giác/góc. Đã xem ba góc và hai dãy 24 khung. Hình đá, vật liệu và ghép phim chưa đạt. [Bằng chứng](assets/BC009.md). API trả phí 0.
+
+### Dot 22/12, lượt 08:30 · BC010 sàn khảm
+- Gắn 2.462 tessera vào nền vữa liên tục; hở tại tâm 2.462 → 0/2.462, đáy vữa hở 80 → 0/80 tia mẫu. Vẫn đủ tessera lộ mặt, 39.464 → 39.528 tam giác/góc. Xem ba góc và hai dãy 24 khung. Mép, vật liệu và ghép phim chưa đạt. [Bằng chứng](assets/BC010.md). API trả phí 0.

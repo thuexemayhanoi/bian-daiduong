@@ -4,11 +4,12 @@
   "builder": "set-draft",
   "label": "TÁI DỰNG CGI · không phải sơ đồ khai quật",
   "classification": "TÁI DỰNG CGI",
-  "version": "qa-3",
+  "version": "qa-dot-mortar-bed",
   "visualReview": "NOT_PASSED",
   "compiled_preview_only": true,
   "scene": {
     "profile": "baiae",
+    "mosaicStyle": "bedded-tesserae",
     "seed": 70142,
     "background": "#39717c",
     "colors": [
