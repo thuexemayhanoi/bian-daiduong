@@ -1,4 +1,4 @@
-# BD-L027 — IN_PROGRESS / LOCKED
+# BD-L027 — TECHNICAL PASS / EDITORIAL HOLD — RELEASED
 
 
 ## Phim #30 — BD-L027 — IN_PROGRESS / LOCKED (22/12/2026 ICT)
@@ -11,3 +11,30 @@
 - Both source workflows completed SUCCESS; all 14 intermediate archives individually size/SHA256/CRC verified, 60/60 MKV plates full-decoded (120 frames each 960x540p15 H.264); 180 sampled source stills reviewed, no anomalous black regions (max 1 luma<=19 pixel at downscaled 240x136). Wide shots deliberately small and some profile details partially cropped; four flippers evident in dorsal angle, neck gently curved; model not scientific reconstruction. All 48 WAV narration segments merged; raw 740.41s, tempo 1.013039x, conformed 192 cues and 780s audio -14.4 LUFS/-2.9 dBTP measured. Timeline simulation uses all 60 distinct CGI plates and all 24 original cards. Thumbnail selected tail2 at 2s. Local 780s edit, final MP4 QA and delivery in progress; do not restart source jobs; lock retained.
 
 - LOCAL MP4 QA COMPLETE; technical PASS / editorial HOLD, not delivered yet. Master 780s 176493884 bytes SHA256 ca8b983f35d85f3111fe72ed8983a34c53a79d1afa5b8a24ba612d923b03996a; mobile 780.01s (23400 frames = 780s video) 26028015 bytes SHA256 1a6a9f557f3e702a0282614395005c5252e2d1882abce25a803e0a27f6a573d6. Both full FFmpeg decode H.264/AAC-LC yuv420p 30fps faststart; master 1080p30 -14.4 LUFS/-2.9 dBTP; mobile 540p30 -14.1 LUFS/-1.7 dBTP. 192 SRT cues no overlap, text matches narration and mov_text; JPEG 1280x720 and representative still validated. 12 master stills, 12 mobile chapter openers, all 24 card midpoints sampled; readable. Source 540p15 upscale/repeat, CGI morphology and listening remain HOLD, no continuous playback/device test. 576.2s measured sum of plate elapsed, voice worker elapsed sum 432.823s, local edit real 339.494s, final QA real 56.807s. Paid API USD0, Actions billing unknown. Persist ONLY 2 MP4 Library and five exact sidecars Drive; release pending verified receipts; lô06 remains 4/5, 29/100 until delivery; no Matrix edit, no MP4 upload to Git/Drive.
+
+## BÀN GIAO #30 — BD-L027 — 22/12/2026 ICT — RELEASED
+- **Elasmosaurus: Chiếc cổ dài trong biển cổ đại — Matrix 13:00.** Master 780.000s; mobile container 780.010s, both 23400 frames/30 fps = exactly 780s video. Technical PASS / editorial HOLD, no publication. 60 verified CGI plates, 24 cards, 109 shots, 192 non-overlapping SRT cues. Source 540p15 upscale/repeat to master, not native. 7 scientific studies, voice VieNeu-TTS v3 Turbo Thiện Minh CPU; model/phonetic/listening/full playback/iPhone acceptance remain HOLD.
+- Library 2/2 verified by create receipt, exact names, sizes, distinct file IDs and post-save listing (provider SHA256 not available; local SHA256 checked, no repeat upload). Direct chat attachment not available; private Library link delivered to project owner only. Master `30-BD-L027-Elasmosaurus.mp4`: 176493884 bytes, SHA256 `ca8b983f35d85f3111fe72ed8983a34c53a79d1afa5b8a24ba612d923b03996a`, -14.4 LUFS, -2.9 dBTP. Mobile `30-BD-L027-Elasmosaurus-mobile.mp4`: 26028015 bytes, SHA256 `1a6a9f557f3e702a0282614395005c5252e2d1882abce25a803e0a27f6a573d6`, -14.1 LUFS, -1.7 dBTP. Both FFmpeg full decode PASS; H.264/AAC-LC yuv420p faststart. No MP4 in GitHub/Drive.
+- Drive exact 5/5 private sidecars (size and SHA256 remote match local; no new sharing):
+  - 30-BD-L027-QA.json — 6757 bytes, SHA256 `c5028c06792ae9c34b68234e9fc6878074ff58676c19d1930dc38472a9c0535c`.
+  - 30-BD-L027-thumbnail.jpg — 108398 bytes, SHA256 `561f65bae8f3d98fc0712551c243ad54cc92c4ed68a6eebfe4467f53a57e6f3e`.
+  - 30-BD-L027.vi.srt — 25303 bytes, SHA256 `59197285833927aba2ecbd867f0a4112dd8ca08e5292e25f8b8bf12ac7d4810b`.
+  - 30-BD-L027-SEO.json — 3072 bytes, SHA256 `5b5a03e5d2bbf731c868140074d4941db8a51da5a42eb0935be12877e7042450`.
+  - 30-BD-L027-SEO.txt — 1915 bytes, SHA256 `82623e622172700db37778796d73a0cff6f0da2466bfce1cb4175ece1de3dce5`.
+- Measured source plate elapsed sum 576.2s (9.60 min), not CPU-core/workflow wall time; voice worker elapsed sum 432.823s; local preencode cards real 23.921s, mix 58.174s, edit 339.494s, final QA 56.807s. USD0 paid API, actual Actions billing unavailable. Source runs 51088061897/51088062077 both SUCCESS and 14 verified intermediate archives. No active jobs.
+- QA evidence `films/BD-L027/master-qa.json`, `docs/qa/BD-L027.md`; research `research/BD-L027.md`, storyboard, source and recovery guide committed. Do not rerender unless explicit recovery request.
+
+### Lô giao 06 — đủ 5/5 thực tế (58:00 / 58:00)
+| # | Matrix ID | Time | Master/mobile bytes | Elapsed render seconds | QA |
+|---:|---|---:|---:|---:|---|
+| 26 | BD-L023 | 15:00 | 227540879 / 27889597 | 748.9 | PASS / HOLD |
+| 27 | BD-L024 | 8:00 | 135148977 / 19991108 | 827.5 | PASS / HOLD |
+| 28 | BD-L025 | 10:00 | 151419277 / 24978617 | 525.7 | PASS / HOLD |
+| 29 | BD-L026 | 12:00 | 187471566 / 25916806 | 657.3 | PASS / HOLD |
+| 30 | BD-L027 | 13:00 | 176493884 / 26028015 | 576.2 | PASS / HOLD |
+- 10 MP4 Library checked; 25/25 exact private Drive sidecars checked; no MP4 uploaded to GitHub or Drive. No publishing or D7/D14 metrics.
+- Workbook Matrix batch checkpoint updated only after all 5 delivered; rows 27–31 BD-L023–BD-L027 and QA sheet rows 42–45 + summary A2. Only sheet2.xml and sheet6.xml changed, all other ZIP members byte-identical including entire 150 Shorts XML, all existing styles, validation, sheet order, comments, tables unchanged. Openpyxl re-open PASS; SHA256 `ba17e79d0866c71635a78318cbe11e7e95124007855119659e1c3fddcc823ead`, 70184 bytes, Git blob `dcc10fb76a6eecd3152f5d7d94b3141c1230aa61`. Total elapsed plate 3335.6s (55.59 min), USD0 paid API.
+
+### CHECKPOINT mới nhất — dừng đợt 10 lượt
+- **30/100 phim dài đã bàn giao kỹ thuật, lô01–06 5/5, tổng thời lượng thực tế 342:28,3.** Đợt 22–31 đã đến lượt 10/10, giao 9 phim #22–30 / 103:00; lịch có một lượt lỗi/không giao phim mới, chưa đạt tối đa 31/100. Không tự gia hạn hay bù lượt. Không tự nhận model/mức suy luận chưa xác minh. Production lock #30 RELEASED; không còn bước thiếu về bàn giao kỹ thuật, editorial HOLD.
+- **Phim tiếp theo theo JSON: #31 BD-L028 — Shonisaurus: Thằn lằn cá khổng lồ kỷ Tam Điệp, 11 phút, lô giao 07 (0/5).** Chưa mở phim #31, chưa tạo source/workflow/lock mới; chờ lệnh mới từ Tổng Thống. Không làm phim #32. Giữ 150 Shorts nguyên vẹn; không tự xuất bản.

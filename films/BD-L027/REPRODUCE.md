@@ -16,3 +16,5 @@ python films/BD-L027/finish_metadata.py
 python films/BD-L027/make_qa_doc.py
 ```
 CPU FFmpeg / ffprobe / numpy / scipy / Pillow / DejaVu fonts. 960x540 15fps motion, upscale/repeated frames 1080p30, 780s/23400 frames. Reuse files by hash/name; Library 2 MP4 and Drive exactly five private sidecars verified before release. No publication; editorial HOLD. When all five lô06 delivered, update only rows BD-L023–027 and QA checkpoint, preserve other workbook sheets and styles/validation.
+
+Completed; #30 delivered and lock released. Check exact Library names and Drive 5 sidecars before any authorized recovery; never rerender if delivery already exists. Artifacts manifest and accepted.json provide verified intermediate archive SHA256s, run IDs, and selected plates. Matrix verification in matrix-verification.json. Do not open #31 without new authorization.

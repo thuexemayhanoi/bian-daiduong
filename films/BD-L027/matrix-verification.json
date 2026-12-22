@@ -1,0 +1,13 @@
+{
+  "only_zip_parts_changed": [
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet6.xml"
+  ],
+  "shorts_xml_unchanged": true,
+  "validation_and_existing_styles_unchanged": true,
+  "workbook_opens": true,
+  "batch6_seconds": 3480,
+  "render_elapsed_sum_seconds": 3335.6,
+  "sha256": "ba17e79d0866c71635a78318cbe11e7e95124007855119659e1c3fddcc823ead",
+  "bytes": 70184
+}
