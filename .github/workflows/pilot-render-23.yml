@@ -1,0 +1,58 @@
+name: BD-L019 lanternfish diel migration CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-23.yml','films/BD-L019/stage.html','films/BD-L019/render-plates.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L019-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: hero, shots: 'hero0 hero1 hero2 hero3'}
+          - {part: eye, shots: 'eye0 eye1 eye2 eye3'}
+          - {part: flank, shots: 'flank0 flank1 flank2 flank3'}
+          - {part: belly, shots: 'belly0 belly1 belly2 belly3'}
+          - {part: school, shots: 'school0 school1 school2 school3'}
+          - {part: up, shots: 'up0 up1 up2 up3'}
+          - {part: down, shots: 'down0 down1 down2 down3'}
+          - {part: night, shots: 'night0 night1 night2 night3'}
+          - {part: deep, shots: 'deep0 deep1 deep2 deep3'}
+          - {part: prey, shots: 'prey0 prey1 prey2 prey3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV019 and BC004 plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L019/render-plates.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L019-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
+

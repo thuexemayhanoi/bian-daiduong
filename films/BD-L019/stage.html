@@ -1,0 +1,76 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script><style>html,body{margin:0;background:#07151e;overflow:hidden}canvas{display:block}</style>
+<script type="module">
+import * as T from 'three';
+import {makeExtraMarine} from '/engine/cine3d/engine/asset-marine-library.js';
+import {oceanSet} from '/engine/cine3d/engine/ocean-sets.js';
+const def=await(await fetch('/engine/assets/SV019.json')).json(),preyDef=await(await fetch('/engine/assets/SV067.json')).json();
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(960,540);R.setPixelRatio(1);R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.13;document.body.append(R.domElement);
+const rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const modes={
+ hero:{a:1.32,d:3.65,y:.55,f:[0,0,-.08],n:1},
+ eye:{a:1.35,d:1.50,y:.19,f:[.10,.02,.65],n:1},
+ flank:{a:1.55,d:1.92,y:-.12,f:[.10,-.10,.10],n:1},
+ belly:{a:1.20,d:3.3,y:-1.72,f:[0,-.04,-.02],n:1},
+ school:{a:1.14,d:9.5,y:1.10,f:[0,0,0],n:7},
+ up:{a:1.44,d:9.4,y:.40,f:[0,0,0],n:7},
+ down:{a:1.36,d:9.4,y:.0,f:[0,0,0],n:7},
+ night:{a:1.30,d:7.9,y:1.55,f:[0,0,0],n:5},
+ deep:{a:1.25,d:4.6,y:.10,f:[0,0,-.06],n:1},
+ prey:{a:1.22,d:2.40,y:.24,f:[0,.31,0],n:0}
+};
+let scene,cam,env,rigs=[],preyRig,mode,variant,lights,phase,base;
+function init(m,v){
+ if(scene)scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)for(const a of Array.isArray(o.material)?o.material:[o.material])a.dispose()});
+ mode=m;variant=v;scene=new T.Scene();cam=new T.PerspectiveCamera(38,960/540,.025,250);
+ let r=rng(57101+v+Object.keys(modes).indexOf(m)*890), cfg=modes[m];
+ env=oceanSet('twilight_zone',{}, {seed:4391+v*100+Object.keys(modes).indexOf(m),waterFX:'basic',midwaterColumn:true});
+ scene.add(env.group);const bg=env.group.getObjectByName('twilight-diffuse-ambient');
+ const night=m==='night',deep=m==='deep',belly=m==='belly';
+ if(night||deep){const u=bg.material.uniforms;u.down.value.set('#010710');u.mid.value.set(night?'#082033':'#06101d');u.up.value.set(night?'#16465b':'#102639')}
+ scene.fog=new T.FogExp2(night?'#0b2232':deep?'#07121e':'#152d45',cfg.n>1?.050:.032);
+ // Artistic ROV-style illumination for close morphology. No direct sun disk or seabed in midwater.
+ let key=new T.DirectionalLight(0xc4e4f0,deep?.62:night?.95:1.55);key.position.set(3.8,2.4,3.5);scene.add(key);
+ let fill=new T.DirectionalLight(0x91c7d4,deep?.32:.64);fill.position.set(-3,1.0,2);scene.add(fill);
+ let rim=new T.DirectionalLight(0x79bdde,deep?.85:1.45);rim.position.set(-2,3,-4);scene.add(rim);
+ scene.add(new T.HemisphereLight(0x91bdcd,0x233348,deep?.28:.62));
+ if(belly){key.intensity=.43;fill.intensity=.26;rim.intensity=1.3;}
+ lights={key,fill,rim};
+ rigs=[];preyRig=null;
+ // Positions are display coordinates. Distances/time are compressed, not measured trajectories.
+ let grid=[[0,0,0],[-2.35,.84,-1.2],[2.55,-.92,-.95],[-.7,1.9,-2.5],[.9,-1.78,-2.9],[-2.5,-1.35,1.35],[2.4,1.35,1.15]];
+ for(let i=0;i<cfg.n;i++){
+   let rig=makeExtraMarine(def),root=new T.Group();root.add(rig.group);scene.add(root);
+   let count=0;rig.group.traverse(o=>{if(o.name==='photophore')count++});if(count!==20)throw Error('SV019 expected 20 stylized lamps, got '+count);
+   const scale=i===0?1:.72+r()*.26;root.scale.setScalar(scale);
+   let p=cfg.n===1?[0,0,0]:grid[i].map((n,k)=>n+(r()-.5)*.20);
+   // In a broad side view the Z-axis is horizontal on screen. Rotate all fish slightly, not as a synchronized wall.
+   rigs.push({rig,root,p,phi:r()*6.283,angle:(r()-.5)*.30+(v-1.5)*.11,scale});
+ }
+ if(m==='prey'){
+   preyRig=makeExtraMarine(preyDef);const g=preyRig.group;const a=g.getObjectByName('aggregate');if(a)g.remove(a);g.scale.setScalar(3.3);g.position.set(-.45,-.89,0);scene.add(g);
+ }
+}
+function frame(t){
+ const cfg=modes[mode],u=t/8,drift=(u-.5),m=mode;
+ env.update(t);
+ for(let i=0;i<rigs.length;i++){
+   const b=rigs[i],p=b.p,ph=b.phi,one=rigs.length===1;
+   b.rig.update(t+ph,'idle_swim');
+   const rise=m==='up'?1:m==='down'?-1:0;
+   // Up/down schematic, with tail oscillation and independent position offsets; heading follows travel direction.
+   const pitch=rise*-.32;
+   b.root.rotation.set(pitch+.015*Math.sin(t*1.4+ph),b.angle,.014*Math.cos(t*.7+ph));
+   b.root.position.set(p[0]+.075*Math.sin(t*.9+ph),p[1]+rise*drift*2.0+.043*Math.sin(t*1.6+ph),p[2]+(one?.18:1.24)*drift+.09*Math.cos(t*.55+ph));
+   if(m==='school'||m==='night')b.root.rotation.y=b.angle+.10*Math.sin(t*.7+ph);
+ }
+ if(preyRig)preyRig.update(t,'idle_swim');
+ let a=cfg.a+(variant-1.5)*.075+.12*Math.sin(.55+t*.30),d=cfg.d*(1+.045*Math.cos(t*.32+variant));
+ let focus=new T.Vector3(...cfg.f);
+ if(m==='up'||m==='down'){let sign=m==='up'?1:-1;focus.y=sign*drift*.95}
+ if(m==='prey'){focus.set(0,.27,.05)}
+ cam.position.set(focus.x+Math.sin(a)*d,focus.y+cfg.y+.12*Math.sin(t*.42+variant),focus.z+Math.cos(a)*d);
+ cam.lookAt(focus);
+ R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',.91).split(',')[1];
+}
+window.init=init;window.frame=frame;window.ready=true;
+</script></html>

@@ -1,0 +1,309 @@
+{
+  "id": "BD-L019",
+  "sequence": 23,
+  "title": "Cá đèn lồng và cuộc di cư thẳng đứng mỗi đêm",
+  "target_seconds": 780,
+  "voice": "Thiện Minh",
+  "assets": [
+    "SV019",
+    "SV067",
+    "BC004",
+    "DH002",
+    "DH005",
+    "DH006",
+    "DH007",
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT006"
+  ],
+  "source_resolution": "960x540 15fps upscale/repeat to 1080p30",
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Đàn cá đi đâu khi mặt trời lặn?",
+      "approx_start_seconds": 0,
+      "approx_end_seconds": 59.51,
+      "source_sequence": [
+        "up0",
+        "hero0",
+        "school0",
+        "card_ident",
+        "flank0",
+        "night0",
+        "school1",
+        "card_cycle",
+        "deep0",
+        "hero1"
+      ],
+      "narration_ids": [
+        "l000",
+        "l001",
+        "l002",
+        "l003",
+        "l004"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c01",
+      "title": "Một họ cá nhỏ trong biển khơi",
+      "approx_start_seconds": 59.51,
+      "approx_end_seconds": 132.85,
+      "source_sequence": [
+        "hero1",
+        "eye0",
+        "card_body",
+        "flank1",
+        "hero2",
+        "card_diversity",
+        "hero3",
+        "eye1",
+        "belly0",
+        "card_fin"
+      ],
+      "narration_ids": [
+        "l005",
+        "l006",
+        "l007",
+        "l008",
+        "l009",
+        "l010"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c02",
+      "title": "Sống giữa ánh sáng và bóng tối",
+      "approx_start_seconds": 132.85,
+      "approx_end_seconds": 208.4,
+      "source_sequence": [
+        "deep0",
+        "belly1",
+        "card_depth",
+        "eye2",
+        "deep1",
+        "card_light",
+        "hero0",
+        "deep2",
+        "card_eyes",
+        "night1"
+      ],
+      "narration_ids": [
+        "l011",
+        "l012",
+        "l013",
+        "l014",
+        "l015",
+        "l016"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c03",
+      "title": "Những chiếc đèn trên bụng",
+      "approx_start_seconds": 208.4,
+      "approx_end_seconds": 297.33,
+      "source_sequence": [
+        "flank2",
+        "belly2",
+        "card_photophore",
+        "eye3",
+        "card_counter",
+        "belly3",
+        "flank3",
+        "card_control",
+        "hero2",
+        "card_signals",
+        "deep3"
+      ],
+      "narration_ids": [
+        "l017",
+        "l018",
+        "l019",
+        "l020",
+        "l021",
+        "l022",
+        "l023"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c04",
+      "title": "Hoàng hôn, thời điểm đổi độ sâu",
+      "approx_start_seconds": 297.33,
+      "approx_end_seconds": 372.65,
+      "source_sequence": [
+        "up1",
+        "school2",
+        "card_cycle",
+        "up2",
+        "card_eddy",
+        "up3",
+        "card_eddy",
+        "school3",
+        "night2",
+        "card_time"
+      ],
+      "narration_ids": [
+        "l024",
+        "l025",
+        "l026",
+        "l027",
+        "l028",
+        "l029"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c05",
+      "title": "Bữa ăn dưới trời đêm",
+      "approx_start_seconds": 372.65,
+      "approx_end_seconds": 447.97,
+      "source_sequence": [
+        "night0",
+        "prey0",
+        "card_food",
+        "prey1",
+        "night1",
+        "card_prey",
+        "prey2",
+        "night2",
+        "card_predators",
+        "prey3"
+      ],
+      "narration_ids": [
+        "l030",
+        "l031",
+        "l032",
+        "l033",
+        "l034",
+        "l035"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c06",
+      "title": "Rạng đông và cuộc trở về",
+      "approx_start_seconds": 447.97,
+      "approx_end_seconds": 524.39,
+      "source_sequence": [
+        "down0",
+        "down1",
+        "card_cycle",
+        "deep0",
+        "down2",
+        "card_partial",
+        "deep1",
+        "down3",
+        "card_exceptions",
+        "deep2"
+      ],
+      "narration_ids": [
+        "l036",
+        "l037",
+        "l038",
+        "l039",
+        "l040",
+        "l041"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c07",
+      "title": "Phát hiện một tầng âm thanh chuyển động",
+      "approx_start_seconds": 524.39,
+      "approx_end_seconds": 614.65,
+      "source_sequence": [
+        "school0",
+        "card_sonar",
+        "up0",
+        "card_echogram",
+        "down0",
+        "card_sonar",
+        "school1",
+        "card_sampling",
+        "hero1",
+        "card_sampling",
+        "deep3"
+      ],
+      "narration_ids": [
+        "l042",
+        "l043",
+        "l044",
+        "l045",
+        "l046",
+        "l047",
+        "l048"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c08",
+      "title": "Hành trình mang carbon xuống sâu",
+      "approx_start_seconds": 614.65,
+      "approx_end_seconds": 689.53,
+      "source_sequence": [
+        "down1",
+        "card_carbon",
+        "night3",
+        "prey1",
+        "card_pump",
+        "down2",
+        "deep1",
+        "card_predators",
+        "card_pump",
+        "school2"
+      ],
+      "narration_ids": [
+        "l049",
+        "l050",
+        "l051",
+        "l052",
+        "l053",
+        "l054"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    },
+    {
+      "id": "c09",
+      "title": "Những câu hỏi còn ở trong bóng tối",
+      "approx_start_seconds": 689.53,
+      "approx_end_seconds": 780.0,
+      "source_sequence": [
+        "hero3",
+        "card_limits",
+        "night3",
+        "card_sources",
+        "deep3",
+        "flank0",
+        "card_cycle",
+        "school3",
+        "card_sources",
+        "up3",
+        "down3",
+        "hero0"
+      ],
+      "narration_ids": [
+        "l055",
+        "l056",
+        "l057",
+        "l058",
+        "l059",
+        "l060",
+        "l061"
+      ],
+      "visual_note": "SV019 family-level, BC004 open water; tail-phase animation, 3D camera tracking/orbit and independent fish position. Compressed ascent/descent; SV067 generic copepod macro. Data diagrams labeled, no measured trajectories.",
+      "audio": "VieNeu Thiện Minh / original synthesized music and ambience, ducked"
+    }
+  ]
+}

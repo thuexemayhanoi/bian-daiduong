@@ -1,0 +1,392 @@
+{
+  "id": "BD-L019",
+  "title": "Cá đèn lồng và cuộc di cư thẳng đứng mỗi đêm",
+  "voice": "Thiện Minh",
+  "status": "research crosschecked / editorial HOLD",
+  "chapters": {
+    "c00": "Đàn cá đi đâu khi mặt trời lặn?",
+    "c01": "Một họ cá nhỏ trong biển khơi",
+    "c02": "Sống giữa ánh sáng và bóng tối",
+    "c03": "Những chiếc đèn trên bụng",
+    "c04": "Hoàng hôn, thời điểm đổi độ sâu",
+    "c05": "Bữa ăn dưới trời đêm",
+    "c06": "Rạng đông và cuộc trở về",
+    "c07": "Phát hiện một tầng âm thanh chuyển động",
+    "c08": "Hành trình mang carbon xuống sâu",
+    "c09": "Những câu hỏi còn ở trong bóng tối"
+  },
+  "lines": [
+    {
+      "id": "l000",
+      "ch": "c00",
+      "vo": "Khi mặt trời vừa khuất, ở bên dưới những con sóng tưởng như yên tĩnh, cả một cộng đồng sinh vật bắt đầu đổi độ sâu. Trong số đó có những con cá rất nhỏ, bên sườn mang những chấm sáng li ti. Chúng thường rời vùng tối để đi tìm thức ăn trong đêm.",
+      "sub": "Khi mặt trời vừa khuất, ở bên dưới những con sóng tưởng như yên tĩnh, cả một cộng đồng sinh vật bắt đầu đổi độ sâu. Trong số đó có những con cá rất nhỏ, bên sườn mang những chấm sáng li ti. Chúng thường rời vùng tối để đi tìm thức ăn trong đêm."
+    },
+    {
+      "id": "l001",
+      "ch": "c00",
+      "vo": "Đó là họ cá đèn lồng. Điều đặc biệt không chỉ nằm ở khả năng tự phát sáng. Nhiều loài dành cả ngày ở nơi rất ít ánh sáng, rồi lại bơi lên hàng trăm mét. Tại sao một chuyến đi tốn năng lượng như vậy lại được lặp lại đêm này qua đêm khác?",
+      "sub": "Đó là họ cá đèn lồng. Điều đặc biệt không chỉ nằm ở khả năng tự phát sáng. Nhiều loài dành cả ngày ở nơi rất ít ánh sáng, rồi lại bơi lên hàng trăm mét. Tại sao một chuyến đi tốn năng lượng như vậy lại được lặp lại đêm này qua đêm khác?"
+    },
+    {
+      "id": "l002",
+      "ch": "c00",
+      "vo": "Hãy nhìn đại dương như một không gian ba chiều, không phải chỉ là mặt nước và đáy biển. Giữa hai nơi ấy là cột nước khổng lồ. Ở đó có những động vật không bao giờ cần chạm đáy, và một chiếc đèn nhỏ có thể làm thay đổi cơ hội sống sót.",
+      "sub": "Hãy nhìn đại dương như một không gian ba chiều, không phải chỉ là mặt nước và đáy biển. Giữa hai nơi ấy là cột nước khổng lồ. Ở đó có những động vật không bao giờ cần chạm đáy, và một chiếc đèn nhỏ có thể làm thay đổi cơ hội sống sót."
+    },
+    {
+      "id": "l003",
+      "ch": "c00",
+      "vo": "Các cảnh ba chiều trong phim là minh họa khoa học, không phải bản ghi của tàu lặn. Con cá đại diện được tạo hình ở cấp họ, không phải một mẫu vật đã định danh. Quãng đường và tốc độ chuyển động được rút gọn để nhìn rõ nguyên lý di cư.",
+      "sub": "Các cảnh ba chiều trong phim là minh họa khoa học, không phải bản ghi của tàu lặn. Con cá đại diện được tạo hình ở cấp họ, không phải một mẫu vật đã định danh. Quãng đường và tốc độ chuyển động được rút gọn để nhìn rõ nguyên lý di cư."
+    },
+    {
+      "id": "l004",
+      "ch": "c00",
+      "vo": "Ta sẽ bắt đầu từ hình dáng của cá, hạ dần xuống tầng chạng vạng vào ban ngày, rồi theo dòng sinh vật lên vùng nước nông hơn lúc hoàng hôn. Cuối cùng là cách các nhà nghiên cứu quan sát cuộc hành trình này, và vai trò của nó trong chu trình các bon.",
+      "sub": "Ta sẽ bắt đầu từ hình dáng của cá, hạ dần xuống tầng chạng vạng vào ban ngày, rồi theo dòng sinh vật lên vùng nước nông hơn lúc hoàng hôn. Cuối cùng là cách các nhà nghiên cứu quan sát cuộc hành trình này, và vai trò của nó trong chu trình carbon."
+    },
+    {
+      "id": "l005",
+      "ch": "c01",
+      "vo": "Tên gọi cá đèn lồng không chỉ một loài duy nhất. Đây là họ cá có tên khoa học míc tô phi đê. Một công trình so sánh cơ quan phát sáng công bố năm hai nghìn không trăm hai mươi tư ghi nhận hai trăm năm mươi hai loài thuộc ba mươi tư chi trong phạm vi nghiên cứu.",
+      "sub": "Tên gọi cá đèn lồng không chỉ một loài duy nhất. Đây là họ cá có tên khoa học Myctophidae. Một công trình so sánh cơ quan phát sáng công bố năm hai nghìn không trăm hai mươi tư ghi nhận hai trăm năm mươi hai loài thuộc ba mươi tư chi trong phạm vi nghiên cứu."
+    },
+    {
+      "id": "l006",
+      "ch": "c01",
+      "vo": "Những con số phân loại có thể được điều chỉnh khi có dữ liệu mới. Quan trọng hơn là các loài khác nhau ở kích thước, hình dáng, kiểu phát sáng và độ sâu sinh sống. Vì thế không nên lấy một bức ảnh cá đèn lồng rồi áp dụng toàn bộ đặc điểm của nó cho cả họ.",
+      "sub": "Những con số phân loại có thể được điều chỉnh khi có dữ liệu mới. Quan trọng hơn là các loài khác nhau ở kích thước, hình dáng, kiểu phát sáng và độ sâu sinh sống. Vì thế không nên lấy một bức ảnh cá đèn lồng rồi áp dụng toàn bộ đặc điểm của nó cho cả họ."
+    },
+    {
+      "id": "l007",
+      "ch": "c01",
+      "vo": "Nhiều cá đèn lồng trưởng thành chỉ dài vài xen ti mét đến khoảng một gang tay, nhưng có những loài lớn hơn. Mẫu minh họa tám xen ti mét trong phim chỉ là một lựa chọn tạo hình. Hãy hình dung một con cá bé có thể sống giữa khoảng nước sâu hàng trăm mét mà không có chỗ ẩn sau đá.",
+      "sub": "Nhiều cá đèn lồng trưởng thành chỉ dài vài centimét đến khoảng một gang tay, nhưng có những loài lớn hơn. Mẫu minh họa tám centimét trong phim chỉ là một lựa chọn tạo hình. Hãy hình dung một con cá bé có thể sống giữa khoảng nước sâu hàng trăm mét mà không có chỗ ẩn sau đá."
+    },
+    {
+      "id": "l008",
+      "ch": "c01",
+      "vo": "Thân cá thường dẹp theo hai bên, có mắt tương đối lớn, miệng nằm ở phía trước với các răng nhỏ. Vảy có thể ánh bạc hoặc thân có màu sẫm. Hai đặc điểm này liên quan tới cách ánh sáng ít ỏi phản xạ trên bề mặt cơ thể.",
+      "sub": "Thân cá thường dẹp theo hai bên, có mắt tương đối lớn, miệng nằm ở phía trước với các răng nhỏ. Vảy có thể ánh bạc hoặc thân có màu sẫm. Hai đặc điểm này liên quan tới cách ánh sáng ít ỏi phản xạ trên bề mặt cơ thể."
+    },
+    {
+      "id": "l009",
+      "ch": "c01",
+      "vo": "Trên lưng, ngoài vây lưng chính còn có một vây mỡ nhỏ phía sau. Vây ngực ở hai bên, vây bụng bên dưới và vây hậu môn giúp điều chỉnh hướng chuyển động. Đuôi quẫy sang bên để tạo lực đẩy; cá không lao thẳng lên như một tên lửa.",
+      "sub": "Trên lưng, ngoài vây lưng chính còn có một vây mỡ nhỏ phía sau. Vây ngực ở hai bên, vây bụng bên dưới và vây hậu môn giúp điều chỉnh hướng chuyển động. Đuôi quẫy sang bên để tạo lực đẩy; cá không lao thẳng lên như một tên lửa."
+    },
+    {
+      "id": "l010",
+      "ch": "c01",
+      "vo": "Điểm dễ nhận ra nhất là các cơ quan sáng phân bố thành hàng hoặc thành nhóm ở thân và đầu. Các nhà phân loại xem vị trí và số lượng của những dấu hiệu này cùng nhiều đặc điểm khác để phân biệt loài. Hàng chấm trên mô hình của chúng ta không dùng làm khóa định loại.",
+      "sub": "Điểm dễ nhận ra nhất là các cơ quan sáng phân bố thành hàng hoặc thành nhóm ở thân và đầu. Các nhà phân loại xem vị trí và số lượng của những dấu hiệu này cùng nhiều đặc điểm khác để phân biệt loài. Hàng chấm trên mô hình của chúng ta không dùng làm khóa định loại."
+    },
+    {
+      "id": "l011",
+      "ch": "c02",
+      "vo": "Ở vùng biển khơi, ánh sáng mặt trời giảm mạnh khi đi xuống sâu. Từ mặt nước đến khoảng hai trăm mét thường được gọi là tầng sáng, bên dưới là tầng chạng vạng, kéo dài gần đến một nghìn mét. Đây là cách chia khái quát, không phải những ranh giới sắc nét.",
+      "sub": "Ở vùng biển khơi, ánh sáng mặt trời giảm mạnh khi đi xuống sâu. Từ mặt nước đến khoảng hai trăm mét thường được gọi là tầng sáng, bên dưới là tầng chạng vạng, kéo dài gần đến một nghìn mét. Đây là cách chia khái quát, không phải những ranh giới sắc nét."
+    },
+    {
+      "id": "l012",
+      "ch": "c02",
+      "vo": "Độ trong của nước, mùa và vị trí địa lý làm thay đổi lượng ánh sáng đến từng độ sâu. Trong tầng chạng vạng, ánh sáng còn lại yếu và thiên về màu xanh. Không có đủ năng lượng ánh sáng để duy trì phần lớn hoạt động quang hợp như ở tầng nước mặt.",
+      "sub": "Độ trong của nước, mùa và vị trí địa lý làm thay đổi lượng ánh sáng đến từng độ sâu. Trong tầng chạng vạng, ánh sáng còn lại yếu và thiên về màu xanh. Không có đủ năng lượng ánh sáng để duy trì phần lớn hoạt động quang hợp như ở tầng nước mặt."
+    },
+    {
+      "id": "l013",
+      "ch": "c02",
+      "vo": "Một con vật nhìn lên có thể thấy bóng của sinh vật khác trên nền sáng mờ phía trên. Ngược lại, khi nhìn xuống vùng nước tối hơn, nó rất khó nhận ra những vật không tự phát sáng. Hai hướng nhìn tạo ra hai bài toán thị giác khác nhau ngay trong cùng một nơi.",
+      "sub": "Một con vật nhìn lên có thể thấy bóng của sinh vật khác trên nền sáng mờ phía trên. Ngược lại, khi nhìn xuống vùng nước tối hơn, nó rất khó nhận ra những vật không tự phát sáng. Hai hướng nhìn tạo ra hai bài toán thị giác khác nhau ngay trong cùng một nơi."
+    },
+    {
+      "id": "l014",
+      "ch": "c02",
+      "vo": "Mắt lớn có thể thu nhận nhiều ánh sáng hơn, nhưng kích thước mắt chỉ là một phần câu chuyện. Nghiên cứu về thị giác của cá đèn lồng mô tả sự đa dạng của võng mạc và các thích nghi với môi trường ánh sáng rất yếu. Các loài không nhất thiết quan sát thế giới theo cách giống nhau.",
+      "sub": "Mắt lớn có thể thu nhận nhiều ánh sáng hơn, nhưng kích thước mắt chỉ là một phần câu chuyện. Nghiên cứu về thị giác của cá đèn lồng mô tả sự đa dạng của võng mạc và các thích nghi với môi trường ánh sáng rất yếu. Các loài không nhất thiết quan sát thế giới theo cách giống nhau."
+    },
+    {
+      "id": "l015",
+      "ch": "c02",
+      "vo": "Trong đêm, bóng tối lan rộng lên vùng nước nông hơn. Điều này tạo ra những khoảng thời gian mà con mồi có thể tiếp cận nguồn thức ăn khác, với nguy cơ bị phát hiện bằng mắt thay đổi. Không phải cứ tối là an toàn; nhiều kẻ săn mồi cũng thích nghi rất tốt với bóng tối.",
+      "sub": "Trong đêm, bóng tối lan rộng lên vùng nước nông hơn. Điều này tạo ra những khoảng thời gian mà con mồi có thể tiếp cận nguồn thức ăn khác, với nguy cơ bị phát hiện bằng mắt thay đổi. Không phải cứ tối là an toàn; nhiều kẻ săn mồi cũng thích nghi rất tốt với bóng tối."
+    },
+    {
+      "id": "l016",
+      "ch": "c02",
+      "vo": "Vì vậy, khi mô tả màu nước trong phim, chúng ta không đặt mặt trời chiếu trực tiếp dưới đáy biển. Nền xanh tối và ánh sáng tạo hình ở cận cảnh chỉ nhằm giúp thấy rõ vây, mắt và cơ quan sáng. Không thể suy ra cường độ ánh sáng thật từ một hình ảnh dựng máy tính.",
+      "sub": "Vì vậy, khi mô tả màu nước trong phim, chúng ta không đặt mặt trời chiếu trực tiếp dưới đáy biển. Nền xanh tối và ánh sáng tạo hình ở cận cảnh chỉ nhằm giúp thấy rõ vây, mắt và cơ quan sáng. Không thể suy ra cường độ ánh sáng thật từ một hình ảnh dựng máy tính."
+    },
+    {
+      "id": "l017",
+      "ch": "c03",
+      "vo": "Những chấm nhỏ gọi là cơ quan phát sáng, hay phô tô pho. Chúng tạo ra ánh sáng từ phản ứng hóa học trong cơ thể. Khác với một bóng đèn chạy điện, ánh sáng sinh học của cá dựa trên chất phát sáng và hệ enzym xúc tác, chuyển hóa năng lượng thành phô tông.",
+      "sub": "Những chấm nhỏ gọi là cơ quan phát sáng, hay photophore. Chúng tạo ra ánh sáng từ phản ứng hóa học trong cơ thể. Khác với một bóng đèn chạy điện, ánh sáng sinh học của cá dựa trên chất phát sáng và hệ enzym xúc tác, chuyển hóa năng lượng thành photon."
+    },
+    {
+      "id": "l018",
+      "ch": "c03",
+      "vo": "Một cơ quan sáng có thể chứa tế bào tạo ánh sáng và các cấu trúc quang học làm nhiệm vụ hướng ánh sáng ra ngoài. Nghiên cứu mô học so sánh năm hai nghìn không trăm hai mươi tư cho thấy giữa các chi cá đèn lồng có những khác biệt về cấu trúc bên trong cơ quan này.",
+      "sub": "Một cơ quan sáng có thể chứa tế bào tạo ánh sáng và các cấu trúc quang học làm nhiệm vụ hướng ánh sáng ra ngoài. Nghiên cứu mô học so sánh năm hai nghìn không trăm hai mươi tư cho thấy giữa các chi cá đèn lồng có những khác biệt về cấu trúc bên trong cơ quan này."
+    },
+    {
+      "id": "l019",
+      "ch": "c03",
+      "vo": "Tại sao một con vật muốn ẩn mình mà lại phát sáng? Hãy xét trường hợp kẻ săn mồi ở phía dưới. Khi nó nhìn lên, một thân cá tối sẽ tạo ra một hình bóng rõ hơn nền ánh sáng từ phía mặt nước. Nếu phần bụng có thể tạo ánh sáng thích hợp thì hình bóng yếu đi.",
+      "sub": "Tại sao một con vật muốn ẩn mình mà lại phát sáng? Hãy xét trường hợp kẻ săn mồi ở phía dưới. Khi nó nhìn lên, một thân cá tối sẽ tạo ra một hình bóng rõ hơn nền ánh sáng từ phía mặt nước. Nếu phần bụng có thể tạo ánh sáng thích hợp thì hình bóng yếu đi."
+    },
+    {
+      "id": "l020",
+      "ch": "c03",
+      "vo": "Đó là nguyên lý ngụy trang bằng phát sáng đối nền. Ánh sáng do cá phát ra cần phù hợp với ánh sáng nền về cường độ và màu sắc để giảm tương phản. Cơ chế này không làm cá trong suốt hay tàng hình tuyệt đối, và hiệu quả sẽ phụ thuộc vào cả người quan sát.",
+      "sub": "Đó là nguyên lý ngụy trang bằng phát sáng đối nền. Ánh sáng do cá phát ra cần phù hợp với ánh sáng nền về cường độ và màu sắc để giảm tương phản. Cơ chế này không làm cá trong suốt hay tàng hình tuyệt đối, và hiệu quả sẽ phụ thuộc vào cả người quan sát."
+    },
+    {
+      "id": "l021",
+      "ch": "c03",
+      "vo": "Công trình của Rai ần Mơ lần và các cộng sự năm hai nghìn không trăm hai mươi ba tìm hiểu cách điều chỉnh cơ quan sáng. Trong chín loài được kiểm tra bằng ảnh cắt lớp và giải phẫu, các cơ quan gần mắt không hướng ánh sáng vào hốc mắt như giả thuyết ban đầu đặt ra.",
+      "sub": "Công trình của Ryan Mullan và các cộng sự năm hai nghìn không trăm hai mươi ba tìm hiểu cách điều chỉnh cơ quan sáng. Trong chín loài được kiểm tra bằng ảnh cắt lớp và giải phẫu, các cơ quan gần mắt không hướng ánh sáng vào hốc mắt như giả thuyết ban đầu đặt ra."
+    },
+    {
+      "id": "l022",
+      "ch": "c03",
+      "vo": "Kết quả ấy gợi ý rằng các loài được khảo sát có thể dùng cơ chế điều hòa khác. Nó cũng cho thấy hiểu được chức năng ngụy trang không đồng nghĩa với việc biết chính xác hệ thống điều khiển bên trong. Trong nghiên cứu biển sâu, một câu trả lời thường dẫn đến câu hỏi mới.",
+      "sub": "Kết quả ấy gợi ý rằng các loài được khảo sát có thể dùng cơ chế điều hòa khác. Nó cũng cho thấy hiểu được chức năng ngụy trang không đồng nghĩa với việc biết chính xác hệ thống điều khiển bên trong. Trong nghiên cứu biển sâu, một câu trả lời thường dẫn đến câu hỏi mới."
+    },
+    {
+      "id": "l023",
+      "ch": "c03",
+      "vo": "Các chấm ở thân và những vùng phát sáng khác trên đầu hay gần đuôi cũng được nghiên cứu về khả năng giao tiếp, nhận biết hoặc tránh kẻ săn mồi. Không nên xem kiểu chấm của từng loài như một thông điệp đã được giải mã. Nhiều chức năng cụ thể vẫn là giả thuyết cần kiểm tra.",
+      "sub": "Các chấm ở thân và những vùng phát sáng khác trên đầu hay gần đuôi cũng được nghiên cứu về khả năng giao tiếp, nhận biết hoặc tránh kẻ săn mồi. Không nên xem kiểu chấm của từng loài như một thông điệp đã được giải mã. Nhiều chức năng cụ thể vẫn là giả thuyết cần kiểm tra."
+    },
+    {
+      "id": "l024",
+      "ch": "c04",
+      "vo": "Hãy theo dõi một nhóm cá đại diện trong một ngày. Ban ngày, nhóm giả định ở tầng nước trung gian, nơi ánh sáng yếu. Khi hoàng hôn đến, nguồn ánh sáng từ trên cao dần giảm, và vùng nước nông hơn trở thành lựa chọn kiếm ăn ít bị phát hiện thị giác hơn.",
+      "sub": "Hãy theo dõi một nhóm cá đại diện trong một ngày. Ban ngày, nhóm giả định ở tầng nước trung gian, nơi ánh sáng yếu. Khi hoàng hôn đến, nguồn ánh sáng từ trên cao dần giảm, và vùng nước nông hơn trở thành lựa chọn kiếm ăn ít bị phát hiện thị giác hơn."
+    },
+    {
+      "id": "l025",
+      "ch": "c04",
+      "vo": "Nhiều loài cá đèn lồng bắt đầu bơi lên. Cuộc di chuyển có tên là di cư thẳng đứng ngày đêm. Thay vì đi hàng nghìn ki lô mét từ vùng biển này sang vùng biển khác, chúng chủ yếu thay đổi vị trí theo chiều sâu, đôi khi lên đến vài trăm mét mỗi lượt.",
+      "sub": "Nhiều loài cá đèn lồng bắt đầu bơi lên. Cuộc di chuyển có tên là di cư thẳng đứng ngày đêm. Thay vì đi hàng nghìn kilômét từ vùng biển này sang vùng biển khác, chúng chủ yếu thay đổi vị trí theo chiều sâu, đôi khi lên đến vài trăm mét mỗi lượt."
+    },
+    {
+      "id": "l026",
+      "ch": "c04",
+      "vo": "Thời điểm và hướng di chuyển không do một tín hiệu đơn giản duy nhất quyết định. Sự thay đổi ánh sáng là tín hiệu quan trọng, cùng với trạng thái của con vật, lượng thức ăn, nhiệt độ, oxy và nguy cơ gặp kẻ săn mồi. Những yếu tố này biến đổi giữa các vùng biển.",
+      "sub": "Thời điểm và hướng di chuyển không do một tín hiệu đơn giản duy nhất quyết định. Sự thay đổi ánh sáng là tín hiệu quan trọng, cùng với trạng thái của con vật, lượng thức ăn, nhiệt độ, oxy và nguy cơ gặp kẻ săn mồi. Những yếu tố này biến đổi giữa các vùng biển."
+    },
+    {
+      "id": "l027",
+      "ch": "c04",
+      "vo": "Một khảo sát về vận chuyển các bon trong các xoáy đại dương công bố năm hai nghìn không trăm hai mươi minh họa sự khác biệt. Trong hai khối nước khảo sát, độ sâu trung bình có trọng số của cá đèn lồng thay đổi từ khoảng bốn trăm chín mươi bảy và sáu trăm năm mươi hai mét ban ngày.",
+      "sub": "Một khảo sát về vận chuyển carbon trong các xoáy đại dương công bố năm hai nghìn không trăm hai mươi minh họa sự khác biệt. Trong hai khối nước khảo sát, độ sâu trung bình có trọng số của cá đèn lồng thay đổi từ khoảng bốn trăm chín mươi bảy và sáu trăm năm mươi hai mét ban ngày."
+    },
+    {
+      "id": "l028",
+      "ch": "c04",
+      "vo": "Ban đêm, các độ sâu tương ứng trở thành khoảng hai trăm chín mươi sáu và hai trăm linh hai mét. Các giá trị đó là kết quả tổng hợp từ mẫu của nghiên cứu, không có nghĩa là từng con cá đều bơi đúng quãng đường ấy. Một khối nước khác thậm chí cho kiểu phân bố trung bình ngược chiều.",
+      "sub": "Ban đêm, các độ sâu tương ứng trở thành khoảng hai trăm chín mươi sáu và hai trăm linh hai mét. Các giá trị đó là kết quả tổng hợp từ mẫu của nghiên cứu, không có nghĩa là từng con cá đều bơi đúng quãng đường ấy. Một khối nước khác thậm chí cho kiểu phân bố trung bình ngược chiều."
+    },
+    {
+      "id": "l029",
+      "ch": "c04",
+      "vo": "Hình ảnh trong phim rút ngắn giờ di chuyển thành vài giây minh họa, và không đặt thước mét trên một thân cá phóng đại. Những con cá quẫy đuôi, hơi ngẩng đầu và chuyển dần lên vùng nước cao hơn. Ngoài tự nhiên, dòng nước cũng có thể mang chúng theo hướng ngang.",
+      "sub": "Hình ảnh trong phim rút ngắn giờ di chuyển thành vài giây minh họa, và không đặt thước mét trên một thân cá phóng đại. Những con cá quẫy đuôi, hơi ngẩng đầu và chuyển dần lên vùng nước cao hơn. Ngoài tự nhiên, dòng nước cũng có thể mang chúng theo hướng ngang."
+    },
+    {
+      "id": "l030",
+      "ch": "c05",
+      "vo": "Khi một nhóm cá lên cao vào ban đêm, nó không nhất thiết phải chạm mặt nước. Tầng nước giàu thức ăn có thể nằm sâu hơn mặt biển. Nơi có nhiều động vật phù du sẽ là nơi thuận lợi cho những con cá nhỏ săn mồi, tùy thuộc loài và kích thước của chúng.",
+      "sub": "Khi một nhóm cá lên cao vào ban đêm, nó không nhất thiết phải chạm mặt nước. Tầng nước giàu thức ăn có thể nằm sâu hơn mặt biển. Nơi có nhiều động vật phù du sẽ là nơi thuận lợi cho những con cá nhỏ săn mồi, tùy thuộc loài và kích thước của chúng."
+    },
+    {
+      "id": "l031",
+      "ch": "c05",
+      "vo": "Trong tầng sáng, thực vật phù du tạo chất hữu cơ từ năng lượng mặt trời. Nhiều động vật phù du ăn thực vật phù du hoặc những sinh vật nhỏ khác. Vì vậy, phần lớn năng lượng của lưới thức ăn vùng biển khơi bắt đầu ở những tầng có ánh sáng, dù chuỗi thức ăn phức tạp hơn một đường thẳng.",
+      "sub": "Trong tầng sáng, thực vật phù du tạo chất hữu cơ từ năng lượng mặt trời. Nhiều động vật phù du ăn thực vật phù du hoặc những sinh vật nhỏ khác. Vì vậy, phần lớn năng lượng của lưới thức ăn vùng biển khơi bắt đầu ở những tầng có ánh sáng, dù chuỗi thức ăn phức tạp hơn một đường thẳng."
+    },
+    {
+      "id": "l032",
+      "ch": "c05",
+      "vo": "Một nhóm mồi thường quan trọng đối với cá đèn lồng là giáp xác phù du, chẳng hạn các loài chân chèo. Cảnh sinh vật phù du được phóng to trong phim là một đại diện đồ họa. Nó không phải ảnh hiển vi của mẫu thu ngoài biển và cũng không chứng minh một lần bắt mồi cụ thể.",
+      "sub": "Một nhóm mồi thường quan trọng đối với cá đèn lồng là giáp xác phù du, chẳng hạn các loài chân chèo. Cảnh sinh vật phù du được phóng to trong phim là một đại diện đồ họa. Nó không phải ảnh hiển vi của mẫu thu ngoài biển và cũng không chứng minh một lần bắt mồi cụ thể."
+    },
+    {
+      "id": "l033",
+      "ch": "c05",
+      "vo": "Cá cần tìm ra con mồi, áp sát và ngoạm lấy khi có cơ hội. Miệng và răng nhỏ khác với những chiếc nanh lớn của các loài cá săn mồi chuyên hóa khác ở biển sâu. Khẩu phần có thể thay đổi do con mồi sẵn có, mùa và từng giai đoạn sống.",
+      "sub": "Cá cần tìm ra con mồi, áp sát và ngoạm lấy khi có cơ hội. Miệng và răng nhỏ khác với những chiếc nanh lớn của các loài cá săn mồi chuyên hóa khác ở biển sâu. Khẩu phần có thể thay đổi do con mồi sẵn có, mùa và từng giai đoạn sống."
+    },
+    {
+      "id": "l034",
+      "ch": "c05",
+      "vo": "Ban đêm cũng là lúc nhiều động vật khác xuất hiện. Cuộc di cư của cá đèn lồng có thể trùng với những đường di chuyển của động vật phù du, nhưng không phải mọi sinh vật đều rời tầng sâu. Một số loài săn mồi đứng chờ ở tầng trung gian.",
+      "sub": "Ban đêm cũng là lúc nhiều động vật khác xuất hiện. Cuộc di cư của cá đèn lồng có thể trùng với những đường di chuyển của động vật phù du, nhưng không phải mọi sinh vật đều rời tầng sâu. Một số loài săn mồi đứng chờ ở tầng trung gian."
+    },
+    {
+      "id": "l035",
+      "ch": "c05",
+      "vo": "Các quan sát từ viện nghiên cứu em ba ri tại vùng Mon tơ rây cho thấy cá đèn lồng có thể bị nhiều loài mực săn ở những độ sâu khác nhau. Vì thế, bơi lên để kiếm ăn không đồng nghĩa với thoát khỏi tất cả kẻ thù. Dọc đường di chuyển là những vùng có nguy cơ khác nhau.",
+      "sub": "Các quan sát từ viện nghiên cứu MBARI tại vùng Monterey cho thấy cá đèn lồng có thể bị nhiều loài mực săn ở những độ sâu khác nhau. Vì thế, bơi lên để kiếm ăn không đồng nghĩa với thoát khỏi tất cả kẻ thù. Dọc đường di chuyển là những vùng có nguy cơ khác nhau."
+    },
+    {
+      "id": "l036",
+      "ch": "c06",
+      "vo": "Khi bầu trời bắt đầu sáng, nhiều cá đèn lồng lại đi xuống. Ánh sáng tăng dần ở các tầng nông khiến việc ẩn mình khỏi kẻ săn mồi dùng thị giác trở nên khó hơn. Con cá đã kiếm ăn trong đêm có thể về vùng nước sẫm màu để dành phần lớn thời gian ban ngày.",
+      "sub": "Khi bầu trời bắt đầu sáng, nhiều cá đèn lồng lại đi xuống. Ánh sáng tăng dần ở các tầng nông khiến việc ẩn mình khỏi kẻ săn mồi dùng thị giác trở nên khó hơn. Con cá đã kiếm ăn trong đêm có thể về vùng nước sẫm màu để dành phần lớn thời gian ban ngày."
+    },
+    {
+      "id": "l037",
+      "ch": "c06",
+      "vo": "Giữa hai chuyến đi, cá vẫn phải duy trì hô hấp, tiêu hóa và các hoạt động sống. Bơi liên tục qua cột nước có chi phí năng lượng, đồng thời chúng gặp những điều kiện nhiệt độ và oxy khác nhau. Một hành vi có lợi về kiếm ăn phải được cân bằng với các chi phí ấy.",
+      "sub": "Giữa hai chuyến đi, cá vẫn phải duy trì hô hấp, tiêu hóa và các hoạt động sống. Bơi liên tục qua cột nước có chi phí năng lượng, đồng thời chúng gặp những điều kiện nhiệt độ và oxy khác nhau. Một hành vi có lợi về kiếm ăn phải được cân bằng với các chi phí ấy."
+    },
+    {
+      "id": "l038",
+      "ch": "c06",
+      "vo": "Nếu đặt hai nhóm cá ở hai khối nước có cấu trúc khác nhau, ngay cả các loài gần nhau cũng có thể có phân bố khác nhau. Trong một số điều kiện, tầng nước ít oxy hoặc sự phân bố của con mồi ảnh hưởng đến phạm vi độ sâu mà chúng có thể sử dụng.",
+      "sub": "Nếu đặt hai nhóm cá ở hai khối nước có cấu trúc khác nhau, ngay cả các loài gần nhau cũng có thể có phân bố khác nhau. Trong một số điều kiện, tầng nước ít oxy hoặc sự phân bố của con mồi ảnh hưởng đến phạm vi độ sâu mà chúng có thể sử dụng."
+    },
+    {
+      "id": "l039",
+      "ch": "c06",
+      "vo": "Không phải tất cả cá đèn lồng đều tham gia di cư đầy đủ, và trong cùng một quần thể cũng có thể có cá ở lại độ sâu khác. Tài liệu mô tả họ này ghi nhận nhiều loài sống sâu di cư ít hoặc không di cư. Tuổi, kích thước, trạng thái kiếm ăn và mùa có thể làm hành vi thay đổi.",
+      "sub": "Không phải tất cả cá đèn lồng đều tham gia di cư đầy đủ, và trong cùng một quần thể cũng có thể có cá ở lại độ sâu khác. Tài liệu mô tả họ này ghi nhận nhiều loài sống sâu di cư ít hoặc không di cư. Tuổi, kích thước, trạng thái kiếm ăn và mùa có thể làm hành vi thay đổi."
+    },
+    {
+      "id": "l040",
+      "ch": "c06",
+      "vo": "Một phân tích công bố tháng ba năm hai nghìn không trăm hai mươi sáu dùng dữ liệu lưới kéo nhiều thập kỷ ở Nam Đại Dương. Tám loài cá đèn lồng phổ biến nhất đều có bằng chứng di cư theo chiều thẳng đứng, nhưng mức thay đổi độ sâu khác nhau.",
+      "sub": "Một phân tích công bố tháng ba năm hai nghìn không trăm hai mươi sáu dùng dữ liệu lưới kéo nhiều thập kỷ ở Nam Đại Dương. Tám loài cá đèn lồng phổ biến nhất đều có bằng chứng di cư theo chiều thẳng đứng, nhưng mức thay đổi độ sâu khác nhau."
+    },
+    {
+      "id": "l041",
+      "ch": "c06",
+      "vo": "Các mô hình của nghiên cứu đó còn chỉ ra rằng chỉ một phần quần thể thực hiện di cư tại mỗi thời điểm. Kết quả không bác bỏ hành vi đi lên vào ban đêm. Nó nhắc chúng ta rằng một cuộc di cư tập thể vẫn có sự khác biệt giữa các cá thể.",
+      "sub": "Các mô hình của nghiên cứu đó còn chỉ ra rằng chỉ một phần quần thể thực hiện di cư tại mỗi thời điểm. Kết quả không bác bỏ hành vi đi lên vào ban đêm. Nó nhắc chúng ta rằng một cuộc di cư tập thể vẫn có sự khác biệt giữa các cá thể."
+    },
+    {
+      "id": "l042",
+      "ch": "c07",
+      "vo": "Con người khó quan sát trực tiếp hàng triệu con cá nhỏ phân bố giữa những lớp nước sâu. Tuy nhiên, âm thanh có thể truyền đi xa trong nước. Thiết bị thủy âm phát tín hiệu và đo phần âm phản xạ, giúp khảo sát cấu trúc phân bố sinh vật theo độ sâu.",
+      "sub": "Con người khó quan sát trực tiếp hàng triệu con cá nhỏ phân bố giữa những lớp nước sâu. Tuy nhiên, âm thanh có thể truyền đi xa trong nước. Thiết bị thủy âm phát tín hiệu và đo phần âm phản xạ, giúp khảo sát cấu trúc phân bố sinh vật theo độ sâu."
+    },
+    {
+      "id": "l043",
+      "ch": "c07",
+      "vo": "Trong lịch sử khảo sát bằng âm thanh, các nhà quan sát từng thấy một tầng phản xạ mạnh trông giống đáy biển nhưng thay đổi vị trí theo thời gian. Đáy thật không di chuyển lên khi trời tối; đó là âm vang từ nhiều sinh vật phân bố trong cột nước.",
+      "sub": "Trong lịch sử khảo sát bằng âm thanh, các nhà quan sát từng thấy một tầng phản xạ mạnh trông giống đáy biển nhưng thay đổi vị trí theo thời gian. Đáy thật không di chuyển lên khi trời tối; đó là âm vang từ nhiều sinh vật phân bố trong cột nước."
+    },
+    {
+      "id": "l044",
+      "ch": "c07",
+      "vo": "Hiện tượng gọi là tầng tán xạ sâu. Cá, giáp xác và những sinh vật khác có thể góp phần tạo ra tín hiệu. Nếu vẽ độ sâu theo trục đứng và thời gian theo trục ngang, một dải dấu hiệu nâng lên vào buổi tối rồi hạ xuống khi bình minh có thể xuất hiện trên biểu đồ.",
+      "sub": "Hiện tượng gọi là tầng tán xạ sâu. Cá, giáp xác và những sinh vật khác có thể góp phần tạo ra tín hiệu. Nếu vẽ độ sâu theo trục đứng và thời gian theo trục ngang, một dải dấu hiệu nâng lên vào buổi tối rồi hạ xuống khi bình minh có thể xuất hiện trên biểu đồ."
+    },
+    {
+      "id": "l045",
+      "ch": "c07",
+      "vo": "Màu của biểu đồ thủy âm thường biểu diễn độ mạnh của tín hiệu hồi âm. Màu đỏ không phải nhiệt độ của cá, và màu xanh không bắt buộc là nơi không có cá. Mỗi loại sinh vật và kích thước cơ thể có tính phản xạ khác nhau, trong đó các cấu trúc chứa khí có ảnh hưởng đáng kể.",
+      "sub": "Màu của biểu đồ thủy âm thường biểu diễn độ mạnh của tín hiệu hồi âm. Màu đỏ không phải nhiệt độ của cá, và màu xanh không bắt buộc là nơi không có cá. Mỗi loại sinh vật và kích thước cơ thể có tính phản xạ khác nhau, trong đó các cấu trúc chứa khí có ảnh hưởng đáng kể."
+    },
+    {
+      "id": "l046",
+      "ch": "c07",
+      "vo": "Đây là lý do không thể chỉ nhìn một dải âm vang rồi khẳng định toàn bộ là cá đèn lồng. Muốn biết nhóm sinh vật nào tạo ra dấu hiệu, các nhà khoa học kết hợp nhiều phương pháp: tần số âm khác nhau, thu mẫu bằng lưới và quan sát hình ảnh.",
+      "sub": "Đây là lý do không thể chỉ nhìn một dải âm vang rồi khẳng định toàn bộ là cá đèn lồng. Muốn biết nhóm sinh vật nào tạo ra dấu hiệu, các nhà khoa học kết hợp nhiều phương pháp: tần số âm khác nhau, thu mẫu bằng lưới và quan sát hình ảnh."
+    },
+    {
+      "id": "l047",
+      "ch": "c07",
+      "vo": "Một lưới kéo lấy mẫu ở các độ sâu và thời điểm khác nhau có thể cung cấp thông tin phân loại và kích thước. Nhưng nhiều con cá né tránh lưới, sinh vật mềm dễ bị hỏng và vị trí bắt được không luôn phản ánh hoàn hảo nơi cư trú. Kết quả cần được đánh giá cùng giới hạn phương pháp.",
+      "sub": "Một lưới kéo lấy mẫu ở các độ sâu và thời điểm khác nhau có thể cung cấp thông tin phân loại và kích thước. Nhưng nhiều con cá né tránh lưới, sinh vật mềm dễ bị hỏng và vị trí bắt được không luôn phản ánh hoàn hảo nơi cư trú. Kết quả cần được đánh giá cùng giới hạn phương pháp."
+    },
+    {
+      "id": "l048",
+      "ch": "c07",
+      "vo": "Robot lặn và camera quan sát thêm dáng bơi, hướng nhìn và các tương tác hữu ích. Ánh đèn và tiếng động của thiết bị có thể làm thay đổi hành vi, nên một cảnh quay riêng lẻ cũng chưa đủ để đo hành vi tự nhiên trên toàn bộ đại dương. Sự kết hợp dữ liệu mới mang lại bức tranh đáng tin hơn.",
+      "sub": "Robot lặn và camera quan sát thêm dáng bơi, hướng nhìn và các tương tác hữu ích. Ánh đèn và tiếng động của thiết bị có thể làm thay đổi hành vi, nên một cảnh quay riêng lẻ cũng chưa đủ để đo hành vi tự nhiên trên toàn bộ đại dương. Sự kết hợp dữ liệu mới mang lại bức tranh đáng tin hơn."
+    },
+    {
+      "id": "l049",
+      "ch": "c08",
+      "vo": "Sự di chuyển của cá có ý nghĩa vượt ra ngoài chuyện một bữa ăn. Thức ăn có chứa các bon từng đi qua các quá trình sinh học ở vùng nước mặt. Khi cá ăn ở phía trên rồi bơi trở lại tầng sâu, nó vận chuyển vật chất hữu cơ trong chính cơ thể mình.",
+      "sub": "Sự di chuyển của cá có ý nghĩa vượt ra ngoài chuyện một bữa ăn. Thức ăn có chứa carbon từng đi qua các quá trình sinh học ở vùng nước mặt. Khi cá ăn ở phía trên rồi bơi trở lại tầng sâu, nó vận chuyển vật chất hữu cơ trong chính cơ thể mình."
+    },
+    {
+      "id": "l050",
+      "ch": "c08",
+      "vo": "Nhiều các bon được tái sử dụng và trao đổi thông qua hô hấp, bài tiết, phân và lưới thức ăn. Một phần vật chất chìm xuống do trọng lực, một phần được sinh vật chủ động đưa xuống. Hai quá trình cùng tham gia vào bơm các bon sinh học của đại dương.",
+      "sub": "Nhiều carbon được tái sử dụng và trao đổi thông qua hô hấp, bài tiết, phân và lưới thức ăn. Một phần vật chất chìm xuống do trọng lực, một phần được sinh vật chủ động đưa xuống. Hai quá trình cùng tham gia vào bơm carbon sinh học của đại dương."
+    },
+    {
+      "id": "l051",
+      "ch": "c08",
+      "vo": "Carbon ở tầng sâu không phải toàn bộ đều bị lưu giữ vĩnh viễn. Nó có thể được sinh vật khác tiêu thụ, phân hủy thành chất hòa tan, hoặc trở lại tầng mặt theo tuần hoàn đại dương. Thời gian lưu giữ phụ thuộc vào độ sâu và những quá trình vật lý, hóa học, sinh học liên quan.",
+      "sub": "Carbon ở tầng sâu không phải toàn bộ đều bị lưu giữ vĩnh viễn. Nó có thể được sinh vật khác tiêu thụ, phân hủy thành chất hòa tan, hoặc trở lại tầng mặt theo tuần hoàn đại dương. Thời gian lưu giữ phụ thuộc vào độ sâu và những quá trình vật lý, hóa học, sinh học liên quan."
+    },
+    {
+      "id": "l052",
+      "ch": "c08",
+      "vo": "Một nhóm cá đèn lồng nhỏ sẽ chỉ mang một lượng vật chất rất hạn chế. Nhưng nếu xét cả cộng đồng di cư, vai trò có thể đáng kể. Việc xác định sinh khối, số cá thực sự tham gia, lượng thức ăn và tốc độ hô hấp là cần thiết để ước tính dòng các bon.",
+      "sub": "Một nhóm cá đèn lồng nhỏ sẽ chỉ mang một lượng vật chất rất hạn chế. Nhưng nếu xét cả cộng đồng di cư, vai trò có thể đáng kể. Việc xác định sinh khối, số cá thực sự tham gia, lượng thức ăn và tốc độ hô hấp là cần thiết để ước tính dòng carbon."
+    },
+    {
+      "id": "l053",
+      "ch": "c08",
+      "vo": "Các nghiên cứu tại vùng biển khác nhau đưa ra giá trị khác nhau, và không thể tự động nhân một kết quả cho toàn bộ đại dương. Chẳng hạn, phân tích các xoáy đại dương năm hai nghìn không trăm hai mươi cho thấy tỷ lệ di cư và dòng vận chuyển phụ thuộc khối nước.",
+      "sub": "Các nghiên cứu tại vùng biển khác nhau đưa ra giá trị khác nhau, và không thể tự động nhân một kết quả cho toàn bộ đại dương. Chẳng hạn, phân tích các xoáy đại dương năm hai nghìn không trăm hai mươi cho thấy tỷ lệ di cư và dòng vận chuyển phụ thuộc khối nước."
+    },
+    {
+      "id": "l054",
+      "ch": "c08",
+      "vo": "Cá đèn lồng còn là thức ăn cho nhiều loài cá lớn, mực, chim biển và động vật có vú ở biển, tùy khu vực. Như vậy, hành vi đổi độ sâu nối các phần của lưới thức ăn vốn cách xa nhau theo phương thẳng đứng. Sinh vật bé nhỏ có thể là những mắt xích quan trọng.",
+      "sub": "Cá đèn lồng còn là thức ăn cho nhiều loài cá lớn, mực, chim biển và động vật có vú ở biển, tùy khu vực. Như vậy, hành vi đổi độ sâu nối các phần của lưới thức ăn vốn cách xa nhau theo phương thẳng đứng. Sinh vật bé nhỏ có thể là những mắt xích quan trọng."
+    },
+    {
+      "id": "l055",
+      "ch": "c09",
+      "vo": "Chúng ta đã thấy một chu kỳ điển hình: sống ở tầng sẫm hơn ban ngày, lên tìm thức ăn khi trời tối và lại xuống sâu lúc bình minh. Điều quan trọng là chu kỳ này có nhiều biến thể, và đại dương không tồn tại như một chiếc đồng hồ giống nhau ở mọi nơi.",
+      "sub": "Chúng ta đã thấy một chu kỳ điển hình: sống ở tầng sẫm hơn ban ngày, lên tìm thức ăn khi trời tối và lại xuống sâu lúc bình minh. Điều quan trọng là chu kỳ này có nhiều biến thể, và đại dương không tồn tại như một chiếc đồng hồ giống nhau ở mọi nơi."
+    },
+    {
+      "id": "l056",
+      "ch": "c09",
+      "vo": "Cá đèn lồng vừa có những điểm chung như thân cá nhỏ, mắt lớn, các cơ quan phát sáng, vừa là một họ rất đa dạng. Vị trí phát sáng trên một thân cá có thể giúp nhận biết loại cá, nhưng hình thái của hơn hai trăm loài không thể gói trong một mô hình duy nhất.",
+      "sub": "Cá đèn lồng vừa có những điểm chung như thân cá nhỏ, mắt lớn, các cơ quan phát sáng, vừa là một họ rất đa dạng. Vị trí phát sáng trên một thân cá có thể giúp nhận biết loại cá, nhưng hình thái của hơn hai trăm loài không thể gói trong một mô hình duy nhất."
+    },
+    {
+      "id": "l057",
+      "ch": "c09",
+      "vo": "Nghiên cứu về thị giác và cơ quan sáng vẫn mở rộng hiểu biết về cách những con cá này đối phó với bóng tối. Còn nghiên cứu dài hạn sử dụng lưới, thủy âm và camera giúp kiểm tra khi nào một loài di chuyển, và có bao nhiêu cá thể cùng di chuyển.",
+      "sub": "Nghiên cứu về thị giác và cơ quan sáng vẫn mở rộng hiểu biết về cách những con cá này đối phó với bóng tối. Còn nghiên cứu dài hạn sử dụng lưới, thủy âm và camera giúp kiểm tra khi nào một loài di chuyển, và có bao nhiêu cá thể cùng di chuyển."
+    },
+    {
+      "id": "l058",
+      "ch": "c09",
+      "vo": "Nhiệt độ, oxy, phân bố thức ăn và ánh sáng của đại dương thay đổi theo thời gian. Các thay đổi ấy có thể ảnh hưởng đến hành vi, lưới thức ăn và vận chuyển vật chất, nhưng dự báo cụ thể cần dữ liệu tại từng vùng biển. Không nên biến một khả năng thành kết luận chắc chắn.",
+      "sub": "Nhiệt độ, oxy, phân bố thức ăn và ánh sáng của đại dương thay đổi theo thời gian. Các thay đổi ấy có thể ảnh hưởng đến hành vi, lưới thức ăn và vận chuyển vật chất, nhưng dự báo cụ thể cần dữ liệu tại từng vùng biển. Không nên biến một khả năng thành kết luận chắc chắn."
+    },
+    {
+      "id": "l059",
+      "ch": "c09",
+      "vo": "Những cảnh minh họa ở đây giữ lại ba dấu hiệu cần nhớ: cá có vây mỡ phía sau vây lưng, các cơ quan sáng được biểu diễn dọc bụng và sườn, và chuyển động được tạo bằng đuôi quẫy ngang. Hình ảnh phóng đại và hành trình nén thời gian không phải phép đo tốc độ hay tài liệu thực địa.",
+      "sub": "Những cảnh minh họa ở đây giữ lại ba dấu hiệu cần nhớ: cá có vây mỡ phía sau vây lưng, các cơ quan sáng được biểu diễn dọc bụng và sườn, và chuyển động được tạo bằng đuôi quẫy ngang. Hình ảnh phóng đại và hành trình nén thời gian không phải phép đo tốc độ hay tài liệu thực địa."
+    },
+    {
+      "id": "l060",
+      "ch": "c09",
+      "vo": "Mỗi khi nhìn thấy đường chân trời lúc chạng vạng, hãy nhớ bên dưới nó không chỉ có bóng tối. Có những con vật đang thay đổi vị trí để tìm thức ăn, tránh nguy cơ và tiếp tục một chu kỳ đã được thích nghi qua nhiều thế hệ. Chúng là một phần của hệ thống đại dương sống động.",
+      "sub": "Mỗi khi nhìn thấy đường chân trời lúc chạng vạng, hãy nhớ bên dưới nó không chỉ có bóng tối. Có những con vật đang thay đổi vị trí để tìm thức ăn, tránh nguy cơ và tiếp tục một chu kỳ đã được thích nghi qua nhiều thế hệ. Chúng là một phần của hệ thống đại dương sống động."
+    },
+    {
+      "id": "l061",
+      "ch": "c09",
+      "vo": "Những hàng ánh sáng nhỏ của cá đèn lồng không phải phép màu hay tín hiệu bí ẩn từ đáy biển. Chúng là những cấu trúc sinh học mà khoa học đang tìm hiểu. Và cuộc di cư mỗi đêm nhắc chúng ta rằng thế giới giữa mặt nước và đáy sâu còn rất nhiều điều cần quan sát.",
+      "sub": "Những hàng ánh sáng nhỏ của cá đèn lồng không phải phép màu hay tín hiệu bí ẩn từ đáy biển. Chúng là những cấu trúc sinh học mà khoa học đang tìm hiểu. Và cuộc di cư mỗi đêm nhắc chúng ta rằng thế giới giữa mặt nước và đáy sâu còn rất nhiều điều cần quan sát."
+    }
+  ]
+}
