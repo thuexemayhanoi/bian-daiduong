@@ -246,3 +246,6 @@
 
 ### Dot 22/12, lượt 08:30 · BC010 sàn khảm
 - Gắn 2.462 tessera vào nền vữa liên tục; hở tại tâm 2.462 → 0/2.462, đáy vữa hở 80 → 0/80 tia mẫu. Vẫn đủ tessera lộ mặt, 39.464 → 39.528 tam giác/góc. Xem ba góc và hai dãy 24 khung. Mép, vật liệu và ghép phim chưa đạt. [Bằng chứng](assets/BC010.md). API trả phí 0.
+
+### Dot 22/12, lượt 09:30 · BC008 phiến lát
+- 85 phiến có góc sứt và gồ khác nhau, 85/85 lưới kín; giữ bố cục. 16.656 → 18.016 tam giác/góc. Xem ba góc và hai dãy 24 khung; lớp nền, tượng và ánh sáng còn nháp. [Bằng chứng](assets/BC008.md). API trả phí 0.

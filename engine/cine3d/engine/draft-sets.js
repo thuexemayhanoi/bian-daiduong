@@ -187,10 +187,38 @@ export function buildSetDraft(def) {
     if(p==='thonis'){
       // BC008: reveal fragments instead of presenting a complete, asserted sanctuary plan.
       const masonry=['#7f734f','#776f61','#a28761','#877654','#9d906c'];
+      const worn=d.slabFinish==='chipped-stone';
+      const oldSand=new T.Color('#776d53'),tint=new T.Color(),shade=new T.Color();
+      const slabMat=new T.MeshStandardMaterial({vertexColors:true,roughness:.94});
+      function chipped(px,py,pz,k,col){
+        // Unevenly fractured corners of generic paving, not a surveyed artifact.
+        const u=.42,v=.36;
+        const cut=Array.from({length:4},(_,i)=>.045+.15*(.5+.5*Math.sin(k*2.31+i*3.17))**1.65);
+        const [a,b,c,d]=cut;
+        const shape=new T.Shape();
+        [[-u+a,-v],[u-b,-v],[u,-v+b],[u,v-c],[u-c,v],[-u+d,v],[-u,v-d],[-u,-v+a]]
+          .forEach(([x,z],i)=>i?shape.lineTo(x,-z):shape.moveTo(x,-z));
+        shape.closePath();
+        const geo=new T.ExtrudeGeometry(shape,{depth:.144,steps:1,bevelEnabled:false});
+        geo.rotateX(-Math.PI/2);geo.translate(0,-.072,0);
+        const p0=geo.attributes.position,rgb=new Float32Array(p0.count*3);
+        tint.set(col);
+        for(let i=0;i<p0.count;i++){
+          const x=p0.getX(i),z=p0.getZ(i),y=p0.getY(i);
+          const rough=.014*Math.sin(x*11.8+k*.51)+.012*Math.cos(z*9.2-x*3.7-k*.7);
+          p0.setY(i,y+(y>0?rough:rough*.31));
+          const fleck=.5+.5*Math.sin(x*6.9+z*8.5+k)*Math.cos(z*8.1-x*5.3);
+          shade.copy(tint).lerp(oldSand,.10+fleck*.42).multiplyScalar(y>0?1.02:.84).toArray(rgb,3*i);
+        }
+        geo.setAttribute('color',new T.BufferAttribute(rgb,3));geo.computeVertexNormals();
+        const stone=mesh(geo,col,px,py,pz);stone.material=slabMat;return stone;
+      }
       for(let z=0;z<9;z++)for(let x=0;x<13;x++){
         const px=(x-6)*.89,pz=(z-5)*.77;
         if((x<2&&z>5)||(x>9&&z===0)||R()<.15)continue;
-        const B=box(masonry[Math.floor(R()*masonry.length)],px,.055+jitter(.05),pz,.84,.144,.72);B.rotation.y=jitter(.067);
+        const c=masonry[Math.floor(R()*masonry.length)],y=.055+jitter(.05);
+        const B=worn?chipped(px,y,pz,x+z*13,c):box(c,px,y,pz,.84,.144,.72);
+        B.name='BC008 paving slab';B.rotation.y=jitter(.067);
       }
       for(const [x,z,h] of [[-4.3,-3,2.7],[-1.85,-2.7,1.14],[.76,-3.7,.64],[3.05,-3.7,2.32]]){
         const r=.41+R()*.055, c=masonry[2];box(masonry[0],x,.16,z,r*3,.28,r*3);
