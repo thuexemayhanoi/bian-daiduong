@@ -252,3 +252,7 @@
 
 ### Dot 22/12, lượt 10:30 · BC012 neo đá
 - Bo mép và vành lỗ ba neo; 45/45 tia qua chín lỗ và ba tia đối chứng vẫn bị chắn. 10.968 → 12.432 tam giác/góc. Đã xem ba góc và hai dãy 24 khung; góc rộng, nền và bóng chưa đạt. [Bằng chứng](assets/BC012.md). API trả phí 0.
+
+### 22/12/2026 · Nhánh Dot · BC013 Atlit Yam
+
+Thử bề mặt đá bớt phẳng và mềm mép riêng cho BC013, không thay bố cục hay nhãn CGI. Test bốn bối cảnh và 27 preset Ocean qua; đã xem ba góc và 24 khung máy thấp. [Trước/sau và giới hạn](assets/BC013.md). Giữ Chưa đạt: bóng nền cứng, lòng giếng còn phẳng và chưa kiểm chứng trong phim.

@@ -417,6 +417,7 @@ export function buildSetDraft(def) {
     }
     // BC013–017: distinct site motifs; these forms are not surveyed plans.
     if(['atlit','kekova','yonaguni','atlantis'].includes(p)){
+      const weathered=p==='atlit' && d.stoneWeathering===true;
       const freshStone=(x,z,y,h,L,W,material,skew=.23)=>{
         const shape=new T.Shape();
         const cross=[[-.50,-.25],[-.23,-.53],[.32,-.46],[.55,-.16],[.45,.34],[.15,.52],[-.42,.42]];
@@ -424,19 +425,50 @@ export function buildSetDraft(def) {
           const u0=(u+jitter(skew))*L,v0=(v+jitter(skew))*W;
           if(j===0)shape.moveTo(u0,v0);else shape.lineTo(u0,v0);
         });shape.closePath();
-        const geo=new T.ExtrudeGeometry(shape,{depth:h,steps:1,bevelEnabled:true,bevelThickness:Math.min(.058,h*.19),bevelSize:.053,bevelSegments:1});
+        const geo=new T.ExtrudeGeometry(shape,{depth:h,steps:weathered?4:1,bevelEnabled:true,
+          bevelThickness:weathered?Math.min(.10,h*.25):Math.min(.058,h*.19),
+          bevelSize:weathered?Math.min(.092,Math.min(L,W)*.16):.053,bevelSegments:weathered?2:1});
         geo.rotateX(-Math.PI/2);
         const p0=geo.attributes.position;
         for(let i=0;i<p0.count;i++){
           const X=p0.getX(i),Y=p0.getY(i),Z=p0.getZ(i);
           p0.setY(i,Y+.052*Math.sin(2*X+Z)+.034*Math.cos(.8*X-2*Z));
           p0.setX(i,X+.10*Y*Math.sin(.5+Z));
+          if(weathered){
+            // Pinching and shear across the courses break the machined prism silhouette.
+            // Same coordinates receive the same deformation on both sides of each seam.
+            const level=T.MathUtils.clamp(Y/h,0,1);
+            const phase=x*2.1+z*1.7;
+            const gain=.98+.08*Math.sin(Y*9+X*7-Z*5+phase)-.18*level*level;
+            p0.setX(i,X*gain+.092*level*Math.sin(phase+3*Z));
+            p0.setZ(i,Z*gain+.064*level*Math.cos(phase+4*X));
+            p0.setY(i,p0.getY(i)+.032*Math.sin(phase+13*X-7*Z+6*Y));
+          }
         }geo.computeVertexNormals();
+        if(weathered){
+          const n=geo.attributes.normal, shared=new Map(), q=new T.Vector3();
+          const key=(i)=>[p0.getX(i),p0.getY(i),p0.getZ(i)].map(v=>Math.round(v*1e5)).join(':');
+          for(let i=0;i<p0.count;i++){
+            const k=key(i);
+            if(!shared.has(k))shared.set(k,new T.Vector3());
+            shared.get(k).add(q.fromBufferAttribute(n,i));
+          }
+          for(const avg of shared.values())avg.normalize();
+          for(let i=0;i<p0.count;i++){
+            q.fromBufferAttribute(n,i).lerp(shared.get(key(i)),.74).normalize();
+            n.setXYZ(i,q.x,q.y,q.z);
+          }
+        }
         const tint=new T.Color(material),c=tint.clone(),rgb=new Float32Array(p0.count*3);
         for(let i=0;i<p0.count;i++){
           const X=p0.getX(i)+x,Y=p0.getY(i),Z=p0.getZ(i)+z;
           const mottling=1+.10*Math.sin(X*2.7+Z*.53)-.11*Math.cos(Z*3.35-Y*.4);
-          c.copy(tint).multiplyScalar(mottling).lerp(new T.Color('#838778'),.23/(1+2.7*Y*Y));c.toArray(rgb,3*i);
+          c.copy(tint).multiplyScalar(mottling).lerp(new T.Color('#838778'),.23/(1+2.7*Y*Y));if(weathered){
+            const patch=.5+.5*Math.sin(X*11+Z*3.3)*Math.cos(Z*9-Y*8);
+            const edge=T.MathUtils.clamp((.26-Y)*.95+.19*patch,0,.38);
+            c.lerp(new T.Color('#636851'),edge).multiplyScalar(.96+.09*patch);
+          }
+          c.toArray(rgb,3*i);
         }
         geo.setAttribute('color',new T.BufferAttribute(rgb,3));
         const m=mesh(geo,material,x,y,z);m.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.91});return m;
