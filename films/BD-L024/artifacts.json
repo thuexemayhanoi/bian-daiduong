@@ -1,0 +1,195 @@
+{
+  "runs": [
+    {
+      "id": 51050286232,
+      "name": "BD-L024 Dunkleosteus CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f19158e6e3cd06dfce9623e55ebfcf985670436b",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    },
+    {
+      "id": 51050286155,
+      "name": "BD-L024 narration film 27",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f19158e6e3cd06dfce9623e55ebfcf985670436b",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    },
+    {
+      "id": 51051144104,
+      "name": "BD-L024 Dunkleosteus corrected far plane intermediates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "2c35668539909c24b3a6ffca76cbcf99256677c1",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L024-angle",
+      "id": 17544305092,
+      "run_id": 51050286232,
+      "size_bytes": 10179222,
+      "sha256": "0f5e4461df5c61abd550178a663b3eac0a1363b65ebaa1f95e5126cf32fc177b",
+      "expires_at": "2026-12-29T11:52:49Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-jaw",
+      "id": 17544235178,
+      "run_id": 51050286232,
+      "size_bytes": 11322153,
+      "sha256": "ccd926e3316b1e055bab321029b1df5044e0e8e44c339363a535e009023193d8",
+      "expires_at": "2026-12-29T11:53:15Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-side",
+      "id": 17544051616,
+      "run_id": 51050286232,
+      "size_bytes": 9608883,
+      "sha256": "791bd917ce52256c052d4acbdcee7cefde5f2ab76959ffc1c2d980ca88bfeaa9",
+      "expires_at": "2026-12-29T11:53:06Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-tail",
+      "id": 17543501713,
+      "run_id": 51050286232,
+      "size_bytes": 10515530,
+      "sha256": "692b9fc4fd83aebe680f40cd08ee99451c9def11da526136b992a824c1801d52",
+      "expires_at": "2026-12-29T11:53:25Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-shelf",
+      "id": 17543402155,
+      "run_id": 51050286232,
+      "size_bytes": 14786430,
+      "sha256": "6f1e684a17c3348964e86bbf7e494f55d4ff219000f83cac17757c194675597b",
+      "expires_at": "2026-12-29T11:53:31Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-reverse",
+      "id": 17542794647,
+      "run_id": 51050286232,
+      "size_bytes": 9463414,
+      "sha256": "31ea99c9ecbc2a55b687829c79ef7a097165363e9630026d56bf1d8952dc8e94",
+      "expires_at": "2026-12-29T11:53:15Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-anatomy",
+      "id": 17542263714,
+      "run_id": 51050286232,
+      "size_bytes": 11424390,
+      "sha256": "097f50d8e8718d1e82815e94836fe8df36f48a318a18deea72ce4b458af99de9",
+      "expires_at": "2026-12-29T11:53:22Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-approach",
+      "id": 17541504970,
+      "run_id": 51050286232,
+      "size_bytes": 9750809,
+      "sha256": "2c29bf4e19195690de5741568bcff0dbbe9742c7448559f3a439cf50ddda3119",
+      "expires_at": "2026-12-29T11:52:57Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-voice-3",
+      "id": 17543812509,
+      "run_id": 51050286155,
+      "size_bytes": 10238453,
+      "sha256": "502264c3fffeca03b524d995e3b4933953461defc79bd57c8b71b9e76a4ecf23",
+      "expires_at": "2026-12-29T11:53:34Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-voice-1",
+      "id": 17543287116,
+      "run_id": 51050286155,
+      "size_bytes": 10525302,
+      "sha256": "217addaf2f3436ec78b798d4fe74ba264205cc43db5d561ef7d40e0180837219",
+      "expires_at": "2026-12-29T11:53:39Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-voice-0",
+      "id": 17542794724,
+      "run_id": 51050286155,
+      "size_bytes": 10335615,
+      "sha256": "ec5fbd034260c52db6c37ffcbfc76b46562439a112d11675db915e25a584b4ee",
+      "expires_at": "2026-12-29T11:53:36Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-voice-2",
+      "id": 17542268683,
+      "run_id": 51050286155,
+      "size_bytes": 10197643,
+      "sha256": "9dd71747e749d457a9316f1fafa1e3c64f19cd051d994067371ca18918e4d17c",
+      "expires_at": "2026-12-29T11:53:27Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-angle",
+      "id": 17545196096,
+      "run_id": 51051144104,
+      "size_bytes": 10023783,
+      "sha256": "335f96e55380d7870ab17bd16b3a3e14eaa7221108eecd622ad19273ebff433a",
+      "expires_at": "2026-12-29T12:10:27Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-anatomy",
+      "id": 17543836614,
+      "run_id": 51051144104,
+      "size_bytes": 11225641,
+      "sha256": "c970d208cd0e992dd67c6050baa4fc60f6d6f86a353130527cc3145815daadce",
+      "expires_at": "2026-12-29T11:57:48Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-side",
+      "id": 17543796958,
+      "run_id": 51051144104,
+      "size_bytes": 8808684,
+      "sha256": "3f1e608ec24d33d363db1cf2805f1771010da80b184592b7ac1ae2796148f12b",
+      "expires_at": "2026-12-29T11:57:42Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-tail",
+      "id": 17543253060,
+      "run_id": 51051144104,
+      "size_bytes": 6275853,
+      "sha256": "fdc2fe7b38b591724b6e3a3d581eaa09b146861feb5ee7f7163a933bf6486702",
+      "expires_at": "2026-12-29T11:57:31Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-reverse",
+      "id": 17542703644,
+      "run_id": 51051144104,
+      "size_bytes": 8992264,
+      "sha256": "0b3830bf2bc7fc46dacc5105c348c8be6d04bbff178ec680da484511176ebf90",
+      "expires_at": "2026-12-29T11:57:34Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L024-fix-shelf",
+      "id": 17542214691,
+      "run_id": 51051144104,
+      "size_bytes": 14485581,
+      "sha256": "01dabdbf191fa0ab79afc485f460c06ac8843908dd0c2396464c5e840f190b96",
+      "expires_at": "2026-12-29T11:58:59Z",
+      "verified": true
+    }
+  ]
+}

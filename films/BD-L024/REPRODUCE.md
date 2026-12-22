@@ -15,5 +15,14 @@ python films/BD-L024/make_qa_doc.py
 ```
 Required FFmpeg/ffprobe, Python numpy/scipy/Pillow, DejaVu fonts, CPU. 480s 14400 frames. Reuse verified local or Library files by exact name/size/hash before rendering. Technical PASS is not editorial approval. Do not proceed to other ID until two Library files and exact five sidecars verified.
 
-
-Correction: fix source 2c35668539909c24b3a6ffca76cbcf99256677c1, actual run 51051144104. Initial 40 plates had 28 actual black polygon clipping issues, 12 accepted after source sample + worst-frame assessment. Preserve old ZIP manifests; extract original first, then verified six fix ZIPs into plates, replacing only angle0–4/side0–4/anatomy0–4/shelf0–4/reverse0–4/tail1/3/4. Do not rerender unchanged 12. Optional validated preencode from preencode.py; run check_plates.py on final source selection, review corrected 84 JPGs and confirm no black horizon. Include preencode.log real/user/sys. Initial renderer with far=150 not to be reused for affected plates; fix stage far=250. If same workflow active wait, no duplicate. 18 ZIPs total and 68 measured render attempts, 40 unique plates intended. Reuse final files when valid.
+Correction source 2c35668539909c24b3a6ffca76cbcf99256677c1, run 51051144104;
+retrieve all 6 `BD-L024-fix-*.zip` alongside 12 original ZIPs. Only these 28 source plates
+replaced; use 12 original jaw/approach/tail0/2. Extract corrected MKV/JPG over affected
+originals, retain every ZIP and verify manifests. Run check_plates.py on all 40
+selected MKV. For measured reuse before edit:
+```sh
+{ time python films/BD-L024/preencode.py; } >films/BD-L024/preencode.log 2>&1
+{ time python films/BD-L024/preencode_fix.py; } >films/BD-L024/preencode-fix.log 2>&1
+{ time python films/BD-L024/preencode_cards.py; } >films/BD-L024/preencode-cards.log 2>&1
+```
+Never use stale rejected plates or an old preencoded clip from an invalid source.
