@@ -1,0 +1,86 @@
+{
+  "id": "BD-L024",
+  "sequence": 27,
+  "delivery_batch": 6,
+  "title": "Dunkleosteus: Cá bọc giáp của thời Devon",
+  "duration_seconds": 480,
+  "description": "Dunkleosteus terrelli, cá bọc giáp cổ cuối Devon, có bản xương hàm thay răng rời. Từ hóa thạch Ohio, phim khám phá cơ chế hàm, các giả thuyết bơi và ước tính chiều dài mới năm 2023. Mô hình 3,5 m chỉ là mốc minh họa; thân sau, màu sắc và chuyển động là giả định. CGI có nhãn, không phải footage thật. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "Dunkleosteus",
+    "Dunkleosteus terrelli",
+    "cá bọc giáp",
+    "cá thời Devon",
+    "Arthrodira",
+    "hóa thạch Ohio",
+    "quái vật biển tiền sử",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#Dunkleosteus",
+    "#CaBocGiap",
+    "#BienTienSu",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Quái vật biển",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Một chiếc miệng không có răng như cá mập"
+    },
+    {
+      "timestamp": "01:01",
+      "title": "Ohio từng nằm dưới một vùng biển"
+    },
+    {
+      "timestamp": "02:00",
+      "title": "Giáp xương và khớp nối"
+    },
+    {
+      "timestamp": "03:00",
+      "title": "Lưỡi cắt bằng xương"
+    },
+    {
+      "timestamp": "04:00",
+      "title": "Cuộc tranh luận về chiều dài"
+    },
+    {
+      "timestamp": "05:01",
+      "title": "Dáng bơi mà hóa thạch không giữ trọn"
+    },
+    {
+      "timestamp": "05:56",
+      "title": "Một kẻ săn mồi trong hệ sinh thái"
+    },
+    {
+      "timestamp": "06:57",
+      "title": "Dấu vết còn lại"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Engelman, Diversity (2023) · body length",
+      "url": "https://doi.org/10.3390/d15030318"
+    },
+    {
+      "name": "Engelman, PeerJ (2023) · mouth dimensions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37065696/"
+    },
+    {
+      "name": "Engelman, Palaeontologia Electronica (2024) · reconstruction",
+      "url": "https://palaeo-electronica.org/content/2024/5307-dunkleosteus-reconstruction"
+    },
+    {
+      "name": "Anderson & Westneat, Biology Letters (2007) · feeding mechanics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17443970/"
+    },
+    {
+      "name": "Anderson & Westneat, Paleobiology (2009) · feeding kinematics",
+      "url": "https://doi.org/10.1666/08011.1"
+    },
+    {
+      "name": "Ohio DNR, Peter (2025) · Ohio fossil fish",
+      "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/GF35_Dunkleosteus_Peter_2025.pdf"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "BD-L024",
+  "title": "Dunkleosteus: Cá bọc giáp của thời Devon",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 480,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 14400,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.2089565687511261,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "srt_cues": 138,
+  "srt_no_overlap": true,
+  "sha256": "b1ea789b856addca9098659c1173730d0d98aa71cc87f33833106aa6b6520dd6",
+  "bytes": 135148977,
+  "mobile_sha256": "8e4b130e625fb3e72dd95e2c507513ea20acfbff9fb732059c860bf8d244a2b8",
+  "mobile_bytes": 19991108,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 480.0,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51050286232,
+  "voice_run": 51050286155,
+  "edit_seconds": 171.19434215599995,
+  "shots": 68,
+  "distinct_motion_plates": 40,
+  "accepted_motion_plates": 40,
+  "limitations": "SV039 procedural hypothesis, nominal 3.5 m chosen; anterior armor and paired cutting gnathal plates, deep trunk, paired fins and vertically oriented caudal fin with lateral sweep. Boundaries, coloration, exact plates and biomechanics remain draft. Generalized water column/sediment, not measured habitat. No fossil scan or actual prey event. 8s plates may recur; Q06/editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 2.65,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.4,
+  "mobile_true_peak_dbtp": -2.1,
+  "master_duration": 480.0,
+  "srt_sha256": "2bcdd9736db3d4c874d3e295be94b295fdeb61a63fa2e772677107059f0222cc",
+  "srt_bytes": 18338,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "dcabdc6140d20ead297a07fc8c7f13bc6f3102945de8392ded897fad395aeb0d",
+  "thumbnail_bytes": 125942,
+  "render_measured": {
+    "plates_rendered": 68,
+    "selected": 40,
+    "elapsed_sum_seconds": 827.5,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 827.5,
+  "voice_raw_seconds": 536.68,
+  "voice_worker_elapsed_sum_seconds": 330.1285594439999,
+  "audio_seconds": 480.0,
+  "audio_mix_internal_elapsed_seconds": 34.56056048700009,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.106350582590746,
+  "raw_voice_pcm_max_peak": 0.948944091796875,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.804350602902105,
+  "workflow_runs": [
+    {
+      "id": 51050286232,
+      "name": "BD-L024 Dunkleosteus CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f19158e6e3cd06dfce9623e55ebfcf985670436b",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    },
+    {
+      "id": 51050286155,
+      "name": "BD-L024 narration film 27",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "f19158e6e3cd06dfce9623e55ebfcf985670436b",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    },
+    {
+      "id": 51051144104,
+      "name": "BD-L024 Dunkleosteus corrected far plane intermediates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "2c35668539909c24b3a6ffca76cbcf99256677c1",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 827.5,
+  "artifacts_size_sha256_crc_verified": 18,
+  "local_qa_history": null,
+  "local_preencoded_clips": 50,
+  "local_preencode_original_12_measured": {
+    "real": 16.546,
+    "user": 113.769,
+    "sys": 5.117
+  },
+  "local_preencode_corrected_23_measured": {
+    "real": 38.111,
+    "user": 260.332,
+    "sys": 15.076
+  },
+  "local_preencode_cards_15_measured": {
+    "real": 22.798,
+    "user": 159.776,
+    "sys": 7.904
+  },
+  "local_mix_measured": {
+    "real": 35.558,
+    "user": 39.278,
+    "sys": 4.149
+  },
+  "local_edit_measured": {
+    "real": 171.321,
+    "user": 716.224,
+    "sys": 30.299
+  },
+  "local_final_qa_measured": {
+    "real": 75.863,
+    "user": 120.873,
+    "sys": 13.649
+  },
+  "raw_voice_pcm_nonsilent_lines": 32,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 15443,
+    "sha256": "1e901343292b54b3500ece9547348a332e3c37ba1a7a5b6ad27de6549390dce9"
+  },
+  "thumbnail_source": "angle3 at 2.0 s",
+  "sampled_visual_review": {
+    "source_frames_reviewed": "120 original JPG stills + 84 corrected JPG stills; 12 additional worst-dark-frame samples; frame samples at 0/2/4 seconds, no claim real-time review.",
+    "source_plates_rendered": "68 actual attempts (40 original + 28 corrections); 40 selected, 12 retained and 28 replaced.",
+    "correction": "Black polygon horizon clipping in 28 originals corrected camera far plane 150 to 250. All selected 40 MKV full decode, each 120 frames 960×540 H264 15fps. On corrected clips maximum count luma Y<=19 at 240×136 = 12; retained natural mouth dark pixels observed. No clipping in corrected frame samples.",
+    "morphology": "Deep compact trunk, armor plates concentrated forward, stylized bilateral gnathal plates (some blocks look tooth-like), paired side fins, vertical two-lobed caudal fin with lateral sweep. Gold/brown speculative surface, simple large round eyes; anatomy including exact skull/jaw plate geometry, fins, body proportions and gait requires palaeontological review; not a specimen scan. 3.5 m illustrative not measured. Water column and generalized sediment not measured location or depth.",
+    "decoded_master_stills_reviewed": 8,
+    "decoded_mobile_openers_reviewed": 8,
+    "decoded_mobile_cards_reviewed": 16,
+    "visual_cards_reviewed": "16 distinct illustrations in decoded output; text readable and not clipped, source citations, diagrams and uncertain estimates labelled; graphic content not necessarily photo-realistic.",
+    "thumbnail_review": "1280×720 JPEG viewed, labelled CGI MINH HỌA, title clear, no clipping of text, fish full-body side-angle.",
+    "mobile_subtitle_review": "Visible two-line cues in 7 chapter openers and 15 card samples, safe lower margin, no overlap with chapter headings or card copy in inspected samples. First opener before first narration, one card sample between cues. Proportional segment timing, not word-level.",
+    "editorial_limitations": "HOLD Q06 editorial/morphology including simplified jaw shape and speculative soft tissues, repeated camera plates and schematic seabed; accelerated voice tempo 1.2089566; Vietnamese pronunciation, audible listening, continuous full playback and physical iPhone playback/download not independently verified. Technical pass not approval to publish."
+  }
+}

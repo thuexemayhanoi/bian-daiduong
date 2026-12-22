@@ -1,0 +1,825 @@
+{
+  "id": "BD-L024",
+  "title": "Dunkleosteus: Cá bọc giáp của thời Devon",
+  "duration": 480,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.2089565687511261,
+  "srt_cues": 138,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Một chiếc miệng không có răng như cá mập",
+      "start": 0.0,
+      "end": 61.4,
+      "start_frame": 0,
+      "end_frame": 1842
+    },
+    {
+      "id": "c01",
+      "title": "Ohio từng nằm dưới một vùng biển",
+      "start": 61.4,
+      "end": 120.53333333333333,
+      "start_frame": 1842,
+      "end_frame": 3616
+    },
+    {
+      "id": "c02",
+      "title": "Giáp xương và khớp nối",
+      "start": 120.53333333333333,
+      "end": 180.3,
+      "start_frame": 3616,
+      "end_frame": 5409
+    },
+    {
+      "id": "c03",
+      "title": "Lưỡi cắt bằng xương",
+      "start": 180.3,
+      "end": 240.3,
+      "start_frame": 5409,
+      "end_frame": 7209
+    },
+    {
+      "id": "c04",
+      "title": "Cuộc tranh luận về chiều dài",
+      "start": 240.3,
+      "end": 301.3333333333333,
+      "start_frame": 7209,
+      "end_frame": 9040
+    },
+    {
+      "id": "c05",
+      "title": "Dáng bơi mà hóa thạch không giữ trọn",
+      "start": 301.3333333333333,
+      "end": 356.53333333333336,
+      "start_frame": 9040,
+      "end_frame": 10696
+    },
+    {
+      "id": "c06",
+      "title": "Một kẻ săn mồi trong hệ sinh thái",
+      "start": 356.53333333333336,
+      "end": 417.1666666666667,
+      "start_frame": 10696,
+      "end_frame": 12515
+    },
+    {
+      "id": "c07",
+      "title": "Dấu vết còn lại",
+      "start": 417.1666666666667,
+      "end": 480.0,
+      "start_frame": 12515,
+      "end_frame": 14400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 16.200458333333334,
+      "text": "Nếu nhìn thấy con cá này bơi qua trước mắt, thứ khiến ta dừng lại có lẽ không phải chiếc đuôi mà là cái đầu. Những mảng giáp lớn bao quanh hộp sọ. Thay vì một hàng răng nhọn như cá mập, mép miệng mang các bản xương cứng với cạnh sắc. Liệu một bộ hàm như thế có thể bắt mồi như thế nào?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 16.61060416666667,
+      "end": 31.926583333333333,
+      "text": "Tên của chi cá cổ này là Dunkleosteus. Chúng ta sẽ tập trung vào loài Dunkleosteus terrelli, được biết rõ từ hóa thạch cuối thời Devon. Hành trình hôm nay đi từ đá phiến ở Ohio đến những phép tính cơ học và một cuộc tranh luận thú vị về chiều dài của nó. Không phải tất cả những gì ta nhìn thấy trên màn hình đều được bảo tồn trong đá."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 32.336729166666665,
+      "end": 45.72779166666667,
+      "text": "Cơ thể có phần đầu nặng, phần thân khá sâu và đuôi khỏe trong mô hình là một cách tái dựng có căn cứ, chứ không phải đoạn phim quay vật sống. Nhà nghiên cứu có thể bám theo các phần sọ và giáp hóa thạch, nhưng hình dạng của nhiều phần mềm không còn. Màu nâu xám và nhịp đuôi ở đây chỉ giúp ta hình dung."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 46.1379375,
+      "end": 60.41220833333333,
+      "text": "Có một câu hỏi sẽ theo chúng ta xuyên suốt bộ phim. Làm sao biết một sinh vật có hình dạng và kích thước ra sao khi những vật còn lại chủ yếu là các mảnh của phần đầu? Muốn trả lời, ta phải phân biệt dấu vết quan sát được, suy luận từ sinh vật khác, và những khoảng trống kiến thức. Ba điều ấy không có độ chắc chắn giống nhau."
+    },
+    {
+      "id": "l004",
+      "chapter": "c01",
+      "start": 62.41220833333333,
+      "end": 75.3876875,
+      "text": "Hãy lùi về cuối thời Devon, khoảng ba trăm sáu mươi triệu năm trước. Bản đồ lục địa khi đó khác rất xa hôm nay. Vùng đất nay là bang Ohio của Hoa Kỳ từng nằm dưới một biển nội địa ở vùng cận nhiệt nam bán cầu. Cùng với nhiều loại cá cổ, trong vùng biển ấy có những động vật thuộc nhóm cá bọc giáp."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 75.79783333333333,
+      "end": 89.62772916666667,
+      "text": "Theo tài liệu địa chất bang Ohio, vật liệu mịn từ đất liền và chất hữu cơ từ biển lắng xuống đáy bồn trầm tích. Dần dần, nhiều lớp chất lắng bị nén thành đá phiến sẫm màu. Đó là một phần lý do vì sao ta có thể tìm thấy hóa thạch biển ở một nơi ngày nay là đất liền. Những lớp đá là kho lưu trữ thời gian."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 90.037875,
+      "end": 105.26485416666667,
+      "text": "Điều đặc biệt ở Dunkleosteus là phần giáp và sọ thường dễ nhận ra trong hóa thạch hơn phần thân sau. Đá không tự động giữ lại mọi chi tiết của một cơ thể. Tùy môi trường chôn vùi, thành phần mô và quá trình địa chất, một bộ phận có thể còn trong khi bộ phận khác biến mất. Một mẫu giáp đẹp vẫn không đồng nghĩa với một con cá hoàn chỉnh."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 105.675,
+      "end": 119.52141666666667,
+      "text": "Khi thấy những cảnh đá dưới nước trong phim, hãy nhớ chúng chỉ minh họa môi trường trầm tích, không mô tả chính xác một địa điểm khảo sát. Không ai xác định được một độ sâu duy nhất cho mọi cá thể chỉ từ đầu giáp. Hóa thạch của những sinh vật khác và bản chất của tầng đá bổ sung bức tranh, nhưng từng dữ liệu có giới hạn riêng."
+    },
+    {
+      "id": "l008",
+      "chapter": "c02",
+      "start": 121.52141666666667,
+      "end": 136.29575,
+      "text": "Dunkleosteus thuộc nhóm cá bọc giáp cổ, trong một nhánh được gọi là Arthrodira. Tên nhóm gợi đến sự liên kết giữa phần sọ và giáp vùng thân trước. Khi xem một bộ xương phục dựng, ta không nên tưởng toàn thân được phủ bằng những tấm thép giống áo giáp nhân tạo. Phần giáp lớn tập trung ở đầu và vai, còn thân sau được tái dựng khác."
+    },
+    {
+      "id": "l009",
+      "chapter": "c02",
+      "start": 136.70589583333333,
+      "end": 149.803375,
+      "text": "Các tấm giáp là mô xương khoáng hóa của con vật. Chúng nối với nhau ở các đường tiếp giáp, tạo nên một cấu trúc vừa bảo vệ, vừa mang nhiều thông tin về hộp sọ. Một số diện khớp cho phép phần đầu chuyển động tương đối so với giáp phần thân. Bộ phận này là chìa khóa cho các nghiên cứu về cách mở miệng."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 150.21352083333332,
+      "end": 164.90570833333334,
+      "text": "Nếu giáp chỉ có vai trò bảo vệ, ta sẽ bỏ lỡ một điều thú vị. Hình dạng của nó còn liên quan đến chỗ bám của cơ, đến các đòn bẩy ở sọ và hàm dưới. Một tấm xương hóa thạch có thể được đo theo nhiều chiều và so sánh với vị trí của tấm kế cận. Các nhà cổ sinh vật học dùng các mối quan hệ ấy để kiểm tra cách chúng hoạt động."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 165.31585416666667,
+      "end": 179.30989583333334,
+      "text": "Trong cảnh cận, các đường trên vỏ giáp do nhóm dựng hình tạo ra nhằm gợi ý sự phân tấm. Đây không phải bản quét bề mặt hóa thạch. Độ dày của từng tấm xương, sự khớp kín của các rìa và màu khi sống không được xác nhận bởi mô hình. Nếu cần đo giải phẫu thật, tài liệu và mẫu hóa thạch mới là nơi phải trở lại."
+    },
+    {
+      "id": "l012",
+      "chapter": "c03",
+      "start": 181.30989583333334,
+      "end": 195.0391875,
+      "text": "Quan sát mép miệng. Điểm mạnh không nằm ở số lượng răng như khi ta đếm hàng răng của cá mập. Các yếu tố hàm của Dunkleosteus có những cạnh cắt và phần nhô sắc, có thể đảm nhiệm chức năng xé hoặc cắt con mồi. Đó là lý do khi nói nó cắn bằng bản xương, ta không nên hiểu rằng miệng nó trơn nhẵn và vô hại."
+    },
+    {
+      "id": "l013",
+      "chapter": "c03",
+      "start": 195.44933333333333,
+      "end": 209.60777083333332,
+      "text": "Năm hai nghìn không trăm lẻ bảy, Philip Anderson và Mark Westneat công bố nghiên cứu về cơ học ăn mồi của loài này. Các tác giả kết hợp hình thái sọ với mô hình liên kết cơ học. Một nghiên cứu chi tiết tiếp theo mô tả cách chuyển động tại khớp sọ và giáp thân có thể đi cùng sự hạ hàm dưới, làm rộng miệng rất nhanh."
+    },
+    {
+      "id": "l014",
+      "chapter": "c03",
+      "start": 210.01791666666668,
+      "end": 223.59866666666667,
+      "text": "Miệng mở nhanh có thể góp phần tạo dòng nước hút con mồi vào, còn quá trình đóng hàm tạo lực cắn. Đây là một kết quả dự đoán từ mô hình, không phải một lần đo trực tiếp trên cá sống. Khả năng chịu lực của các bản hàm và lực do cơ sinh ra phụ thuộc vào nhiều thông số, trong đó có kích thước cơ và cách phục dựng."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 224.0088125,
+      "end": 239.31460416666667,
+      "text": "Một số con số lực cắn được phổ biến từ các mô hình cũ dựa vào giả định về kích thước rất lớn. Khi ước tính chiều dài thay đổi, cách diễn giải những giá trị đó cũng cần thận trọng. Vì thế phim không đưa ra một con số lực cắn như kết quả đo chắc chắn, càng không dùng nó để xếp hạng mọi động vật săn mồi từng sống. Điều đáng quan tâm là cơ chế."
+    },
+    {
+      "id": "l016",
+      "chapter": "c04",
+      "start": 241.31460416666667,
+      "end": 256.03310416666665,
+      "text": "Hình ảnh quen thuộc trước đây đôi khi mô tả Dunkleosteus như một con cá dài bằng xe buýt. Những con số từ năm đến mười mét từng được nhắc nhiều. Nhưng không phải mọi ước tính đều chỉ rõ mẫu hóa thạch nào, đại lượng nào đã được đo và cách biến phép đo ấy thành chiều dài toàn thân. Với hóa thạch không hoàn chỉnh, điều này rất quan trọng."
+    },
+    {
+      "id": "l017",
+      "chapter": "c04",
+      "start": 256.44325,
+      "end": 270.3737708333333,
+      "text": "Năm hai nghìn không trăm hai mươi ba, Russell Engelman công bố một phương pháp ước tính dựa trên chiều dài vùng từ gần mắt đến mép sau phần sọ. Ông dùng quan hệ của đại lượng này với chiều dài ở nhiều loài cá để dự đoán chiều dài của loài đã tuyệt chủng. Những kết quả nhỏ hơn rõ rệt so với các ước đoán quen thuộc trước đó."
+    },
+    {
+      "id": "l018",
+      "chapter": "c04",
+      "start": 270.78391666666664,
+      "end": 284.7584166666667,
+      "text": "Nghiên cứu ước tính khoảng ba phẩy bốn mét cho mẫu đại diện cá thể trưởng thành, và khoảng bốn phẩy một mét cho những mẫu lớn nhất được phân tích bằng phương pháp đó. Con số này không phải thước đo một bộ xương nguyên vẹn. Nó là kết quả của một mô hình so sánh. Những giới hạn sai số và giả định vẫn cần được công khai khi sử dụng kết luận."
+    },
+    {
+      "id": "l019",
+      "chapter": "c04",
+      "start": 285.1685625,
+      "end": 300.34777083333336,
+      "text": "Một nghiên cứu khác của cùng tác giả kiểm tra việc lấy kích thước miệng cá mập sống làm đại lượng dự đoán chiều dài cá bọc giáp. Vấn đề là hai nhóm có tỉ lệ cơ thể khác nhau. Miệng rất rộng không nhất thiết tương ứng với một thân rất dài. Mô hình của phim chọn chiều dài biểu diễn ba phẩy năm mét, gần mốc ước tính cá thể trưởng thành, không phải kỷ lục loài."
+    },
+    {
+      "id": "l020",
+      "chapter": "c05",
+      "start": 302.34777083333336,
+      "end": 314.7605208333333,
+      "text": "Bên cạnh chiều dài, nhà nghiên cứu còn muốn biết thân cá sâu đến mức nào, đuôi có hình gì và các vây nằm ở đâu. Một bài tái dựng năm hai nghìn không trăm hai mươi bốn xem xét các mẫu giáp, quan hệ với những cá bọc giáp có hóa thạch tốt hơn, và các nguyên lý hình thái của cá bơi trong nước."
+    },
+    {
+      "id": "l021",
+      "chapter": "c05",
+      "start": 315.17066666666665,
+      "end": 328.74733333333336,
+      "text": "Phục dựng ấy nghiêng về dáng thân chắc, tương đối ngắn và sâu, với vây đuôi có hai thùy phát triển. Điều này khác với nhiều hình minh họa cũ kéo dài cơ thể như một con lươn. Tuy nhiên, đuôi của chính loài đang xét chưa được bảo tồn đủ để xác nhận đường viền chính xác. Cách chọn hình đuôi vẫn dựa vào bằng chứng gián tiếp."
+    },
+    {
+      "id": "l022",
+      "chapter": "c05",
+      "start": 329.1574791666667,
+      "end": 342.3881875,
+      "text": "Vây đuôi dựng đứng trong mô hình quẫy ngang để tạo lực đẩy; thân mềm ở phía sau tham gia chuyển động. Các vây bên giúp ta hình dung sự ổn định và đổi hướng của cá. Không có số đo thực về tần số đập đuôi, tốc độ tối đa, bán kính vòng quay hay mức tiêu hao năng lượng của Dunkleosteus khi bơi."
+    },
+    {
+      "id": "l023",
+      "chapter": "c05",
+      "start": 342.79833333333335,
+      "end": 355.5495833333333,
+      "text": "Dựng hình chuyển động giúp kiểm tra giả thuyết một cách trực quan, nhưng một bộ phim không thay thế một bài kiểm nghiệm cơ sinh học. Nếu mô hình bơi được đẹp mắt chưa có nghĩa đó là dáng bơi thật. Khi dữ kiện hóa thạch mới xuất hiện, các họa sĩ và nhà khoa học có thể sẽ phải điều chỉnh lại những hình ảnh hiện nay."
+    },
+    {
+      "id": "l024",
+      "chapter": "c06",
+      "start": 357.5495833333333,
+      "end": 371.88360416666666,
+      "text": "Biển cuối Devon có những động vật đa dạng, không chỉ có một loài cá nổi tiếng. Từ các phần hàm chắc khỏe và hình thái sọ của Dunkleosteus, người ta suy luận nó là kẻ săn mồi lớn trong hệ sinh thái. Các mô hình cơ học gợi ý bộ hàm có thể xử lý con mồi có phần cứng, chẳng hạn những động vật có giáp hoặc vỏ."
+    },
+    {
+      "id": "l025",
+      "chapter": "c06",
+      "start": 372.29375,
+      "end": 386.12272916666666,
+      "text": "Nhưng một khả năng cơ học không phải danh sách thức ăn xác định. Một chiếc hàm mạnh có thể phục vụ nhiều cách săn mồi và xử lý mồi khác nhau. Không nên biến nhận định có thể cắn qua giáp thành một trận săn cụ thể đã được chứng kiến. Hình ảnh tái dựng chỉ có mục đích minh họa cấu trúc và môi trường, không giả làm bằng chứng."
+    },
+    {
+      "id": "l026",
+      "chapter": "c06",
+      "start": 386.532875,
+      "end": 401.04485416666665,
+      "text": "Đại dương cuối Devon cũng trải qua những biến đổi sâu sắc của hệ sinh thái và những đợt tuyệt chủng quan trọng. Dòng thời gian của các hóa thạch giúp nhà khoa học xem các loài xuất hiện, biến mất và thay đổi theo các tầng đá. Nhưng vì điều kiện bảo tồn không đồng đều, mẫu cuối cùng mà ta tìm thấy không nhất thiết chính là cá thể cuối cùng đã sống."
+    },
+    {
+      "id": "l027",
+      "chapter": "c06",
+      "start": 401.455,
+      "end": 416.1673333333333,
+      "text": "Những câu hỏi về vai trò sinh thái và sự biến mất của loài vẫn cần nhiều loại dữ liệu. Phim không gán một nguyên nhân đơn lẻ chắc chắn cho sự biến mất của Dunkleosteus. Điều ta biết rõ hơn là nó thuộc một nhóm cá cổ từng tồn tại trong những biển rất khác hiện nay, và hóa thạch của chúng tiếp tục giúp chúng ta hiểu lịch sử động vật có hàm."
+    },
+    {
+      "id": "l028",
+      "chapter": "c07",
+      "start": 418.1673333333333,
+      "end": 431.17058333333335,
+      "text": "Hãy trở lại với bộ giáp. Đó là phần có sức thuyết phục hơn cả trong hình dung về Dunkleosteus. Những phần xương bảo tồn cho phép nghiên cứu hình dáng đầu, các khớp sọ và các yếu tố hàm. Từ chúng, những mô hình có thể giải thích cơ chế mở miệng và dự đoán cách lực được truyền trong bộ hàm."
+    },
+    {
+      "id": "l029",
+      "chapter": "c07",
+      "start": 431.5807291666667,
+      "end": 444.48547916666666,
+      "text": "Những điều chưa biết cũng không kém phần thú vị. Chiều dài toàn thân cần được ước tính; biên dạng đuôi và màu sắc cần được giả định. Hành vi ăn mồi và sự vận động chỉ có thể được suy ra ở các mức độ khác nhau. Mỗi kết luận càng cần nêu rõ bằng chứng nào đã được quan sát và giả định nào đã được sử dụng."
+    },
+    {
+      "id": "l030",
+      "chapter": "c07",
+      "start": 444.895625,
+      "end": 458.3938125,
+      "text": "Trở lại câu hỏi đầu phim, Dunkleosteus không cần hàng răng của cá mập để có một bộ máy ăn mồi hiệu quả. Cấu tạo đặc biệt của các bản hàm và các khớp của phần giáp giúp mở ra một hướng nghiên cứu rất riêng. Việc các ước tính chiều dài thay đổi cũng cho thấy khoa học không phải tập hợp những con số bất biến."
+    },
+    {
+      "id": "l031",
+      "chapter": "c07",
+      "start": 458.80395833333336,
+      "end": 472.00002083333334,
+      "text": "Nếu lần sau gặp một hình ảnh cá bọc giáp khổng lồ, hãy thử hỏi ba câu. Hình ảnh đó dựa trên mẫu hóa thạch nào? Phần nào là suy luận, phần nào là dữ kiện? Và kết luận mới có kiểm tra được không? Chính cách đặt câu hỏi ấy biến một câu chuyện về quái vật biển cổ thành cuộc khám phá lịch sử sự sống."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.8,
+  "audio_seconds": 34.56056048700009,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "card_intro",
+      "source": "card_intro",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "card_evidence",
+      "source": "card_evidence",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1782
+    },
+    {
+      "name": "angle0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 1782,
+      "end_frame": 1842
+    },
+    {
+      "name": "chapter1",
+      "source": "shelf0",
+      "chapter": "c01",
+      "start_frame": 1842,
+      "end_frame": 1962
+    },
+    {
+      "name": "card_site",
+      "source": "card_site",
+      "chapter": "c01",
+      "start_frame": 1962,
+      "end_frame": 2202
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 2202,
+      "end_frame": 2442
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 2442,
+      "end_frame": 2682
+    },
+    {
+      "name": "card_shale",
+      "source": "card_shale",
+      "chapter": "c01",
+      "start_frame": 2682,
+      "end_frame": 2922
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c01",
+      "start_frame": 2922,
+      "end_frame": 3162
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c01",
+      "start_frame": 3162,
+      "end_frame": 3402
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c01",
+      "start_frame": 3402,
+      "end_frame": 3616
+    },
+    {
+      "name": "chapter2",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 3616,
+      "end_frame": 3736
+    },
+    {
+      "name": "card_armor",
+      "source": "card_armor",
+      "chapter": "c02",
+      "start_frame": 3736,
+      "end_frame": 3976
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c02",
+      "start_frame": 3976,
+      "end_frame": 4216
+    },
+    {
+      "name": "anatomy1",
+      "source": "anatomy1",
+      "chapter": "c02",
+      "start_frame": 4216,
+      "end_frame": 4456
+    },
+    {
+      "name": "card_joint",
+      "source": "card_joint",
+      "chapter": "c02",
+      "start_frame": 4456,
+      "end_frame": 4696
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c02",
+      "start_frame": 4696,
+      "end_frame": 4936
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c02",
+      "start_frame": 4936,
+      "end_frame": 5176
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c02",
+      "start_frame": 5176,
+      "end_frame": 5409
+    },
+    {
+      "name": "chapter3",
+      "source": "jaw0",
+      "chapter": "c03",
+      "start_frame": 5409,
+      "end_frame": 5529
+    },
+    {
+      "name": "card_blades",
+      "source": "card_blades",
+      "chapter": "c03",
+      "start_frame": 5529,
+      "end_frame": 5769
+    },
+    {
+      "name": "jaw1",
+      "source": "jaw1",
+      "chapter": "c03",
+      "start_frame": 5769,
+      "end_frame": 6009
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c03",
+      "start_frame": 6009,
+      "end_frame": 6249
+    },
+    {
+      "name": "card_feeding",
+      "source": "card_feeding",
+      "chapter": "c03",
+      "start_frame": 6249,
+      "end_frame": 6489
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c03",
+      "start_frame": 6489,
+      "end_frame": 6729
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c03",
+      "start_frame": 6729,
+      "end_frame": 6969
+    },
+    {
+      "name": "jaw3",
+      "source": "jaw3",
+      "chapter": "c03",
+      "start_frame": 6969,
+      "end_frame": 7209
+    },
+    {
+      "name": "chapter4",
+      "source": "side3",
+      "chapter": "c04",
+      "start_frame": 7209,
+      "end_frame": 7329
+    },
+    {
+      "name": "card_size",
+      "source": "card_size",
+      "chapter": "c04",
+      "start_frame": 7329,
+      "end_frame": 7569
+    },
+    {
+      "name": "reverse3",
+      "source": "reverse3",
+      "chapter": "c04",
+      "start_frame": 7569,
+      "end_frame": 7809
+    },
+    {
+      "name": "angle3",
+      "source": "angle3",
+      "chapter": "c04",
+      "start_frame": 7809,
+      "end_frame": 8049
+    },
+    {
+      "name": "card_proxy",
+      "source": "card_proxy",
+      "chapter": "c04",
+      "start_frame": 8049,
+      "end_frame": 8289
+    },
+    {
+      "name": "approach3",
+      "source": "approach3",
+      "chapter": "c04",
+      "start_frame": 8289,
+      "end_frame": 8529
+    },
+    {
+      "name": "side4",
+      "source": "side4",
+      "chapter": "c04",
+      "start_frame": 8529,
+      "end_frame": 8769
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c04",
+      "start_frame": 8769,
+      "end_frame": 8980
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c04",
+      "start_frame": 8980,
+      "end_frame": 9040
+    },
+    {
+      "name": "chapter5",
+      "source": "tail0",
+      "chapter": "c05",
+      "start_frame": 9040,
+      "end_frame": 9160
+    },
+    {
+      "name": "card_tail",
+      "source": "card_tail",
+      "chapter": "c05",
+      "start_frame": 9160,
+      "end_frame": 9400
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c05",
+      "start_frame": 9400,
+      "end_frame": 9640
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c05",
+      "start_frame": 9640,
+      "end_frame": 9880
+    },
+    {
+      "name": "card_motion",
+      "source": "card_motion",
+      "chapter": "c05",
+      "start_frame": 9880,
+      "end_frame": 10120
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c05",
+      "start_frame": 10120,
+      "end_frame": 10360
+    },
+    {
+      "name": "reverse4",
+      "source": "reverse4",
+      "chapter": "c05",
+      "start_frame": 10360,
+      "end_frame": 10600
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c05",
+      "start_frame": 10600,
+      "end_frame": 10696
+    },
+    {
+      "name": "chapter6",
+      "source": "shelf3",
+      "chapter": "c06",
+      "start_frame": 10696,
+      "end_frame": 10816
+    },
+    {
+      "name": "card_ecology",
+      "source": "card_ecology",
+      "chapter": "c06",
+      "start_frame": 10816,
+      "end_frame": 11056
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c06",
+      "start_frame": 11056,
+      "end_frame": 11296
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c06",
+      "start_frame": 11296,
+      "end_frame": 11536
+    },
+    {
+      "name": "card_extinct",
+      "source": "card_extinct",
+      "chapter": "c06",
+      "start_frame": 11536,
+      "end_frame": 11776
+    },
+    {
+      "name": "shelf4",
+      "source": "shelf4",
+      "chapter": "c06",
+      "start_frame": 11776,
+      "end_frame": 12016
+    },
+    {
+      "name": "approach4",
+      "source": "approach4",
+      "chapter": "c06",
+      "start_frame": 12016,
+      "end_frame": 12256
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c06",
+      "start_frame": 12256,
+      "end_frame": 12455
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c06",
+      "start_frame": 12455,
+      "end_frame": 12515
+    },
+    {
+      "name": "chapter7",
+      "source": "anatomy4",
+      "chapter": "c07",
+      "start_frame": 12515,
+      "end_frame": 12635
+    },
+    {
+      "name": "card_final",
+      "source": "card_final",
+      "chapter": "c07",
+      "start_frame": 12635,
+      "end_frame": 12875
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c07",
+      "start_frame": 12875,
+      "end_frame": 13115
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c07",
+      "start_frame": 13115,
+      "end_frame": 13355
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c07",
+      "start_frame": 13355,
+      "end_frame": 13595
+    },
+    {
+      "name": "angle0",
+      "source": "angle0",
+      "chapter": "c07",
+      "start_frame": 13595,
+      "end_frame": 13835
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c07",
+      "start_frame": 13835,
+      "end_frame": 14075
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c07",
+      "start_frame": 14075,
+      "end_frame": 14315
+    },
+    {
+      "name": "anatomy4",
+      "source": "anatomy4",
+      "chapter": "c07",
+      "start_frame": 14315,
+      "end_frame": 14400
+    }
+  ],
+  "source_plates": [
+    "anatomy0",
+    "anatomy1",
+    "anatomy2",
+    "anatomy3",
+    "anatomy4",
+    "angle0",
+    "angle1",
+    "angle2",
+    "angle3",
+    "angle4",
+    "approach0",
+    "approach1",
+    "approach2",
+    "approach3",
+    "approach4",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "reverse0",
+    "reverse1",
+    "reverse2",
+    "reverse3",
+    "reverse4",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelf3",
+    "shelf4",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "side4",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}
