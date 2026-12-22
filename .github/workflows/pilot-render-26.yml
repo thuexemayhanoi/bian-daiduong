@@ -1,0 +1,60 @@
+name: BD-L023 Livyatan CGI intermediate MKV plates
+on:
+  push:
+    branches: ['production/pilot-long-01']
+    paths: ['.github/workflows/pilot-render-26.yml','films/BD-L023/stage.html','films/BD-L023/render.mjs']
+  workflow_dispatch:
+concurrency:
+  group: bian-long-BD-L023-render
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  plates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: angle, shots: 'angle0 angle1 angle2 angle3 angle4'}
+          - {part: side, shots: 'side0 side1 side2 side3 side4'}
+          - {part: jaw, shots: 'jaw0 jaw1 jaw2 jaw3 jaw4'}
+          - {part: tail, shots: 'tail0 tail1 tail2 tail3 tail4'}
+          - {part: anatomy, shots: 'anatomy0 anatomy1 anatomy2 anatomy3 anatomy4'}
+          - {part: dive, shots: 'dive0 dive1 dive2 dive3 dive4'}
+          - {part: glide, shots: 'glide0 glide1 glide2 glide3 glide4'}
+          - {part: shelf, shots: 'shelf0 shelf1 shelf2 shelf3 shelf4'}
+          - {part: surface, shots: 'surface0 surface1 surface2 surface3 surface4'}
+          - {part: wide, shots: 'wide0 wide1 wide2 wide3 wide4'}
+          - {part: head, shots: 'head0 head1 head2 head3 head4'}
+          - {part: belly, shots: 'belly0 belly1 belly2 belly3 belly4'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install rendering dependencies
+        run: |
+          npm install --no-save --no-package-lock three@0.170.0 playwright@1.51.1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || sudo apt-get install -y ffmpeg
+      - name: Render SV038 and BC030 plates on CPU
+        env:
+          PLATE_OUT: ${{ runner.temp }}/plates
+        run: |
+          set -o pipefail
+          mkdir -p "$PLATE_OUT"
+          node films/BD-L023/render.mjs ${{ matrix.shots }} 2>&1 | tee "$PLATE_OUT/render.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: BD-L023-${{ matrix.part }}
+          path: ${{ runner.temp }}/plates
+          retention-days: 7
+          if-no-files-found: warn
+
+
+

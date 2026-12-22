@@ -1,0 +1,131 @@
+# c00 | Một bộ hàm kể chuyện từ biển cổ
+Nếu bắt gặp một bóng đen khổng lồ dưới mặt biển cách đây hàng triệu năm, ta có thể tưởng đó là cá nhà táng. Nhưng khi nhìn vào miệng nó, sự so sánh ấy trở nên đặc biệt. Bộ hàm trên và hàm dưới đều mang những chiếc răng lớn. Cơ thể ấy thuộc về một nhóm cá voi có răng thời tiền sử mà ngày nay không còn đại diện giống hệt.
+ 
+Tên khoa học của chi này là li vi a tan. Tập phim sẽ lần theo lời kể mà chính hóa thạch để lại: một bộ sọ, những phần hàm và răng khổng lồ, những lớp trầm tích ở Peru. Ta không biết tất cả về nó. Nhưng các dấu tích đủ sức thay đổi cách chúng ta hình dung về cá voi săn mồi trong quá khứ.
+
+Hãy quan sát phần đầu của mô hình tái dựng. Nó không phải một con cá nhà táng hiện đại được phóng to. Mõm tương đối rộng, đầu lớn và có răng ở cả hai hàm. Loài vật này thở bằng không khí, bơi bằng đuôi và nuôi con bằng sữa như các loài cá voi khác.
+
+Không có máy quay nào từng ghi lại một cá thể sống. Mọi cảnh bơi trong tập đều là hình ba chiều minh họa dựa trên đặc điểm đã được mô tả. Màu da, vây, chuyển động và môi trường ánh sáng là lựa chọn tạo hình, không phải dữ liệu bảo tồn từ loài vật.
+
+Chúng ta sẽ phân biệt ba điều: thứ được nhìn thấy trên mẫu vật, thứ có thể suy luận bằng giải phẫu so sánh, và những câu hỏi còn mở. Đó là cách một sinh vật đã biến mất có thể kể chuyện mà không cần biến nó thành quái vật trong truyền thuyết.
+
+# c01 | Từ sa mạc Peru đến một đại dương đã mất
+Điểm bắt đầu không phải là một vùng nước xa xôi, mà là một phần sa mạc ở miền nam Peru. Những tầng đá ở bồn trũng Pisco lưu giữ dấu tích của biển cổ. Ngày nay, đá và cát có thể nằm trên mặt đất khô ráo. Khi được lắng đọng, chúng từng là một phần của môi trường biển.
+
+Các nhà địa chất tìm hiểu thứ tự và thành phần của từng tầng. Một đoạn đá có thể chứa vỏ sinh vật nhỏ, một lớp khác giữ lại mảnh xương cá voi hoặc răng cá mập. Đó là những dấu vết có thể dùng để xác định thời kỳ và điều kiện môi trường, thay vì chỉ suy đoán từ kích thước hóa thạch.
+
+Tại Cerro Colorado, các nhà cổ sinh vật học tìm được mẫu sọ đặc biệt của li vi a tan, cùng các phần hàm và răng liên quan. Một mẫu duy nhất có thể cung cấp nhiều thông tin khi các bộ phận có thể đặt trong mối quan hệ giải phẫu với nhau. Việc biết chính xác lớp đá chứa mẫu cũng quan trọng không kém.
+
+Mẫu chuẩn mang số hiệu MUSM một sáu bảy sáu. Trong nghiên cứu mô tả loài, mẫu chuẩn là điểm tựa để các nhà khoa học so sánh những hóa thạch khác và xác định đặc trưng của loài. Nó không tự động mang tất cả đặc điểm của tất cả cá thể từng sống.
+
+Các mẫu hóa thạch từ hệ tầng Pisco còn đại diện cho nhiều nhóm cá voi, cá mập, cá và động vật biển khác. Nhờ sự phong phú ấy, nơi đây cho phép các nhà nghiên cứu tìm hiểu không chỉ từng loài riêng lẻ, mà cả những mối quan hệ sinh thái đã tồn tại trong biển cổ.
+
+# c02 | Một niên đại được cập nhật bằng chứng mới
+Công trình giới thiệu loài năm hai nghìn không trăm mười đăng trên tạp chí Nature ban đầu gán mẫu vật cho khoảng mười hai đến mười ba triệu năm trước. Đó là cách xác định tuổi được sử dụng khi nghiên cứu đầu tiên ra đời. Nhưng câu chuyện địa chất không dừng ở bài báo ấy.
+
+Một nhóm tác giả công bố nghiên cứu chi tiết hơn vào năm hai nghìn không trăm mười bảy. Dựa trên dữ liệu địa tầng mới, hóa thạch tảo cát và định tuổi đồng vị, họ cập nhật tuổi của mẫu li vi a tan ở Cerro Colorado thành khoảng chín phẩy chín đến tám phẩy chín triệu năm.
+
+Hai mốc thời gian này không phải hai thời điểm sinh sống đã được ghi nhận ở cùng mẫu. Mốc cũ được thay thế bằng mốc mới khi bằng chứng địa chất tốt hơn xuất hiện. Khoảng tuổi mới thuộc giai đoạn Torton của Miocen muộn. Bộ sọ không tự mang một chiếc đồng hồ chỉ chính xác năm con vật chết.
+
+Một loại tảo cát có khoảng thời gian tồn tại trong hồ sơ địa chất xác định được tìm thấy ở các tầng lân cận. Khi kết hợp với tuổi đồng vị của các lớp liên quan và thứ tự trầm tích, nó giúp giới hạn khoảng thời gian. Kết quả là một khoảng tuổi địa tầng, chứ không phải ngày sinh hay ngày chết của cá thể.
+
+Khi gặp một bài viết nói li vi a tan sống mười hai đến mười ba triệu năm trước, bạn có thể đang nhìn thấy số liệu của công trình ban đầu. Khi làm phim này, chúng tôi dùng tuổi cập nhật cho mẫu chuẩn. Đó là một ví dụ rõ ràng về cách khoa học tự sửa mình.
+
+# c03 | Tên gọi gợi quái vật nhưng hóa thạch có thật
+Bài báo năm hai nghìn không trăm mười từng đặt tên chi là lê vi a than, theo cách viết tiếng Anh của một tên gắn với sinh vật biển trong truyền thuyết. Cách đặt tên gợi cảm giác lớn lao. Tuy nhiên, tên khoa học phải tuân theo các quy tắc để tránh hai chi khác nhau mang cùng một tên.
+
+Các tác giả sau đó phát hiện tên chi ban đầu đã được dùng từ trước cho một động vật họ hàng voi đã tuyệt chủng. Một đính chính được công bố cùng năm. Tên mới là li vi a tan, và tên loài kết hợp là li vi a tan mel vin lai. Đó là tên hợp lệ dùng trong nội dung này.
+
+Việc tên gọi gợi đến truyền thuyết không khiến loài vật trở thành nhân vật thần thoại. Mẫu sọ có địa điểm tìm thấy, số hiệu bảo tàng, mô tả giải phẫu, phương pháp nghiên cứu và các công trình được công bố. Đó là cơ sở để kiểm tra những nhận định khoa học.
+
+Li vi a tan thuộc nhóm cá voi có răng, trong liên họ cá nhà táng. Nhóm này bao gồm cá nhà táng hiện đại và những nhánh cổ có nhiều đặc điểm khác nhau. Không nên gọi nó là loài cá mập, một con bò sát biển, hay khủng long. Cá voi là động vật có vú.
+
+Cũng không có bằng chứng cho thấy sinh vật trong truyền thuyết cổ là ký ức trực tiếp của con người về loài cá voi Miocen này. Hàng triệu năm ngăn cách chúng với thời đại con người. Phân biệt tên tượng trưng với bằng chứng vật chất giúp câu chuyện trở nên thú vị mà vẫn chính xác.
+
+# c04 | Một bộ sọ lớn và những gì còn thiếu
+Ở mẫu tiêu biểu, phần đầu dài khoảng ba mét. Hãy đặt con số ấy trong bối cảnh: đó là kích thước của một phần cơ thể được nghiên cứu từ hóa thạch, chứ không phải tổng chiều dài của cả con vật. Bộ sọ và các phần hàm được mô tả có cấu trúc rất chắc khỏe.
+
+Các đặc điểm như vị trí ổ răng, bề rộng mõm, hình dạng các mặt xương và vùng gắn cơ có thể được so sánh với nhiều nhóm cá voi khác. Các nhà nghiên cứu không cần thấy con vật đang sống mới biết một số đặc điểm của nó. Nhưng họ cần nói rõ độ mạnh của từng suy luận.
+
+Trong mô hình đang xuất hiện trên màn hình, phần đầu được tạo thành một khối liền với thân. Mắt, lỗ thở và da là những chi tiết được suy ra từ quan hệ họ hàng và kiểu cơ thể cá voi có răng. Hóa thạch không bảo tồn cho chúng ta một bức ảnh chính xác của các mô mềm ấy.
+
+Một đặc điểm đáng chú ý khác là phần hõm lớn trên hộp sọ, liên quan đến vị trí các cấu trúc của đầu. Trong cá nhà táng hiện đại, các bộ phận mềm ở vùng đầu có những chức năng đặc biệt. Với li vi a tan, xương cung cấp gợi ý về bố trí, nhưng không thể tự nó cho biết mọi chức năng.
+
+Nếu chỉ nhìn vào đầu, ta có thể nghi ngờ rằng đây là một kẻ săn mồi lớn. Để củng cố nhận định ấy, cần nhìn tiếp vào răng và cấu trúc hàm. Những bộ phận ấy tạo thành một chuỗi bằng chứng giải phẫu, mạnh hơn bất kỳ một chi tiết đơn độc nào.
+
+# c05 | Những chiếc răng không giống cá nhà táng ngày nay
+Một trong những phát hiện nổi bật ở mẫu chuẩn là các răng rất lớn. Công trình ban đầu mô tả những chiếc răng lớn nhất có đường kính khoảng mười hai xăng ti mét, dài hơn ba mươi sáu xăng ti mét nếu tính cả phần chân. Chúng không phải chỉ là những thân răng nhô ra khỏi miệng.
+
+Hóa thạch răng có thể bao gồm cả phần nằm trong xương hàm khi con vật sống. Vì vậy một chiếc răng hoàn chỉnh trên bàn nghiên cứu không cho biết chiều dài của phần răng mà người ta sẽ thấy khi nó mở miệng. Mô hình minh họa cần phân biệt chân và thân răng, tránh phóng đại.
+
+Ở li vi a tan, răng lớn ở cả hàm trên lẫn hàm dưới. Điều này quan trọng hơn việc đếm một con số răng trong hình ba chiều. Các răng bám sâu, hàm chắc khỏe, và bề mặt tiếp xúc cho thấy một kiểu bộ máy ăn mồi khác với bộ máy hút mồi chuyên hóa.
+
+Hãy nhìn từ bên cạnh rồi từ góc trên của mô hình. Chúng tôi sử dụng số lượng răng quy ước theo tài sản tái dựng, không tuyên bố đang thể hiện một bản sao quét ba chiều của từng chiếc răng mẫu chuẩn. Độ mở hàm cũng chỉ là cử động minh họa, không mô phỏng lực tác động.
+
+Kích thước răng khiến nhiều người dễ nghĩ đến một cuộc săn đuổi dữ dội. Tuy nhiên, dấu tích cho phép kết luận về khả năng sử dụng bộ hàm tốt hơn là về một cuộc tấn công riêng lẻ. Không có hình ảnh hóa thạch nào ghi lại trọn vẹn một lần li vi a tan bắt mồi.
+
+# c06 | Bộ máy cắn và giả thuyết săn cá voi
+Nghiên cứu năm hai nghìn không trăm mười mô tả vùng hố thái dương lớn và các hàm khỏe. Hố thái dương liên quan đến không gian của các cơ tham gia đóng hàm. Khi kết hợp với răng lớn có chức năng ở cả hai hàm, kết cấu ấy hỗ trợ việc giải thích li vi a tan là cá voi săn mồi lớn.
+
+Các tác giả đề xuất rằng nó có thể ăn các loài cá voi tấm sừng nhỏ hoặc trung bình, những con mồi đem lại nhiều năng lượng. Đây là giả thuyết sinh thái dựa vào cơ thể, bộ máy ăn mồi, và bối cảnh các động vật cùng thời. Nó không phải một danh sách các bữa ăn đã được quan sát.
+
+Một cơ thể săn mồi lớn cần nguồn thức ăn có thể đáp ứng nhu cầu năng lượng của mình. Phần mỡ của động vật biển có vú có giá trị năng lượng. Nhưng từ đó không thể biết con vật chỉ chọn một bộ phận nhất định của con mồi, có luôn săn con yếu hay săn theo một cách cố định.
+
+Các răng và hàm chắc khỏe không phải phép đo lực cắn theo niu tơn. Để tính lực cắn cần hình học cơ, đòn bẩy, tỉ lệ, cách đặt tải và nhiều giả định về mô mềm. Ta cũng không được biến độ lớn của răng thành một con số lực cắn chính xác mà không có phương pháp tính công khai.
+
+Hình ảnh trong chương này chỉ là quan sát hàm và chuyển động mô phỏng. Không dựng trận chiến, không gán hành vi cho một cá thể thật. Điều đáng giá hơn là cách các dấu tích riêng lẻ cùng hướng tới một kiểu sinh thái săn mồi có cơ sở, đồng thời vẫn để ngỏ chi tiết.
+
+# c07 | So sánh với cá nhà táng đang sống
+Cá nhà táng lớn hiện đại có phần đầu khổng lồ và lặn xuống sâu để kiếm ăn. Mực và các động vật khác là thức ăn quan trọng của chúng. Theo tài liệu của cơ quan quản lý nghề cá Hoa Kỳ, răng lớn thường mọc ở hàm dưới; răng hàm trên hiếm khi nhô ra khỏi lợi.
+
+Cá nhà táng hiện đại sử dụng định vị bằng âm thanh để phát hiện vật thể và con mồi. Chúng có những cấu trúc đầu đặc biệt; bộ máy kiếm ăn liên quan đến việc hút mồi. Đây là những quan sát về loài đang sống, không phải bằng chứng rằng li vi a tan cũng làm y hệt.
+
+Về mặt tiến hóa, nhóm cá nhà táng cổ từng đa dạng hơn nhiều so với hiện nay. Một số nhánh có bộ răng và hàm thích hợp cho việc cắn con mồi lớn. Những nhánh khác có cấu tạo khác biệt. Không nên xếp tất cả về một mô hình sinh học duy nhất chỉ vì chúng cùng liên họ.
+
+Một so sánh hữu ích là phân biệt cách thu nhận mồi. Bộ răng chức năng ở hai hàm và phần xương gắn cơ lớn ở li vi a tan hỗ trợ cách ăn mồi bằng cắn và giữ. Bộ máy hút mồi của cá nhà táng hiện đại minh họa một hướng chuyên hóa khác.
+
+Không phải loài sống hiện nay bắt buộc nhỏ hơn, yếu hơn hay kém tiến hóa hơn. Sự khác biệt là các thích nghi với lối sống, nguồn thức ăn và môi trường khác nhau. Tiến hóa không phải cuộc thi chọn ra loài mạnh nhất theo một thước đo duy nhất. Các hóa thạch mở rộng hình dung về những cách kiếm ăn từng tồn tại.
+
+# c08 | Chiều dài, tỉ lệ và chuyển động tái dựng
+Một câu hỏi thường được đặt ra là li vi a tan dài bao nhiêu. Câu trả lời bắt đầu từ phần đầu khoảng ba mét và các so sánh tỉ lệ với họ hàng. Tài liệu của trường New York Tech đưa khoảng ước tính mười ba đến mười sáu mét cho thân thể. Đây không phải số đo một bộ xương hoàn chỉnh.
+
+Tỉ lệ đầu so với thân thay đổi giữa các loài và theo kích thước. Nếu lấy cùng một chiều dài sọ nhưng áp dụng hai tỉ lệ cơ thể khác nhau, ta sẽ thu được hai ước tính tổng chiều dài khác nhau. Sai số không nhất thiết do cân đo sai; nó còn đến từ mô hình so sánh.
+
+Trong phim này, thước minh họa dùng một bản tái dựng dài danh định mười bốn mét. Đây là một lựa chọn trình bày hợp lý trong khoảng ước tính, không phải khẳng định cá thể mẫu chuẩn dài chính xác mười bốn mét. Chúng tôi không gán khối lượng hay kỷ lục dài nhất cho nó.
+
+Nhìn cơ thể từ bên và trên xuống, ta có thể thấy hai vây ngực và vây đuôi nằm ngang của mô hình. Thú biển bơi nhờ cử động lên xuống của vùng đuôi. Hình dạng vây mềm cụ thể, độ lớn của từng vây và nhịp đập trong các cảnh là những giả định dựa trên cá voi.
+
+Sinh vật này cần hít thở không khí. Dù các cảnh lặn hoặc tiến gần vùng nước sáng được mô phỏng, chúng không cho biết độ sâu thực sự mà li vi a tan săn mồi, thời gian có thể lặn, tốc độ bơi cực đại, hoặc chính xác cơ quan phát âm của nó hoạt động ra sao.
+
+# c09 | Biển Miocen và một mạng lưới thức ăn đa dạng
+Những hóa thạch ở hệ tầng Pisco cho thấy một môi trường chứa nhiều nhóm động vật biển. Các nghiên cứu sinh thái cổ dựa trên mẫu cá voi có răng, cá voi tấm sừng, cá mập, cá xương và nhiều sinh vật khác giúp hình dung một hệ thống phức tạp hơn rất nhiều so với một con vật khổng lồ.
+
+Tảo cát là nhóm vi sinh vật có vai trò quan trọng trong hồ sơ trầm tích nơi đây. Các tầng giàu tảo cát và dữ liệu địa chất được sử dụng khi nghiên cứu môi trường có năng suất sinh học cao. Dòng nước giàu dinh dưỡng có thể nuôi dưỡng chuỗi thức ăn, nhưng cường độ cụ thể thay đổi theo thời kỳ.
+
+Nghiên cứu về cổ sinh thái Pisco công bố năm hai nghìn không trăm hai mươi mốt xem xét hàng trăm ghi nhận hóa thạch và sự biến đổi các quần xã. Hình ảnh thềm biển mà chúng ta đang xem chỉ là cảnh thềm biển CGI tổng quát. Nó không phải bản đồ chính xác đáy biển nơi mẫu chuẩn được tìm ra.
+
+Khi nhiều loài săn mồi lớn cùng xuất hiện trong một hệ sinh thái, ta có thể đặt câu hỏi chúng phân chia nguồn thức ăn thế nào. Một số con mồi có thể trùng nhau; các loài khác có thể khác môi trường sống hoặc cách kiếm ăn. Cần bằng chứng riêng để xác định quan hệ giữa hai loài cụ thể.
+
+Mối quan hệ giữa cá voi cổ với các sinh vật khác vì vậy không thể hiểu nếu chỉ tập trung vào chiếc hàm. Một động vật lớn phụ thuộc vào mạng lưới sản xuất thức ăn từ những sinh vật nhỏ. Mỗi lớp trầm tích cho biết một phần lịch sử, và các phần ấy không luôn thuộc cùng thời điểm chính xác.
+
+# c10 | Megalodon, những chiếc răng rời và câu hỏi tuyệt chủng
+Cá mập khổng lồ me ga lô đôn cũng được ghi nhận từ trầm tích Miocen của Peru. Công trình về li vi a tan nhắc đến nó như một loài săn mồi lớn cùng thời. Điều đó khiến khả năng cạnh tranh nguồn thức ăn trở thành một câu hỏi hấp dẫn, nhưng không phải bằng chứng về một lần đối đầu trực tiếp.
+
+Hai sinh vật có bộ máy kiếm ăn rất khác nhau, một là cá mập với bộ xương sụn, một là động vật có vú. Trầm tích chứa dấu tích của hai nhóm giúp chúng ta thảo luận về sinh thái, nhưng không thể chỉ từ đó xác định loài thắng trong một cuộc đối đầu tưởng tượng.
+
+Một số răng khổng lồ rời rạc từ các nơi khác trên thế giới đã được so sánh với li vi a tan hoặc các cá voi có răng săn mồi lớn tương tự. Tuy nhiên, những mẫu răng rời thiếu đặc điểm của bộ sọ đầy đủ có thể không đủ để xác định chính xác đến loài.
+
+Vậy li vi a tan biến mất khi nào và vì sao? Hồ sơ hóa thạch không đầy đủ khiến thời điểm cuối cùng của một loài khó xác định chính xác. Biến đổi khí hậu, quần xã con mồi và điều kiện đại dương có thể tạo áp lực lên hệ sinh thái. Chúng ta chưa có chứng cứ đủ để quy một nguyên nhân duy nhất cho loài này.
+
+Cũng không có cơ sở để nói loài vẫn tồn tại bí mật ở một vùng biển sâu ngày nay. Cá voi lớn phải thở không khí, tham gia mạng lưới thức ăn và có quần thể sinh sản. Giả thuyết về sinh vật còn sống cần bằng chứng độc lập. Hồ sơ được nghiên cứu ở đây là hồ sơ hóa thạch.
+
+# c11 | Điều còn lại từ một kẻ săn mồi khổng lồ
+Trở lại với bộ sọ ở Peru. Từ mẫu vật ấy, các nhà khoa học đã nhận dạng một cá voi có răng khổng lồ khác biệt. Răng lớn ở cả hai hàm và vùng cơ khỏe cung cấp căn cứ để suy luận về một bộ máy cắn mồi quan trọng trong các biển Miocen.
+
+Những số liệu như chiều dài sọ, kích thước răng và khoảng tuổi địa tầng là dữ liệu hoặc ước tính nghiên cứu có thể tra được. Chiều dài toàn thân, màu da, chuyển động và biểu hiện sống lại phải được trình bày với mức chắc chắn thấp hơn. Điều đó không làm cảnh tái dựng kém ý nghĩa; nó làm rõ mục đích của cảnh.
+
+Chúng ta đã biết rằng cá voi có nhiều cách thích nghi với việc kiếm ăn. Một nhánh từng có bộ hàm chắc khỏe và răng lớn, trong khi những nhánh còn sống có những đặc điểm khác. Biển cổ là nơi các quần xã liên tục thay đổi và nhiều nhánh sinh vật không còn hiện diện.
+
+Mỗi câu hỏi chưa được giải đáp là cơ hội để nghiên cứu thêm: một mẫu xương khác có thể làm rõ tỉ lệ thân, một tầng đá được định tuổi tốt hơn có thể làm rõ thời gian, và một nghiên cứu so sánh sẽ giúp kiểm tra giả thuyết kiếm ăn. Không nhất thiết phải có câu trả lời tuyệt đối ngay lập tức.
+
+Tập phim kết thúc bằng hình ảnh tái dựng li vi a tan lướt qua cột nước. Nếu lần sau bạn nhìn thấy một chiếc răng hóa thạch, hãy nhớ rằng điều đáng kinh ngạc không chỉ là kích thước. Đó còn là những câu hỏi mà một dấu tích có thể giúp con người kiểm tra, kể lại và tiếp tục tìm hiểu.
