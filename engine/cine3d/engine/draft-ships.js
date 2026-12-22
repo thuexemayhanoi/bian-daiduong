@@ -299,6 +299,21 @@ function vessel(g,d){
  if(o.aFrame)tube(g,c.gold,[-.14,.87,-1.63],[.14,.87,-1.63],.042);
  if(o.sidewheels)for(const side of [-1,1]){
    // Covered side-wheel silhouettes only, with no moving parts.
+   if(d.id==='PT007'){
+    // Static painted side casings only, with no depiction of the mechanism.
+    const f=new T.Group();g.add(f);f.position.set(side*.462,.078,-.10);f.rotation.y=side*Math.PI/2;
+    const piece=(rx,ry,z,depth,m)=>{
+     const s=new T.Shape();s.moveTo(rx,0);
+     for(let j=1;j<=36;j++){const a=j*Math.PI/36;s.lineTo(rx*Math.cos(a),ry*Math.sin(a));}
+     s.closePath();
+     return mesh(f,new T.ExtrudeGeometry(s,{depth,bevelEnabled:true,bevelSegments:2,bevelThickness:.011,bevelSize:.009}),m,0,0,z);
+    };
+    piece(.282,.273,0,.131,mat('#c9baa3',.84,.05));
+    piece(.246,.229,.139,.009,mat('#a69780',.86,.03));
+    piece(.223,.204,.156,.004,mat('#d8cbb5',.86,.03));
+    box(f,c.dark,0,-.014,.080,.572,.031,.179);
+    continue;
+   }
    const cover=mesh(g,new T.CylinderGeometry(.29,.29,.16,20,1,false,0,Math.PI),c.white,side*.54,.09,-.10);
    cover.rotation.z=Math.PI/2;
    const lip=tor(g,c.gold,side*.628,.088,-.10,.245,.025);lip.rotation.y=Math.PI/2;
