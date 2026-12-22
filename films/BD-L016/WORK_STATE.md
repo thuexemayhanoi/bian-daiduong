@@ -1,2 +1,1 @@
-# BD-L016 — IN_PROGRESS lượt 09/10
-Source 7ceae840548ac8977a33579fef2a72e5263fcd15. Render 50933821372 and voice 50933821368 in_progress, only intermediate artifacts. Local postproduction code compiled; recovery REPRODUCE.md. Verify actual runs, do not duplicate active jobs. No MP4 created/delivered. Lock #20, no #21.
+LOCK ACTIVE / sequence 20 BD-L016 / lượt09. 14 ZIP verified; 45 voice PCM, 480s mix verified. Targeted hero 4 repair on push only; do not rerender the other 36. Await repair and confirm actual render and voice run status before encode. No MP4 in GitHub or Drive. Delivery pending; 19/100, 4/5.
