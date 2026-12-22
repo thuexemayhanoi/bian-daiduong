@@ -13,7 +13,7 @@ def convert(l):
  return np.frombuffer(b,np.float32)
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: ys=list(ex.map(convert,T['lines']))
 assert all(len(y)>sr*.2 and np.isfinite(y).all() for y in ys)
-# Conform the natural narration to 12-minute budget with gentle pauses and chapter transitions.
+# Conform the natural narration to 13-minute budget with gentle pauses and chapter transitions.
 target=780; opening=4.; closing=8.; transition=2.0
 gap=(target-opening-closing-(len(T["chapters"])-1)*transition-sum(len(y)/sr for y in ys))/(len(ys)-len(T["chapters"]))
 assert .2<=gap<=1.0,gap

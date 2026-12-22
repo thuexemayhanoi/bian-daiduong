@@ -1,0 +1,105 @@
+{
+  "id": "BD-L027",
+  "sequence": 30,
+  "delivery_batch": 6,
+  "title": "Elasmosaurus: Chiếc cổ dài trong biển cổ đại",
+  "duration_seconds": 780,
+  "description": "Elasmosaurus: một bò sát biển có cổ rất dài. Tìm hiểu mẫu ANSP 10081 từ Kansas, lịch sử đọc ngược bộ xương, 72 đốt cổ được bảo tồn, giới hạn uốn cổ, sức cản và bốn chân chèo. Phân biệt hóa thạch, mô hình khoa học và giả thuyết kiếm ăn. CGI SV042 danh định 10 m, không phải đo mẫu thật hay cảnh quay thật. HOLD biên tập, chưa công bố.",
+  "tags": [
+    "Elasmosaurus",
+    "bò sát biển tiền sử",
+    "plesiosaur",
+    "cổ dài",
+    "Phấn Trắng",
+    "hóa thạch Kansas",
+    "Bí Ẩn Đại Dương"
+  ],
+  "hashtags": [
+    "#Elasmosaurus",
+    "#Plesiosaur",
+    "#BienTienSu",
+    "#BiAnDaiDuong"
+  ],
+  "playlist": "Quái vật biển",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Chiếc cổ dài trong biển cổ đại"
+    },
+    {
+      "timestamp": "01:07",
+      "title": "Biển cổ ở giữa Bắc Mỹ"
+    },
+    {
+      "timestamp": "02:10",
+      "title": "Hóa thạch đã từng bị đọc ngược"
+    },
+    {
+      "timestamp": "03:15",
+      "title": "Bảy mươi hai đốt cổ"
+    },
+    {
+      "timestamp": "04:18",
+      "title": "Cổ dài được xây từ những khớp nhỏ"
+    },
+    {
+      "timestamp": "05:21",
+      "title": "Chiếc cổ có uốn thành hình thiên nga?"
+    },
+    {
+      "timestamp": "06:24",
+      "title": "Chi phí của một hình dạng khác thường"
+    },
+    {
+      "timestamp": "07:29",
+      "title": "Bốn chân chèo phối hợp"
+    },
+    {
+      "timestamp": "08:31",
+      "title": "Cổ dài có giúp bắt mồi?"
+    },
+    {
+      "timestamp": "09:37",
+      "title": "Những viên đá và dấu vết bữa ăn"
+    },
+    {
+      "timestamp": "10:42",
+      "title": "Một bộ xương không phải ảnh chụp"
+    },
+    {
+      "timestamp": "11:48",
+      "title": "Chiếc cổ kể lại điều gì?"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sachs (2005) · Paludicola",
+      "url": "https://rivp-paludicola.org/wp-content/uploads/2025/09/5-3-sachs-2005.pdf"
+    },
+    {
+      "name": "Sachs, Kear & Everhart (2013) · PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0070877"
+    },
+    {
+      "name": "Zammit, Daniels & Kear (2008)",
+      "url": "https://doi.org/10.1016/j.cbpa.2007.09.004"
+    },
+    {
+      "name": "Gutarra và cs. (2022) · Communications Biology",
+      "url": "https://doi.org/10.1038/s42003-022-03322-y"
+    },
+    {
+      "name": "Muscutt và cs. (2017)",
+      "url": "https://doi.org/10.1098/rspb.2017.0951"
+    },
+    {
+      "name": "Pourfarzan và cs. (2022)",
+      "url": "https://doi.org/10.1088/1748-3190/ac7fd2"
+    },
+    {
+      "name": "McHenry, Cook & Wroe (2005)",
+      "url": "https://doi.org/10.1126/science.1117241"
+    }
+  ],
+  "status": "HOLD — chưa công bố"
+}

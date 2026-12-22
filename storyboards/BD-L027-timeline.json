@@ -1,0 +1,1276 @@
+{
+  "id": "BD-L027",
+  "title": "Elasmosaurus: Chiếc cổ dài trong biển cổ đại",
+  "duration": 780,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.0130390761821366,
+  "srt_cues": 192,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Chiếc cổ dài trong biển cổ đại",
+      "start": 0.0,
+      "end": 67.13333333333334,
+      "start_frame": 0,
+      "end_frame": 2014
+    },
+    {
+      "id": "c01",
+      "title": "Biển cổ ở giữa Bắc Mỹ",
+      "start": 67.13333333333334,
+      "end": 130.5,
+      "start_frame": 2014,
+      "end_frame": 3915
+    },
+    {
+      "id": "c02",
+      "title": "Hóa thạch đã từng bị đọc ngược",
+      "start": 130.5,
+      "end": 195.9,
+      "start_frame": 3915,
+      "end_frame": 5877
+    },
+    {
+      "id": "c03",
+      "title": "Bảy mươi hai đốt cổ",
+      "start": 195.9,
+      "end": 258.8333333333333,
+      "start_frame": 5877,
+      "end_frame": 7765
+    },
+    {
+      "id": "c04",
+      "title": "Cổ dài được xây từ những khớp nhỏ",
+      "start": 258.8333333333333,
+      "end": 321.3,
+      "start_frame": 7765,
+      "end_frame": 9639
+    },
+    {
+      "id": "c05",
+      "title": "Chiếc cổ có uốn thành hình thiên nga?",
+      "start": 321.3,
+      "end": 384.76666666666665,
+      "start_frame": 9639,
+      "end_frame": 11543
+    },
+    {
+      "id": "c06",
+      "title": "Chi phí của một hình dạng khác thường",
+      "start": 384.76666666666665,
+      "end": 449.1333333333333,
+      "start_frame": 11543,
+      "end_frame": 13474
+    },
+    {
+      "id": "c07",
+      "title": "Bốn chân chèo phối hợp",
+      "start": 449.1333333333333,
+      "end": 511.6333333333333,
+      "start_frame": 13474,
+      "end_frame": 15349
+    },
+    {
+      "id": "c08",
+      "title": "Cổ dài có giúp bắt mồi?",
+      "start": 511.6333333333333,
+      "end": 577.5666666666667,
+      "start_frame": 15349,
+      "end_frame": 17327
+    },
+    {
+      "id": "c09",
+      "title": "Những viên đá và dấu vết bữa ăn",
+      "start": 577.5666666666667,
+      "end": 642.6,
+      "start_frame": 17327,
+      "end_frame": 19278
+    },
+    {
+      "id": "c10",
+      "title": "Một bộ xương không phải ảnh chụp",
+      "start": 642.6,
+      "end": 708.8,
+      "start_frame": 19278,
+      "end_frame": 21264
+    },
+    {
+      "id": "c11",
+      "title": "Chiếc cổ kể lại điều gì?",
+      "start": 708.8,
+      "end": 780.0,
+      "start_frame": 21264,
+      "end_frame": 23400
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 19.701,
+      "text": "Một bóng dài lướt ngang qua cột nước. Trong ánh sáng mờ, chiếc đầu nhỏ xuất hiện trước, rồi một dải cổ thon kéo dài phía sau. Mãi sau đó mới thấy thân tròn và bốn chân chèo lớn. Đây là tái dựng, không phải cảnh quay thật. Vì sao một con bò sát biển lại mang một chiếc cổ dài đến mức tưởng chừng bất tiện?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 20.122416666666666,
+      "end": 36.755625,
+      "text": "Tên của nó là Elasmosaurus, một thành viên đặc biệt của nhóm bò sát biển cổ Plesiosauria. Khác với những họ hàng đầu lớn cổ ngắn như pliosaur, con vật này có cổ rất dài, đầu tương đối nhỏ, thân chắc và các chi biến thành chân chèo. Hình ảnh trên màn hình là một mô hình giả định dựa vào dáng chung ấy."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 37.17704166666667,
+      "end": 51.30166666666667,
+      "text": "Nếu chỉ nhìn hình bóng, ta dễ tưởng nó giống một con rắn có thân rùa. Nhưng cấu trúc bên trong kể câu chuyện khác. Cổ được tạo từ hàng chục đốt xương riêng biệt, nối với nhau bằng khớp và mô mềm. Độ dài không tự động có nghĩa là nó có thể cuộn lại hay vặn mình theo mọi hướng."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 51.723083333333335,
+      "end": 66.1235625,
+      "text": "Trong chuyến khám phá này, chúng ta sẽ trở về một vùng biển đã biến mất, xem cách một mẫu hóa thạch được xác định lại, tìm hiểu chiếc cổ và bốn chân chèo. Cuối cùng, chúng ta sẽ phân biệt những gì xương đá thực sự cho biết với những ý tưởng về cách Elasmosaurus tìm thức ăn."
+    },
+    {
+      "id": "l004",
+      "chapter": "c01",
+      "start": 68.1235625,
+      "end": 84.05164583333334,
+      "text": "Hóa thạch định danh của Elasmosaurus platyurus đến từ đá Phấn Trắng muộn ở miền tây bang Kansas, Hoa Kỳ. Ngày nay nơi ấy nằm sâu trong đất liền. Nhưng ở thời kỳ đó, nước biển từng phủ một phần rộng lớn giữa lục địa Bắc Mỹ. Cảnh quan và các đường bờ đã thay đổi qua hàng chục triệu năm."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 84.4730625,
+      "end": 98.02422916666667,
+      "text": "Biển nội địa phía tây Bắc Mỹ là một hệ thống biển có các vùng nước rộng và những quần xã khác nhau. Trầm tích nơi phát hiện mẫu gốc được xếp vào phần đầu của tầng Campanian. Khoảng thời gian này thuộc Phấn Trắng muộn, cách rất xa kỷ Jura nổi tiếng với nhiều loài khủng long."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 98.44564583333333,
+      "end": 112.8304375,
+      "text": "Những lớp bùn, trầm tích và hóa thạch là dấu vết để giới nghiên cứu hình dung môi trường. Không thể chỉ từ xương của một cá thể mà biết chính xác độ trong của nước, nhiệt độ hay nơi nó đi kiếm ăn mỗi ngày. Cảnh đáy biển trên màn hình là minh họa khái quát chứ không tái tạo địa điểm khảo sát."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 113.25185416666666,
+      "end": 129.501875,
+      "text": "Một hệ sinh thái biển không chỉ gồm những loài săn mồi lớn. Có động vật nhỏ trong cột nước, động vật không xương sống ở đáy, và nhiều nguồn thức ăn khác nhau. Elasmosaurus là một thành phần của thế giới ấy. Nó không sống trong một đại dương chỉ có quái vật, và không cần được mô tả như một sinh vật siêu nhiên."
+    },
+    {
+      "id": "l008",
+      "chapter": "c02",
+      "start": 131.501875,
+      "end": 148.240125,
+      "text": "Năm một nghìn tám trăm sáu mươi bảy, những mảnh xương dài được tìm thấy tại Kansas. Năm sau, nhà cổ sinh vật học Edward Drinker Cope công bố tên Elasmosaurus platyurus. Nhưng cách hiểu ban đầu của ông về bộ xương rất khác với cách chúng ta hiểu ngày nay. Hàng đốt dài được diễn giải như một chiếc đuôi."
+    },
+    {
+      "id": "l009",
+      "chapter": "c02",
+      "start": 148.66154166666666,
+      "end": 163.27120833333333,
+      "text": "Hãy thử đặt những đốt sống rời nhau lên một chiếc bàn. Nếu thiếu đầu, thiếu nhiều xương ở giữa và chưa biết rõ những đặc điểm giải phẫu của họ hàng gần, việc nhận biết mỗi đầu của chuỗi xương có thể khó khăn. Thế nhưng từng mặt khớp và vị trí gắn xương sườn có thể giúp ta xác định chúng."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 163.692625,
+      "end": 178.34510416666666,
+      "text": "Một cách phục dựng ban đầu đã đặt phần đầu ở phía sai của chuỗi đốt sống. Sau khi xem xét lại cấu trúc xương, chiếc đuôi tưởng tượng ngắn đi, còn phía kia trở thành chiếc cổ cực dài. Câu chuyện không chứng minh rằng khoa học không đáng tin, mà nhắc rằng một giả thuyết có thể được kiểm tra bằng vật chứng."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 178.76652083333335,
+      "end": 194.90825,
+      "text": "Mẫu hóa thạch mang mã ANSP 10081 được lưu ở Viện Khoa học Tự nhiên Philadelphia. Nó gồm nhiều phần của cột sống và một số mảnh sọ, nhưng không phải một con vật còn nguyên từng bộ phận. Mỗi lần nghiên cứu lại mẫu gốc, các nhà cổ sinh vật học có cơ hội điều chỉnh cách dựng và cách diễn giải."
+    },
+    {
+      "id": "l012",
+      "chapter": "c03",
+      "start": 196.90825,
+      "end": 212.30227083333332,
+      "text": "Con số thường được nhắc tới nhất về Elasmosaurus là bảy mươi hai. Nghiên cứu năm hai nghìn không trăm mười ba của Sachs, Kear và Everhart xem xét lại mẫu định danh, bao gồm các đốt ở vùng chuyển tiếp cổ và thân. Họ kết luận rằng mẫu này có tối đa bảy mươi hai đốt cổ được bảo tồn."
+    },
+    {
+      "id": "l013",
+      "chapter": "c03",
+      "start": 212.7236875,
+      "end": 226.79527083333332,
+      "text": "Tại sao việc đếm lại quan trọng? Cổ không chỉ là một chuỗi xương có hình giống nhau. Ở nơi cổ nối với thân, đặc điểm của đốt sống thay đổi dần. Vị trí nơi xương sườn tiếp xúc với đốt sống là một trong những dấu hiệu để nhà nghiên cứu phân biệt các nhóm đốt và tránh tính nhầm."
+    },
+    {
+      "id": "l014",
+      "chapter": "c03",
+      "start": 227.2166875,
+      "end": 241.51702083333333,
+      "text": "Các tác giả cũng nhận diện một phần đốt cổ trước đó bị tách khỏi chuỗi chính. Khi một mảnh xương được đặt về đúng vị trí, con số thống kê có thể thay đổi. Điều này cho thấy vì sao nghiên cứu hóa thạch không đơn giản là nhìn ảnh hay đếm những đoạn giống nhau trên một mô hình trưng bày."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 241.9384375,
+      "end": 257.83520833333336,
+      "text": "Elasmosaurus không nhất thiết giữ mọi kỷ lục về số đốt. Nghiên cứu năm hai nghìn không trăm mười ba so sánh nó với Albertonectes, một họ hàng có bảy mươi lăm đốt cổ. Đếm đốt khác với đo độ dài tuyệt đối bằng mét. Một đốt có thể dài hơn đốt khác, và mô mềm không còn bảo tồn đầy đủ."
+    },
+    {
+      "id": "l016",
+      "chapter": "c04",
+      "start": 259.83520833333336,
+      "end": 274.00391666666667,
+      "text": "Hãy quan sát một chuỗi đốt trong sơ đồ nguyên lý. Mỗi đốt có thể chỉ thay đổi góc một ít, nhưng hàng chục khớp nối cho phép cả dải cổ tạo thành một đường cong rộng. Điều quan trọng là khả năng chuyển động bị giới hạn bởi hình dạng mặt xương, dây chằng, cơ, và mô sụn giữa các đốt."
+    },
+    {
+      "id": "l017",
+      "chapter": "c04",
+      "start": 274.42533333333336,
+      "end": 289.4938125,
+      "text": "Trong mô tả lại năm hai nghìn không trăm linh năm, Sachs nhận thấy nhiều đốt ở vùng giữa cổ của Elasmosaurus có thân đốt kéo dài, trong khi những đốt ở gần phần sau cổ trở nên ngắn và rộng hơn. Kích thước thay đổi dọc cổ, vì vậy không thể xem chiếc cổ là một ống đều có bản lề giống nhau."
+    },
+    {
+      "id": "l018",
+      "chapter": "c04",
+      "start": 289.9152291666667,
+      "end": 304.6309375,
+      "text": "Một chiếc cổ dài cũng phải chịu lực trong nước. Khi đầu đổi hướng, các đoạn phía sau không nhất thiết quay cùng góc và cùng lúc. Cấu trúc xương là nền tảng, nhưng cơ và những mô mềm đã mất quyết định phần quan trọng của chuyển động. Các nhà dựng hình không thể lấy một đường cong đẹp làm bằng chứng giải phẫu."
+    },
+    {
+      "id": "l019",
+      "chapter": "c04",
+      "start": 305.05235416666665,
+      "end": 320.300625,
+      "text": "Trong phim, chúng ta dùng một cung cổ liên tục, uốn nhẹ và chậm, với đầu tương đối nhỏ. Con vật được trình bày theo kích thước danh định mười mét để dễ bố cục hình. Đó là quy ước của mô hình CGI, không phải công bố một phép đo mẫu ANSP 10081 hay chiều dài tối đa của cả loài."
+    },
+    {
+      "id": "l020",
+      "chapter": "c05",
+      "start": 322.300625,
+      "end": 338.471,
+      "text": "Một hình ảnh từng rất phổ biến là bò sát biển ngẩng chiếc cổ cong thành chữ S cao như thiên nga. Có phải đó là dáng thật của Elasmosaurus? Năm hai nghìn không trăm linh tám, Zammit cùng đồng nghiệp đã thử mô hình hai chiều dựa trên các đốt cổ của một loài elasmosaur khác, Aphrosaurus furlongi."
+    },
+    {
+      "id": "l021",
+      "chapter": "c05",
+      "start": 338.8924166666667,
+      "end": 352.44089583333334,
+      "text": "Họ thay đổi giả định về lớp sụn giữa các đốt và đo khoảng uốn trong những mặt phẳng khác nhau. Kết quả cho thấy một số kiểu cong xuống và sang bên có thể thực hiện được, nhưng tư thế cổ dựng cao kiểu thiên nga với nhiều vòng cong đứng đòi hỏi độ uốn lớn hơn rất nhiều."
+    },
+    {
+      "id": "l022",
+      "chapter": "c05",
+      "start": 352.8623125,
+      "end": 368.9714375,
+      "text": "Kết luận này không phải một phép đo trực tiếp mọi khớp của Elasmosaurus. Đó là một nghiên cứu về nhóm họ hàng, dựa vào mô hình xương và giả định về sụn. Vì vậy ta có thể dùng nó để thận trọng với hình ảnh cổ quấn chặt, chứ không thể chuyển mọi con số thành giới hạn tuyệt đối của riêng mẫu Kansas."
+    },
+    {
+      "id": "l023",
+      "chapter": "c05",
+      "start": 369.39285416666667,
+      "end": 383.76325,
+      "text": "Cổ tương đối thẳng khi bơi, hoặc cong từ từ để đầu đổi hướng, là những hình dung phù hợp hơn với kết quả ấy. Các cảnh của phim tránh chiếc cổ dựng cao như rắn hổ mang hay cuộn thành vòng. Mục tiêu là minh họa hình thể có cơ sở chứ không diễn lại một cử động đã được quay từ đời thật."
+    },
+    {
+      "id": "l024",
+      "chapter": "c06",
+      "start": 385.76325,
+      "end": 401.1937291666667,
+      "text": "Dưới nước, mỗi chuyển động phải đối mặt với sức cản. Một chiếc cổ dài có thể làm tăng bề mặt tiếp xúc với nước, còn bốn chân chèo tác động lên dòng chảy xung quanh. Nhưng sức cản không chỉ phụ thuộc vào chiều dài, mà còn vào hình dạng toàn thân và cách so sánh các cơ thể có kích thước khác nhau."
+    },
+    {
+      "id": "l025",
+      "chapter": "c06",
+      "start": 401.6151458333333,
+      "end": 416.44283333333334,
+      "text": "Nghiên cứu năm hai nghìn không trăm hai mươi hai của Gutarra và cộng sự dùng tính toán động lực học chất lưu để so sánh các dạng bò sát biển. Với những mẫu hình cổ dài, họ thấy chi phí bơi có thể tăng khi so theo kích thước thân, nhưng sự gia tăng kích thước thân có thể làm giảm hiệu ứng đó."
+    },
+    {
+      "id": "l026",
+      "chapter": "c06",
+      "start": 416.86425,
+      "end": 432.93235416666664,
+      "text": "Điểm đáng chú ý là tăng chiều dài cổ không nhất thiết làm hệ số cản toàn thân tăng theo đúng một tỷ lệ. Lực ma sát bề mặt và lực cản do áp suất có thể thay đổi khác nhau. Kết quả phụ thuộc điều kiện chạy mô hình, do đó không thể dùng nó để tuyên bố rằng Elasmosaurus bơi nhanh hơn một động vật hiện đại."
+    },
+    {
+      "id": "l027",
+      "chapter": "c06",
+      "start": 433.35377083333333,
+      "end": 448.13920833333333,
+      "text": "Tưởng tượng một con vật tiến về phía trước với cổ gần trục của thân. Dòng nước đi dọc bề mặt dài thay vì đập thẳng vào một chiếc cổ dựng ngang. Đây là hình minh họa trực quan của câu hỏi cơ học, không phải một mô phỏng số có thông tin về vận tốc hay dòng xoáy thật của từng cá thể."
+    },
+    {
+      "id": "l028",
+      "chapter": "c07",
+      "start": 450.13920833333333,
+      "end": 465.58816666666667,
+      "text": "Elasmosaurus không có vây cá, mà mang hai cặp chi đã biến đổi thích nghi với việc bơi. Cặp trước nối với vùng vai, cặp sau nối với vùng hông. Hình dạng chân chèo rộng và thuôn giúp nó tạo lực trong nước. Đuôi ngắn hơn cổ rất nhiều và không phải chiếc đuôi khổng lồ như cách hiểu ban đầu."
+    },
+    {
+      "id": "l029",
+      "chapter": "c07",
+      "start": 466.00958333333335,
+      "end": 480.23485416666665,
+      "text": "Một nghiên cứu của Muscutt và các cộng sự năm hai nghìn không trăm mười bảy dùng mô hình chân chèo để tìm hiểu sự phối hợp của hai cặp. Những chuyển động phía trước có thể tạo ra dòng nước mà cặp sau gặp phải. Sự phối hợp theo các pha khác nhau có thể làm thay đổi hiệu quả của lực đẩy."
+    },
+    {
+      "id": "l030",
+      "chapter": "c07",
+      "start": 480.65627083333334,
+      "end": 495.3574375,
+      "text": "Một nghiên cứu khác năm hai nghìn không trăm hai mươi hai khảo sát động lực học của chân chèo plesiosaur theo các quy luật tỷ lệ. Kết quả gợi ý không có một kiểu bơi duy nhất giống hệt nhau cho mọi loài. Hình dáng chân chèo ảnh hưởng khả năng điều động, và hình dáng đó khác nhau giữa các mẫu vật."
+    },
+    {
+      "id": "l031",
+      "chapter": "c07",
+      "start": 495.7788541666667,
+      "end": 510.6275,
+      "text": "Trong các cảnh nhìn từ trên cao, ta có thể đếm hai chân ở mỗi bên thân và quan sát chuyển động lệch pha. Đây là hoạt ảnh minh họa từ rig đã có của dự án. Chúng ta không dùng góc đập của hoạt ảnh để tính lực, tốc độ, công suất hay khẳng định một trình tự bơi chính xác ở con vật thật."
+    },
+    {
+      "id": "l032",
+      "chapter": "c08",
+      "start": 512.6275,
+      "end": 527.9380833333333,
+      "text": "Trong biển cổ, một cái đầu nhỏ ở phía trước chiếc cổ dài có thể tiếp cận một vùng nước mà thân lớn vẫn ở phía sau. Một giả thuyết cho rằng cấu trúc đó hỗ trợ việc tiếp cận thức ăn hoặc quét đầu theo cung rộng khi tìm mồi. Tuy nhiên, điều có thể làm được không chứng minh đó là hành vi thường xuyên."
+    },
+    {
+      "id": "l033",
+      "chapter": "c08",
+      "start": 528.3595,
+      "end": 543.6139791666667,
+      "text": "Răng và phần sọ của elasmosaur giúp đặt câu hỏi về loại thức ăn. Rất nhiều phục dựng cho rằng các con vật nhỏ trong nước thuộc thành phần thức ăn tiềm năng. Nhưng chúng ta không có cảnh quay của một cuộc săn, và mẫu Elasmosaurus không giữ nguyên mọi bằng chứng để dựng lại một bữa ăn cụ thể."
+    },
+    {
+      "id": "l034",
+      "chapter": "c08",
+      "start": 544.0353958333334,
+      "end": 560.0547916666667,
+      "text": "Năm hai nghìn không trăm linh năm, McHenry, Cook và Wroe công bố nghiên cứu về hai mẫu elasmosaurid ở Australia. Phần thức ăn hóa thạch của những mẫu ấy gồm nhiều động vật không xương sống ở đáy, bên cạnh những viên đá trong vùng dạ dày. Đây là dữ liệu quan trọng về sự đa dạng thức ăn của họ hàng."
+    },
+    {
+      "id": "l035",
+      "chapter": "c08",
+      "start": 560.4762083333334,
+      "end": 576.5611875,
+      "text": "Hai mẫu Australia không phải Elasmosaurus platyurus tại Kansas. Ta không được lấy chứng cứ của chúng để tuyên bố chắc chắn con vật ở đây thường ăn đúng các loài đó. Việc ăn ở đáy, săn sinh vật bơi tự do hay kết hợp nhiều cách còn phải được đánh giá cho từng mẫu và từng bối cảnh."
+    },
+    {
+      "id": "l036",
+      "chapter": "c09",
+      "start": 578.5611875,
+      "end": 594.2015208333333,
+      "text": "Các viên đá trong vùng bụng của một số plesiosaur được gọi là gastrolith. Chúng là vật chứng có thật khi được tìm thấy trong bối cảnh phù hợp, nhưng vai trò của chúng có thể gây tranh luận. Phải kiểm tra vị trí, số lượng và mối liên hệ với xương trước khi kết luận chúng từng nằm trong cơ thể."
+    },
+    {
+      "id": "l037",
+      "chapter": "c09",
+      "start": 594.6229375,
+      "end": 610.0657708333333,
+      "text": "Một giả thuyết cho rằng các viên đá tham gia quá trình tiêu hóa. Một ý tưởng khác liên quan đến ảnh hưởng của khối lượng đối với khả năng nổi và lặn. Sự hiện diện của đá không tự nó phân biệt dứt khoát các ý tưởng này. Những suy luận ấy cần thêm phân tích vật lý và so sánh với những mẫu liên quan."
+    },
+    {
+      "id": "l038",
+      "chapter": "c09",
+      "start": 610.4871875,
+      "end": 625.3932083333333,
+      "text": "Tương tự, khi xương của động vật khác nằm gần một hóa thạch lớn, có thể có nhiều nguyên nhân. Nó có thể là thức ăn, nhưng cũng có thể do dòng nước mang đến hoặc do quá trình chôn vùi. Bằng chứng mạnh hơn đòi hỏi xem phân bố, tình trạng vật liệu hoặc vị trí giải phẫu bên trong cơ thể."
+    },
+    {
+      "id": "l039",
+      "chapter": "c09",
+      "start": 625.814625,
+      "end": 641.5844791666667,
+      "text": "Vì thế, trong mô hình của chúng ta, không có một con mồi cụ thể được trình bày như thứ chắc chắn từng bị Elasmosaurus bắt. Cảnh sinh vật bơi gần nền trầm tích chỉ đặt câu hỏi về sinh cảnh tiềm năng. Phim muốn giữ khoảng cách giữa khả năng về hành vi, dữ liệu từ họ hàng, và chứng cứ của chính mẫu gốc."
+    },
+    {
+      "id": "l040",
+      "chapter": "c10",
+      "start": 643.5844791666667,
+      "end": 658.5327708333333,
+      "text": "Khi nhìn bộ xương trưng bày, nhiều người có cảm giác đã nhìn thấy toàn bộ con vật. Nhưng bộ xương có thể gồm phần thật, phần tái tạo và kết cấu để nâng đỡ. Mẫu định danh Elasmosaurus còn những phần sọ và chuỗi đốt sống quan trọng; một số bộ phận khác được ghi nhận nhưng không còn lưu lại."
+    },
+    {
+      "id": "l041",
+      "chapter": "c10",
+      "start": 658.9541875,
+      "end": 676.1662708333333,
+      "text": "Từ các dữ liệu ấy, người nghiên cứu lập sơ đồ xương và so sánh với các loài họ hàng. Sau đó người dựng mô hình mới bổ sung hình dáng mô mềm. Nếu thiếu bộ phận, cách bổ sung phải được ghi lại dưới dạng giả định. Màu của da, hoa văn, hình dáng chính xác của con mắt và các chi tiết thân thường không thể xác định chắc chắn."
+    },
+    {
+      "id": "l042",
+      "chapter": "c10",
+      "start": 676.5876875,
+      "end": 692.5839166666667,
+      "text": "Một con vật có chiếc cổ nhiều đốt không đồng nghĩa phần cổ phải mảnh như sợi dây. Nó cần cơ bắp và các cấu trúc nâng đỡ. Tuy nhiên, chúng ta cũng không thể chỉ nhìn một mô hình rồi đo sức cơ của nó. Độ dày đã được chọn theo hình dáng hợp lý để trình bày, không phải thông số từ một bản chụp cơ thể hóa thạch."
+    },
+    {
+      "id": "l043",
+      "chapter": "c10",
+      "start": 693.0053333333333,
+      "end": 707.7881875,
+      "text": "Các mô hình ba chiều có thể hữu ích vì cho phép chúng ta quan sát từ nhiều phía, thấy đầu, thân, đuôi và hai cặp chân chèo trong cùng một cảnh. Chúng cũng có giới hạn. Nếu một chi trông ngắn do bị khuất theo góc máy, điều đó không thay đổi số lượng chi hay giải phẫu của mẫu thật."
+    },
+    {
+      "id": "l044",
+      "chapter": "c11",
+      "start": 709.7881875,
+      "end": 724.7286458333333,
+      "text": "Trở lại bóng dài trong biển cổ. Cấu trúc nổi bật nhất không chỉ là chiều dài của chiếc cổ, mà là cách nhiều đốt xương kết hợp trong một cơ thể được thích nghi với nước. Từ những mảnh xương, các nhà nghiên cứu đã sửa một cách hiểu lịch sử, xem lại số đốt, rồi kiểm nghiệm những cách chuyển động có thể xảy ra."
+    },
+    {
+      "id": "l045",
+      "chapter": "c11",
+      "start": 725.1500625,
+      "end": 740.1449166666666,
+      "text": "Điều được chứng minh rõ gồm nguồn gốc Phấn Trắng muộn ở Kansas của mẫu định danh, cấu trúc cổ cực dài và những đốt sống có thể kiểm tra lại. Điều còn cần suy luận là dáng sống đầy đủ, các giới hạn chuyển động trong cơ thể thật, tốc độ và từng hành vi kiếm ăn. Hai nhóm thông tin không nên trộn lẫn."
+    },
+    {
+      "id": "l046",
+      "chapter": "c11",
+      "start": 740.5663333333333,
+      "end": 756.5814791666667,
+      "text": "Nếu muốn đọc thêm, hãy tìm bài nghiên cứu đếm lại đốt sống của Sachs, Kear và Everhart năm hai nghìn không trăm mười ba; nghiên cứu của Zammit về cổ elasmosaur; và nghiên cứu của Gutarra về sức cản trong nước. Những tài liệu này bổ trợ cho nhau bằng dữ liệu hóa thạch, mô hình khớp và mô phỏng dòng chảy."
+    },
+    {
+      "id": "l047",
+      "chapter": "c11",
+      "start": 757.0028958333334,
+      "end": 771.9998958333333,
+      "text": "Elasmosaurus là lời nhắc rằng thế giới biển cổ từng có những cách xây dựng cơ thể khác hẳn sinh vật chúng ta thấy hôm nay. Nó không cần phải là một con rắn biển thần thoại để đáng kinh ngạc. Sự kỳ lạ của xương thật và những câu hỏi vẫn còn mở đã đủ hấp dẫn. Đây là Bí Ẩn Đại Dương."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.9,
+  "audio_seconds": 56.88016981199996,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "angle0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "card_00a",
+      "source": "card_00a",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "jaw0",
+      "source": "jaw0",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "card_00b",
+      "source": "card_00b",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1320
+    },
+    {
+      "name": "dorsal0",
+      "source": "dorsal0",
+      "chapter": "c00",
+      "start_frame": 1320,
+      "end_frame": 1560
+    },
+    {
+      "name": "approach0",
+      "source": "approach0",
+      "chapter": "c00",
+      "start_frame": 1560,
+      "end_frame": 1800
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c00",
+      "start_frame": 1800,
+      "end_frame": 2014
+    },
+    {
+      "name": "chapter1",
+      "source": "shelf0",
+      "chapter": "c01",
+      "start_frame": 2014,
+      "end_frame": 2134
+    },
+    {
+      "name": "card_01a",
+      "source": "card_01a",
+      "chapter": "c01",
+      "start_frame": 2134,
+      "end_frame": 2374
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 2374,
+      "end_frame": 2614
+    },
+    {
+      "name": "angle1",
+      "source": "angle1",
+      "chapter": "c01",
+      "start_frame": 2614,
+      "end_frame": 2854
+    },
+    {
+      "name": "card_01b",
+      "source": "card_01b",
+      "chapter": "c01",
+      "start_frame": 2854,
+      "end_frame": 3094
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c01",
+      "start_frame": 3094,
+      "end_frame": 3334
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c01",
+      "start_frame": 3334,
+      "end_frame": 3574
+    },
+    {
+      "name": "shelf1",
+      "source": "shelf1",
+      "chapter": "c01",
+      "start_frame": 3574,
+      "end_frame": 3814
+    },
+    {
+      "name": "reverse0",
+      "source": "reverse0",
+      "chapter": "c01",
+      "start_frame": 3814,
+      "end_frame": 3915
+    },
+    {
+      "name": "chapter2",
+      "source": "jaw1",
+      "chapter": "c02",
+      "start_frame": 3915,
+      "end_frame": 4035
+    },
+    {
+      "name": "card_02a",
+      "source": "card_02a",
+      "chapter": "c02",
+      "start_frame": 4035,
+      "end_frame": 4275
+    },
+    {
+      "name": "anatomy0",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 4275,
+      "end_frame": 4515
+    },
+    {
+      "name": "jaw2",
+      "source": "jaw2",
+      "chapter": "c02",
+      "start_frame": 4515,
+      "end_frame": 4755
+    },
+    {
+      "name": "card_02b",
+      "source": "card_02b",
+      "chapter": "c02",
+      "start_frame": 4755,
+      "end_frame": 4995
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c02",
+      "start_frame": 4995,
+      "end_frame": 5235
+    },
+    {
+      "name": "side2",
+      "source": "side2",
+      "chapter": "c02",
+      "start_frame": 5235,
+      "end_frame": 5475
+    },
+    {
+      "name": "anatomy0",
+      "source": "anatomy0",
+      "chapter": "c02",
+      "start_frame": 5475,
+      "end_frame": 5715
+    },
+    {
+      "name": "approach1",
+      "source": "approach1",
+      "chapter": "c02",
+      "start_frame": 5715,
+      "end_frame": 5877
+    },
+    {
+      "name": "chapter3",
+      "source": "anatomy1",
+      "chapter": "c03",
+      "start_frame": 5877,
+      "end_frame": 5997
+    },
+    {
+      "name": "card_03a",
+      "source": "card_03a",
+      "chapter": "c03",
+      "start_frame": 5997,
+      "end_frame": 6237
+    },
+    {
+      "name": "dorsal1",
+      "source": "dorsal1",
+      "chapter": "c03",
+      "start_frame": 6237,
+      "end_frame": 6477
+    },
+    {
+      "name": "fin0",
+      "source": "fin0",
+      "chapter": "c03",
+      "start_frame": 6477,
+      "end_frame": 6717
+    },
+    {
+      "name": "card_03b",
+      "source": "card_03b",
+      "chapter": "c03",
+      "start_frame": 6717,
+      "end_frame": 6957
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c03",
+      "start_frame": 6957,
+      "end_frame": 7197
+    },
+    {
+      "name": "reverse1",
+      "source": "reverse1",
+      "chapter": "c03",
+      "start_frame": 7197,
+      "end_frame": 7437
+    },
+    {
+      "name": "dorsal1",
+      "source": "dorsal1",
+      "chapter": "c03",
+      "start_frame": 7437,
+      "end_frame": 7677
+    },
+    {
+      "name": "tail0",
+      "source": "tail0",
+      "chapter": "c03",
+      "start_frame": 7677,
+      "end_frame": 7765
+    },
+    {
+      "name": "chapter4",
+      "source": "jaw3",
+      "chapter": "c04",
+      "start_frame": 7765,
+      "end_frame": 7885
+    },
+    {
+      "name": "card_04a",
+      "source": "card_04a",
+      "chapter": "c04",
+      "start_frame": 7885,
+      "end_frame": 8125
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c04",
+      "start_frame": 8125,
+      "end_frame": 8365
+    },
+    {
+      "name": "approach2",
+      "source": "approach2",
+      "chapter": "c04",
+      "start_frame": 8365,
+      "end_frame": 8605
+    },
+    {
+      "name": "card_04b",
+      "source": "card_04b",
+      "chapter": "c04",
+      "start_frame": 8605,
+      "end_frame": 8845
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c04",
+      "start_frame": 8845,
+      "end_frame": 9085
+    },
+    {
+      "name": "side3",
+      "source": "side3",
+      "chapter": "c04",
+      "start_frame": 9085,
+      "end_frame": 9325
+    },
+    {
+      "name": "jaw4",
+      "source": "jaw4",
+      "chapter": "c04",
+      "start_frame": 9325,
+      "end_frame": 9565
+    },
+    {
+      "name": "anatomy2",
+      "source": "anatomy2",
+      "chapter": "c04",
+      "start_frame": 9565,
+      "end_frame": 9639
+    },
+    {
+      "name": "chapter5",
+      "source": "side4",
+      "chapter": "c05",
+      "start_frame": 9639,
+      "end_frame": 9759
+    },
+    {
+      "name": "card_05a",
+      "source": "card_05a",
+      "chapter": "c05",
+      "start_frame": 9759,
+      "end_frame": 9999
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c05",
+      "start_frame": 9999,
+      "end_frame": 10239
+    },
+    {
+      "name": "reverse2",
+      "source": "reverse2",
+      "chapter": "c05",
+      "start_frame": 10239,
+      "end_frame": 10479
+    },
+    {
+      "name": "card_05b",
+      "source": "card_05b",
+      "chapter": "c05",
+      "start_frame": 10479,
+      "end_frame": 10719
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c05",
+      "start_frame": 10719,
+      "end_frame": 10959
+    },
+    {
+      "name": "shelf2",
+      "source": "shelf2",
+      "chapter": "c05",
+      "start_frame": 10959,
+      "end_frame": 11199
+    },
+    {
+      "name": "angle2",
+      "source": "angle2",
+      "chapter": "c05",
+      "start_frame": 11199,
+      "end_frame": 11439
+    },
+    {
+      "name": "tail1",
+      "source": "tail1",
+      "chapter": "c05",
+      "start_frame": 11439,
+      "end_frame": 11543
+    },
+    {
+      "name": "chapter6",
+      "source": "jaw5",
+      "chapter": "c06",
+      "start_frame": 11543,
+      "end_frame": 11663
+    },
+    {
+      "name": "card_06a",
+      "source": "card_06a",
+      "chapter": "c06",
+      "start_frame": 11663,
+      "end_frame": 11903
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c06",
+      "start_frame": 11903,
+      "end_frame": 12143
+    },
+    {
+      "name": "approach3",
+      "source": "approach3",
+      "chapter": "c06",
+      "start_frame": 12143,
+      "end_frame": 12383
+    },
+    {
+      "name": "card_06b",
+      "source": "card_06b",
+      "chapter": "c06",
+      "start_frame": 12383,
+      "end_frame": 12623
+    },
+    {
+      "name": "dorsal2",
+      "source": "dorsal2",
+      "chapter": "c06",
+      "start_frame": 12623,
+      "end_frame": 12863
+    },
+    {
+      "name": "reverse3",
+      "source": "reverse3",
+      "chapter": "c06",
+      "start_frame": 12863,
+      "end_frame": 13103
+    },
+    {
+      "name": "anatomy3",
+      "source": "anatomy3",
+      "chapter": "c06",
+      "start_frame": 13103,
+      "end_frame": 13343
+    },
+    {
+      "name": "dorsal2",
+      "source": "dorsal2",
+      "chapter": "c06",
+      "start_frame": 13343,
+      "end_frame": 13474
+    },
+    {
+      "name": "chapter7",
+      "source": "angle3",
+      "chapter": "c07",
+      "start_frame": 13474,
+      "end_frame": 13594
+    },
+    {
+      "name": "card_07a",
+      "source": "card_07a",
+      "chapter": "c07",
+      "start_frame": 13594,
+      "end_frame": 13834
+    },
+    {
+      "name": "side5",
+      "source": "side5",
+      "chapter": "c07",
+      "start_frame": 13834,
+      "end_frame": 14074
+    },
+    {
+      "name": "tail2",
+      "source": "tail2",
+      "chapter": "c07",
+      "start_frame": 14074,
+      "end_frame": 14314
+    },
+    {
+      "name": "card_07b",
+      "source": "card_07b",
+      "chapter": "c07",
+      "start_frame": 14314,
+      "end_frame": 14554
+    },
+    {
+      "name": "anatomy4",
+      "source": "anatomy4",
+      "chapter": "c07",
+      "start_frame": 14554,
+      "end_frame": 14794
+    },
+    {
+      "name": "approach4",
+      "source": "approach4",
+      "chapter": "c07",
+      "start_frame": 14794,
+      "end_frame": 15034
+    },
+    {
+      "name": "side5",
+      "source": "side5",
+      "chapter": "c07",
+      "start_frame": 15034,
+      "end_frame": 15274
+    },
+    {
+      "name": "anatomy4",
+      "source": "anatomy4",
+      "chapter": "c07",
+      "start_frame": 15274,
+      "end_frame": 15349
+    },
+    {
+      "name": "chapter8",
+      "source": "fin1",
+      "chapter": "c08",
+      "start_frame": 15349,
+      "end_frame": 15469
+    },
+    {
+      "name": "card_08a",
+      "source": "card_08a",
+      "chapter": "c08",
+      "start_frame": 15469,
+      "end_frame": 15709
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c08",
+      "start_frame": 15709,
+      "end_frame": 15949
+    },
+    {
+      "name": "dorsal3",
+      "source": "dorsal3",
+      "chapter": "c08",
+      "start_frame": 15949,
+      "end_frame": 16189
+    },
+    {
+      "name": "card_08b",
+      "source": "card_08b",
+      "chapter": "c08",
+      "start_frame": 16189,
+      "end_frame": 16429
+    },
+    {
+      "name": "fin3",
+      "source": "fin3",
+      "chapter": "c08",
+      "start_frame": 16429,
+      "end_frame": 16669
+    },
+    {
+      "name": "tail3",
+      "source": "tail3",
+      "chapter": "c08",
+      "start_frame": 16669,
+      "end_frame": 16909
+    },
+    {
+      "name": "fin2",
+      "source": "fin2",
+      "chapter": "c08",
+      "start_frame": 16909,
+      "end_frame": 17149
+    },
+    {
+      "name": "fin3",
+      "source": "fin3",
+      "chapter": "c08",
+      "start_frame": 17149,
+      "end_frame": 17327
+    },
+    {
+      "name": "chapter9",
+      "source": "approach5",
+      "chapter": "c09",
+      "start_frame": 17327,
+      "end_frame": 17447
+    },
+    {
+      "name": "card_09a",
+      "source": "card_09a",
+      "chapter": "c09",
+      "start_frame": 17447,
+      "end_frame": 17687
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c09",
+      "start_frame": 17687,
+      "end_frame": 17927
+    },
+    {
+      "name": "angle4",
+      "source": "angle4",
+      "chapter": "c09",
+      "start_frame": 17927,
+      "end_frame": 18167
+    },
+    {
+      "name": "card_09b",
+      "source": "card_09b",
+      "chapter": "c09",
+      "start_frame": 18167,
+      "end_frame": 18407
+    },
+    {
+      "name": "reverse4",
+      "source": "reverse4",
+      "chapter": "c09",
+      "start_frame": 18407,
+      "end_frame": 18647
+    },
+    {
+      "name": "tail4",
+      "source": "tail4",
+      "chapter": "c09",
+      "start_frame": 18647,
+      "end_frame": 18887
+    },
+    {
+      "name": "shelf3",
+      "source": "shelf3",
+      "chapter": "c09",
+      "start_frame": 18887,
+      "end_frame": 19127
+    },
+    {
+      "name": "reverse4",
+      "source": "reverse4",
+      "chapter": "c09",
+      "start_frame": 19127,
+      "end_frame": 19278
+    },
+    {
+      "name": "chapter10",
+      "source": "shelf4",
+      "chapter": "c10",
+      "start_frame": 19278,
+      "end_frame": 19398
+    },
+    {
+      "name": "card_10a",
+      "source": "card_10a",
+      "chapter": "c10",
+      "start_frame": 19398,
+      "end_frame": 19638
+    },
+    {
+      "name": "anatomy5",
+      "source": "anatomy5",
+      "chapter": "c10",
+      "start_frame": 19638,
+      "end_frame": 19878
+    },
+    {
+      "name": "shelf5",
+      "source": "shelf5",
+      "chapter": "c10",
+      "start_frame": 19878,
+      "end_frame": 20118
+    },
+    {
+      "name": "card_10b",
+      "source": "card_10b",
+      "chapter": "c10",
+      "start_frame": 20118,
+      "end_frame": 20358
+    },
+    {
+      "name": "dorsal4",
+      "source": "dorsal4",
+      "chapter": "c10",
+      "start_frame": 20358,
+      "end_frame": 20598
+    },
+    {
+      "name": "fin4",
+      "source": "fin4",
+      "chapter": "c10",
+      "start_frame": 20598,
+      "end_frame": 20838
+    },
+    {
+      "name": "anatomy5",
+      "source": "anatomy5",
+      "chapter": "c10",
+      "start_frame": 20838,
+      "end_frame": 21078
+    },
+    {
+      "name": "dorsal4",
+      "source": "dorsal4",
+      "chapter": "c10",
+      "start_frame": 21078,
+      "end_frame": 21264
+    },
+    {
+      "name": "chapter11",
+      "source": "angle5",
+      "chapter": "c11",
+      "start_frame": 21264,
+      "end_frame": 21384
+    },
+    {
+      "name": "card_11a",
+      "source": "card_11a",
+      "chapter": "c11",
+      "start_frame": 21384,
+      "end_frame": 21624
+    },
+    {
+      "name": "reverse5",
+      "source": "reverse5",
+      "chapter": "c11",
+      "start_frame": 21624,
+      "end_frame": 21864
+    },
+    {
+      "name": "dorsal5",
+      "source": "dorsal5",
+      "chapter": "c11",
+      "start_frame": 21864,
+      "end_frame": 22104
+    },
+    {
+      "name": "card_11b",
+      "source": "card_11b",
+      "chapter": "c11",
+      "start_frame": 22104,
+      "end_frame": 22344
+    },
+    {
+      "name": "fin5",
+      "source": "fin5",
+      "chapter": "c11",
+      "start_frame": 22344,
+      "end_frame": 22584
+    },
+    {
+      "name": "tail5",
+      "source": "tail5",
+      "chapter": "c11",
+      "start_frame": 22584,
+      "end_frame": 22824
+    },
+    {
+      "name": "reverse5",
+      "source": "reverse5",
+      "chapter": "c11",
+      "start_frame": 22824,
+      "end_frame": 23064
+    },
+    {
+      "name": "fin5",
+      "source": "fin5",
+      "chapter": "c11",
+      "start_frame": 23064,
+      "end_frame": 23304
+    },
+    {
+      "name": "angle5",
+      "source": "angle5",
+      "chapter": "c11",
+      "start_frame": 23304,
+      "end_frame": 23400
+    }
+  ],
+  "source_plates": [
+    "anatomy0",
+    "anatomy1",
+    "anatomy2",
+    "anatomy3",
+    "anatomy4",
+    "anatomy5",
+    "angle0",
+    "angle1",
+    "angle2",
+    "angle3",
+    "angle4",
+    "angle5",
+    "approach0",
+    "approach1",
+    "approach2",
+    "approach3",
+    "approach4",
+    "approach5",
+    "dorsal0",
+    "dorsal1",
+    "dorsal2",
+    "dorsal3",
+    "dorsal4",
+    "dorsal5",
+    "fin0",
+    "fin1",
+    "fin2",
+    "fin3",
+    "fin4",
+    "fin5",
+    "jaw0",
+    "jaw1",
+    "jaw2",
+    "jaw3",
+    "jaw4",
+    "jaw5",
+    "reverse0",
+    "reverse1",
+    "reverse2",
+    "reverse3",
+    "reverse4",
+    "reverse5",
+    "shelf0",
+    "shelf1",
+    "shelf2",
+    "shelf3",
+    "shelf4",
+    "shelf5",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "side4",
+    "side5",
+    "tail0",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "tail5"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

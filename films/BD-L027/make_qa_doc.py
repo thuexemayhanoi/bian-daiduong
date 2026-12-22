@@ -4,7 +4,7 @@ p=Path(__file__).resolve().parent;r=p.parents[1];q=json.loads((p/'master/30-BD-L
 t=json.loads((p/'master/timeline.json').read_text())
 d=r/'docs/qa';d.mkdir(parents=True,exist_ok=True)
 review=q['sampled_visual_review']
-md=f"""# BD-L027 — Elasmosaurus Chiếc cổ dài trong biển cổ đại
+md=f"""# BD-L027 — Elasmosaurus: Chiếc cổ dài trong biển cổ đại
 
 **Phim #30 — 13:00 Matrix — TECHNICAL PASS / EDITORIAL HOLD.** Không duyệt xuất bản.
 

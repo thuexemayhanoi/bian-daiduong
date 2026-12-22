@@ -1,0 +1,135 @@
+{
+  "id": "BD-L027",
+  "title": "Elasmosaurus: Chiếc cổ dài trong biển cổ đại",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 780,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 23400,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 1.0130390761821366,
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.9,
+  "srt_cues": 192,
+  "srt_no_overlap": true,
+  "sha256": "ca8b983f35d85f3111fe72ed8983a34c53a79d1afa5b8a24ba612d923b03996a",
+  "bytes": 176493884,
+  "mobile_sha256": "1a6a9f557f3e702a0282614395005c5252e2d1882abce25a803e0a27f6a573d6",
+  "mobile_bytes": 26028015,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 780.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51088061897,
+  "voice_run": 51088062077,
+  "edit_seconds": 339.24970195800006,
+  "shots": 109,
+  "distinct_motion_plates": 60,
+  "accepted_motion_plates": 60,
+  "limitations": "SV042 procedural hypothesis, nominal 10 m illustrative, not measured; small head, elongated gently curved neck, two pairs of hydrofoil-like flippers with phase-shifted strokes, short tapering tail. Color, skin, exact teeth, proportions and biomechanics remain draft. Generalized Cretaceous water column/sediment, not measured habitat. No fossil scan or actual prey event. 8s plates may recur; Q06/editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 3.272,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.1,
+  "mobile_true_peak_dbtp": -1.7,
+  "master_duration": 780.0,
+  "srt_sha256": "59197285833927aba2ecbd867f0a4112dd8ca08e5292e25f8b8bf12ac7d4810b",
+  "srt_bytes": 25303,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "561f65bae8f3d98fc0712551c243ad54cc92c4ed68a6eebfe4467f53a57e6f3e",
+  "thumbnail_bytes": 108398,
+  "render_measured": {
+    "plates_rendered": 60,
+    "selected": 60,
+    "elapsed_sum_seconds": 576.2,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 576.2,
+  "voice_raw_seconds": 740.41,
+  "voice_worker_elapsed_sum_seconds": 432.8231730409999,
+  "audio_seconds": 780.0,
+  "audio_mix_internal_elapsed_seconds": 56.88016981199996,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10145722055555445,
+  "raw_voice_pcm_max_peak": 0.98272705078125,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.7973339618688456,
+  "workflow_runs": [
+    {
+      "id": 51088061897,
+      "name": "BD-L027 plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cf6330b14e5ade4aea393e0731c64404fa441c32",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing; per plate logs supply measured elapsed"
+    },
+    {
+      "id": 51088062077,
+      "name": "BD-L027 voice",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "cf6330b14e5ade4aea393e0731c64404fa441c32",
+      "wall_seconds": null,
+      "timing_note": "connector lacks actual timing; voice-part logs supply measured elapsed"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 576.2,
+  "artifacts_size_sha256_crc_verified": 14,
+  "local_qa_history": null,
+  "local_preencoded_motion": 0,
+  "local_preencode_motion_measured": null,
+  "local_preencoded_cards": 18,
+  "local_preencode_cards_measured": {
+    "real": 23.921,
+    "user": 173.467,
+    "sys": 4.679
+  },
+  "local_preencode_cards_label_fix_measured": null,
+  "local_mix_measured": {
+    "real": 58.174,
+    "user": 63.352,
+    "sys": 6.981
+  },
+  "local_edit_measured": {
+    "real": 339.494,
+    "user": 1636.112,
+    "sys": 68.207
+  },
+  "local_final_qa_measured": {
+    "real": 56.807,
+    "user": 116.754,
+    "sys": 12.636
+  },
+  "raw_voice_pcm_nonsilent_lines": 48,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 15839,
+    "sha256": "892c9b13f9eb3a2c980ec9e6e85ff2c3bc6671539eab081d8efba14958181662"
+  },
+  "thumbnail_source": "tail2 at 2.0 s",
+  "sampled_visual_review": {
+    "source_plates": "PASS sampled 180 JPEGs (3 per plate x 60) across 10 camera groups; full decode 7200 frames (960x540p15); max downscaled dark-pixel count 1/32640 at luma <=19. Long slender neck, small jaw, short tail and four flippers visible especially dorsal/fin groups; mild curve, varied flipper posture, no extreme swan pose. Wide shots often show small subject; jaw/fin close-ups intentionally crop other anatomy. Skin, exact dentition, proportions, gait/biomechanics and sediment remain generalized procedural hypotheses, not fossil scan.",
+    "master_stills": "PASS sampled 12 chapter stills from encoded master, checked legibility, layout, scientific caveats and source labels. Not continuous playback.",
+    "mobile_openers": "PASS all 12 chapter opener samples, all 11 narrated samples show burn-in with 1-2 lines in the bottom safe area; first opener at 2.5s is before narration starts at 4s. CGI label visible, chapter names readable; some titles overlay body intentionally.",
+    "mobile_cards": "PASS sampled all 24 distinct panel midpoints, including 18 original diagrams and 6 CGI illustrations. Burn-in separated from main card text; no detected clipping or unintended overlap at samples. Tiny source attribution text may be difficult on phone; inspect fully before publication.",
+    "thumbnail": "PASS 1280x720 JPEG, selected tail2 2.0s, full visible elongated neck and profile flippers, CGI MINH HOẠ label, title and caption clear.",
+    "research": "Seven identified published studies incorporated, distinguishes Elasmosaurus preserved 72 neck vertebrae from Albertonectes 75, evidence from related taxa/experiments from direct specimen data, no claims that illustrative 10m equals measured individual. Editorial subject-matter check still HOLD.",
+    "limitations": "Repeated 8s plates, small subject in wides, procedural CGI, limited source-card legibility on small screens, sampled visual review not exhaustive; machine checks subtitle text and duration but timing is proportional to narration segments, not word-level. No audible listening/full real-time review/iPhone device test. No editorial approval or YouTube publication."
+  }
+}
