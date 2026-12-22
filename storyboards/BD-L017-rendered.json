@@ -1,0 +1,1114 @@
+{
+  "id": "BD-L017",
+  "title": "Cua Yeti và hệ sinh thái quanh miệng phun đáy biển",
+  "duration": 600,
+  "voice": "Thiện Minh",
+  "voice_tempo": 1.1861549628016692,
+  "srt_cues": 171,
+  "chapters": [
+    {
+      "id": "c00",
+      "title": "Bộ càng phủ tơ giữa vực sâu",
+      "start": 0.0,
+      "end": 45.93333333333333,
+      "start_frame": 0,
+      "end_frame": 1378
+    },
+    {
+      "id": "c01",
+      "title": "Từ mẫu vật năm 2005",
+      "start": 45.93333333333333,
+      "end": 102.4,
+      "start_frame": 1378,
+      "end_frame": 3072
+    },
+    {
+      "id": "c02",
+      "title": "Hình thể của cua Yeti",
+      "start": 102.4,
+      "end": 161.8,
+      "start_frame": 3072,
+      "end_frame": 4854
+    },
+    {
+      "id": "c03",
+      "title": "Một ống khói không có lửa",
+      "start": 161.8,
+      "end": 221.46666666666667,
+      "start_frame": 4854,
+      "end_frame": 6644
+    },
+    {
+      "id": "c04",
+      "title": "Năng lượng không cần ánh nắng",
+      "start": 221.46666666666667,
+      "end": 283.7,
+      "start_frame": 6644,
+      "end_frame": 8511
+    },
+    {
+      "id": "c05",
+      "title": "Trên những sợi tơ",
+      "start": 283.7,
+      "end": 349.8333333333333,
+      "start_frame": 8511,
+      "end_frame": 10495
+    },
+    {
+      "id": "c06",
+      "title": "Điệu múa của một loài họ hàng",
+      "start": 349.8333333333333,
+      "end": 417.3666666666667,
+      "start_frame": 10495,
+      "end_frame": 12521
+    },
+    {
+      "id": "c07",
+      "title": "Cua ở biển quanh Nam Cực",
+      "start": 417.3666666666667,
+      "end": 481.3333333333333,
+      "start_frame": 12521,
+      "end_frame": 14440
+    },
+    {
+      "id": "c08",
+      "title": "Những vùng sống không giống nhau",
+      "start": 481.3333333333333,
+      "end": 537.3666666666667,
+      "start_frame": 14440,
+      "end_frame": 16121
+    },
+    {
+      "id": "c09",
+      "title": "Bí mật của bộ càng",
+      "start": 537.3666666666667,
+      "end": 600.0,
+      "start_frame": 16121,
+      "end_frame": 18000
+    }
+  ],
+  "lines": [
+    {
+      "id": "l000",
+      "chapter": "c00",
+      "start": 4.0,
+      "end": 12.703083333333334,
+      "text": "Dưới ánh đèn của tàu lặn, một sinh vật màu ngà hiện ra trên nền đá tối. Hai càng dài phủ một lớp tơ dày, trông như có bộ lông. Vì sao một động vật sống nơi không có nắng lại mang theo cấu trúc kỳ lạ ấy?"
+    },
+    {
+      "id": "l001",
+      "chapter": "c00",
+      "start": 13.113625,
+      "end": 23.712625,
+      "text": "Người ta gọi nó là cua Yeti. Cái tên gợi nhớ tới sinh vật có lông trong truyền thuyết vùng núi tuyết. Nhưng cua Yeti là động vật có thật, thuộc họ Kiwaidae, không phải quái vật bí ẩn. Những cảnh chúng ta xem là minh họa ba chiều."
+    },
+    {
+      "id": "l002",
+      "chapter": "c00",
+      "start": 24.123166666666666,
+      "end": 34.45302083333333,
+      "text": "Câu chuyện bắt đầu từ một loài được mô tả năm hai nghìn không trăm linh năm, Kiwa hirsuta. Cấu trúc trên càng không phải lông như ở thú, và không có bằng chứng rằng nó dùng bộ tơ ấy để chống rét theo cách một chiếc áo lông giữ nhiệt."
+    },
+    {
+      "id": "l003",
+      "chapter": "c00",
+      "start": 34.8635625,
+      "end": 44.9273125,
+      "text": "Để hiểu bí mật của bộ càng này, chúng ta cần nhìn rộng hơn bản thân con vật. Ngay trên nền đá biển sâu, nước lạnh gặp dòng nước giàu chất hòa tan thoát lên từ vỏ Trái Đất. Một hệ sinh thái có thể tồn tại quanh nơi tiếp xúc ấy."
+    },
+    {
+      "id": "l004",
+      "chapter": "c01",
+      "start": 46.9273125,
+      "end": 58.873416666666664,
+      "text": "Theo công trình của Macpherson, Jones và Segonzac, mẫu chuẩn của Kiwa hirsuta được thu vào tháng ba năm hai nghìn không trăm linh năm, tại vùng miệng phun phía đông nam Thái Bình Dương. Địa điểm mang tên Annie's Anthill, trên hệ thống sống núi giữa đại dương."
+    },
+    {
+      "id": "l005",
+      "chapter": "c01",
+      "start": 59.28395833333333,
+      "end": 68.94452083333333,
+      "text": "Tàu lặn Alvin đã thu mẫu ở độ sâu hai nghìn hai trăm hai mươi tám mét. Đó là độ sâu của mẫu chuẩn, không phải giới hạn phân bố duy nhất của giống cua. Nguồn sáng chúng ta dùng khi quan sát ở đây là ánh đèn nhân tạo."
+    },
+    {
+      "id": "l006",
+      "chapter": "c01",
+      "start": 69.3550625,
+      "end": 80.28222916666667,
+      "text": "Nhóm nghiên cứu đo chiều dài mai mẫu đực là năm mươi tám phẩy sáu milimét, hoặc năm mươi mốt phẩy năm milimét nếu không tính phần mũi mai. Tổng chiều dài thân được ghi là tám mươi tám phẩy bốn milimét; các phép đo không bao gồm toàn bộ sải càng."
+    },
+    {
+      "id": "l007",
+      "chapter": "c01",
+      "start": 80.69277083333333,
+      "end": 90.2085625,
+      "text": "Tên hirsuta xuất phát từ từ chỉ vẻ nhiều lông trong tiếng La tinh. Các nhà phân loại không chỉ dựa vào ngoại hình này. Họ khảo sát chi tiết mai, chân, càng, phần bụng và các phần phụ để nhận biết một nhóm giáp xác khác biệt."
+    },
+    {
+      "id": "l008",
+      "chapter": "c01",
+      "start": 90.61910416666667,
+      "end": 101.41272916666667,
+      "text": "Kiwa hirsuta được xếp trong nhóm giáp xác mười chân, phân nhóm Anomura, cùng nhánh rộng với các loài thường gọi là tôm hùm ngồi xổm. Vì thế tên thông dụng cua Yeti không có nghĩa đây là một loài cua thực thụ thuộc nhóm Brachyura."
+    },
+    {
+      "id": "l009",
+      "chapter": "c02",
+      "start": 103.41272916666667,
+      "end": 112.19070833333333,
+      "text": "Nhìn từ trên xuống, ta thấy phần mai kéo dài hơn chiều ngang, khác với kiểu thân bè rộng của nhiều loài cua ven bờ. Ở phía trước, đôi càng vươn dài, mỗi càng có hai ngón tạo nên bộ phận có thể khép lại."
+    },
+    {
+      "id": "l010",
+      "chapter": "c02",
+      "start": 112.60125,
+      "end": 121.9718125,
+      "text": "Mai bao phủ phần đầu và ngực hợp nhất. Bụng phân đốt ở phía sau, cùng các phần phụ mà góc quay từ lưng có thể che khuất. Các chi nối với cơ thể bằng khớp, tạo khả năng gập, duỗi và thay đổi tư thế trên nền đá."
+    },
+    {
+      "id": "l011",
+      "chapter": "c02",
+      "start": 122.38235416666667,
+      "end": 131.49695833333334,
+      "text": "Đôi chi đầu tiên mang càng lớn. Ba đôi chân tiếp theo đảm nhiệm phần lớn việc đi lại, còn đôi cuối cùng nhỏ và nằm khuất hơn. Điều đó giải thích vì sao đếm chân chỉ từ một bức ảnh dễ cho kết quả thiếu."
+    },
+    {
+      "id": "l012",
+      "chapter": "c02",
+      "start": 131.9075,
+      "end": 140.82297916666667,
+      "text": "Trong mô tả khoa học, bề mặt mai tương đối nhẵn và có rãnh phân vùng. Các gờ và rãnh ấy là thông tin nhận dạng, không chỉ là đồ trang trí. Ánh đèn chiếu nghiêng làm nổi rõ hình khối trên vật có màu nhạt."
+    },
+    {
+      "id": "l013",
+      "chapter": "c02",
+      "start": 141.23352083333333,
+      "end": 151.42266666666666,
+      "text": "Loài này có cơ quan mắt giảm phát triển, không có sắc tố thị giác rõ như nhiều giáp xác nước nông. Không nên vì thế mà kết luận nó không nhận biết môi trường. Giác quan hóa học và tiếp xúc vẫn là những khả năng quan trọng ở giáp xác."
+    },
+    {
+      "id": "l014",
+      "chapter": "c02",
+      "start": 151.83320833333335,
+      "end": 160.79685416666666,
+      "text": "Trên màn hình, các chân chỉ cử động nhẹ và càng thay đổi tư thế, minh họa các khớp của mẫu dựng. Không coi đây là phép đo tốc độ đi bộ, không gán một dáng đi cụ thể cho những quan sát chưa được ghi nhận đủ."
+    },
+    {
+      "id": "l015",
+      "chapter": "c03",
+      "start": 162.79685416666666,
+      "end": 171.16902083333332,
+      "text": "Miệng phun thủy nhiệt là nơi nước biển đã biến đổi sau khi đi qua đá nóng dưới đáy biển thoát ngược lên. Quá trình này diễn ra ở những khu vực có hoạt động kiến tạo hoặc nguồn nhiệt trong vỏ đại dương."
+    },
+    {
+      "id": "l016",
+      "chapter": "c03",
+      "start": 171.5795625,
+      "end": 180.89829166666667,
+      "text": "Nước biển lạnh có thể chui xuống các khe nứt. Khi đi qua vùng nóng, nó tương tác với khoáng vật, thay đổi thành phần hóa học, rồi nổi lên. Nhiệt độ của dòng chảy và lượng chất hòa tan khác nhau giữa từng miệng phun."
+    },
+    {
+      "id": "l017",
+      "chapter": "c03",
+      "start": 181.30883333333333,
+      "end": 190.48702083333333,
+      "text": "Khi dòng nóng giàu chất kim loại gặp nước biển lạnh, một phần khoáng kết tủa thành hạt li ti. Hàng triệu hạt tạo thành cột màu sẫm như khói. Không có ngọn lửa hoặc khói cháy dưới nước trong cảnh chúng ta đang nhìn thấy."
+    },
+    {
+      "id": "l018",
+      "chapter": "c03",
+      "start": 190.8975625,
+      "end": 200.28291666666667,
+      "text": "Khoáng vật lắng đọng có thể bồi đắp thành ống hoặc gò không đều. Theo thời gian, đường dẫn thay đổi, có nơi bị tắc và có nơi mới mở. Cảnh ống phun trong phim là minh họa nguyên lý, không phải mô hình chính xác một địa điểm."
+    },
+    {
+      "id": "l019",
+      "chapter": "c03",
+      "start": 200.69345833333333,
+      "end": 210.1958125,
+      "text": "Không phải mọi dòng phun đều trào qua ống rõ rệt. Có dòng khuếch tán ở nhiệt độ thấp hơn, chảy qua nhiều khe nhỏ sau khi được trộn với nước lạnh. Vùng như vậy có thể mang chất dinh dưỡng hóa học đến gần sinh vật đáy."
+    },
+    {
+      "id": "l020",
+      "chapter": "c03",
+      "start": 210.60635416666668,
+      "end": 220.46058333333335,
+      "text": "Điểm quan trọng là không phải con vật nào cũng chịu được dòng nóng nhất. Quanh cùng một miệng phun có thể tồn tại nhiều vi môi trường khác nhau. Vị trí, tốc độ pha trộn và nhiệt độ quyết định khu vực nào thích hợp để động vật cư trú."
+    },
+    {
+      "id": "l021",
+      "chapter": "c04",
+      "start": 222.46058333333335,
+      "end": 231.77995833333333,
+      "text": "Ở mặt biển, thực vật phù du và các sinh vật quang hợp sử dụng ánh sáng để tạo chất hữu cơ. Tại độ sâu như nơi thu mẫu Kiwa hirsuta, ánh nắng không đủ cho một hệ quang hợp hoạt động tương tự."
+    },
+    {
+      "id": "l022",
+      "chapter": "c04",
+      "start": 232.1905,
+      "end": 241.503125,
+      "text": "Tuy nhiên, một số vi sinh vật có thể khai thác năng lượng từ phản ứng hóa học. Chúng sử dụng các chất thích hợp, chẳng hạn hợp chất lưu huỳnh dạng khử, trong điều kiện có chất nhận điện tử và nguồn carbon cần thiết."
+    },
+    {
+      "id": "l023",
+      "chapter": "c04",
+      "start": 241.91366666666667,
+      "end": 250.488625,
+      "text": "Quá trình tổng hợp chất hữu cơ bằng năng lượng hóa học được gọi là hóa tổng hợp. Đó là cách một phần đáng kể nguồn thức ăn ở miệng phun và vùng rò lạnh được tạo ra mà không cần ánh sáng ngay tại đáy."
+    },
+    {
+      "id": "l024",
+      "chapter": "c04",
+      "start": 250.89916666666667,
+      "end": 260.82089583333334,
+      "text": "Không phải bản thân con cua trực tiếp biến lưu huỳnh thành mô cơ thể. Vi sinh vật mới thực hiện những chuyển hóa đặc biệt ấy. Năng lượng và vật chất có thể đi lên các bậc dinh dưỡng khi động vật sử dụng vi khuẩn hoặc sinh vật khác."
+    },
+    {
+      "id": "l025",
+      "chapter": "c04",
+      "start": 261.2314375,
+      "end": 272.62304166666667,
+      "text": "Trong các hệ sinh thái miệng phun, có những đàn giun ống khổng lồ, nhuyễn thể và giáp xác sử dụng nguồn dinh dưỡng trong những quan hệ khác nhau với vi sinh vật. Thành phần cộng đồng thay đổi theo đại dương và địa điểm, không phải một tổ hợp giống hệt ở khắp nơi."
+    },
+    {
+      "id": "l026",
+      "chapter": "c04",
+      "start": 273.03358333333335,
+      "end": 282.689,
+      "text": "Khi thấy một mảng sáng màu trên nền đá, ta không thể xác định loài vi khuẩn chỉ qua màu. Mô hình ở đây minh họa một lớp vi sinh vật ở vùng chất lưu thoát ra, không mô phỏng thành phần hay mật độ được đo tại hiện trường."
+    },
+    {
+      "id": "l027",
+      "chapter": "c05",
+      "start": 284.689,
+      "end": 295.0165,
+      "text": "Hình ảnh nổi bật nhất của Kiwa hirsuta nằm ở hàng tơ trên càng và chân. Loại cấu trúc này gọi là setae, những phần phụ nhỏ thuộc lớp vỏ của động vật giáp xác, có nhiều hình dạng và có thể đảm nhận những chức năng khác nhau."
+    },
+    {
+      "id": "l028",
+      "chapter": "c05",
+      "start": 295.42704166666664,
+      "end": 306.7010833333333,
+      "text": "Một nghiên cứu của Goffredi và cộng sự công bố năm hai nghìn không trăm linh tám đã quan sát vi khuẩn liên kết với những sợi tơ trên mẫu Kiwa hirsuta. Dưới kính hiển vi điện tử, các cụm vi khuẩn dạng sợi bám trên lớp ngoài chứa chitin."
+    },
+    {
+      "id": "l029",
+      "chapter": "c05",
+      "start": 307.111625,
+      "end": 318.0178125,
+      "text": "Các phân tích phân tử cho thấy quần xã ấy gồm nhiều nhóm vi khuẩn khác nhau. Các nhà khoa học còn dùng phương pháp đánh dấu huỳnh quang để xác định sự hiện diện của một số vi khuẩn ngay trên tơ. Chỉ nhìn hình dáng bên ngoài không thể thay thế những kỹ thuật này."
+    },
+    {
+      "id": "l030",
+      "chapter": "c05",
+      "start": 318.4283541666667,
+      "end": 328.90029166666665,
+      "text": "Sợi tơ cung cấp bề mặt cho vi sinh vật bám. Nhưng nhìn thấy một quần xã vi khuẩn trên cơ thể cua không đủ để kết luận tất cả chúng đều là thức ăn. Có thể tồn tại nhiều quan hệ khác nhau giữa sinh vật chủ và vi sinh vật bám ngoài."
+    },
+    {
+      "id": "l031",
+      "chapter": "c05",
+      "start": 329.31083333333333,
+      "end": 338.96697916666665,
+      "text": "Một số vi khuẩn ở môi trường giàu chất khử có thể tham gia chuyển hóa hóa học. Để biết chúng đóng góp như thế nào vào đời sống của cua, cần dữ liệu chức năng, dinh dưỡng và hành vi, không chỉ một danh sách các nhóm vi khuẩn."
+    },
+    {
+      "id": "l032",
+      "chapter": "c05",
+      "start": 339.37752083333334,
+      "end": 348.82891666666666,
+      "text": "Vì thế hình minh họa càng phủ tơ không phải một cảnh cua đang gieo giống hay thu hoạch. Câu hỏi về vai trò dinh dưỡng của các vi khuẩn trên Kiwa hirsuta khác với chứng cứ mạnh hơn được tìm thấy ở một họ hàng của nó."
+    },
+    {
+      "id": "l033",
+      "chapter": "c06",
+      "start": 350.82891666666666,
+      "end": 362.80572916666665,
+      "text": "Năm hai nghìn không trăm linh sáu, nhóm nghiên cứu phát hiện một loài khác tại vùng rò methane ngoài khơi Costa Rica. Loài đó được mô tả năm hai nghìn không trăm mười một dưới tên Kiwa puravida, không phải Kiwa hirsuta ở Thái Bình Dương xa về phía nam."
+    },
+    {
+      "id": "l034",
+      "chapter": "c06",
+      "start": 363.21627083333334,
+      "end": 372.53672916666665,
+      "text": "Mẫu của loài này được thu tại khu vực Mound mười hai, ở độ sâu khoảng một nghìn đến một nghìn không trăm bốn mươi mét. Đây là vùng chất lưu rò từ nền đáy, không phải mọi dòng rò đều là một ống phun nóng."
+    },
+    {
+      "id": "l035",
+      "chapter": "c06",
+      "start": 372.94727083333333,
+      "end": 382.9361666666667,
+      "text": "Các nhà khoa học quan sát Kiwa puravida đưa hai càng có vi khuẩn qua lại trong dòng chất lưu. Chuyển động nhịp nhàng ấy gợi ý rằng con vật có thể cải thiện mức tiếp xúc giữa các vi khuẩn trên tơ và nguồn chất cần cho chuyển hóa."
+    },
+    {
+      "id": "l036",
+      "chapter": "c06",
+      "start": 383.3467083333333,
+      "end": 392.66077083333334,
+      "text": "Họ còn quan sát cấu trúc dạng lược trên một phần phụ gần miệng của loài này, giúp gạt các vật bám khỏi tơ. Việc thu hoạch trực tiếp và hành vi đưa càng qua lại là hai mảnh ghép khác nhau của giả thuyết nuôi vi khuẩn."
+    },
+    {
+      "id": "l037",
+      "chapter": "c06",
+      "start": 393.0713125,
+      "end": 404.2744375,
+      "text": "Các phép phân tích đồng vị carbon và thành phần axit béo trong mô cua cùng chỉ về nguồn thức ăn hóa tổng hợp. Sự tương đồng giữa các chất trong vi khuẩn trên tơ và mô cua là một trong những đường bằng chứng ủng hộ vi khuẩn là nguồn thức ăn chính."
+    },
+    {
+      "id": "l038",
+      "chapter": "c06",
+      "start": 404.68497916666666,
+      "end": 416.35914583333334,
+      "text": "Hình ảnh sơ đồ chúng ta dùng cho Kiwa puravida chỉ mô tả ý tưởng đó. Không đưa mô hình Kiwa hirsuta vào rồi gọi nó là con đang nuôi vi khuẩn tại Costa Rica. Dữ kiện của một loài không tự động áp dụng cho một loài khác."
+    },
+    {
+      "id": "l039",
+      "chapter": "c07",
+      "start": 418.35914583333334,
+      "end": 428.20785416666666,
+      "text": "Vùng biển phía nam còn có một trường hợp đáng chú ý. Kiwa tyleri được mô tả năm hai nghìn không trăm mười lăm từ hai khu vực miệng phun trên sống núi East Scotia. Loài này sống gần nơi chất lưu ấm hơn thoát ra."
+    },
+    {
+      "id": "l040",
+      "chapter": "c07",
+      "start": 428.61839583333335,
+      "end": 440.1569375,
+      "text": "Nghiên cứu của Thatje và cộng sự mô tả mai tương đối bè và các chân đi ngắn, chắc hơn ở những loài đã biết khi đó. Nhiều đám tơ nằm ở mặt bụng và mặt dưới các chi. Đây là cấu trúc khác với hình ảnh càng dài phủ tơ của Kiwa hirsuta."
+    },
+    {
+      "id": "l041",
+      "chapter": "c07",
+      "start": 440.56747916666666,
+      "end": 450.28291666666667,
+      "text": "Ở nước biển lạnh quanh Nam Cực, việc các giáp xác mười chân dạng bò xuất hiện đông đúc là điều đáng nghiên cứu. Nước ấm tại miệng phun tạo ra một vùng sống thích hợp, nhưng cơ thể của cua vẫn bị giới hạn bởi các điều kiện nhiệt độ."
+    },
+    {
+      "id": "l042",
+      "chapter": "c07",
+      "start": 450.69345833333335,
+      "end": 460.4720208333333,
+      "text": "Marsh và cộng sự khảo sát sự phân bố, kích thước, giới tính và tình trạng phát triển sinh sản. Họ thấy những tập hợp cua đông gần nguồn chất lưu, trong khi con cái đang mang trứng thường nằm xa hơn khỏi vùng phun mạnh."
+    },
+    {
+      "id": "l043",
+      "chapter": "c07",
+      "start": 460.8825625,
+      "end": 470.39760416666667,
+      "text": "Ở vùng ngoại vi, trứng có thể tránh được những biến động nhiệt và hóa học gần miệng phun. Đổi lại, con mẹ phải đối mặt với nước lạnh hơn, ít thuận lợi cho hoạt động và nguồn dinh dưỡng hóa tổng hợp có thể hạn chế hơn."
+    },
+    {
+      "id": "l044",
+      "chapter": "c07",
+      "start": 470.80814583333336,
+      "end": 480.33070833333335,
+      "text": "Sau khi ấu trùng được giải phóng, thế hệ tiếp theo cần tới một môi trường phù hợp để sinh trưởng. Mỗi miệng phun là một vùng sống không liên tục trong đại dương rộng. Việc kết nối giữa các quần thể là một bài toán sinh thái và tiến hóa."
+    },
+    {
+      "id": "l045",
+      "chapter": "c08",
+      "start": 482.33070833333335,
+      "end": 495.3904166666667,
+      "text": "So sánh ba loài cho thấy tên cua Yeti không chỉ một kiểu sinh thái duy nhất. Kiwa hirsuta ở ngoại vi miệng phun phía đông nam Thái Bình Dương, Kiwa puravida ở vùng rò lạnh Costa Rica, và Kiwa tyleri thích nghi với khu vực phun ấm ở biển phía nam."
+    },
+    {
+      "id": "l046",
+      "chapter": "c08",
+      "start": 495.8009583333333,
+      "end": 505.64725,
+      "text": "Mỗi môi trường có đặc điểm dòng chảy, nồng độ chất hòa tan, nhiệt độ và khoảng cách tới nguồn hóa năng riêng. Các yếu tố đó thay đổi trên phạm vi rất nhỏ. Khoảng cách vài mét đôi khi có ý nghĩa rất lớn đối với một sinh vật nhỏ."
+    },
+    {
+      "id": "l047",
+      "chapter": "c08",
+      "start": 506.0577916666667,
+      "end": 515.1082083333333,
+      "text": "Vì vậy, khi dựng cảnh một con cua đứng bên đá và nhìn xa về ống phun, không nên đưa nó thẳng vào cột chất lưu có nhiệt độ rất cao. Mô hình địa hình cho thấy vùng bên rìa, với dòng phun cách xa con vật."
+    },
+    {
+      "id": "l048",
+      "chapter": "c08",
+      "start": 515.51875,
+      "end": 525.7800208333333,
+      "text": "Một bức tranh về hệ sinh thái còn phải tính đến vi sinh vật sống trong đá và nước, những động vật ăn vi sinh vật, động vật ăn mồi và các xác hữu cơ phân hủy. Các đường truyền năng lượng giao nhau thay vì tạo một chuỗi đơn giản tuyệt đối."
+    },
+    {
+      "id": "l049",
+      "chapter": "c08",
+      "start": 526.1905625,
+      "end": 536.3797708333333,
+      "text": "Kết quả thu được tại một chuyến lặn hay một mẫu vật luôn có giới hạn. Những nơi như miệng phun lại có thể thay đổi theo thời gian. Vì thế một câu chuyện khoa học tốt phải chỉ rõ điều gì được thấy, điều gì suy ra và điều gì còn cần kiểm tra."
+    },
+    {
+      "id": "l050",
+      "chapter": "c09",
+      "start": 538.3797708333333,
+      "end": 549.9221458333334,
+      "text": "Trở lại con Kiwa hirsuta trên nền đá. Bộ càng đầy tơ không phải một lớp lông chống rét theo cách động vật có vú. Nó là phần cấu trúc cơ thể của giáp xác, đồng thời cung cấp bề mặt cho các quần xã vi khuẩn mà kính hiển vi đã xác nhận."
+    },
+    {
+      "id": "l051",
+      "chapter": "c09",
+      "start": 550.3326875,
+      "end": 561.2614166666667,
+      "text": "Ở loài họ hàng Kiwa puravida, bằng chứng hành vi, giải phẫu và hóa học cùng hỗ trợ việc nuôi và sử dụng vi khuẩn làm thức ăn. Ở Kiwa tyleri, sự phân bố của con vật liên hệ sâu sắc với điều kiện nhiệt và nguồn năng lượng hóa học."
+    },
+    {
+      "id": "l052",
+      "chapter": "c09",
+      "start": 561.6719583333334,
+      "end": 570.651,
+      "text": "Đó là một cách nhìn mới về biển sâu. Không chỉ có những con vật kỳ lạ riêng lẻ. Nơi nước thay đổi hóa học và nhiệt độ, một cộng đồng có thể được xây dựng từ các quan hệ giữa địa chất, vi sinh vật và động vật."
+    },
+    {
+      "id": "l053",
+      "chapter": "c09",
+      "start": 571.0615416666667,
+      "end": 581.0566666666666,
+      "text": "Cảnh cuối này là tái dựng khoa học giản lược. Chúng ta chưa đo từng sợi tơ, từng dòng chất lưu hay chính xác chuyển động của cá thể Kiwa trong tự nhiên. Những tấm sơ đồ không thay thế các ảnh, mẫu vật và thí nghiệm gốc."
+    },
+    {
+      "id": "l054",
+      "chapter": "c09",
+      "start": 581.4672083333334,
+      "end": 591.9997083333334,
+      "text": "Khi đại dương che khuất ánh sáng mặt trời, sự sống không nhất thiết biến mất. Nó tìm thấy những cách khác để khai thác năng lượng. Và bộ càng của cua Yeti nhắc chúng ta rằng những điều tưởng như kỳ dị đôi lúc chính là cánh cửa để hiểu một hệ sinh thái."
+    }
+  ],
+  "lufs": -14.4,
+  "true_peak_dbtp": -2.6,
+  "audio_seconds": 42.88411797799995,
+  "shots": [
+    {
+      "name": "chapter0",
+      "source": "hero0",
+      "chapter": "c00",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "name": "claw0",
+      "source": "claw0",
+      "chapter": "c00",
+      "start_frame": 120,
+      "end_frame": 360
+    },
+    {
+      "name": "vent0",
+      "source": "vent0",
+      "chapter": "c00",
+      "start_frame": 360,
+      "end_frame": 600
+    },
+    {
+      "name": "hero1",
+      "source": "hero1",
+      "chapter": "c00",
+      "start_frame": 600,
+      "end_frame": 840
+    },
+    {
+      "name": "habitat0",
+      "source": "habitat0",
+      "chapter": "c00",
+      "start_frame": 840,
+      "end_frame": 1080
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c00",
+      "start_frame": 1080,
+      "end_frame": 1318
+    },
+    {
+      "name": "card_ident",
+      "source": "card_ident",
+      "chapter": "c00",
+      "start_frame": 1318,
+      "end_frame": 1378
+    },
+    {
+      "name": "chapter1",
+      "source": "habitat1",
+      "chapter": "c01",
+      "start_frame": 1378,
+      "end_frame": 1498
+    },
+    {
+      "name": "card_discovery",
+      "source": "card_discovery",
+      "chapter": "c01",
+      "start_frame": 1498,
+      "end_frame": 1738
+    },
+    {
+      "name": "top1",
+      "source": "top1",
+      "chapter": "c01",
+      "start_frame": 1738,
+      "end_frame": 1978
+    },
+    {
+      "name": "side0",
+      "source": "side0",
+      "chapter": "c01",
+      "start_frame": 1978,
+      "end_frame": 2218
+    },
+    {
+      "name": "shell0",
+      "source": "shell0",
+      "chapter": "c01",
+      "start_frame": 2218,
+      "end_frame": 2458
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c01",
+      "start_frame": 2458,
+      "end_frame": 2698
+    },
+    {
+      "name": "card_taxonomy",
+      "source": "card_taxonomy",
+      "chapter": "c01",
+      "start_frame": 2698,
+      "end_frame": 2938
+    },
+    {
+      "name": "habitat1",
+      "source": "habitat1",
+      "chapter": "c01",
+      "start_frame": 2938,
+      "end_frame": 3072
+    },
+    {
+      "name": "chapter2",
+      "source": "top2",
+      "chapter": "c02",
+      "start_frame": 3072,
+      "end_frame": 3192
+    },
+    {
+      "name": "card_body",
+      "source": "card_body",
+      "chapter": "c02",
+      "start_frame": 3192,
+      "end_frame": 3432
+    },
+    {
+      "name": "side1",
+      "source": "side1",
+      "chapter": "c02",
+      "start_frame": 3432,
+      "end_frame": 3672
+    },
+    {
+      "name": "claw1",
+      "source": "claw1",
+      "chapter": "c02",
+      "start_frame": 3672,
+      "end_frame": 3912
+    },
+    {
+      "name": "shell1",
+      "source": "shell1",
+      "chapter": "c02",
+      "start_frame": 3912,
+      "end_frame": 4152
+    },
+    {
+      "name": "perch0",
+      "source": "perch0",
+      "chapter": "c02",
+      "start_frame": 4152,
+      "end_frame": 4392
+    },
+    {
+      "name": "top3",
+      "source": "top3",
+      "chapter": "c02",
+      "start_frame": 4392,
+      "end_frame": 4632
+    },
+    {
+      "name": "card_size",
+      "source": "card_size",
+      "chapter": "c02",
+      "start_frame": 4632,
+      "end_frame": 4854
+    },
+    {
+      "name": "chapter3",
+      "source": "vent1",
+      "chapter": "c03",
+      "start_frame": 4854,
+      "end_frame": 4974
+    },
+    {
+      "name": "card_vent",
+      "source": "card_vent",
+      "chapter": "c03",
+      "start_frame": 4974,
+      "end_frame": 5214
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c03",
+      "start_frame": 5214,
+      "end_frame": 5454
+    },
+    {
+      "name": "diffuse0",
+      "source": "diffuse0",
+      "chapter": "c03",
+      "start_frame": 5454,
+      "end_frame": 5694
+    },
+    {
+      "name": "habitat2",
+      "source": "habitat2",
+      "chapter": "c03",
+      "start_frame": 5694,
+      "end_frame": 5934
+    },
+    {
+      "name": "vent3",
+      "source": "vent3",
+      "chapter": "c03",
+      "start_frame": 5934,
+      "end_frame": 6174
+    },
+    {
+      "name": "diffuse1",
+      "source": "diffuse1",
+      "chapter": "c03",
+      "start_frame": 6174,
+      "end_frame": 6414
+    },
+    {
+      "name": "card_flow",
+      "source": "card_flow",
+      "chapter": "c03",
+      "start_frame": 6414,
+      "end_frame": 6644
+    },
+    {
+      "name": "chapter4",
+      "source": "diffuse2",
+      "chapter": "c04",
+      "start_frame": 6644,
+      "end_frame": 6764
+    },
+    {
+      "name": "card_chemo",
+      "source": "card_chemo",
+      "chapter": "c04",
+      "start_frame": 6764,
+      "end_frame": 7004
+    },
+    {
+      "name": "mat0",
+      "source": "mat0",
+      "chapter": "c04",
+      "start_frame": 7004,
+      "end_frame": 7244
+    },
+    {
+      "name": "habitat3",
+      "source": "habitat3",
+      "chapter": "c04",
+      "start_frame": 7244,
+      "end_frame": 7484
+    },
+    {
+      "name": "mat1",
+      "source": "mat1",
+      "chapter": "c04",
+      "start_frame": 7484,
+      "end_frame": 7724
+    },
+    {
+      "name": "diffuse3",
+      "source": "diffuse3",
+      "chapter": "c04",
+      "start_frame": 7724,
+      "end_frame": 7964
+    },
+    {
+      "name": "card_ecosystem",
+      "source": "card_ecosystem",
+      "chapter": "c04",
+      "start_frame": 7964,
+      "end_frame": 8204
+    },
+    {
+      "name": "diffuse2",
+      "source": "diffuse2",
+      "chapter": "c04",
+      "start_frame": 8204,
+      "end_frame": 8444
+    },
+    {
+      "name": "card_chemo",
+      "source": "card_chemo",
+      "chapter": "c04",
+      "start_frame": 8444,
+      "end_frame": 8511
+    },
+    {
+      "name": "chapter5",
+      "source": "claw2",
+      "chapter": "c05",
+      "start_frame": 8511,
+      "end_frame": 8631
+    },
+    {
+      "name": "card_setae",
+      "source": "card_setae",
+      "chapter": "c05",
+      "start_frame": 8631,
+      "end_frame": 8871
+    },
+    {
+      "name": "claw3",
+      "source": "claw3",
+      "chapter": "c05",
+      "start_frame": 8871,
+      "end_frame": 9111
+    },
+    {
+      "name": "shell2",
+      "source": "shell2",
+      "chapter": "c05",
+      "start_frame": 9111,
+      "end_frame": 9351
+    },
+    {
+      "name": "hero3",
+      "source": "hero3",
+      "chapter": "c05",
+      "start_frame": 9351,
+      "end_frame": 9591
+    },
+    {
+      "name": "perch1",
+      "source": "perch1",
+      "chapter": "c05",
+      "start_frame": 9591,
+      "end_frame": 9831
+    },
+    {
+      "name": "card_bacteria",
+      "source": "card_bacteria",
+      "chapter": "c05",
+      "start_frame": 9831,
+      "end_frame": 10071
+    },
+    {
+      "name": "claw2",
+      "source": "claw2",
+      "chapter": "c05",
+      "start_frame": 10071,
+      "end_frame": 10311
+    },
+    {
+      "name": "card_setae",
+      "source": "card_setae",
+      "chapter": "c05",
+      "start_frame": 10311,
+      "end_frame": 10495
+    },
+    {
+      "name": "chapter6",
+      "source": "mat2",
+      "chapter": "c06",
+      "start_frame": 10495,
+      "end_frame": 10615
+    },
+    {
+      "name": "card_puravida",
+      "source": "card_puravida",
+      "chapter": "c06",
+      "start_frame": 10615,
+      "end_frame": 10855
+    },
+    {
+      "name": "mat2",
+      "source": "mat2",
+      "chapter": "c06",
+      "start_frame": 10855,
+      "end_frame": 11095
+    },
+    {
+      "name": "card_evidence",
+      "source": "card_evidence",
+      "chapter": "c06",
+      "start_frame": 11095,
+      "end_frame": 11335
+    },
+    {
+      "name": "diffuse2",
+      "source": "diffuse2",
+      "chapter": "c06",
+      "start_frame": 11335,
+      "end_frame": 11575
+    },
+    {
+      "name": "card_harvest",
+      "source": "card_harvest",
+      "chapter": "c06",
+      "start_frame": 11575,
+      "end_frame": 11815
+    },
+    {
+      "name": "mat3",
+      "source": "mat3",
+      "chapter": "c06",
+      "start_frame": 11815,
+      "end_frame": 12055
+    },
+    {
+      "name": "card_puravida",
+      "source": "card_puravida",
+      "chapter": "c06",
+      "start_frame": 12055,
+      "end_frame": 12295
+    },
+    {
+      "name": "mat2",
+      "source": "mat2",
+      "chapter": "c06",
+      "start_frame": 12295,
+      "end_frame": 12521
+    },
+    {
+      "name": "chapter7",
+      "source": "vent2",
+      "chapter": "c07",
+      "start_frame": 12521,
+      "end_frame": 12641
+    },
+    {
+      "name": "card_tyleri",
+      "source": "card_tyleri",
+      "chapter": "c07",
+      "start_frame": 12641,
+      "end_frame": 12881
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c07",
+      "start_frame": 12881,
+      "end_frame": 13121
+    },
+    {
+      "name": "card_brood",
+      "source": "card_brood",
+      "chapter": "c07",
+      "start_frame": 13121,
+      "end_frame": 13361
+    },
+    {
+      "name": "diffuse1",
+      "source": "diffuse1",
+      "chapter": "c07",
+      "start_frame": 13361,
+      "end_frame": 13601
+    },
+    {
+      "name": "card_compare",
+      "source": "card_compare",
+      "chapter": "c07",
+      "start_frame": 13601,
+      "end_frame": 13841
+    },
+    {
+      "name": "vent3",
+      "source": "vent3",
+      "chapter": "c07",
+      "start_frame": 13841,
+      "end_frame": 14081
+    },
+    {
+      "name": "card_tyleri",
+      "source": "card_tyleri",
+      "chapter": "c07",
+      "start_frame": 14081,
+      "end_frame": 14321
+    },
+    {
+      "name": "vent2",
+      "source": "vent2",
+      "chapter": "c07",
+      "start_frame": 14321,
+      "end_frame": 14440
+    },
+    {
+      "name": "chapter8",
+      "source": "habitat2",
+      "chapter": "c08",
+      "start_frame": 14440,
+      "end_frame": 14560
+    },
+    {
+      "name": "card_compare",
+      "source": "card_compare",
+      "chapter": "c08",
+      "start_frame": 14560,
+      "end_frame": 14800
+    },
+    {
+      "name": "perch2",
+      "source": "perch2",
+      "chapter": "c08",
+      "start_frame": 14800,
+      "end_frame": 15040
+    },
+    {
+      "name": "diffuse3",
+      "source": "diffuse3",
+      "chapter": "c08",
+      "start_frame": 15040,
+      "end_frame": 15280
+    },
+    {
+      "name": "card_foodweb",
+      "source": "card_foodweb",
+      "chapter": "c08",
+      "start_frame": 15280,
+      "end_frame": 15520
+    },
+    {
+      "name": "shell3",
+      "source": "shell3",
+      "chapter": "c08",
+      "start_frame": 15520,
+      "end_frame": 15760
+    },
+    {
+      "name": "perch3",
+      "source": "perch3",
+      "chapter": "c08",
+      "start_frame": 15760,
+      "end_frame": 16000
+    },
+    {
+      "name": "habitat2",
+      "source": "habitat2",
+      "chapter": "c08",
+      "start_frame": 16000,
+      "end_frame": 16121
+    },
+    {
+      "name": "chapter9",
+      "source": "hero0",
+      "chapter": "c09",
+      "start_frame": 16121,
+      "end_frame": 16241
+    },
+    {
+      "name": "card_summary",
+      "source": "card_summary",
+      "chapter": "c09",
+      "start_frame": 16241,
+      "end_frame": 16481
+    },
+    {
+      "name": "claw0",
+      "source": "claw0",
+      "chapter": "c09",
+      "start_frame": 16481,
+      "end_frame": 16721
+    },
+    {
+      "name": "top0",
+      "source": "top0",
+      "chapter": "c09",
+      "start_frame": 16721,
+      "end_frame": 16961
+    },
+    {
+      "name": "habitat0",
+      "source": "habitat0",
+      "chapter": "c09",
+      "start_frame": 16961,
+      "end_frame": 17201
+    },
+    {
+      "name": "card_sources",
+      "source": "card_sources",
+      "chapter": "c09",
+      "start_frame": 17201,
+      "end_frame": 17441
+    },
+    {
+      "name": "hero2",
+      "source": "hero2",
+      "chapter": "c09",
+      "start_frame": 17441,
+      "end_frame": 17681
+    },
+    {
+      "name": "card_summary",
+      "source": "card_summary",
+      "chapter": "c09",
+      "start_frame": 17681,
+      "end_frame": 17921
+    },
+    {
+      "name": "hero0",
+      "source": "hero0",
+      "chapter": "c09",
+      "start_frame": 17921,
+      "end_frame": 18000
+    }
+  ],
+  "source_plates": [
+    "claw0",
+    "claw1",
+    "claw2",
+    "claw3",
+    "diffuse0",
+    "diffuse1",
+    "diffuse2",
+    "diffuse3",
+    "habitat0",
+    "habitat1",
+    "habitat2",
+    "habitat3",
+    "hero0",
+    "hero1",
+    "hero2",
+    "hero3",
+    "mat0",
+    "mat1",
+    "mat2",
+    "mat3",
+    "perch0",
+    "perch1",
+    "perch2",
+    "perch3",
+    "shell0",
+    "shell1",
+    "shell2",
+    "shell3",
+    "side0",
+    "side1",
+    "side2",
+    "side3",
+    "top0",
+    "top1",
+    "top2",
+    "top3",
+    "vent0",
+    "vent1",
+    "vent2",
+    "vent3"
+  ],
+  "source_resolution": "960x540 @15 fps",
+  "editorial_status": "HOLD — full editorial review required"
+}

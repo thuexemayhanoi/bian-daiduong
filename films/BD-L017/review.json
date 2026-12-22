@@ -1,0 +1,14 @@
+{
+  "original_source_stills_reviewed": 120,
+  "corrected_source_stills_reviewed": 24,
+  "selected_motion_plates": 40,
+  "source_review": "10 groups with three sampled frames per plate at 0/2/4s. Initial vent shell inward winding and dim plume corrected only vent and habitat groups (8 plates). Fixed close vent has continuous shell, visibly rising conceptual mineral particle plume, no fire; wide habitat keeps crab separated from vent. Full-body wide/top views show paired long claws and walking limbs; detail crops intentional; ground contact approximate, stylized setae/appendages and non-measured motion.",
+  "graphics_cards_reviewed": 20,
+  "master_stills_reviewed": 10,
+  "mobile_chapter_openers_reviewed": 10,
+  "mobile_card_stills_reviewed": 10,
+  "thumbnail_reviewed": 1,
+  "subtitle_visual": "Sampled mobile opening and card stills: white outlined Vietnamese burn-in within lower margin, two lines maximum; chapter labels and cards remain readable; a few frames in intentional narration gaps have no cue. Scientific diagrams explicitly schematic. No wrong species rig in K. puravida / K. tyleri chapters (environment/diagrams only).",
+  "audio_review": "55 PCM segments checked non-silent, FFmpeg full audio decode and loudness tests passed. Audio sample was attempted but environment does not support audio input; no listening claim.",
+  "editorial_hold": "No full real-time playback on device; no full morphology, motion, naturalness/pronunciation, or human editorial review. Source CGI 540p15 upscale/repeat, not native master; some 8s plates recur. No real iPhone test or YouTube publish."
+}
