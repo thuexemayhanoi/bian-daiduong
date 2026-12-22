@@ -542,27 +542,40 @@ function restoredDialDisplay(g){
  }
 }
 
-function proceduralCeramic(g){
+function proceduralCeramic(g,finish){
+ const thrown=finish==='worn-wheel';
  const outer=[ [.026,-.893],[.063,-.789],[.125,-.658],[.215,-.482],[.304,-.266],[.365,-.08],[.387,.087],[.364,.240],[.316,.375],[.256,.470],[.185,.538],[.141,.622],[.132,.741],[.134,.805],[.157,.823],[.169,.854],[.160,.891],[.130,.902],[.113,.888],[.112,.838],[.111,.796],[.108,.71],[.119,.65],[.141,.59],[.174,.548] ];
- const profile=new T.CatmullRomCurve3(outer.map(([x,y])=>V(x,y,0))).getPoints(96).map(v=>new T.Vector2(Math.max(.018,v.x),v.y));
+ const inner=[[.213,.480],[.266,.395],[.307,.241],[.324,.08],[.312,-.09],[.256,-.270],[.172,-.464],[.080,-.638],[.031,-.749],[0,-.765]];
+ const profileDef=thrown?[[0,-.893],...outer,...inner]:outer;
+ const profile=new T.CatmullRomCurve3(profileDef.map(([x,y])=>V(x,y,0))).getPoints(thrown?144:96).map(v=>new T.Vector2(Math.max(thrown?0:.018,v.x),v.y));
  const geo=new T.LatheGeometry(profile,64),p=geo.attributes.position,cols=[];
  const tr=new T.Color('#af7149'),burn=new T.Color('#6e4736'), bloom=new T.Color('#b99867');
  for(let i=0;i<p.count;i++){
   const x=p.getX(i),y=p.getY(i),z=p.getZ(i),a=Math.atan2(x,z);
-  const bump=.010*Math.sin(5*a+y*4)+.004*Math.sin(11*a-y*6);
-  p.setXYZ(i,x*(1+bump),y+.004*Math.sin(a*3),z*(1+bump));
-  const q=Math.sin(a*5.4+6*y)*Math.sin(a*2.1-y*9)+.27*Math.sin(a*14+y*31);
-  const c=tr.clone().lerp(q>0?bloom:burn,Math.abs(q)*.27);
+  const turn=.5+.5*Math.sin(y*122+a*2+.4*Math.sin(a*6));
+  const radius=Math.hypot(x,z),pole=T.MathUtils.smoothstep(radius,0,.055);
+  const bump=.010*Math.sin(5*a+y*4)+.004*Math.sin(11*a-y*6)+(thrown?(.0065+.007*turn)*Math.sin(12*a-y*8)+.008*turn:0);
+  const taper=thrown?pole:1;
+  const lipNick=thrown?.022*Math.exp(-((y-.887)**2)/.0044)*Math.max(0,Math.cos(a-1.29))**42:0;
+  p.setXYZ(i,x*(1+bump),y+(.004*Math.sin(a*3)-lipNick)*taper,z*(1+bump));
+  const q=thrown?Math.sin(a*5+6*y)*Math.sin(a*2-y*9)+.27*Math.sin(a*14+y*31)+.13*Math.sin(a*23-82*y):
+    Math.sin(a*5.4+6*y)*Math.sin(a*2.1-y*9)+.27*Math.sin(a*14+y*31);
+  const c=tr.clone().lerp(q>0?bloom:burn,Math.abs(q)*(thrown?.36:.27));
+  if(thrown)c.multiplyScalar(.94+.075*turn);
   cols.push(c.r,c.g,c.b);
  }
  geo.setAttribute('color',new T.Float32BufferAttribute(cols,3));
  geo.computeVertexNormals();
- mesh(g,geo,mat('#ffffff',.92,.02)).material.vertexColors=true;
+ const jar=mesh(g,geo,mat('#ffffff',thrown?.97:.92,.02));jar.material.vertexColors=true;jar.name='Amphora clay shell';
  for(const s of [-1,1]){
   const m=mat(s<0?'#a56a46':'#955d42',.92,.02);
-  curve(g,m,[[s*.138,.704,0],[s*.246,.677,0],[s*.367,.572,.02],[s*.408,.405,.017],[s*.323,.325,0]],.042);
+  const left=thrown&&s<0;
+  const handle=curve(g,m,[[s*.138,.704,0],[s*(left?.231:.246),left?.695:.677,0],
+    [s*(left?.351:.367),left?.560:.572,left?-.025:.02],[s*(left?.392:.408),left?.384:.405,left?-.024:.017],
+    [s*(thrown?.321:.323),.325,0]],left?.039:.042);
+  handle.name='Amphora handle';
  }
- for(const [y,r] of [[.318,.340],[.282,.354],[.237,.366],[.199,.375]]){
+ if(!thrown)for(const [y,r] of [[.318,.340],[.282,.354],[.237,.366],[.199,.375]]){
   const ring=tor(g,mat('#885e43'),0,y,0,r,.004);ring.rotation.x=Math.PI/2;
  }
 }
@@ -647,7 +660,7 @@ function systems(g,d){
  if(d.variant==='revised-dive-prop')return divePropFinish(g,d);
  if(d.id==='PT017'&&d.variant==='ocean-research-prop')return soundBuoyProps(g);
  if(d.id==='PT022'&&d.variant==='astronomic-display')return restoredDialDisplay(g);
- if(d.id==='PT023'&&d.variant==='wheel-clay')return proceduralCeramic(g);
+ if(d.id==='PT023'&&d.variant==='wheel-clay')return proceduralCeramic(g,d.finish);
  if(d.id==='PT024'&&d.variant==='weathered-stone-set')return submergedStoneProps(g);
  if(d.id==='PT025'&&d.variant==='nautical-curio-set')return maritimeCurioProps(g);
  if(kind==='trieste'){

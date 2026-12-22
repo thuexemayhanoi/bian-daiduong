@@ -276,3 +276,7 @@ Thay hàng viên đều bằng mảng bờ đứt và bớt đều, giữ nhóm 
 ### 22/12/2026 · Nhánh Dot · BC011 Port Royal
 
 Gạch tường sứt nhẹ ở 119 vị trí và đặt 25 mảnh gạch rời sát lưới nền. [Ảnh và kiểm tra](assets/BC011.md). Giữ nhãn CGI, giữ Chưa đạt: vật liệu, ánh sáng và ghép phim còn thiếu.
+
+### 22/12/2026 · Nhánh Dot · PT023 Amphora
+
+Thêm lòng trong, mặt đáy ngoài và biến thể nhẹ ở hai quai. [Ảnh và kiểm tra 16 tia qua miệng, 16 tia từ dưới](assets/PT023.md). Giữ Chưa đạt: chất gốm cận cảnh, tỷ lệ hiện vật và ghép phim chưa được xác nhận.
