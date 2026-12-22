@@ -53,7 +53,7 @@ def draw_diagram(kind):
   d.rectangle((x(2.46),175,x(8.09),255),fill='#62b8b4')
   d.line((x(2.46),150,x(2.46),276),fill=b.GOLD,width=4);d.line((x(8.09),150,x(8.09),276),fill=b.GOLD,width=4)
   txt(x(2.46)-48,97,'2,46',37,b.GOLD,True);txt(x(8.09)-40,97,'8,09',37,b.GOLD,True)
-  txt(48,435,'Khoảng kết quả tính toán, không phải CI',25,b.MUTED)
+  txt(48,435,'Không phải khoảng tin cậy thống kê',25,b.MUTED)
  elif kind=='diagram_skull':
   txt(30,25,'TỶ LỆ SỌ / CHIỀU DÀI BỘ XƯƠNG',29,b.GOLD,True)
   d.rectangle((70,153,770,239),fill='#385a65');d.rectangle((70,153,70+700*.24,239),fill=b.GOLD)
