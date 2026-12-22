@@ -201,7 +201,14 @@ function shipFinish(g,d,edge){
     box(g,c.bone,s*.291,.436,-.25,.014,.022,2.48);
     box(g,c.iron,s*.25,.43,-.93,.016,.041,.57);
    }
-   for(let i=-4;i<=4;i++)box(g,c.glass,i*.045,.673,1.049,.021,.041,.012);
+   // Exterior bridge only: glazed face and a thin brow, no ship systems.
+   const fascia=mat('#35494e',.81,.12), rim=mat('#d0c9b8',.87,.04);
+   box(g,fascia,0,.679,1.051,.303,.090,.016);
+   for(let i=-3;i<=3;i++){
+    const pane=box(g,c.glass,i*.041,.681,1.064,.035,.060,.010);
+    pane.name='PT008-bridge-pane';
+   }
+   box(g,rim,0,.752,1.048,.329,.018,.066);
    for(const z of [-1.54,1.38])for(const s of [-1,1])ell(g,c.dark,s*.083,.146,z,.030,.032,.034);
  }else if(d.id==='PT009'){
    const z=-1.50;
@@ -290,7 +297,16 @@ function vessel(g,d){
   if(o.finish&&['PT019','PT020','PT021'].includes(d.id))historicOaredTrim(g,d);
   return;
  }
- for(const [z,y,w,h,l,color] of o.blocks??[])box(g,c[color]??c.white,0,y+h/2,z,w,h,l);
+ for(const [i,[z,y,w,h,l,color]] of (o.blocks??[]).entries()){
+  if(d.id==='PT008'&&i===3){
+   // Clip only the two forward corners of the bridge, not the bow or hull.
+   const x=w/2, aft=z-l/2, fore=z+l/2, cut=.047, sh=new T.Shape();
+   sh.moveTo(-x,aft);sh.lineTo(x,aft);sh.lineTo(x,fore-cut);
+   sh.lineTo(x-cut,fore);sh.lineTo(-x+cut,fore);sh.lineTo(-x,fore-cut);sh.closePath();
+   const cabin=mesh(g,new T.ExtrudeGeometry(sh,{depth:h,bevelEnabled:false}),c[color],0,y+h,0);
+   cabin.rotation.x=Math.PI/2;
+  }else box(g,c[color]??c.white,0,y+h/2,z,w,h,l);
+ }
  if(d.id==='PT001'){
   // Original illustrative glazing layout, not a historical deck plan.
   const glaze=mat('#37525a',.58,.12), shade=mat('#293e46',.68,.10);
@@ -309,7 +325,7 @@ function vessel(g,d){
    }
   }
  }else for(const [z,y,rows,num,w,l] of o.windows??[])for(let a=0;a<rows;a++)for(let j=0;j<num;j++)for(const s of [-1,1]){
-  const zz=z-l/2+l*(j+.5)/num;
+  const zz=d.id==='PT008'&&y>.60 ? z-.037+(j+.5-num/2)*.588/num : z-l/2+l*(j+.5)/num;
   box(g,c.glass,s*(w/2+.012),y+a*.104,zz,.029,.058,Math.min(.07,l/num*.57));
  }
  for(const [z,y,h,rad,color] of o.funnels??[]){
