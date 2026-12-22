@@ -1,0 +1,23 @@
+{
+  "id": "PT006",
+  "width": 1280,
+  "height": 870,
+  "profile": "FAST/CPU",
+  "elapsed_sec": 1.485,
+  "category": "Tàu / đồ vật",
+  "views": 3,
+  "renderer": "WebGL",
+  "triangles": [
+    33200,
+    33200,
+    33200
+  ],
+  "clip": {
+    "fps": 12,
+    "frames": 24,
+    "width": 480,
+    "height": 270,
+    "extent": 0.9497242726569328
+  },
+  "visual_review": "PENDING"
+}

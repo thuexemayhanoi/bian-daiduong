@@ -293,13 +293,13 @@ function encrustedFragments(g){
  const tones=hue.map(c=>mat(c,.96,.3)), dims=[[-.40,.10,.08,.63],[.43,-.32,.18,.37],[.33,.57,.02,.28],[-.54,-.58,.16,.15]];
  const f=(i)=>Math.abs(Math.sin(i*23.831+4.95)*345.324)%1;
  for(let z=0;z<dims.length;z++){
-  const [x,y,t,r]=dims[z],sh=new T.Shape(),n=34;
+  const [x,y,t,r]=dims[z],sh=new T.Shape(),n=48;
   for(let j=0;j<n;j++){
-   const a=j*Math.PI*2/n,d=r*(.71+.15*f(j*7+z)+.14*Math.sin(a*3+z)+.045*Math.sin(a*7-z));const xx=d*Math.cos(a),yy=.86*d*Math.sin(a);
+   const a=j*Math.PI*2/n,d=r*(.78+.075*(f(j*7+z)-.5)+.14*Math.sin(a*3+z)+.06*Math.sin(a*7-z));const xx=d*Math.cos(a),yy=.86*d*Math.sin(a);
    if(j===0)sh.moveTo(xx,yy);else sh.lineTo(xx,yy);
   }
   sh.closePath();
-  const geo=new T.ExtrudeGeometry(sh,{depth:r*.25,bevelThickness:r*.044,bevelSize:r*.041,bevelEnabled:true,bevelSegments:1});
+  const geo=new T.ExtrudeGeometry(sh,{depth:r*.25,bevelThickness:r*.044,bevelSize:r*.041,bevelEnabled:true,bevelSegments:2});
   const P=geo.attributes.position, colors=[];
   for(let k=0;k<P.count;k++){
    const xx=P.getX(k),yy=P.getY(k),zz=P.getZ(k);
@@ -308,6 +308,19 @@ function encrustedFragments(g){
   }
   geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));
   const ob=mesh(g,geo,patina,x,y,t);ob.rotation.set(.08+z*.036,-.12+z*.07,z*.23);
+  // Asymmetric encrustation and dark seams on the back of each CGI fragment.
+  // Expressed in fragment-local coordinates so the relief follows its rotation.
+  const veins=[[-.37,-.09],[-.21,-.04],[-.13,.06],[.07,.095],[.24,.22]];
+  const local=(u,v,w)=>[u*r,v*r,w*r];
+  for(let k=0;k<veins.length-1;k++){
+   const [u,v]=veins[k],[u1,v1]=veins[k+1];
+   tube(ob,tones[5],local(u,v,-.043),local(u1,v1,-.043),r*(.012-k*.0015));
+  }
+  for(let k=0;k<16;k++){
+   const u=-.38+.051*k,v=.105+.16*Math.sin(u*4+z*.6)+.13*(f(z*31+k)-.5);
+   const chip=mesh(ob,new T.DodecahedronGeometry(r*(.032+.068*f(k*4+z)),0),tones[[0,2,3,4][(k+z)%4]],u*r,v*r,-r*.043);
+   chip.scale.set(1.19,.62,.29+.16*f(k*16+z));chip.rotation.z=k*.77+z;
+  }
   const gearZ=t+r*.35, gearR=.47*r;
   const ring=mesh(g,new T.TorusGeometry(gearR,.021*r,5,29,1.45*Math.PI),tones[3],x-r*.06,y+r*.08,gearZ);ring.rotation.z=z*.47;
   for(let k=0;k<24;k++){
