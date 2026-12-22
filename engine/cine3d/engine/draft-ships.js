@@ -35,6 +35,15 @@ function hull(g,d,m){
     c.multiplyScalar(grain*(1-.20*seam));
     c.lerp(new T.Color('#8e7452'),.39*scuff);
    }
+   if(d.finish.bulkPaint){
+    // Stylized intact steel paint. The red band belongs to the skin, not a protruding tube.
+    const k0=Math.max(0,Math.min(1,(t-.30)/.17)), blend=k0*k0*(3-2*k0);
+    const side=Math.cos(a)<0?1:-1;
+    const run=(.5+.5*Math.sin(z*19.4+side*.9+.3*Math.cos(z*7.3)))**5;
+    const faded=(.5+.5*Math.sin(z*5.7+side*.7))*Math.exp(-((t-.36)**2)/.038);
+    c.copy(top).lerp(underside,blend).multiplyScalar(1-.075*faded);
+    c.lerp(new T.Color('#99593b'),run*.20*Math.max(0,1-1.3*t));
+   }
    RGB.push(c.r,c.g,c.b);
   }}edge.push([z,w*span,h]);});
  for(let j=0;j<points.length-1;j++)for(let k=0;k<n;k++){const a=j*(n+1)+k,b=a+n+1;ix.push(a,b,a+1,a+1,b,b+1);}
@@ -47,7 +56,7 @@ function hull(g,d,m){
  const side=mesh(g,geo,m);side.material.side=T.DoubleSide;
  for(const t of [-1,1]){
   curve(g,baseM.wood,edge.map(([z,w,h])=>[t*w,h+.005,z]),d.finish?.007:.018);
-  if(d.trim)curve(g,d.trim==='red'?baseM.red:baseM.gold,edge.map(([z,w,h])=>[t*w*.98,h-.09,z]),.026);
+  if(d.trim&&!d.finish?.bulkPaint)curve(g,d.trim==='red'?baseM.red:baseM.gold,edge.map(([z,w,h])=>[t*w*.98,h-.09,z]),.026);
  }
  return edge;
 }
