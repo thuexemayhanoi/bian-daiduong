@@ -291,7 +291,24 @@ function vessel(g,d){
   return;
  }
  for(const [z,y,w,h,l,color] of o.blocks??[])box(g,c[color]??c.white,0,y+h/2,z,w,h,l);
- for(const [z,y,rows,num,w,l] of o.windows??[])for(let a=0;a<rows;a++)for(let j=0;j<num;j++)for(const s of [-1,1]){
+ if(d.id==='PT001'){
+  // Original illustrative glazing layout, not a historical deck plan.
+  const glaze=mat('#37525a',.58,.12), shade=mat('#293e46',.68,.10);
+  for(let tier=0;tier<2;tier++){
+   const [z,y,w,h,l]=o.blocks[tier];
+   const count=tier?24:26;
+   for(let row=0;row<2;row++)for(let j=0;j<count;j++){
+    if(row===1&&(j<2||j>=count-2||j===Math.floor(count*.37)||j===Math.floor(count*.70)))continue;
+    const zz=z+(j+.5-count/2)*l*.91/count;
+    const yy=y+h*(row===0?.30:.68), outer=j<4||j>=count-4;
+    for(const s of [-1,1]){
+     const pane=box(g,outer?shade:glaze,s*(w/2+.002),yy,zz,.009,tier===1&&row===1?.040:.027,
+      outer?.027:tier===1?.050:.040);
+     pane.name='PT001-illustrative-pane-'+tier;
+    }
+   }
+  }
+ }else for(const [z,y,rows,num,w,l] of o.windows??[])for(let a=0;a<rows;a++)for(let j=0;j<num;j++)for(const s of [-1,1]){
   const zz=z-l/2+l*(j+.5)/num;
   box(g,c.glass,s*(w/2+.012),y+a*.104,zz,.029,.058,Math.min(.07,l/num*.57));
  }
