@@ -1,0 +1,149 @@
+{
+  "id": "BD-L022",
+  "title": "Mosasaurus: Kẻ săn mồi của đại dương cuối kỷ Phấn Trắng",
+  "status": "TECHNICAL PASS / EDITORIAL HOLD",
+  "duration": 540,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 16200,
+  "codec": "H264/AAC",
+  "master_decode": "PASS",
+  "mobile_decode": "PASS",
+  "voice": "VieNeu-TTS v3 Turbo / Thiện Minh",
+  "voice_tempo": 0.9048063926214519,
+  "lufs": -14.3,
+  "true_peak_dbtp": -2.8,
+  "srt_cues": 122,
+  "srt_no_overlap": true,
+  "sha256": "44b6e6db562839882154f4a48917e6585b2cde434f8e2bfae099c520e6a8be4a",
+  "bytes": 110238546,
+  "mobile_sha256": "8b79b6db7a31df5b324ab4256bb74bbe7297521497636d8110c947b515ca7e25",
+  "mobile_bytes": 20594176,
+  "mobile_resolution": "960x540",
+  "mobile_duration": 540.01,
+  "source_resolution": "960x540 @15fps; upscale and repeat frames to 1080p30",
+  "render_run": 51027007284,
+  "voice_run": 51027007184,
+  "edit_seconds": 194.044315419,
+  "shots": 75,
+  "distinct_motion_plates": 40,
+  "accepted_motion_plates": 40,
+  "limitations": "SV037 procedural Mosasaurus proxy, nominal 10 m chosen; two paired flippers, elongated skull, tail fin inferred from related mosasaur, colour/soft tissue/motion illustrative. BC029 generalized shelf, not a measured habitat. No direct fossil scan or actual attack scene. 8s plates reused; editorial morphology, pronunciation, listening and full playback pending; no publication. Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.",
+  "srt_min_cue_seconds": 3.368,
+  "srt_max_lines": 2,
+  "master_faststart": true,
+  "mobile_faststart": true,
+  "pix_fmt": "yuv420p",
+  "aac_profile": "LC",
+  "mobile_lufs": -14.0,
+  "mobile_true_peak_dbtp": -1.7,
+  "master_duration": 540.0,
+  "srt_sha256": "99441449b8d2ecc200b2ae36ed6a459eaf85efdd4931ee6ec464a1aa1550310b",
+  "srt_bytes": 15716,
+  "subtitle_track_text_match": true,
+  "srt_matches_narration_text": true,
+  "thumbnail_dimensions": [
+    1280,
+    720
+  ],
+  "thumbnail_sha256": "638d67755a1fa29c63ee19cb89c7c3048f19f380a88328c1a240c570db820276",
+  "thumbnail_bytes": 117926,
+  "render_measured": {
+    "plates_rendered": 48,
+    "selected": 40,
+    "elapsed_sum_seconds": 485.0,
+    "measurement": "sum per plate elapsed time, not core CPU"
+  },
+  "render_total_seconds": 485.0,
+  "voice_raw_seconds": 455.19,
+  "voice_worker_elapsed_sum_seconds": 227.73150507100002,
+  "audio_seconds": 540.0,
+  "audio_mix_internal_elapsed_seconds": 37.69880016500008,
+  "api_usd": 0,
+  "api_comment": "No paid API used; CPU GitHub Actions/local FFmpeg; actual Actions billing unavailable; no paid service ordered.",
+  "raw_voice_pcm_min_rms": 0.10146356347987659,
+  "raw_voice_pcm_max_peak": 0.974212646484375,
+  "raw_voice_pcm_min_nonsilent_fraction": 0.8093430779569892,
+  "workflow_runs": [
+    {
+      "id": 51027007184,
+      "name": "BD-L022 narration film 25",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "24b1b7adc145c235f12eb87c6ab6be28fc460990",
+      "wall_seconds": null,
+      "timing_note": "available connector run list does not include start/end timestamps"
+    },
+    {
+      "id": 51027007284,
+      "name": "BD-L022 Mosasaurus CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "24b1b7adc145c235f12eb87c6ab6be28fc460990",
+      "wall_seconds": null,
+      "timing_note": "available connector run list does not include start/end timestamps"
+    },
+    {
+      "id": 51027727438,
+      "name": "BD-L022 framing and four-flipper supplementary plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "4cc41ed1d528ba3e331e4e7605341889124d0a4d",
+      "wall_seconds": null,
+      "timing_note": "available connector run list does not include start/end timestamps"
+    }
+  ],
+  "render_worker_elapsed_sum_seconds": 485.0,
+  "artifacts_size_sha256_crc_verified": 16,
+  "local_qa_history": null,
+  "local_mix_measured": {
+    "real": 38.811,
+    "user": 42.562,
+    "sys": 4.576
+  },
+  "local_edit_measured": {
+    "real": 194.182,
+    "user": 910.22,
+    "sys": 33.754
+  },
+  "local_final_qa_measured": {
+    "real": 33.931,
+    "user": 70.536,
+    "sys": 7.305
+  },
+  "local_preencoded_clips": 32,
+  "local_preencode_wall_seconds": 38.738,
+  "local_preencode_measured": {
+    "real": 38.738,
+    "user": 268.67,
+    "sys": 10.378
+  },
+  "local_preencode_comment": "Preencoded 32 accepted initial clips while supplementary workflow ran; no repeated encode.",
+  "raw_voice_pcm_nonsilent_lines": 34,
+  "still_representative": {
+    "name": "c00-still.jpg",
+    "dimensions": [
+      640,
+      360
+    ],
+    "bytes": 8002,
+    "sha256": "2878f7c92fd0538e6080d741d467b5974130ba2ef28c4a258e8cb60629597c44"
+  },
+  "thumbnail_source": "angle3 at 2.0 s",
+  "sampled_visual_review": {
+    "source_frames_reviewed": 144,
+    "source_plates_rendered": 48,
+    "selected_plates": 40,
+    "replacement": "8 original hero/fins shots omitted; new angle/anatomy shots show closer oblique/dorsal views and gentler gape. No duplicate plate renders.",
+    "source_frame_count": "All 48 MKVs ffprobe -count_frames: 120 decoded frames each, 960x540 15fps, 8.0s. No blank sampled shots.",
+    "morphology": "Sampled views show long tapered trunk, elongated snout and tooth rows, two pairs of paddles (far-side often partially occluded), vertical caudal fin with longer ventral lobe. CGI approximate and stylized, jaw teeth and body proportions not specimen-validated; no claim of Q06 PASS. BC029 stylized generic seafloor and shell coils, not a site-specific habitat.",
+    "visual_cards_reviewed": 22,
+    "decoded_master_stills_reviewed": 8,
+    "decoded_mobile_openers_reviewed": 8,
+    "decoded_mobile_cards_reviewed": 22,
+    "thumbnail_review": "1280x720, actual selected angle3 at 2s, full body in frame, readable title and CGI label.",
+    "mobile_subtitle_review": "At 8 chapter openers and 22 card midpoints: legible sampled Vietnamese text, no collisions with text graphics or crop. First opener before speech intentionally has no cue. Proportional timing, not verified word-level.",
+    "editorial_limitations": "Repeated 8s plates, similar side angles; some wide and seafloor CGI small subjects, procedural toy-like shading. Sampled images only; full real-time viewing, audible narration and actual iPhone playback/download not verified. HOLD."
+  }
+}

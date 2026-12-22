@@ -1,0 +1,15 @@
+{
+  "source_frames_reviewed": 144,
+  "source_plates_rendered": 48,
+  "selected_plates": 40,
+  "replacement": "8 original hero/fins shots omitted; new angle/anatomy shots show closer oblique/dorsal views and gentler gape. No duplicate plate renders.",
+  "source_frame_count": "All 48 MKVs ffprobe -count_frames: 120 decoded frames each, 960x540 15fps, 8.0s. No blank sampled shots.",
+  "morphology": "Sampled views show long tapered trunk, elongated snout and tooth rows, two pairs of paddles (far-side often partially occluded), vertical caudal fin with longer ventral lobe. CGI approximate and stylized, jaw teeth and body proportions not specimen-validated; no claim of Q06 PASS. BC029 stylized generic seafloor and shell coils, not a site-specific habitat.",
+  "visual_cards_reviewed": 22,
+  "decoded_master_stills_reviewed": 8,
+  "decoded_mobile_openers_reviewed": 8,
+  "decoded_mobile_cards_reviewed": 22,
+  "thumbnail_review": "1280x720, actual selected angle3 at 2s, full body in frame, readable title and CGI label.",
+  "mobile_subtitle_review": "At 8 chapter openers and 22 card midpoints: legible sampled Vietnamese text, no collisions with text graphics or crop. First opener before speech intentionally has no cue. Proportional timing, not verified word-level.",
+  "editorial_limitations": "Repeated 8s plates, similar side angles; some wide and seafloor CGI small subjects, procedural toy-like shading. Sampled images only; full real-time viewing, audible narration and actual iPhone playback/download not verified. HOLD."
+}
