@@ -1,6 +1,6 @@
 # Source-based editorial cards. All graphics are original.
 content={
-'card_intro':('Một bò sát biển của kỷ Phấn Trắng','hero0',['Mosasaurus là một chi bò sát biển đã tuyệt chủng.','Không phải cá, cá voi hay khủng long.','Mẫu CGI dài danh định 10 m.'],'Nguồn: Natural History Museum London; Street & Caldwell (2017).'),
+'card_intro':('Một bò sát biển của kỷ Phấn Trắng','angle0',['Mosasaurus là một chi bò sát biển đã tuyệt chủng.','Không phải cá, cá voi hay khủng long.','Mẫu CGI dài danh định 10 m.'],'Nguồn: Natural History Museum London; Street & Caldwell (2017).'),
 'card_recon':('Từ xương hóa thạch đến mô hình','diagram_evidence',['Sọ, răng và các xương khác là bằng chứng trực tiếp.','Da, màu sắc và cách bơi phải được suy luận.','Không phải phim quay thực địa.'],'Nguồn: IRSNB R 0026a-f; Lindgren et al. (2013).'),
 'card_taxonomy':('Cùng nhóm lớn với thằn lằn và rắn','diagram_taxonomy',['Bò sát có vảy (Squamata).','Họ Mosasauridae gồm nhiều chi.','Mosasaurus là một chi, không phải cả họ.'],'Nguồn: NHM; Street & Caldwell (2017).'),
 'card_species':('Mosasaurus hoffmannii','jaw0',['Ví dụ loài được chọn cho câu chuyện.','Hóa thạch nổi tiếng ở châu Âu.','Không đồng nhất các loài khác nhau.'],'Nguồn: Street & Caldwell (2017), Geological Magazine.'),
@@ -8,7 +8,7 @@ content={
 'card_fossils':('Bằng chứng từ bộ sưu tập Bỉ','diagram_bones',['IRSNB R 0026a-f: sọ, hàm, đốt sống, xương sườn và xương khác.','Tầng đá Maastrichtian.','Sơ đồ không phải ảnh mẫu vật.'],'Nguồn: Royal Belgian Institute of Natural Sciences, hồ sơ mẫu R 0026a-f.'),
 'card_evidence':('Điều mà xương không kể hết','diagram_evidence',['Không biết màu da từng cá thể.','Mô mềm thường không được bảo tồn.','Tái dựng phải ghi rõ giả định.'],'Nguồn: IRSNB; Lindgren et al. (2013).'),
 'card_tail':('Hai thùy của vây đuôi','tail0',['Hóa thạch họ hàng ở Jordan bảo tồn mô mềm.','Cột sống cuối cong xuống dưới.','Không phải mẫu mô mềm M. hoffmannii.'],'Nguồn: Lindgren, Kaddumi & Polcyn (2013), Nature Communications 4:2423.'),
-'card_locomotion':('Thích nghi với nước','fins2',['Hai cặp chi dạng vây.','Đuôi đóng vai trò đẩy; vây hỗ trợ điều hướng.','Thở không khí bằng phổi.'],'Nguồn: Lindgren et al. (2013); NHM. Cử động minh họa, không định lượng.'),
+'card_locomotion':('Thích nghi với nước','anatomy2',['Hai cặp chi dạng vây.','Đuôi đóng vai trò đẩy; vây hỗ trợ điều hướng.','Thở không khí bằng phổi.'],'Nguồn: Lindgren et al. (2013); NHM. Cử động minh họa, không định lượng.'),
 'card_scale':('10 m: mốc tái dựng','diagram_scale',['Đây là chiều dài danh định của mẫu CGI.','Không phải trung bình, cực trị hay số đo mẫu hóa thạch.'],'Nguồn: quy ước dựng hình SV037; Grigoriev (2014).'),
 'card_estimate':('Mẫu Penza: ước tính, không đo trực tiếp','diagram_ratio',['Sọ phục dựng trên 1,7 m.','Ước tính khoảng 17 m với tỷ lệ 1:10.','Kết quả nhạy với tỷ lệ đầu/thân.'],'Nguồn: Grigoriev (2014), doi:10.31610/trudyzin/2014.318.2.148.'),
 'card_ratio':('Hệ số khác nhau, kết quả khác nhau','diagram_ratio',['Các tỷ lệ so sánh ở họ mosasaur không đồng nhất.','Không thể áp một hệ số cố định cho mọi loài.','Không suy ra giới hạn chiều dài loài.'],'Nguồn: Fanti et al. (2014), Cretaceous Research 49:91–104; Grigoriev (2014).'),

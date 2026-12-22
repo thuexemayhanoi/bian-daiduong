@@ -48,7 +48,7 @@ def main():
   if n in allnames:return n
   return next((a for a in required if a.rstrip('0123456789')==n.rstrip('0123456789')),required[0])
  sequence=[x['source_sequence'] for x in plan['chapters']]
- openers=[next((n for n in x if n in required), 'hero0') for x in sequence]
+ openers=[next((n for n in x if n in required), 'angle0') for x in sequence]
  jobs=[]
  for n in required:overlay(n,n);jobs.append((n,A/(n+'.mkv'),G/(n+'-overlay.png'),False))
  for n in content:jobs.append((n,G/(n+'.png'),None,True))
@@ -74,7 +74,7 @@ def main():
  b.ff('-f','concat','-safe','0','-i',lst,'-i',O/'audio.m4a','-i',srt,'-map','0:v','-map','1:a','-map','2:s','-c:v','copy','-c:a','copy','-c:s','mov_text','-metadata:s:s:0','language=vie','-movflags','+faststart','-t','540',out)
  p=b.probe(out);v=next(s for s in p['streams'] if s['codec_type']=='video');a=next(s for s in p['streams'] if s['codec_type']=='audio')
  assert (v['width'],v['height'],v['r_frame_rate'],v['codec_name'],a['codec_name'])==(1920,1080,'30/1','h264','aac') and abs(float(p['format']['duration'])-540)<.1 and int(v['nb_frames'])==16200
- thumb=fallback('hero1');tf=P/'thumb-source.txt'
+ thumb=fallback('angle1');tf=P/'thumb-source.txt'
  if tf.exists():thumb=tf.read_text().strip()
  im=ImageOps.fit(Image.open(still(thumb)).convert('RGB'),(1280,720),bleed=.015);im=ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.20)).enhance(1.08).convert('RGBA')
  ov=Image.new('RGBA',(1280,720),(0,0,0,0));d=ImageDraw.Draw(ov)

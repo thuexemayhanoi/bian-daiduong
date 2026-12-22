@@ -7,11 +7,11 @@
       "id": "c00",
       "title": "Bóng dài trong đại dương cổ",
       "source_sequence": [
-        "hero0",
+        "angle0",
         "side0",
         "card_intro",
         "glide0",
-        "hero1",
+        "angle1",
         "card_recon",
         "wide0",
         "dive0"
@@ -25,8 +25,8 @@
         "card_taxonomy",
         "jaw0",
         "card_species",
-        "hero2",
-        "fins0",
+        "angle2",
+        "anatomy0",
         "side2",
         "card_revision"
       ]
@@ -39,7 +39,7 @@
         "card_fossils",
         "jaw2",
         "card_evidence",
-        "fins1",
+        "anatomy1",
         "side3",
         "card_recon",
         "shelf0"
@@ -51,20 +51,20 @@
       "source_sequence": [
         "tail0",
         "card_tail",
-        "fins2",
+        "anatomy2",
         "tail1",
         "card_locomotion",
         "dive1",
         "surface0",
         "tail2",
-        "fins3"
+        "anatomy3"
       ]
     },
     {
       "id": "c04",
       "title": "Kích thước: phép đo hay ước lượng?",
       "source_sequence": [
-        "hero3",
+        "angle3",
         "card_scale",
         "glide1",
         "card_estimate",
@@ -111,11 +111,11 @@
         "dive3",
         "card_impact",
         "card_acid",
-        "hero0",
+        "angle0",
         "card_sources",
         "wide0"
       ]
     }
   ],
-  "visuals": "SV037 + BC029, 40 original CPU CGI plates at 960x540 15fps. Nominal 10m, proportions, soft tissue and movement illustrative. No footage, no observed attack. Original diagrams distinguish evidence and inference. HOLD."
+  "visuals": "SV037 + BC029, 48 original CPU CGI plates rendered; 40 selected (8 closer and overhead supplementary plates substitute initial hero/fins) at 960x540 15fps. Nominal 10m; proportions, soft tissue and movement illustrative. No footage, no observed attack. Original diagrams distinguish evidence and inference. HOLD."
 }

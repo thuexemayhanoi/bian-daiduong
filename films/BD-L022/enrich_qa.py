@@ -5,7 +5,7 @@ from PIL import Image
 p=Path(__file__).resolve().parent;o=p/'master'
 qpath=o/'25-BD-L022-QA.json';q=json.loads(qpath.read_text())
 a=json.loads((p/'artifacts.json').read_text());review=json.loads((p/'review.json').read_text())
-assert len(a['artifacts'])>=14 and all(x['verified'] for x in a['artifacts'])
+assert len(a['artifacts'])==16 and all(x['verified'] for x in a['artifacts'])
 def timing(name):
  t=(p/name).read_text()
  out={}
@@ -26,7 +26,7 @@ q.update(raw_voice_pcm_min_rms=min(x[0] for x in pcm),raw_voice_pcm_max_peak=max
  artifacts_size_sha256_crc_verified=len(a['artifacts']),
  local_qa_history=json.loads((p/'qa-history.json').read_text()) if (p/'qa-history.json').exists() else None,
  local_mix_measured=timing('mix.log'),local_edit_measured=timing('edit.log'),local_final_qa_measured=timing('final-qa.log'),
- local_preencoded_clips=0,local_preencode_wall_seconds=None,local_preencode_comment='No separate preencode phase.',
+ local_preencoded_clips=32,local_preencode_wall_seconds=timing('preencode.log')['real'],local_preencode_measured=timing('preencode.log'),local_preencode_comment='Preencoded 32 accepted initial clips while supplementary workflow ran; no repeated encode.',
  raw_voice_pcm_nonsilent_lines=len(json.loads((p/'lines.json').read_text())['lines']),still_representative=dict(name=s.name,dimensions=[640,360],bytes=s.stat().st_size,sha256=hashlib.file_digest(s.open('rb'),'sha256').hexdigest()),
  thumbnail_source=(p/'thumb-source.txt').read_text().strip()+' at 2.0 s',sampled_visual_review=review,limitations=q['limitations'].split(' Subtitle timing aligned per narration segment')[0]+' Subtitle timing aligned proportionally per narration segment, not word-level alignment. No audible listening, full real-time playback or physical iPhone test; no editorial approval.')
 qpath.write_text(json.dumps(q,ensure_ascii=False,indent=2));print(json.dumps(q,ensure_ascii=False,indent=2))
