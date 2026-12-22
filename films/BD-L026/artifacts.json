@@ -1,0 +1,150 @@
+{
+  "runs": [
+    {
+      "id": 51075319002,
+      "name": "BD-L026 Kronosaurus CGI intermediate MKV plates",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "26fefd5ad5b0edbdd400bbfb6f560f0f833284f4",
+      "wall_seconds": null,
+      "timing_note": "Connector lacks actual workflow elapsed timing"
+    },
+    {
+      "id": 51075319222,
+      "name": "BD-L026 narration film 29",
+      "status": "completed",
+      "conclusion": "success",
+      "head": "26fefd5ad5b0edbdd400bbfb6f560f0f833284f4",
+      "wall_seconds": null,
+      "timing_note": "Sum of measured voice worker elapsed 333.485 s; not workflow wall"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BD-L026-anatomy",
+      "id": 17555055490,
+      "run_id": 51075319002,
+      "size_bytes": 11419496,
+      "sha256": "276969a78898c0a3a8b25f7cebfbeab9d3457f11f8332dec0b4bcb1bf75a561b",
+      "expires_at": "2026-12-29T13:57:27Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-fin",
+      "id": 17554630603,
+      "run_id": 51075319002,
+      "size_bytes": 13152215,
+      "sha256": "7043d285c93e38f04fe5833ffe7ecc49209ae717824cf46cdfcd4fa0a79859f7",
+      "expires_at": "2026-12-29T13:57:26Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-voice-0",
+      "id": 17554395915,
+      "run_id": 51075319222,
+      "size_bytes": 12921179,
+      "sha256": "45b1c858d7d41669bc4575dcceffe4f0de00c0b2346652ded18f41ed64f398bc",
+      "expires_at": "2026-12-29T13:57:42Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-voice-3",
+      "id": 17554268001,
+      "run_id": 51075319222,
+      "size_bytes": 13883539,
+      "sha256": "be2483faa0e9c99bebfdd7f298c1c69281d0f6821d3d5bb18fd58af786d55682",
+      "expires_at": "2026-12-29T13:57:48Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-shelf",
+      "id": 17555280249,
+      "run_id": 51075319002,
+      "size_bytes": 16619844,
+      "sha256": "2392db23eaec6ee9d4a96f8e2a897c24053b388c6d100711d7ef4afe9b865081",
+      "expires_at": "2026-12-29T13:57:43Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-voice-2",
+      "id": 17555210730,
+      "run_id": 51075319222,
+      "size_bytes": 14260849,
+      "sha256": "c2a4b72e0177e1932a4400a5da0f72f67d391897e993c365dec6a602c6f9e20c",
+      "expires_at": "2026-12-29T13:58:19Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-side",
+      "id": 17554895284,
+      "run_id": 51075319002,
+      "size_bytes": 9816191,
+      "sha256": "98c27ae2912624ba61720e1253247e18c93d4ee818ff54bdbb1deab7af5a5ca5",
+      "expires_at": "2026-12-29T13:58:06Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-tail",
+      "id": 17554871028,
+      "run_id": 51075319002,
+      "size_bytes": 11033970,
+      "sha256": "c3ecb82cb99c0c74ceaf5281219dad543c4504ae99fac40badaa4c6b84f1e3f9",
+      "expires_at": "2026-12-29T13:58:21Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-angle",
+      "id": 17554641035,
+      "run_id": 51075319002,
+      "size_bytes": 11328484,
+      "sha256": "eff3d5c1fa22d1b8cb3bae890e5e8a70c135154b58ecb0b345e6f7c18788bf2b",
+      "expires_at": "2026-12-29T13:58:05Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-approach",
+      "id": 17554516313,
+      "run_id": 51075319002,
+      "size_bytes": 9581986,
+      "sha256": "2245e5b4daf7b9363e36f9e7f592261f23012eac8b4f5bb6a513e9cdcf5db3eb",
+      "expires_at": "2026-12-29T13:58:00Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-jaw",
+      "id": 17554048831,
+      "run_id": 51075319002,
+      "size_bytes": 13622224,
+      "sha256": "caf6abeddb6dc66feadf8e9c6fd26b9e3b50d3c831cb9d549a851b0c17f6ad4c",
+      "expires_at": "2026-12-29T13:58:06Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-reverse",
+      "id": 17552094759,
+      "run_id": 51075319002,
+      "size_bytes": 10123231,
+      "sha256": "78de3da758059bc6200e1ea567ef2d4db4942356a38aba31419edb0e317d4663",
+      "expires_at": "2026-12-29T13:58:12Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-dorsal",
+      "id": 17554505885,
+      "run_id": 51075319002,
+      "size_bytes": 10476539,
+      "sha256": "5f4da5ff217a9de1f96723f338c3ad39a501e4cc25dbd2989623b616c1e7d6a1",
+      "expires_at": "2026-12-29T13:58:35Z",
+      "verified": true
+    },
+    {
+      "name": "BD-L026-voice-1",
+      "id": 17554530891,
+      "run_id": 51075319222,
+      "size_bytes": 13638277,
+      "sha256": "967846ca9d501b3d6de8eddb5b2aaf2fe72e6c128ea3fa3d52f1b78215daf5f3",
+      "expires_at": "2026-12-29T13:58:41Z",
+      "verified": true
+    }
+  ]
+}

@@ -9,3 +9,8 @@
 
 
 - Source 26fefd5ad5b0edbdd400bbfb6f560f0f833284f4 triggers narration 51075319222 and render 51075319002, both observed in_progress. 24 card designs (including original explainer diagrams), titles all one line, body bullets <=2 lines; post-production scripts conformed to 720s / 21600 frames, 195 kbps mobile video target + 80 kbps AAC, actual QA final required. Recovery instructions committed. No final MP4 or delivery; lock retained.
+
+
+### BD-L026 — checkpoint 22/12/2026 21:03 ICT (IN_PROGRESS)
+- Both source workflows 51075319002 and 51075319222 terminal success. Verified all 14 ZIPs by exact size, SHA256, CRC and payload whitelist; artifact manifest in films/BD-L026/artifacts.json. 60/60 H264 960×540 15fps 8s source MKV decode clean, 120 frames each; checked 180 stills, max black-level 37/32640 at jaw3 frame 8 (dark mouth, checked visually, no horizon corruption). Rendered procedural morphology draft, stylized even teeth, sustained mouth opening; editorial HOLD. 18 graphics preencoded real 27.646s/user 195.209s/sys 7.630s. Raw voice 48 lines, 707.46 seconds, worker elapsed sum 333.485s (not workflow wall), CPU offline Thiện Minh.
+- Local mix in progress; conform tempo 1.0545254. Next: verify timeline source coverage, finish local edit/master/mobile, full FFmpeg decode/loudness/SRT/thumbnail/stills/checksums, then Library two MP4, Drive five sidecars, final CAS. No MP4 delivered yet, no Matrix/Shorts edit; 28/100 remains. Recover via artifact manifest and scripts, no re-render unless missing after validated expiry. No paid API.
