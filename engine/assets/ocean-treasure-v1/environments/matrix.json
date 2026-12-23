@@ -1,0 +1,342 @@
+[
+  {
+    "id": "BC801",
+    "name": "Mũi đá granit ngoài khơi Cornwall",
+    "category": "environments",
+    "function": "Dải vách đá và tháp đá để mở cảnh sóng Đại Tây Dương; không xác định nơi đắm.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://cornwall-landscape.org/section/07-west-penwith/",
+      "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected"
+    ],
+    "upgrade": "Răng cưa đường bờ và preview góc bờ biển thấp.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC802",
+    "name": "Thềm cát gợn nước và gờ đá",
+    "category": "environments",
+    "function": "Tạo bệ đáy biển cho cảnh khảo sát giả định, không dựa trên bathymetry thật.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://cornwall-landscape.org/section/07-west-penwith/",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201028/"
+    ],
+    "upgrade": "Thêm bản đồ nhám và đối chiếu chuyển tiếp cát/đá.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC803",
+    "name": "Khoang hàng cắt vách có sườn lộ",
+    "category": "environments",
+    "function": "Dàn cảnh diorama sườn ngang, lối giữa và thùng khái quát; không là kiến trúc Merchant Royal đã xác minh.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Thêm ghép mộng, vết mòn và sơ đồ khoang độc lập.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC804",
+    "name": "Phòng lưu hồ sơ cứu hộ giả định",
+    "category": "environments",
+    "function": "Bàn trình bày tài liệu và kệ lưu, không phục dựng một phòng lịch sử cụ thể.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Thay các bản giấy trống bằng tài liệu đã có quyền.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC805",
+    "name": "Bến thương cảng cửa sông kiểu Melaka",
+    "category": "environments",
+    "function": "Toàn cảnh bến gỗ và dãy nhà buôn khái quát; tư liệu bảo tàng là bối cảnh, không làm bản sao phố cổ.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://perzim.gov.my/muzium-galeri/",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Đối chiếu kiến trúc và vật liệu khu vực theo niên đại.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC806",
+    "name": "Luồng sâu bao quanh bãi cạn",
+    "category": "environments",
+    "function": "Địa hình dạng dải nông có rãnh và khóm san hô; không hàm ý tuyến đi hay tọa độ xác tàu.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://perzim.gov.my/muzium-galeri/",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201028/"
+    ],
+    "upgrade": "Tăng cấp độ chi tiết gợn và đối chiếu góc trên cao.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC807",
+    "name": "Sàn chuyển hàng có giàn gỗ",
+    "category": "environments",
+    "function": "Đạo cụ bến cảng dựng cảnh vận chuyển hàng, dây/tời chỉ mang hình thức CGI.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://perzim.gov.my/muzium-galeri/",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Thêm bó hàng và test bố cục góc sát boong.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC808",
+    "name": "Nền cát san hô vỡ và gỗ phân tán",
+    "category": "environments",
+    "function": "Bố trí nền khảo cổ chung; các mảnh không phải hiện vật hay vị trí tìm thấy Flor de la Mar.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://perzim.gov.my/muzium-galeri/",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201028/"
+    ],
+    "upgrade": "Tách cụm mảnh thành module lắp lại, bổ sung độ phủ trầm tích.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC809",
+    "name": "Bờ đá núi lửa minh họa Réunion",
+    "category": "environments",
+    "function": "Vách cột đá và sóng bờ để định vị bối cảnh đảo; không gán vách cho nơi giấu kho báu.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://www.reunion.fr/decouvrez/histoires-et-fables/histoires-de-pirates/",
+      "https://oceanservice.noaa.gov/facts/estuarychange.html"
+    ],
+    "upgrade": "Đối chiếu mặt cắt địa chất cụ thể và thêm bụi nước.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC810",
+    "name": "Hốc đá truyền thuyết vô danh",
+    "category": "environments",
+    "function": "Không gian hang và bệ đá để dẫn chuyện về lời đồn, không mô tả lối tiếp cận vùng thật.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://www.reunion.fr/decouvrez/histoires-et-fables/histoires-de-pirates/",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Thêm bao phủ rêu và silhouette nhìn từ ngoài.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC811",
+    "name": "Phòng đọc tư liệu La Buse",
+    "category": "environments",
+    "function": "Bàn giấy trống và bệ đọc; không chứa bản chép mật mã, chỉ dựng bối cảnh nghiên cứu.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://www.reunion.fr/decouvrez/histoires-et-fables/histoires-de-pirates/",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Bổ sung nhãn phân loại truyện kể và tư liệu đã được phép.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC812",
+    "name": "Sân làng ven biển minh họa Réunion",
+    "category": "environments",
+    "function": "Toàn cảnh qua lối đá và nhà trên nền cao; không sao chép làng hoặc địa điểm được cho là giấu kho.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://www.reunion.fr/decouvrez/histoires-et-fables/histoires-de-pirates/",
+      "https://oceanservice.noaa.gov/facts/estuarychange.html"
+    ],
+    "upgrade": "Đối chiếu kiểu mái khu vực và thêm staging theo từng góc.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC813",
+    "name": "Sóng giông Campeche minh họa",
+    "category": "environments",
+    "function": "Mặt sóng giao thoa dùng làm cảnh nối; không tái hiện chính xác mô hình thời tiết hay tai nạn 1631.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+    ],
+    "upgrade": "Tạo bọt procedural liên tục theo biên độ và kiểm đèn low light.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC814",
+    "name": "Đáy trầm tích có lưới khảo sát",
+    "category": "environments",
+    "function": "Diorama khái niệm khảo sát khảo cổ; không chứa dữ liệu lưới hiện trường hoặc vị trí Juncal.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal",
+      "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201028/"
+    ],
+    "upgrade": "Thêm mốc thang đo minh họa và test khung đi dọc lưới.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC815",
+    "name": "Rìa rừng ngập mặn Campeche minh họa",
+    "category": "environments",
+    "function": "Quần thể rễ nổi và bãi bùn triều, địa mạo khái quát chứ không tái dựng bờ năm 1631.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://oceanservice.noaa.gov/facts/estuarychange.html"
+    ],
+    "upgrade": "Biến thể thủy triều và biến dạng lá/gió khu vực.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC816",
+    "name": "Không gian trưng bày câu chuyện El Juncal",
+    "category": "environments",
+    "function": "Dãy bệ, tấm thuyết minh trống và điểm mở đầu; không sao chép một triển lãm có thật.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+    ],
+    "upgrade": "Thêm bảng tiến trình và caption được duyệt, kiểm chiều cao tầng hình.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC817",
+    "name": "Bãi triều cửa biển kiểu Bắc Carolina",
+    "category": "environments",
+    "function": "Cồn cát và cửa nước yên dùng minh họa môi trường; không là bản đồ Beaufort Inlet.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/history/discovery-shipwreck",
+      "https://oceanservice.noaa.gov/facts/estuarychange.html"
+    ],
+    "upgrade": "Tách vật liệu đầm, vùng nước và thảm thực vật theo light rig.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC818",
+    "name": "Phố cảng và cầu tàu thời thuộc địa minh họa",
+    "category": "environments",
+    "function": "Dãy gỗ và bến nhỏ để thiết lập bối cảnh; không gán từng nhà cho nhân vật lịch sử.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/history/discovery-shipwreck",
+      "https://www.qaronline.org/fall-1999-preliminary-field-summary/open"
+    ],
+    "upgrade": "Đối chiếu tài liệu kiến trúc địa phương và cải thiện cửa sổ.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC819",
+    "name": "Diorama lưới ghi nhận xác tàu",
+    "category": "environments",
+    "function": "Khung lưới và cụm mảnh gỗ minh họa khảo cổ, không tái tạo vị trí hiện vật QAR.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/history/discovery-shipwreck",
+      "https://www.qaronline.org/fall-1999-preliminary-field-summary/open"
+    ],
+    "upgrade": "Thêm nhãn mốc không tọa độ; kiểm độ đọc cảnh sát đáy.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  },
+  {
+    "id": "BC820",
+    "name": "Bàn bảo tồn với bể trống và giá lưu",
+    "category": "environments",
+    "function": "Không gian minh họa ghi nhận/bảo tồn, không hướng dẫn xử lý hóa chất và không mô phỏng phòng thật.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/history/discovery-shipwreck",
+      "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+    ],
+    "upgrade": "Thêm khay và hiện vật trung tính theo tư liệu bảo tồn.",
+    "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+    "classification": "CGI minh họa",
+    "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ"
+  }
+]

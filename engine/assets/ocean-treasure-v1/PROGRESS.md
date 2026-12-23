@@ -118,3 +118,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT873 · Gàu lấy mẫu trầm tích · DRAFT PASS (3/10) · [Preview](previews/PT873.jpg) · 0.100 s
 - PT874 · Khung corer khảo sát · DRAFT PASS (3/10) · [Preview](previews/PT874.jpg) · 0.083 s
 - PT875 · Thanh camera và đôi đèn khảo sát · DRAFT PASS (3/10) · [Preview](previews/PT875.jpg) · 0.083 s
+
+## Lô 10/15
+
+- PT876 · Thước chuẩn chữ L khảo cổ · DRAFT PASS (3/10) · [Preview](previews/PT876.jpg) · 0.104 s
+- PT877 · Ô lưới ghi nhận đáy · DRAFT PASS (3/10) · [Preview](previews/PT877.jpg) · 0.096 s
+- PT878 · Lander quan trắc ba chân · DRAFT PASS (3/10) · [Preview](previews/PT878.jpg) · 0.100 s
+- PT879 · Tời cáp khảo sát trên boong · DRAFT PASS (3/10) · [Preview](previews/PT879.jpg) · 0.099 s
+- PT880 · Phao đánh dấu bề mặt · DRAFT PASS (3/10) · [Preview](previews/PT880.jpg) · 0.083 s
+- BC801 · Mũi đá granit ngoài khơi Cornwall · DRAFT PASS (3/10) · [Preview](previews/BC801.jpg) · 0.272 s
+- BC802 · Thềm cát gợn nước và gờ đá · DRAFT PASS (3/10) · [Preview](previews/BC802.jpg) · 0.126 s
+- BC803 · Khoang hàng cắt vách có sườn lộ · DRAFT PASS (3/10) · [Preview](previews/BC803.jpg) · 0.159 s
+- BC804 · Phòng lưu hồ sơ cứu hộ giả định · DRAFT PASS (3/10) · [Preview](previews/BC804.jpg) · 0.089 s
+- BC805 · Bến thương cảng cửa sông kiểu Melaka · DRAFT PASS (3/10) · [Preview](previews/BC805.jpg) · 0.100 s

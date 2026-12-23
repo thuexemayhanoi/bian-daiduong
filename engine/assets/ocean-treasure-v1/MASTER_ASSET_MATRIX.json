@@ -4576,6 +4576,511 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 9,
       "preview_sha256": "64a4217e54e062f8be03cacb53950430361e0da8e6877c176b3094e926b13897"
+    },
+    {
+      "id": "PT876",
+      "name": "Thước chuẩn chữ L khảo cổ",
+      "category": "survey",
+      "function": "Hai cạnh có vạch để chỉ chuẩn ảnh hiện vật; không dùng như chuẩn đo thực. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm số đo rõ và xác minh đơn vị theo shot.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 22,
+      "triangles": 540,
+      "bounds_scene_units": [
+        0.7740000047683716,
+        0.059999999880790716,
+        0.5130000007152558
+      ],
+      "viewPixels": [
+        {
+          "area": 2388,
+          "clipped": 0
+        },
+        {
+          "area": 2831,
+          "clipped": 0
+        },
+        {
+          "area": 3569,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 54.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT876.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT876.json",
+      "render_seconds": 0.104,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "464b9fa091b08bbe7ac323c0ba590a4c527eee7f8befae444959577802c7fd82"
+    },
+    {
+      "id": "PT877",
+      "name": "Ô lưới ghi nhận đáy",
+      "category": "survey",
+      "function": "Khung, ô dây và chân góc minh họa cách ghi vị trí tương đối. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Gắn nhãn góc và đối chiếu điểm chạm đáy.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 22,
+      "triangles": 912,
+      "bounds_scene_units": [
+        1.1609999967217446,
+        0.11299999959766875,
+        1.0049999967217444
+      ],
+      "viewPixels": [
+        {
+          "area": 4572,
+          "clipped": 0
+        },
+        {
+          "area": 4609,
+          "clipped": 0
+        },
+        {
+          "area": 4543,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 51.29999999993015,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT877.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT877.json",
+      "render_seconds": 0.096,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "11671fd01e7d1ea1b269979a55aebc9df9f99a40f293f63b9fb0ad8852861845"
+    },
+    {
+      "id": "PT878",
+      "name": "Lander quan trắc ba chân",
+      "category": "survey",
+      "function": "Khung tam giác với mô-đun ghi dữ liệu minh họa giá đặt đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Model vật liệu chân và tách máy ghi thành module hoán đổi.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 11,
+      "triangles": 1228,
+      "bounds_scene_units": [
+        0.974,
+        0.9018708493895677,
+        0.838
+      ],
+      "viewPixels": [
+        {
+          "area": 7931,
+          "clipped": 0
+        },
+        {
+          "area": 7118,
+          "clipped": 0
+        },
+        {
+          "area": 6589,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 60.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT878.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT878.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "36fd87e994536743db988855862d1ebe4c5b39a7e68089f3807614bf1bd7fbe0"
+    },
+    {
+      "id": "PT879",
+      "name": "Tời cáp khảo sát trên boong",
+      "category": "survey",
+      "function": "Khung đỡ, trống và vòng cáp để nối cảnh boong với cảnh khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Rig trống và dây phục vụ cảnh CGI; không mô phỏng tải hoặc vận hành thực.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 20,
+      "triangles": 5088,
+      "bounds_scene_units": [
+        0.8909999968409539,
+        0.4450000026226043,
+        0.421999990940094
+      ],
+      "viewPixels": [
+        {
+          "area": 8797,
+          "clipped": 0
+        },
+        {
+          "area": 8661,
+          "clipped": 0
+        },
+        {
+          "area": 8535,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 59.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT879.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT879.json",
+      "render_seconds": 0.099,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "79fcc3cc97602dadffa82aaed1de20b8ae23ccd2399cbf85968003a956f46047"
+    },
+    {
+      "id": "PT880",
+      "name": "Phao đánh dấu bề mặt",
+      "category": "survey",
+      "function": "Cổ phao, cột và cờ nhìn rõ trong cảnh chuyển bề mặt/biển sâu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm dao động sóng và lựa phụ kiện theo hệ phao cụ thể.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 8,
+      "triangles": 844,
+      "bounds_scene_units": [
+        0.4399999976158142,
+        0.7190000029802323,
+        0.4399999976158142
+      ],
+      "viewPixels": [
+        {
+          "area": 5640,
+          "clipped": 0
+        },
+        {
+          "area": 5568,
+          "clipped": 0
+        },
+        {
+          "area": 5128,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 43.70000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT880.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT880.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "58990547421c6285d31bfdf1e9aae9084c59c5ba42741b6081d85eed041c8558"
+    },
+    {
+      "id": "BC801",
+      "name": "Mũi đá granit ngoài khơi Cornwall",
+      "category": "environments",
+      "function": "Dải vách đá và tháp đá để mở cảnh sóng Đại Tây Dương; không xác định nơi đắm.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://cornwall-landscape.org/section/07-west-penwith/",
+        "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected"
+      ],
+      "upgrade": "Răng cưa đường bờ và preview góc bờ biển thấp.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 45,
+      "triangles": 3312,
+      "bounds_scene_units": [
+        22,
+        4.696509965664601,
+        17
+      ],
+      "viewPixels": [
+        {
+          "area": 8675,
+          "clipped": 0
+        },
+        {
+          "area": 8963,
+          "clipped": 0
+        },
+        {
+          "area": 13692,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 217.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC801.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC801.json",
+      "render_seconds": 0.272,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "6f79f9e5af8f8618bb9e93f4979267c62edad5026c9dbceda44a220254ac947e"
+    },
+    {
+      "id": "BC802",
+      "name": "Thềm cát gợn nước và gờ đá",
+      "category": "environments",
+      "function": "Tạo bệ đáy biển cho cảnh khảo sát giả định, không dựa trên bathymetry thật.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://cornwall-landscape.org/section/07-west-penwith/",
+        "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201028/"
+      ],
+      "upgrade": "Thêm bản đồ nhám và đối chiếu chuyển tiếp cát/đá.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 109,
+      "triangles": 7704,
+      "bounds_scene_units": [
+        23.116803678051802,
+        1.320998264378868,
+        17
+      ],
+      "viewPixels": [
+        {
+          "area": 6931,
+          "clipped": 0
+        },
+        {
+          "area": 7684,
+          "clipped": 0
+        },
+        {
+          "area": 13242,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 87.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC802.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC802.json",
+      "render_seconds": 0.126,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "1df56e7881ae455475e518d205f06c4e9492b53317f4d6d0b7250785f31a6ec0"
+    },
+    {
+      "id": "BC803",
+      "name": "Khoang hàng cắt vách có sườn lộ",
+      "category": "environments",
+      "function": "Dàn cảnh diorama sườn ngang, lối giữa và thùng khái quát; không là kiến trúc Merchant Royal đã xác minh.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected",
+        "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+      ],
+      "upgrade": "Thêm ghép mộng, vết mòn và sơ đồ khoang độc lập.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 92,
+      "triangles": 2048,
+      "bounds_scene_units": [
+        7.187068822761235,
+        3.4196899193048487,
+        13
+      ],
+      "viewPixels": [
+        {
+          "area": 7547,
+          "clipped": 0
+        },
+        {
+          "area": 7373,
+          "clipped": 0
+        },
+        {
+          "area": 10298,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 104.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC803.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC803.json",
+      "render_seconds": 0.159,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "98e1e840196dc84d7b8c84535f1f190ef4254ab4984de07a75320f4a5ad1e81d"
+    },
+    {
+      "id": "BC804",
+      "name": "Phòng lưu hồ sơ cứu hộ giả định",
+      "category": "environments",
+      "function": "Bàn trình bày tài liệu và kệ lưu, không phục dựng một phòng lịch sử cụ thể.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://historicengland.org.uk/whats-new/news/three-rare-shipwrecks-protected",
+        "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+      ],
+      "upgrade": "Thay các bản giấy trống bằng tài liệu đã có quyền.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 70,
+      "triangles": 1016,
+      "bounds_scene_units": [
+        12.5,
+        4.112399973535537,
+        8
+      ],
+      "viewPixels": [
+        {
+          "area": 12330,
+          "clipped": 0
+        },
+        {
+          "area": 9136,
+          "clipped": 0
+        },
+        {
+          "area": 13274,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 53.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC804.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC804.json",
+      "render_seconds": 0.089,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "80a61ecf29b9675e345de3c3ced69fa8835ca26bbfe3760f0473d5ed5fa50fdd"
+    },
+    {
+      "id": "BC805",
+      "name": "Bến thương cảng cửa sông kiểu Melaka",
+      "category": "environments",
+      "function": "Toàn cảnh bến gỗ và dãy nhà buôn khái quát; tư liệu bảo tàng là bối cảnh, không làm bản sao phố cổ.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://perzim.gov.my/muzium-galeri/",
+        "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+      ],
+      "upgrade": "Đối chiếu kiến trúc và vật liệu khu vực theo niên đại.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 79,
+      "triangles": 2936,
+      "bounds_scene_units": [
+        23,
+        3.6997957235369485,
+        18
+      ],
+      "viewPixels": [
+        {
+          "area": 8438,
+          "clipped": 0
+        },
+        {
+          "area": 8374,
+          "clipped": 0
+        },
+        {
+          "area": 13884,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 66.69999999995343,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC805.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC805.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 10,
+      "preview_sha256": "b56490cb60984730f75e8219bd75c210887bf969b83c696ded063662fe9d302d"
     }
   ]
 }
