@@ -492,7 +492,22 @@ function divePropFinish(g,d){
  const c=baseM;
  if(d.id==='PT012'){
    const lensMat=mat('#a5d2cf',.46,.16);
-   box(g,c.white,0,.335,-.20,.98,.19,1.03);
+   // Cosmetic coating for the top shell of this civilian CGI display prop.
+   const cover=mat('#ffffff',.86,.07);cover.vertexColors=true;
+   const skinGeo=new T.BoxGeometry(.98,.19,1.03,10,5,10);
+   const q=skinGeo.attributes.position, normals=skinGeo.attributes.normal, rgb=[];
+   const ivory=new T.Color('#ddd5be'), shadow=new T.Color('#8c8e7d'), mark=new T.Color('#b99754');
+   for(let i=0;i<q.count;i++){
+    const x=q.getX(i),y=q.getY(i),z=q.getZ(i),ny=normals.getY(i);
+    const edge=Math.max(0,Math.min(1,(.039-y)/.137));
+    const use=.5+.5*Math.sin(x*17.2+1.2*Math.cos(z*13.4)+.73*Math.sin(y*31));
+    const stripe=Math.max(0,1-Math.abs(y+.018)/.039)*(1-.25*use);
+    const p=ivory.clone().lerp(shadow,.16*edge+.11*edge*use)
+      .lerp(mark,ny===0?.48*stripe:0);
+    rgb.push(p.r,p.g,p.b);
+   }
+   skinGeo.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
+   mesh(g,skinGeo,cover,0,.335,-.20).name='PT012-cosmetic-cover';
    for(const s of [-1,1]){
     const x=s*.51;
     for(const y of [-.27,.19,.43])tube(g,c.gold,[x,y,-.62],[x,y,.61],.027);
