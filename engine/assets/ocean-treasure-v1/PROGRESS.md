@@ -157,3 +157,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - DH803 · Đọc ước tính kho hàng · DRAFT PASS (3/10) · [Preview](graphics/previews/DH803.png) · 0.369 s
 - DH804 · Eo Malacca và Sumatra · DRAFT PASS (3/10) · [Preview](graphics/previews/DH804.png) · 0.271 s
 - DH805 · Từ hạm đội đến câu hỏi xác tàu · DRAFT PASS (3/10) · [Preview](graphics/previews/DH805.png) · 0.341 s
+
+## Lô 13/15
+
+- DH806 · Mô hình không phải bản vẽ · DRAFT PASS (3/10) · [Preview](graphics/previews/DH806.png) · 0.312 s
+- DH807 · Réunion trong Ấn Độ Dương · DRAFT PASS (3/10) · [Preview](graphics/previews/DH807.png) · 0.251 s
+- DH808 · Hai mốc cuộc đời La Buse · DRAFT PASS (3/10) · [Preview](graphics/previews/DH808.png) · 0.275 s
+- DH809 · Bản đồ bằng chứng La Buse · DRAFT PASS (3/10) · [Preview](graphics/previews/DH809.png) · 0.264 s
+- DH810 · Veracruz, Campeche và Havana · DRAFT PASS (3/10) · [Preview](graphics/previews/DH810.png) · 0.275 s
+- DH811 · Từ biến cố đến hồ sơ hợp tác · DRAFT PASS (3/10) · [Preview](graphics/previews/DH811.png) · 0.294 s
+- DH812 · Bối cảnh trước hiện vật · DRAFT PASS (3/10) · [Preview](graphics/previews/DH812.png) · 0.264 s
+- DH813 · Từ Martinique đến Beaufort · DRAFT PASS (3/10) · [Preview](graphics/previews/DH813.png) · 0.288 s
+- DH814 · Hai tên của một con tàu · DRAFT PASS (3/10) · [Preview](graphics/previews/DH814.png) · 0.279 s
+- DH815 · Chuông đồng và vật chứng · DRAFT PASS (3/10) · [Preview](graphics/previews/DH815.png) · 0.296 s

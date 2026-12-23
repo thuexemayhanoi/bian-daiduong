@@ -5976,6 +5976,296 @@
       "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
       "batch": 12,
       "preview_sha256": "e0fa46b560750031954c23b8c0e0eceace1f079c52d90770130d321faad70136"
+    },
+    {
+      "id": "DH806",
+      "name": "Mô hình không phải bản vẽ",
+      "category": "graphics",
+      "function": "Biểu đồ tàu cách điệu giải thích giới hạn của mô hình bảo tàng dùng làm tài liệu tham khảo.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        {
+          "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+          "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+        },
+        {
+          "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+          "url": "https://whc.unesco.org/en/list/1223/"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH806.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH806.png",
+      "render_seconds": 0.312,
+      "representation": "HÌNH TÀU CÁCH ĐIỆU",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "532dcd161c9c17ce5f9876a4b8ae2a2efca15e741646cf715072be4334f744b0"
+    },
+    {
+      "id": "DH807",
+      "name": "Réunion trong Ấn Độ Dương",
+      "category": "graphics",
+      "function": "Sơ đồ khu vực nối thuyết minh về Île Bourbon mà không chỉ vị trí kho báu.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        {
+          "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+        },
+        {
+          "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH807.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH807.png",
+      "render_seconds": 0.251,
+      "representation": "SƠ ĐỒ KHU VỰC",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "3cbd7de3dd4fca4e9d5919e3e86a28e3e30565bb8d9c02b2b98249e0a43ecfa8"
+    },
+    {
+      "id": "DH808",
+      "name": "Hai mốc cuộc đời La Buse",
+      "category": "graphics",
+      "function": "Tách mốc vụ bắt tàu được thư mục tóm tắt khỏi lời kể về kho báu.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        {
+          "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+        },
+        {
+          "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH808.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH808.png",
+      "render_seconds": 0.275,
+      "representation": "HỒ SƠ & GIAI THOẠI",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "a83966b048cdd60caa3f4fd088e523d1b5ad6943c003586d964b1f74130eec21"
+    },
+    {
+      "id": "DH809",
+      "name": "Bản đồ bằng chứng La Buse",
+      "category": "graphics",
+      "function": "Thẻ phân tầng hồ sơ, giai thoại và điều chưa rõ; không mô phỏng ký hiệu hay giải mật mã.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        {
+          "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+        },
+        {
+          "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH809.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH809.png",
+      "render_seconds": 0.264,
+      "representation": "TRUYỀN THUYẾT · GIẢI THÍCH",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "5b322882e6d096c3cc2b27b61aa2d117cd2638ff63ae0623ea4882dcb8a71a50"
+    },
+    {
+      "id": "DH810",
+      "name": "Veracruz, Campeche và Havana",
+      "category": "graphics",
+      "function": "Canh vùng địa lý của tuyến kể chuyện giữa Veracruz, Campeche và Havana.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        {
+          "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+        },
+        {
+          "title": "Museo de América: Nueva España fleet exhibition",
+          "url": "https://www.cultura.gob.es/museodeamerica/exposiciones/exp-temp-historico/2023-juncal.html"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH810.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH810.png",
+      "render_seconds": 0.275,
+      "representation": "SƠ ĐỒ KHU VỰC",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "9676114399b3867e5de945158552f238bebd4872288f9f5579920bba5bfbcc60"
+    },
+    {
+      "id": "DH811",
+      "name": "Từ biến cố đến hồ sơ hợp tác",
+      "category": "graphics",
+      "function": "Mốc lịch sử con tàu và hợp tác di sản dưới nước giữa Tây Ban Nha và Mexico.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        {
+          "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+        },
+        {
+          "title": "Museo de América: Nueva España fleet exhibition",
+          "url": "https://www.cultura.gob.es/museodeamerica/exposiciones/exp-temp-historico/2023-juncal.html"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH811.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH811.png",
+      "render_seconds": 0.294,
+      "representation": "DÒNG THỜI GIAN",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "f106acfcf12cbda4193c8cfb99e5ca8917382515e0067562871ee671e0cb3671"
+    },
+    {
+      "id": "DH812",
+      "name": "Bối cảnh trước hiện vật",
+      "category": "graphics",
+      "function": "Chuỗi quy trình diễn giải khảo cổ phổ thông, không mô tả phương pháp tìm hay lấy kho báu.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        {
+          "title": "UNESCO Convention annex: activities directed at underwater cultural heritage",
+          "url": "https://www.unesco.org/en/underwater-heritage/annex"
+        },
+        {
+          "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+          "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH812.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH812.png",
+      "render_seconds": 0.264,
+      "representation": "GIẢI THÍCH KHẢO CỔ",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "3159cd0a6190ee7948bca538f91f28eb05958c9bb675de3ab63c2669b2d11ef2"
+    },
+    {
+      "id": "DH813",
+      "name": "Từ Martinique đến Beaufort",
+      "category": "graphics",
+      "function": "Sơ đồ hai vùng lịch sử trong hồ sơ La Concorde và Queen Anne’s Revenge.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        {
+          "title": "NC Department of Natural and Cultural Resources: Queen Anne’s Revenge (C-86)",
+          "url": "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+        },
+        {
+          "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+          "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH813.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH813.png",
+      "render_seconds": 0.288,
+      "representation": "SƠ ĐỒ KHU VỰC",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "e38252722628a300ae5c572fed010b414dafca6880ded6a97a4d585e173a3617"
+    },
+    {
+      "id": "DH814",
+      "name": "Hai tên của một con tàu",
+      "category": "graphics",
+      "function": "Thẻ đổi tên và mắc cạn; không xóa bối cảnh buôn bán người bị nô lệ hóa.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        {
+          "title": "NC Department of Natural and Cultural Resources: Queen Anne’s Revenge (C-86)",
+          "url": "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+        },
+        {
+          "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+          "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH814.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH814.png",
+      "render_seconds": 0.279,
+      "representation": "DÒNG THỜI GIAN",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "f3ec8d29dc9bb44139d2fee9585ef4a229565539de40fe002176a90f318cf103"
+    },
+    {
+      "id": "DH815",
+      "name": "Chuông đồng và vật chứng",
+      "category": "graphics",
+      "function": "Sơ đồ cái chuông minh họa vai trò của mốc niên đại trong nhận dạng khảo cổ.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        {
+          "title": "NC Queen Anne’s Revenge Project: diagnostic finds and discovery",
+          "url": "https://www.qaronline.org/history/discovery-shipwreck"
+        },
+        {
+          "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+          "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH815.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH815.png",
+      "render_seconds": 0.296,
+      "representation": "VẬT CHỨNG · MINH HỌA",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 13,
+      "preview_sha256": "137a39de52ee898a5d7bfc501c2916b1c1f1ceb6e53450cf50a0d1571f60d77d"
     }
   ]
 }
