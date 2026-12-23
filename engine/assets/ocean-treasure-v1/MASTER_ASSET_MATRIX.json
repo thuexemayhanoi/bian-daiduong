@@ -4070,6 +4070,512 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 8,
       "preview_sha256": "a8ab1a69532fc9746e41d1e7755a42bf7babe651e6a703169fbc61adaa6a1d85"
+    },
+    {
+      "id": "PT866",
+      "name": "ROV khảo sát dạng khung",
+      "category": "survey",
+      "function": "Khung, phao, cụm camera và bộ đẩy minh họa cho cảnh kiểm tra đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Tách cụm đẩy và giá camera, thêm rig dây/đèn theo storyboard.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 24,
+      "triangles": 1728,
+      "bounds_scene_units": [
+        1.1299999952316284,
+        0.725000002682209,
+        1.100000023841858
+      ],
+      "viewPixels": [
+        {
+          "area": 17713,
+          "clipped": 0
+        },
+        {
+          "area": 17352,
+          "clipped": 0
+        },
+        {
+          "area": 20093,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 128.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT866.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT866.json",
+      "render_seconds": 0.168,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "5e21c3a57e3322fbb31b142c44711348912477ae75794cdaed7eae78a8b7013c"
+    },
+    {
+      "id": "PT867",
+      "name": "AUV khảo sát tự hành",
+      "category": "survey",
+      "function": "Thân thuôn, nón mũi và cánh ổn định minh họa phương tiện khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm cánh có khớp và đường theo quỹ đạo CGI.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 8,
+      "triangles": 996,
+      "bounds_scene_units": [
+        0.7300000023841857,
+        0.42500001132488263,
+        1.588
+      ],
+      "viewPixels": [
+        {
+          "area": 3217,
+          "clipped": 0
+        },
+        {
+          "area": 3815,
+          "clipped": 0
+        },
+        {
+          "area": 4271,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.29999999993015,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT867.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT867.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "076ce9c5cff30e9fa9157a85c259b7f0f677aa3ca1f4b2f059059225debad1b3"
+    },
+    {
+      "id": "PT868",
+      "name": "Towfish sonar quét sườn",
+      "category": "survey",
+      "function": "Thân kéo, mấu kéo và các tấm sonar hai bên để phân biệt với AUV. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Tách dây kéo và thêm camera theo thân; không mô phỏng tần số thật.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 8,
+      "triangles": 780,
+      "bounds_scene_units": [
+        0.6580000023841858,
+        0.45100000232458126,
+        1.206999976158142
+      ],
+      "viewPixels": [
+        {
+          "area": 3710,
+          "clipped": 0
+        },
+        {
+          "area": 4343,
+          "clipped": 0
+        },
+        {
+          "area": 4531,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 44,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT868.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT868.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "23716d583ab8cfe2bb84ae46093080e73fa640c95996541dafd02f6755e257b6"
+    },
+    {
+      "id": "PT869",
+      "name": "Mảng đầu dò đa tia",
+      "category": "survey",
+      "function": "Tấm đế và hàng phần tử minh họa cách phân biệt đầu dò với thiết bị kéo. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm trường tia minh họa có nhãn và giá lắp tùy cảnh.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 17,
+      "triangles": 3984,
+      "bounds_scene_units": [
+        0.8049999967217445,
+        0.30999999672174455,
+        0.5130000114440918
+      ],
+      "viewPixels": [
+        {
+          "area": 8784,
+          "clipped": 0
+        },
+        {
+          "area": 8826,
+          "clipped": 0
+        },
+        {
+          "area": 11185,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 47.800000000046566,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT869.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT869.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "cf75b0e85de7cedca177fe875c1ef96e5ba1dd829992ad5dbbedf46089c814b2"
+    },
+    {
+      "id": "PT870",
+      "name": "Đầu định vị âm học minh họa",
+      "category": "survey",
+      "function": "Đầu tròn, trụ và các mặt cảm biến để thuyết minh về phân bố thiết bị. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Đổi hình dáng theo tài liệu đúng mẫu nếu phim định danh thiết bị.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 7,
+      "triangles": 1664,
+      "bounds_scene_units": [
+        0.35600000619888306,
+        0.6730000022649765,
+        0.35600000619888306
+      ],
+      "viewPixels": [
+        {
+          "area": 5669,
+          "clipped": 0
+        },
+        {
+          "area": 5659,
+          "clipped": 0
+        },
+        {
+          "area": 4344,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 51,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT870.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT870.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "84c4d179c4b85280ac36e0b53efbca45044eb314b61525051c7368ddfbe0764f"
+    },
+    {
+      "id": "PT871",
+      "name": "Beacon đáy biển minh họa",
+      "category": "survey",
+      "function": "Ống hộp kín, quai treo và đèn minh họa mô-đun đánh dấu/định vị. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm buộc dây rời; xác minh loại beacon cho từng câu thoại.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 7,
+      "triangles": 1404,
+      "bounds_scene_units": [
+        0.2580196261405945,
+        0.6440000016540288,
+        0.2619999945163727
+      ],
+      "viewPixels": [
+        {
+          "area": 6519,
+          "clipped": 0
+        },
+        {
+          "area": 6250,
+          "clipped": 0
+        },
+        {
+          "area": 4353,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 49.70000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT871.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT871.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "4aa79c43045f29b4d2323e11b0587048f4296bb11e24ec80410131a47dbf7718"
+    },
+    {
+      "id": "PT872",
+      "name": "Rosette lấy mẫu nước CTD",
+      "category": "survey",
+      "function": "Khung tròn và các bình minh họa cách bố trí rosette lấy mẫu nước. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Tách bình/van theo rig; so bố trí với ảnh đối chiếu.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 27,
+      "triangles": 2188,
+      "bounds_scene_units": [
+        0.7919999957084656,
+        0.7020000010728837,
+        0.7919999957084656
+      ],
+      "viewPixels": [
+        {
+          "area": 15810,
+          "clipped": 0
+        },
+        {
+          "area": 15637,
+          "clipped": 0
+        },
+        {
+          "area": 16096,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 55.300000000046566,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT872.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT872.json",
+      "render_seconds": 0.099,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "f22083a054f42304874416f0b63a16af9dfd943642b426304aab8c994e57f074"
+    },
+    {
+      "id": "PT873",
+      "name": "Gàu lấy mẫu trầm tích",
+      "category": "survey",
+      "function": "Khung và hai gàu cạnh nhau cho cảnh minh họa mẫu đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Rig hàm gàu phục vụ diễn hoạt CGI, không cung cấp thiết kế chế tạo.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 18,
+      "triangles": 2352,
+      "bounds_scene_units": [
+        0.5880000004172325,
+        0.643178906675692,
+        0.38800000041723254
+      ],
+      "viewPixels": [
+        {
+          "area": 12788,
+          "clipped": 0
+        },
+        {
+          "area": 12201,
+          "clipped": 0
+        },
+        {
+          "area": 11615,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 59.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT873.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT873.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "89f44031befbbfa318ddb9e23eac2e83d2debcb916a99b432afdbd83922b2452"
+    },
+    {
+      "id": "PT874",
+      "name": "Khung corer khảo sát",
+      "category": "survey",
+      "function": "Khung đứng, ống mẫu và chân đế; dùng cho cảnh phương pháp khảo cổ biển. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm lõi phân lớp có nhãn minh họa.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 17,
+      "triangles": 748,
+      "bounds_scene_units": [
+        0.5899999737739563,
+        0.8279999995976686,
+        0.5020000022649764
+      ],
+      "viewPixels": [
+        {
+          "area": 10971,
+          "clipped": 0
+        },
+        {
+          "area": 10985,
+          "clipped": 0
+        },
+        {
+          "area": 12159,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 52.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT874.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT874.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "53be70af9a4370f281799d4c6919449e4761ec0079f7e50330446e4f42e33b9e"
+    },
+    {
+      "id": "PT875",
+      "name": "Thanh camera và đôi đèn khảo sát",
+      "category": "survey",
+      "function": "Camera trung tâm và hai đèn riêng tạo silhouette cụm ghi hình. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm giá xoay camera và gobo đèn mềm thay cho vật liệu phát sáng đơn giản.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 9,
+      "triangles": 1080,
+      "bounds_scene_units": [
+        0.8399999737739561,
+        0.2289999986439943,
+        0.2399999988079071
+      ],
+      "viewPixels": [
+        {
+          "area": 3656,
+          "clipped": 0
+        },
+        {
+          "area": 3522,
+          "clipped": 0
+        },
+        {
+          "area": 3838,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 48.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT875.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT875.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 9,
+      "preview_sha256": "64a4217e54e062f8be03cacb53950430361e0da8e6877c176b3094e926b13897"
     }
   ]
 }

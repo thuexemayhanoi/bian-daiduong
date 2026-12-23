@@ -105,3 +105,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - NG813 · Khảo cổ viên hàng hải trên boong · DRAFT PASS (3/10) · [Preview](previews/NG813.jpg) · 0.105 s
 - NG814 · Người vận hành ROV · DRAFT PASS (3/10) · [Preview](previews/NG814.jpg) · 0.098 s
 - NG815 · Thợ lặn khảo cổ CGI · DRAFT PASS (3/10) · [Preview](previews/NG815.jpg) · 0.082 s
+
+## Lô 09/15
+
+- PT866 · ROV khảo sát dạng khung · DRAFT PASS (3/10) · [Preview](previews/PT866.jpg) · 0.168 s
+- PT867 · AUV khảo sát tự hành · DRAFT PASS (3/10) · [Preview](previews/PT867.jpg) · 0.082 s
+- PT868 · Towfish sonar quét sườn · DRAFT PASS (3/10) · [Preview](previews/PT868.jpg) · 0.082 s
+- PT869 · Mảng đầu dò đa tia · DRAFT PASS (3/10) · [Preview](previews/PT869.jpg) · 0.083 s
+- PT870 · Đầu định vị âm học minh họa · DRAFT PASS (3/10) · [Preview](previews/PT870.jpg) · 0.085 s
+- PT871 · Beacon đáy biển minh họa · DRAFT PASS (3/10) · [Preview](previews/PT871.jpg) · 0.083 s
+- PT872 · Rosette lấy mẫu nước CTD · DRAFT PASS (3/10) · [Preview](previews/PT872.jpg) · 0.099 s
+- PT873 · Gàu lấy mẫu trầm tích · DRAFT PASS (3/10) · [Preview](previews/PT873.jpg) · 0.100 s
+- PT874 · Khung corer khảo sát · DRAFT PASS (3/10) · [Preview](previews/PT874.jpg) · 0.083 s
+- PT875 · Thanh camera và đôi đèn khảo sát · DRAFT PASS (3/10) · [Preview](previews/PT875.jpg) · 0.083 s
