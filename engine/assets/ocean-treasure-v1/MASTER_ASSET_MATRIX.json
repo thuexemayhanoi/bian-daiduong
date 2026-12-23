@@ -2045,6 +2045,519 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 4,
       "preview_sha256": "36f66229d17ee8bbeffbf9d9164ccfea63b2f83176b6ddaf303fabe28d92ed2a"
+    },
+    {
+      "id": "PT841",
+      "name": "La bàn hàng hải trong hộp",
+      "category": "props",
+      "function": "Đạo cụ dẫn đường và không phải bản sao mặt la bàn đang hoạt động",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42590",
+        "https://www.qaronline.org/conservation/artifacts/tools-and-instruments"
+      ],
+      "upgrade": "Thêm vành gimbal tháo lắp và kim dao động cách điệu",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 17,
+      "triangles": 844,
+      "bounds_scene_units": [
+        0.18000000715255737,
+        0.08449999994598328,
+        0.18000000715255737
+      ],
+      "viewPixels": [
+        {
+          "area": 17936,
+          "clipped": 0
+        },
+        {
+          "area": 18368,
+          "clipped": 0
+        },
+        {
+          "area": 21026,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 52.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT841.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT841.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "b171eac52af2ebf21546d24aa064f31e81c54e95d4b69503d5a4384ecc38b323"
+    },
+    {
+      "id": "PT842",
+      "name": "Thước thiên văn vòng đồng",
+      "category": "props",
+      "function": "Đạo cụ astrolabe openwork; không sử dụng để đo hoặc định vị thực",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-10726",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Đối chiếu hình tympanum và thêm chia vạch minh họa không tạo hướng dẫn",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 9,
+      "triangles": 1736,
+      "bounds_scene_units": [
+        0.22200000286102295,
+        0.038580092983336145,
+        0.24929332426190376
+      ],
+      "viewPixels": [
+        {
+          "area": 5235,
+          "clipped": 0
+        },
+        {
+          "area": 5162,
+          "clipped": 0
+        },
+        {
+          "area": 6695,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 62.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT842.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT842.json",
+      "render_seconds": 0.105,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "4ae6b9663b3f0c44208d005be338d01bc8fd25abb98f63479429930f7ef81779"
+    },
+    {
+      "id": "PT843",
+      "name": "Gậy đo góc chữ thập",
+      "category": "props",
+      "function": "Minh họa cross-staff, không thiết bị đo thật",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42722",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-382250"
+      ],
+      "upgrade": "Thêm khớp trượt trong buổi dựng và giảm dấu đo hư cấu",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 12,
+      "triangles": 260,
+      "bounds_scene_units": [
+        0.4099999964237213,
+        0.024000000208616257,
+        0.2639999985694885
+      ],
+      "viewPixels": [
+        {
+          "area": 1494,
+          "clipped": 0
+        },
+        {
+          "area": 1513,
+          "clipped": 0
+        },
+        {
+          "area": 1762,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 60.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT843.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT843.json",
+      "render_seconds": 0.09,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "5eeaabc69ae48fba09eae40cb471bc3a1b983460dbd86d4eb897400cc16354a0"
+    },
+    {
+      "id": "PT844",
+      "name": "Gậy đo góc lưng có cung",
+      "category": "props",
+      "function": "Minh họa backstaff châu Âu trong phạm vi niên đại tương hợp",
+      "films": [
+        "Merchant Royal",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42245",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-382250"
+      ],
+      "upgrade": "Đối chiếu các cung theo biến thể và bố trí bản ngắm không chức năng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 5,
+      "triangles": 664,
+      "bounds_scene_units": [
+        0.40974084305763236,
+        0.04699999839067459,
+        0.21599964234232902
+      ],
+      "viewPixels": [
+        {
+          "area": 1930,
+          "clipped": 0
+        },
+        {
+          "area": 2069,
+          "clipped": 0
+        },
+        {
+          "area": 2232,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 45,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT844.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT844.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "bc268eca57f6ab6afba3455219c874503dcacef997a3f64914230bc9efd5ca85"
+    },
+    {
+      "id": "PT845",
+      "name": "Compa chia bản đồ",
+      "category": "props",
+      "function": "Phân biệt compa chia hai mũi với la bàn; cận cảnh bàn địa đồ",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/tools-and-instruments",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Thêm khớp hoạt họa mở gập và tăng chi tiết đầu mũi",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 6,
+      "triangles": 1252,
+      "bounds_scene_units": [
+        0.13847560759272537,
+        0.019999999552965164,
+        0.19584046548604966
+      ],
+      "viewPixels": [
+        {
+          "area": 1513,
+          "clipped": 0
+        },
+        {
+          "area": 1937,
+          "clipped": 0
+        },
+        {
+          "area": 2067,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 43.29999999993015,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT845.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT845.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "2996d2896e88bae2fede1493451bf0006a8a4d2d62bfb060875f6580a249f59a"
+    },
+    {
+      "id": "PT846",
+      "name": "Đồng hồ cát boong tàu",
+      "category": "props",
+      "function": "Minh họa sandglass khung gỗ chắn bầu; không cam kết chu kỳ cụ thể",
+      "films": [
+        "Merchant Royal",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42956",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Tạo bầu trong và dòng cát có thể đặt vòng lặp",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 8,
+      "triangles": 1328,
+      "bounds_scene_units": [
+        0.11800000071525574,
+        0.2440000001043081,
+        0.11800000071525574
+      ],
+      "viewPixels": [
+        {
+          "area": 8103,
+          "clipped": 0
+        },
+        {
+          "area": 8125,
+          "clipped": 0
+        },
+        {
+          "area": 8028,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.70000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT846.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT846.json",
+      "render_seconds": 0.081,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "6d4de5f01f94792cacff8b73795d52e9c0866a554af45293c6502b538581ea0f"
+    },
+    {
+      "id": "PT847",
+      "name": "Quả dọi dò độ sâu và dây",
+      "category": "props",
+      "function": "Đạo cụ mô tả lấy độ sâu tương đối; không dùng thực tế",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-257964",
+        "https://www.qaronline.org/conservation/artifacts/tools-and-instruments"
+      ],
+      "upgrade": "Thêm độ cong dây và chất liệu đáy mô phỏng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 3,
+      "triangles": 1456,
+      "bounds_scene_units": [
+        0.1904059538979002,
+        0.18289591468311847,
+        0.13682561367750168
+      ],
+      "viewPixels": [
+        {
+          "area": 7788,
+          "clipped": 0
+        },
+        {
+          "area": 7489,
+          "clipped": 0
+        },
+        {
+          "area": 6187,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 44,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT847.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT847.json",
+      "render_seconds": 0.084,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "37396c3126be52a54eb85ee6324c77d05ccd6b9079a3398931eb95d1f9884f29"
+    },
+    {
+      "id": "PT848",
+      "name": "Dăm log và tang dây",
+      "category": "props",
+      "function": "Bộ hình minh họa dụng cụ theo dõi tốc độ hàng hải",
+      "films": [
+        "Merchant Royal",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42932",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42956"
+      ],
+      "upgrade": "Đối chiếu hình dăm hiện vật và vị trí tang; tách dây chuyển động",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 5,
+      "triangles": 660,
+      "bounds_scene_units": [
+        0.27871484466446916,
+        0.10999999940395355,
+        0.112430252145725
+      ],
+      "viewPixels": [
+        {
+          "area": 5171,
+          "clipped": 0
+        },
+        {
+          "area": 5349,
+          "clipped": 0
+        },
+        {
+          "area": 5095,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 44.10000000009313,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT848.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT848.json",
+      "render_seconds": 0.086,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "b598e6ff19dc5c88d3f9ae8076374da63fd44445aaf1ce09c720c304aff69d46"
+    },
+    {
+      "id": "PT849",
+      "name": "Cuộn dây thừng trên boong",
+      "category": "props",
+      "function": "Cuộn dây xoắn tăng bán kính và đuôi dây độc lập",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/ship-components/rope",
+        "https://www.qaronline.org/conservation/artifacts/ship-components"
+      ],
+      "upgrade": "Bện xoắn ba tao và làm biến thể ướt",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 2,
+      "triangles": 2616,
+      "bounds_scene_units": [
+        0.3359782248735428,
+        0.02204979285022013,
+        0.2602442353963852
+      ],
+      "viewPixels": [
+        {
+          "area": 3734,
+          "clipped": 0
+        },
+        {
+          "area": 4052,
+          "clipped": 0
+        },
+        {
+          "area": 7672,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 56.300000000046566,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT849.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT849.json",
+      "render_seconds": 0.098,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "88af32004d7597d04559b15ccd6e66b0ab0a1c1ed3c5f2006d88493b9b27a3c4"
+    },
+    {
+      "id": "PT850",
+      "name": "Puly gỗ và bánh rãnh",
+      "category": "props",
+      "function": "Đạo cụ khối dây treo có puly và đai, phi chức năng",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-258082",
+        "https://www.qaronline.org/conservation/artifacts/ship-components"
+      ],
+      "upgrade": "Làm má puly rỗng đúng hình và cho bánh quay nếu dựng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 5,
+      "triangles": 1104,
+      "bounds_scene_units": [
+        0.09454154205322265,
+        0.1894019830226898,
+        0.09799999743700025
+      ],
+      "viewPixels": [
+        {
+          "area": 7826,
+          "clipped": 0
+        },
+        {
+          "area": 7591,
+          "clipped": 0
+        },
+        {
+          "area": 5262,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 47.60000000009313,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT850.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT850.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 5,
+      "preview_sha256": "e432881364db5f68e42cccc8e422f9ec3ab9fd2f5a936788b37f96b66e57a18b"
     }
   ]
 }

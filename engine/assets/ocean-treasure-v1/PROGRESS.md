@@ -53,3 +53,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT838 · Dây hạt thương mại nhiều dáng · DRAFT PASS (3/10) · [Preview](previews/PT838.jpg) · 0.096 s
 - PT839 · Mảnh đai da khóa đồng · DRAFT PASS (3/10) · [Preview](previews/PT839.jpg) · 0.087 s
 - PT840 · Cụm tiền đóng kết trong trầm tích · DRAFT PASS (3/10) · [Preview](previews/PT840.jpg) · 0.113 s
+
+## Lô 05/15
+
+- PT841 · La bàn hàng hải trong hộp · DRAFT PASS (3/10) · [Preview](previews/PT841.jpg) · 0.085 s
+- PT842 · Thước thiên văn vòng đồng · DRAFT PASS (3/10) · [Preview](previews/PT842.jpg) · 0.105 s
+- PT843 · Gậy đo góc chữ thập · DRAFT PASS (3/10) · [Preview](previews/PT843.jpg) · 0.090 s
+- PT844 · Gậy đo góc lưng có cung · DRAFT PASS (3/10) · [Preview](previews/PT844.jpg) · 0.083 s
+- PT845 · Compa chia bản đồ · DRAFT PASS (3/10) · [Preview](previews/PT845.jpg) · 0.085 s
+- PT846 · Đồng hồ cát boong tàu · DRAFT PASS (3/10) · [Preview](previews/PT846.jpg) · 0.081 s
+- PT847 · Quả dọi dò độ sâu và dây · DRAFT PASS (3/10) · [Preview](previews/PT847.jpg) · 0.084 s
+- PT848 · Dăm log và tang dây · DRAFT PASS (3/10) · [Preview](previews/PT848.jpg) · 0.086 s
+- PT849 · Cuộn dây thừng trên boong · DRAFT PASS (3/10) · [Preview](previews/PT849.jpg) · 0.098 s
+- PT850 · Puly gỗ và bánh rãnh · DRAFT PASS (3/10) · [Preview](previews/PT850.jpg) · 0.082 s
