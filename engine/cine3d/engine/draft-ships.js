@@ -600,7 +600,20 @@ function divePropFinish(g,d){
    ell(g,c.dark,0,.861,.154,.055,.025,.037);
  }else if(d.id==='PT016'){
    const guard=mat('#536c70',.65,.4),plate=mat('#b3c3b5',.89,.12),joint=mat('#32383d',.78,.3),lens=mat('#4a8290',.40,.27);
-   ell(g,plate,0,.563,0,.287,.42,.218);
+   // Cosmetic paint on the CGI torso only; keep all geometry and other parts unchanged.
+   const painted=mat('#ffffff',.92,.08);painted.vertexColors=true;
+   const shell=sphere.clone(),v=shell.attributes.position,rgb=[];
+   const field=new T.Color('#a8b9a9'),wear=new T.Color('#6c7d75'),band=new T.Color('#b49357');
+   for(let i=0;i<v.count;i++){
+    const x=v.getX(i),y=v.getY(i),z=v.getZ(i);
+    const grain=.5+.5*Math.sin(x*15+z*10+1.7*Math.sin(y*9+z*4));
+    const low=Math.max(0,(.32-y)/1.32);
+    const stripe=1-T.MathUtils.smoothstep(Math.abs(y-.31),.045,.18);
+    const tint=field.clone().lerp(wear,.12*grain+.31*low).lerp(band,.64*stripe*(.82+.18*grain));
+    rgb.push(tint.r,tint.g,tint.b);
+   }
+   shell.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
+   mesh(g,shell,painted,0,.563,0).scale.set(.287,.42,.218);
    const waist=tor(g,guard,0,.275,-.005,.219,.046);waist.rotation.x=Math.PI/2;
    ell(g,plate,0,1.047,0,.234,.241,.224);
    tor(g,joint,0,1.106,.166,.155,.032);

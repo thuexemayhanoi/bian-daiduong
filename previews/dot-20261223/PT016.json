@@ -1,0 +1,51 @@
+{
+  "before": {
+    "id": "PT016",
+    "width": 1280,
+    "height": 870,
+    "profile": "FAST/CPU",
+    "elapsed_sec": 1.099,
+    "category": "Tàu / đồ vật",
+    "views": 3,
+    "renderer": "WebGL",
+    "triangles": [
+      6806,
+      6806,
+      6806
+    ],
+    "clip": {
+      "fps": 12,
+      "frames": 24,
+      "width": 480,
+      "height": 270,
+      "extent": 0.8810168742913599
+    },
+    "visual_review": "PENDING"
+  },
+  "after": {
+    "id": "PT016",
+    "width": 1280,
+    "height": 870,
+    "profile": "FAST/CPU",
+    "elapsed_sec": 1.029,
+    "category": "Tàu / đồ vật",
+    "views": 3,
+    "renderer": "WebGL",
+    "triangles": [
+      6806,
+      6806,
+      6806
+    ],
+    "clip": {
+      "fps": 12,
+      "frames": 24,
+      "width": 480,
+      "height": 270,
+      "extent": 0.8810168742913599
+    },
+    "visual_review": "PENDING"
+  },
+  "preview_camera_distance_factor": 1.14,
+  "asset_status": "NOT_PASSED",
+  "api_cost": 0
+}
