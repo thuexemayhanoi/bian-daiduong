@@ -40,3 +40,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT828 · Bình men trắng lam cổ hẹp · DRAFT PASS (3/10) · [Preview](previews/PT828.jpg) · 0.100 s
 - PT829 · Bát men lam dạng hoa xuyên tâm · DRAFT PASS (3/10) · [Preview](previews/PT829.jpg) · 0.082 s
 - PT830 · Vò đất cất lương thực · DRAFT PASS (3/10) · [Preview](previews/PT830.jpg) · 0.083 s
+
+## Lô 04/15
+
+- PT831 · Mảnh gốm vỡ đúc cạnh · DRAFT PASS (3/10) · [Preview](previews/PT831.jpg) · 0.116 s
+- PT832 · Chai thủy tinh thân củ hành · DRAFT PASS (3/10) · [Preview](previews/PT832.jpg) · 0.088 s
+- PT833 · Lọ thủy tinh nhỏ vai vuông · DRAFT PASS (3/10) · [Preview](previews/PT833.jpg) · 0.106 s
+- PT834 · Quả cân cốc lồng kiểu thương cảng · DRAFT PASS (3/10) · [Preview](previews/PT834.jpg) · 0.092 s
+- PT835 · Bản kê hàng gấp niêm sáp · DRAFT PASS (3/10) · [Preview](previews/PT835.jpg) · 0.081 s
+- PT836 · Chìa sắt cổ trưng bày · DRAFT PASS (3/10) · [Preview](previews/PT836.jpg) · 0.090 s
+- PT837 · Tráp gỗ khảm vỏ trai cách điệu · DRAFT PASS (3/10) · [Preview](previews/PT837.jpg) · 0.110 s
+- PT838 · Dây hạt thương mại nhiều dáng · DRAFT PASS (3/10) · [Preview](previews/PT838.jpg) · 0.096 s
+- PT839 · Mảnh đai da khóa đồng · DRAFT PASS (3/10) · [Preview](previews/PT839.jpg) · 0.087 s
+- PT840 · Cụm tiền đóng kết trong trầm tích · DRAFT PASS (3/10) · [Preview](previews/PT840.jpg) · 0.113 s

@@ -1,0 +1,34 @@
+{
+  "id": "PT838",
+  "meshes": 16,
+  "triangles": 3752,
+  "bounds_scene_units": [
+    0.20998726785182953,
+    0.022874003276228905,
+    0.08707743380090238
+  ],
+  "viewPixels": [
+    {
+      "area": 1619,
+      "clipped": 0
+    },
+    {
+      "area": 1355,
+      "clipped": 0
+    },
+    {
+      "area": 1587,
+      "clipped": 0
+    }
+  ],
+  "motion": "N/A · static model",
+  "engine": "Three scene graph / Cine3D sandbox",
+  "availableLookKeys": 5,
+  "milliseconds": 53.29999999993015,
+  "preview": "engine/assets/ocean-treasure-v1/previews/PT838.jpg",
+  "evidence": "engine/assets/ocean-treasure-v1/evidence/PT838.json",
+  "render_seconds": 0.096,
+  "qa": 3,
+  "status": "DRAFT PASS",
+  "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved."
+}
