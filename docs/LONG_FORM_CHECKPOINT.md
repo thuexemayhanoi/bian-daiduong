@@ -622,3 +622,10 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 ### CHECKPOINT mới nhất — dừng đợt 10 lượt
 - **30/100 phim dài đã bàn giao kỹ thuật, lô01–06 5/5, tổng thời lượng thực tế 342:28,3.** Đợt 22–31 đã đến lượt 10/10, giao 9 phim #22–30 / 103:00; lịch có một lượt lỗi/không giao phim mới, chưa đạt tối đa 31/100. Không tự gia hạn hay bù lượt. Không tự nhận model/mức suy luận chưa xác minh. Production lock #30 RELEASED; không còn bước thiếu về bàn giao kỹ thuật, editorial HOLD.
 - **Phim tiếp theo theo JSON: #31 BD-L028 — Shonisaurus: Thằn lằn cá khổng lồ kỷ Tam Điệp, 11 phút, lô giao 07 (0/5).** Chưa mở phim #31, chưa tạo source/workflow/lock mới; chờ lệnh mới từ Tổng Thống. Không làm phim #32. Giữ 150 Shorts nguyên vẹn; không tự xuất bản.
+
+## 23/12/2026 — Matrix V2: chuyển trọng tâm sang kho báu (chủ dự án duyệt)
+- Matrix hiện hành: `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx`. Bản cũ giữ nguyên để lưu.
+- 30/100 phim đã giao không đổi. Phim #31–100 thay bằng 47 phim kho báu (BD-K001–BD-K047) và 23 phim BD-L giữ lại; 47 phim BD-L rút ra nằm ở sheet "Phim để dành".
+- **Phim tiếp theo: #31 BD-K001 — Merchant Royal, 13 phút, lô giao 07 (0/5).** Thay cho BD-L028 ghi ở checkpoint trước. Chưa mở phim, chưa tạo lock hay workflow.
+- Mốc lịch sử và nguồn của BD-K đều "Chưa kiểm chứng"; cần ít nhất 2 nguồn mỗi phim. Gói Ocean Treasure V1 mới là bản nháp 3/10.
+- 150 Shorts đã xếp lại trong V2 (97 mới, 53 giữ), vẫn tạm hoãn.

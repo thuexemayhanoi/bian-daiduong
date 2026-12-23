@@ -1218,3 +1218,10 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 ### Ocean Treasure Asset Pack V1 — lô 01/15
 - PT801, PT802, PT803, PT804, PT805, PT806, PT807, PT808, PT809, PT810: 10/10 DRAFT PASS, 0/10 HOLD; tổng thời gian preview từng tài sản 1.803 s; API trả phí 0 USD.
 - Lũy kế 10/150 · 10 DRAFT PASS · 0 HOLD. [Matrix](../engine/assets/ocean-treasure-v1/MASTER_ASSET_MATRIX.csv); [QA lô](../engine/assets/ocean-treasure-v1/BATCHES.md). Không sửa kho cũ, Matrix phim dài/Shorts, hoặc mở phim.
+
+## 23/12/2026 — Matrix V2: chuyển trọng tâm sang kho báu (chủ dự án duyệt)
+- Matrix hiện hành: `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx`. Bản cũ giữ nguyên để lưu.
+- 30/100 phim đã giao không đổi. Phim #31–100 thay bằng 47 phim kho báu (BD-K001–BD-K047) và 23 phim BD-L giữ lại; 47 phim BD-L rút ra nằm ở sheet "Phim để dành".
+- **Phim tiếp theo: #31 BD-K001 — Merchant Royal, 13 phút, lô giao 07 (0/5).** Thay cho BD-L028 ghi ở checkpoint trước. Chưa mở phim, chưa tạo lock hay workflow.
+- Mốc lịch sử và nguồn của BD-K đều "Chưa kiểm chứng"; cần ít nhất 2 nguồn mỗi phim. Gói Ocean Treasure V1 mới là bản nháp 3/10.
+- 150 Shorts đã xếp lại trong V2 (97 mới, 53 giữ), vẫn tạm hoãn.

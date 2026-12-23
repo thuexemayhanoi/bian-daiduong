@@ -2,7 +2,7 @@
 
 Bí ẩn đại dương: kênh YouTube tiếng Việt về phim tài liệu khoa học và bí ẩn biển cả, kể chuyện có bằng chứng, không thổi phồng.
 
-Kế hoạch gốc: [`matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx`](matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx) (bản 15/12/2026).
+Kế hoạch hiện hành: [`matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx`](matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx) (V2, 23/12/2026, trọng tâm kho báu, tàu cổ và cướp biển). Bảng quy mô bên dưới là của bản gốc 15/12/2026 [`MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx`](matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx), chỉ để lưu.
 
 ## Quy mô: 250 video
 

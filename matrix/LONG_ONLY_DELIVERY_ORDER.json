@@ -3,6 +3,8 @@
   "mode": "Long videos only",
   "batch_size": 5,
   "status": "Pilot first; subsequent batch subject to completed QA and release approval/checkpoint; no automatic YouTube upload.",
+  "matrix_file": "matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx",
+  "version": "V2 2026-12-23: batches 1-6 unchanged; batches 7-20 replaced (47 BD-K treasure films + 23 kept BD-L films)",
   "batches": [
     {
       "delivery_batch": 1,
@@ -249,38 +251,38 @@
       "films": [
         {
           "sequence": 31,
-          "matrix_id": "BD-L028",
-          "matrix_original_lot": "Lô 03",
-          "title": "Shonisaurus: Thằn lằn cá khổng lồ kỷ Tam Điệp",
-          "target_minutes": 11
+          "matrix_id": "BD-K001",
+          "matrix_original_lot": "Giao 07",
+          "title": "Merchant Royal: Kho báu \"El Dorado của biển cả\" ở đâu?",
+          "target_minutes": 13
         },
         {
           "sequence": 32,
-          "matrix_id": "BD-L029",
-          "matrix_original_lot": "Lô 03",
-          "title": "Temnodontosaurus và đôi mắt của thợ săn biển cổ",
+          "matrix_id": "BD-K002",
+          "matrix_original_lot": "Giao 07",
+          "title": "Flor de la Mar: Kho báu Malacca biến mất năm 1511",
           "target_minutes": 14
         },
         {
           "sequence": 33,
-          "matrix_id": "BD-L030",
-          "matrix_original_lot": "Lô 03",
-          "title": "Basilosaurus: Cá voi cổ đại có cơ thể như rắn",
-          "target_minutes": 9
+          "matrix_id": "BD-K003",
+          "matrix_original_lot": "Giao 07",
+          "title": "La Buse: Mật mã kho báu cướp biển ở Réunion",
+          "target_minutes": 13
         },
         {
           "sequence": 34,
-          "matrix_id": "BD-L031",
-          "matrix_original_lot": "Lô 04",
-          "title": "Pliosaurus: Bí ẩn của những hộp sọ khổng lồ",
-          "target_minutes": 15
+          "matrix_id": "BD-K004",
+          "matrix_original_lot": "Giao 07",
+          "title": "El Juncal: Tàu bạc 1631 và cuộc tìm kiếm ở vịnh Mexico",
+          "target_minutes": 12
         },
         {
           "sequence": 35,
-          "matrix_id": "BD-L032",
-          "matrix_original_lot": "Lô 04",
-          "title": "Helicoprion và bộ răng xoắn như lưỡi cưa",
-          "target_minutes": 8
+          "matrix_id": "BD-K005",
+          "matrix_original_lot": "Giao 07",
+          "title": "Blackbeard: Cướp biển Râu Đen giấu kho báu ở đâu?",
+          "target_minutes": 14
         }
       ]
     },
@@ -289,38 +291,38 @@
       "films": [
         {
           "sequence": 36,
-          "matrix_id": "BD-L033",
-          "matrix_original_lot": "Lô 04",
-          "title": "Xiphactinus và hóa thạch bữa ăn cuối cùng",
-          "target_minutes": 10
+          "matrix_id": "BD-K006",
+          "matrix_original_lot": "Giao 08",
+          "title": "San José: Bí ẩn kho báu 17 tỷ USD ở Colombia",
+          "target_minutes": 15
         },
         {
           "sequence": 37,
-          "matrix_id": "BD-L034",
-          "matrix_original_lot": "Lô 04",
-          "title": "Archelon: Rùa biển khổng lồ thời khủng long",
-          "target_minutes": 12
+          "matrix_id": "BD-K007",
+          "matrix_original_lot": "Giao 08",
+          "title": "Tàu cổ Cù Lao Chàm: Kho báu gốm Việt ở độ sâu 70 m",
+          "target_minutes": 14
         },
         {
           "sequence": 38,
-          "matrix_id": "BD-L035",
-          "matrix_original_lot": "Lô 04",
-          "title": "Thalassotitan và chuỗi thức ăn biển cổ Morocco",
+          "matrix_id": "BD-K008",
+          "matrix_original_lot": "Giao 08",
+          "title": "Whydah: Kho báu cướp biển thật đầu tiên được xác nhận",
           "target_minutes": 13
         },
         {
           "sequence": 39,
-          "matrix_id": "BD-L037",
-          "matrix_original_lot": "Lô 04",
-          "title": "Leviathan: Biểu tượng thủy quái trong văn bản cổ",
-          "target_minutes": 14
+          "matrix_id": "BD-L076",
+          "matrix_original_lot": "Giao 08",
+          "title": "Titanic dưới đáy biển: Những gì xác tàu còn tiết lộ",
+          "target_minutes": 11
         },
         {
           "sequence": 40,
-          "matrix_id": "BD-L038",
-          "matrix_original_lot": "Lô 04",
-          "title": "Scylla: Thủy quái trong hành trình Odyssey",
-          "target_minutes": 9
+          "matrix_id": "BD-L077",
+          "matrix_original_lot": "Giao 08",
+          "title": "Endurance: Hành trình tìm xác tàu của Shackleton",
+          "target_minutes": 14
         }
       ]
     },
@@ -329,38 +331,38 @@
       "films": [
         {
           "sequence": 41,
-          "matrix_id": "BD-L039",
-          "matrix_original_lot": "Lô 04",
-          "title": "Charybdis: Truyền thuyết xoáy nước nuốt tàu",
-          "target_minutes": 15
+          "matrix_id": "BD-K009",
+          "matrix_original_lot": "Giao 09",
+          "title": "Atocha: 16 năm đi tìm kho báu của Mel Fisher",
+          "target_minutes": 14
         },
         {
           "sequence": 42,
-          "matrix_id": "BD-L040",
-          "matrix_original_lot": "Lô 04",
-          "title": "Jormungandr: Con rắn bao quanh thế giới Bắc Âu",
-          "target_minutes": 8
+          "matrix_id": "BD-K010",
+          "matrix_original_lot": "Giao 09",
+          "title": "Phòng Hổ phách mất tích có nằm trên tàu Karlsruhe?",
+          "target_minutes": 13
         },
         {
           "sequence": 43,
-          "matrix_id": "BD-L041",
-          "matrix_original_lot": "Lô 05",
-          "title": "Ningen: Lời đồn sinh vật hình người ở Nam Cực",
-          "target_minutes": 10
+          "matrix_id": "BD-K011",
+          "matrix_original_lot": "Giao 09",
+          "title": "Trịnh Nhất Tẩu: Nữ cướp biển mạnh nhất Biển Đông",
+          "target_minutes": 14
         },
         {
           "sequence": 44,
-          "matrix_id": "BD-L042",
-          "matrix_original_lot": "Lô 05",
-          "title": "Umibozu: Bóng đen trên biển trong folklore Nhật Bản",
-          "target_minutes": 12
+          "matrix_id": "BD-L078",
+          "matrix_original_lot": "Giao 09",
+          "title": "USS Johnston: Khám phá một xác tàu ở độ sâu cực lớn",
+          "target_minutes": 9
         },
         {
           "sequence": 45,
-          "matrix_id": "BD-L043",
-          "matrix_original_lot": "Lô 05",
-          "title": "Akkorokamui: Bạch tuộc khổng lồ trong văn hóa Ainu",
-          "target_minutes": 13
+          "matrix_id": "BD-L079",
+          "matrix_original_lot": "Giao 09",
+          "title": "Vasa: Con tàu thế kỷ XVII được trục vớt từ đáy biển",
+          "target_minutes": 15
         }
       ]
     },
@@ -369,38 +371,38 @@
       "films": [
         {
           "sequence": 46,
-          "matrix_id": "BD-L044",
-          "matrix_original_lot": "Lô 05",
-          "title": "Bakunawa: Rồng biển và câu chuyện nuốt mặt trăng",
-          "target_minutes": 11
+          "matrix_id": "BD-K012",
+          "matrix_original_lot": "Giao 10",
+          "title": "Kho báu Thiên Nga Đen: 594.000 đồng xu phải trả lại",
+          "target_minutes": 13
         },
         {
           "sequence": 47,
-          "matrix_id": "BD-L045",
-          "matrix_original_lot": "Lô 05",
-          "title": "Lusca: Thủy quái trong truyền thuyết Bahamas",
-          "target_minutes": 14
+          "matrix_id": "BD-K013",
+          "matrix_original_lot": "Giao 10",
+          "title": "General Grant: Con tàu chở vàng trôi vào hang biển",
+          "target_minutes": 12
         },
         {
           "sequence": 48,
-          "matrix_id": "BD-L046",
-          "matrix_original_lot": "Lô 05",
-          "title": "Aspidochelone: Hòn đảo sống trong truyện cổ",
-          "target_minutes": 9
+          "matrix_id": "BD-K014",
+          "matrix_original_lot": "Giao 10",
+          "title": "Tàu cổ Hòn Cau: 60.000 món sứ Khang Hy ở Côn Đảo",
+          "target_minutes": 12
         },
         {
           "sequence": 49,
-          "matrix_id": "BD-L047",
-          "matrix_original_lot": "Lô 05",
-          "title": "Hafgufa: Thủy quái trong văn bản Bắc Âu trung đại",
-          "target_minutes": 15
+          "matrix_id": "BD-L080",
+          "matrix_original_lot": "Giao 10",
+          "title": "Mary Celeste: Con tàu bỏ trống và các giả thuyết",
+          "target_minutes": 8
         },
         {
           "sequence": 50,
-          "matrix_id": "BD-L048",
-          "matrix_original_lot": "Lô 05",
-          "title": "Makara: Linh vật dưới nước trong nghệ thuật Nam Á",
-          "target_minutes": 8
+          "matrix_id": "BD-L081",
+          "matrix_original_lot": "Giao 10",
+          "title": "Xác tàu Antikythera và cỗ máy cơ khí cổ đại",
+          "target_minutes": 10
         }
       ]
     },
@@ -409,38 +411,38 @@
       "films": [
         {
           "sequence": 51,
-          "matrix_id": "BD-L049",
-          "matrix_original_lot": "Lô 05",
-          "title": "Thuồng luồng trong truyện dân gian Việt Nam",
-          "target_minutes": 10
+          "matrix_id": "BD-K015",
+          "matrix_original_lot": "Giao 11",
+          "title": "Hạm đội 1715: Vì sao bờ biển Florida dạt ra tiền vàng?",
+          "target_minutes": 12
         },
         {
           "sequence": 52,
-          "matrix_id": "BD-L050",
-          "matrix_original_lot": "Lô 05",
-          "title": "Người cá: Khi truyền thuyết gặp động vật biển",
+          "matrix_id": "BD-K016",
+          "matrix_original_lot": "Giao 11",
+          "title": "Đảo Oak: Hố tiền bí ẩn hơn 200 năm chưa có đáp án",
           "target_minutes": 12
         },
         {
           "sequence": 53,
-          "matrix_id": "BD-L052",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá voi sát thủ: Sức mạnh của chiến thuật bầy đàn",
-          "target_minutes": 11
+          "matrix_id": "BD-K017",
+          "matrix_original_lot": "Giao 11",
+          "title": "HMS Edinburgh: 465 thỏi vàng dưới biển Barents",
+          "target_minutes": 13
         },
         {
           "sequence": 54,
-          "matrix_id": "BD-L053",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá nhà táng và cuộc săn trong bóng tối biển sâu",
-          "target_minutes": 14
+          "matrix_id": "BD-L082",
+          "matrix_original_lot": "Giao 11",
+          "title": "SS Central America: Kho báu và lịch sử một con tàu",
+          "target_minutes": 12
         },
         {
           "sequence": 55,
-          "matrix_id": "BD-L054",
-          "matrix_original_lot": "Lô 06",
-          "title": "Mực khổng lồ: Cuộc sống của một thợ săn khó quan sát",
-          "target_minutes": 9
+          "matrix_id": "BD-L083",
+          "matrix_original_lot": "Giao 11",
+          "title": "MS Estonia: Điều tra một thảm họa hàng hải",
+          "target_minutes": 13
         }
       ]
     },
@@ -449,38 +451,38 @@
       "films": [
         {
           "sequence": 56,
-          "matrix_id": "BD-L055",
-          "matrix_original_lot": "Lô 06",
-          "title": "Mực ống khổng lồ Nam Cực và những chiếc móc xúc tu",
-          "target_minutes": 15
+          "matrix_id": "BD-K018",
+          "matrix_original_lot": "Giao 12",
+          "title": "Bình Châu: Bí ẩn nghĩa địa tàu cổ ở Quảng Ngãi",
+          "target_minutes": 13
         },
         {
           "sequence": 57,
-          "matrix_id": "BD-L056",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá mập hổ: Kẻ kiếm ăn cơ hội của vùng biển ấm",
-          "target_minutes": 8
-        },
-        {
-          "sequence": 58,
-          "matrix_id": "BD-L057",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá mập đầu búa và lợi thế của chiếc đầu kỳ dị",
-          "target_minutes": 10
-        },
-        {
-          "sequence": 59,
-          "matrix_id": "BD-L058",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá kiếm: Chiếc mũi dài có thực sự là vũ khí?",
+          "matrix_id": "BD-K019",
+          "matrix_original_lot": "Giao 12",
+          "title": "Bom Jesus: Kho báu nằm dưới mỏ kim cương Namibia",
           "target_minutes": 12
         },
         {
-          "sequence": 60,
-          "matrix_id": "BD-L059",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá cờ và cuộc săn giữa đàn cá nhỏ",
+          "sequence": 58,
+          "matrix_id": "BD-K020",
+          "matrix_original_lot": "Giao 12",
+          "title": "Thuyền trưởng Kidd: Cướp biển hay người bị oan?",
           "target_minutes": 13
+        },
+        {
+          "sequence": 59,
+          "matrix_id": "BD-L084",
+          "matrix_original_lot": "Giao 12",
+          "title": "Hai con tàu Franklin được tìm lại sau hơn một thế kỷ",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 60,
+          "matrix_id": "BD-L085",
+          "matrix_original_lot": "Giao 12",
+          "title": "MV Derbyshire: Những câu hỏi an toàn từ một vụ chìm tàu",
+          "target_minutes": 14
         }
       ]
     },
@@ -489,38 +491,38 @@
       "films": [
         {
           "sequence": 61,
-          "matrix_id": "BD-L060",
-          "matrix_original_lot": "Lô 06",
-          "title": "Cá barracuda: Kẻ phục kích trong vùng nước sáng",
-          "target_minutes": 11
+          "matrix_id": "BD-K021",
+          "matrix_original_lot": "Giao 13",
+          "title": "HMS Sussex: Vàng dưới eo biển Gibraltar có thật không?",
+          "target_minutes": 12
         },
         {
           "sequence": 62,
-          "matrix_id": "BD-L061",
-          "matrix_original_lot": "Lô 07",
-          "title": "Bạch tuộc vòng xanh: Tín hiệu cảnh báo trong tự nhiên",
-          "target_minutes": 14
+          "matrix_id": "BD-K022",
+          "matrix_original_lot": "Giao 13",
+          "title": "Tàu cổ Cà Mau: Hàng sứ đặt riêng cho châu Âu",
+          "target_minutes": 12
         },
         {
           "sequence": 63,
-          "matrix_id": "BD-L062",
-          "matrix_original_lot": "Lô 07",
-          "title": "Tôm bọ ngựa và cú đánh dưới nước",
-          "target_minutes": 9
+          "matrix_id": "BD-K023",
+          "matrix_original_lot": "Giao 13",
+          "title": "SS Laurentic: 3.211 thỏi vàng, 22 thỏi biến mất",
+          "target_minutes": 12
         },
         {
           "sequence": 64,
-          "matrix_id": "BD-L063",
-          "matrix_original_lot": "Lô 07",
-          "title": "Sứa hộp: Cách một loài sứa chủ động tìm mồi",
-          "target_minutes": 15
+          "matrix_id": "BD-L066",
+          "matrix_original_lot": "Giao 13",
+          "title": "Thonis-Heracleion: Thành phố cảng Ai Cập dưới biển",
+          "target_minutes": 12
         },
         {
           "sequence": 65,
-          "matrix_id": "BD-L064",
-          "matrix_original_lot": "Lô 07",
-          "title": "Cá mặt quỷ: Bậc thầy ngụy trang dưới đáy biển",
-          "target_minutes": 8
+          "matrix_id": "BD-L067",
+          "matrix_original_lot": "Giao 13",
+          "title": "Pavlopetri: Dấu tích phố cổ dưới nước Hy Lạp",
+          "target_minutes": 13
         }
       ]
     },
@@ -529,38 +531,38 @@
       "films": [
         {
           "sequence": 66,
-          "matrix_id": "BD-L065",
-          "matrix_original_lot": "Lô 07",
-          "title": "Lươn moray và bí mật bộ hàm thứ hai",
-          "target_minutes": 10
+          "matrix_id": "BD-K024",
+          "matrix_original_lot": "Giao 14",
+          "title": "Đảo Cocos: Kho báu Lima và hàng trăm cuộc săn vàng",
+          "target_minutes": 12
         },
         {
           "sequence": 67,
-          "matrix_id": "BD-L066",
-          "matrix_original_lot": "Lô 07",
-          "title": "Thonis-Heracleion: Thành phố cảng Ai Cập dưới biển",
+          "matrix_id": "BD-K025",
+          "matrix_original_lot": "Giao 14",
+          "title": "Geldermalsen: Kho báu sứ gây tranh cãi khắp thế giới",
           "target_minutes": 12
         },
         {
           "sequence": 68,
-          "matrix_id": "BD-L067",
-          "matrix_original_lot": "Lô 07",
-          "title": "Pavlopetri: Dấu tích phố cổ dưới nước Hy Lạp",
-          "target_minutes": 13
-        },
-        {
-          "sequence": 69,
-          "matrix_id": "BD-L068",
-          "matrix_original_lot": "Lô 07",
-          "title": "Baiae: Khu nghỉ dưỡng La Mã nằm dưới làn nước",
+          "matrix_id": "BD-K026",
+          "matrix_original_lot": "Giao 14",
+          "title": "Las Cinco Chagas: 22 rương đá quý ngoài khơi Azores?",
           "target_minutes": 11
         },
         {
+          "sequence": 69,
+          "matrix_id": "BD-K027",
+          "matrix_original_lot": "Giao 14",
+          "title": "Henry Every: Tên cướp biển cướp tàu báu rồi biến mất",
+          "target_minutes": 13
+        },
+        {
           "sequence": 70,
-          "matrix_id": "BD-L069",
-          "matrix_original_lot": "Lô 07",
-          "title": "Port Royal: Thành phố Jamaica sau trận động đất 1692",
-          "target_minutes": 14
+          "matrix_id": "BD-L068",
+          "matrix_original_lot": "Giao 14",
+          "title": "Baiae: Khu nghỉ dưỡng La Mã nằm dưới làn nước",
+          "target_minutes": 11
         }
       ]
     },
@@ -569,38 +571,38 @@
       "films": [
         {
           "sequence": 71,
-          "matrix_id": "BD-L070",
-          "matrix_original_lot": "Lô 07",
-          "title": "Dwarka: Khảo cổ dưới biển và ranh giới truyền thuyết",
-          "target_minutes": 9
+          "matrix_id": "BD-K028",
+          "matrix_original_lot": "Giao 15",
+          "title": "Tàu Belitung: Kho báu nhà Đường trên thuyền Ả Rập",
+          "target_minutes": 12
         },
         {
           "sequence": 72,
-          "matrix_id": "BD-L071",
-          "matrix_original_lot": "Lô 08",
-          "title": "Atlit Yam: Ngôi làng thời đồ đá dưới Địa Trung Hải",
-          "target_minutes": 15
+          "matrix_id": "BD-K029",
+          "matrix_original_lot": "Giao 15",
+          "title": "Awa Maru: Con tàu 1945 và lời đồn 40 tấn vàng",
+          "target_minutes": 13
         },
         {
           "sequence": 73,
-          "matrix_id": "BD-L072",
-          "matrix_original_lot": "Lô 08",
-          "title": "Kekova: Những dấu tích kiến trúc chìm ven biển Thổ Nhĩ Kỳ",
-          "target_minutes": 8
+          "matrix_id": "BD-K030",
+          "matrix_original_lot": "Giao 15",
+          "title": "I-52: Tàu ngầm Nhật mang hai tấn vàng xuống đáy biển",
+          "target_minutes": 12
         },
         {
           "sequence": 74,
-          "matrix_id": "BD-L073",
-          "matrix_original_lot": "Lô 08",
-          "title": "Yonaguni: Bậc đá dưới biển là tự nhiên hay nhân tạo?",
-          "target_minutes": 10
+          "matrix_id": "BD-L069",
+          "matrix_original_lot": "Giao 15",
+          "title": "Port Royal: Thành phố Jamaica sau trận động đất 1692",
+          "target_minutes": 14
         },
         {
           "sequence": 75,
-          "matrix_id": "BD-L074",
-          "matrix_original_lot": "Lô 08",
-          "title": "Doggerland: Vùng đất tiền sử bị biển Bắc nhấn chìm",
-          "target_minutes": 12
+          "matrix_id": "BD-L070",
+          "matrix_original_lot": "Giao 15",
+          "title": "Dwarka: Khảo cổ dưới biển và ranh giới truyền thuyết",
+          "target_minutes": 9
         }
       ]
     },
@@ -609,37 +611,37 @@
       "films": [
         {
           "sequence": 76,
-          "matrix_id": "BD-L075",
-          "matrix_original_lot": "Lô 08",
-          "title": "Atlantis: Từ câu chuyện Plato đến các giả thuyết hiện đại",
-          "target_minutes": 13
+          "matrix_id": "BD-K031",
+          "matrix_original_lot": "Giao 16",
+          "title": "Tobermory: Bí ẩn tàu Tây Ban Nha nổ tung ở Scotland",
+          "target_minutes": 10
         },
         {
           "sequence": 77,
-          "matrix_id": "BD-L076",
-          "matrix_original_lot": "Lô 08",
-          "title": "Titanic dưới đáy biển: Những gì xác tàu còn tiết lộ",
-          "target_minutes": 11
+          "matrix_id": "BD-K032",
+          "matrix_original_lot": "Giao 16",
+          "title": "Nam Hải số 1: Nhấc cả con tàu 800 tuổi lên bờ",
+          "target_minutes": 12
         },
         {
           "sequence": 78,
-          "matrix_id": "BD-L077",
-          "matrix_original_lot": "Lô 08",
-          "title": "Endurance: Hành trình tìm xác tàu của Shackleton",
-          "target_minutes": 14
+          "matrix_id": "BD-K033",
+          "matrix_original_lot": "Giao 16",
+          "title": "SS Gairsoppa: Vớt bạc ở nơi sâu hơn Titanic",
+          "target_minutes": 11
         },
         {
           "sequence": 79,
-          "matrix_id": "BD-L078",
-          "matrix_original_lot": "Lô 08",
-          "title": "USS Johnston: Khám phá một xác tàu ở độ sâu cực lớn",
-          "target_minutes": 9
+          "matrix_id": "BD-K034",
+          "matrix_original_lot": "Giao 16",
+          "title": "Francis Drake: Kẻ cướp kho báu được phong hiệp sĩ",
+          "target_minutes": 12
         },
         {
           "sequence": 80,
-          "matrix_id": "BD-L079",
-          "matrix_original_lot": "Lô 08",
-          "title": "Vasa: Con tàu thế kỷ XVII được trục vớt từ đáy biển",
+          "matrix_id": "BD-L071",
+          "matrix_original_lot": "Giao 16",
+          "title": "Atlit Yam: Ngôi làng thời đồ đá dưới Địa Trung Hải",
           "target_minutes": 15
         }
       ]
@@ -649,38 +651,38 @@
       "films": [
         {
           "sequence": 81,
-          "matrix_id": "BD-L080",
-          "matrix_original_lot": "Lô 08",
-          "title": "Mary Celeste: Con tàu bỏ trống và các giả thuyết",
-          "target_minutes": 8
-        },
-        {
-          "sequence": 82,
-          "matrix_id": "BD-L081",
-          "matrix_original_lot": "Lô 09",
-          "title": "Xác tàu Antikythera và cỗ máy cơ khí cổ đại",
-          "target_minutes": 10
-        },
-        {
-          "sequence": 83,
-          "matrix_id": "BD-L082",
-          "matrix_original_lot": "Lô 09",
-          "title": "SS Central America: Kho báu và lịch sử một con tàu",
+          "matrix_id": "BD-K035",
+          "matrix_original_lot": "Giao 17",
+          "title": "Concepción: Một xác tàu, hai lần đổi đời",
           "target_minutes": 12
         },
         {
+          "sequence": 82,
+          "matrix_id": "BD-K036",
+          "matrix_original_lot": "Giao 17",
+          "title": "Tek Sing: \"Titanic phương Đông\" và 350.000 món sứ",
+          "target_minutes": 12
+        },
+        {
+          "sequence": 83,
+          "matrix_id": "BD-K037",
+          "matrix_original_lot": "Giao 17",
+          "title": "RMS Niagara: Nhiệm vụ vàng bí mật ở New Zealand",
+          "target_minutes": 11
+        },
+        {
           "sequence": 84,
-          "matrix_id": "BD-L083",
-          "matrix_original_lot": "Lô 09",
-          "title": "MS Estonia: Điều tra một thảm họa hàng hải",
-          "target_minutes": 13
+          "matrix_id": "BD-L072",
+          "matrix_original_lot": "Giao 17",
+          "title": "Kekova: Những dấu tích kiến trúc chìm ven biển Thổ Nhĩ Kỳ",
+          "target_minutes": 8
         },
         {
           "sequence": 85,
-          "matrix_id": "BD-L084",
-          "matrix_original_lot": "Lô 09",
-          "title": "Hai con tàu Franklin được tìm lại sau hơn một thế kỷ",
-          "target_minutes": 11
+          "matrix_id": "BD-L073",
+          "matrix_original_lot": "Giao 17",
+          "title": "Yonaguni: Bậc đá dưới biển là tự nhiên hay nhân tạo?",
+          "target_minutes": 10
         }
       ]
     },
@@ -689,38 +691,38 @@
       "films": [
         {
           "sequence": 86,
-          "matrix_id": "BD-L085",
-          "matrix_original_lot": "Lô 09",
-          "title": "MV Derbyshire: Những câu hỏi an toàn từ một vụ chìm tàu",
-          "target_minutes": 14
-        },
-        {
-          "sequence": 87,
-          "matrix_id": "BD-L087",
-          "matrix_original_lot": "Lô 09",
-          "title": "Bloop: Âm thanh bí ẩn từng vang khắp Nam Thái Bình Dương",
-          "target_minutes": 15
-        },
-        {
-          "sequence": 88,
-          "matrix_id": "BD-L088",
-          "matrix_original_lot": "Lô 09",
-          "title": "Tam giác Bermuda: Huyền thoại và dữ liệu hàng hải",
-          "target_minutes": 8
-        },
-        {
-          "sequence": 89,
-          "matrix_id": "BD-L089",
-          "matrix_original_lot": "Lô 09",
-          "title": "Biển Sargasso: Vùng biển không có bờ đất bao quanh",
+          "matrix_id": "BD-K038",
+          "matrix_original_lot": "Giao 18",
+          "title": "HMS Lutine: Tàu chở vàng và chiếc chuông ở Lloyd's",
           "target_minutes": 10
         },
         {
-          "sequence": 90,
-          "matrix_id": "BD-L090",
-          "matrix_original_lot": "Lô 09",
-          "title": "Hố xanh đại dương: Điều gì nằm trong các tầng nước?",
+          "sequence": 87,
+          "matrix_id": "BD-K039",
+          "matrix_original_lot": "Giao 18",
+          "title": "Tàu Sinan: 28 tấn tiền cổ từ lưới một ngư dân",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 88,
+          "matrix_id": "BD-K040",
+          "matrix_original_lot": "Giao 18",
+          "title": "City of Cairo: Kho bạc vớt từ độ sâu 5.150 m",
+          "target_minutes": 11
+        },
+        {
+          "sequence": 89,
+          "matrix_id": "BD-L074",
+          "matrix_original_lot": "Giao 18",
+          "title": "Doggerland: Vùng đất tiền sử bị biển Bắc nhấn chìm",
           "target_minutes": 12
+        },
+        {
+          "sequence": 90,
+          "matrix_id": "BD-L075",
+          "matrix_original_lot": "Giao 18",
+          "title": "Atlantis: Từ câu chuyện Plato đến các giả thuyết hiện đại",
+          "target_minutes": 13
         }
       ]
     },
@@ -729,38 +731,38 @@
       "films": [
         {
           "sequence": 91,
-          "matrix_id": "BD-L091",
-          "matrix_original_lot": "Lô 10",
-          "title": "Hồ nước mặn dưới đáy đại dương có bờ riêng ra sao?",
-          "target_minutes": 13
+          "matrix_id": "BD-K041",
+          "matrix_original_lot": "Giao 19",
+          "title": "Tàu cổ Bình Thuận: Chuyến hàng gốm và chảo sắt 400 năm",
+          "target_minutes": 10
         },
         {
           "sequence": 92,
-          "matrix_id": "BD-L092",
-          "matrix_original_lot": "Lô 10",
-          "title": "Núi ngầm chưa được lập bản đồ và sự sống quanh chúng",
+          "matrix_id": "BD-K042",
+          "matrix_original_lot": "Giao 19",
+          "title": "Maravillas: Kho báu rải dài dưới biển Bahamas",
           "target_minutes": 11
         },
         {
           "sequence": 93,
-          "matrix_id": "BD-L093",
-          "matrix_original_lot": "Lô 10",
-          "title": "Cá voi 52 Hz: Tiếng gọi lạ và điều chưa biết",
-          "target_minutes": 14
+          "matrix_id": "BD-K043",
+          "matrix_original_lot": "Giao 19",
+          "title": "SS Egypt: Những người đầu tiên vớt vàng ở độ sâu 130 m",
+          "target_minutes": 12
         },
         {
           "sequence": 94,
-          "matrix_id": "BD-L094",
-          "matrix_original_lot": "Lô 10",
-          "title": "Vòng tròn trên cát đáy biển: Nghệ thuật của cá nóc",
-          "target_minutes": 9
+          "matrix_id": "BD-K044",
+          "matrix_original_lot": "Giao 19",
+          "title": "Grosvenor: Con tàu mất tích và lời đồn ngai vàng con công",
+          "target_minutes": 11
         },
         {
           "sequence": 95,
-          "matrix_id": "BD-L095",
-          "matrix_original_lot": "Lô 10",
-          "title": "Vì sao bản đồ đáy đại dương vẫn còn những khoảng trống?",
-          "target_minutes": 15
+          "matrix_id": "BD-L088",
+          "matrix_original_lot": "Giao 19",
+          "title": "Tam giác Bermuda: Huyền thoại và dữ liệu hàng hải",
+          "target_minutes": 8
         }
       ]
     },
@@ -769,38 +771,38 @@
       "films": [
         {
           "sequence": 96,
-          "matrix_id": "BD-L096",
-          "matrix_original_lot": "Lô 10",
-          "title": "Biển phát sáng: Khi sinh vật nhỏ biến sóng thành ánh đèn",
-          "target_minutes": 8
+          "matrix_id": "BD-K045",
+          "matrix_original_lot": "Giao 20",
+          "title": "Vịnh Vigo: Kho báu mà thuyền trưởng Nemo từng lấy?",
+          "target_minutes": 10
         },
         {
           "sequence": 97,
-          "matrix_id": "BD-L097",
-          "matrix_original_lot": "Lô 10",
-          "title": "Miệng phun thủy nhiệt: Hệ sinh thái không cần ánh mặt trời",
+          "matrix_id": "BD-K046",
+          "matrix_original_lot": "Giao 20",
+          "title": "SS Republic: 51.000 đồng xu dưới đáy Đại Tây Dương",
           "target_minutes": 10
         },
         {
           "sequence": 98,
-          "matrix_id": "BD-L098",
-          "matrix_original_lot": "Lô 10",
-          "title": "Sóng độc: Những con sóng vượt xa điều người ta dự đoán",
-          "target_minutes": 12
+          "matrix_id": "BD-K047",
+          "matrix_original_lot": "Giao 20",
+          "title": "Caesarea: Gần 2.000 đồng vàng dưới cảng cổ Israel",
+          "target_minutes": 9
         },
         {
           "sequence": 99,
-          "matrix_id": "BD-L099",
-          "matrix_original_lot": "Lô 10",
-          "title": "Tuyết biển: Những hạt thức ăn rơi xuống vực thẳm",
-          "target_minutes": 13
+          "matrix_id": "BD-L087",
+          "matrix_original_lot": "Giao 20",
+          "title": "Bloop: Âm thanh bí ẩn từng vang khắp Nam Thái Bình Dương",
+          "target_minutes": 15
         },
         {
           "sequence": 100,
-          "matrix_id": "BD-L100",
-          "matrix_original_lot": "Lô 10",
-          "title": "Thác nước dưới biển: Dòng nước lạnh trượt xuống vực",
-          "target_minutes": 11
+          "matrix_id": "BD-L090",
+          "matrix_original_lot": "Giao 20",
+          "title": "Hố xanh đại dương: Điều gì nằm trong các tầng nước?",
+          "target_minutes": 12
         }
       ]
     }
