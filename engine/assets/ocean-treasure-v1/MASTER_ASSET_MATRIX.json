@@ -3580,6 +3580,496 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 7,
       "preview_sha256": "01d557ace77171f1853b003ddfa4465e6092e738dd29143e02db094a397c4f03"
+    },
+    {
+      "id": "NG806",
+      "name": "Người quan sát tàu Flor de la Mar",
+      "category": "characters",
+      "function": "Nhân vật minh họa với mũ cao và tay che mắt; không giả định có kính viễn vọng trên tàu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-42242"
+      ],
+      "upgrade": "Đối chiếu phục trang Bồ Đào Nha đầu thế kỷ 16 theo nguồn riêng; sửa dáng tay nếu dùng cận cảnh.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 35,
+      "triangles": 5360,
+      "bounds_scene_units": [
+        0.8799871987016038,
+        1.7959999984204769,
+        0.5214853507891379
+      ],
+      "viewPixels": [
+        {
+          "area": 4267,
+          "clipped": 0
+        },
+        {
+          "area": 4200,
+          "clipped": 0
+        },
+        {
+          "area": 2859,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 57.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG806.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG806.json",
+      "render_seconds": 0.095,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "07e92a483c88289fd40bbe6374304141ba27e89a6b80466cd2972acf19c07ab0"
+    },
+    {
+      "id": "NG807",
+      "name": "Thủy thủ bốc dỡ bao tải",
+      "category": "characters",
+      "function": "Cảnh lao động hàng hải với bao bố; dáng mang tải, khăn trùm và áo gile. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm mô phỏng vải và điểm tiếp xúc cánh tay.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 36,
+      "triangles": 5588,
+      "bounds_scene_units": [
+        0.7756312124752449,
+        1.6327828573419365,
+        0.657136414326259
+      ],
+      "viewPixels": [
+        {
+          "area": 4404,
+          "clipped": 0
+        },
+        {
+          "area": 4371,
+          "clipped": 0
+        },
+        {
+          "area": 3593,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 62.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG807.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG807.json",
+      "render_seconds": 0.103,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "e74bf8445a603597d4ed671a0db236d828cf26109f002ce8b395c59c496f15f7"
+    },
+    {
+      "id": "NG808",
+      "name": "Người bảo trì xà gỗ trên tàu El Juncal",
+      "category": "characters",
+      "function": "Minh họa lao động tàu gỗ bằng dáng giữ một xà rời; không phải người cụ thể. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1",
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+      ],
+      "upgrade": "Đối chiếu phục trang Tây Ban Nha 1630s; thêm trọng lượng tương tác.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 35,
+      "triangles": 5800,
+      "bounds_scene_units": [
+        0.9013721952581936,
+        1.7325771430681431,
+        0.6039239960452488
+      ],
+      "viewPixels": [
+        {
+          "area": 4657,
+          "clipped": 0
+        },
+        {
+          "area": 4575,
+          "clipped": 0
+        },
+        {
+          "area": 3773,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 60,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG808.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG808.json",
+      "render_seconds": 0.097,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "eb59831cff91dbd54b3afa13b657f188ed39277a7ca6a573ca050b0ff0ea2d10"
+    },
+    {
+      "id": "NG809",
+      "name": "Blackbeard · bóng CGI",
+      "category": "characters",
+      "function": "Phân biệt silhouette truyện kể bằng áo xòe, mũ và râu búi; không phải chân dung xác minh. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+      ],
+      "upgrade": "Duyệt hình thái dựa trên tư liệu có thời điểm/nguồn rõ ràng, giữ nhãn tái dựng.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 43,
+      "triangles": 5896,
+      "bounds_scene_units": [
+        0.9242796278964059,
+        1.880651703304027,
+        0.4898311411830357
+      ],
+      "viewPixels": [
+        {
+          "area": 4499,
+          "clipped": 0
+        },
+        {
+          "area": 4175,
+          "clipped": 0
+        },
+        {
+          "area": 3087,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 61,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG809.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG809.json",
+      "render_seconds": 0.099,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "d9a4c64d8be2c6a30a0f2997d782583ea0a774babec3bfd49391f7f9472c1f11"
+    },
+    {
+      "id": "NG810",
+      "name": "La Buse · bóng CGI",
+      "category": "characters",
+      "function": "Kể truyền thuyết qua hình thủy thủ hư cấu cầm bảng dấu; không có văn bản mã thật hoặc chân dung xác minh. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+      ],
+      "upgrade": "Thẩm định phục trang theo vùng/thập niên; không thêm nội dung giải mật mã.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 41,
+      "triangles": 5320,
+      "bounds_scene_units": [
+        0.8489292055884243,
+        1.6718914287752764,
+        0.6377576962617465
+      ],
+      "viewPixels": [
+        {
+          "area": 4502,
+          "clipped": 0
+        },
+        {
+          "area": 4435,
+          "clipped": 0
+        },
+        {
+          "area": 3707,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 52.89999999990687,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG810.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG810.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "113741ebe27ff9fe71470a4cb46d85227173fb5d5f9298acb0a1a26ed0f6b3ac"
+    },
+    {
+      "id": "NG811",
+      "name": "Thủy thủ giữ bánh lái",
+      "category": "characters",
+      "function": "Minh họa động tác giữ bánh lái trên tàu; không khẳng định bàn lái cụ thể của xác tàu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "La Buse",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+      ],
+      "upgrade": "Rig tay theo bánh lái; xác minh kiểu cơ cấu lái phù hợp thời điểm.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 43,
+      "triangles": 5840,
+      "bounds_scene_units": [
+        0.7988537038667192,
+        1.7332685710477829,
+        0.5970713159259127
+      ],
+      "viewPixels": [
+        {
+          "area": 4184,
+          "clipped": 0
+        },
+        {
+          "area": 4242,
+          "clipped": 0
+        },
+        {
+          "area": 3344,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 47.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG811.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG811.json",
+      "render_seconds": 0.084,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "cc1542e4d3775a5eb2d0663309502b776b713296df920d9c87aa2c21e62ff88a"
+    },
+    {
+      "id": "NG812",
+      "name": "Người làm bếp trên tàu",
+      "category": "characters",
+      "function": "Tạp dề và muôi gỗ để minh họa sinh hoạt; không tái dựng cá nhân thật. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+        "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+      ],
+      "upgrade": "Thêm chuyển động múc và phục trang lao động chọn lọc theo cảnh.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 35,
+      "triangles": 5560,
+      "bounds_scene_units": [
+        0.75120171764036,
+        1.6053257144812174,
+        0.5968700318690707
+      ],
+      "viewPixels": [
+        {
+          "area": 4195,
+          "clipped": 0
+        },
+        {
+          "area": 4328,
+          "clipped": 0
+        },
+        {
+          "area": 3291,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG812.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG812.json",
+      "render_seconds": 0.081,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "b3b0e9e672ece47127192ad38873deaaa0ac90dfd95275ab661f85240440bd14"
+    },
+    {
+      "id": "NG813",
+      "name": "Khảo cổ viên hàng hải trên boong",
+      "category": "characters",
+      "function": "Đọc bảng ghi chép với mũ bảo hộ và áo làm việc. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Thêm áo nổi đúng bối cảnh, nhãn PPE chung không mang thương hiệu.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 39,
+      "triangles": 5296,
+      "bounds_scene_units": [
+        0.8754061883713733,
+        1.817240000215769,
+        0.6673749192145892
+      ],
+      "viewPixels": [
+        {
+          "area": 4059,
+          "clipped": 0
+        },
+        {
+          "area": 4059,
+          "clipped": 0
+        },
+        {
+          "area": 3416,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 58.199999999953434,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG813.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG813.json",
+      "render_seconds": 0.105,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "48ac4a28b3e56df75380cc7f23be204af0a390acbd4a2d9e39c31eb22652d59a"
+    },
+    {
+      "id": "NG814",
+      "name": "Người vận hành ROV",
+      "category": "characters",
+      "function": "Tai nghe và bảng điều khiển để minh họa quan sát hình ảnh khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/"
+      ],
+      "upgrade": "Thêm rig bàn tay, đồ họa bảng điều khiển giả lập không thao tác thiết bị thật.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 41,
+      "triangles": 5908,
+      "bounds_scene_units": [
+        0.8810022021450141,
+        1.6934228573490893,
+        0.6525559971363204
+      ],
+      "viewPixels": [
+        {
+          "area": 4406,
+          "clipped": 0
+        },
+        {
+          "area": 4372,
+          "clipped": 0
+        },
+        {
+          "area": 3810,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 56,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG814.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG814.json",
+      "render_seconds": 0.098,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "7cca02e8a9681863930bf819b9c4dbba8b4ad43e7b5d2ce5506b22273619b1f9"
+    },
+    {
+      "id": "NG815",
+      "name": "Thợ lặn khảo cổ CGI",
+      "category": "characters",
+      "function": "Cầm cọ, có mặt nạ và bình minh họa; không biểu diễn quy trình an toàn hoặc cấu hình lặn. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://oceanexplorer.noaa.gov/explainers/technology/",
+        "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+      ],
+      "upgrade": "Rig chân vịt; đối chiếu thêm trang bị dự án cụ thể nếu dùng tên dự án.",
+      "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs",
+      "meshes": 40,
+      "triangles": 6280,
+      "bounds_scene_units": [
+        0.9166496900930784,
+        1.769142857357434,
+        0.7065412607424328
+      ],
+      "viewPixels": [
+        {
+          "area": 4501,
+          "clipped": 0
+        },
+        {
+          "area": 4510,
+          "clipped": 0
+        },
+        {
+          "area": 3740,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 51.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/NG815.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/NG815.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 8,
+      "preview_sha256": "a8ab1a69532fc9746e41d1e7755a42bf7babe651e6a703169fbc61adaa6a1d85"
     }
   ]
 }

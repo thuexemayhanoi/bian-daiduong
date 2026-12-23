@@ -92,3 +92,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - NG803 · Thợ mộc tàu buồm · DRAFT PASS (3/10) · [Preview](previews/NG803.jpg) · 0.102 s
 - NG804 · Thủy thủ phụ trách dây · DRAFT PASS (3/10) · [Preview](previews/NG804.jpg) · 0.109 s
 - NG805 · Người giữ hải đồ · DRAFT PASS (3/10) · [Preview](previews/NG805.jpg) · 0.109 s
+
+## Lô 08/15
+
+- NG806 · Người quan sát tàu Flor de la Mar · DRAFT PASS (3/10) · [Preview](previews/NG806.jpg) · 0.095 s
+- NG807 · Thủy thủ bốc dỡ bao tải · DRAFT PASS (3/10) · [Preview](previews/NG807.jpg) · 0.103 s
+- NG808 · Người bảo trì xà gỗ trên tàu El Juncal · DRAFT PASS (3/10) · [Preview](previews/NG808.jpg) · 0.097 s
+- NG809 · Blackbeard · bóng CGI · DRAFT PASS (3/10) · [Preview](previews/NG809.jpg) · 0.099 s
+- NG810 · La Buse · bóng CGI · DRAFT PASS (3/10) · [Preview](previews/NG810.jpg) · 0.100 s
+- NG811 · Thủy thủ giữ bánh lái · DRAFT PASS (3/10) · [Preview](previews/NG811.jpg) · 0.084 s
+- NG812 · Người làm bếp trên tàu · DRAFT PASS (3/10) · [Preview](previews/NG812.jpg) · 0.081 s
+- NG813 · Khảo cổ viên hàng hải trên boong · DRAFT PASS (3/10) · [Preview](previews/NG813.jpg) · 0.105 s
+- NG814 · Người vận hành ROV · DRAFT PASS (3/10) · [Preview](previews/NG814.jpg) · 0.098 s
+- NG815 · Thợ lặn khảo cổ CGI · DRAFT PASS (3/10) · [Preview](previews/NG815.jpg) · 0.082 s
