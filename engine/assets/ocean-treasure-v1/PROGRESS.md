@@ -27,3 +27,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT818 · Cụm đồng vàng xếp chồng · DRAFT PASS (3/10) · [Preview](previews/PT818.jpg) · 0.136 s
 - PT819 · Khay trưng bày hạt bụi vàng · DRAFT PASS (3/10) · [Preview](previews/PT819.jpg) · 0.110 s
 - PT820 · Rương tàu nắp cong · DRAFT PASS (3/10) · [Preview](previews/PT820.jpg) · 0.126 s
+
+## Lô 03/15
+
+- PT821 · Tráp trang sức hé mở · DRAFT PASS (3/10) · [Preview](previews/PT821.jpg) · 0.126 s
+- PT822 · Mặt dây chuyền chữ thập · DRAFT PASS (3/10) · [Preview](previews/PT822.jpg) · 0.085 s
+- PT823 · Chuỗi hạt ngọc đặt trên khay · DRAFT PASS (3/10) · [Preview](previews/PT823.jpg) · 0.098 s
+- PT824 · Nhẫn dấu mặt nổi · DRAFT PASS (3/10) · [Preview](previews/PT824.jpg) · 0.095 s
+- PT825 · Viên đá đa diện tượng trưng · DRAFT PASS (3/10) · [Preview](previews/PT825.jpg) · 0.085 s
+- PT826 · Ly bạc có chân · DRAFT PASS (3/10) · [Preview](previews/PT826.jpg) · 0.097 s
+- PT827 · Khay bạc vành hạt · DRAFT PASS (3/10) · [Preview](previews/PT827.jpg) · 0.083 s
+- PT828 · Bình men trắng lam cổ hẹp · DRAFT PASS (3/10) · [Preview](previews/PT828.jpg) · 0.100 s
+- PT829 · Bát men lam dạng hoa xuyên tâm · DRAFT PASS (3/10) · [Preview](previews/PT829.jpg) · 0.082 s
+- PT830 · Vò đất cất lương thực · DRAFT PASS (3/10) · [Preview](previews/PT830.jpg) · 0.083 s

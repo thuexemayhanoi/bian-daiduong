@@ -1057,6 +1057,497 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 2,
       "preview_sha256": "31784b40f2f75f8689123b2ded9c364a2857dad5410fd245e13f2cb145cff4cd"
+    },
+    {
+      "id": "PT821",
+      "name": "Tráp trang sức hé mở",
+      "category": "treasure",
+      "function": "Minh họa giả thuyết tồn kho; không coi chất liệu hay vật trong tráp là hiện vật thật",
+      "films": [
+        "Flor de la Mar",
+        "La Buse"
+      ],
+      "sources": [
+        "https://catalogue.bnf.fr/ark%3A/12148/cb473649688",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Tạo khớp nắp xoay và khóa tráp cách điệu",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 12,
+      "triangles": 1400,
+      "bounds_scene_units": [
+        0.2460000004321337,
+        0.21412630861758752,
+        0.2300919225171645
+      ],
+      "viewPixels": [
+        {
+          "area": 22711,
+          "clipped": 29
+        },
+        {
+          "area": 13736,
+          "clipped": 0
+        },
+        {
+          "area": 22724,
+          "clipped": 18
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 80.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT821.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT821.json",
+      "render_seconds": 0.126,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "44518c92cfca97a83d73fd150630b9e8295eaf2e364eab74fed6964a7bf35e17"
+    },
+    {
+      "id": "PT822",
+      "name": "Mặt dây chuyền chữ thập",
+      "category": "treasure",
+      "function": "Gợi mô-típ trang sức trong lời kể La Buse; không phải bản sao vật từng bị lấy hay tìm thấy",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        "https://catalogue.bnf.fr/ark%3A/12148/cb473649688",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Tinh chỉnh đầu nối và họa tiết mà không khẳng định nguồn gốc",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 4,
+      "triangles": 668,
+      "bounds_scene_units": [
+        0.10199999809265137,
+        0.17202276148647072,
+        0.02476069960743189
+      ],
+      "viewPixels": [
+        {
+          "area": 4229,
+          "clipped": 0
+        },
+        {
+          "area": 4053,
+          "clipped": 0
+        },
+        {
+          "area": 2757,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 44.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT822.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT822.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "494596c5b2d1364975e0e62ca800f16b665301cff187c5afc108c9094e7df4ce"
+    },
+    {
+      "id": "PT823",
+      "name": "Chuỗi hạt ngọc đặt trên khay",
+      "category": "treasure",
+      "function": "Dải hạt riêng phục vụ cảnh dựng kho báu giả định",
+      "films": [
+        "Flor de la Mar",
+        "La Buse"
+      ],
+      "sources": [
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/",
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions"
+      ],
+      "upgrade": "Tạo dây mềm và phân bố hình dạng hạt không đồng nhất",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 24,
+      "triangles": 5888,
+      "bounds_scene_units": [
+        0.2478632704913616,
+        0.019899711649864912,
+        0.1761807026475249
+      ],
+      "viewPixels": [
+        {
+          "area": 2073,
+          "clipped": 0
+        },
+        {
+          "area": 1792,
+          "clipped": 0
+        },
+        {
+          "area": 2204,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 58.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT823.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT823.json",
+      "render_seconds": 0.098,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "7d87533c43937bd53adba53d1728e4ed90ad5ac78fff3a0ba3acf99f56245c41"
+    },
+    {
+      "id": "PT824",
+      "name": "Nhẫn dấu mặt nổi",
+      "category": "treasure",
+      "function": "Đạo cụ dấu ấn thời kỳ hàng hải, không đại diện cho người cụ thể",
+      "films": [
+        "Merchant Royal",
+        "La Buse",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections",
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions"
+      ],
+      "upgrade": "Đổi họa tiết trừu tượng sang họa tiết kiểu thời đại đã kiểm chứng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 3,
+      "triangles": 656,
+      "bounds_scene_units": [
+        0.032999999821186066,
+        0.03940961132943631,
+        0.01791224764846265
+      ],
+      "viewPixels": [
+        {
+          "area": 8245,
+          "clipped": 0
+        },
+        {
+          "area": 9264,
+          "clipped": 0
+        },
+        {
+          "area": 6685,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 55.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT824.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT824.json",
+      "render_seconds": 0.095,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "721521547afbf8a7061d235c029b1ec3c27564ccc4f5f1acc601b69c9c27e5dd"
+    },
+    {
+      "id": "PT825",
+      "name": "Viên đá đa diện tượng trưng",
+      "category": "treasure",
+      "function": "Mô phỏng đồ quý trong đoạn truyền thuyết, không khẳng định kim cương hay số lượng",
+      "films": [
+        "Flor de la Mar",
+        "La Buse"
+      ],
+      "sources": [
+        "https://catalogue.bnf.fr/ark%3A/12148/cb473649688",
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/"
+      ],
+      "upgrade": "Dùng vật liệu truyền sáng Cine3D và viết nhãn minh họa",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 3,
+      "triangles": 492,
+      "bounds_scene_units": [
+        0.08443587696740028,
+        0.0639999996572733,
+        0.08361969932737381
+      ],
+      "viewPixels": [
+        {
+          "area": 9228,
+          "clipped": 0
+        },
+        {
+          "area": 9313,
+          "clipped": 0
+        },
+        {
+          "area": 13098,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 49.60000000009313,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT825.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT825.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "b2c039159697023a570a108c37a5d545aac84adf52c7c7e79f8082e2ca35899a"
+    },
+    {
+      "id": "PT826",
+      "name": "Ly bạc có chân",
+      "category": "treasure",
+      "function": "Đạo cụ tài sản cá nhân/đồ ăn cao cấp, không hiện vật quy thuộc",
+      "films": [
+        "Merchant Royal",
+        "La Buse",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections",
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions"
+      ],
+      "upgrade": "Cải thiện thành ly và phản xạ xước",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 2,
+      "triangles": 1428,
+      "bounds_scene_units": [
+        0.1679999977350235,
+        0.22499999403953552,
+        0.1679999977350235
+      ],
+      "viewPixels": [
+        {
+          "area": 9977,
+          "clipped": 0
+        },
+        {
+          "area": 10281,
+          "clipped": 0
+        },
+        {
+          "area": 13742,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 63.300000000046566,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT826.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT826.json",
+      "render_seconds": 0.097,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "251cf4cba81ef09aefbdd4205e54e591ad7e5b2302bfb8fe109e2f7a15231f88"
+    },
+    {
+      "id": "PT827",
+      "name": "Khay bạc vành hạt",
+      "category": "treasure",
+      "function": "Đồ bày có vành nổi và lòng nông để dựng cụm hàng hóa",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections",
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+      ],
+      "upgrade": "Thêm rãnh khắc và biến dạng vành có kiểm soát",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 28,
+      "triangles": 6552,
+      "bounds_scene_units": [
+        0.3799999952316284,
+        0.030999998562037945,
+        0.3799999952316284
+      ],
+      "viewPixels": [
+        {
+          "area": 7213,
+          "clipped": 0
+        },
+        {
+          "area": 7910,
+          "clipped": 0
+        },
+        {
+          "area": 14680,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 53.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT827.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT827.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "3e60143a5cb84413b35fc84b45aafeb27aca372358704b66d57835b5f0525e81"
+    },
+    {
+      "id": "PT828",
+      "name": "Bình men trắng lam cổ hẹp",
+      "category": "treasure",
+      "function": "Minh họa gốm thương mại châu Á, không gán cho xác Flor de la Mar",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Tham chiếu một hiện vật có niên đại sau đó vẽ hoa văn mới phù hợp",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 17,
+      "triangles": 5592,
+      "bounds_scene_units": [
+        0.24699999392032623,
+        0.31299999356269836,
+        0.2456469088792801
+      ],
+      "viewPixels": [
+        {
+          "area": 12324,
+          "clipped": 0
+        },
+        {
+          "area": 12255,
+          "clipped": 0
+        },
+        {
+          "area": 10566,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 55.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT828.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT828.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "870398b00798cfde18a9650f5743fcd9d71f42beeb95423b480a5fdeba633738"
+    },
+    {
+      "id": "PT829",
+      "name": "Bát men lam dạng hoa xuyên tâm",
+      "category": "treasure",
+      "function": "Bộ khung cận cảnh gốm thương mại, không khẳng định xuất xứ lô hàng",
+      "films": [
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/",
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+      ],
+      "upgrade": "Vẽ họa tiết trên bề mặt cong và kiểm tỷ lệ miệng/chân bát",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 14,
+      "triangles": 2364,
+      "bounds_scene_units": [
+        0.2680000066757202,
+        0.08100000023841858,
+        0.2680000066757202
+      ],
+      "viewPixels": [
+        {
+          "area": 8587,
+          "clipped": 0
+        },
+        {
+          "area": 9095,
+          "clipped": 0
+        },
+        {
+          "area": 16070,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 52.199999999953434,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT829.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT829.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "3c677313b458a2c5b470d8850acca00ba09f8b83ce47faefad7f3a81fa1b1af3"
+    },
+    {
+      "id": "PT830",
+      "name": "Vò đất cất lương thực",
+      "category": "treasure",
+      "function": "Đạo cụ khoang chở hàng cho bối cảnh Iberia, kiểu dáng minh họa",
+      "films": [
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal",
+        "https://www.qaronline.org/conservation/artifacts/sustenance"
+      ],
+      "upgrade": "Thêm vết sứt và lớp men một phần thay vì phủ đồng nhất",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 2,
+      "triangles": 1644,
+      "bounds_scene_units": [
+        0.21799999475479126,
+        0.2980000078678131,
+        0.21799999475479126
+      ],
+      "viewPixels": [
+        {
+          "area": 11155,
+          "clipped": 0
+        },
+        {
+          "area": 11078,
+          "clipped": 0
+        },
+        {
+          "area": 9245,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 47.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT830.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT830.json",
+      "render_seconds": 0.083,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 3,
+      "preview_sha256": "986c56deb4cf3de57af269642bb1489510bead63c5fc978c8744d40a3ed217e8"
     }
   ]
 }
