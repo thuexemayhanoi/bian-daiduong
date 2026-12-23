@@ -1,0 +1,48 @@
+{
+  "id": "AT815",
+  "name": "Ánh vàng bắt đèn trên kho báu",
+  "category": "effects",
+  "function": "Vệt lóe ngắn quét trên các cạnh kim loại, dùng để lộ kho báu CGI.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "La Buse",
+    "El Juncal",
+    "Blackbeard"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+    "https://threejs.org/docs/#api/en/core/Object3D"
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Nâng hình học bề mặt và khớp chuyển động tia ánh sáng với góc camera thực.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT815.jpg",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT815.json",
+  "render_seconds": 0.253,
+  "media_kind": "CGI minh họa",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "three-group",
+    "path": "engine/assets/ocean-treasure-v1/fx/visual.mjs",
+    "export": "buildTreasureVFX",
+    "args": [
+      "AT815"
+    ],
+    "removable_preview_floor": true
+  },
+  "checks": {
+    "hình thể / tỷ lệ": "Có silhouette/hiệu ứng đọc được trên ba frame; thang cảnh stylized không phải kích thước khảo cổ.",
+    "vật liệu / màu / ánh sáng": "Kiểm tra tấm contact sheet CPU; hình đơn giản, chất liệu/tông màu chưa khóa với phim.",
+    "chi tiết / camera": "Ba frame có bố cục; chi tiết V1, chưa duyệt theo shot.",
+    "chuyển động": {
+      "pixel_motion_fraction": 0.0102
+    },
+    "ổn định render": {
+      "repeated_frame_difference": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "tích hợp": "THREE r170 Group + update(seconds) đã thực thi trong trình preview; dựng kèm cảnh Cine3D sẽ cần xem lại bố cục.",
+    "biên tập": "HOLD ở mức sản xuất phim."
+  }
+}

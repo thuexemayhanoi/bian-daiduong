@@ -6495,6 +6495,245 @@
       "render_seconds": 0.135,
       "batch": 14,
       "preview_sha256": "ddec4d05484e474ed44d1ed7f8c90195874099852df5eb706a6101e1ebc1e8f9"
+    },
+    {
+      "id": "AT811",
+      "name": "Quét laser ROV trên đáy biển",
+      "category": "effects",
+      "function": "Quét mặt cắt địa hình minh họa bằng một mặt phẳng mỏng và đường xung.",
+      "films": [
+        "Merchant Royal",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Đổi sang volumetric sweep mềm, thử giao với mesh thực và mây hạt.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT811.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT811.json",
+      "render_seconds": 0.404,
+      "batch": 15,
+      "preview_sha256": "6620462c24f6d8ea145a056be9906d6aeaf6f9e9de88109f4dd13d3e37c04292"
+    },
+    {
+      "id": "AT812",
+      "name": "Bụi bùn khi chạm đáy",
+      "category": "effects",
+      "function": "Nở bụi bùn từ điểm va chạm rồi loãng dần, có vòng lan theo nền.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thay các hạt thô bằng kernel opacity nhiều kích thước và thêm lớp phẳng.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT812.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT812.json",
+      "render_seconds": 0.233,
+      "batch": 15,
+      "preview_sha256": "eb381fdb26e00cec8d4eafc6e0c48a689d28788444e668ff70ead8da753edb46"
+    },
+    {
+      "id": "AT813",
+      "name": "Dải bọt tách mũi tàu",
+      "category": "effects",
+      "function": "Hai dải bọt có nhịp chảy tách sang hai bên khi mũi tàu lướt.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Dựng biển và bọt theo tốc độ tàu, thêm ribbon phân rã mịn, kiểm bố cục góc sát sóng.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT813.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT813.json",
+      "render_seconds": 0.463,
+      "batch": 15,
+      "preview_sha256": "dc20b00d95addcdf792240a23dd25bb00522ed764d6a89c8d54761a777af7b31"
+    },
+    {
+      "id": "AT814",
+      "name": "Túi khí thoát từ xác tàu",
+      "category": "effects",
+      "function": "Chuỗi bọt lớn nổi từ khe ván và tan ở mặt trên của thể tích.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thêm biến dạng và khúc xạ mềm, dùng biến thể cụm khí ở ngách tàu.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT814.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT814.json",
+      "render_seconds": 0.23,
+      "batch": 15,
+      "preview_sha256": "29cb5bf02c25a57fcc6c3a7ad976895012f27dcceec8e97e9ea4b98ab19032f7"
+    },
+    {
+      "id": "AT815",
+      "name": "Ánh vàng bắt đèn trên kho báu",
+      "category": "effects",
+      "function": "Vệt lóe ngắn quét trên các cạnh kim loại, dùng để lộ kho báu CGI.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Nâng hình học bề mặt và khớp chuyển động tia ánh sáng với góc camera thực.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT815.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT815.json",
+      "render_seconds": 0.253,
+      "batch": 15,
+      "preview_sha256": "3887fbc8633c34cc1f3095a50af753de37f3a3e88d8ac832db71cec027d0be32"
+    },
+    {
+      "id": "AT816",
+      "name": "Quầng đèn lồng chập chờn",
+      "category": "effects",
+      "function": "Nguồn sáng cục bộ, ngọn lửa, quầng trượt và muội đèn trong không khí.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tách emissive và quầng theo kích thước đèn, thử ta-lông sắc tối cho cảnh khoang tàu.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT816.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT816.json",
+      "render_seconds": 0.227,
+      "batch": 15,
+      "preview_sha256": "7b308f2e277b41d83b7899d736b93a6df6d619d5a0d8952a2746ad117f015adc"
+    },
+    {
+      "id": "AT817",
+      "name": "Mặt sóng âm minh họa",
+      "category": "effects",
+      "function": "Vòng xung lan và đánh dấu tiếp xúc, không dùng để chỉ vị trí thực.",
+      "films": [
+        "Merchant Royal",
+        "El Juncal",
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/technology/sonar/",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Chuyển hướng sóng thành mặt cắt/sonar view theo storyboard, không thêm dữ liệu địa điểm suy đoán.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT817.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT817.json",
+      "render_seconds": 0.187,
+      "batch": 15,
+      "preview_sha256": "76bbe9845681ddc38d64fd119bef34ee9bc7e688613a49d163bed0c480e8a9eb"
+    },
+    {
+      "id": "AT818",
+      "name": "Mảnh trầm tích khi vệ sinh hiện vật",
+      "category": "effects",
+      "function": "Các mảnh bám nhỏ tách khỏi hiện vật khi mô phỏng cảnh làm sạch.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thử mesh hiện vật và vật liệu tham chiếu; bỏ chuyển động không phù hợp quy trình bảo tồn.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT818.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT818.json",
+      "render_seconds": 0.236,
+      "batch": 15,
+      "preview_sha256": "f1810ed86470ed5b00128d43acb39d28a5cac245a67bb9ef331c09ca27852d8e"
+    },
+    {
+      "id": "AT819",
+      "name": "Vệt mực loang hòa vào nước biển",
+      "category": "effects",
+      "function": "Chuyển cảnh bằng mặt phẳng có shader khuếch tán, không phải ảnh tư liệu.",
+      "films": [
+        "La Buse",
+        "Blackbeard",
+        "Merchant Royal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thêm nhiễu đa tần, pan không gian camera và kiểm tra dải tối trên màn hình nhỏ.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT819.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT819.json",
+      "render_seconds": 0.281,
+      "batch": 15,
+      "preview_sha256": "af1035b88c40c7148bea25eeee415d11ca1666a0a0218938be69878cc339d944"
+    },
+    {
+      "id": "AT820",
+      "name": "Ván mục đổ và phân mảnh",
+      "category": "effects",
+      "function": "Các mảnh ván tách và lật khỏi liên kết khi công trình gỗ hư sập.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "https://threejs.org/docs/#api/en/core/Object3D"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thêm thớ gỗ thật và va chạm nền thay cho nội suy giản lược.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT820.jpg",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT820.json",
+      "render_seconds": 0.174,
+      "batch": 15,
+      "preview_sha256": "f9cef8b2453c581e2089444cc5ae32e738de7cf9512f63d13358c60edfd8d521"
     }
   ]
 }
