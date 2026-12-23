@@ -6266,6 +6266,235 @@
       "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
       "batch": 13,
       "preview_sha256": "137a39de52ee898a5d7bfc501c2916b1c1f1ceb6e53450cf50a0d1571f60d77d"
+    },
+    {
+      "id": "AT801",
+      "name": "Dây thừng căng rít",
+      "category": "effects",
+      "function": "Trợ âm cho thao tác kéo dây dưới tải, nhiều nhịp cọ sát.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Một vài lớp sợi tổng hợp còn đơn giản; nghe trên loa điện thoại và tinh chỉnh transient.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT801.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT801.json",
+      "render_seconds": 0.371,
+      "batch": 14,
+      "preview_sha256": "2bb4c6982d0606927d984ec38f25f8ebed1562f7a5dee68768c9f68b34e7bf14"
+    },
+    {
+      "id": "AT802",
+      "name": "Ván gỗ chịu tải",
+      "category": "effects",
+      "function": "Trợ âm ván gỗ vặn dưới tải và các xung nứt ngắn.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tinh chỉnh cộng hưởng theo kích thước ván và không gian đặt micro ảo.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT802.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT802.json",
+      "render_seconds": 0.157,
+      "batch": 14,
+      "preview_sha256": "abb29c0e28fb46394fecda3460e2d297d88c40781fd4fe132474b23d6ab59c8d"
+    },
+    {
+      "id": "AT803",
+      "name": "Chuông boong tàu bằng đồng",
+      "category": "effects",
+      "function": "Hai tiếng chuông boong gốc với dãy cộng hưởng kim loại không điều hòa.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://www.rmg.co.uk/collections/objects/rmgc-object-18053"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Nghe trong cảnh, lớp cộng hưởng sau tiếng gõ còn mang chất tổng hợp.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT803.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT803.json",
+      "render_seconds": 0.154,
+      "batch": 14,
+      "preview_sha256": "b2742cafde2834e909c76c40b89ed3ce4f47f1835720f89c1eac6843e6fb19da"
+    },
+    {
+      "id": "AT804",
+      "name": "Khóa rương bật",
+      "category": "effects",
+      "function": "Chuỗi ma sát, lách cách và đóng chốt cho cảnh mở rương CGI.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tách stem thao tác và khóa, khớp frame chủ lực khi có animatic.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT804.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT804.json",
+      "render_seconds": 0.125,
+      "batch": 14,
+      "preview_sha256": "5fdad73ecd532bdf6d855b2dc4754a36b6c0cfab54b7cf20594ba4f74d814abd"
+    },
+    {
+      "id": "AT805",
+      "name": "Đồng xu rơi rải",
+      "category": "effects",
+      "function": "Nhiều âm va chạm kim loại có số lần, nhịp rơi và cao độ khác nhau.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thêm biến thể theo bề mặt bàn gỗ, nền đá và lớp cát khi dựng cảnh.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT805.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT805.json",
+      "render_seconds": 0.231,
+      "batch": 14,
+      "preview_sha256": "5625542f06ac8bd4930c565dc03939163bbf2e83a50396eec16b82909b656a9e"
+    },
+    {
+      "id": "AT806",
+      "name": "Sóng táp mạn tàu",
+      "category": "effects",
+      "function": "Hai lớp va đập nước ở mạn, có vùng trầm trước khi bọt tách.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tách trong cabin và ngoài boong cùng không gian giả lập riêng.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT806.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT806.json",
+      "render_seconds": 0.147,
+      "batch": 14,
+      "preview_sha256": "1f00cd83db8d66f360b9d85e03772381bbc4d85bafbe689823457cef2924c39b"
+    },
+    {
+      "id": "AT807",
+      "name": "Sóng rút trên sỏi",
+      "category": "effects",
+      "function": "Lớp sóng rút và hạt sỏi lăn cho bối cảnh bờ biển tự dựng.",
+      "films": [
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Thêm stereo và vòng ambience nếu thực tế cảnh cần, giữ riêng khỏi sóng táp mạn.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT807.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT807.json",
+      "render_seconds": 0.464,
+      "batch": 14,
+      "preview_sha256": "7ee0eaf655f3b9f5644731f37582b7c569c659b58c92b624a25283c13a5abda8"
+    },
+    {
+      "id": "AT808",
+      "name": "Ba xung sonar khảo sát",
+      "category": "effects",
+      "function": "Ba xung quét theo nhịp và các phản âm giả lập, không phải bản ghi sonar.",
+      "films": [
+        "Merchant Royal",
+        "El Juncal",
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/technology/sonar/"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Cân tần số và mức mix dưới lời dẫn; không tái hiện thiết bị khảo sát thật.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT808.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT808.json",
+      "render_seconds": 0.116,
+      "batch": 14,
+      "preview_sha256": "895300789dbab8258bb4fbe95cdc8d6ffec9179fb224f7b4465460c2d0f25fa0"
+    },
+    {
+      "id": "AT809",
+      "name": "Động cơ chân vịt ROV",
+      "category": "effects",
+      "function": "Một lượt tăng tốc và giảm tải của động cơ ROV minh họa.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tách hai lớp motor/thân và thử fade chồng trên cảnh động.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT809.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT809.json",
+      "render_seconds": 0.099,
+      "batch": 14,
+      "preview_sha256": "a58be17488d877f89678afb189eee089221df87e8dc3756605bf0d20f68eb982"
+    },
+    {
+      "id": "AT810",
+      "name": "Tiếng bùn trượt đáy biển",
+      "category": "effects",
+      "function": "Tiếng trượt bùn dạng một sự kiện có hạt vỡ, thay vì ambience trầm liên tục.",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "El Juncal"
+      ],
+      "sources": [
+        "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+        "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/"
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "Tái phối âm khi có chuyển động mesh và shot âm thanh song song.",
+      "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT810.png",
+      "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT810.json",
+      "render_seconds": 0.135,
+      "batch": 14,
+      "preview_sha256": "ddec4d05484e474ed44d1ed7f8c90195874099852df5eb706a6101e1ebc1e8f9"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "AT809",
+  "name": "Động cơ chân vịt ROV",
+  "category": "effects",
+  "function": "Một lượt tăng tốc và giảm tải của động cơ ROV minh họa.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "El Juncal"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+    "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/"
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Tách hai lớp motor/thân và thử fade chồng trên cảnh động.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT809.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT809.json",
+  "render_seconds": 0.099,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT809.wav",
+    "duration_seconds": 3.5,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "4ef634cde1c394b7e1209257f895b8af02104e02095cbee76f5905468f6fdd61"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -13.41,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}

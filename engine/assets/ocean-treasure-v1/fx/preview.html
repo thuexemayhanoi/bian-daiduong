@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Ocean Treasure V1 – Cine3D effects previews</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#0a111e;color:#d9edff;font:14px system-ui,sans-serif}
+  #head{background:#122132;padding:12px 17px;margin:0;height:46px;font-size:16px;font-weight:630;letter-spacing:.2px}
+  #panels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:7px;background:#0a111e}
+  canvas{width:100%;height:auto;display:block}
+  p{margin:0;background:#122132;padding:6px 8px;color:#8baccc;text-align:center}
+</style>
+<script type="importmap">{"imports":{"three":"/three.module.js"}}</script>
+<header id="head">Ocean Treasure V1</header><main id="panels"></main>
+<script type="module">
+import * as THREE from 'three';
+import { buildTreasureVFX, descriptors } from './visual.mjs';
+const w=320,h=222,aspect=w/h, vp=document.querySelector('#panels');
+const key=new URLSearchParams(location.search).get('id');
+const start=performance.now();
+try{
+ const fx=buildTreasureVFX(key);
+ const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:false,powerPreference:'low-power'});
+ renderer.setSize(w,h,false);renderer.setPixelRatio(1);
+ renderer.setClearColor(fx.background);
+ renderer.outputColorSpace=THREE.SRGBColorSpace;
+ renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
+ const scene=new THREE.Scene();scene.background=fx.background;scene.add(fx.group);
+ scene.fog=new THREE.FogExp2(fx.background,.063);
+ scene.add(new THREE.HemisphereLight('#bbdefd','#775b4d',2.1));
+ const sun=new THREE.DirectionalLight('#fff3d3',2.7);sun.position.set(1.3,5.4,4.1);scene.add(sun);
+ const fill=new THREE.DirectionalLight('#92dbff',1.45);fill.position.set(-4,3,-2);scene.add(fill);
+ const camera=new THREE.PerspectiveCamera(43,aspect,.04,40);
+ camera.position.fromArray(fx.camera.position);camera.lookAt(...fx.camera.target);
+ if(key==='AT817'){camera.position.set(2.1,5.9,4.5);camera.lookAt(0,0,0);}
+ if(key==='AT819'){camera.position.set(0,2.3,6.55);camera.lookAt(0,.75,0);}
+ document.querySelector('#head').textContent=`${key}   /   ${descriptors[key].name}   ·   CGI MINH HỌA / V1`;
+ function state(t){
+   fx.update(t);
+   const snap=[];let vertices=0;
+   fx.group.traverse(o=>{snap.push(o.position.toArray(),o.scale.toArray(),o.rotation.toArray().slice(0,3));if(o.isMesh){const a=o.geometry.attributes.position.array;if(a.some(v=>!Number.isFinite(v)))throw Error('Nonfinite mesh');vertices+=a.length/3;}});
+   const nums=snap.flat();if(nums.some(v=>!Number.isFinite(v)))throw Error('Nonfinite motion state');
+   return [nums,vertices];}
+ const phases=[.42,1.06,1.91];const first=state(phases[0]);const frames=[];const framesMetrics=[];const bgRenderer=new THREE.WebGLRenderer({preserveDrawingBuffer:true});bgRenderer.setSize(w,h,false);bgRenderer.setClearColor(fx.background);bgRenderer.render(new THREE.Scene(),camera);
+ const ref = new Uint8Array(w*h*4);bgRenderer.getContext().readPixels(0,0,w,h,bgRenderer.getContext().RGBA,bgRenderer.getContext().UNSIGNED_BYTE,ref);bgRenderer.dispose();
+ const diff=(a,b,threshold)=>{let sum=0;for(let p=0;p<a.length;p+=4){if(Math.abs(a[p]-b[p])+Math.abs(a[p+1]-b[p+1])+Math.abs(a[p+2]-b[p+2])>threshold)sum++;}return sum/(w*h);};
+ for(const t of phases){
+  state(t);
+  renderer.render(scene,camera);
+  const c=document.createElement('canvas');c.width=w;c.height=h;
+  c.getContext('2d').drawImage(renderer.domElement,0,0);
+  const holder=document.createElement('div'),label=document.createElement('p');label.textContent=`t = ${t.toFixed(2)} s`;holder.append(c,label);vp.append(holder);
+  const gl=renderer.getContext(),data=new Uint8Array(w*h*4);
+  gl.readPixels(0,0,w,h,gl.RGBA,gl.UNSIGNED_BYTE,data);
+  if(gl.getError()!==gl.NO_ERROR)throw Error('WebGL draw error');
+  frames.push(data);
+  framesMetrics.push({time:t,occupied_fraction:+diff(data,ref,21).toFixed(4),draw_calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
+ }
+ const repeat=state(phases[0]);if(first[0].some((v,i)=>Math.abs(v-repeat[0][i])>1e-10))throw Error('Update not seek-independent');
+ renderer.render(scene,camera);const pixels=new Uint8Array(w*h*4),gl=renderer.getContext();
+ gl.readPixels(0,0,w,h,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
+ const stable=diff(pixels,frames[0],2);
+ const motion=Math.max(diff(frames[0],frames[1],13),diff(frames[1],frames[2],13),diff(frames[0],frames[2],13));
+ if(motion<.0015||stable>.004||framesMetrics.some(x=>x.draw_calls<1||x.occupied_fraction<.04))throw Error('Preview signal failed: '+JSON.stringify({stable,motion,framesMetrics}));
+ globalThis.PREVIEW_READY={id:key,name:descriptors[key].name,action:descriptors[key].action,width:w,height:h,vertices:first[1],motion_fraction:+motion.toFixed(4),repeat_fraction:stable,webgl:gl.getParameter(gl.VERSION),renderer:gl.getExtension('WEBGL_debug_renderer_info')?gl.getParameter(gl.getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL):'unknown',frames:framesMetrics,scene_seconds:+((performance.now()-start)/1000).toFixed(3)};
+ renderer.dispose();
+}catch(error){globalThis.PREVIEW_ERROR=String(error);console.error(error);}
+</script>

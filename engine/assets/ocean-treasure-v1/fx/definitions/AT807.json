@@ -1,0 +1,41 @@
+{
+  "id": "AT807",
+  "name": "Sóng rút trên sỏi",
+  "category": "effects",
+  "function": "Lớp sóng rút và hạt sỏi lăn cho bối cảnh bờ biển tự dựng.",
+  "films": [
+    "La Buse",
+    "El Juncal",
+    "Blackbeard"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Thêm stereo và vòng ambience nếu thực tế cảnh cần, giữ riêng khỏi sóng táp mạn.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT807.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT807.json",
+  "render_seconds": 0.464,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT807.wav",
+    "duration_seconds": 4.3,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "b0ca4464f3d5c99822397ea99dd5bd41512d17d0a23ddd174191d829ebda5ca6"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -17.54,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "AT803",
+  "name": "Chuông boong tàu bằng đồng",
+  "category": "effects",
+  "function": "Hai tiếng chuông boong gốc với dãy cộng hưởng kim loại không điều hòa.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "La Buse",
+    "El Juncal",
+    "Blackbeard"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+    "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://www.rmg.co.uk/collections/objects/rmgc-object-18053"
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Nghe trong cảnh, lớp cộng hưởng sau tiếng gõ còn mang chất tổng hợp.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT803.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT803.json",
+  "render_seconds": 0.154,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT803.wav",
+    "duration_seconds": 4.4,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "3f8bdbd69099f52d841f6b46e74ff928de89f9de27cd101f7f869bff4066890e"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -15.3,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}

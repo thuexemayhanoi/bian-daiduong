@@ -1,0 +1,342 @@
+[
+  {
+    "id": "AT811",
+    "name": "Quét laser ROV trên đáy biển",
+    "action": "Quét mặt cắt địa hình minh họa bằng một mặt phẳng mỏng và đường xung.",
+    "width": 320,
+    "height": 222,
+    "vertices": 2371,
+    "motion_fraction": 0.3023,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.6072,
+        "draw_calls": 27,
+        "triangles": 968
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.6066,
+        "draw_calls": 27,
+        "triangles": 968
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.6192,
+        "draw_calls": 27,
+        "triangles": 968
+      }
+    ],
+    "scene_seconds": 0.255,
+    "render_seconds": 0.404
+  },
+  {
+    "id": "AT812",
+    "name": "Bụi bùn khi chạm đáy",
+    "action": "Nở bụi bùn từ điểm va chạm rồi loãng dần, có vòng lan theo nền.",
+    "width": 320,
+    "height": 222,
+    "vertices": 21613,
+    "motion_fraction": 0.1081,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5164,
+        "draw_calls": 96,
+        "triangles": 8144
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5163,
+        "draw_calls": 96,
+        "triangles": 8144
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5163,
+        "draw_calls": 96,
+        "triangles": 8144
+      }
+    ],
+    "scene_seconds": 0.154,
+    "render_seconds": 0.233
+  },
+  {
+    "id": "AT813",
+    "name": "Dải bọt tách mũi tàu",
+    "action": "Hai dải bọt có nhịp chảy tách sang hai bên khi mũi tàu lướt.",
+    "width": 320,
+    "height": 222,
+    "vertices": 18817,
+    "motion_fraction": 0.0445,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 78,
+        "triangles": 5998
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 75,
+        "triangles": 5758
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 78,
+        "triangles": 5998
+      }
+    ],
+    "scene_seconds": 0.293,
+    "render_seconds": 0.463
+  },
+  {
+    "id": "AT814",
+    "name": "Túi khí thoát từ xác tàu",
+    "action": "Chuỗi bọt lớn nổi từ khe ván và tách thành bọt con.",
+    "width": 320,
+    "height": 222,
+    "vertices": 7431,
+    "motion_fraction": 0.053,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.536,
+        "draw_calls": 48,
+        "triangles": 11304
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5376,
+        "draw_calls": 48,
+        "triangles": 11304
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5325,
+        "draw_calls": 48,
+        "triangles": 11304
+      }
+    ],
+    "scene_seconds": 0.159,
+    "render_seconds": 0.23
+  },
+  {
+    "id": "AT815",
+    "name": "Ánh vàng bắt đèn trên kho báu",
+    "action": "Vệt lóe ngắn quét trên các cạnh kim loại, dùng để lộ kho báu CGI.",
+    "width": 320,
+    "height": 222,
+    "vertices": 1834,
+    "motion_fraction": 0.0102,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 79,
+        "triangles": 1234
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 79,
+        "triangles": 1234
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 79,
+        "triangles": 1234
+      }
+    ],
+    "scene_seconds": 0.133,
+    "render_seconds": 0.253
+  },
+  {
+    "id": "AT816",
+    "name": "Quầng đèn lồng chập chờn",
+    "action": "Nguồn sáng cục bộ, ngọn lửa, quầng trượt và muội đèn trong không khí.",
+    "width": 320,
+    "height": 222,
+    "vertices": 6893,
+    "motion_fraction": 0.0256,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5199,
+        "draw_calls": 38,
+        "triangles": 2676
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.52,
+        "draw_calls": 38,
+        "triangles": 2676
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5197,
+        "draw_calls": 38,
+        "triangles": 2676
+      }
+    ],
+    "scene_seconds": 0.155,
+    "render_seconds": 0.227
+  },
+  {
+    "id": "AT817",
+    "name": "Mặt sóng âm minh họa",
+    "action": "Vòng xung lan và đánh dấu tiếp xúc, không dùng để chỉ vị trí thực.",
+    "width": 320,
+    "height": 222,
+    "vertices": 2649,
+    "motion_fraction": 0.1329,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.8306,
+        "draw_calls": 22,
+        "triangles": 3548
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.8306,
+        "draw_calls": 22,
+        "triangles": 3548
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.8306,
+        "draw_calls": 22,
+        "triangles": 3548
+      }
+    ],
+    "scene_seconds": 0.12,
+    "render_seconds": 0.187
+  },
+  {
+    "id": "AT818",
+    "name": "Mảnh trầm tích khi vệ sinh hiện vật",
+    "action": "Các mảnh bám nhỏ tách khỏi hiện vật khi mô phỏng thao tác làm sạch.",
+    "width": 320,
+    "height": 222,
+    "vertices": 1663,
+    "motion_fraction": 0.0287,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5233,
+        "draw_calls": 68,
+        "triangles": 1644
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5232,
+        "draw_calls": 68,
+        "triangles": 1644
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5254,
+        "draw_calls": 68,
+        "triangles": 1644
+      }
+    ],
+    "scene_seconds": 0.156,
+    "render_seconds": 0.236
+  },
+  {
+    "id": "AT819",
+    "name": "Vệt mực loang hòa vào nước biển",
+    "action": "Chuyển cảnh bằng mặt phẳng có shader khuếch tán, không phải ảnh tư liệu.",
+    "width": 320,
+    "height": 222,
+    "vertices": 1366,
+    "motion_fraction": 0.0765,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5105,
+        "draw_calls": 14,
+        "triangles": 498
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5215,
+        "draw_calls": 14,
+        "triangles": 498
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.524,
+        "draw_calls": 14,
+        "triangles": 498
+      }
+    ],
+    "scene_seconds": 0.145,
+    "render_seconds": 0.281
+  },
+  {
+    "id": "AT820",
+    "name": "Ván mục đổ và phân mảnh",
+    "action": "Các mảnh ván tách và lật khỏi liên kết khi công trình gỗ hư sập.",
+    "width": 320,
+    "height": 222,
+    "vertices": 522,
+    "motion_fraction": 0.0497,
+    "repeat_fraction": 0,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "frames": [
+      {
+        "time": 0.42,
+        "occupied_fraction": 0.5167,
+        "draw_calls": 20,
+        "triangles": 292
+      },
+      {
+        "time": 1.06,
+        "occupied_fraction": 0.5166,
+        "draw_calls": 20,
+        "triangles": 292
+      },
+      {
+        "time": 1.91,
+        "occupied_fraction": 0.5166,
+        "draw_calls": 20,
+        "triangles": 292
+      }
+    ],
+    "scene_seconds": 0.104,
+    "render_seconds": 0.174
+  }
+]

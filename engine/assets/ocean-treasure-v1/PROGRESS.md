@@ -170,3 +170,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - DH813 · Từ Martinique đến Beaufort · DRAFT PASS (3/10) · [Preview](graphics/previews/DH813.png) · 0.288 s
 - DH814 · Hai tên của một con tàu · DRAFT PASS (3/10) · [Preview](graphics/previews/DH814.png) · 0.279 s
 - DH815 · Chuông đồng và vật chứng · DRAFT PASS (3/10) · [Preview](graphics/previews/DH815.png) · 0.296 s
+
+## Lô 14/15
+
+- AT801 · Dây thừng căng rít · DRAFT PASS (3/10) · [Preview](fx/previews/AT801.png) · 0.371 s
+- AT802 · Ván gỗ chịu tải · DRAFT PASS (3/10) · [Preview](fx/previews/AT802.png) · 0.157 s
+- AT803 · Chuông boong tàu bằng đồng · DRAFT PASS (3/10) · [Preview](fx/previews/AT803.png) · 0.154 s
+- AT804 · Khóa rương bật · DRAFT PASS (3/10) · [Preview](fx/previews/AT804.png) · 0.125 s
+- AT805 · Đồng xu rơi rải · DRAFT PASS (3/10) · [Preview](fx/previews/AT805.png) · 0.231 s
+- AT806 · Sóng táp mạn tàu · DRAFT PASS (3/10) · [Preview](fx/previews/AT806.png) · 0.147 s
+- AT807 · Sóng rút trên sỏi · DRAFT PASS (3/10) · [Preview](fx/previews/AT807.png) · 0.464 s
+- AT808 · Ba xung sonar khảo sát · DRAFT PASS (3/10) · [Preview](fx/previews/AT808.png) · 0.116 s
+- AT809 · Động cơ chân vịt ROV · DRAFT PASS (3/10) · [Preview](fx/previews/AT809.png) · 0.099 s
+- AT810 · Tiếng bùn trượt đáy biển · DRAFT PASS (3/10) · [Preview](fx/previews/AT810.png) · 0.135 s

@@ -1,0 +1,42 @@
+{
+  "id": "AT804",
+  "name": "Khóa rương bật",
+  "category": "effects",
+  "function": "Chuỗi ma sát, lách cách và đóng chốt cho cảnh mở rương CGI.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "La Buse",
+    "Blackbeard"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Tách stem thao tác và khóa, khớp frame chủ lực khi có animatic.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT804.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT804.json",
+  "render_seconds": 0.125,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT804.wav",
+    "duration_seconds": 1.25,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "8fd67b19f767823496d5125d40220f17350b7a2a504410dd0f70a223d45a1144"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -25.17,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}

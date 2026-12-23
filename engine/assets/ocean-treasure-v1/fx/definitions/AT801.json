@@ -1,0 +1,41 @@
+{
+  "id": "AT801",
+  "name": "Dây thừng căng rít",
+  "category": "effects",
+  "function": "Trợ âm cho thao tác kéo dây dưới tải, nhiều nhịp cọ sát.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "El Juncal"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba."
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Một vài lớp sợi tổng hợp còn đơn giản; nghe trên loa điện thoại và tinh chỉnh transient.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT801.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT801.json",
+  "render_seconds": 0.371,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT801.wav",
+    "duration_seconds": 3.1,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "65669ded824fa3a72b19bf8372f73652bd84e7002fd2a862c6cde0c177e694db"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -18.14,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "AT810",
+  "name": "Tiếng bùn trượt đáy biển",
+  "category": "effects",
+  "function": "Tiếng trượt bùn dạng một sự kiện có hạt vỡ, thay vì ambience trầm liên tục.",
+  "films": [
+    "Merchant Royal",
+    "Flor de la Mar",
+    "El Juncal"
+  ],
+  "sources": [
+    "Tự tạo bằng tổng hợp procedural, không dùng ghi âm, ảnh hay mô hình bên thứ ba.",
+    "Tham chiếu nguyên lý/hiện vật tương tự, không sao chép media và không quy thuộc cho tàu cụ thể: https://oceanexplorer.noaa.gov/ocean-fact/rov/"
+  ],
+  "status": "DRAFT PASS",
+  "qa": 3,
+  "upgrade": "Tái phối âm khi có chuyển động mesh và shot âm thanh song song.",
+  "preview": "engine/assets/ocean-treasure-v1/fx/previews/AT810.png",
+  "definition": "engine/assets/ocean-treasure-v1/fx/definitions/AT810.json",
+  "render_seconds": 0.135,
+  "media_kind": "âm thanh tổng hợp",
+  "classification": "Sáng tác minh họa; không phải hiện vật/hình ảnh khảo cổ hay bản ghi thực địa.",
+  "runtime": {
+    "type": "wav",
+    "path": "engine/assets/ocean-treasure-v1/fx/audio/AT810.wav",
+    "duration_seconds": 3.4,
+    "sample_rate": 32000,
+    "channels": 1,
+    "sha256": "086331b7d4a311aaa6251152a4150c9e6630f5f74ed9fd06bbba2e3559e6d7f7"
+  },
+  "checks": {
+    "hình thể / tỷ lệ / vật liệu / màu / ánh sáng / camera / chuyển động": "không áp dụng cho âm thanh",
+    "tín hiệu": {
+      "decoder": "FFmpeg giải mã đầy đủ PASS",
+      "RMS_dBFS": -16.1,
+      "peak_dBFS": -1.78
+    },
+    "ổn định": "Sóng có thể tái sinh xác định; không clip hoặc dính DC ở đầu/cuối.",
+    "tích hợp": "WAV PCM phù hợp nhập FFmpeg; chưa phối mix trong phim.",
+    "nghe duyệt": "NOT TESTED — no monitored playback in renderer"
+  }
+}
