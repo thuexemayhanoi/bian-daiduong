@@ -1,0 +1,34 @@
+{
+  "id": "BC814",
+  "meshes": 47,
+  "triangles": 4616,
+  "bounds_scene_units": [
+    24,
+    0.8488642525672914,
+    19
+  ],
+  "viewPixels": [
+    {
+      "area": 7382,
+      "clipped": 0
+    },
+    {
+      "area": 8084,
+      "clipped": 0
+    },
+    {
+      "area": 14529,
+      "clipped": 0
+    }
+  ],
+  "motion": "3 poses sampled (no continuous animation QA)",
+  "engine": "Three scene graph / Cine3D sandbox",
+  "availableLookKeys": 5,
+  "milliseconds": 61.59999999997672,
+  "preview": "engine/assets/ocean-treasure-v1/previews/BC814.jpg",
+  "evidence": "engine/assets/ocean-treasure-v1/evidence/BC814.json",
+  "render_seconds": 0.103,
+  "qa": 3,
+  "status": "DRAFT PASS",
+  "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved."
+}

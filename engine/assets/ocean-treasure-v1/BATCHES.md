@@ -131,3 +131,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - BC803 · Khoang hàng cắt vách có sườn lộ · DRAFT PASS (3/10) · [Preview](previews/BC803.jpg) · 0.159 s
 - BC804 · Phòng lưu hồ sơ cứu hộ giả định · DRAFT PASS (3/10) · [Preview](previews/BC804.jpg) · 0.089 s
 - BC805 · Bến thương cảng cửa sông kiểu Melaka · DRAFT PASS (3/10) · [Preview](previews/BC805.jpg) · 0.100 s
+
+## Lô 11/15
+
+- BC806 · Luồng sâu bao quanh bãi cạn · DRAFT PASS (3/10) · [Preview](previews/BC806.jpg) · 0.109 s
+- BC807 · Sàn chuyển hàng có giàn gỗ · DRAFT PASS (3/10) · [Preview](previews/BC807.jpg) · 0.092 s
+- BC808 · Nền cát san hô vỡ và gỗ phân tán · DRAFT PASS (3/10) · [Preview](previews/BC808.jpg) · 0.115 s
+- BC809 · Bờ đá núi lửa minh họa Réunion · DRAFT PASS (3/10) · [Preview](previews/BC809.jpg) · 0.099 s
+- BC810 · Hốc đá truyền thuyết vô danh · DRAFT PASS (3/10) · [Preview](previews/BC810.jpg) · 0.119 s
+- BC811 · Phòng đọc tư liệu La Buse · DRAFT PASS (3/10) · [Preview](previews/BC811.jpg) · 0.098 s
+- BC812 · Sân làng ven biển minh họa Réunion · DRAFT PASS (3/10) · [Preview](previews/BC812.jpg) · 0.119 s
+- BC813 · Sóng giông Campeche minh họa · DRAFT PASS (3/10) · [Preview](previews/BC813.jpg) · 0.114 s
+- BC814 · Đáy trầm tích có lưới khảo sát · DRAFT PASS (3/10) · [Preview](previews/BC814.jpg) · 0.103 s
+- BC815 · Rìa rừng ngập mặn Campeche minh họa · DRAFT PASS (3/10) · [Preview](previews/BC815.jpg) · 0.112 s
