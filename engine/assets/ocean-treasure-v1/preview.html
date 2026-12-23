@@ -1,0 +1,45 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Treasure draft preview</title>
+<style>body{margin:0;background:#142831;color:#ffedce;font:16px system-ui}header{padding:8px 14px}strong{font-size:22px}small{display:block;color:#c1d3d7}article{display:inline-block;width:33.333%}article canvas{width:100%;display:block}p{margin:4px 10px}</style>
+<header><strong id="title"></strong><small>DRAFT · CGI MINH HỌA · Không phải footage hoặc hiện vật đã tìm thấy</small></header><main></main>
+<script type="importmap">{"imports":{"three":"/three/three.module.js","three/addons/":"/three-addons/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {buildTreasureAsset} from './index.mjs';
+import {LOOKS} from '../../cine3d/engine/looks.js';
+let renderer;
+window.renderAsset=async row=>{
+ const before=performance.now(); const {root,applyPose}=await buildTreasureAsset(THREE,row);
+ const scene=new THREE.Scene(); scene.background=new THREE.Color('#142e3d');
+ const wrap=new THREE.Group(); scene.add(wrap); wrap.add(root);
+ const preset=LOOKS?.studio || LOOKS?.reef || {};
+ const hemi=new THREE.HemisphereLight('#d8f4ff','#70564c',1.7);
+ const a=new THREE.DirectionalLight('#ffe2bc',2.7),b=new THREE.DirectionalLight('#8bcbff',2.2);
+ a.position.set(5,8,4);b.position.set(-4,3,-5);scene.add(hemi,a,b);
+ root.updateMatrixWorld(true);
+ const box=new THREE.Box3().setFromObject(root),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3()),max=Math.max(size.x,size.y,size.z);
+ if(!Number.isFinite(max)||max<=0||!Number.isFinite(center.length()))throw Error('Invalid geometry bounds');
+ let meshes=0,triangles=0;
+ root.traverse(o=>{if(o.isMesh){if(!o.material)throw Error('Missing material');const g=o.geometry,p=g?.attributes.position;if(!p||!p.count||!Array.from(p.array).every(Number.isFinite))throw Error('Invalid vertex data'); meshes++;triangles+=(g.index?.count??p.count)/3*(o.isInstancedMesh?o.count:1);}});
+ if(meshes===0||triangles<4)throw Error('Empty mesh group');
+ wrap.scale.setScalar(2.2/max);wrap.position.copy(center).multiplyScalar(-2.2/max);
+ if(!renderer){renderer=new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});renderer.setSize(300,228);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;}
+ const main=document.querySelector('main');main.replaceChildren();
+ document.querySelector('#title').textContent=row.id+' · '+row.name;
+ const shots=[[.69,.43,'Góc chính'],[2.32,.48,'Góc đối diện'],[-.82,1.08,applyPose?'Góc cao / tư thế thử':'Góc cao']];
+ const hist=[];
+ for(let i=0;i<3;i++){
+   if(applyPose)applyPose(i*.65);
+   const [turn,up,label]=shots[i],cam=new THREE.PerspectiveCamera(39,300/228,.05,60);
+   cam.position.set(Math.sin(turn)*Math.cos(up),Math.sin(up),Math.cos(turn)*Math.cos(up)).multiplyScalar(4.97);
+   cam.lookAt(0,0,0); renderer.render(scene,cam);
+   if(renderer.getContext().isContextLost())throw Error('WebGL context lost');
+   const canvas=document.createElement('canvas');canvas.width=300;canvas.height=228;const ctx=canvas.getContext('2d');ctx.drawImage(renderer.domElement,0,0);
+   const pixels=ctx.getImageData(0,0,300,228).data,ref=pixels.slice(0,3);let area=0,clipped=0;
+   for(let j=0;j<pixels.length;j+=4)if(Math.abs(pixels[j]-ref[0])+Math.abs(pixels[j+1]-ref[1])+Math.abs(pixels[j+2]-ref[2])>17){area++;const x=(j/4)%300,y=Math.floor(j/4/300);if(x<=1||x>=298||y<=1||y>=226)clipped++;}
+   hist.push({area,clipped});
+   const ar=document.createElement('article'),p=document.createElement('p');p.textContent=label;ar.append(canvas,p);main.append(ar);
+ }
+ root.traverse(o=>{if(o.isMesh){o.geometry.dispose();[o.material].flat().forEach(m=>m?.dispose());}});
+ return {id:row.id, meshes,triangles:+triangles.toFixed(0),bounds_scene_units:size.toArray(),viewPixels:hist,motion:applyPose?'3 poses sampled (no continuous animation QA)':'N/A · static model',engine:'Three scene graph / Cine3D sandbox',availableLookKeys:Object.keys(LOOKS??{}).length,milliseconds:performance.now()-before};
+};
+</script></body></html>

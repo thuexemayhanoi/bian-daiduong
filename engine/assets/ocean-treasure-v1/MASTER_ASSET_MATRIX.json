@@ -1,0 +1,549 @@
+{
+  "pack": "OCEAN TREASURE ASSET PACK V1",
+  "base_sha": "1120a1e6d7acd09821d3264b0e547e8eba8e18cb",
+  "expected_per_category": {
+    "ships": 15,
+    "treasure": 25,
+    "props": 25,
+    "characters": 15,
+    "survey": 15,
+    "environments": 20,
+    "graphics": 15,
+    "effects": 20
+  },
+  "assets": [
+    {
+      "id": "PT801",
+      "name": "Merchant Royal | tàu buôn Anh đầu thế kỷ XVII",
+      "category": "ships",
+      "function": "Minh họa thân thấp, boong hàng và ba cột buồm lúc hành trình; mẫu tàu buôn gợi thời kỳ, không phải bản vẽ con tàu gốc.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://catalog.library.tamu.edu/Record/in00004340501",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Đối chiếu hình tàu buôn Anh trong sưu tập; tách buồm có LOD, thêm vân sồi theo chiều thớ.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Tư liệu 1641 xác nhận câu chuyện đắm tàu đương thời; Stockholm chỉ tham khảo kỹ thuật đóng tàu.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 464,
+      "triangles": 22796,
+      "bounds_scene_units": [
+        45.8288298394353,
+        25.398977011988062,
+        12.603227316152893
+      ],
+      "viewPixels": [
+        {
+          "area": 3799,
+          "clipped": 0
+        },
+        {
+          "area": 3685,
+          "clipped": 0
+        },
+        {
+          "area": 3220,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 341.0999999999767,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT801.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT801.json",
+      "render_seconds": 0.399,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "5f21506e48fa71385f3ce248d72592ae4207f2b2aad85ed0b1dae31c4f7d1cd6"
+    },
+    {
+      "id": "PT802",
+      "name": "Mặt cắt hầm hàng tàu buôn",
+      "category": "ships",
+      "function": "Cắt một mạn để thấy khung sườn, tầng sàn, thùng và kiện khi kể về vận tải hàng; không dựng manifest thật.",
+      "films": [
+        "Merchant Royal",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://catalog.library.tamu.edu/Record/in00004340501",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Bổ sung sườn gỗ và thuyết minh vị trí hàng; kiểm nghiêng và cận cảnh bó khung.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "CGI giải thích, không phải mặt cắt tàu riêng lẻ.",
+      "animated": false,
+      "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 432,
+      "triangles": 17312,
+      "bounds_scene_units": [
+        29.116000175476074,
+        6.630274400186899,
+        11.599507815582365
+      ],
+      "viewPixels": [
+        {
+          "area": 4678,
+          "clipped": 0
+        },
+        {
+          "area": 4064,
+          "clipped": 0
+        },
+        {
+          "area": 6160,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 129.19999999995343,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT802.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT802.json",
+      "render_seconds": 0.17,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "a246747e34581746fa7b100692154dff3e6cdef2aac83589458e1ec10c05e3de"
+    },
+    {
+      "id": "PT803",
+      "name": "Merchant Royal | hư hỏng giả định trong bão",
+      "category": "ships",
+      "function": "Dùng thân PT801 nhưng mất mảng ván và gãy cột giữa để mô tả tình huống nguy hiểm giả định.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        "https://catalog.library.tamu.edu/Record/in00004340501",
+        "https://faq.vasamuseet.se/category/45/article/1273?lang=en"
+      ],
+      "upgrade": "Thêm mép ván tưa, kiểm va chạm mast-gãy/mạn và dựng nhãn GIẢ ĐỊNH trên cảnh.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Không xác nhận trình tự hư hỏng, niên đại hiện vật hay hiện trường.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 430,
+      "triangles": 20240,
+      "bounds_scene_units": [
+        45.8288298394353,
+        19.00064444543999,
+        12.4217338774001
+      ],
+      "viewPixels": [
+        {
+          "area": 3002,
+          "clipped": 0
+        },
+        {
+          "area": 3007,
+          "clipped": 0
+        },
+        {
+          "area": 3054,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 108.70000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT803.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT803.json",
+      "render_seconds": 0.153,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "b053678bdaccd916a1f25dc996aa047c90b234f1958cb8b0fe9cee46c748efe9"
+    },
+    {
+      "id": "PT804",
+      "name": "Flor de la Mar | nau Bồ Đào Nha",
+      "category": "ships",
+      "function": "Silhouette nau thân bè, đuôi nhiều tầng, buồm vuông và buồm tam giác; ứng dụng cảnh hải trình lịch sử.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "So sơ đồ/mô hình bảo tàng từ nhiều góc; kiểm số tầng, rig buồm, trang trí mũi.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Bảo tàng trưng mô hình; CGI này không sao chép mô hình hoặc khẳng định kích thước.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 441,
+      "triangles": 20070,
+      "bounds_scene_units": [
+        51.808048268668266,
+        35.42416539523959,
+        18.76395544095734
+      ],
+      "viewPixels": [
+        {
+          "area": 4698,
+          "clipped": 0
+        },
+        {
+          "area": 4508,
+          "clipped": 0
+        },
+        {
+          "area": 3971,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 100.60000000009313,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT804.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT804.json",
+      "render_seconds": 0.145,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "48b29902f8793151e5978965e0d286a87a4c25ae39a9717e0a9260c7b9ce0fb8"
+    },
+    {
+      "id": "PT805",
+      "name": "Flor de la Mar | mảng đuôi xác tàu giả định",
+      "category": "ships",
+      "function": "Đuôi nau với mạn không liên tục, sườn hở và ván rời; chỉ làm nền giả thiết đáy biển.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+        "https://faq.vasamuseet.se/category/45/article/1273?lang=en"
+      ],
+      "upgrade": "Thêm hoa văn gãy, lớp trầm tích và tiếp xúc mặt đáy; giữ nhãn GIẢ ĐỊNH.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Không minh họa vị trí, hình dạng hoặc tình trạng xác tàu đã xác minh.",
+      "animated": false,
+      "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 260,
+      "triangles": 10084,
+      "bounds_scene_units": [
+        32.848584477374565,
+        16.498879901107575,
+        23.318452058209267
+      ],
+      "viewPixels": [
+        {
+          "area": 5504,
+          "clipped": 0
+        },
+        {
+          "area": 4249,
+          "clipped": 0
+        },
+        {
+          "area": 7067,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 94.19999999995343,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT805.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT805.json",
+      "render_seconds": 0.132,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "ae78e68ea9511b3930153f7b5ee9c5ece54727dac556aa21eb4155f8bb4d2ea9"
+    },
+    {
+      "id": "PT806",
+      "name": "Caravela minh họa đoàn tàu Bồ Đào Nha",
+      "category": "ships",
+      "function": "Thân hẹp và nhẹ hơn nau, hai bộ buồm tam giác và một mast vuông; tạo silhouette tàu đi kèm mang tính minh họa.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Đối chiếu model caravela cấp bảo tàng, chỉnh rig theo thời kỳ và tái dùng mô-đun sườn.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Mẫu phân loại minh họa; không khẳng định cấu hình hoặc con tàu này có tên trong đoàn.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 434,
+      "triangles": 19852,
+      "bounds_scene_units": [
+        36.482076419069045,
+        22.123830325632678,
+        10.420462551416797
+      ],
+      "viewPixels": [
+        {
+          "area": 4434,
+          "clipped": 0
+        },
+        {
+          "area": 4168,
+          "clipped": 0
+        },
+        {
+          "area": 3421,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 110.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT806.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT806.json",
+      "render_seconds": 0.151,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "123acc9c79f6a44cb6fde4410cbad3b4851253e540fb10dcc631cbe47eee72b2"
+    },
+    {
+      "id": "PT807",
+      "name": "Nossa Senhora do Cabo | bố cục tàu hàng đại dương",
+      "category": "ships",
+      "function": "Thân tròn, buồm vuông ba cột và boong đuôi rộng để kể vụ bắt tàu 1721 mà không tái hiện đấu đánh.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Chỉnh sườn và phần stern theo tài liệu Gelderland nếu đủ nguồn; giữ khoảng trống khung chữ.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Nguồn di sản xác nhận lịch sử đổi tên/bắt tàu; kích thước và diện mạo CGI là ước lệ.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 461,
+      "triangles": 22604,
+      "bounds_scene_units": [
+        57.60791195626744,
+        32.242925036791284,
+        17.737294144550198
+      ],
+      "viewPixels": [
+        {
+          "area": 4141,
+          "clipped": 0
+        },
+        {
+          "area": 4010,
+          "clipped": 0
+        },
+        {
+          "area": 3558,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 87.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT807.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT807.json",
+      "render_seconds": 0.13,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "23bcbf9b62a1ff71090a7fda1d4de2ecf6e247a163b43a7a70f0ab823db315a2"
+    },
+    {
+      "id": "PT808",
+      "name": "Tàu hai cột kiểu snow | hải tặc Ấn Độ Dương",
+      "category": "ships",
+      "function": "Mẫu ra khơi nhỏ, thon và gaff phía sau; silhouette để đối chiếu tàu hàng chở hàng lớn.",
+      "films": [
+        "La Buse"
+      ],
+      "sources": [
+        "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+      ],
+      "upgrade": "Đối chiếu rig tàu snow cùng thời; thêm chi tiết buồm, không thêm vũ khí hoạt động.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Minh họa kiểu hình, không phải tàu La Buse được khảo cổ xác nhận; sloop bảo tàng chỉ so sánh dáng thân.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 426,
+      "triangles": 19676,
+      "bounds_scene_units": [
+        30.56235027075651,
+        19.552340840863376,
+        8.045149430342958
+      ],
+      "viewPixels": [
+        {
+          "area": 4556,
+          "clipped": 0
+        },
+        {
+          "area": 4203,
+          "clipped": 0
+        },
+        {
+          "area": 3241,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 249.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT808.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT808.json",
+      "render_seconds": 0.306,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "97d6bb16624ec619e7968e6e0eae70ab4c4ebc2cd10c7f7ceebb9d00562741b8"
+    },
+    {
+      "id": "PT809",
+      "name": "Xuồng gỗ đón người và hàng",
+      "category": "ships",
+      "function": "Xuồng hở có ghế ngang, hai cặp mái chèo và sườn mảnh; dùng cảnh đón hàng trung tính.",
+      "films": [
+        "La Buse",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-66736"
+      ],
+      "upgrade": "Tìm longboat đầu thế kỷ XVIII để chỉnh phom; thêm đỡ chèo và biến thể xếp gọn.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Xuồng RMG đời sau chỉ là tham khảo kết cấu, không phải bằng chứng về chiếc xuồng cụ thể.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 279,
+      "triangles": 10852,
+      "bounds_scene_units": [
+        9.738799571990967,
+        1.652092694111338,
+        5.662507679022769
+      ],
+      "viewPixels": [
+        {
+          "area": 3230,
+          "clipped": 0
+        },
+        {
+          "area": 3127,
+          "clipped": 0
+        },
+        {
+          "area": 4560,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 70.69999999995343,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT809.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT809.json",
+      "render_seconds": 0.101,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "174ac6e51276be2605953d6e5e7edd4e3ff295a87b4f361928d6a3fe9ad6731b"
+    },
+    {
+      "id": "PT810",
+      "name": "El Juncal | nao trong đoàn New Spain",
+      "category": "ships",
+      "function": "Nêu dáng thân cao và cột buồm nhiều tầng của mẫu tàu trong câu chuyện đoàn New Spain 1631.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+        "https://revistas.inah.gob.mx/index.php/antropologia/article/download/3018/2919/4766",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Chỉnh kiểu Tây Ban Nha với nhà nghiên cứu; bổ sung mép sàn nhiều tầng và biến thể chao sóng.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "CGI theo bối cảnh, không mô tả xác tàu đã được định danh.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 450,
+      "triangles": 20490,
+      "bounds_scene_units": [
+        49.73080076079919,
+        31.910193716933787,
+        15.812557014013382
+      ],
+      "viewPixels": [
+        {
+          "area": 4167,
+          "clipped": 0
+        },
+        {
+          "area": 3973,
+          "clipped": 0
+        },
+        {
+          "area": 3524,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 83.20000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT810.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT810.json",
+      "render_seconds": 0.116,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 1,
+      "preview_sha256": "321d75966a0175ef8ad4c6092889f14869cd402a34767dbf86e0e495d5384e02"
+    }
+  ]
+}

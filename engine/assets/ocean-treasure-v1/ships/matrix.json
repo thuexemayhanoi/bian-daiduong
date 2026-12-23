@@ -1,0 +1,307 @@
+[
+  {
+    "id": "PT801",
+    "name": "Merchant Royal | tàu buôn Anh đầu thế kỷ XVII",
+    "category": "ships",
+    "function": "Minh họa thân thấp, boong hàng và ba cột buồm lúc hành trình; mẫu tàu buôn gợi thời kỳ, không phải bản vẽ con tàu gốc.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://catalog.library.tamu.edu/Record/in00004340501",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Đối chiếu hình tàu buôn Anh trong sưu tập; tách buồm có LOD, thêm vân sồi theo chiều thớ.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Tư liệu 1641 xác nhận câu chuyện đắm tàu đương thời; Stockholm chỉ tham khảo kỹ thuật đóng tàu.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT802",
+    "name": "Mặt cắt hầm hàng tàu buôn",
+    "category": "ships",
+    "function": "Cắt một mạn để thấy khung sườn, tầng sàn, thùng và kiện khi kể về vận tải hàng; không dựng manifest thật.",
+    "films": [
+      "Merchant Royal",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://catalog.library.tamu.edu/Record/in00004340501",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Bổ sung sườn gỗ và thuyết minh vị trí hàng; kiểm nghiêng và cận cảnh bó khung.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "CGI giải thích, không phải mặt cắt tàu riêng lẻ.",
+    "animated": false,
+    "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT803",
+    "name": "Merchant Royal | hư hỏng giả định trong bão",
+    "category": "ships",
+    "function": "Dùng thân PT801 nhưng mất mảng ván và gãy cột giữa để mô tả tình huống nguy hiểm giả định.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://catalog.library.tamu.edu/Record/in00004340501",
+      "https://faq.vasamuseet.se/category/45/article/1273?lang=en"
+    ],
+    "upgrade": "Thêm mép ván tưa, kiểm va chạm mast-gãy/mạn và dựng nhãn GIẢ ĐỊNH trên cảnh.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Không xác nhận trình tự hư hỏng, niên đại hiện vật hay hiện trường.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT804",
+    "name": "Flor de la Mar | nau Bồ Đào Nha",
+    "category": "ships",
+    "function": "Silhouette nau thân bè, đuôi nhiều tầng, buồm vuông và buồm tam giác; ứng dụng cảnh hải trình lịch sử.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "So sơ đồ/mô hình bảo tàng từ nhiều góc; kiểm số tầng, rig buồm, trang trí mũi.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Bảo tàng trưng mô hình; CGI này không sao chép mô hình hoặc khẳng định kích thước.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT805",
+    "name": "Flor de la Mar | mảng đuôi xác tàu giả định",
+    "category": "ships",
+    "function": "Đuôi nau với mạn không liên tục, sườn hở và ván rời; chỉ làm nền giả thiết đáy biển.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+      "https://faq.vasamuseet.se/category/45/article/1273?lang=en"
+    ],
+    "upgrade": "Thêm hoa văn gãy, lớp trầm tích và tiếp xúc mặt đáy; giữ nhãn GIẢ ĐỊNH.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Không minh họa vị trí, hình dạng hoặc tình trạng xác tàu đã xác minh.",
+    "animated": false,
+    "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT806",
+    "name": "Caravela minh họa đoàn tàu Bồ Đào Nha",
+    "category": "ships",
+    "function": "Thân hẹp và nhẹ hơn nau, hai bộ buồm tam giác và một mast vuông; tạo silhouette tàu đi kèm mang tính minh họa.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Đối chiếu model caravela cấp bảo tàng, chỉnh rig theo thời kỳ và tái dùng mô-đun sườn.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Mẫu phân loại minh họa; không khẳng định cấu hình hoặc con tàu này có tên trong đoàn.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT807",
+    "name": "Nossa Senhora do Cabo | bố cục tàu hàng đại dương",
+    "category": "ships",
+    "function": "Thân tròn, buồm vuông ba cột và boong đuôi rộng để kể vụ bắt tàu 1721 mà không tái hiện đấu đánh.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Chỉnh sườn và phần stern theo tài liệu Gelderland nếu đủ nguồn; giữ khoảng trống khung chữ.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Nguồn di sản xác nhận lịch sử đổi tên/bắt tàu; kích thước và diện mạo CGI là ước lệ.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT808",
+    "name": "Tàu hai cột kiểu snow | hải tặc Ấn Độ Dương",
+    "category": "ships",
+    "function": "Mẫu ra khơi nhỏ, thon và gaff phía sau; silhouette để đối chiếu tàu hàng chở hàng lớn.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+    ],
+    "upgrade": "Đối chiếu rig tàu snow cùng thời; thêm chi tiết buồm, không thêm vũ khí hoạt động.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Minh họa kiểu hình, không phải tàu La Buse được khảo cổ xác nhận; sloop bảo tàng chỉ so sánh dáng thân.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT809",
+    "name": "Xuồng gỗ đón người và hàng",
+    "category": "ships",
+    "function": "Xuồng hở có ghế ngang, hai cặp mái chèo và sườn mảnh; dùng cảnh đón hàng trung tính.",
+    "films": [
+      "La Buse",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://mass.cultureelerfgoed.nl/nossa-senhora-do-cabo",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-66736"
+    ],
+    "upgrade": "Tìm longboat đầu thế kỷ XVIII để chỉnh phom; thêm đỡ chèo và biến thể xếp gọn.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Xuồng RMG đời sau chỉ là tham khảo kết cấu, không phải bằng chứng về chiếc xuồng cụ thể.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT810",
+    "name": "El Juncal | nao trong đoàn New Spain",
+    "category": "ships",
+    "function": "Nêu dáng thân cao và cột buồm nhiều tầng của mẫu tàu trong câu chuyện đoàn New Spain 1631.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://revistas.inah.gob.mx/index.php/antropologia/article/download/3018/2919/4766",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Chỉnh kiểu Tây Ban Nha với nhà nghiên cứu; bổ sung mép sàn nhiều tầng và biến thể chao sóng.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "CGI theo bối cảnh, không mô tả xác tàu đã được định danh.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT811",
+    "name": "El Juncal | sườn lộ tại lớp trầm tích",
+    "category": "ships",
+    "function": "Mẫu trường sườn cong, ván gãy và vài kiện hàng để minh họa cách tổ chức tranh luận khảo cổ.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://revistas.inah.gob.mx/index.php/antropologia/article/download/3018/2919/4766"
+    ],
+    "upgrade": "Thêm LOD trầm tích, nửa thân bị vùi và chi tiết đo mẫu; không dùng như tọa độ/ảnh khảo sát.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Hiện trường giả định, không phải tìm thấy El Juncal.",
+    "animated": false,
+    "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT812",
+    "name": "Thuyền tiếp tế hai cột của đoàn | mẫu phụ",
+    "category": "ships",
+    "function": "Thuyền đưa hàng nhỏ hơn nao, boong thấp và buồm gaff kết hợp buồm vuông; phù hợp cảnh cảng.",
+    "films": [
+      "El Juncal",
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+      "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+    ],
+    "upgrade": "Đối chiếu mẫu tàu phụ thời kỳ Iberia, chỉnh rig và tỷ lệ hầm hàng.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Mẫu nền giả định, không khẳng định tên, loại hoặc thành phần lịch sử thật của đội tàu.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT813",
+    "name": "Queen Anne’s Revenge | thân La Concorde tái hiện",
+    "category": "ships",
+    "function": "Thân gỗ đuôi cao, ba cột buồm, buồm mũi nhỏ; tái hiện phi chức năng đi cùng lịch sử La Concorde.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/about-queen-annes-revenge-project",
+      "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+    ],
+    "upgrade": "Đối chiếu tư liệu QAR về kết cấu/mạn, bổ sung chi tiết đã xác minh và tường trình lịch sử tàu nô lệ.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Hiện trường khảo cổ QAR có hồ sơ riêng; hình học/tỉ lệ trên không phải bản quét hoặc thiết kế vận hành.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT814",
+    "name": "Queen Anne’s Revenge | mẫu mô hình sống tàu chìm",
+    "category": "ships",
+    "function": "Sống tàu thấp, đáy gỗ lộ và mảnh ván sát trầm tích để minh họa khảo cổ, không mô phỏng tọa độ thật.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/about-queen-annes-revenge-project",
+      "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+    ],
+    "upgrade": "Đối chiếu học liệu hiện trường được phép dùng; thêm thước tỷ lệ, nhãn và lớp sinh vật bám.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Khái quát từ mô tả dự án, không sao chép hồ sơ hiện trường.",
+    "animated": false,
+    "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  },
+  {
+    "id": "PT815",
+    "name": "Adventure | sloop một cột minh họa",
+    "category": "ships",
+    "function": "Mẫu một cột, buồm gaff, dây mũi và đuôi thấp để phân biệt với flagship trong lời kể.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+    ],
+    "upgrade": "Tìm mô hình sloop dân dụng tương đương nếu có; chỉnh cao độ boong và cấu hình gaff.",
+    "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+    "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+    "historical_limits": "Tư liệu North Carolina xác nhận tên sloop; loại rig dựng minh họa, không dựa trên bản vẽ Adventure.",
+    "animated": true,
+    "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+    "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu."
+  }
+]

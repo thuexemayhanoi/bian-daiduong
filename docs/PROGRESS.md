@@ -1214,3 +1214,7 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 ### CHECKPOINT mới nhất — dừng đợt 10 lượt
 - **30/100 phim dài đã bàn giao kỹ thuật, lô01–06 5/5, tổng thời lượng thực tế 342:28,3.** Đợt 22–31 đã đến lượt 10/10, giao 9 phim #22–30 / 103:00; lịch có một lượt lỗi/không giao phim mới, chưa đạt tối đa 31/100. Không tự gia hạn hay bù lượt. Không tự nhận model/mức suy luận chưa xác minh. Production lock #30 RELEASED; không còn bước thiếu về bàn giao kỹ thuật, editorial HOLD.
 - **Phim tiếp theo theo JSON: #31 BD-L028 — Shonisaurus: Thằn lằn cá khổng lồ kỷ Tam Điệp, 11 phút, lô giao 07 (0/5).** Chưa mở phim #31, chưa tạo source/workflow/lock mới; chờ lệnh mới từ Tổng Thống. Không làm phim #32. Giữ 150 Shorts nguyên vẹn; không tự xuất bản.
+
+### Ocean Treasure Asset Pack V1 — lô 01/15
+- PT801, PT802, PT803, PT804, PT805, PT806, PT807, PT808, PT809, PT810: 10/10 DRAFT PASS, 0/10 HOLD; tổng thời gian preview từng tài sản 1.803 s; API trả phí 0 USD.
+- Lũy kế 10/150 · 10 DRAFT PASS · 0 HOLD. [Matrix](../engine/assets/ocean-treasure-v1/MASTER_ASSET_MATRIX.csv); [QA lô](../engine/assets/ocean-treasure-v1/BATCHES.md). Không sửa kho cũ, Matrix phim dài/Shorts, hoặc mở phim.
