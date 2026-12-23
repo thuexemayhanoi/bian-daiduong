@@ -511,9 +511,21 @@ function divePropFinish(g,d){
    tor(g,c.iron,0,.068,.669,.063,.014);ell(g,c.glass,0,.067,.675,.052,.049,.028);
    box(g,c.iron,0,-.269,-.16,.47,.070,.55);
  }else if(d.id==='PT013'){
-   const frame=mat('#c8aed0',.55,.15), canopy=mat('#5b929f',.41,.21);
+   const frame=mat('#aab5b5',.63,.17), canopy=mat('#ffffff',.33,.19);
    ell(g,c.white,0,.025,-.08,.53,.45,1.02);
-   ell(g,canopy,0,.028,.65,.427,.407,.45);
+   // Painted CGI reflection gradient only; no optics, interior or structural model.
+   const glassShape=sphere.clone(), pos=glassShape.attributes.position, tint=[];
+   const center=new T.Color('#3d6571'), rim=new T.Color('#507c80'), light=new T.Color('#80a6aa');
+   for(let i=0;i<pos.count;i++){
+    const x=pos.getX(i),y=pos.getY(i),z=pos.getZ(i);
+    const t=Math.max(0,Math.min(1,(1-Math.abs(z))*.67+(y+.5)*.16));
+    const softReflection=Math.exp(-((y-.32-.19*x)**2)/.043)*Math.max(0,z)*.42;
+    const c0=center.clone().lerp(rim,t).lerp(light,softReflection);
+    tint.push(c0.r,c0.g,c0.b);
+   }
+   glassShape.setAttribute('color',new T.Float32BufferAttribute(tint,3));canopy.vertexColors=true;
+   const view=mesh(g,glassShape,canopy,0,.028,.65);
+   view.scale.set(.427,.407,.45);view.name='PT013-canopy-illustration';
    tor(g,c.iron,0,.029,.652,.401,.026);
    const r=tor(g,frame,0,.029,.686,.393,.018);r.rotation.z=.06;
    for(const s of [-1,1]){
