@@ -79,3 +79,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT858 · Thùng gỗ ghép đai sắt · DRAFT PASS (3/10) · [Preview](previews/PT858.jpg) · 0.104 s
 - PT859 · Kiện gỗ có ván giằng chéo · DRAFT PASS (3/10) · [Preview](previews/PT859.jpg) · 0.080 s
 - PT860 · Bao bố lương thực có miệng buộc · DRAFT PASS (3/10) · [Preview](previews/PT860.jpg) · 0.100 s
+
+## Lô 07/15
+
+- PT861 · Đèn lồng boong tàu · DRAFT PASS (3/10) · [Preview](previews/PT861.jpg) · 0.083 s
+- PT862 · Bàn viết xách tay nghiêng · DRAFT PASS (3/10) · [Preview](previews/PT862.jpg) · 0.085 s
+- PT863 · Chuông tàu bằng đồng · DRAFT PASS (3/10) · [Preview](previews/PT863.jpg) · 0.086 s
+- PT864 · Mái chèo xuồng và khuy chèo · DRAFT PASS (3/10) · [Preview](previews/PT864.jpg) · 0.081 s
+- PT865 · Xô gỗ mở miệng và quai vòng · DRAFT PASS (3/10) · [Preview](previews/PT865.jpg) · 0.101 s
+- NG801 · Quản lý sổ hàng Merchant Royal · DRAFT PASS (3/10) · [Preview](previews/NG801.jpg) · 0.099 s
+- NG802 · Hoa tiêu thương thuyền · DRAFT PASS (3/10) · [Preview](previews/NG802.jpg) · 0.131 s
+- NG803 · Thợ mộc tàu buồm · DRAFT PASS (3/10) · [Preview](previews/NG803.jpg) · 0.102 s
+- NG804 · Thủy thủ phụ trách dây · DRAFT PASS (3/10) · [Preview](previews/NG804.jpg) · 0.109 s
+- NG805 · Người giữ hải đồ · DRAFT PASS (3/10) · [Preview](previews/NG805.jpg) · 0.109 s

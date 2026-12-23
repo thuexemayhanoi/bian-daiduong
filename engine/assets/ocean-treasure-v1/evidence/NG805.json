@@ -1,0 +1,34 @@
+{
+  "id": "NG805",
+  "meshes": 37,
+  "triangles": 5180,
+  "bounds_scene_units": [
+    0.734662215918655,
+    1.66272857106328,
+    0.6416004761863257
+  ],
+  "viewPixels": [
+    {
+      "area": 4087,
+      "clipped": 0
+    },
+    {
+      "area": 4104,
+      "clipped": 0
+    },
+    {
+      "area": 3433,
+      "clipped": 0
+    }
+  ],
+  "motion": "3 poses sampled (no continuous animation QA)",
+  "engine": "Three scene graph / Cine3D sandbox",
+  "availableLookKeys": 5,
+  "milliseconds": 57.90000000002328,
+  "preview": "engine/assets/ocean-treasure-v1/previews/NG805.jpg",
+  "evidence": "engine/assets/ocean-treasure-v1/evidence/NG805.json",
+  "render_seconds": 0.109,
+  "qa": 3,
+  "status": "DRAFT PASS",
+  "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved."
+}

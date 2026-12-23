@@ -1,0 +1,508 @@
+[
+  {
+    "id": "NG801",
+    "name": "Quản lý sổ hàng Merchant Royal",
+    "category": "characters",
+    "function": "Đọc sổ hàng trên boong; áo xòe, mũ rộng và cuốn sổ mở. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Đối chiếu phục trang thương thuyền Anh 1640s và rig trang sách.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG802",
+    "name": "Hoa tiêu thương thuyền",
+    "category": "characters",
+    "function": "Quan sát thiên thể bằng mô hình thiên bàn hàng hải dạng vòng; không tái dựng một phép đo cụ thể. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-42242",
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Đối chiếu biến thể thiên bàn và rig góc đặt tay.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG803",
+    "name": "Thợ mộc tàu buồm",
+    "category": "characters",
+    "function": "Chèn giữa đoạn giải thích cấu trúc thân tàu; tạp dề, vồ thợ mộc. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Rig hai tay và điểm chạm dụng cụ lên ván.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG804",
+    "name": "Thủy thủ phụ trách dây",
+    "category": "characters",
+    "function": "Giữ cuộn thừng trên boong; áo ngắn, chân dạng, mũ lao động. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Rig cuộn thừng và tay cho cảnh kéo dây.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG805",
+    "name": "Người giữ hải đồ",
+    "category": "characters",
+    "function": "Giữ cuộn bản đồ mở để dựng đoạn định hướng; áo dài và hai đầu giấy cuộn. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Đối chiếu vật liệu bản đồ theo từng bối cảnh; thêm chuyển động mở cuộn.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG806",
+    "name": "Người quan sát tàu Flor de la Mar",
+    "category": "characters",
+    "function": "Nhân vật minh họa với mũ cao và tay che mắt; không giả định có kính viễn vọng trên tàu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-42242"
+    ],
+    "upgrade": "Đối chiếu phục trang Bồ Đào Nha đầu thế kỷ 16 theo nguồn riêng; sửa dáng tay nếu dùng cận cảnh.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG807",
+    "name": "Thủy thủ bốc dỡ bao tải",
+    "category": "characters",
+    "function": "Cảnh lao động hàng hải với bao bố; dáng mang tải, khăn trùm và áo gile. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm mô phỏng vải và điểm tiếp xúc cánh tay.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG808",
+    "name": "Người bảo trì xà gỗ trên tàu El Juncal",
+    "category": "characters",
+    "function": "Minh họa lao động tàu gỗ bằng dáng giữ một xà rời; không phải người cụ thể. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1",
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Đối chiếu phục trang Tây Ban Nha 1630s; thêm trọng lượng tương tác.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG809",
+    "name": "Blackbeard · bóng CGI",
+    "category": "characters",
+    "function": "Phân biệt silhouette truyện kể bằng áo xòe, mũ và râu búi; không phải chân dung xác minh. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Duyệt hình thái dựa trên tư liệu có thời điểm/nguồn rõ ràng, giữ nhãn tái dựng.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG810",
+    "name": "La Buse · bóng CGI",
+    "category": "characters",
+    "function": "Kể truyền thuyết qua hình thủy thủ hư cấu cầm bảng dấu; không có văn bản mã thật hoặc chân dung xác minh. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Thẩm định phục trang theo vùng/thập niên; không thêm nội dung giải mật mã.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG811",
+    "name": "Thủy thủ giữ bánh lái",
+    "category": "characters",
+    "function": "Minh họa động tác giữ bánh lái trên tàu; không khẳng định bàn lái cụ thể của xác tàu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "La Buse",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Rig tay theo bánh lái; xác minh kiểu cơ cấu lái phù hợp thời điểm.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG812",
+    "name": "Người làm bếp trên tàu",
+    "category": "characters",
+    "function": "Tạp dề và muôi gỗ để minh họa sinh hoạt; không tái dựng cá nhân thật. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships",
+      "https://www.rmg.co.uk/collections/our-collections-naval-uniforms"
+    ],
+    "upgrade": "Thêm chuyển động múc và phục trang lao động chọn lọc theo cảnh.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG813",
+    "name": "Khảo cổ viên hàng hải trên boong",
+    "category": "characters",
+    "function": "Đọc bảng ghi chép với mũ bảo hộ và áo làm việc. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm áo nổi đúng bối cảnh, nhãn PPE chung không mang thương hiệu.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG814",
+    "name": "Người vận hành ROV",
+    "category": "characters",
+    "function": "Tai nghe và bảng điều khiển để minh họa quan sát hình ảnh khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "La Buse",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/"
+    ],
+    "upgrade": "Thêm rig bàn tay, đồ họa bảng điều khiển giả lập không thao tác thiết bị thật.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "NG815",
+    "name": "Thợ lặn khảo cổ CGI",
+    "category": "characters",
+    "function": "Cầm cọ, có mặt nạ và bình minh họa; không biểu diễn quy trình an toàn hoặc cấu hình lặn. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Rig chân vịt; đối chiếu thêm trang bị dự án cụ thể nếu dùng tên dự án.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT866",
+    "name": "ROV khảo sát dạng khung",
+    "category": "survey",
+    "function": "Khung, phao, cụm camera và bộ đẩy minh họa cho cảnh kiểm tra đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "La Buse",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Tách cụm đẩy và giá camera, thêm rig dây/đèn theo storyboard.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT867",
+    "name": "AUV khảo sát tự hành",
+    "category": "survey",
+    "function": "Thân thuôn, nón mũi và cánh ổn định minh họa phương tiện khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm cánh có khớp và đường theo quỹ đạo CGI.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT868",
+    "name": "Towfish sonar quét sườn",
+    "category": "survey",
+    "function": "Thân kéo, mấu kéo và các tấm sonar hai bên để phân biệt với AUV. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Tách dây kéo và thêm camera theo thân; không mô phỏng tần số thật.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT869",
+    "name": "Mảng đầu dò đa tia",
+    "category": "survey",
+    "function": "Tấm đế và hàng phần tử minh họa cách phân biệt đầu dò với thiết bị kéo. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm trường tia minh họa có nhãn và giá lắp tùy cảnh.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT870",
+    "name": "Đầu định vị âm học minh họa",
+    "category": "survey",
+    "function": "Đầu tròn, trụ và các mặt cảm biến để thuyết minh về phân bố thiết bị. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Đổi hình dáng theo tài liệu đúng mẫu nếu phim định danh thiết bị.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT871",
+    "name": "Beacon đáy biển minh họa",
+    "category": "survey",
+    "function": "Ống hộp kín, quai treo và đèn minh họa mô-đun đánh dấu/định vị. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "La Buse",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm buộc dây rời; xác minh loại beacon cho từng câu thoại.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT872",
+    "name": "Rosette lấy mẫu nước CTD",
+    "category": "survey",
+    "function": "Khung tròn và các bình minh họa cách bố trí rosette lấy mẫu nước. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Tách bình/van theo rig; so bố trí với ảnh đối chiếu.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT873",
+    "name": "Gàu lấy mẫu trầm tích",
+    "category": "survey",
+    "function": "Khung và hai gàu cạnh nhau cho cảnh minh họa mẫu đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Rig hàm gàu phục vụ diễn hoạt CGI, không cung cấp thiết kế chế tạo.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT874",
+    "name": "Khung corer khảo sát",
+    "category": "survey",
+    "function": "Khung đứng, ống mẫu và chân đế; dùng cho cảnh phương pháp khảo cổ biển. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm lõi phân lớp có nhãn minh họa.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT875",
+    "name": "Thanh camera và đôi đèn khảo sát",
+    "category": "survey",
+    "function": "Camera trung tâm và hai đèn riêng tạo silhouette cụm ghi hình. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "La Buse",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm giá xoay camera và gobo đèn mềm thay cho vật liệu phát sáng đơn giản.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT876",
+    "name": "Thước chuẩn chữ L khảo cổ",
+    "category": "survey",
+    "function": "Hai cạnh có vạch để chỉ chuẩn ảnh hiện vật; không dùng như chuẩn đo thực. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm số đo rõ và xác minh đơn vị theo shot.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT877",
+    "name": "Ô lưới ghi nhận đáy",
+    "category": "survey",
+    "function": "Khung, ô dây và chân góc minh họa cách ghi vị trí tương đối. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Gắn nhãn góc và đối chiếu điểm chạm đáy.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT878",
+    "name": "Lander quan trắc ba chân",
+    "category": "survey",
+    "function": "Khung tam giác với mô-đun ghi dữ liệu minh họa giá đặt đáy. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Model vật liệu chân và tách máy ghi thành module hoán đổi.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT879",
+    "name": "Tời cáp khảo sát trên boong",
+    "category": "survey",
+    "function": "Khung đỡ, trống và vòng cáp để nối cảnh boong với cảnh khảo sát. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Rig trống và dây phục vụ cảnh CGI; không mô phỏng tải hoặc vận hành thực.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  },
+  {
+    "id": "PT880",
+    "name": "Phao đánh dấu bề mặt",
+    "category": "survey",
+    "function": "Cổ phao, cột và cờ nhìn rõ trong cảnh chuyển bề mặt/biển sâu. CGI minh họa, không phải bản sao khảo cổ hay bằng chứng nhận dạng.",
+    "films": [
+      "Merchant Royal",
+      "Flor de la Mar",
+      "La Buse",
+      "El Juncal",
+      "Blackbeard"
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/explainers/technology/",
+      "https://revistas.inah.gob.mx/index.php/elcorreodelrestaurador/article/download/21220/22615/44413#page=1"
+    ],
+    "upgrade": "Thêm dao động sóng và lựa phụ kiện theo hệ phao cụ thể.",
+    "definition": "engine/assets/ocean-treasure-v1/crew-survey/assets.mjs"
+  }
+]
