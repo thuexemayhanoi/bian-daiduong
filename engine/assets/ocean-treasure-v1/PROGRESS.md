@@ -144,3 +144,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - BC813 · Sóng giông Campeche minh họa · DRAFT PASS (3/10) · [Preview](previews/BC813.jpg) · 0.114 s
 - BC814 · Đáy trầm tích có lưới khảo sát · DRAFT PASS (3/10) · [Preview](previews/BC814.jpg) · 0.103 s
 - BC815 · Rìa rừng ngập mặn Campeche minh họa · DRAFT PASS (3/10) · [Preview](previews/BC815.jpg) · 0.112 s
+
+## Lô 12/15
+
+- BC816 · Không gian trưng bày câu chuyện El Juncal · DRAFT PASS (3/10) · [Preview](previews/BC816.jpg) · 0.151 s
+- BC817 · Bãi triều cửa biển kiểu Bắc Carolina · DRAFT PASS (3/10) · [Preview](previews/BC817.jpg) · 0.148 s
+- BC818 · Phố cảng và cầu tàu thời thuộc địa minh họa · DRAFT PASS (3/10) · [Preview](previews/BC818.jpg) · 0.153 s
+- BC819 · Diorama lưới ghi nhận xác tàu · DRAFT PASS (3/10) · [Preview](previews/BC819.jpg) · 0.137 s
+- BC820 · Bàn bảo tồn với bể trống và giá lưu · DRAFT PASS (3/10) · [Preview](previews/BC820.jpg) · 0.155 s
+- DH801 · Bối cảnh Land’s End · DRAFT PASS (3/10) · [Preview](graphics/previews/DH801.png) · 0.361 s
+- DH802 · Hai dấu mốc hồ sơ 1641 · DRAFT PASS (3/10) · [Preview](graphics/previews/DH802.png) · 0.386 s
+- DH803 · Đọc ước tính kho hàng · DRAFT PASS (3/10) · [Preview](graphics/previews/DH803.png) · 0.369 s
+- DH804 · Eo Malacca và Sumatra · DRAFT PASS (3/10) · [Preview](graphics/previews/DH804.png) · 0.271 s
+- DH805 · Từ hạm đội đến câu hỏi xác tàu · DRAFT PASS (3/10) · [Preview](graphics/previews/DH805.png) · 0.341 s

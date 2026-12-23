@@ -1,0 +1,550 @@
+{
+  "renderer": "Chromium headless + ANGLE SwiftShader CPU",
+  "viewport": [
+    640,
+    360
+  ],
+  "criteria": "3 actual frame readbacks per asset, 15 unique plates, safe-area text bounds, loaded 1280×720 textures, scene bounds and no GL errors; not editorial acceptance",
+  "results": [
+    {
+      "id": "DH801",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1394,
+          "signature": 1617728905
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1394,
+          "signature": 1617728905
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1378,
+          "signature": 1343002960
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.1622,
+      "glError": 0
+    },
+    {
+      "id": "DH802",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1715,
+          "signature": 1755875857
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1715,
+          "signature": 1755875857
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1710,
+          "signature": 2956754809
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0936,
+      "glError": 0
+    },
+    {
+      "id": "DH803",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1360,
+          "signature": 2732149484
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1360,
+          "signature": 2732149484
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1354,
+          "signature": 2169907960
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0913,
+      "glError": 0
+    },
+    {
+      "id": "DH804",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1428,
+          "signature": 221144007
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1428,
+          "signature": 221144007
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1423,
+          "signature": 3062039309
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0886,
+      "glError": 0
+    },
+    {
+      "id": "DH805",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1938,
+          "signature": 3726794544
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1938,
+          "signature": 3726794544
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1918,
+          "signature": 3810414999
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0799,
+      "glError": 0
+    },
+    {
+      "id": "DH806",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 2545,
+          "signature": 3537508204
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 2545,
+          "signature": 3537508204
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 2527,
+          "signature": 592319228
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0728,
+      "glError": 0
+    },
+    {
+      "id": "DH807",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1629,
+          "signature": 3861568608
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1629,
+          "signature": 3861568608
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1626,
+          "signature": 2658352866
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0735,
+      "glError": 0
+    },
+    {
+      "id": "DH808",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1644,
+          "signature": 704991499
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1644,
+          "signature": 704991499
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1615,
+          "signature": 3544063784
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0674,
+      "glError": 0
+    },
+    {
+      "id": "DH809",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1584,
+          "signature": 4955647
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1584,
+          "signature": 4955647
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1575,
+          "signature": 3609460993
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0785,
+      "glError": 0
+    },
+    {
+      "id": "DH810",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1559,
+          "signature": 2469208792
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1559,
+          "signature": 2469208792
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1555,
+          "signature": 3828376502
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.1017,
+      "glError": 0
+    },
+    {
+      "id": "DH811",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1733,
+          "signature": 3232088546
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1733,
+          "signature": 3232088546
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1709,
+          "signature": 855711608
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0813,
+      "glError": 0
+    },
+    {
+      "id": "DH812",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1068,
+          "signature": 1753021817
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1068,
+          "signature": 1753021817
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1053,
+          "signature": 907239453
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0846,
+      "glError": 0
+    },
+    {
+      "id": "DH813",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1633,
+          "signature": 803961190
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1633,
+          "signature": 803961190
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1625,
+          "signature": 1459485903
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0978,
+      "glError": 0
+    },
+    {
+      "id": "DH814",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 1430,
+          "signature": 2992707361
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 1430,
+          "signature": 2992707361
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 1419,
+          "signature": 93943913
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0813,
+      "glError": 0
+    },
+    {
+      "id": "DH815",
+      "stage": "Cine3D / Three.js MeshBasicMaterial texture",
+      "image_dimensions": [
+        1280,
+        720
+      ],
+      "scene_bounds": [
+        16,
+        9,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "colorful": 57600,
+          "bright": 2539,
+          "signature": 157447574
+        },
+        {
+          "t": 0.12,
+          "colorful": 57600,
+          "bright": 2539,
+          "signature": 157447574
+        },
+        {
+          "t": 0.24,
+          "colorful": 57600,
+          "bright": 2519,
+          "signature": 3779370688
+        }
+      ],
+      "svg_safe_margin_violations": [],
+      "render_integration_seconds": 0.0876,
+      "glError": 0
+    }
+  ]
+}

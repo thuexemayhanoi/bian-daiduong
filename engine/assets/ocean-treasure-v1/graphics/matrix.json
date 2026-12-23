@@ -1,0 +1,407 @@
+[
+  {
+    "id": "DH801",
+    "name": "Bối cảnh Land’s End",
+    "category": "graphics",
+    "function": "Sơ đồ đặt địa danh trong bối cảnh Tây Nam Anh, không đặt dấu xác tàu.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      {
+        "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+        "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+      },
+      {
+        "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH801.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH801.png",
+    "render_seconds": 0.361,
+    "representation": "SƠ ĐỒ KHU VỰC",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH802",
+    "name": "Hai dấu mốc hồ sơ 1641",
+    "category": "graphics",
+    "function": "Đối chiếu ghi chép cận thời và phân biệt ngày sự kiện với thời điểm tư liệu.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      {
+        "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+        "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+      },
+      {
+        "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH802.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH802.png",
+    "render_seconds": 0.386,
+    "representation": "HỒ SƠ LỊCH SỬ",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH803",
+    "name": "Đọc ước tính kho hàng",
+    "category": "graphics",
+    "function": "Thẻ hai cột để tránh trình bày ước tính đương thời như kiểm kê hoặc giá trị hiện đại.",
+    "films": [
+      "Merchant Royal"
+    ],
+    "sources": [
+      {
+        "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+      },
+      {
+        "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+        "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH803.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH803.png",
+    "render_seconds": 0.369,
+    "representation": "BẰNG CHỨNG ≠ ĐỊNH GIÁ",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH804",
+    "name": "Eo Malacca và Sumatra",
+    "category": "graphics",
+    "function": "Mở cảnh khu vực Malacca; không ghim vị trí xác tàu hay đường dò.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      {
+        "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+        "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+      },
+      {
+        "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH804.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH804.png",
+    "render_seconds": 0.271,
+    "representation": "SƠ ĐỒ KHU VỰC",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH805",
+    "name": "Từ hạm đội đến câu hỏi xác tàu",
+    "category": "graphics",
+    "function": "Ba bước phân biệt sự kiện ở Malacca, kế hoạch rời cảng và giới hạn nhận dạng dưới biển.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      {
+        "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+        "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+      },
+      {
+        "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH805.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH805.png",
+    "render_seconds": 0.341,
+    "representation": "DIỄN GIẢI LỊCH SỬ",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH806",
+    "name": "Mô hình không phải bản vẽ",
+    "category": "graphics",
+    "function": "Biểu đồ tàu cách điệu giải thích giới hạn của mô hình bảo tàng dùng làm tài liệu tham khảo.",
+    "films": [
+      "Flor de la Mar"
+    ],
+    "sources": [
+      {
+        "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+        "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+      },
+      {
+        "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH806.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH806.png",
+    "render_seconds": 0.312,
+    "representation": "HÌNH TÀU CÁCH ĐIỆU",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH807",
+    "name": "Réunion trong Ấn Độ Dương",
+    "category": "graphics",
+    "function": "Sơ đồ khu vực nối thuyết minh về Île Bourbon mà không chỉ vị trí kho báu.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      {
+        "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+      },
+      {
+        "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH807.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH807.png",
+    "render_seconds": 0.251,
+    "representation": "SƠ ĐỒ KHU VỰC",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH808",
+    "name": "Hai mốc cuộc đời La Buse",
+    "category": "graphics",
+    "function": "Tách mốc vụ bắt tàu được thư mục tóm tắt khỏi lời kể về kho báu.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      {
+        "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+      },
+      {
+        "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH808.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH808.png",
+    "render_seconds": 0.275,
+    "representation": "HỒ SƠ & GIAI THOẠI",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH809",
+    "name": "Bản đồ bằng chứng La Buse",
+    "category": "graphics",
+    "function": "Thẻ phân tầng hồ sơ, giai thoại và điều chưa rõ; không mô phỏng ký hiệu hay giải mật mã.",
+    "films": [
+      "La Buse"
+    ],
+    "sources": [
+      {
+        "title": "Bibliothèque nationale de France, catalogue and publisher summary for Briseul biography",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb473649688"
+      },
+      {
+        "title": "Bibliothèque nationale de France, earlier edition and named historical capture",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb46520409s"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH809.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH809.png",
+    "render_seconds": 0.264,
+    "representation": "TRUYỀN THUYẾT · GIẢI THÍCH",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH810",
+    "name": "Veracruz, Campeche và Havana",
+    "category": "graphics",
+    "function": "Canh vùng địa lý của tuyến kể chuyện giữa Veracruz, Campeche và Havana.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      {
+        "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+        "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+      },
+      {
+        "title": "Museo de América: Nueva España fleet exhibition",
+        "url": "https://www.cultura.gob.es/museodeamerica/exposiciones/exp-temp-historico/2023-juncal.html"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH810.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH810.png",
+    "render_seconds": 0.275,
+    "representation": "SƠ ĐỒ KHU VỰC",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH811",
+    "name": "Từ biến cố đến hồ sơ hợp tác",
+    "category": "graphics",
+    "function": "Mốc lịch sử con tàu và hợp tác di sản dưới nước giữa Tây Ban Nha và Mexico.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      {
+        "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+        "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+      },
+      {
+        "title": "Museo de América: Nueva España fleet exhibition",
+        "url": "https://www.cultura.gob.es/museodeamerica/exposiciones/exp-temp-historico/2023-juncal.html"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH811.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH811.png",
+    "render_seconds": 0.294,
+    "representation": "DÒNG THỜI GIAN",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH812",
+    "name": "Bối cảnh trước hiện vật",
+    "category": "graphics",
+    "function": "Chuỗi quy trình diễn giải khảo cổ phổ thông, không mô tả phương pháp tìm hay lấy kho báu.",
+    "films": [
+      "El Juncal"
+    ],
+    "sources": [
+      {
+        "title": "UNESCO Convention annex: activities directed at underwater cultural heritage",
+        "url": "https://www.unesco.org/en/underwater-heritage/annex"
+      },
+      {
+        "title": "Ministerio de Cultura / INAH: Nuestra Señora del Juncal cooperation project",
+        "url": "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH812.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH812.png",
+    "render_seconds": 0.264,
+    "representation": "GIẢI THÍCH KHẢO CỔ",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH813",
+    "name": "Từ Martinique đến Beaufort",
+    "category": "graphics",
+    "function": "Sơ đồ hai vùng lịch sử trong hồ sơ La Concorde và Queen Anne’s Revenge.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      {
+        "title": "NC Department of Natural and Cultural Resources: Queen Anne’s Revenge (C-86)",
+        "url": "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+      },
+      {
+        "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+        "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH813.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH813.png",
+    "render_seconds": 0.288,
+    "representation": "SƠ ĐỒ KHU VỰC",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH814",
+    "name": "Hai tên của một con tàu",
+    "category": "graphics",
+    "function": "Thẻ đổi tên và mắc cạn; không xóa bối cảnh buôn bán người bị nô lệ hóa.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      {
+        "title": "NC Department of Natural and Cultural Resources: Queen Anne’s Revenge (C-86)",
+        "url": "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+      },
+      {
+        "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+        "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH814.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH814.png",
+    "render_seconds": 0.279,
+    "representation": "DÒNG THỜI GIAN",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  },
+  {
+    "id": "DH815",
+    "name": "Chuông đồng và vật chứng",
+    "category": "graphics",
+    "function": "Sơ đồ cái chuông minh họa vai trò của mốc niên đại trong nhận dạng khảo cổ.",
+    "films": [
+      "Blackbeard"
+    ],
+    "sources": [
+      {
+        "title": "NC Queen Anne’s Revenge Project: diagnostic finds and discovery",
+        "url": "https://www.qaronline.org/history/discovery-shipwreck"
+      },
+      {
+        "title": "NC Queen Anne’s Revenge Project: History and wreck identification",
+        "url": "https://www.qaronline.org/maritime-history-pirates-and-stolen-ships"
+      }
+    ],
+    "status": "DRAFT PASS",
+    "qa": 3,
+    "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+    "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH815.svg",
+    "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH815.png",
+    "render_seconds": 0.296,
+    "representation": "VẬT CHỨNG · MINH HỌA",
+    "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường."
+  }
+]

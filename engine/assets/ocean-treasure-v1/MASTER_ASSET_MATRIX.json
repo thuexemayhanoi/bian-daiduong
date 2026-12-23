@@ -5581,6 +5581,401 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 11,
       "preview_sha256": "996bb60c33ddb34b99ed9dc0673f1b9755b8203285eea9f33752c84342889f33"
+    },
+    {
+      "id": "BC816",
+      "name": "Không gian trưng bày câu chuyện El Juncal",
+      "category": "environments",
+      "function": "Dãy bệ, tấm thuyết minh trống và điểm mở đầu; không sao chép một triển lãm có thật.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+      ],
+      "upgrade": "Thêm bảng tiến trình và caption được duyệt, kiểm chiều cao tầng hình.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 45,
+      "triangles": 700,
+      "bounds_scene_units": [
+        13.982000048343952,
+        4.328800004291535,
+        9
+      ],
+      "viewPixels": [
+        {
+          "area": 11883,
+          "clipped": 0
+        },
+        {
+          "area": 8927,
+          "clipped": 0
+        },
+        {
+          "area": 13052,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 111.09999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC816.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC816.json",
+      "render_seconds": 0.151,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 12,
+      "preview_sha256": "211a6a7a9ac783992725bef8e66784391d48be6707d930968508f2bf69ed9ae2"
+    },
+    {
+      "id": "BC817",
+      "name": "Bãi triều cửa biển kiểu Bắc Carolina",
+      "category": "environments",
+      "function": "Cồn cát và cửa nước yên dùng minh họa môi trường; không là bản đồ Beaufort Inlet.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/history/discovery-shipwreck",
+        "https://oceanservice.noaa.gov/facts/estuarychange.html"
+      ],
+      "upgrade": "Tách vật liệu đầm, vùng nước và thảm thực vật theo light rig.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 78,
+      "triangles": 5224,
+      "bounds_scene_units": [
+        24.29767753901989,
+        1.5706176914782244,
+        18
+      ],
+      "viewPixels": [
+        {
+          "area": 6819,
+          "clipped": 0
+        },
+        {
+          "area": 7497,
+          "clipped": 0
+        },
+        {
+          "area": 13341,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 105.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC817.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC817.json",
+      "render_seconds": 0.148,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 12,
+      "preview_sha256": "f378ef1e3b3e7e9432e2fefa6ec18332cce0d943124cf70fc1a333b340725b54"
+    },
+    {
+      "id": "BC818",
+      "name": "Phố cảng và cầu tàu thời thuộc địa minh họa",
+      "category": "environments",
+      "function": "Dãy gỗ và bến nhỏ để thiết lập bối cảnh; không gán từng nhà cho nhân vật lịch sử.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/history/discovery-shipwreck",
+        "https://www.qaronline.org/fall-1999-preliminary-field-summary/open"
+      ],
+      "upgrade": "Đối chiếu tài liệu kiến trúc địa phương và cải thiện cửa sổ.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 93,
+      "triangles": 3096,
+      "bounds_scene_units": [
+        24,
+        3.9139496406080294,
+        18
+      ],
+      "viewPixels": [
+        {
+          "area": 8084,
+          "clipped": 0
+        },
+        {
+          "area": 8020,
+          "clipped": 0
+        },
+        {
+          "area": 13277,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 74.69999999995343,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC818.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC818.json",
+      "render_seconds": 0.153,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 12,
+      "preview_sha256": "fafb89da20dfa232b0dcdcf13dcedbe65f56e4ddf9454270a5c3e29069f5cc06"
+    },
+    {
+      "id": "BC819",
+      "name": "Diorama lưới ghi nhận xác tàu",
+      "category": "environments",
+      "function": "Khung lưới và cụm mảnh gỗ minh họa khảo cổ, không tái tạo vị trí hiện vật QAR.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/history/discovery-shipwreck",
+        "https://www.qaronline.org/fall-1999-preliminary-field-summary/open"
+      ],
+      "upgrade": "Thêm nhãn mốc không tọa độ; kiểm độ đọc cảnh sát đáy.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 60,
+      "triangles": 4772,
+      "bounds_scene_units": [
+        23,
+        0.8206946949660778,
+        17
+      ],
+      "viewPixels": [
+        {
+          "area": 6800,
+          "clipped": 0
+        },
+        {
+          "area": 7580,
+          "clipped": 0
+        },
+        {
+          "area": 13488,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 95,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC819.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC819.json",
+      "render_seconds": 0.137,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 12,
+      "preview_sha256": "faad47bb21c3bad84148b7f073bd82cb152c000da86612f29e471407d550680d"
+    },
+    {
+      "id": "BC820",
+      "name": "Bàn bảo tồn với bể trống và giá lưu",
+      "category": "environments",
+      "function": "Không gian minh họa ghi nhận/bảo tồn, không hướng dẫn xử lý hóa chất và không mô phỏng phòng thật.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/history/discovery-shipwreck",
+        "https://www.unesco.org/en/articles/unesco-and-dominican-republic-protect-and-research-underwater-cultural-heritage-la-isabela-villa"
+      ],
+      "upgrade": "Thêm khay và hiện vật trung tính theo tư liệu bảo tồn.",
+      "definition": "engine/assets/ocean-treasure-v1/environments/assets.mjs",
+      "classification": "CGI minh họa",
+      "units": "Tỷ lệ bố cảnh ước lượng; không tọa độ khảo cổ",
+      "meshes": 74,
+      "triangles": 1096,
+      "bounds_scene_units": [
+        14.481999956644497,
+        4.213800056743622,
+        9.5
+      ],
+      "viewPixels": [
+        {
+          "area": 9951,
+          "clipped": 0
+        },
+        {
+          "area": 7674,
+          "clipped": 0
+        },
+        {
+          "area": 13225,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 96,
+      "preview": "engine/assets/ocean-treasure-v1/previews/BC820.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/BC820.json",
+      "render_seconds": 0.155,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 12,
+      "preview_sha256": "475f29f3517d8d97182de03a176557896cd024d30dbd50dae5a6f98312f17d05"
+    },
+    {
+      "id": "DH801",
+      "name": "Bối cảnh Land’s End",
+      "category": "graphics",
+      "function": "Sơ đồ đặt địa danh trong bối cảnh Tây Nam Anh, không đặt dấu xác tàu.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        {
+          "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+          "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+        },
+        {
+          "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH801.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH801.png",
+      "render_seconds": 0.361,
+      "representation": "SƠ ĐỒ KHU VỰC",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 12,
+      "preview_sha256": "324265c9f887aaada00a6959fcbe7200011c99400e3ecde60144e73a6c53062d"
+    },
+    {
+      "id": "DH802",
+      "name": "Hai dấu mốc hồ sơ 1641",
+      "category": "graphics",
+      "function": "Đối chiếu ghi chép cận thời và phân biệt ngày sự kiện với thời điểm tư liệu.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        {
+          "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+          "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+        },
+        {
+          "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH802.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH802.png",
+      "render_seconds": 0.386,
+      "representation": "HỒ SƠ LỊCH SỬ",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 12,
+      "preview_sha256": "43e44a6cda06fdf4e812a08c134a24fefb9f08c4c358007ea86d72b90919accd"
+    },
+    {
+      "id": "DH803",
+      "name": "Đọc ước tính kho hàng",
+      "category": "graphics",
+      "function": "Thẻ hai cột để tránh trình bày ước tính đương thời như kiểm kê hoặc giá trị hiện đại.",
+      "films": [
+        "Merchant Royal"
+      ],
+      "sources": [
+        {
+          "title": "Calendar of State Papers, Charles I, 30 September 1641 (digitized primary material)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calendar_of_State_Papers%2C_Domestic_series%2C_of_the_reign_of_Charles_I_%28IA_cu31924091770283%29.pdf#page=190"
+        },
+        {
+          "title": "University of New Brunswick Libraries, EEBO: 1641 pamphlet catalogue",
+          "url": "https://lib.unb.ca/eresources/collection/PQUEST.eebo?page=2471"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH803.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH803.png",
+      "render_seconds": 0.369,
+      "representation": "BẰNG CHỨNG ≠ ĐỊNH GIÁ",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 12,
+      "preview_sha256": "0d6f64418e3ef18ebb95051fe5bbe3faa58745b746a377f7c6d9dc2d65673042"
+    },
+    {
+      "id": "DH804",
+      "name": "Eo Malacca và Sumatra",
+      "category": "graphics",
+      "function": "Mở cảnh khu vực Malacca; không ghim vị trí xác tàu hay đường dò.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        {
+          "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+          "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+        },
+        {
+          "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+          "url": "https://whc.unesco.org/en/list/1223/"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH804.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH804.png",
+      "render_seconds": 0.271,
+      "representation": "SƠ ĐỒ KHU VỰC",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 12,
+      "preview_sha256": "e77fd169aeab57322135a182a69dd4781432b0f5ef89033bb55111140671e7f5"
+    },
+    {
+      "id": "DH805",
+      "name": "Từ hạm đội đến câu hỏi xác tàu",
+      "category": "graphics",
+      "function": "Ba bước phân biệt sự kiện ở Malacca, kế hoạch rời cảng và giới hạn nhận dạng dưới biển.",
+      "films": [
+        "Flor de la Mar"
+      ],
+      "sources": [
+        {
+          "title": "Muzium Negara: Portuguese ship model and Malacca, 1511",
+          "url": "https://www.muziumnegara.gov.my/en/model-portuguese-ship-flor-de-la-mar"
+        },
+        {
+          "title": "UNESCO World Heritage Centre: Melaka and the Straits of Malacca",
+          "url": "https://whc.unesco.org/en/list/1223/"
+        }
+      ],
+      "status": "DRAFT PASS",
+      "qa": 3,
+      "upgrade": "V2: rà nguồn và tiếng Việt trên màn hình điện thoại; duyệt biên tập; thử camera chuyển động trong cảnh đích.",
+      "definition": "engine/assets/ocean-treasure-v1/graphics/plates/DH805.svg",
+      "preview": "engine/assets/ocean-treasure-v1/graphics/previews/DH805.png",
+      "render_seconds": 0.341,
+      "representation": "DIỄN GIẢI LỊCH SỬ",
+      "qa_notes": "SVG gốc và PNG render; camera dịch nhẹ qua 3 khung Three.js CPU, chữ nằm trong vùng an toàn. Chưa duyệt biên tập/điện thoại, đồ họa tĩnh, không dùng dẫn đường.",
+      "batch": 12,
+      "preview_sha256": "e0fa46b560750031954c23b8c0e0eceace1f079c52d90770130d321faad70136"
     }
   ]
 }
