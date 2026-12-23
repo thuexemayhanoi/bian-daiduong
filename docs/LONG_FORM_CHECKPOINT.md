@@ -629,3 +629,7 @@ Thứ tự 09, lô 02. TECHNICAL PASS / EDITORIAL REVIEW HOLD (21/12/2026). Khô
 - **Phim tiếp theo: #31 BD-K001 — Merchant Royal, 13 phút, lô giao 07 (0/5).** Thay cho BD-L028 ghi ở checkpoint trước. Chưa mở phim, chưa tạo lock hay workflow.
 - Mốc lịch sử và nguồn của BD-K đều "Chưa kiểm chứng"; cần ít nhất 2 nguồn mỗi phim. Gói Ocean Treasure V1 mới là bản nháp 3/10.
 - 150 Shorts đã xếp lại trong V2 (97 mới, 53 giữ), vẫn tạm hoãn.
+
+### 23/12/2026 — Phim 31 BD-K001 Merchant Royal: xong nghiên cứu và kịch bản nháp 1
+- `research/BD-K001.md`, `scripts/BD-K001.md`, `films/BD-K001/lines.json`, `storyboards/BD-K001-plan.json`. 12 chương, 48 đoạn. HOLD biên tập, chờ chủ dự án duyệt lời dẫn.
+- Tài liệu 1641 mới đọc qua bản dẫn lại, cần mở bản gốc trước khi thu giọng. Chưa thu giọng, chưa render. API 0 USD.

@@ -1,0 +1,310 @@
+{
+ "id": "BD-K001",
+ "title": "Merchant Royal: Kho báu \"El Dorado của biển cả\" ở đâu?",
+ "voice": "Thiện Minh",
+ "status": "HOLD biên tập",
+ "chapters": {
+  "c00": "Con tàu làm cả London chao đảo",
+  "c01": "Một tàu buôn sinh ra ở Deptford",
+  "c02": "Dừng chân ở Cádiz",
+  "c03": "Chất cả gia tài lên một thân tàu yếu",
+  "c04": "Khi máy bơm ngừng lại",
+  "c05": "Tin dữ về tới đất liền",
+  "c06": "Chữ pound đánh lừa cả thế giới",
+  "c07": "Kho báu thật đáng giá bao nhiêu?",
+  "c08": "Lần tưởng như đã tìm thấy",
+  "c09": "Chiếc neo trong lưới cá",
+  "c10": "Quét hàng trăm dặm vuông đáy biển",
+  "c11": "Điều chúng ta thật sự biết"
+ },
+ "lines": [
+  {
+   "id": "l000",
+   "ch": "c00",
+   "vo": "Một đêm thứ Năm, ngày hai mươi ba tháng chín năm một nghìn sáu trăm bốn mươi mốt. Ngoài khơi mũi Len Zen, cực tây nam nước Anh, một con tàu buôn nặng nề đang chìm dần. Máy bơm đã hỏng, nước tràn vào khoang, và dưới những tầng ván tối là một khối của cải khổng lồ. Hình ảnh các bạn đang xem là tái dựng, không phải cảnh quay thật.",
+   "sub": "Một đêm thứ Năm, ngày 23 tháng 9 năm 1641. Ngoài khơi mũi Land's End, cực tây nam nước Anh, một con tàu buôn nặng nề đang chìm dần. Máy bơm đã hỏng, nước tràn vào khoang, và dưới những tầng ván tối là một khối của cải khổng lồ. Hình ảnh các bạn đang xem là tái dựng, không phải cảnh quay thật."
+  },
+  {
+   "id": "l001",
+   "ch": "c00",
+   "vo": "Tên của con tàu là Mơ chần Roi ồ, cũng được ghi là Roi ồ Mơ chần. Một tuần sau, một lá thư viết ở Luân Đôn gọi đây là tổn thất lớn nhất từng xảy ra với một con tàu. Gần bốn thế kỷ đã trôi qua. Đến tháng mười hai năm hai nghìn không trăm hai mươi sáu, vẫn chưa ai công bố bằng chứng xác nhận đã tìm thấy xác tàu.",
+   "sub": "Tên của con tàu là Merchant Royal, cũng được ghi là Royal Merchant. Một tuần sau, một lá thư viết ở London gọi đây là tổn thất lớn nhất từng xảy ra với một con tàu. Gần bốn thế kỷ đã trôi qua. Đến tháng 12 năm 2026, vẫn chưa ai công bố bằng chứng xác nhận đã tìm thấy xác tàu."
+  },
+  {
+   "id": "l002",
+   "ch": "c00",
+   "vo": "Trên mạng, bạn có thể đọc rằng kho báu này trị giá một tỷ bảng, bốn tỷ bảng, thậm chí hai mươi tỷ bảng. Người ta gọi nó là En đô ra đô của biển cả. Nhưng khi quay về những trang giấy được viết đúng năm một nghìn sáu trăm bốn mươi mốt, chúng ta sẽ thấy một chi tiết rất nhỏ có thể làm thay đổi toàn bộ con số ấy.",
+   "sub": "Trên mạng, bạn có thể đọc rằng kho báu này trị giá một tỷ bảng, bốn tỷ bảng, thậm chí hai mươi tỷ bảng. Người ta gọi nó là El Dorado của biển cả. Nhưng khi quay về những trang giấy được viết đúng năm 1641, chúng ta sẽ thấy một chi tiết rất nhỏ có thể làm thay đổi toàn bộ con số ấy."
+  },
+  {
+   "id": "l003",
+   "ch": "c00",
+   "vo": "Trong hành trình này, chúng ta sẽ đi theo con tàu từ xưởng đóng ở Luân Đôn tới cảng Ca đi, rồi trở lại đêm cuối cùng ngoài khơi Con uôn. Sau đó, chúng ta mở lại bản kê kho báu, xem một phát hiện từng gây nhầm lẫn khắp thế giới, và hỏi: vì sao biển vẫn giữ được bí mật này?",
+   "sub": "Trong hành trình này, chúng ta sẽ đi theo con tàu từ xưởng đóng ở London tới cảng Cádiz, rồi trở lại đêm cuối cùng ngoài khơi Cornwall. Sau đó, chúng ta mở lại bản kê kho báu, xem một phát hiện từng gây nhầm lẫn khắp thế giới, và hỏi: vì sao biển vẫn giữ được bí mật này?"
+  },
+  {
+   "id": "l004",
+   "ch": "c01",
+   "vo": "Theo các tài liệu phổ biến, Mơ chần Roi ồ được đóng ở Đét phợt, bên sông Tem, và hạ thủy năm một nghìn sáu trăm hai mươi bảy. Tàu có trọng tải khoảng bảy trăm tấn và mang theo ba mươi hai khẩu pháo. Đó là một con tàu lớn đối với thời ấy, vừa để chở hàng, vừa đủ sức tự vệ trên những tuyến biển nhiều rủi ro.",
+   "sub": "Theo các tài liệu phổ biến, Merchant Royal được đóng ở Deptford, bên sông Thames, và hạ thủy năm 1627. Tàu có trọng tải khoảng 700 tấn và mang theo 32 khẩu pháo. Đó là một con tàu lớn đối với thời ấy, vừa để chở hàng, vừa đủ sức tự vệ trên những tuyến biển nhiều rủi ro."
+  },
+  {
+   "id": "l005",
+   "ch": "c01",
+   "vo": "Pháo trên tàu buôn không có nghĩa đây là tàu chiến. Ở thế kỷ mười bảy, một chuyến hàng xa có thể gặp cướp biển hoặc tàu của nước thù địch. Mỗi khẩu pháo làm con tàu an toàn hơn, nhưng cũng nặng hơn. Mô hình của chúng tôi chỉ gợi lại dáng tàu thời kỳ đó, vì chưa có bản vẽ gốc nào được xác nhận.",
+   "sub": "Pháo trên tàu buôn không có nghĩa đây là tàu chiến. Ở thế kỷ 17, một chuyến hàng xa có thể gặp cướp biển hoặc tàu của nước thù địch. Mỗi khẩu pháo làm con tàu an toàn hơn, nhưng cũng nặng hơn. Mô hình của chúng tôi chỉ gợi lại dáng tàu thời kỳ đó, vì chưa có bản vẽ gốc nào được xác nhận."
+  },
+  {
+   "id": "l006",
+   "ch": "c01",
+   "vo": "Người chỉ huy là thuyền trưởng Giôn Lim bri. Từ khoảng năm một nghìn sáu trăm ba mươi bảy đến năm một nghìn sáu trăm bốn mươi, ông buôn bán với các thuộc địa Tây Ban Nha ở vùng Ca ri bê. Khi ấy Anh và Tây Ban Nha đang có hòa bình, nên một tàu Anh có thể ghé những bến cảng mà vài thập kỷ trước còn là đất của đối thủ.",
+   "sub": "Người chỉ huy là thuyền trưởng John Limbrey. Từ khoảng năm 1637 đến năm 1640, ông buôn bán với các thuộc địa Tây Ban Nha ở vùng Caribe. Khi ấy Anh và Tây Ban Nha đang có hòa bình, nên một tàu Anh có thể ghé những bến cảng mà vài thập kỷ trước còn là đất của đối thủ."
+  },
+  {
+   "id": "l007",
+   "ch": "c01",
+   "vo": "Đó là một nghề sinh lời, nhưng con tàu phải trả giá. Nhiều năm ở vùng biển ấm, gỗ bị sinh vật biển đục, mối trét giữa các tấm ván lỏng dần, thân tàu liên tục bị sóng vặn. Đây là vấn đề chung của tàu gỗ. Với Mơ chần Roi ồ, các nguồn đều nhắc tới một điều đáng ngại: con tàu đã bị rò nước.",
+   "sub": "Đó là một nghề sinh lời, nhưng con tàu phải trả giá. Nhiều năm ở vùng biển ấm, gỗ bị sinh vật biển đục, mối trét giữa các tấm ván lỏng dần, thân tàu liên tục bị sóng vặn. Đây là vấn đề chung của tàu gỗ. Với Merchant Royal, các nguồn đều nhắc tới một điều đáng ngại: con tàu đã bị rò nước."
+  },
+  {
+   "id": "l008",
+   "ch": "c02",
+   "vo": "Trên đường trở về, Mơ chần Roi ồ ghé cảng Ca đi ở miền nam Tây Ban Nha. Ca đi là cửa ngõ nối châu Âu với châu Mỹ, nơi bạc từ bên kia đại dương được bốc dỡ, cân đếm và chuyển đi. Tàu ở lại đây khá lâu để sửa chữa. Một con tàu khác, Đâu vơ Mơ chần, cũng có mặt để cùng lên đường.",
+   "sub": "Trên đường trở về, Merchant Royal ghé cảng Cádiz ở miền nam Tây Ban Nha. Cádiz là cửa ngõ nối châu Âu với châu Mỹ, nơi bạc từ bên kia đại dương được bốc dỡ, cân đếm và chuyển đi. Tàu ở lại đây khá lâu để sửa chữa. Một con tàu khác, Dover Merchant, cũng có mặt để cùng lên đường."
+  },
+  {
+   "id": "l009",
+   "ch": "c02",
+   "vo": "Rồi câu chuyện rẽ hướng. Theo lời kể được nhắc lại trong nhiều nguồn hiện đại, một con tàu Tây Ban Nha ở Ca đi bốc cháy ngay trước khi nhận một chuyến hàng đặc biệt. Đó là tiền để trả lương cho quân đội Tây Ban Nha ở Phlan đơ, vùng đất ngày nay chủ yếu thuộc Bỉ.",
+   "sub": "Rồi câu chuyện rẽ hướng. Theo lời kể được nhắc lại trong nhiều nguồn hiện đại, một con tàu Tây Ban Nha ở Cádiz bốc cháy ngay trước khi nhận một chuyến hàng đặc biệt. Đó là tiền để trả lương cho quân đội Tây Ban Nha ở Flanders, vùng đất ngày nay chủ yếu thuộc Bỉ."
+  },
+  {
+   "id": "l010",
+   "ch": "c02",
+   "vo": "Một chuyến hàng gấp, một con tàu vừa mất, và một thuyền trưởng Anh đang sẵn khoang trống. Lim bri đề nghị chở số tiền ấy đến An uốp trên đường về nhà. Với ông, đó là cơ hội kiếm thêm cước phí. Với người Tây Ban Nha, một tàu Anh trung lập có thể là lựa chọn hợp lý giữa thời chiến.",
+   "sub": "Một chuyến hàng gấp, một con tàu vừa mất, và một thuyền trưởng Anh đang sẵn khoang trống. Limbrey đề nghị chở số tiền ấy đến Antwerp trên đường về nhà. Với ông, đó là cơ hội kiếm thêm cước phí. Với người Tây Ban Nha, một tàu Anh trung lập có thể là lựa chọn hợp lý giữa thời chiến."
+  },
+  {
+   "id": "l011",
+   "ch": "c02",
+   "vo": "Không phải chi tiết nào ở đây cũng chắc chắn như nhau. Việc tàu ghé Ca đi và chở của cải cho thương nhân An uốp có căn cứ khá vững. Còn vụ cháy và con số ba mươi nghìn binh lính chủ yếu đến từ các bài viết đời sau. Chúng tôi giữ lại vì nó giải thích câu chuyện, nhưng bạn nên coi là lời kể cần kiểm chứng.",
+   "sub": "Không phải chi tiết nào ở đây cũng chắc chắn như nhau. Việc tàu ghé Cádiz và chở của cải cho thương nhân Antwerp có căn cứ khá vững. Còn vụ cháy và con số ba mươi nghìn binh lính chủ yếu đến từ các bài viết đời sau. Chúng tôi giữ lại vì nó giải thích câu chuyện, nhưng bạn nên coi là lời kể cần kiểm chứng."
+  },
+  {
+   "id": "l012",
+   "ch": "c03",
+   "vo": "Hãy hình dung khoang hàng những ngày trước khi nhổ neo. Bạc thỏi, tiền xu đựng trong rương và bao, cùng hàng hóa mang về từ vùng Ca ri bê. Ngoài hàng của thương nhân còn có tài sản riêng của thủy thủ. Bản kê gốc đầy đủ chưa được tìm thấy, vì vậy cách sắp xếp trong cảnh này là phỏng dựng.",
+   "sub": "Hãy hình dung khoang hàng những ngày trước khi nhổ neo. Bạc thỏi, tiền xu đựng trong rương và bao, cùng hàng hóa mang về từ vùng Caribe. Ngoài hàng của thương nhân còn có tài sản riêng của thủy thủ. Bản kê gốc đầy đủ chưa được tìm thấy, vì vậy cách sắp xếp trong cảnh này là phỏng dựng."
+  },
+  {
+   "id": "l013",
+   "ch": "c03",
+   "vo": "Kim loại quý có một đặc điểm nguy hiểm: rất nặng nhưng chiếm ít chỗ. Nếu được xếp thấp và chèn chặt, nó có thể giúp tàu đằm hơn. Nhưng khi thân tàu đã yếu, mỗi con sóng lại dồn thêm lực lên các mối ghép. Nguyên lý ấy đúng với tàu gỗ nói chung. Chúng ta không có số đo riêng của Mơ chần Roi ồ.",
+   "sub": "Kim loại quý có một đặc điểm nguy hiểm: rất nặng nhưng chiếm ít chỗ. Nếu được xếp thấp và chèn chặt, nó có thể giúp tàu đằm hơn. Nhưng khi thân tàu đã yếu, mỗi con sóng lại dồn thêm lực lên các mối ghép. Nguyên lý ấy đúng với tàu gỗ nói chung. Chúng ta không có số đo riêng của Merchant Royal."
+  },
+  {
+   "id": "l014",
+   "ch": "c03",
+   "vo": "Cuối tháng tám năm một nghìn sáu trăm bốn mươi mốt, hai con tàu rời Ca đi. Trước mặt họ là vịnh Bít cay rồi tới cửa eo biển Măng sơ, vùng biển mà thời tiết mùa thu có thể thay đổi rất nhanh. Đâu vơ Mơ chần đi cùng Mơ chần Roi ồ. Lúc đó không ai biết rằng chính con tàu đồng hành này sẽ quyết định ai còn sống trở về.",
+   "sub": "Cuối tháng 8 năm 1641, hai con tàu rời Cádiz. Trước mặt họ là vịnh Biscay rồi tới cửa eo biển Manche, vùng biển mà thời tiết mùa thu có thể thay đổi rất nhanh. Dover Merchant đi cùng Merchant Royal. Lúc đó không ai biết rằng chính con tàu đồng hành này sẽ quyết định ai còn sống trở về."
+  },
+  {
+   "id": "l015",
+   "ch": "c03",
+   "vo": "Sau vài tuần trên biển, vết rò xuất hiện trở lại. Việc sửa chữa ở Ca đi rõ ràng chưa đủ. Trên một con tàu gỗ, thấm nước là chuyện thường ngày, và thủy thủ thay nhau bơm nước ra. Mọi thứ vẫn trong tầm kiểm soát, miễn là máy bơm còn chạy nhanh hơn dòng nước tràn vào.",
+   "sub": "Sau vài tuần trên biển, vết rò xuất hiện trở lại. Việc sửa chữa ở Cádiz rõ ràng chưa đủ. Trên một con tàu gỗ, thấm nước là chuyện thường ngày, và thủy thủ thay nhau bơm nước ra. Mọi thứ vẫn trong tầm kiểm soát, miễn là máy bơm còn chạy nhanh hơn dòng nước tràn vào."
+  },
+  {
+   "id": "l016",
+   "ch": "c04",
+   "vo": "Máy bơm trên tàu thế kỷ mười bảy chủ yếu làm bằng gỗ, da và kim loại. Người ta kéo cần bơm hàng giờ, nước từ đáy khoang được đưa lên boong rồi chảy ra biển. Chỉ một miếng da rách, một ống bơm nghẹt vì mảnh vụn, là cả đoàn thủy thủ mất đi công cụ quan trọng nhất của mình.",
+   "sub": "Máy bơm trên tàu thế kỷ 17 chủ yếu làm bằng gỗ, da và kim loại. Người ta kéo cần bơm hàng giờ, nước từ đáy khoang được đưa lên boong rồi chảy ra biển. Chỉ một miếng da rách, một ống bơm nghẹt vì mảnh vụn, là cả đoàn thủy thủ mất đi công cụ quan trọng nhất của mình."
+  },
+  {
+   "id": "l017",
+   "ch": "c04",
+   "vo": "Ngày hai mươi ba tháng chín, thời tiết xấu, vết rò lớn dần, và máy bơm của Mơ chần Roi ồ hỏng. Nước trong khoang làm tàu chìm thấp hơn. Khi tàu thấp hơn, sóng càng dễ tràn lên boong. Đó là một vòng lặp mà thủy thủ thời ấy hiểu rất rõ: mỗi giờ trôi qua, cơ hội cứu tàu lại nhỏ đi.",
+   "sub": "Ngày 23 tháng 9, thời tiết xấu, vết rò lớn dần, và máy bơm của Merchant Royal hỏng. Nước trong khoang làm tàu chìm thấp hơn. Khi tàu thấp hơn, sóng càng dễ tràn lên boong. Đó là một vòng lặp mà thủy thủ thời ấy hiểu rất rõ: mỗi giờ trôi qua, cơ hội cứu tàu lại nhỏ đi."
+  },
+  {
+   "id": "l018",
+   "ch": "c04",
+   "vo": "Họ đang ở cách mũi Len Zen mười lít gơ, theo tựa đề của một tập sách in ngay trong năm một nghìn sáu trăm bốn mươi mốt. Lít gơ là đơn vị cũ, nên con số này thường được hiểu là khoảng ba mươi hải lý, tức chừng năm mươi lăm ki lô mét. Đủ gần để biết bờ biển ở đâu đó trong bóng tối, nhưng quá xa để có thể bơi vào.",
+   "sub": "Họ đang ở cách mũi Land's End mười league, theo tựa đề của một tập sách in ngay trong năm 1641. League là đơn vị cũ, nên con số này thường được hiểu là khoảng 30 hải lý, tức chừng 55 kilômét. Đủ gần để biết bờ biển ở đâu đó trong bóng tối, nhưng quá xa để có thể bơi vào."
+  },
+  {
+   "id": "l019",
+   "ch": "c04",
+   "vo": "Đến một lúc, thuyền trưởng phải chọn giữa hàng hóa và con người. Các nguồn cho biết Lim bri cùng khoảng bốn mươi người đã rời tàu bằng xuồng và được Đâu vơ Mơ chần cứu. Mười tám người chết đuối. Chúng ta không biết đầy đủ tên của họ. Trước khi nói về vàng, câu chuyện này là một đêm mất mát của những người đi biển.",
+   "sub": "Đến một lúc, thuyền trưởng phải chọn giữa hàng hóa và con người. Các nguồn cho biết Limbrey cùng khoảng bốn mươi người đã rời tàu bằng xuồng và được Dover Merchant cứu. Mười tám người chết đuối. Chúng ta không biết đầy đủ tên của họ. Trước khi nói về vàng, câu chuyện này là một đêm mất mát của những người đi biển."
+  },
+  {
+   "id": "l020",
+   "ch": "c05",
+   "vo": "Ngày ba mươi tháng chín, một lá thư từ Luân Đôn nhắc đến vụ chìm tàu. Lá thư nay nằm trong hồ sơ nhà nước thời vua Sác lơ đệ nhất. Người viết ước tính con tàu trị giá ít nhất bốn trăm nghìn bảng, và nói thương nhân An uốp thiệt hại nặng nhất, vì họ có tới ba trăm nghìn bảng kim loại quý trên tàu.",
+   "sub": "Ngày 30 tháng 9, một lá thư từ London nhắc đến vụ chìm tàu. Lá thư nay nằm trong hồ sơ nhà nước thời vua Charles đệ nhất. Người viết ước tính con tàu trị giá ít nhất 400.000 bảng, và nói thương nhân Antwerp thiệt hại nặng nhất, vì họ có tới 300.000 bảng kim loại quý trên tàu."
+  },
+  {
+   "id": "l021",
+   "ch": "c05",
+   "vo": "Đại sứ Vơ ni ở Anh cũng báo tin về nước. Theo nghiên cứu của nhà sử học Đây vít Crét xi, vị đại sứ mô tả ba trăm nghìn bảng bằng bạc, cùng gia vị và hàng hóa có giá trị tương đương, và nói giới buôn bán rất lo lắng. Hai nguồn khác nhau, cùng thời điểm, đều nhắc tới con số ba trăm nghìn bảng.",
+   "sub": "Đại sứ Venice ở Anh cũng báo tin về nước. Theo nghiên cứu của nhà sử học David Cressy, vị đại sứ mô tả 300.000 bảng bằng bạc, cùng gia vị và hàng hóa có giá trị tương đương, và nói giới buôn bán rất lo lắng. Hai nguồn khác nhau, cùng thời điểm, đều nhắc tới con số 300.000 bảng."
+  },
+  {
+   "id": "l022",
+   "ch": "c05",
+   "vo": "Một tập sách nhỏ xuất hiện trong năm ấy với tựa đề có thể dịch là Tin buồn từ biển cả. Nó hứa kể lại câu chuyện thật về con tàu mang theo cả một thế giới châu báu. Điều thú vị là hình minh họa lại không phải hình của Mơ chần Roi ồ. Nhà in đã dùng lại một bản khắc gỗ từ năm một nghìn năm trăm tám mươi bảy.",
+   "sub": "Một tập sách nhỏ xuất hiện trong năm ấy với tựa đề có thể dịch là Tin buồn từ biển cả. Nó hứa kể lại câu chuyện thật về con tàu mang theo cả một thế giới châu báu. Điều thú vị là hình minh họa lại không phải hình của Merchant Royal. Nhà in đã dùng lại một bản khắc gỗ từ năm 1587."
+  },
+  {
+   "id": "l023",
+   "ch": "c05",
+   "vo": "Như vậy, ngay từ năm một nghìn sáu trăm bốn mươi mốt, vụ đắm tàu đã vừa là tin tức, vừa là món hàng để bán. Các tài liệu này cho ta một nền tảng tốt: con tàu có thật, vụ chìm có thật, tổn thất rất lớn. Nhưng chúng cũng nhắc ta phải hỏi từng con số đến từ đâu, và ai là người đã viết ra nó.",
+   "sub": "Như vậy, ngay từ năm 1641, vụ đắm tàu đã vừa là tin tức, vừa là món hàng để bán. Các tài liệu này cho ta một nền tảng tốt: con tàu có thật, vụ chìm có thật, tổn thất rất lớn. Nhưng chúng cũng nhắc ta phải hỏi từng con số đến từ đâu, và ai là người đã viết ra nó."
+  },
+  {
+   "id": "l024",
+   "ch": "c06",
+   "vo": "Bây giờ hãy nhìn vào câu được chép lại nhiều nhất. Rất nhiều bài báo viết rằng tàu chở một trăm nghìn pao vàng. Trong tiếng Anh, pao có hai nghĩa. Nó là đơn vị cân nặng, và cũng là đồng bảng Anh. Nếu hiểu là cân nặng, con tàu chở hơn bốn mươi lăm tấn vàng, và giá trị ngày nay sẽ lên tới nhiều tỷ bảng.",
+   "sub": "Bây giờ hãy nhìn vào câu được chép lại nhiều nhất. Rất nhiều bài báo viết rằng tàu chở 100.000 pound vàng. Trong tiếng Anh, pound có hai nghĩa. Nó là đơn vị cân nặng, và cũng là đồng bảng Anh. Nếu hiểu là cân nặng, con tàu chở hơn 45 tấn vàng, và giá trị ngày nay sẽ lên tới nhiều tỷ bảng."
+  },
+  {
+   "id": "l025",
+   "ch": "c06",
+   "vo": "Nhưng tập sách năm một nghìn sáu trăm bốn mươi mốt lại nói tới một trăm nghìn pao bằng vàng, và số châu báu có giá trị tương đương. Đặt trong ngữ cảnh ấy, pao gần như chắc chắn là tiền, không phải cân nặng. Một bài phân tích của kênh Hít xtơ ri quy số tiền này ra khoảng hai mươi sáu nghìn tám trăm ao xơ, tức chừng tám trăm ba mươi ki lô gam vàng.",
+   "sub": "Nhưng tập sách năm 1641 lại nói tới 100.000 pound bằng vàng, và số châu báu có giá trị tương đương. Đặt trong ngữ cảnh ấy, pound gần như chắc chắn là tiền, không phải cân nặng. Một bài phân tích của kênh History quy số tiền này ra khoảng 26.800 ounce, tức chừng 830 kilôgam vàng."
+  },
+  {
+   "id": "l026",
+   "ch": "c06",
+   "vo": "Chúng ta có thể tự kiểm tra. Nếu thật sự có bốn mươi lăm tấn vàng, thì tính theo giá vàng thời đó, chỉ riêng số vàng đã đáng giá hơn năm triệu bảng. Con số ấy gấp hơn mười ba lần tổng thiệt hại mà lá thư ở Luân Đôn ghi lại. Hai điều này không thể cùng đúng. Đây là phép tính của chúng tôi, để kiểm tra độ hợp lý.",
+   "sub": "Chúng ta có thể tự kiểm tra. Nếu thật sự có 45 tấn vàng, thì tính theo giá vàng thời đó, chỉ riêng số vàng đã đáng giá hơn năm triệu bảng. Con số ấy gấp hơn mười ba lần tổng thiệt hại mà lá thư ở London ghi lại. Hai điều này không thể cùng đúng. Đây là phép tính của chúng tôi, để kiểm tra độ hợp lý."
+  },
+  {
+   "id": "l027",
+   "ch": "c06",
+   "vo": "Vậy là chỉ một chữ có hai nghĩa đã giúp kho báu lớn lên hơn năm mươi lần trên mặt giấy. Tám trăm ba mươi ki lô gam vàng vẫn là một gia tài khổng lồ. Nhưng nó thuộc về một câu chuyện khác, thực tế hơn nhiều so với hình ảnh khoang tàu chất đầy hàng chục tấn vàng.",
+   "sub": "Vậy là chỉ một chữ có hai nghĩa đã giúp kho báu lớn lên hơn năm mươi lần trên mặt giấy. Tám trăm ba mươi kilôgam vàng vẫn là một gia tài khổng lồ. Nhưng nó thuộc về một câu chuyện khác, thực tế hơn nhiều so với hình ảnh khoang tàu chất đầy hàng chục tấn vàng."
+  },
+  {
+   "id": "l028",
+   "ch": "c07",
+   "vo": "Ngoài vàng, các nguồn hiện đại thường kể thêm bốn trăm thỏi bạc Mê hi cô và gần nửa triệu đồng tám rê an, loại tiền bạc nổi tiếng của Tây Ban Nha. Chúng tôi chưa tìm được bản kê gốc xác nhận chính xác hai con số này. Dù vậy, một lượng bạc lớn trên tàu hoàn toàn phù hợp với những gì thư từ năm một nghìn sáu trăm bốn mươi mốt mô tả.",
+   "sub": "Ngoài vàng, các nguồn hiện đại thường kể thêm 400 thỏi bạc Mexico và gần nửa triệu đồng tám real, loại tiền bạc nổi tiếng của Tây Ban Nha. Chúng tôi chưa tìm được bản kê gốc xác nhận chính xác hai con số này. Dù vậy, một lượng bạc lớn trên tàu hoàn toàn phù hợp với những gì thư từ năm 1641 mô tả."
+  },
+  {
+   "id": "l029",
+   "ch": "c07",
+   "vo": "Quy đổi ra tiền ngày nay còn khó hơn. Tính theo sức mua, tính theo giá kim loại, hay tính theo giá đấu giá tiền cổ sẽ cho ba kết quả rất khác nhau. Bài viết của kênh Hít xtơ ri đưa ra khoảng một trăm năm mươi tới ba trăm triệu bảng, và gọi mức hai mươi tỷ là không có cơ sở.",
+   "sub": "Quy đổi ra tiền ngày nay còn khó hơn. Tính theo sức mua, tính theo giá kim loại, hay tính theo giá đấu giá tiền cổ sẽ cho ba kết quả rất khác nhau. Bài viết của kênh History đưa ra khoảng 150 tới 300 triệu bảng, và gọi mức hai mươi tỷ là không có cơ sở."
+  },
+  {
+   "id": "l030",
+   "ch": "c07",
+   "vo": "Một phần kho báu có thể cũng không còn ở đó. Tài liệu không cho thấy của cải được chuyển kịp sang Đâu vơ Mơ chần, nhưng cũng không ai có thể kiểm đếm. Nếu xác tàu được tìm thấy, giá trị lớn nhất có lẽ không nằm ở vàng. Nó nằm ở đồ dùng, hàng hóa và dấu vết đời sống của những người trên tàu.",
+   "sub": "Một phần kho báu có thể cũng không còn ở đó. Tài liệu không cho thấy của cải được chuyển kịp sang Dover Merchant, nhưng cũng không ai có thể kiểm đếm. Nếu xác tàu được tìm thấy, giá trị lớn nhất có lẽ không nằm ở vàng. Nó nằm ở đồ dùng, hàng hóa và dấu vết đời sống của những người trên tàu."
+  },
+  {
+   "id": "l031",
+   "ch": "c07",
+   "vo": "Với nhà khảo cổ, một chiếc thìa có tên khắc hay một chồng tiền còn nguyên vị trí có thể kể nhiều hơn một rương vàng đã bị xáo trộn. Vì thế, câu hỏi đáng giá nhất không phải là ai sẽ giàu lên. Câu hỏi là liệu xác tàu có còn đủ nguyên vẹn để kể lại đêm cuối cùng của mình hay không.",
+   "sub": "Với nhà khảo cổ, một chiếc thìa có tên khắc hay một chồng tiền còn nguyên vị trí có thể kể nhiều hơn một rương vàng đã bị xáo trộn. Vì thế, câu hỏi đáng giá nhất không phải là ai sẽ giàu lên. Câu hỏi là liệu xác tàu có còn đủ nguyên vẹn để kể lại đêm cuối cùng của mình hay không."
+  },
+  {
+   "id": "l032",
+   "ch": "c08",
+   "vo": "Tháng năm năm hai nghìn không trăm linh bảy, công ty Ô đi xi Ma rin Ếch xplo rây sần của Mỹ công bố một tin chấn động: họ đã vớt được khoảng nửa triệu đồng xu từ một xác tàu ở Đại Tây Dương. Công ty dùng mật danh Thiên Nga Đen và không nói rõ tên tàu hay vị trí. Báo chí lập tức nghĩ tới Mơ chần Roi ồ.",
+   "sub": "Tháng 5 năm 2007, công ty Odyssey Marine Exploration của Mỹ công bố một tin chấn động: họ đã vớt được khoảng nửa triệu đồng xu từ một xác tàu ở Đại Tây Dương. Công ty dùng mật danh Thiên Nga Đen và không nói rõ tên tàu hay vị trí. Báo chí lập tức nghĩ tới Merchant Royal."
+  },
+  {
+   "id": "l033",
+   "ch": "c08",
+   "vo": "Sự im lặng ấy làm tin đồn lan nhanh. Nhưng Tây Ban Nha tin rằng đó là tàu của họ, và vụ việc được đưa ra tòa án ở Mỹ. Các chứng cứ về vị trí, đồng xu và khẩu pháo đã dẫn đến một con tàu khác hẳn: khinh hạm Nu ét tra Xê nhô ra đê lát Méc xê đét, chìm năm một nghìn tám trăm linh bốn, muộn hơn Mơ chần Roi ồ một trăm sáu mươi ba năm.",
+   "sub": "Sự im lặng ấy làm tin đồn lan nhanh. Nhưng Tây Ban Nha tin rằng đó là tàu của họ, và vụ việc được đưa ra tòa án ở Mỹ. Các chứng cứ về vị trí, đồng xu và khẩu pháo đã dẫn đến một con tàu khác hẳn: khinh hạm Nuestra Señora de las Mercedes, chìm năm 1804, muộn hơn Merchant Royal 163 năm."
+  },
+  {
+   "id": "l034",
+   "ch": "c08",
+   "vo": "Tháng chín năm hai nghìn không trăm mười một, tòa phúc thẩm Mỹ giữ nguyên phán quyết có lợi cho Tây Ban Nha. Tháng hai năm hai nghìn không trăm mười hai, khoảng năm trăm chín mươi bốn nghìn đồng xu được đưa về Ma đrít. Công ty tìm thấy kho báu phải trả lại toàn bộ. Còn Mơ chần Roi ồ thì lại trở về đúng chỗ cũ trong danh sách những con tàu mất tích.",
+   "sub": "Tháng 9 năm 2011, tòa phúc thẩm Mỹ giữ nguyên phán quyết có lợi cho Tây Ban Nha. Tháng 2 năm 2012, khoảng 594.000 đồng xu được đưa về Madrid. Công ty tìm thấy kho báu phải trả lại toàn bộ. Còn Merchant Royal thì lại trở về đúng chỗ cũ trong danh sách những con tàu mất tích."
+  },
+  {
+   "id": "l035",
+   "ch": "c08",
+   "vo": "Vụ Thiên Nga Đen để lại hai bài học. Thứ nhất, một kho tiền lớn chưa đủ để nhận ra tên con tàu. Thứ hai, tìm thấy không có nghĩa là được sở hữu. Với Mơ chần Roi ồ, câu hỏi pháp lý có thể còn rối hơn: tàu của người Anh, nhưng phần lớn kim loại quý lại thuộc về thương nhân ở An uốp.",
+   "sub": "Vụ Thiên Nga Đen để lại hai bài học. Thứ nhất, một kho tiền lớn chưa đủ để nhận ra tên con tàu. Thứ hai, tìm thấy không có nghĩa là được sở hữu. Với Merchant Royal, câu hỏi pháp lý có thể còn rối hơn: tàu của người Anh, nhưng phần lớn kim loại quý lại thuộc về thương nhân ở Antwerp."
+  },
+  {
+   "id": "l036",
+   "ch": "c09",
+   "vo": "Tháng ba năm hai nghìn không trăm mười chín, tàu cá Xpi rít tịt Lây đi kéo lưới ngoài khơi Con uôn và gặp một vật nặng bất thường. Đó là một chiếc neo lớn, thân dài, phủ đầy rỉ sét. Vị trí được báo cách Len Zen khoảng hai mươi dặm. Chỉ vài ngày sau, nhiều tờ báo đã viết rằng đây có thể là neo của Mơ chần Roi ồ.",
+   "sub": "Tháng 3 năm 2019, tàu cá Spirited Lady kéo lưới ngoài khơi Cornwall và gặp một vật nặng bất thường. Đó là một chiếc neo lớn, thân dài, phủ đầy rỉ sét. Vị trí được báo cách Land's End khoảng 20 dặm. Chỉ vài ngày sau, nhiều tờ báo đã viết rằng đây có thể là neo của Merchant Royal."
+  },
+  {
+   "id": "l037",
+   "ch": "c09",
+   "vo": "Một chuyên gia lặn địa phương nói chiếc neo phù hợp với loại tàu ấy. Nhưng chính ông cũng thừa nhận có rất nhiều chiếc neo trông giống như vậy. Ước tính tuổi của nó trải dài từ năm một nghìn sáu trăm đến năm một nghìn tám trăm. Trong hai thế kỷ đó, vô số con tàu đã qua lại ở cửa eo biển Măng sơ.",
+   "sub": "Một chuyên gia lặn địa phương nói chiếc neo phù hợp với loại tàu ấy. Nhưng chính ông cũng thừa nhận có rất nhiều chiếc neo trông giống như vậy. Ước tính tuổi của nó trải dài từ năm 1600 đến năm 1800. Trong hai thế kỷ đó, vô số con tàu đã qua lại ở cửa eo biển Manche."
+  },
+  {
+   "id": "l038",
+   "ch": "c09",
+   "vo": "Tót Xti vân, một người tìm tàu đắm ở quần đảo Xi li, cho rằng chiếc neo có thể là của Hà Lan và quá muộn để thuộc về Mơ chần Roi ồ. Vậy là cùng một vật, có hai cách đọc trái ngược. Đến nay, chưa có chứng cứ nào nối chắc chắn chiếc neo với con tàu.",
+   "sub": "Todd Stevens, một người tìm tàu đắm ở quần đảo Scilly, cho rằng chiếc neo có thể là của Hà Lan và quá muộn để thuộc về Merchant Royal. Vậy là cùng một vật, có hai cách đọc trái ngược. Đến nay, chưa có chứng cứ nào nối chắc chắn chiếc neo với con tàu."
+  },
+  {
+   "id": "l039",
+   "ch": "c09",
+   "vo": "Một chiếc neo cũng không nhất thiết nằm cạnh xác tàu. Thủy thủ có thể đã chặt bỏ nó trong bão, hoặc lưới cá đời sau đã kéo nó đi xa. Nó là một manh mối, không phải tấm biển chỉ đường. Muốn trả lời câu hỏi thật sự, người ta phải nhìn được cả một vùng đáy biển rộng lớn.",
+   "sub": "Một chiếc neo cũng không nhất thiết nằm cạnh xác tàu. Thủy thủ có thể đã chặt bỏ nó trong bão, hoặc lưới cá đời sau đã kéo nó đi xa. Nó là một manh mối, không phải tấm biển chỉ đường. Muốn trả lời câu hỏi thật sự, người ta phải nhìn được cả một vùng đáy biển rộng lớn."
+  },
+  {
+   "id": "l040",
+   "ch": "c10",
+   "vo": "Năm hai nghìn không trăm hai mươi bốn, công ty Mân ti bim Xơ vít xịt ở Con uôn thông báo một cuộc tìm kiếm mới. Người đứng đầu là Nai giồ Hót, từng là ngư dân và thợ lặn. Kế hoạch được báo chí mô tả là bao phủ khoảng hai trăm dặm vuông ở cửa eo biển Măng sơ, bằng xô na và phương tiện không người lái dưới nước.",
+   "sub": "Năm 2024, công ty Multibeam Services ở Cornwall thông báo một cuộc tìm kiếm mới. Người đứng đầu là Nigel Hodge, từng là ngư dân và thợ lặn. Kế hoạch được báo chí mô tả là bao phủ khoảng 200 dặm vuông ở cửa eo biển Manche, bằng sonar và phương tiện không người lái dưới nước."
+  },
+  {
+   "id": "l041",
+   "ch": "c10",
+   "vo": "Xô na gửi âm thanh xuống đáy rồi nghe tiếng vọng quay về. Từ thời gian và cường độ của tiếng vọng, máy tính vẽ ra hình dạng đáy biển. Trên bản đồ ấy, một xác tàu có thể chỉ là một gờ nhỏ. Sau đó, rô bốt phải xuống tận nơi, chiếu đèn và ghi hình để biết đó là tàu, là đá hay là rác.",
+   "sub": "Sonar gửi âm thanh xuống đáy rồi nghe tiếng vọng quay về. Từ thời gian và cường độ của tiếng vọng, máy tính vẽ ra hình dạng đáy biển. Trên bản đồ ấy, một xác tàu có thể chỉ là một gờ nhỏ. Sau đó, robot phải xuống tận nơi, chiếu đèn và ghi hình để biết đó là tàu, là đá hay là rác."
+  },
+  {
+   "id": "l042",
+   "ch": "c10",
+   "vo": "Vùng biển này lại đặc biệt khó. Bờ Con uôn đã chứng kiến rất nhiều vụ đắm tàu qua nhiều thế kỷ, nên thấy một xác tàu chưa có nghĩa là thấy đúng tàu. Thủy triều mạnh, tầm nhìn kém, lưới kéo cào qua đáy. Còn gỗ không được trầm tích che phủ có thể đã bị sinh vật biển ăn mất từ lâu.",
+   "sub": "Vùng biển này lại đặc biệt khó. Bờ Cornwall đã chứng kiến rất nhiều vụ đắm tàu qua nhiều thế kỷ, nên thấy một xác tàu chưa có nghĩa là thấy đúng tàu. Thủy triều mạnh, tầm nhìn kém, lưới kéo cào qua đáy. Còn gỗ không được trầm tích che phủ có thể đã bị sinh vật biển ăn mất từ lâu."
+  },
+  {
+   "id": "l043",
+   "ch": "c10",
+   "vo": "Đến tháng mười hai năm hai nghìn không trăm hai mươi sáu, báo chí vẫn viết rằng cuộc tìm kiếm ấy chưa tìm ra thân tàu. Vị trí mười lít gơ chỉ là ước lượng của những người vừa thoát chết trong đêm. Chỉ cần sai vài hải lý, vùng tìm kiếm đã rộng thêm rất nhiều. Biển không cần giấu quá kỹ, vì chính chúng ta chưa biết phải nhìn vào đâu.",
+   "sub": "Đến tháng 12 năm 2026, báo chí vẫn viết rằng cuộc tìm kiếm ấy chưa tìm ra thân tàu. Vị trí mười league chỉ là ước lượng của những người vừa thoát chết trong đêm. Chỉ cần sai vài hải lý, vùng tìm kiếm đã rộng thêm rất nhiều. Biển không cần giấu quá kỹ, vì chính chúng ta chưa biết phải nhìn vào đâu."
+  },
+  {
+   "id": "l044",
+   "ch": "c11",
+   "vo": "Hãy xếp lại mọi thứ. Chúng ta biết Mơ chần Roi ồ là một con tàu có thật, chìm ngày hai mươi ba tháng chín năm một nghìn sáu trăm bốn mươi mốt ngoài khơi Len Zen. Chúng ta biết nó mang theo một khối tài sản khiến Luân Đôn và An uốp chấn động. Và chúng ta biết mười tám người được ghi nhận là đã không trở về.",
+   "sub": "Hãy xếp lại mọi thứ. Chúng ta biết Merchant Royal là một con tàu có thật, chìm ngày 23 tháng 9 năm 1641 ngoài khơi Land's End. Chúng ta biết nó mang theo một khối tài sản khiến London và Antwerp chấn động. Và chúng ta biết mười tám người được ghi nhận là đã không trở về."
+  },
+  {
+   "id": "l045",
+   "ch": "c11",
+   "vo": "Chúng ta có lý do mạnh để tin rằng con số một trăm nghìn pao vàng là tiền, không phải cân nặng. Những mức giá nhiều tỷ bảng vì thế cần được xem lại. Còn chiếc neo năm hai nghìn không trăm mười chín mới chỉ là một khả năng. Và kho tiền năm hai nghìn không trăm linh bảy thì chắc chắn thuộc về một con tàu khác.",
+   "sub": "Chúng ta có lý do mạnh để tin rằng con số 100.000 pound vàng là tiền, không phải cân nặng. Những mức giá nhiều tỷ bảng vì thế cần được xem lại. Còn chiếc neo năm 2019 mới chỉ là một khả năng. Và kho tiền năm 2007 thì chắc chắn thuộc về một con tàu khác."
+  },
+  {
+   "id": "l046",
+   "ch": "c11",
+   "vo": "Điều chưa biết vẫn còn nhiều: vị trí chính xác, tình trạng thân tàu, bản kê hàng đầy đủ, và liệu có ai từng âm thầm lấy đi thứ gì hay không. Nếu một ngày xác tàu được xác nhận, câu trả lời cần đến từ khảo cổ cẩn thận, chứ không phải từ cuộc đua xem ai vớt được vàng trước.",
+   "sub": "Điều chưa biết vẫn còn nhiều: vị trí chính xác, tình trạng thân tàu, bản kê hàng đầy đủ, và liệu có ai từng âm thầm lấy đi thứ gì hay không. Nếu một ngày xác tàu được xác nhận, câu trả lời cần đến từ khảo cổ cẩn thận, chứ không phải từ cuộc đua xem ai vớt được vàng trước."
+  },
+  {
+   "id": "l047",
+   "ch": "c11",
+   "vo": "Có lẽ đó là lý do Mơ chần Roi ồ vẫn cuốn hút. Không chỉ vì vàng, mà vì khoảng cách giữa một sự kiện có thật và huyền thoại lớn dần quanh nó. Theo bạn, con tàu này có nên được tìm thấy không? Hãy để lại ý kiến, và theo dõi Bí Ẩn Đại Dương để cùng đi tiếp tới kho báu Ma lắc ca đã biến mất năm một nghìn năm trăm mười một.",
+   "sub": "Có lẽ đó là lý do Merchant Royal vẫn cuốn hút. Không chỉ vì vàng, mà vì khoảng cách giữa một sự kiện có thật và huyền thoại lớn dần quanh nó. Theo bạn, con tàu này có nên được tìm thấy không? Hãy để lại ý kiến, và theo dõi Bí Ẩn Đại Dương để cùng đi tiếp tới kho báu Malacca đã biến mất năm 1511."
+  }
+ ]
+}

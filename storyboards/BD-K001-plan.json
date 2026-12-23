@@ -1,0 +1,297 @@
+{
+ "id": "BD-K001",
+ "film": 31,
+ "duration": 780,
+ "status": "DRAFT: chưa có source_sequence, chưa render",
+ "chapters": [
+  {
+   "id": "c00",
+   "title": "Con tàu làm cả London chao đảo",
+   "assets": [
+    "PT801",
+    "BC801",
+    "PT803",
+    "DH802",
+    "DH801"
+   ],
+   "cards": [
+    "card_00a",
+    "card_00b"
+   ],
+   "card_topics": [
+    "DH802 mốc 23/9 và 30/9/1641",
+    "DH801 bản đồ Land's End"
+   ],
+   "voice_ids": [
+    "l000",
+    "l001",
+    "l002",
+    "l003"
+   ]
+  },
+  {
+   "id": "c01",
+   "title": "Một tàu buôn sinh ra ở Deptford",
+   "assets": [
+    "PT801",
+    "PT854",
+    "PT849",
+    "PT853"
+   ],
+   "cards": [
+    "card_01a",
+    "card_01b"
+   ],
+   "card_topics": [
+    "Hồ sơ tàu: 1627, khoảng 700 tấn, 32 pháo",
+    "Tuyến Caribe 1637–1640"
+   ],
+   "voice_ids": [
+    "l004",
+    "l005",
+    "l006",
+    "l007"
+   ]
+  },
+  {
+   "id": "c02",
+   "title": "Dừng chân ở Cádiz",
+   "assets": [
+    "PT801",
+    "BC807",
+    "NG801",
+    "PT834"
+   ],
+   "cards": [
+    "card_02a",
+    "card_02b"
+   ],
+   "card_topics": [
+    "Cádiz → Antwerp: lộ trình dự kiến",
+    "Nhãn: vững / lời kể đời sau"
+   ],
+   "voice_ids": [
+    "l008",
+    "l009",
+    "l010",
+    "l011"
+   ]
+  },
+  {
+   "id": "c03",
+   "title": "Chất cả gia tài lên một thân tàu yếu",
+   "assets": [
+    "PT802",
+    "BC803",
+    "PT816",
+    "PT817",
+    "PT820",
+    "PT858",
+    "PT859"
+   ],
+   "cards": [
+    "card_03a",
+    "card_03b"
+   ],
+   "card_topics": [
+    "Nguyên lý: hàng nặng và thân tàu",
+    "Sơ đồ rò nước"
+   ],
+   "voice_ids": [
+    "l012",
+    "l013",
+    "l014",
+    "l015"
+   ]
+  },
+  {
+   "id": "c04",
+   "title": "Khi máy bơm ngừng lại",
+   "assets": [
+    "PT803",
+    "PT865",
+    "NG803",
+    "PT809"
+   ],
+   "cards": [
+    "card_04a",
+    "card_04b"
+   ],
+   "card_topics": [
+    "Vòng lặp: rò → thấp → sóng tràn",
+    "10 league ≈ 30 hải lý ≈ 55 km"
+   ],
+   "voice_ids": [
+    "l016",
+    "l017",
+    "l018",
+    "l019"
+   ]
+  },
+  {
+   "id": "c05",
+   "title": "Tin dữ về tới đất liền",
+   "assets": [
+    "BC804",
+    "PT835",
+    "PT862"
+   ],
+   "cards": [
+    "card_05a",
+    "card_05b"
+   ],
+   "card_topics": [
+    "£400.000 tổng · £300.000 của Antwerp",
+    "Bản khắc gỗ 1587 dùng lại 1641"
+   ],
+   "voice_ids": [
+    "l020",
+    "l021",
+    "l022",
+    "l023"
+   ]
+  },
+  {
+   "id": "c06",
+   "title": "Chữ pound đánh lừa cả thế giới",
+   "assets": [
+    "PT818",
+    "PT834",
+    "PT816"
+   ],
+   "cards": [
+    "card_06a",
+    "card_06b"
+   ],
+   "card_topics": [
+    "POUND: cân nặng ≠ bảng Anh",
+    "45 tấn so với khoảng 830 kg"
+   ],
+   "voice_ids": [
+    "l024",
+    "l025",
+    "l026",
+    "l027"
+   ]
+  },
+  {
+   "id": "c07",
+   "title": "Kho báu thật đáng giá bao nhiêu?",
+   "assets": [
+    "PT817",
+    "PT840",
+    "PT826",
+    "PT836"
+   ],
+   "cards": [
+    "card_07a",
+    "card_07b"
+   ],
+   "card_topics": [
+    "Vàng: có nguồn 1641 · Bạc thỏi, tiền xu: chưa có bản kê",
+    "£150–300 triệu so với £20 tỷ"
+   ],
+   "voice_ids": [
+    "l028",
+    "l029",
+    "l030",
+    "l031"
+   ]
+  },
+  {
+   "id": "c08",
+   "title": "Lần tưởng như đã tìm thấy",
+   "assets": [
+    "PT866",
+    "PT840",
+    "BC802",
+    "PT875"
+   ],
+   "cards": [
+    "card_08a",
+    "card_08b"
+   ],
+   "card_topics": [
+    "2007 → 2011 → 2012",
+    "1641 và 1804: cách 163 năm"
+   ],
+   "voice_ids": [
+    "l032",
+    "l033",
+    "l034",
+    "l035"
+   ]
+  },
+  {
+   "id": "c09",
+   "title": "Chiếc neo trong lưới cá",
+   "assets": [
+    "PT855",
+    "PT879",
+    "BC802"
+   ],
+   "cards": [
+    "card_09a",
+    "card_09b"
+   ],
+   "card_topics": [
+    "Neo: 1600–1800",
+    "Hai cách đọc trái ngược"
+   ],
+   "voice_ids": [
+    "l036",
+    "l037",
+    "l038",
+    "l039"
+   ]
+  },
+  {
+   "id": "c10",
+   "title": "Quét hàng trăm dặm vuông đáy biển",
+   "assets": [
+    "PT867",
+    "PT868",
+    "PT869",
+    "NG814",
+    "BC802"
+   ],
+   "cards": [
+    "card_10a",
+    "card_10b"
+   ],
+   "card_topics": [
+    "Sonar: gửi âm, nghe vọng",
+    "Khoảng 200 dặm vuông"
+   ],
+   "voice_ids": [
+    "l040",
+    "l041",
+    "l042",
+    "l043"
+   ]
+  },
+  {
+   "id": "c11",
+   "title": "Điều chúng ta thật sự biết",
+   "assets": [
+    "PT801",
+    "PT863",
+    "BC801"
+   ],
+   "cards": [
+    "card_11a",
+    "card_11b"
+   ],
+   "card_topics": [
+    "Biết · Suy luận · Chưa biết",
+    "Nguồn chính"
+   ],
+   "voice_ids": [
+    "l044",
+    "l045",
+    "l046",
+    "l047"
+   ]
+  }
+ ]
+}
