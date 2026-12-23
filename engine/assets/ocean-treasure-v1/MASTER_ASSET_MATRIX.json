@@ -544,6 +544,519 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 1,
       "preview_sha256": "321d75966a0175ef8ad4c6092889f14869cd402a34767dbf86e0e495d5384e02"
+    },
+    {
+      "id": "PT811",
+      "name": "El Juncal | sườn lộ tại lớp trầm tích",
+      "category": "ships",
+      "function": "Mẫu trường sườn cong, ván gãy và vài kiện hàng để minh họa cách tổ chức tranh luận khảo cổ.",
+      "films": [
+        "El Juncal"
+      ],
+      "sources": [
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+        "https://revistas.inah.gob.mx/index.php/antropologia/article/download/3018/2919/4766"
+      ],
+      "upgrade": "Thêm LOD trầm tích, nửa thân bị vùi và chi tiết đo mẫu; không dùng như tọa độ/ảnh khảo sát.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Hiện trường giả định, không phải tìm thấy El Juncal.",
+      "animated": false,
+      "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 414,
+      "triangles": 16388,
+      "bounds_scene_units": [
+        32.01800042962594,
+        7.171135320889396,
+        19.295917458966088
+      ],
+      "viewPixels": [
+        {
+          "area": 3374,
+          "clipped": 0
+        },
+        {
+          "area": 2813,
+          "clipped": 0
+        },
+        {
+          "area": 4922,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 79.30000000004657,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT811.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT811.json",
+      "render_seconds": 0.117,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "e7c20433a9070afd0126006dc96ff3cab259cada6ca5c983ca4a25caf59a99ea"
+    },
+    {
+      "id": "PT812",
+      "name": "Thuyền tiếp tế hai cột của đoàn | mẫu phụ",
+      "category": "ships",
+      "function": "Thuyền đưa hàng nhỏ hơn nao, boong thấp và buồm gaff kết hợp buồm vuông; phù hợp cảnh cảng.",
+      "films": [
+        "El Juncal",
+        "Flor de la Mar"
+      ],
+      "sources": [
+        "https://www.cultura.gob.es/cultura/areas/patrimonio/mc/patrimonio-subacuatico/actuaciones/juncal.html",
+        "https://www.vasamuseet.se/en/visit/exhibitions/the-stockholm-shipyard"
+      ],
+      "upgrade": "Đối chiếu mẫu tàu phụ thời kỳ Iberia, chỉnh rig và tỷ lệ hầm hàng.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Mẫu nền giả định, không khẳng định tên, loại hoặc thành phần lịch sử thật của đội tàu.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 420,
+      "triangles": 18630,
+      "bounds_scene_units": [
+        26.22892318608615,
+        19.11941791747793,
+        7.854877341990093
+      ],
+      "viewPixels": [
+        {
+          "area": 4393,
+          "clipped": 0
+        },
+        {
+          "area": 4180,
+          "clipped": 0
+        },
+        {
+          "area": 3395,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 84.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT812.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT812.json",
+      "render_seconds": 0.135,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "bca73b635ef65d46a35cada956462d301402128ca2b26db9982a1cfe56b13f80"
+    },
+    {
+      "id": "PT813",
+      "name": "Queen Anne’s Revenge | thân La Concorde tái hiện",
+      "category": "ships",
+      "function": "Thân gỗ đuôi cao, ba cột buồm, buồm mũi nhỏ; tái hiện phi chức năng đi cùng lịch sử La Concorde.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/about-queen-annes-revenge-project",
+        "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+      ],
+      "upgrade": "Đối chiếu tư liệu QAR về kết cấu/mạn, bổ sung chi tiết đã xác minh và tường trình lịch sử tàu nô lệ.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Hiện trường khảo cổ QAR có hồ sơ riêng; hình học/tỉ lệ trên không phải bản quét hoặc thiết kế vận hành.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 465,
+      "triangles": 23096,
+      "bounds_scene_units": [
+        42.33366598117054,
+        27.45831757756064,
+        12.027221214383596
+      ],
+      "viewPixels": [
+        {
+          "area": 5370,
+          "clipped": 0
+        },
+        {
+          "area": 5072,
+          "clipped": 0
+        },
+        {
+          "area": 3662,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 119.90000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT813.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT813.json",
+      "render_seconds": 0.166,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "1a77c39ca28890a2bc19714e4ae5ac5d2ba27b799e5f5e565a45aa733abe69fd"
+    },
+    {
+      "id": "PT814",
+      "name": "Queen Anne’s Revenge | mẫu mô hình sống tàu chìm",
+      "category": "ships",
+      "function": "Sống tàu thấp, đáy gỗ lộ và mảnh ván sát trầm tích để minh họa khảo cổ, không mô phỏng tọa độ thật.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/about-queen-annes-revenge-project",
+        "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86"
+      ],
+      "upgrade": "Đối chiếu học liệu hiện trường được phép dùng; thêm thước tỷ lệ, nhãn và lớp sinh vật bám.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Khái quát từ mô tả dự án, không sao chép hồ sơ hiện trường.",
+      "animated": false,
+      "motion_note": "Tĩnh; không cần kiểm động học trong bản nháp.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 408,
+      "triangles": 15736,
+      "bounds_scene_units": [
+        28.317512531473767,
+        5.759568868518172,
+        16.29539376710975
+      ],
+      "viewPixels": [
+        {
+          "area": 3181,
+          "clipped": 0
+        },
+        {
+          "area": 2924,
+          "clipped": 0
+        },
+        {
+          "area": 4925,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 204.20000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT814.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT814.json",
+      "render_seconds": 0.248,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "06da360ede39389e91e0fcd019eac5a216fac447f7cbe663e814ab6e1d03789e"
+    },
+    {
+      "id": "PT815",
+      "name": "Adventure | sloop một cột minh họa",
+      "category": "ships",
+      "function": "Mẫu một cột, buồm gaff, dây mũi và đuôi thấp để phân biệt với flagship trong lời kể.",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.dncr.nc.gov/blog/2026/04/15/queen-annes-revenge-c-86",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-66361"
+      ],
+      "upgrade": "Tìm mô hình sloop dân dụng tương đương nếu có; chỉnh cao độ boong và cấu hình gaff.",
+      "definition": "engine/assets/ocean-treasure-v1/ships/assets.mjs",
+      "evidence_class": "CGI minh họa lịch sử/giả thiết; không sao chép hình ảnh hoặc mô hình nguồn",
+      "historical_limits": "Tư liệu North Carolina xác nhận tên sloop; loại rig dựng minh họa, không dựa trên bản vẽ Adventure.",
+      "animated": true,
+      "motion_note": "Chao thân minh họa; không mô phỏng động lực học tàu hoặc biến dạng buồm.",
+      "preview_caution": "Đạo cụ phụ như thùng và kiện tạo tỷ lệ, không tính là tài sản độc lập trong nhóm tàu.",
+      "meshes": 390,
+      "triangles": 16718,
+      "bounds_scene_units": [
+        21.987891939562417,
+        17.139164786377727,
+        5.158445100598318
+      ],
+      "viewPixels": [
+        {
+          "area": 6178,
+          "clipped": 0
+        },
+        {
+          "area": 5589,
+          "clipped": 0
+        },
+        {
+          "area": 3684,
+          "clipped": 0
+        }
+      ],
+      "motion": "3 poses sampled (no continuous animation QA)",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 83,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT815.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT815.json",
+      "render_seconds": 0.117,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "a0c507407f12ac60e1a1afd3c42ecef6a8e256c42c0ccfdc6d9a7f22ebd99531"
+    },
+    {
+      "id": "PT816",
+      "name": "Thỏi bạc đúc",
+      "category": "treasure",
+      "function": "Minh họa kim loại vận chuyển; vết dập trừu tượng, không nhận dạng thỏi thật",
+      "films": [
+        "Merchant Royal",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Bo cạnh đúc và tạo dấu nổi chỉ khi có số hiệu hiện vật được kiểm chứng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 6,
+      "triangles": 72,
+      "bounds_scene_units": [
+        0.28999999165534973,
+        0.06099999920837581,
+        0.11999999731779099
+      ],
+      "viewPixels": [
+        {
+          "area": 7123,
+          "clipped": 0
+        },
+        {
+          "area": 7205,
+          "clipped": 0
+        },
+        {
+          "area": 8980,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 262.9000000000233,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT816.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT816.json",
+      "render_seconds": 0.314,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "015100649d3457d2515e0d4bec03fc7a8323a8dc3d7a64439780b38670ae8754"
+    },
+    {
+      "id": "PT817",
+      "name": "Đồng bạc cob dạng méo",
+      "category": "treasure",
+      "function": "Góc cận tiền bạc dạng thô, họa tiết minh họa không phải khuôn tiền chính xác",
+      "films": [
+        "Merchant Royal",
+        "El Juncal"
+      ],
+      "sources": [
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal",
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions"
+      ],
+      "upgrade": "Dùng atlas họa tiết do studio tự tái dựng và thẩm định kiểu tiền theo niên đại",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 14,
+      "triangles": 2736,
+      "bounds_scene_units": [
+        0.04892214866837267,
+        0.006000000094994903,
+        0.048768744609841354
+      ],
+      "viewPixels": [
+        {
+          "area": 5279,
+          "clipped": 0
+        },
+        {
+          "area": 5709,
+          "clipped": 0
+        },
+        {
+          "area": 8820,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 91,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT817.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT817.json",
+      "render_seconds": 0.137,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "e33175d0c8ce2998d2ef558667c4f689c410af08e2badc33fd5e435a29583e41"
+    },
+    {
+      "id": "PT818",
+      "name": "Cụm đồng vàng xếp chồng",
+      "category": "treasure",
+      "function": "Cung cấp cụm tiền bối cảnh hàng hóa hoặc lời đồn, không phải kiểm kê",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions",
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/"
+      ],
+      "upgrade": "Làm mép đồng không đều và tạo nhiều kiểu mòn có ID biến thể",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 56,
+      "triangles": 12712,
+      "bounds_scene_units": [
+        0.0849027751585464,
+        0.012423999950081109,
+        0.07573206841106388
+      ],
+      "viewPixels": [
+        {
+          "area": 4156,
+          "clipped": 0
+        },
+        {
+          "area": 4124,
+          "clipped": 0
+        },
+        {
+          "area": 6260,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 85.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT818.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT818.json",
+      "render_seconds": 0.136,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "9e3f86e221d7babe84f21c59d34a06210e2104e7e2549594fed1fe3114928445"
+    },
+    {
+      "id": "PT819",
+      "name": "Khay trưng bày hạt bụi vàng",
+      "category": "treasure",
+      "function": "So sánh bụi vàng đã ghi nhận tại Queen Anne’s Revenge với hình dung rương vàng; khay là vật trưng bày hiện đại",
+      "films": [
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions/gold-dust",
+        "https://www.qaronline.org/conservation/artifacts/personal-possessions"
+      ],
+      "upgrade": "Thêm shader hạt theo hình ảnh hiển vi được phép tham chiếu",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 80,
+      "triangles": 17708,
+      "bounds_scene_units": [
+        0.1850000023841858,
+        0.013439999970197677,
+        0.1080000028014183
+      ],
+      "viewPixels": [
+        {
+          "area": 6614,
+          "clipped": 0
+        },
+        {
+          "area": 7111,
+          "clipped": 0
+        },
+        {
+          "area": 11311,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 76.80000000004657,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT819.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT819.json",
+      "render_seconds": 0.11,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "a158eb83a77990ddf3456ddfa4a560bd537b83e3a348bf1ab938217492f99399"
+    },
+    {
+      "id": "PT820",
+      "name": "Rương tàu nắp cong",
+      "category": "treasure",
+      "function": "Dùng cho tái dựng lời đồn kho báu, không khẳng định đã tìm thấy rương",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse"
+      ],
+      "sources": [
+        "https://catalogue.bnf.fr/ark%3A/12148/cb473649688",
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/"
+      ],
+      "upgrade": "Thêm bản lề, chuyển động nắp và biến thể gỗ bạc màu trong cảnh",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 18,
+      "triangles": 1128,
+      "bounds_scene_units": [
+        0.6800000071525574,
+        0.38035411512851713,
+        0.3929239595346153
+      ],
+      "viewPixels": [
+        {
+          "area": 14920,
+          "clipped": 0
+        },
+        {
+          "area": 14758,
+          "clipped": 0
+        },
+        {
+          "area": 14573,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 73.30000000004657,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT820.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT820.json",
+      "render_seconds": 0.126,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 2,
+      "preview_sha256": "31784b40f2f75f8689123b2ded9c364a2857dad5410fd245e13f2cb145cff4cd"
     }
   ]
 }

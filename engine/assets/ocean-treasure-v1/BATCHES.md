@@ -14,3 +14,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT808 · Tàu hai cột kiểu snow | hải tặc Ấn Độ Dương · DRAFT PASS (3/10) · [Preview](previews/PT808.jpg) · 0.306 s
 - PT809 · Xuồng gỗ đón người và hàng · DRAFT PASS (3/10) · [Preview](previews/PT809.jpg) · 0.101 s
 - PT810 · El Juncal | nao trong đoàn New Spain · DRAFT PASS (3/10) · [Preview](previews/PT810.jpg) · 0.116 s
+
+## Lô 02/15
+
+- PT811 · El Juncal | sườn lộ tại lớp trầm tích · DRAFT PASS (3/10) · [Preview](previews/PT811.jpg) · 0.117 s
+- PT812 · Thuyền tiếp tế hai cột của đoàn | mẫu phụ · DRAFT PASS (3/10) · [Preview](previews/PT812.jpg) · 0.135 s
+- PT813 · Queen Anne’s Revenge | thân La Concorde tái hiện · DRAFT PASS (3/10) · [Preview](previews/PT813.jpg) · 0.166 s
+- PT814 · Queen Anne’s Revenge | mẫu mô hình sống tàu chìm · DRAFT PASS (3/10) · [Preview](previews/PT814.jpg) · 0.248 s
+- PT815 · Adventure | sloop một cột minh họa · DRAFT PASS (3/10) · [Preview](previews/PT815.jpg) · 0.117 s
+- PT816 · Thỏi bạc đúc · DRAFT PASS (3/10) · [Preview](previews/PT816.jpg) · 0.314 s
+- PT817 · Đồng bạc cob dạng méo · DRAFT PASS (3/10) · [Preview](previews/PT817.jpg) · 0.137 s
+- PT818 · Cụm đồng vàng xếp chồng · DRAFT PASS (3/10) · [Preview](previews/PT818.jpg) · 0.136 s
+- PT819 · Khay trưng bày hạt bụi vàng · DRAFT PASS (3/10) · [Preview](previews/PT819.jpg) · 0.110 s
+- PT820 · Rương tàu nắp cong · DRAFT PASS (3/10) · [Preview](previews/PT820.jpg) · 0.126 s

@@ -60,4 +60,5 @@ with (H/'BATCHES.md').open('w') as f:
    f.write(f"- {r['id']} · {r['name']} · {r['status']} ({r['qa']}/10) · [Preview]({href}) · {t(r):.3f} s\n")
   f.write('\n')
 bfile=H/"BATCHES.md"; bfile.write_text(bfile.read_text().rstrip()+"\n")
+(H/'PACK_CHECKPOINT.md').write_text(f'# Ocean Treasure Asset Pack V1 · checkpoint\n\n- Git base: `{a.base}`.\n- {a.batches}/15 lô đã kiểm; {len(selected)}/150 mục trong Asset Matrix.\n- Điểm V1 chỉ đủ bản nháp. Vòng sau: {'V2 tối thiểu 5/10, chỉ khi được giao' if a.batches==15 else f'lô {a.batches+1:02}/15'}.\n- Không mở phim, không xuất bản.\n')
 print(json.dumps({'count':len(selected),'pass':sum(r['status']=='DRAFT PASS' for r in selected),'hold':sum(r['status']=='HOLD' for r in selected),'seconds':round(sum(map(t,selected)),3),'batch_ids':[r['id'] for r in batch],'batch_seconds':round(sum(map(t,batch)),3),'batch_pass':sum(r['status']=='DRAFT PASS' for r in batch)},ensure_ascii=False))
