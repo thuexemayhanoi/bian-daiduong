@@ -9,12 +9,14 @@ Hướng dẫn cho mọi agent (Codex, Claude Code…) làm việc trong repo n�
 **Nhánh sản xuất hiện tại:** `production/pilot-long-01` — https://github.com/thuexemayhanoi/bian-daiduong/tree/production/pilot-long-01.  
 **Checkpoint bàn giao:** [docs/LONG_FORM_CHECKPOINT.md trên nhánh sản xuất](https://github.com/thuexemayhanoi/bian-daiduong/blob/production/pilot-long-01/docs/LONG_FORM_CHECKPOINT.md).
 
-Đây là chỉ thị mới nhất cho giai đoạn này, ưu tiên hơn các lệnh cũ về pilot Shorts tại Matrix, README, PROMPT_CODEX và tài liệu khác. Không sửa hay xóa kế hoạch Shorts; **CHỈ sản xuất phim dài BD-L, chưa làm Shorts, cho tới khi chủ dự án đổi chỉ thị.**
+Đây là chỉ thị mới nhất cho giai đoạn này, ưu tiên hơn các lệnh cũ về pilot Shorts tại Matrix, README, PROMPT_CODEX và tài liệu khác. Không sửa hay xóa kế hoạch Shorts; **CHỈ sản xuất phim dài BD-L và BD-K, chưa làm Shorts, cho tới khi chủ dự án đổi chỉ thị.**
+
+**Matrix V2 (23/12/2026, chủ dự án duyệt):** file `MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx` và thứ tự phim mới chỉ nằm trên nhánh `production/pilot-long-01`; bản `MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` trên `main` là bản cũ để lưu. Từ phim #31 làm theo `matrix/LONG_ONLY_DELIVERY_ORDER.json` của nhánh sản xuất, bắt đầu bằng BD-K001–BD-K005. Không làm phim ở hai sheet "để dành".
 
 ### Khi bắt đầu phiên mới hoặc phiên trước bị gián đoạn
 
 1. Kết nối đúng GitHub repo trên; đọc AGENTS.md, kiểm tra HEAD nhánh sản xuất và các commit mới nhất, đọc checkpoint và phần cuối `docs/PROGRESS.md`. Không tự chuyển sang repo/kênh khác, không reset về main hoặc bắt đầu lại.
-2. Đọc workbook `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` (sheet "100 phim dài", "Lệnh Autopilot", "QA và checkpoint") và thứ tự giao `matrix/LONG_ONLY_DELIVERY_ORDER.json` **trên nhánh sản xuất**. Giữ nguyên ID, tiêu đề, thứ tự Matrix. Tổng kế hoạch 100 phim dài / 20 lô giao, 5 phim/lô, bắt đầu bằng 5 phim pilot.
+2. Đọc workbook `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx` (sheet "100 phim dài", "Lệnh Autopilot", "QA và checkpoint") và thứ tự giao `matrix/LONG_ONLY_DELIVERY_ORDER.json` **trên nhánh sản xuất**. Giữ nguyên ID, tiêu đề, thứ tự Matrix. Tổng kế hoạch 100 phim dài / 20 lô giao, 5 phim/lô, bắt đầu bằng 5 phim pilot.
 3. Khi nhận lệnh "Tiếp", "Duyệt" hoặc "Autopilot", kiểm tra phim đang làm, workflow run/job/artifact thực tế, bản MP4 và hồ sơ QA trước khi tiếp tục. Tận dụng tệp/giọng/cảnh đã tạo; không dựng lại phim đã giao, không bịa trạng thái. Nếu phiên cũ mất tệp cục bộ, tìm đúng tên tệp trong ChatGPT Library hoặc tải lại artifact hợp lệ; artifact có hạn lưu, không hardcode đường dẫn scratch hoặc token. Nếu artifact đã hết hạn, chạy lại đúng bước thiếu theo workflow/code của repo.
 4. **Làm lần lượt từng phim, không chạy song song các phim**: nghiên cứu → kịch bản → storyboard → giọng đọc → render → phối âm → SRT/thumbnail/SEO/JSON → QA → gửi MP4 trong chat → ghi checkpoint. Khi chủ dự án báo không nhận/tải được, ưu tiên giao lại đúng phim, không mở phim kế tiếp. Chỉ chuyển sang phim tiếp theo sau khi giao phim hiện tại và nhận lệnh tiếp tục.
 5. Sau từng phim cập nhật `docs/PROGRESS.md` và `docs/LONG_FORM_CHECKPOINT.md` (ID, thứ tự, trạng thái thực tế, thời lượng dự kiến/thực tế, QA, tên tệp, run/commit, lỗi cần xử lý). Commit/push code/tài liệu vào nhánh đang làm, không đẩy MP4. Sau **đủ 5 phim thực sự giao xong của một lô**, cập nhật đúng các dòng phim dài và checkpoint lô trong workbook Excel của repo, xác minh lại workbook; không ghi lô hoàn thành khi còn thiếu, không sửa sheet Shorts hay thay đổi Matrix gốc. Ghi phí API và thời gian render thực đo, để trống số liệu chưa biết.
@@ -31,7 +33,7 @@ Hướng dẫn cho mọi agent (Codex, Claude Code…) làm việc trong repo n�
 
 ## Luật bắt buộc
 
-- Kế hoạch gốc: `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx`. Đọc sheet "Lệnh Autopilot" và "QA và checkpoint" trước khi làm. Giữ nguyên ID phim (BD-L…), ID Short và liên kết Short với phim nguồn.
+- Kế hoạch gốc: `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx`. Đọc sheet "Lệnh Autopilot" và "QA và checkpoint" trước khi làm. Giữ nguyên ID phim (BD-L…, BD-K… cho phim kho báu), ID Short và liên kết Short với phim nguồn.
 - Kênh này tách biệt với kênh Linh Thú: không sửa Matrix hay file của kênh khác.
 - Làm pilot trước (5 phim dài). Shorts trong Matrix tạm hoãn, chỉ làm khi có lệnh mới. Không sản xuất hàng loạt khi chưa qua QA và chưa có số liệu 7–14 ngày.
 - Mỗi ID cần ít nhất 2 nguồn tin cậy (nghiên cứu khoa học, cơ quan hải dương, bảo tàng, khảo cổ, báo cáo điều tra). Phân biệt rõ dữ kiện, suy đoán, truyền thuyết; gắn nhãn CGI / tái dựng trên màn.
