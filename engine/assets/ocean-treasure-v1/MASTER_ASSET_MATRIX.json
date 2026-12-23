@@ -2558,6 +2558,526 @@
       "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
       "batch": 5,
       "preview_sha256": "e432881364db5f68e42cccc8e422f9ec3ab9fd2f5a936788b37f96b66e57a18b"
+    },
+    {
+      "id": "PT851",
+      "name": "Cặp gỗ deadeye thắt dây",
+      "category": "props",
+      "function": "Tái dựng bộ ba lỗ và dây buộc làm lớp chi tiết giàn tàu",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/ship-components",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-258082"
+      ],
+      "upgrade": "Khoét lỗ thật thay cho chấm rãnh và mô tả dây luồn riêng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 11,
+      "triangles": 2584,
+      "bounds_scene_units": [
+        0.10832885026931763,
+        0.22999999999999998,
+        0.038907906383275986
+      ],
+      "viewPixels": [
+        {
+          "area": 5103,
+          "clipped": 0
+        },
+        {
+          "area": 4646,
+          "clipped": 0
+        },
+        {
+          "area": 3089,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 51.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT851.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT851.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "f19f324dbd08d9a319feabb4659e8712134491ed72205c1b4f4d96a7f4abcaf0"
+    },
+    {
+      "id": "PT852",
+      "name": "Thang dây kèm bậc ngang",
+      "category": "props",
+      "function": "Tạo mảng leo cột nhìn xa; không thông số chịu lực",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/ship-components/rope",
+        "https://www.rmg.co.uk/collections"
+      ],
+      "upgrade": "Buộc nút tại các giao điểm và thêm lắc gió",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 10,
+      "triangles": 2640,
+      "bounds_scene_units": [
+        0.2937687337398529,
+        0.5606519340217346,
+        0.03100423328578472
+      ],
+      "viewPixels": [
+        {
+          "area": 2231,
+          "clipped": 0
+        },
+        {
+          "area": 2046,
+          "clipped": 0
+        },
+        {
+          "area": 2004,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT852.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT852.json",
+      "render_seconds": 0.084,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "6110dca4aaf63e9685f601ab8ec4a333bb427813fb935de45ab8577090ee62a7"
+    },
+    {
+      "id": "PT853",
+      "name": "Thanh ngang đỡ buồm và dây neo",
+      "category": "props",
+      "function": "Module chữ T kèm dây treo để thêm chi tiết cột",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-2299",
+        "https://www.qaronline.org/conservation/artifacts/ship-components/rope"
+      ],
+      "upgrade": "Tạo các điểm gắn để nối với cột và chuyển động dây",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 8,
+      "triangles": 2620,
+      "bounds_scene_units": [
+        1.040807499516272,
+        0.44715415709417655,
+        0.09700000134110451
+      ],
+      "viewPixels": [
+        {
+          "area": 1179,
+          "clipped": 0
+        },
+        {
+          "area": 1098,
+          "clipped": 0
+        },
+        {
+          "area": 1169,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 49.89999999990687,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT853.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT853.json",
+      "render_seconds": 0.082,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "1ff777506801956a4c743939cd2897757d16653ecbe133aa8bc0a885915a92f9"
+    },
+    {
+      "id": "PT854",
+      "name": "Tấm buồm phồng chia đường may",
+      "category": "props",
+      "function": "Module vải nổi hai mặt, khâu nổi và thanh ngang",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/ship-components/rope",
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/"
+      ],
+      "upgrade": "Chia lưới dày hơn để thêm gió và rách bề mặt cục bộ",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 9,
+      "triangles": 2024,
+      "bounds_scene_units": [
+        0.9399999976158142,
+        0.6294330518692733,
+        0.21744640357792377
+      ],
+      "viewPixels": [
+        {
+          "area": 9072,
+          "clipped": 0
+        },
+        {
+          "area": 6412,
+          "clipped": 0
+        },
+        {
+          "area": 6004,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT854.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT854.json",
+      "render_seconds": 0.086,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "97d7dfcbe5266d0cdf98fa822219e76f68f31ed2c52156dd382667216da27f00"
+    },
+    {
+      "id": "PT855",
+      "name": "Neo gỗ ngang và cánh sắt",
+      "category": "props",
+      "function": "Hình bóng neo lịch sử cách điệu, không cấu hình cơ khí/thiết bị thực",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/blog/2017-09-01/artifact-month-anchor",
+        "https://www.qaronline.org/conservation/artifacts/ship-components"
+      ],
+      "upgrade": "Làm mịn chỗ nối cánh neo và thêm lớp bám kết chìm",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 6,
+      "triangles": 848,
+      "bounds_scene_units": [
+        0.48025343496998524,
+        0.6208852383196354,
+        0.0820000022649765
+      ],
+      "viewPixels": [
+        {
+          "area": 3235,
+          "clipped": 0
+        },
+        {
+          "area": 3006,
+          "clipped": 0
+        },
+        {
+          "area": 2559,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.40000000002328,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT855.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT855.json",
+      "render_seconds": 0.081,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "40abed174378f90fd70d9a43debd6eab920fe740c1f54a8ba71fcf8ace9fea56"
+    },
+    {
+      "id": "PT856",
+      "name": "Tời trục ngang trên boong",
+      "category": "props",
+      "function": "Minh họa cụm trục có đỡ đứng, không kích cỡ kỹ thuật",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-86611",
+        "https://www.qaronline.org/conservation/artifacts/ship-components"
+      ],
+      "upgrade": "Tách trục quay riêng và tham chiếu kiểu tời theo niên đại",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 8,
+      "triangles": 1056,
+      "bounds_scene_units": [
+        0.5659999952316284,
+        0.22702340579032898,
+        0.17399999499320984
+      ],
+      "viewPixels": [
+        {
+          "area": 6604,
+          "clipped": 0
+        },
+        {
+          "area": 6379,
+          "clipped": 0
+        },
+        {
+          "area": 6179,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 47,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT856.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT856.json",
+      "render_seconds": 0.085,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "02d8526f235c86b271891a892065a73441c36796e091eb18a9b7d5d7fd3da37c"
+    },
+    {
+      "id": "PT857",
+      "name": "Trụ kéo dây đứng kiểu capstan",
+      "category": "props",
+      "function": "Tái dựng hình bóng trụ và tay đẩy rời; không thiết bị vận hành",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-536216",
+        "https://www.rmg.co.uk/collections/objects/rmgc-object-68380"
+      ],
+      "upgrade": "Thêm mép thanh và chuyển động xoay tượng trưng",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 6,
+      "triangles": 1580,
+      "bounds_scene_units": [
+        0.42800000154972073,
+        0.23800000548362732,
+        0.42800000154972073
+      ],
+      "viewPixels": [
+        {
+          "area": 6584,
+          "clipped": 0
+        },
+        {
+          "area": 6774,
+          "clipped": 0
+        },
+        {
+          "area": 7352,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 53.699999999953434,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT857.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT857.json",
+      "render_seconds": 0.096,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "2409046ad1a56d28fab13e02acd32768e6e68f0a0ce52d9f0e7c28380dbc62db"
+    },
+    {
+      "id": "PT858",
+      "name": "Thùng gỗ ghép đai sắt",
+      "category": "props",
+      "function": "Trang trí bối cảnh hầm hàng và hầm nước, dạng thân cong",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/sustenance",
+        "https://www.qaronline.org/conservation/artifacts/ship-components"
+      ],
+      "upgrade": "Tách từng tấm ghép và thêm biến thể sập/mục",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 20,
+      "triangles": 3344,
+      "bounds_scene_units": [
+        0.3194664716720581,
+        0.43240879647713154,
+        0.3194664716720581
+      ],
+      "viewPixels": [
+        {
+          "area": 15106,
+          "clipped": 0
+        },
+        {
+          "area": 15068,
+          "clipped": 0
+        },
+        {
+          "area": 12732,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 56.5,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT858.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT858.json",
+      "render_seconds": 0.104,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "e30389049dafeed560f6ea10c777cb302ec564acb9d9d5d6508998a16477870c"
+    },
+    {
+      "id": "PT859",
+      "name": "Kiện gỗ có ván giằng chéo",
+      "category": "props",
+      "function": "Tạo lớp hàng hóa khoang tàu, không coi là kiện tìm được",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/sustenance",
+        "https://inah.gob.mx/boletines/salen-a-flote-las-memorias-de-un-naufragio-la-historia-del-galeon-de-nuestra-senora-del-juncal"
+      ],
+      "upgrade": "Đục đường ráp ván, làm lớp xước và biến thể vỡ ván",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 10,
+      "triangles": 120,
+      "bounds_scene_units": [
+        0.4779999852180481,
+        0.2980000078678131,
+        0.3450000005364418
+      ],
+      "viewPixels": [
+        {
+          "area": 19555,
+          "clipped": 0
+        },
+        {
+          "area": 19650,
+          "clipped": 0
+        },
+        {
+          "area": 19197,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 46.59999999997672,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT859.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT859.json",
+      "render_seconds": 0.08,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "21662829f33c1687b95c51f56869394b06eb35399d886ec489e2fed965e6cf49"
+    },
+    {
+      "id": "PT860",
+      "name": "Bao bố lương thực có miệng buộc",
+      "category": "props",
+      "function": "Đạo cụ dự trữ trên boong với khối vải và đường khâu",
+      "films": [
+        "Merchant Royal",
+        "Flor de la Mar",
+        "La Buse",
+        "El Juncal",
+        "Blackbeard"
+      ],
+      "sources": [
+        "https://www.qaronline.org/conservation/artifacts/sustenance",
+        "https://discovermalaysia-unesco.com/portfolio/samudera-maritime-museum/"
+      ],
+      "upgrade": "Thêm lưới nếp nhăn ở miệng và texture bố không bản quyền",
+      "definition": "engine/assets/ocean-treasure-v1/objects/assets.mjs",
+      "meshes": 4,
+      "triangles": 1132,
+      "bounds_scene_units": [
+        0.3072600116729736,
+        0.295,
+        0.2201691049337387
+      ],
+      "viewPixels": [
+        {
+          "area": 13198,
+          "clipped": 0
+        },
+        {
+          "area": 12719,
+          "clipped": 0
+        },
+        {
+          "area": 12198,
+          "clipped": 0
+        }
+      ],
+      "motion": "N/A · static model",
+      "engine": "Three scene graph / Cine3D sandbox",
+      "availableLookKeys": 5,
+      "milliseconds": 56.20000000006985,
+      "preview": "engine/assets/ocean-treasure-v1/previews/PT860.jpg",
+      "evidence": "engine/assets/ocean-treasure-v1/evidence/PT860.json",
+      "render_seconds": 0.1,
+      "qa": 3,
+      "status": "DRAFT PASS",
+      "note": "3 angles rendered, visible coverage/edges and finite geometry verified; silhouette, archival proportion, lighting and close-up detail not production-approved.",
+      "batch": 6,
+      "preview_sha256": "ad46763d9e4696f4c598c4c9b362c16a285337328225a2420f2e0e640e2aaa5a"
     }
   ]
 }

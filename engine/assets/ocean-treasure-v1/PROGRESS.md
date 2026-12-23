@@ -66,3 +66,16 @@ Cột thời gian: tổng thời gian đo riêng từng tài sản; không phả
 - PT848 · Dăm log và tang dây · DRAFT PASS (3/10) · [Preview](previews/PT848.jpg) · 0.086 s
 - PT849 · Cuộn dây thừng trên boong · DRAFT PASS (3/10) · [Preview](previews/PT849.jpg) · 0.098 s
 - PT850 · Puly gỗ và bánh rãnh · DRAFT PASS (3/10) · [Preview](previews/PT850.jpg) · 0.082 s
+
+## Lô 06/15
+
+- PT851 · Cặp gỗ deadeye thắt dây · DRAFT PASS (3/10) · [Preview](previews/PT851.jpg) · 0.082 s
+- PT852 · Thang dây kèm bậc ngang · DRAFT PASS (3/10) · [Preview](previews/PT852.jpg) · 0.084 s
+- PT853 · Thanh ngang đỡ buồm và dây neo · DRAFT PASS (3/10) · [Preview](previews/PT853.jpg) · 0.082 s
+- PT854 · Tấm buồm phồng chia đường may · DRAFT PASS (3/10) · [Preview](previews/PT854.jpg) · 0.086 s
+- PT855 · Neo gỗ ngang và cánh sắt · DRAFT PASS (3/10) · [Preview](previews/PT855.jpg) · 0.081 s
+- PT856 · Tời trục ngang trên boong · DRAFT PASS (3/10) · [Preview](previews/PT856.jpg) · 0.085 s
+- PT857 · Trụ kéo dây đứng kiểu capstan · DRAFT PASS (3/10) · [Preview](previews/PT857.jpg) · 0.096 s
+- PT858 · Thùng gỗ ghép đai sắt · DRAFT PASS (3/10) · [Preview](previews/PT858.jpg) · 0.104 s
+- PT859 · Kiện gỗ có ván giằng chéo · DRAFT PASS (3/10) · [Preview](previews/PT859.jpg) · 0.080 s
+- PT860 · Bao bố lương thực có miệng buộc · DRAFT PASS (3/10) · [Preview](previews/PT860.jpg) · 0.100 s
