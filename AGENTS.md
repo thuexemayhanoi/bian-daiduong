@@ -13,6 +13,8 @@ Hướng dẫn cho mọi agent (Codex, Claude Code…) làm việc trong repo n�
 
 **Matrix V2 (23/12/2026, chủ dự án duyệt):** file `MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO_V2.xlsx` và thứ tự phim mới chỉ nằm trên nhánh `production/pilot-long-01`; bản `MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` trên `main` là bản cũ để lưu. Từ phim #31 làm theo `matrix/LONG_ONLY_DELIVERY_ORDER.json` của nhánh sản xuất, bắt đầu bằng BD-K001–BD-K005. Không làm phim ở hai sheet "để dành".
 
+**Cảnh thật NOAA (27/12/2026, chủ dự án yêu cầu):** từ phim #31, cảnh dưới nước ưu tiên video quay thật của NOAA thay cho CGI. Đọc `docs/NOAA_FOOTAGE.md` và `docs/noaa_sources.json` trên nhánh `production/pilot-long-01` trước khi làm storyboard.
+
 ### Khi bắt đầu phiên mới hoặc phiên trước bị gián đoạn
 
 1. Kết nối đúng GitHub repo trên; đọc AGENTS.md, kiểm tra HEAD nhánh sản xuất và các commit mới nhất, đọc checkpoint và phần cuối `docs/PROGRESS.md`. Không tự chuyển sang repo/kênh khác, không reset về main hoặc bắt đầu lại.
