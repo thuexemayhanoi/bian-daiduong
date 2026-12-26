@@ -13,6 +13,10 @@ Hướng dẫn cho mọi agent (Codex, Claude Code…) làm việc trong repo n�
 
 **Matrix V2 (23/12/2026, chủ dự án duyệt):** chuyển trọng tâm sang kho báu, tàu cổ, cướp biển. 30 phim đã giao giữ nguyên; từ phim #31 làm theo `matrix/LONG_ONLY_DELIVERY_ORDER.json`, bắt đầu bằng BD-K001–BD-K005. Không làm phim ở hai sheet "để dành". Bản cũ `matrix/MASTER_MATRIX_BI_AN_DAI_DUONG_250_VIDEO1.xlsx` chỉ để lưu, không cập nhật nữa.
 
+### Cảnh thật NOAA (27/12/2026, chủ dự án yêu cầu)
+
+Từ phim #31, cảnh dưới nước phải ưu tiên video quay thật của NOAA, CGI chỉ dùng khi không thể có cảnh thật. **Đọc `docs/NOAA_FOOTAGE.md` trước khi làm storyboard**; danh mục 132 video có link tải ở `docs/noaa_sources.json`. Bắt buộc: ghi nguồn từng cảnh, gắn nhãn "minh họa" khi xác tàu trong cảnh không phải tàu của phim, bỏ âm thanh gốc, không commit video. Mục này ưu tiên hơn các chỗ cũ yêu cầu dựng CGI cho cảnh đáy biển. 30 phim đã giao không dựng lại khi chưa có lệnh.
+
 ### Khi bắt đầu phiên mới hoặc phiên trước bị gián đoạn
 
 1. Kết nối đúng GitHub repo trên; đọc AGENTS.md, kiểm tra HEAD nhánh sản xuất và các commit mới nhất, đọc checkpoint và phần cuối `docs/PROGRESS.md`. Không tự chuyển sang repo/kênh khác, không reset về main hoặc bắt đầu lại.

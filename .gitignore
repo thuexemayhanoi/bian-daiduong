@@ -12,3 +12,7 @@ engine/**/node_modules/
 # Link môi trường local (kể cả khi là symlink)
 engine/cine3d/node_modules
 engine/cine3d/node_modules
+
+# Video nguồn NOAA và plate, chỉ giữ ở máy dựng
+films/*/src/
+films/*/plates/
